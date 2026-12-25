@@ -168,7 +168,7 @@ Still, not having to hear this alongside Roswaal before bracing herself might ha
 
 “Turn back time—wait, that’s…”
 
-“*—Return by Death.*”
+*“—Return by Death.”*
 
 Beside Petra, whose voice trembled faintly, *Subaru* crossed his arms and muttered those words.
 
@@ -190,7 +190,7 @@ It was possible. —If Al was a user of Return by Death, just like Subaru.
 
 “Your own life is on the line here, so who cares about tropes and the best parts! What matters is we’ve uncovered one of Al-san’s secrets, and now we have to figure out what to do about it, right?”
 
-“*Yes, ma’am, you are completely right. …Still, a lot of things just clicked into place. Sure, with that, escaping Reinhard or catching him in a trap… could you? Could you really? Is Return by Death alone enough to deal with Reinhard? Wouldn’t you end up dying like a hundred times?*”
+*“Yes, ma’am, you are completely right. …Still, a lot of things just clicked into place. Sure, with that, escaping Reinhard or catching him in a trap… could you? Could you really? Is Return by Death alone enough to deal with Reinhard? Wouldn’t you end up dying like a hundred times?”*
 
 Realizing Al was presumably a time-leaper, *Subaru* clutched his head.
 

@@ -1,6 +1,6 @@
 # Chapter 72 — The Sun Princess
 
-“—You have a use. You will be of use to me, to see my wish fulfilled.”
+“—You have a use. You will serve me well, to see my wish fulfilled.”
 
 Those were the first words that man ever spoke to her, and to the very end they remained the symbol of a relationship that never changed, not once.
 
@@ -204,7 +204,7 @@ Who could have predicted that plans so meticulous would be crushed one and all?
 
 It was something impossible for the Wise Emperor, Vincent Vollachia, impossible for the White Spider, Chisha Gold, who had been his right hand, and impossible for none other than Priscilla Barielle herself.
 
-The ruin of the Vollachia Empire should have been inescapable.
+The ruin of the Vollachian Empire should have been inescapable.
 
 Had there not been those who broke through that dead end of fate with an impossible power.
 
@@ -262,7 +262,7 @@ The instant starlight gleamed above the Fortress City, everyone who looked up at
 
 “————”
 
-It came right after they had succeeded in defeating the evil dragon that had just attacked, when the fact that they had driven back a mighty foe as one had lifted the morale of every soldier fighting the siege to its peak.
+It came right after they had succeeded in defeating the wicked dragon that had just attacked, when the fact that they had driven back a mighty foe as one had lifted the morale of every soldier fighting the siege to its peak.
 
 Yet before the news that they had destroyed the corpse army’s greatest fighting force could even reach everyone, that beautiful ruin closed in from overhead, and many forgot even the beating of their own hearts.
 
@@ -284,7 +284,7 @@ All they could tell was that the retinas of those who had refused to look away h
 
 And then—
 
-“——Hk.”
+“—Hk.”
 
 The white of the star and the red of the fire—the two lights mingled, and a shockwave blanketed the sky over the Fortress City.
 
@@ -432,7 +432,7 @@ Raising the ground of the imperial capital beneath his feet, stretching it skywa
 
 Higher and higher and higher the pillar shot, and the distance between the falling Priscilla and the rising Aldebaran shrank. It shrank. Shrinking, shrinking, until at last—it became zero.
 
-“——Hk.”
+“—Hk.”
 
 Atop the unsteady pillar, his outstretched right arm caught the falling Priscilla by sheer force. On the verge of tumbling straight back down with her, Aldebaran planted both feet firmly onto the top of the pillar, risking his life to keep Priscilla from falling.
 

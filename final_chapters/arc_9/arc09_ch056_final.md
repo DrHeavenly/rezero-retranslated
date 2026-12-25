@@ -296,7 +296,7 @@ If, by the time it was Petra’s turn in this loop, the fate of her Aldebusters 
 
 “Even after this loop ends…”
 
-“Whoa, whoa, whoa, hold on, don’t get pessimistic. Suppose… just suppose, okay? Even if that’s true, we’ve got the Authority of Melancholy. What if we use *compression* on their cooldown time?”
+*“Whoa, whoa, whoa, hold on, don’t get pessimistic. Suppose… just suppose, okay? Even if that’s true, we’ve got the Authority of Melancholy. What if we use* compression *on their cooldown time?”*
 
 “…Use *compression* on the time they’re knocked out, and wake them up right away?”
 
@@ -360,7 +360,7 @@ Then, locking glares head-on with Al, who had come right up in front of her—
 
 “—Play ball.”
 
-““—Play ball.””
+*“—Play ball.”*
 
 Thus, she boldly declared her launch into the tour of hell.
 
@@ -982,7 +982,7 @@ It was the exact instant the Witch of Melancholy spoke the line Aldebaran had me
 
 ***
 
-“—I think I might’ve figured out Al-san’s weakness.”
+“—I think I might have figured out Al-san’s weakness.”
 
 That had been a realization Petra, now the Witch of Melancholy, had reached during the strategy meeting held to defeat Al’s faction before the Aldebusters were formally formed.
 
@@ -1122,6 +1122,6 @@ To remove Natsuki Subaru from the world and grant the Witch’s cherished wish�
 
 That *name* was—
 
-“Rigel. —Natsuki Rigel!!”
+“Rigel. —It’s Natsuki Rigel!!”
 
 That was the *name* of the foolish star who had betrayed the Witch’s expectations and sunk the sun.

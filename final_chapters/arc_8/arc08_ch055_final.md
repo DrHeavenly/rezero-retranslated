@@ -142,7 +142,7 @@ Until moments ago, Garfiel had taken pains to keep Madelline inside the city so 
 
 Loosed from the city’s southern end, the blast had the Crystal Palace directly in range at the city’s northernmost point. The ray of destructive heat woven inside the Dragon’s body would scorch the avenues, reduce buildings to dust, obliterate everything in its line of fire, and punch straight through to the north—were Garfiel not there.
 
-“O-Ooooh——!!”
+“O-Ooooh—!!”
 
 Driving both feet into the earth as though staking himself to the spot, raising his silver-gauntleted arms straight ahead, Garfiel met the Cloud Dragon’s breath head-on.
 
@@ -166,7 +166,7 @@ Impossible. Yet Garfiel shouted the words out. He shouted them out, and still he
 
 Step after step, taking impossible steps—
 
-*“——Hkk!!”*
+*“—Hkk!!”*
 
 Witnessing that advance, Madelline’s breathing fell into disarray.
 
@@ -220,7 +220,7 @@ Garfiel gave Madelline a puzzled frown as she clutched her head and piled denial
 
 Letting out a cry whose sense escaped even herself, she beat the Cloud Dragon’s wings.
 
-“——Hk!”
+“—Hk!”
 
 A gale erupted, whipping hard at the hair of Garfiel as he instinctively crouched, and the Cloud Dragon Mezoreia’s body shot upward all at once, plunging into the heavens.
 
@@ -278,7 +278,7 @@ And the one who ended that loneliness was Balleroy Temeglyph, who had reached th
 
 “Well now, I came up here meanin’ to test my mettle, sure enough… Never figured what’d be waitin’ at the top was a lovely young miss and a mighty fearsome Dragon.”
 
-“——Hkk”
+“—Hkk”
 
 In a world not of thick fog but of thick cloud, finding Madelline—the dragonkin child who did not yet even have that name—Balleroy scratched his cheek in mild perplexity.
 
@@ -522,7 +522,7 @@ Even now, Madelline did not know the answer.
 
 Something far too vast to swallow had been thrust upon Madelline, and her love was left with nowhere to go.
 
-Unable to handle her love now that it had nowhere to go, nearly losing her very reason to live, and desperate enough to wonder if she might as well go down in imperial history as an Evil Dragon, Madelline was found by Berstetz, who was searching for someone to fill the vacant seat among the Nine Divine Generals.
+Unable to handle her love now that it had nowhere to go, nearly losing her very reason to live, and desperate enough to wonder if she might as well go down in imperial history as a Wicked Dragon, Madelline was found by Berstetz, who was searching for someone to fill the vacant seat among the Nine Divine Generals.
 
 Following Balleroy’s scent, she had found the home he had left behind in the imperial capital.
 
@@ -664,7 +664,7 @@ To find out, just like with Garfiel, there was no choice but to get it to lower 
 
 To do that—
 
-“——Hk”
+“—Hk”
 
 Darting his eyes around in a blur, Garfiel clicked his fangs hard.
 
@@ -698,7 +698,7 @@ Pointing at that literal cataclysm, Heinkel spoke with a pale face.
 
 “I ain’t lettin’ it end!”
 
-“——Hk”
+“—Hk”
 
 “Nothing’s endin’! My awesome self ain’t lost yet, and neither have ya, old man!”
 

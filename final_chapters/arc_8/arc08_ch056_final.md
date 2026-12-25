@@ -52,7 +52,7 @@ In the first place—
 
 Just as her question implied, the very fact that Chisha had broached the subject had caught her off guard.
 
-Priska, Arakiya’s *pillar*—the fact that she had, as an exception, been allowed to escape the Rite of Imperial Selection and been sent out of the country alive was among the deepest secrets even in the Vollachia Empire.
+Priska, Arakiya’s *pillar*—the fact that she had, as an exception, been allowed to escape the Rite of Imperial Selection and been sent out of the country alive was among the deepest secrets even in the Vollachian Empire.
 
 Naturally Arakiya and Chisha, who had been involved in that exile at the time, knew of it, yet it was a subject they had not spoken aloud for years lest anyone else overhear.
 
@@ -288,7 +288,7 @@ Seeing at a glance whose handiwork had burst the light, swallowing down in a hea
 
 His raised right hand was set in a knife-hand strike, probably keen enough to outcut even a half-baked famed blade. It flashed through the air, striking diagonally at Arakiya with her sprouted wings of magic crystal—
 
-“——Hk!”
+“—Hk!”
 
 At that instant, literal thunder roared, and Al hallucinated the sight of the sky itself being ripped open.
 
@@ -342,7 +342,7 @@ If Priska had stayed unchanged, then Arakiya, too, wished to keep an unchanging 
 
 —Priska Benedict.
 
-The living symbol of the Vollachia Empire’s sun, which sets and rises once more.
+The living symbol of the Vollachian Empire’s sun, which sets and rises once more.
 
 So long as she thought of her, Arakiya could remain *Arakiya*.
 
@@ -456,4 +456,4 @@ Answering Al—who, seeing Cecilus gravely wounded and bleeding, had for some re
 
 Then he smiled, looked up at the weeping girl—the heroine—and declared:
 
-“Bear witness as well, Spectators on High. —See which one the world chooses.”
+“Let the spectators in the heavens bear witness as well. —See which of us the world chooses.”

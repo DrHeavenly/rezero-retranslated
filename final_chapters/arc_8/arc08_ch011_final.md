@@ -92,7 +92,7 @@ Leaving only those words behind, he ended his exchange with Rem.
 
 And then—
 
-“Just how eloquently will you speak, Natsuki Subaru? —O Stargazer of the Dragonfriend Kingdom.”
+“How much will you tell me with that eloquent tongue of yours, Natsuki Subaru? —O Stargazer of the Dragonfriend Kingdom.”
 
 ***
 
@@ -160,7 +160,7 @@ Focusing on that title again, Subaru frowned, drawing a complete blank.
 
 It wasn’t an unfamiliar term. If he remembered right, he’d heard that the fortunetellers glued to the Emperor’s side in this Empire were called something like that.
 
-Like the Dragon Tablet, the prophetic slab of the Kingdom of Lugunica, they were beings who revealed the future.
+Like the Dragon Stone, the prophetic slab of the Kingdom of Lugunica, they were beings who revealed the future.
 
 “No, it was phrased worse than that… something like peeking in on tomorrow.”
 
@@ -244,7 +244,7 @@ They weren’t words Subaru could immediately make sense of.
 
 “————”
 
-“I am no ‘Abel.’ I am none other than Vincent Vollachia, seventy-seventh Emperor of the Vollachia Empire. —That is the outcome you desired, is it not?”
+“I am no ‘Abel.’ I am none other than Vincent Vollachia, seventy-seventh Emperor of the Vollachian Empire. —That is the outcome you desired, is it not?”
 
 As though forcing the words out, Abel—no, Vincent—declared his name with bitter loathing.
 
@@ -252,7 +252,7 @@ He acted almost as if he cursed the very act of calling himself that, and Subaru
 
 “Weren’t you fighting to take back that name and that crown…!”
 
-“Wrong. I strove to fulfill the duty of the Emperor. The pact with the People of Shudraq, the fall of the walled city, the negotiations with Yorna Mishigure, the instigation of the civil war—all of it was to that end.”
+“Wrong. I strove to fulfill the duty of the Emperor. The pact with the People of Shudraq, the fall of the fortified city, the negotiations with Yorna Mishigure, the instigation of the civil war—all of it was to that end.”
 
 “The Emperor’s… duty…?”
 
@@ -280,7 +280,7 @@ Before Subaru, who might be a hair’s breadth from *death*, Vincent’s black e
 
 It was resignation, dressed up in the trappings of a will to resist.
 
-“Indeed. I made my own death part of the design. Even should I fall, the Vollachia Empire must not perish, and so I left behind a stratagem…”
+“Indeed. I made my own death part of the design. Even should I fall, the Vollachian Empire must not perish, and so I left behind a stratagem…”
 
 And the moment Vincent himself confirmed that Subaru’s intuition was dead-on, Subaru’s mind flared red, and his temper detonated.
 
@@ -382,7 +382,7 @@ That was why, that was why.
 
 If he interpreted Subaru’s suggestions as the result of seeing the future and picking the optimal move, he couldn’t dismiss them out of hand no matter how ridiculous they sounded.
 
-Refusing to let the Shudraq settlement be burned, cross-dressing to take the walled city, the trek to the demon city of Chaos Flame, the negotiations with Yorna—all of it.
+Refusing to let the Shudraq settlement be burned, cross-dressing to take the fortified city, the trek to the demon city of Chaos Flame, the negotiations with Yorna—all of it.
 
 Abel had always weighed Subaru’s proposals seriously and looked for ways to make them work.
 
@@ -474,7 +474,7 @@ The blade of words aimed at him by Todd Fang—who had declared that he and Nats
 
 He, too, hadn’t labeled Subaru as having Return by Death or being a Stargazer, yet perhaps it was an eye honed by living as a werewolf that let him see exactly what set Subaru apart and call him a monster for it.
 
-*“You’re all over the place! You look like you wouldn’t care if you died at any second, you weigh other people’s lives on your own selfish scales, and then the moment things turn on you, you fight back desperately. It makes my skin crawl!”*
+*“You don’t make a lick of sense! You walk around with eyes like you don’t care when you die, weigh other people’s lives on your own selfish scales, and then the second it comes to this, you fight back desperately. It’s creepy!”*
 
 “—Hk.”
 
@@ -484,9 +484,9 @@ Abel’s eyes and voice burned with the heat of anger, yet the two overlapped al
 
 A prelude to rejecting Natsuki Subaru, whose very way of existing couldn’t coexist with theirs, and removing him from the world.
 
-*“What makes it nasty is that you don’t even realize it. You’re picking and choosing lives, pal. You decide freely who to save and who to let die. Anyone who sucks up to you and shows their belly, you dote on, while anyone who doesn’t, you don’t spare a thought for. Me, I never hesitate to suck up to someone or show my belly, but…”*
+*“What makes you nasty is that you don’t even realize it. You pick and choose which lives to keep, pal. You get to decide for yourself who you’ll save and who you’ll let die. You dote on anyone who sucks up to you and shows you their belly, and you don’t spare a thought for anyone who doesn’t. Me, I won’t hesitate to suck up to anyone or show them my belly, but…”*
 
-*“Like hell I’m gonna associate with someone who’s that fickle about deciding who lives and who dies, all depending on who he likes.”*
+*“Like hell I can deal with someone who flips back and forth on who lives or dies based on personal taste.”*
 
 Todd had claimed it was Subaru’s mindset and attitude that drove Todd to such violence.
 

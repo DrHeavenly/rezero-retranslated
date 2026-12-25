@@ -68,7 +68,7 @@ However—
 
 “I would rather you not misunderstand, however—”
 
-So murmured the deer-kin girl, keeping her voice as devoid of emotion as her expressionless face while letting the faintest trace of displeasure bleed into her profile and her tone as she kicked off the ground.
+So murmured the deerkin girl, keeping her voice as devoid of emotion as her expressionless face while letting the faintest trace of displeasure bleed into her profile and her tone as she kicked off the ground.
 
 Charging straight at the wall ahead of her, the girl, Tanza, continued.
 
@@ -156,7 +156,7 @@ Let down from his arms onto the ground, Beatrice looked back and forth between S
 
 Now, thanks to Rem’s cold shoulder, Subaru had Beatrice suspecting him, which was the last thing he needed.
 
-She probably suspected that, with Rem in her *Sleeping Beauty* state, Subaru had fed everyone who didn’t remember her a bunch of made-up stories.
+She probably suspected that, with Rem in her *Sleeping Princess* state, Subaru had fed everyone who didn’t remember her a bunch of made-up stories.
 
 What an outrageous misunderstanding! Lying about sleeping Rem’s personality would be outright blasphemy, and besides, that would just be too sad for Subaru.
 
@@ -268,7 +268,7 @@ At Beatrice’s murmur, Subaru gave a wry inward smile.
 
 Thinking back to when he was first flung into the Vollachian Empire—treated with hostility by a newly awakened Rem while stuck with Louis, whose motives were a complete mystery—Subaru agreed with her wholeheartedly.
 
-By whatever twist of fate, the Sin Archbishop of Gluttony—the very culprit who had turned Rem into *Sleeping Beauty*—was right there with her, the two of them spending time together on friendly terms.
+By whatever twist of fate, the Sin Archbishop of Gluttony—the very culprit who had turned Rem into the *Sleeping Princess*—was right there with her, the two of them spending time together on friendly terms.
 
 “—I still haven’t figured out the proper answer to all that, though.”
 
@@ -472,7 +472,7 @@ Fortunately, they had the windhorse Subaru and the others had ridden in on, maki
 
 “I’m worried that Tanza’s the only proper fighter we’ve got, though.”
 
-“As Betty and Subaru are now, we will not fall behind that deer-kin girl, I suppose.”
+“As Betty and Subaru are now, we will not fall behind that deerkin girl, I suppose.”
 
 “I may not be on the level of Weitz or Gustav-dono, but I believe I can fight as well.”
 

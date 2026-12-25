@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch021_jp.md",
   "source_sha256": "99392d48b7b6f5ff758a1bf631a17a602ccca1cb7259e203792b7d5a78e3b9c7",
   "final_path": "final_chapters/arc_8/arc08_ch021_final.md",
-  "output_sha256": "da10343c603052837a9f7fc44984fcf830229f921b8546a3e1c1ec312feb63f1",
+  "output_sha256": "3b154bad8d67a41132f3bc6aafc8c4bf65930535d038b0c08a69c3f31bb736d0",
   "reference_sha256": "59c3f76f14956709df6874a7b6e232c570d274d2cdef9a9905fcfb243db62cd3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -91,6 +91,23 @@
         "魔獣 is “Witchbeast”"
       ],
       "prior_receipt_sha256": "838fb05b0b64722a950095a8d2ce95041ccf402c30fced5bb2d087a18a4f3ffe"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "da10343c603052837a9f7fc44984fcf830229f921b8546a3e1c1ec312feb63f1",
+      "output_sha256": "3b154bad8d67a41132f3bc6aafc8c4bf65930535d038b0c08a69c3f31bb736d0",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        158
+      ],
+      "findings": [
+        "『呪具師』 is “Curse Tool Master”"
+      ],
+      "prior_receipt_sha256": "255c7bdb161c6fffac3c0fe02653557fcd9e7f4ebebb26557458d5ae41004af3"
     }
   ]
 }

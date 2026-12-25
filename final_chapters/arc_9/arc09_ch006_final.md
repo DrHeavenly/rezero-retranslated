@@ -80,13 +80,13 @@ With that, a single life born from an empty self stepped forward to choose.
 
 ***
 
-—On the day Subaru and the rest of the Emilia camp departed the Vollachia Empire, rain was falling from morning, rare for a Vollachia where absurdly clear skies had stretched on without end.
+—On the day Subaru and the rest of the Emilia camp departed the Vollachian Empire, rain was falling from morning, rare for a Vollachia where absurdly clear skies had stretched on without end.
 
-“I really, truly hate the Vollachia Empire…”
+“I really, truly hate the Vollachian Empire…”
 
 Subaru twisted his lips and muttered that he had never gotten along with this Empire’s climate from start to finish, seeing how it wouldn’t even give them a pleasant send-off.
 
-Then again, while he hated the Vollachia Empire, the people he’d met in this country hadn’t been half bad.
+Then again, while he hated the Vollachian Empire, the people he’d met in this country hadn’t been half bad.
 
 If anything, that might have been the nastiest part of the time he’d spent here—.
 
@@ -120,13 +120,13 @@ Stepping back, Flop O’Connell smiled with utter brightness, like the midday su
 
 From their very first meeting to this moment of parting, his presence—never once losing its cheer—shook Subaru to the core.
 
-The first person he had met in the Vollachia Empire was the Emperor hiding his face, and after that came the People of Shudraq, who had fought beside him the whole way. —Yet perhaps, surely, the most blessed encounter Natsuki Subaru had in the Vollachia Empire was with the O’Connell siblings, Flop and Medium.
+The first person he had met in the Vollachian Empire was the Emperor hiding his face, and after that came the People of Shudraq, who had fought beside him the whole way. —Yet perhaps, surely, the most blessed encounter Natsuki Subaru had in the Vollachian Empire was with the O’Connell siblings, Flop and Medium.
 
 Feeling that anew, deeply and fiercely—
 
 “—Yeah, I’m the one who should be thanking you, Flop-san! I love you, man!”
 
-Subaru smiled back, pouring into those words the greatest gratitude he had to give in the Vollachia Empire.
+Subaru smiled back, pouring into those words the greatest gratitude he had to give in the Vollachian Empire.
 
 ***
 
@@ -234,7 +234,7 @@ At that exchange with Rem and Spica, Subaru scratched his head, feeling strangel
 
 “————”
 
-Looking back, those absurdly grueling days in the Vollachia Empire had begun with the three of them here: Subaru, Rem, and Spica.
+Looking back, those absurdly grueling days in the Vollachian Empire had begun with the three of them here: Subaru, Rem, and Spica.
 
 They had walked all the way here on a rock-paper-scissors sort of power balance—Subaru weak to Rem, Rem weak to Spica, Spica weak to Subaru.
 
@@ -256,13 +256,13 @@ From that expression, too, it came through clearly that she had no intention of 
 
 For Subaru, it was a decision he had a terribly, terribly hard time accepting.
 
-—Spica remaining in the Vollachia Empire.
+—Spica remaining in the Vollachian Empire.
 
 Parting from Subaru and the others as they returned to the Kingdom, she would stay in the Empire and devote herself to a certain duty.
 
 That was the course for her own future that Spica had talked over with those around her and gone and settled on while Subaru was lost in Sparka with the Pleiades Battalion.
 
-“Staying in Vollachia to send all the corpses revived in the Great Disaster back to Od Laguna with Star Eclipse… I want to support the idea itself, I really do, but…”
+“Staying in Vollachia to send all the corpses revived in the Great Disaster back to Od Laguna with Star-Eating… I want to support the idea itself, I really do, but…”
 
 The many corpses resurrected by the Witch Sphinx and used as the vanguard of the Great Disaster.
 
@@ -270,7 +270,7 @@ Even now that the Great Disaster was settled, those that had not been destroyed 
 
 However—
 
-“Unlike before, the corpses can’t revive endlessly anymore. Even without Star Eclipse, just defeating them ought to be enough to wipe them out. You don’t have to be the one to do it, Spica.”
+“Unlike before, the corpses can’t revive endlessly anymore. Even without Star-Eating, just defeating them ought to be enough to wipe them out. You don’t have to be the one to do it, Spica.”
 
 “Aah, ah-uh. Uh! Uuh, uh!”
 
@@ -414,7 +414,7 @@ And then, without either starting it, they both burst out laughing.
 
 With Spica joining in, the three of them walked toward the meeting spot, laughing together.
 
-It was a time for the three of them to bring to a close the tale of the Vollachia Empire that the three of them had begun.
+It was a time for the three of them to bring to a close the tale of the Vollachian Empire that the three of them had begun.
 
 ***
 
@@ -466,7 +466,7 @@ Even so, if one wished to affirm the life and existence of the girl named Spica 
 
 —A renown greater than infamy, so that Spica would be permitted to live as Spica.
 
-“Remember this, Natsuki Subaru. The Sword Wolf of the Sacred Vollachia Empire does not forget a wound it receives. Whether that wound is one of hatred or one of friendship, it is the same.”
+“Remember this, Natsuki Subaru. The Sword Wolf of the Sacred Vollachian Empire does not forget a wound it receives. Whether that wound is one of hatred or one of friendship, it is the same.”
 
 “Abel…”
 
@@ -522,7 +522,7 @@ He slapped palms with a man far more solidly built and supple than his looks sug
 
 “Dammit, dammit! Thanks a bunch, Schwarz!”
 
-He bumped his fist against the tail of the lizardman who, teary-eyed as ever, yelled with his tongue trembling.
+He bumped his fist against the tail of the lizardkin who, teary-eyed as ever, yelled with his tongue trembling.
 
 “Don’t forget… we’re your… comrades…!”
 
@@ -700,7 +700,7 @@ He was down, he was hurt, and he didn’t even know if he was okay yet. Because 
 
 “Thank you, everyone. —For coming to save us.”
 
-To Emilia and to everyone who had crossed the border into the land of carnage that was the Vollachia Empire to save Subaru and the others, he voiced his gratitude.
+To Emilia and to everyone who had crossed the border into the land of carnage that was the Vollachian Empire to save Subaru and the others, he voiced his gratitude.
 
 And to his thanks, each and every one of them offered their own reply—
 

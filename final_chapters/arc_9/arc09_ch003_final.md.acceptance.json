@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch003_jp.md",
   "source_sha256": "1f52c616d2c9121f5b38ee4085fa2ffb6701f5890c7807b7eb131558f3b57d5c",
   "final_path": "final_chapters/arc_9/arc09_ch003_final.md",
-  "output_sha256": "823c7f15e68eadeb26a941777f09a5022015c08d46fb62b49dcdba7117af5d95",
+  "output_sha256": "6c12f02c715be4b73459aa6556868d209988187779bce86880308c67dfe3e76b",
   "reference_sha256": "010431494223fe48acb198d6dd0a6456ca381f864f0de07073355c45da58a1c4",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,46 @@
       "prior_run": "translations/work/arc09-ch003-neon-tasks-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "823c7f15e68eadeb26a941777f09a5022015c08d46fb62b49dcdba7117af5d95",
+      "output_sha256": "43612cfe65447e7635c062de740c9c76963f615504621115ae51df9ff2b921ca",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        5,
+        10,
+        148,
+        221
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "5edf20c97c9ae82c430d3be09b679b21ff2dd4b4d6ecd8ea4f9eb4b595262314"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "43612cfe65447e7635c062de740c9c76963f615504621115ae51df9ff2b921ca",
+      "output_sha256": "6c12f02c715be4b73459aa6556868d209988187779bce86880308c67dfe3e76b",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        85,
+        121
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "87bc093760aace2293feacb049273718bf83b96296aa1976882e9867a8bacbf2"
+    }
+  ]
 }

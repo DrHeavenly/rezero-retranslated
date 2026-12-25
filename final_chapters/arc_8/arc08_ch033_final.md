@@ -2,7 +2,7 @@
 
 —Gustav Morello, Governor of Ginunhive, the Gladiator Island.
 
-To have been granted that post by the Emperor of the great Sacred Vollachia Empire carried heavy meaning.
+To have been granted that post by the Emperor of the great Sacred Vollachian Empire carried heavy meaning.
 
 In Vollachia, where the precept “Let the people of the Empire be mighty and strong” breathes even in times of peace, the role expected of the spectacles held on that isolated island using gladiators was exceptionally great.
 
@@ -14,7 +14,7 @@ In fact, guided by that understanding, Gustav had fulfilled the office of govern
 
 “—Gustav Morello, reporting in with the gladiators of Ginunhive.”
 
-Before the Emperor, Vincent Vollachia, who looked down at him from directly ahead, Gustav, a man of the multi-armed tribe, set all four of his arms upon the ground and spoke those words as he knelt.
+Before the Emperor, Vincent Vollachia, who looked down at him from directly ahead, Gustav, a man of the multi-armed folk, set all four of his arms upon the ground and spoke those words as he knelt.
 
 —The great civil war shaking the entire Empire had seen its very premise collapse completely when the dead thrust themselves into it.
 
@@ -30,7 +30,7 @@ The band of lawless gladiators had taken the new name of the Pleiades Battalion,
 
 Among the gladiators especially close to Schwarz, Idra possessed a fitting degree of thoughtfulness and composure, making him remarkably useful in a company packed with ruffians.
 
-Even so, thrust abruptly before His Imperial Excellency, there was no way he could display that composure.
+Even so, thrust abruptly before His Excellency the Emperor, there was no way he could display that composure.
 
 “I have received a report from Zikr Osman regarding your deeds. That fellow… Natsuki Schwarz was also chirping away, boasting of his accomplishments.”
 
@@ -224,7 +224,7 @@ In terms of sheer fighting strength, the shortage of personnel available for the
 
 “Commanders skilled at large-scale troop deployment are irreplaceable. On that score, one such man is worth more than having ten of that fool Cecilus stay behind. …Though ten of him would be nothing short of a nightmare. As for why he has still not linked up with us, perhaps he spotted something in the imperial capital to pique his curiosity. I would rather avoid having the nation destroyed by him.”
 
-The concern shared by everyone who knew both the danger of the *Stone Mass* and Cecilus’s nature was a mass slaughter of the corpse soldiers at Cecilus’s hands—and the resulting depletion of the Great Spirit’s mana.
+The concern shared by everyone who knew both the danger of the Boulder and Cecilus’s nature was a mass slaughter of the corpse soldiers at Cecilus’s hands—and the resulting depletion of the Great Spirit’s mana.
 
 Much like Halibel, who had held back the black dragon at the linked dragon carriages, Vincent could not imagine Cecilus falling behind against the corpse soldiers even with shortened limbs—and his not falling behind was precisely the problem.
 

@@ -314,7 +314,7 @@ The girl who had been flung into this Vollachian Empire alongside Subaru and Rem
 
 Something shared between Louis and Groovy had to be effective for defeating the *enemy*.
 
-“Groovy Gamlet is known as a Curse Artificer, versed in both magic and curses and skilled at crafting gear that incorporates both arts.”
+“Groovy Gamlet is known as a Curse Tool Master, versed in both magic and curses and skilled at crafting gear that incorporates both arts.”
 
 He had likely followed the exact same train of thought as Subaru.
 

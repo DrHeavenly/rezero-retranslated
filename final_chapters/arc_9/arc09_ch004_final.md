@@ -254,7 +254,7 @@ Priscilla’s death had deeply shaken Emilia, who had been picturing the days ah
 
 Even knowing that comparing sorrow and misfortune only left you lonelier.
 
-“——Hk.”
+“—Hk.”
 
 “Hey! You!”
 
@@ -410,7 +410,7 @@ At his reply, Emilia thought she would have to apologize to Roswaal and Otto lat
 
 “I’m glad you said that. I should let the others know about this too… Are Al and Reinhard’s father around?”
 
-In truth, now that Priscilla was gone, what would become of the Barielle Domain in the Kingdom of Lugunica was an immediate problem. Still, while they were in the Vollachia Empire, it would be hard to talk it through properly.
+In truth, now that Priscilla was gone, what would become of the Barielle Domain in the Kingdom of Lugunica was an immediate problem. Still, while they were in the Vollachian Empire, it would be hard to talk it through properly.
 
 Especially for Al, who, just like Subaru, had been there to see Priscilla disappear, right to the end.
 
@@ -458,7 +458,7 @@ Frowning at that behavior, Emilia nodded with a “Yes,” and said,
 
 “No, no, none of that matters… No, it does not matter. More importantly, Emilia-sama, there is something I must speak with you about!”
 
-“——Hk.”
+“—Hk.”
 
 Reaching out to touch his shoulder to calm him, Emilia had her hand seized by Heinkel. Startled by the strength of his grip, she felt her breath catch in her throat, and Heinkel leaned his face in close.
 
@@ -470,7 +470,7 @@ And then, with blue eyes identical to Reinhard’s trembling wildly—
 
 “I can be useful! I can serve as a deterrent! To win the Royal Selection, there is one opponent you absolutely have to make back down, isn’t there? As long as he’s there, nobody stands a chance. But if you have me, even Reinhard won’t be able to lay a hand—”
 
-“——Hk.”
+“—Hk.”
 
 Faced with Heinkel’s frantic, frightening intensity, Emilia was momentarily struck speechless.
 

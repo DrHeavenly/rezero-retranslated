@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-22T22:18:06.588697+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch020_jp.md",
+  "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
+  "final_path": "final_chapters/arc_8/arc08_ch020_final.md",
+  "output_sha256": "5006ff602c68fbfa02146a078531cac05394cb7b5a028dc25807d46dfbf9ffd1",
+  "reference_sha256": "9fc7a84ce18d3559310fd064cbe535e4bd1ec219e1e7beb123c44a532be42462",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch020",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "c454d4f49491d53d7ae0c783837b2e47b9cef52c7db5ccb685f1fe634e6e33fc",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch020-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-15T19:03:33.470756+00:00",
+      "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
+      "reference_sha256": "875ec257f5f9b6e8f91497a843e8539db2a5db60f2de76e6d62c3f209aefde95",
+      "output_sha256": "37306d444897d83421f2001a6b6b04c9f7dfe46c220168999d11d7f87ab42753",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-522ebc62",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-22T22:13:19.007917+00:00",
+      "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
+      "reference_sha256": "9fc7a84ce18d3559310fd064cbe535e4bd1ec219e1e7beb123c44a532be42462",
+      "draft_sha256": "53bd7b8b10c8de04d5d15bfe41f49768fb238c775965f5ee2a2b3eced32bb3f2",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "a43fc2349e0df554b1887be85b1fcf068453be6ac0f5cde9e97a94f7f1b36447",
+      "report_sha256": "5bc2f938e57872b337929ca534c5afadc3b1d64134264b7ae5bb93d256b73972",
+      "changes_reported": 139,
+      "unresolved_listed": 1
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-943af732",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-22T22:18:02.686498+00:00",
+      "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
+      "reference_sha256": "9fc7a84ce18d3559310fd064cbe535e4bd1ec219e1e7beb123c44a532be42462",
+      "draft_sha256": "53bd7b8b10c8de04d5d15bfe41f49768fb238c775965f5ee2a2b3eced32bb3f2",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "a43fc2349e0df554b1887be85b1fcf068453be6ac0f5cde9e97a94f7f1b36447",
+      "output_sha256": "31b373047b622e0968160449bb128e783bfdb8b1b7ea80a2db998286716dfd1e",
+      "report_sha256": "bbed4f668a40a4da049a082d96df279d7e1b6173e3cefde00a675c06447a35ba",
+      "changed_blocks": 122,
+      "decisions": {
+        "keep": 70,
+        "amend": 51,
+        "revert": 1
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "53bd7b8b10c8de04d5d15bfe41f49768fb238c775965f5ee2a2b3eced32bb3f2",
+      "prior_receipt_sha256": "d82d700ee5469e3f08cd97948cb8105218abc48ec2ed488ed7aad0c27eadc4aa",
+      "prior_run": "translations/work/arc08-ch020-chat-20261114"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "31b373047b622e0968160449bb128e783bfdb8b1b7ea80a2db998286716dfd1e",
+      "output_sha256": "5006ff602c68fbfa02146a078531cac05394cb7b5a028dc25807d46dfbf9ffd1",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        106,
+        150,
+        214,
+        222,
+        250,
+        255,
+        257,
+        265
+      ],
+      "findings": [
+        "Great Disaster is roman",
+        "屍人 is “corpse soldier”, not “undead” or “zombie”",
+        "獣人 is “beastman”"
+      ],
+      "prior_receipt_sha256": "752db111a73263c9a1359c929e71a18b6230489019ef5b6cd836772eaad7405c"
+    }
+  ]
+}

@@ -78,7 +78,7 @@ There—
 
 “…I am starting to feel a little nervous.”
 
-“You are? Really? Well, set your mind at ease! As the scripture says, ‘The salvation of one is wrought by the prayers of ten thousand; to share is to make the Dragon’s grace supreme.’ I shall pray for you as well, so there is nothing at all to fear!”
+“You are? Really? Well, set your mind at ease! As the scripture says, ‘The salvation of one is wrought by the prayers of ten thousand; to share is what makes the Dragon’s grace supreme.’ I shall pray for you as well, so there is nothing at all to fear!”
 
 “Thank you. That is reassuring.”
 
@@ -316,7 +316,7 @@ However—
 
 “…Crusch-sama, what say you?”
 
-“…No wind of falsehood is blowing. He speaks the truth.”
+“…No wind of lies is blowing. He speaks the truth.”
 
 Dandon’s confident claim was backed up as fact by the Divine Protection of Wind Indication.
 

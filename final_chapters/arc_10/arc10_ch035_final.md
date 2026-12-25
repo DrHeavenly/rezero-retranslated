@@ -32,7 +32,7 @@ Saying Felix was wailing in tears—there had to be a limit to how warped someon
 
 He wasn’t wailing in tears. He was only—
 
-“——Subaru-kun! No! Don’t die! Over here…let him come over here!”
+“—Subaru-kun! No! Don’t die! Over here…let him come over here!”
 
 —only calling out, this whole time, as a healer, however lowly, to someone who was dying.
 
@@ -44,7 +44,7 @@ Meanwhile, Bellaris stepped out to the center of the landing, her heels clicking
 
 “On one side, the one he chased after, overcoming even *detour* through sheer blood and agony. On the other, the one who could do nothing but cling, closer than anyone, to that desperate back. And that sinful Natsuki goes and departs this world, leaving the two of you behind…that’s it!”
 
-“——‘That’s it,’ you say?”
+“—‘That’s it,’ you say?”
 
 “The higher the obstacle, the fiercer love burns, doesn’t it? Age and gender are just kindling to stoke the flames. So then, what’s the greatest obstacle of all? It’s be-reave-ment!”
 
@@ -56,7 +56,7 @@ She was unhinged. Speaking with a rapturous smile and shining eyes, Bellaris was
 
 How much White Sheep agreed with that deranged philosophy of love was impossible to tell. Yet without laughing at or belittling Bellaris’s ravings, she said—
 
-“——Mama, thank you for everything. I love you more than anyone in the world.”
+“—Mama, thank you for everything. I love you more than anyone in the world.”
 
 It was a sudden, completely out-of-context remark that made no sense at all.
 
@@ -70,9 +70,9 @@ To Bellaris, whose face drained of color in an instant until she went deathly pa
 
 Seeing Bellaris like that, a change came over White Sheep’s cold expression. A smile. She wore a cold sneer that didn’t suit her features at all.
 
-“——I am a Beloved Child whom Mama planted inside the Six Tongues.”
+“—I am a Beloved Child whom Mama planted inside the Six Tongues.”
 
-“——Ah.”
+“—Ah.”
 
 “I infiltrated them to grasp the full picture of the Six Tongues and strip the enemy bare. But at this rate, it looked like Beloved Children were going to clash with each other, so I revealed myself. —Please take this as a little offering. He was a surprisingly tough customer, you know. Under normal circumstances.”
 
@@ -122,7 +122,7 @@ Aimless rage thrashed about inside his hatefully thin chest. Even if he could ke
 
 Because he was like that, just like every time before, not a single person—
 
-“——Ah.”
+“—Ah.”
 
 Once again, he would be punished. By ruining the life of someone other than himself. —It was right as he cursed the fate coiled around Felix’s life and clenched his teeth.
 
@@ -172,7 +172,7 @@ One was that Ferris’s healing ability far exceeded the enemy’s imagination�
 
 And the other was—
 
-“——The pattern where the enemy has a reason to keep Ferris alive.”
+“—The pattern where the enemy has a reason to keep Ferris alive.”
 
 “You mean like information they want to get out of him, or using him as a hostage…?”
 
@@ -214,7 +214,7 @@ Sensing White Sheep fall speechless and stare intently at him, Subaru opened his
 
 Because the plan Subaru had come up with absolutely required White Sheep’s cooperation.
 
-“——White Sheep-chan, there’s a plan I want you to hear out. Whether we can pull it off depends on you, White Sheep-chan, so I want your opinion.”
+“—White Sheep-chan, there’s a plan I want you to hear out. Whether we can pull it off depends on you, White Sheep-chan, so I want your opinion.”
 
 “A plan…? And one that depends on me…?”
 
@@ -244,7 +244,7 @@ Though doing so required White Sheep—the one directly involved—to muster the
 
 “Still, we might stumble right at the very start. Even if I bring Gray Star-san along, whether they’ll actually trust me…”
 
-“——Then what if we set up a situation where they have no choice but to believe you?”
+“—Then what if we set up a situation where they have no choice but to believe you?”
 
 Subaru agreed with White Sheep’s predictable objection. Even if White Sheep marched Subaru in with his hands tied behind his back, there was a high chance they’d smell a desperate ploy.
 
@@ -262,7 +262,7 @@ Shown the two weapons tucked inside her clothes—a baton-length staff and a sho
 
 And to White Sheep, who looked bewildered by his grim expression, he said it.
 
-“——When we run into a Beloved Child, you stab me with that knife. If we go that far, wouldn’t that pile on a whole lot of credibility?”
+“—When we run into a Beloved Child, you stab me with that knife. If we go that far, wouldn’t that pile on a whole lot of credibility?”
 
 ***
 
@@ -276,7 +276,7 @@ And to White Sheep, who looked bewildered by his grim expression, he said it.
 
 “I’ll put on the performance of a lifetime, going down like it’s real. Still, there’s no doubt the burden’s way heavier on you, White Sheep-chan, so whether you can do it or—”
 
-“——Please wait!”
+“—Please wait!”
 
 His mouth, rattling off the outline of the plan in a rush, snapped shut at that cry.
 
@@ -322,7 +322,7 @@ Certainly, there might have been a few moments like that. When he was stuck on a
 
 “Still, that’s…”
 
-“——I don’t like this power. I hate it. Because I feel like I’m trampling on everyone around me and using them for my own sake.”
+“—I don’t like this power. I hate it. Because I feel like I’m trampling on everyone around me and using them for my own sake.”
 
 “————”
 
@@ -350,7 +350,7 @@ In that case, *Breach* was probably affecting Subaru too. —Otherwise, there wa
 
 “I’m sorry, but please reconsider. A plan like that, a reckless plan like that is no good. A plan where I’m fine while you might die…”
 
-“——There’s a girl I’m crazy in love with, so I’m not gonna die for you, White Sheep-chan.”
+“—There’s a girl I’m crazy in love with, so I’m not gonna die for you, White Sheep-chan.”
 
 “——. ————. ——————Eh?”
 
@@ -374,7 +374,7 @@ Subaru didn’t. This plan might hurt like hell—enough to feel like dying—bu
 
 Because—
 
-“——It’s Ferris. I’m banking on him.”
+“—It’s Ferris. I’m banking on him.”
 
 “Ah…”
 
@@ -410,7 +410,7 @@ And the way she was going to use that newfound courage was to stab Subaru.
 
 “Huh?”
 
-“——Melty Pristis. That is my name.”
+“—Melty Pristis. That is my name.”
 
 At the wide-eyed Subaru, White Sheep—no, Melty Pristis—let her lips soften into a smile.
 
@@ -424,7 +424,7 @@ And with that, *The Natsuki Subaru Staged Murder Case* was set in motion—
 
 ***
 
-“——Gah, ah, guh…”
+“—Gah, ah, guh…”
 
 And thus, having been genuinely stabbed for the sake of a sneak attack, Subaru had fallen into a near-death state.
 
@@ -452,7 +452,7 @@ And the moment that was accomplished, *two people’s worth* of emotional *Breac
 
 A monstrously violent tidal wave of emotion, a raging storm—the *breach* of his heart’s dam forced whimpers out of the dying Subaru, topping his pool of blood with tears and snot—a filthy three-minute cooking show. Assaulted by that fierce, overwhelming sensation, and feeling it so much, much more strongly than anywhere else he’d been in the castle, he could tell full well that this shipping-obsessed ghost woman was the source of *Breach*. He could tell.
 
-“——I’ve chosen, too. To make my own wish come true.”
+“—I’ve chosen, too. To make my own wish come true.”
 
 Melty had said that and stabbed Subaru in the side, and her performance had been a tour de force. A guaranteed frontrunner for Best Actress at the Academy Awards. Leave it to a woman with the guts to walk away from the Beloved Children—she was built different.
 
@@ -500,7 +500,7 @@ All that was left—
 
 “What! You mean you can’t see the person you want to see? What a tragedy…though personally I think love grows bigger when you keep missing each other like that…”
 
-“——Still, that would cause trouble for Mama.”
+“—Still, that would cause trouble for Mama.”
 
 “————”
 
@@ -520,11 +520,11 @@ As if backing up that instinct, Bellaris declared it while nuzzling her cheek ag
 
 With that, one objective of *The Natsuki Subaru Staged Murder Case* was cleared. Now that *detour* was undone, everyone, who’d been, separated, would, be, sa—fe.
 
-“——Don’t die, you idiot!! What are you thinking, give me a break!!”
+“—Don’t die, you idiot!! What are you thinking, stop messing around!!”
 
 —In that instant, his dying consciousness was grabbed by the scruff of the neck and yanked forcibly back to reality.
 
-“——Ah.”
+“—Ah.”
 
 “Idiot! You were about to die right there! Unbelievable, unbelievable, unbelievable! Why do you do something so stupid?! Why…!”
 

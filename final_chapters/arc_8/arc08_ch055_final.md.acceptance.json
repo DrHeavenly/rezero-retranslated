@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch055_jp.md",
   "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
   "final_path": "final_chapters/arc_8/arc08_ch055_final.md",
-  "output_sha256": "2e96303b70d56292d34a9033aec19542b6698b9052af34d4d3755bce8479be55",
+  "output_sha256": "70028d25595e13e1a04ac8c8762341b003b286c1e80f48ebc67ce11c12683886",
   "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -106,6 +106,46 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "ed0924d8dd31e3fbc121a4b486be4fcaf5c4e5f54786e836905b230750db122f"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2e96303b70d56292d34a9033aec19542b6698b9052af34d4d3755bce8479be55",
+      "output_sha256": "35341a0ea6cff7e6b76df77cfb10df908e418fdad08e9867d19a259936634a32",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        262
+      ],
+      "findings": [
+        "review fix",
+        "『邪龍』 is “Wicked Dragon”"
+      ],
+      "prior_receipt_sha256": "71c3d8e580bedbce6c8c6abacd51e62af69f5e12eb4067268f712a5b147c3000"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "35341a0ea6cff7e6b76df77cfb10df908e418fdad08e9867d19a259936634a32",
+      "output_sha256": "70028d25595e13e1a04ac8c8762341b003b286c1e80f48ebc67ce11c12683886",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        72,
+        84,
+        111,
+        140,
+        333,
+        350
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "2037166be99f5f00e83e34815ffac0fdc77ff92305686c4b89a599c80747e264"
     }
   ]
 }

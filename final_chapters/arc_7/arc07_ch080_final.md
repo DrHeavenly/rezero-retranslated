@@ -368,7 +368,7 @@ Fully aware she was being selfish, Emilia asked Priscilla for the truth anyway. 
 
 But Priscilla let a very brief silence pass before she spoke.
 
-“—‘Iris and the King of Thorns.’”
+“—*Iris and the King of Thorns*.”
 
 “Huh?”
 
@@ -378,7 +378,7 @@ But Priscilla let a very brief silence pass before she spoke.
 
 At the title that unexpectedly slipped from Priscilla’s lips, Emilia nodded, her eyes wide.
 
-She had been taught that “Iris and the King of Thorns” was one of the old tales handed down for ages, and that it told of events that had really happened in the Vollachian Empire.
+She had been taught that *Iris and the King of Thorns* was one of the old tales handed down for ages, and that it told of events that had really happened in the Vollachian Empire.
 
 Although Emilia had only heard a brief summary of it from Petra, it was apparently a love story between an ancient Vollachian Emperor called the “King of Thorns” and a girl named “Iris.”
 
@@ -400,7 +400,7 @@ When people who tried their hardest weren’t rewarded, it felt terribly lonely.
 
 At Emilia’s reaction, Priscilla gave a soft huff,
 
-“However, the tale and historical fact differ. In actual history, having lost Iris to betrayal, the King of Thorns descended into madness and exterminated the wolfkin and molekin who had turned their blades against them. To this day in the Empire, any of their kind are burned at the stake the moment they are found, even the handful who escaped.”
+“However, the tale and historical fact differ. In actual history, having lost Iris to betrayal, the King of Thorns descended into madness and exterminated the wolfmen and molemen who had turned their blades against them. To this day in the Empire, any of their kind are burned at the stake the moment they are found, even the handful who escaped.”
 
 “I can see why he’d be angry… But the people alive today…”
 
@@ -436,7 +436,7 @@ Leaving Emilia to puzzle over that, Priscilla went on to explain the curse in de
 
 Which was—,
 
-“—A secret art that refuses to hand a departed soul over to Od Lagna, dragging it back down to the earth instead.”
+“—A secret art that refuses to hand a departed soul over to Od Laguna, dragging it back down to the earth instead.”
 
 “A dead person’s… soul?”
 
@@ -458,7 +458,7 @@ If there was nowhere for the returned soul to enter, where was the soul supposed
 
 At Emilia’s question, Priscilla quietly lowered her gaze from the sky. Her crimson eyes fixed squarely on Emilia’s violet-blue eyes. And then—
 
-“Surely that is obvious. If a soul does not return to Od Lagna, it returns to the earth without undergoing the treatment it would normally receive and enters the next vessel. —One might call it rebirth, or reincarnation.”
+“Surely that is obvious. If a soul does not return to Od Laguna, it returns to the earth without undergoing the treatment it would normally receive and enters the next vessel. —One might call it rebirth, or reincarnation.”
 
 “————”
 

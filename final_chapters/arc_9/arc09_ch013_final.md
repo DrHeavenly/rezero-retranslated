@@ -16,7 +16,7 @@ He’d heard she was one of twin sisters—was her older or younger twin just as
 
 After all, from here on out, Aldebaran was going to make an enemy of the entire world.
 
-“——Hk.”
+“—Hk.”
 
 There was the sound of a faint gasp, and the ambusher’s slender hand failed to snap Aldebaran’s neck.
 
@@ -94,7 +94,7 @@ Inside that small head of hers, every kind of question had to be swirling, along
 
 “Garfiel and Ezzo are sleeping at the top of the tower. If you treat them right away, they’ll probably pull through.”
 
-“——Ah.”
+“—Ah.”
 
 For a split second, Petra stiffened at Aldebaran’s selfish declaration and started to drop into a fighting stance. Beside her, Meili began to widen her footing to back Petra’s resolve—only for the girl’s fighting spirit to be thrown into turmoil by Aldebaran’s words as he pointed up toward the top of the tower—the first floor.
 
@@ -146,7 +146,7 @@ The girl’s choked, tearful voice became, without a doubt, the deepest wound am
 
 When Aldebaran stepped down to the tower’s entrance, a battle that wore the heart ragged, just like his standoff with Petra and Meili on the fourth floor, was already underway.
 
-On one side of that battle was the jet-black earth dragon named Patrasche, who had helped bring the party—Aldebaran included—all the way to this tower.
+On one side of that battle was the jet-black ground dragon named Patrasche, who had helped bring the party—Aldebaran included—all the way to this tower.
 
 And facing Patrasche head-on was—
 
@@ -156,7 +156,7 @@ A colossal creature addressing him in a heavy, solemn voice—and a tone complet
 
 Holding the tower’s massive main doors open with one effortless hand as it traded glares with Patrasche, who had been waiting there, was the Dragon of gleaming blue scales—formerly Volcanica, now *Aldebaran*.
 
-“——Hkk.”
+“—Hkk.”
 
 Confronting *Aldebaran*, Patrasche whinnied defiantly without yielding a single step.
 
@@ -168,7 +168,7 @@ In any case—
 
 “You’re the one who oughta knock off picking on the weak, Dragon-me. You look dangerous enough as it is—you’re just making yourself look even more dangerous.”
 
-“Quit it with the ‘dangerous, dangerous.’ If I’m dangerous, you’re pretty damn unhinged yourself. Normal people don’t actually go through with it even if they think of it. —Hijacking the Divine Dragon, of all things.”
+*“Quit it with the ‘dangerous, dangerous.’ If I’m dangerous, you’re pretty damn unhinged yourself. Normal people don’t actually go through with it even if they think of it. —Hijacking the Divine Dragon, of all things.”*
 
 With an unfamiliar voice and an unfamiliar appearance, *Aldebaran* spoke while flexing its wings. At *Aldebaran*’s words, Aldebaran shrugged.
 
@@ -176,7 +176,7 @@ His own self could call him dangerous and unhinged, but it was a desperate ploy 
 
 In the first place, the *Aldebaran* mouthing off at him *was* Aldebaran too, so he’d have done the exact same thing in the same situation—getting lectured by him was completely unfair.
 
-*“Sorry, little earth dragon. Still, staying put’s the right call. If you go down, nobody’s getting your people out of this sea of sand.”*
+*“Sorry, little ground dragon. Still, staying put’s the right call. If you go down, nobody’s getting your people out of this sea of sand.”*
 
 “————”
 

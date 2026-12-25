@@ -622,7 +622,7 @@ And with his bare face exposed, Abel—no, Vincent Vollachia—glared at Yorna,
 
 “————”
 
-“However, that weak, shortsighted foolishness is what makes them who they are. The Empire binds the common folk with the code of iron and blood, while in the Demon City, the way you are has set the bounds for the way its residents live. Therefore,”
+“However, that weak, shortsighted foolishness is what makes them who they are. The Empire binds the common folk with the iron-and-blood code, while in the Demon City, the way you are has set the bounds for the way its residents live. Therefore,”
 
 Cutting off his words there, Abel turned his gaze into the distance. Drawn to follow his gaze, Yorna saw the residents there, her love alight in their eyes as they defied the Great Disaster.
 

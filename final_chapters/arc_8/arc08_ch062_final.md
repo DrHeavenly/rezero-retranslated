@@ -44,7 +44,7 @@ Having judged Abel with what was, by her standards, the harshest possible insult
 
 Pain still lingered, yet he could feel that the broken bone had been set. He would not be able to force it into any reckless movement, but healing it completely would take time, and their priorities lay elsewhere.
 
-“Will Jamal Aurélie pull through?”
+“Will Jamal Aurelie pull through?”
 
 “As long as he is still breathing, I will manage somehow, in fact. That is the role of Betty, Subaru’s partner, I suppose.”
 
@@ -150,7 +150,7 @@ It went without saying that they could not abandon one of the key contributors t
 
 “Hey, jumping the gun like that… You’ve been looking awfully spry ever since you pulled out that sword, haven’t you? You were having a catfight on even footing with me not long ago, and now you’re zipping and leaping all over the place… Carrying Jamal ought to be a piece of cake for you.”
 
-“Even if I could, I will not. Now that Jamal Aurélie has fallen, I am the most agile among us. In a position that requires keeping watch, I cannot burden myself with luggage.”
+“Even if I could, I will not. Now that Jamal Aurelie has fallen, I am the most agile among us. In a position that requires keeping watch, I cannot burden myself with luggage.”
 
 “Don’t call him luggage! Gah, fine, I get it! I’ll—”
 
@@ -186,7 +186,7 @@ The fact that corpses were still appearing here meant only one thing.
 
 “Dammit, so the safest bet—that killing the caster ends the magic—was a bust. Beako, is this…”
 
-“Whatever else she may be, she was created in the image of the Witch of Greed, in fact. She likely structured the spell formula so that the Sacrament of the Immortal King would keep functioning even in her absence, I suppose. Unless we destroy that system itself, the limit of the *stone mass* remains this nation’s limit, in fact.”
+“Whatever else she may be, she was created in the image of the Witch of Greed, in fact. She likely structured the spell formula so that the Sacrament of the Immortal King would keep functioning even in her absence, I suppose. Unless we destroy that system itself, the limit of the Boulder remains this nation’s limit, in fact.”
 
 “And the most likely place for that to be is…”
 
@@ -194,7 +194,7 @@ Taking in Beatrice’s words, Subaru turned his gaze toward the northernmost poi
 
 It was the stronghold the Sphinxes had occupied, and the most fitting place imaginable if something symbolic were to be set there. Of course, there was also the chance that Sphinx, who cared nothing for romance or drama, had placed the mechanism somewhere else.
 
-“—No, it is without question the Crystal Palace. Whatever that Witch’s intentions may be, if she requires a connection to the *stone mass*, then contact with the core of the Crystal Palace… with Moguro Hagane is necessary.”
+“—No, it is without question the Crystal Palace. Whatever that Witch’s intentions may be, if she requires a connection to the Boulder, then contact with the core of the Crystal Palace… with Moguro Hagane is necessary.”
 
 “Wait, isn’t Moguro one of the Nine Divine Generals…?”
 
@@ -292,7 +292,7 @@ No longer able to define whether she was Yorna Mishigure or Iris, she could only
 
 “—Tanza.”
 
-The name spun from her trembling lips belonged to the deer-kin girl who, with flame kindled in one eye and the hem of the kimono they had chosen together swirling around her, was fiercely standing her ground against the onslaught of corpse swordsmen.
+The name spun from her trembling lips belonged to the deerkin girl who, with flame kindled in one eye and the hem of the kimono they had chosen together swirling around her, was fiercely standing her ground against the onslaught of corpse swordsmen.
 
 Tanza was fighting far, far more swiftly and powerfully than the Tanza she knew, brimming with confidence.
 

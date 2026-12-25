@@ -228,7 +228,7 @@ That was precisely why—
 
 “You told Kuna and Holly beforehand to wait outside the city for us. So if we ran out of the city with people on our tail, they’d be there to back us up.”
 
-“True, true, that was a close caaall. If Kuna and I hadn’t been there, an ax would’ve split Subaru’s head clean in two by nooow.”
+“True, true, that was a close caaall. If Kuna and I hadn’t been there, an axe would’ve split Subaru’s head clean in two by nooow.”
 
 Planted cross-legged on the floor and stuffing her cheeks with round dumplings, Holly made the carefree declaration. Unlike Kuna, who looked uncomfortable beside her, she had not grasped the atmosphere in the room.
 

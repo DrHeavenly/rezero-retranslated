@@ -1,10 +1,10 @@
 # Chapter 67 — The Cards in Hand
 
-—Arakiya, who had taken in Muspel the Boulder and so come to place her own life and death on the very same scale as the survival of the Vollachia Empire.
+—Arakiya, who had taken in Muspel the Boulder and so come to place her own life and death on the very same scale as the survival of the Vollachian Empire.
 
 Just as Priscilla had said, the combination of the Soul Marriage Art and the Dream Sword Masayume had brought about a turn of events that threatened to throw Sphinx’s plans wildly off course.
 
-Sphinx had taken up the mantle of the Great Disaster and flooded the Vollachia Empire with the dead for two aims—and one of the two, the recreation of the Witch of Greed’s soul, had succeeded. All that remained was to work toward this soul and vessel settling completely into one another, and her creator painting over Sphinx’s own existence.
+Sphinx had taken up the mantle of the Great Disaster and flooded the Vollachian Empire with the dead for two aims—and one of the two, the recreation of the Witch of Greed’s soul, had succeeded. All that remained was to work toward this soul and vessel settling completely into one another, and her creator painting over Sphinx’s own existence.
 
 And before she accomplished that and vanished from the world, there was her remaining aim—she would dare to call it outright vengeance. She would see her vengeance against Priscilla Barielle through to completion.
 
@@ -16,7 +16,7 @@ And yet—
 
 Witnessing one miscalculation after another unfold before her eyes, Sphinx murmured quietly.
 
-What appeared upon the surface of the water mirror she had set afloat were the figures moving across various quarters of the imperial capital, Lupugana—those who could prove factors in delaying the downfall of the Vollachia Empire.
+What appeared upon the surface of the water mirror she had set afloat were the figures moving across various quarters of the imperial capital, Lupugana—those who could prove factors in delaying the downfall of the Vollachian Empire.
 
 Above all, the dark eyes of Sphinx, whose appearance was now the spitting image of the Witch of Greed, were drawn to the boy and the spirit who had halted a blast from the Magic Crystal Cannon, the trump card of the Crystal Palace.
 
@@ -52,7 +52,7 @@ She was wearing the faintest of smiles. —To twist that smile into something la
 
 ***
 
-A hole torn open in the distant sky was swallowing up the fire of the Vollachia Empire’s ruin.
+A hole torn open in the distant sky was swallowing up the fire of the Vollachian Empire’s ruin.
 
 Having cut straight into the path of the fired Magic Crystal Cannon, Natsuki Subaru had accomplished his objective. That meant Halibel the Admirer, Spica, and Beatrice had each fulfilled their parts as well.
 
@@ -68,7 +68,7 @@ An army of hardened soldiers no neighbor can rival, towering warriors none can m
 
 The proven weight of that history was being stripped to nothing by the Great Disaster born of civil war.
 
-“In that sense, all of you have already slain the Imperial order guarded by the law of iron and blood.”
+“In that sense, all of you have already slain the Imperial order guarded by the iron-and-blood code.”
 
 Clenching his back teeth on that bitter chagrin, Vincent raised the Yang Sword.
 
@@ -78,7 +78,7 @@ What, precisely, set them apart? It was simple. —Vincent did not recognize the
 
 “So the wretched Witch learned a lesson before she perished.”
 
-In the gardens before the Crystal Palace, now turned into a battlefield, the figures emerging one after another before Vincent as he held the front line with his blade were all corpses of antiquity who must once have carved their names into the history of the Vollachia Empire.
+In the gardens before the Crystal Palace, now turned into a battlefield, the figures emerging one after another before Vincent as he held the front line with his blade were all corpses of antiquity who must once have carved their names into the history of the Vollachian Empire.
 
 Vincent could match the face and name of every Imperial soldier of the present era, yet he could not determine the identities of corpses raised from the past with whom he had no direct acquaintance.
 
@@ -164,7 +164,7 @@ The refreshing air he carried about him, the reason and vitality dwelling in his
 
 For a fleeting moment, Vincent tried to probe the true meaning of those words, then immediately abandoned the attempt.
 
-He thought better of it. If Eugard Vollachia was just the man described in the tale handed down from antiquity, Iris and the King of Thorns, it would be foolish even to doubt such nonsense.
+He thought better of it. If Eugard Vollachia was just the man described in the tale handed down from antiquity, *Iris and the King of Thorns*, it would be foolish even to doubt such nonsense.
 
 Therefore—
 
@@ -174,7 +174,7 @@ Therefore—
 
 Eugard answered Vincent’s declaration of his name, and the two Emperors stood side by side.
 
-By the Vollachia Empire’s law of iron and blood—by the very form of the Rite of Imperial Selection, in which the throne was passed on with death—it was an impossible thing, sword wolves fighting side by side.
+By the Vollachian Empire’s iron-and-blood code—by the very form of the Rite of Imperial Selection, in which the throne was passed on with death—it was an impossible thing, sword wolves fighting side by side.
 
 ***
 
@@ -226,7 +226,7 @@ No sooner had the spatial distortion righted itself than the next anomaly in the
 
 “Tch, that Moguro’s gotta hang in there a li’l longer than that, don’t he.”
 
-Feeling the tremors of the activating Magic Crystal Cannon, Olbart grumbled at Moguro Hagane, the core of the Crystal Palace—known as the Steel-Folk, the very *metia* that was the Crystal Palace itself.
+Feeling the tremors of the activating Magic Crystal Cannon, Olbart grumbled at Moguro Hagane, the core of the Crystal Palace—known as the Steel-Folk, the very *Metia* that was the Crystal Palace itself.
 
 Up to now, stouthearted Moguro had presumably been keeping faithfully to Vincent’s orders, enduring so that the Magic Crystal Cannon would not be turned to the Great Disaster’s use, yet it seemed even he had been breached.
 
@@ -236,9 +236,9 @@ Having the Magic Crystal Cannon unlocked as the enemy’s weapon was seriously b
 
 The fortress city, drawing in the great host of the dead and waging a siege with the Empire’s survival on the line, had to be relying on its sturdy ramparts as the linchpin of its defense. Were the Magic Crystal Cannon to blow those away, the tide would tip in an instant and the city would be annihilated.
 
-And that amounted to the Vollachia Empire suffering damage from which it could never recover.
+And that amounted to the Vollachian Empire suffering damage from which it could never recover.
 
-Even if Olbart and the others destroyed the mastermind of the Great Disaster, losing the personnel currently holding the fortress city would make rebuilding the Empire impossible. —It would mean the end of the Vollachia Empire.
+Even if Olbart and the others destroyed the mastermind of the Great Disaster, losing the personnel currently holding the fortress city would make rebuilding the Empire impossible. —It would mean the end of the Vollachian Empire.
 
 —Olbart Dunkelken had an ambition.
 
@@ -272,7 +272,7 @@ It wasn’t because getting old made it easier to give up on all sorts of things
 
 In nearly a hundred years of living, the dreams Olbart had failed to fulfill were beyond counting. Naturally, there were plenty he had made come true by sheer force as well. That was just the way of the world.
 
-Because of that, Olbart was able to let go of his cherished dream of assassinating the Emperor in reckless desperation and leaving his name in history—an outrage on par, by Imperial standards, with the wolfman who slew Iris in Iris and the King of Thorns.
+Because of that, Olbart was able to let go of his cherished dream of assassinating the Emperor in reckless desperation and leaving his name in history—an outrage on par, by Imperial standards, with the wolfman who slew Iris in *Iris and the King of Thorns*.
 
 And so, raising his left hand—now empty with his cherished dream set aside—in a knife-hand stance—
 
@@ -360,9 +360,9 @@ In the first place, if they allowed that pattern, there’d be no telling how ma
 
 Catching Beatrice’s soft cheeks between both hands as the wind of their freefall tossed her twin drills, Subaru forcibly turned her around while she let out a yelp of “Nnyah!”
 
-Into Subaru’s and Beatrice’s field of vision swooped a looming menace tearing fiercely through the sky—the Three-Headed evil dragon they had encountered at the linked dragon carriages, the one Halibel was supposed to have brought down once already.
+Into Subaru’s and Beatrice’s field of vision swooped a looming menace tearing fiercely through the sky—the Three-Headed wicked dragon they had encountered at the linked dragon carriages, the one Halibel was supposed to have brought down once already.
 
-The evil dragon’s three heads, six pairs of golden eyes locking onto Subaru and Beatrice, roared.
+The wicked dragon’s three heads, six pairs of golden eyes locking onto Subaru and Beatrice, roared.
 
 “————!!”
 
@@ -372,7 +372,7 @@ The evil dragon’s three heads, six pairs of golden eyes locking onto Subaru an
 
 With unmistakable hostility aimed straight at them, Subaru and Beatrice braced themselves.
 
-Against an evil dragon carving freely through the sky, Subaru and Beatrice clinging to each other were midair, in freefall, separated from Spica, Halibel, and oh yeah Abel too, completely in the dark—
+Against a wicked dragon carving freely through the sky, Subaru and Beatrice clinging to each other were midair, in freefall, separated from Spica, Halibel, and oh yeah Abel too, completely in the dark—
 
 “——!”
 
@@ -386,7 +386,7 @@ In a flash of inspiration, pulling Beatrice close, he opened his mouth to voice 
 
 In that instant, an exasperated smile swept Subaru and Beatrice right out of the air.
 
-Exactly one second later, the evil dragon’s breath scoured the sky, yet Subaru and Beatrice had pulled off a hair’s-breadth god-tier dodge; feeling the slender arm of the man who had delivered it, Subaru’s eyes lit up.
+Exactly one second later, the wicked dragon’s breath scoured the sky, yet Subaru and Beatrice had pulled off a hair’s-breadth god-tier dodge; feeling the slender arm of the man who had delivered it, Subaru’s eyes lit up.
 
 “—Nice timing, Roswaal!”
 
@@ -422,7 +422,7 @@ Meeting their gazes, Roswaal followed up with a “No,” and continued.
 
 Subaru couldn’t dismiss Roswaal’s conjecture as mere pessimism.
 
-Just as he said, if the Witch Sphinx had been some pushover of an enemy, the Vollachia Empire would never have been driven this close to ruin.
+Just as he said, if the Witch Sphinx had been some pushover of an enemy, the Vollachian Empire would never have been driven this close to ruin.
 
 In fact, the Magic Crystal Cannon they had just stopped had been fired after Sphinx’s demise.
 
@@ -432,7 +432,7 @@ There was still a danger that the Witch had other moves in play to destroy the E
 
 “We hurry up and send packing that huge dragon that’s three times louder than a normal dragon, I suppose! Fly briskly, in fact, Roswaal!”
 
-At Beatrice’s urging, Roswaal gave a wry smile—and the aerial battle with the evil dragon began.
+At Beatrice’s urging, Roswaal gave a wry smile—and the aerial battle with the wicked dragon began.
 
 ***
 

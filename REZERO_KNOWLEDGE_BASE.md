@@ -87,7 +87,7 @@ Arcs 8+ are deliberately unlisted — add them only once verified, never from me
 - **The Sanctuary (聖域)** — hidden settlement of half-bloods, sealed by a barrier; Arc 4.
 - **Priestella (the Water Gate City)** — Arc 5. *(var.: Pristella.)*
 - **Pleiades Watchtower** — in the **Augria Sand Dunes**; Arc 6, guarded by Shaula and the Sage's trials.
-- **Kararagi** — western merchant confederation. **Vollachia (Sacred Vollachia Empire)** — southern martial empire. **Gusteko (Holy Kingdom of Gusteko)** — frozen northern theocracy.
+- **Kararagi** — western merchant confederation. **Vollachia (Sacred Vollachian Empire)** — southern martial empire. **Gusteko (Holy Kingdom of Gusteko)** — frozen northern theocracy.
 
 ## Witchbeasts (魔獣)
 **魔獣 is rendered `Witchbeast` in every final. "Mabeast" is a variant spelling, recorded here

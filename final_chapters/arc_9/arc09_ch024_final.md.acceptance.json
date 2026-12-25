@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch024_jp.md",
   "source_sha256": "65868220db55833134e8c7ba8888fced501187bface45677505fecf2d3a80e01",
   "final_path": "final_chapters/arc_9/arc09_ch024_final.md",
-  "output_sha256": "c4a8a65c6b82f384fb9d8e91aeb87e1e198fa428b32c5a34178c1ad0f2561756",
+  "output_sha256": "02f89fd91462f2901b2ace97cce88f00dff10ea280a689d3612aaf258af9a8de",
   "reference_sha256": "b7278948aad1aeaea26442f93c40228dd5312789475adcc4863da7ab964bd2ef",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -86,6 +86,48 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "824635df9450e5df63bcf764912377bc9ca54325689cb42e1b974ff861cc8eb9"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c4a8a65c6b82f384fb9d8e91aeb87e1e198fa428b32c5a34178c1ad0f2561756",
+      "output_sha256": "02b63c8f57ffe7deb1cec1bed7bdddf353ff0e2682def0dc1b05086107d7a798",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        84,
+        86,
+        155,
+        162,
+        181
+      ],
+      "findings": [
+        "review fix",
+        "『呪具師』 is “Curse Tool Master”",
+        "ガムレット is “Gamlet”",
+        "地竜 is “ground dragon”",
+        "砂海 is “sea of sand”"
+      ],
+      "prior_receipt_sha256": "112a03df61136185b00b251e67fd6b0b1d2433f4c519fd8db008d1b94f1f9d32"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "02b63c8f57ffe7deb1cec1bed7bdddf353ff0e2682def0dc1b05086107d7a798",
+      "output_sha256": "02f89fd91462f2901b2ace97cce88f00dff10ea280a689d3612aaf258af9a8de",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        135
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "6aa39c326d2a00d3ed66683d4daabf5690e45de4ee42d6e896c3769e37b2d1ed"
     }
   ]
 }

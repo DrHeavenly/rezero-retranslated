@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch027_jp.md",
   "source_sha256": "7351b9781c40041f0497a7eed01390bc26e8e36ad5765d41379683419bb896bb",
   "final_path": "final_chapters/arc_8/arc08_ch027_final.md",
-  "output_sha256": "aad5585cb18797289483a36fcfafda095de6fe7c2f7c41b08bd574b1ebc8081b",
+  "output_sha256": "77bcef1a3c753c78ae32f4689f016b884aae54e80f60f08aff789f700a92f6f1",
   "reference_sha256": "8ce9943ed3f0fa862fd1fd215e07bbeb460c070d08424dbf3a3d7116a20ec4eb",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -94,6 +94,55 @@
         "subject was reversed: Abel is the unapproachable one"
       ],
       "prior_receipt_sha256": "600b04786cad34666333737f4118c3c777d3d0f190afdb9a79f53cb2258b8d98"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "aad5585cb18797289483a36fcfafda095de6fe7c2f7c41b08bd574b1ebc8081b",
+      "output_sha256": "ca3bf30956a2b4dc27514b9fbb3502d3652f061c3fe07207b5026734c48ffb3f",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        29,
+        89,
+        90,
+        200,
+        232,
+        252,
+        402,
+        403,
+        413
+      ],
+      "findings": [
+        "『ミーティア』 is “Metia”",
+        "バルグレン is “Valgren”",
+        "城塞都市 is “fortress city”",
+        "帝国 is the Vollachian Empire",
+        "鹿人 is “deerkin”"
+      ],
+      "prior_receipt_sha256": "76eccaef496434f17b265f7297037fafdfbe6bb2a709a71b9b82540dae288f3b"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ca3bf30956a2b4dc27514b9fbb3502d3652f061c3fe07207b5026734c48ffb3f",
+      "output_sha256": "77bcef1a3c753c78ae32f4689f016b884aae54e80f60f08aff789f700a92f6f1",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        70,
+        141,
+        293,
+        434
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "1727589f972769eb1d607abae174bce6f8ad29c6b98529b6454aec083aeada1c"
     }
   ]
 }

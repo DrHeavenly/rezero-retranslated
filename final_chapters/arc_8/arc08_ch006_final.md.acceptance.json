@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch006_jp.md",
   "source_sha256": "7807cf85aef919564db2f9adb192116d5b435c064dcc96d513cfef41b0396122",
   "final_path": "final_chapters/arc_8/arc08_ch006_final.md",
-  "output_sha256": "f5ccaba6cfef4a4b60b8242018ba884bfef2753a60aa2a67f2cab12dbec5e292",
+  "output_sha256": "84c53ae8c7b4f39e1e467bba04bbcaa17890f9dbabb32bcb80417fc02ca32a72",
   "reference_sha256": "65b5235078e44e677e7fa07a25e4a98f2af901972f62d07568c9a6afa934ffc9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -98,6 +98,28 @@
         "カチュア is “Katya”"
       ],
       "prior_receipt_sha256": "0c8f35ea2aa359e028fa7ec4c66ba6e0e8a5c245b772a4186f6cbcbaaa1ec9be"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f5ccaba6cfef4a4b60b8242018ba884bfef2753a60aa2a67f2cab12dbec5e292",
+      "output_sha256": "84c53ae8c7b4f39e1e467bba04bbcaa17890f9dbabb32bcb80417fc02ca32a72",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        84,
+        126,
+        135,
+        136,
+        137
+      ],
+      "findings": [
+        "“demi-human” spelling",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "e5dcc8444491bcc44fb31bbc9e828c5e1acc099f4cc96af9c0ddf9d07832e25a"
     }
   ]
 }

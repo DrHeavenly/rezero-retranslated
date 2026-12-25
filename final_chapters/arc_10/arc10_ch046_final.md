@@ -366,7 +366,7 @@ His complexion had gone past unhealthy to an ashen gray, and with eyes drained o
 
 ***
 
-“Back then, three years had already passed since Louanna… since my wife stopped waking up. I had healers across the kingdom examine her, brought in specialists, even consulted shamans in secret. Yet without achieving a single result, Reinhard kept growing bit by bit.”
+“Back then, three years had already passed since Louanna… since my wife stopped waking up. I had healers across the kingdom examine her, brought in specialists, even consulted curse-users in secret. Yet without achieving a single result, Reinhard kept growing bit by bit.”
 
 Spoken haltingly in a dry voice, it was the untold history of House Astrea.
 
@@ -416,7 +416,7 @@ After all, Subaru himself had had his body eaten away by Dragon’s Blood and ta
 
 Grasping at straws to lay hands on a national treasure, executing every step flawlessly right up to getting it, and then ruining everything with one mistake at the final moment. It was presumptuous for anyone else to even try imagining how much disappointment in himself that had bred.
 
-“—I wish to name Heinkel Astrea-sama, a scion of the Sword Saint’s line who overcame the Dragon’s Blood that drenched his body and became an undying knight, as my knight.”
+*“—I wish to name Heinkel Astrea-sama—a member of the Sword Saint’s lineage who overcame the Dragon’s Blood poured upon his body and became an immortal knight—as my knight.”*
 
 Those had been Filore’s words when she declared she was naming Heinkel her knight, yet however she’d come by that information, the truth wasn’t nearly as glorious as the way she put it.
 

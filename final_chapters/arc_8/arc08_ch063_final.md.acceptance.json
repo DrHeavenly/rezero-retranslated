@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch063_jp.md",
   "source_sha256": "c1925b80f6024c527fd77523c8dcaa3c4aeccd61d70ef1148add7e18422a4d5f",
   "final_path": "final_chapters/arc_8/arc08_ch063_final.md",
-  "output_sha256": "92c9cd4d34417a49458cff62850cbef50cbad6616d8160639b5d0ce46fa2a45c",
+  "output_sha256": "92f6d8049922d61ded1e37c1852963a8238607e4fefec94ba10a6759e6d12dcc",
   "reference_sha256": "1716de725e938b5290581cb4f4b1ca4e6a6f707c9af827fea0f6d4736d753369",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,29 @@
       "prior_run": "translations/work/arc08-ch063-neon-tasks-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "92c9cd4d34417a49458cff62850cbef50cbad6616d8160639b5d0ce46fa2a45c",
+      "output_sha256": "92f6d8049922d61ded1e37c1852963a8238607e4fefec94ba10a6759e6d12dcc",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        10,
+        11,
+        109,
+        184
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "帝国 is the Vollachian Empire",
+        "狼人 / 土鼠人 are “wolfman/wolfmen” and “moleman/molemen”"
+      ],
+      "prior_receipt_sha256": "fdc3df8d7eb49a962d954e86b47595901cf739f86bc8d1c8499dbff03f0b67c8"
+    }
+  ]
 }

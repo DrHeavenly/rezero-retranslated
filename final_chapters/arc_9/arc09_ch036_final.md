@@ -138,7 +138,7 @@ Having been handed the role of explainer by Ram, Old Man Rom pointed a thick fin
 
 “I know it’s bad for us, of course, but for you and the others… for Felt-chan too?”
 
-“Our Ezzo was at the Tower as well. He’d been tasked with overseeing it until the Kingdom dispatched an official survey team, and he failed to fulfill that duty. As for Reinhard, he couldn’t stop the helmet bastard or the Divine Dragon either, and the Royal Capital took damage because of it.”
+“Our Ezzo was at the Tower as well. He’d been tasked with overseeing it until the Kingdom dispatched an official survey team, and he failed to fulfill that duty. As for Reinhard, he couldn’t stop the Helmet Bastard or the Divine Dragon either, and the Royal Capital took damage because of it.”
 
 “Buuut, thanks to Emilia-onee-san, no big rocks ended up falling on the city, riiight? And she’s still going to get scolded anyway~?”
 
@@ -148,7 +148,7 @@ Old Man Rom shook his large head slowly with a grave expression, making Meili pu
 
 Behind Meili’s unconvinced attitude lay frustration that the huge role Emilia had played wouldn’t be properly recognized. Understanding that, Emilia smiled and told Meili, “Thank you,” which only made the pouting girl turn her face even further away.
 
-“I’ll tell you the bare minimum we have to make certain of. First, we have to stop the helmet bastard—the man calling himself Aldebaran—by our own hands. We can’t leave it to anyone else or to the Kingdom. Only after we pull that off can we even talk about what comes after making up for our blunders.”
+“I’ll tell you the bare minimum we have to make certain of. First, we have to stop the Helmet Bastard—the man calling himself Aldebaran—by our own hands. We can’t leave it to anyone else or to the Kingdom. Only after we pull that off can we even talk about what comes after making up for our blunders.”
 
 “Why does it have to be us? Of course we’re going to try our absolute hardest, that goes without saying, but if someone can stop Al before he does anything terrible…”
 
@@ -158,7 +158,7 @@ Behind Meili’s unconvinced attitude lay frustration that the huge role Emilia 
 
 As Emilia voiced that decisive possibility, Old Man Rom gave a grim nod. Hearing it put like that, Petra belatedly caught up to the sheer weight of the crisis.
 
-In the first place, the Royal Selection to choose the next ruler of the Kingdom of Lugunica rested on the covenant with the Dragon and the prophecies of the Dragon Tablet needed to uphold it. In a sense, it was a rite that depended on the mighty power of Divine Dragon Volcanica—without the Divine Dragon, the Royal Selection could not even exist.
+In the first place, the Royal Selection to choose the next ruler of the Kingdom of Lugunica rested on the covenant with the Dragon and the prophecies of the Dragon Stone needed to uphold it. In a sense, it was a rite that depended on the mighty power of Divine Dragon Volcanica—without the Divine Dragon, the Royal Selection could not even exist.
 
 “That’s why we need it, no exceptions. A resolution where the Royal Selection candidates themselves stop Aldebaran, the man who led the Divine Dragon astray, with their own hands.”
 
@@ -246,7 +246,7 @@ A mighty right and prerogative that interfered with the very nature of this worl
 
 And the reason Old Man Rom had judged that Al was wielding such a power was—
 
-“—It seems the bastard can turn back time that’s already passed. Doesn’t look like it’s for very long, though.”
+“—Seems the bastard can turn back time once it’s passed. Doesn’t look like it’s for all that long, though.”
 
 ***
 
@@ -462,4 +462,4 @@ What she had to do. —Knowing was Felt’s *proposition* right now.
 
 And the horribly bitter truth that her resolve and certainty in facing that *proposition* had led her to was—
 
-“—The one who put Reinhard’s mother to sleep was that bastard Reinhard, wasn’t it.”
+“—So the one who put Reinhard’s mother to sleep was Reinhard, that bastard?”

@@ -1,6 +1,6 @@
 # Chapter 1 — Victory Conditions Changed
 
-—The battle between the Imperial Army and the Rebel Army, fought from the start in Lupugana, the imperial capital of the Vollachia Empire, plunged into its final phase, scattering seeds of chaos all across the field.
+—The battle between the Imperial Army and the Rebel Army, fought from the start in Lupugana, the imperial capital of the Vollachian Empire, plunged into its final phase, scattering seeds of chaos all across the field.
 
 “Vincent Vollachia” falling to a murderous bolt of light before the throne of the Crystal Palace, in the deepest reaches of the imperial capital, was one such seed. The dereliction of duty by the Nine Divine Generals ordered to guard the imperial capital’s walls, the sudden arrival on the field of the Empire’s main force believed to be missing, and the massive hole a mysterious group from the west tore in the battle lines—none of these could be anything other than seeds of chaos sown across the field.
 
@@ -12,7 +12,7 @@ Standing atop a mountain of rubble, a man raises his voice on an improvised stag
 
 He is a handsome man, a fire in the reasoned gaze of his sharp black eyes and dried blood stuck to his black hair, his voice carrying clearly even across a battlefield echoing with thunderous roars.
 
-On a battlefield ruled by violence—no, in the Vollachia Empire ruled by violence—what on earth could there be to draw anyone to the figure he cuts, standing there looking so physically weak?
+On a battlefield ruled by violence—no, in the Vollachian Empire ruled by violence—what on earth could there be to draw anyone to the figure he cuts, standing there looking so physically weak?
 
 Even if one wanted to sneer at him, no one does. They simply find themselves giving him their attention and listening intently.
 
@@ -40,7 +40,7 @@ Responding to Vincent’s words were Berstetz and Goz.
 
 Goz was one thing. Even after going missing, he had stayed as loyal to Vincent as ever. Berstetz’s quick change of sides was rather galling.
 
-Even so, because Berstetz’s concern had always lain in the prosperity of the Vollachia Empire, when the situation came down to the Empire’s survival, the old man’s stance could be called entirely natural.
+Even so, because Berstetz’s concern had always lain in the prosperity of the Vollachian Empire, when the situation came down to the Empire’s survival, the old man’s stance could be called entirely natural.
 
 Once Vincent sets that lingering friction aside as trivial, what he has to worry about comes into focus.
 
@@ -160,9 +160,9 @@ The violet-blue arrows loosed by Beatrice’s outstretched hand, Louis’s strik
 
 Having clambered over the outer wall they had smashed and plunged into the streets of the imperial capital, Subaru and the others are aiming for the Crystal Palace visible in the distance—the ridiculously sparkly castle where the fake Emperor sits enthroned.
 
-The false Emperor inside that castle—the impostor calling himself Vincent Vollachia.
+The fake Emperor inside that castle—the impostor calling himself Vincent Vollachia.
 
-If they can defeat him, they can bring an end to the great civil war of the Vollachia Empire that Subaru was dragged into against his will.
+If they can defeat him, they can bring an end to the great civil war of the Vollachian Empire that Subaru was dragged into against his will.
 
 Believing that, they charged in ready to raise absolute hell. And yet.
 

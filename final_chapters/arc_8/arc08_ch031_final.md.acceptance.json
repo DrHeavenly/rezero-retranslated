@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch031_jp.md",
   "source_sha256": "7f33d611a179756f3f04bdb16235add1bd4dfb91822f28fbb50956d24ca7e677",
   "final_path": "final_chapters/arc_8/arc08_ch031_final.md",
-  "output_sha256": "8a0f335db319a3d0a2e6068b6595dbaf5103f8da87214bf2bf1b9b282a4b1e5a",
+  "output_sha256": "0ac537aeb75c80a4ad74ab539ac354d16481dc36272853b888d37485f0664b92",
   "reference_sha256": "b9f307e63b6704c346e83dc31d0e5c9fee152f2de7976220a0a3d9e82a89c0ac",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,30 @@
       "prior_run": "translations/work/F-arc08_ch031",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8a0f335db319a3d0a2e6068b6595dbaf5103f8da87214bf2bf1b9b282a4b1e5a",
+      "output_sha256": "0ac537aeb75c80a4ad74ab539ac354d16481dc36272853b888d37485f0664b92",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        1,
+        2,
+        76,
+        168,
+        176
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "『死に逃げ』 is “death-escape”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "af278e8b33015888dfba95d1d57e4d237912a499a3afd85263173e9d5417f372"
+    }
+  ]
 }

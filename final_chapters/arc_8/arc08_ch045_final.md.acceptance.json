@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch045_jp.md",
   "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
   "final_path": "final_chapters/arc_8/arc08_ch045_final.md",
-  "output_sha256": "026b36f1d56fbc39f364c4c68c34a29c326e1328ad3f159c5e9c1c72c7b01208",
+  "output_sha256": "352460309f62e88bfe5ae835a68092708f296eaed3616240ba2b4bdc6a17f626",
   "reference_sha256": "c5ca7898804e6f50752d7cc34b790d5a774f0ed1805ba8824d58bba6c8defde2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,6 +73,28 @@
         "Spica’s いああいあう is spelled one way"
       ],
       "prior_receipt_sha256": "267a6fa88f074547ee742d25ea1bd12cc3957a6e8144a3bd6049240534d62ca3"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "026b36f1d56fbc39f364c4c68c34a29c326e1328ad3f159c5e9c1c72c7b01208",
+      "output_sha256": "352460309f62e88bfe5ae835a68092708f296eaed3616240ba2b4bdc6a17f626",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        7,
+        36,
+        111,
+        178,
+        180
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "the squad has one name"
+      ],
+      "prior_receipt_sha256": "fcdf0ae2436bcb5bdac57f0e1fb4f5e6070f6774b4ad8f468c04324b7e2037a8"
     }
   ]
 }

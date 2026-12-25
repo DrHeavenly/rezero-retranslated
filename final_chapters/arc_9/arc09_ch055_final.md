@@ -154,13 +154,13 @@ The *territory*’s bug, which twisted the very shape of a person’s mind, brou
 
 Therefore, Aldebaran could not rejoice at this resolution. —Truly?
 
-*“—Nobody can beat the you I created.”*
+*“—No one can beat the you I created.”*
 
 He heard the voice, the expectations, the ideals of the Witch he had once betrayed.
 
 Because he had feared, guarded against, and resented his opponents’ tenacity, their strategy, their unity—the one-in-ten-thousand, one-in-a-hundred-million, one-in-a-trillion chance—the *territory* had met the conditions for a bug. —In other words, it was for no other reason than that Aldebaran had doubted his Authority, himself, and the Witch.
 
-*“—Nobody can beat the you I created.”*
+*“—No one can beat the you I created.”*
 
 Once again, he heard the Witch’s voice.
 
@@ -290,7 +290,7 @@ The instant he thought of his own inadequacy, another member dropped out of the 
 
 Aldebaran was not counterattacking. He could not. As their baseline tactic, they kept shoving Garfiel—whose raw physical stats were on an entirely different level—to the front, leaving Aldebaran unable to strike back as he wished. And yet his opponents’ numbers were steadily eroding, all as a result of a bug Aldebaran had never intended.
 
-*“—Nobody can beat the you I created.”*
+*“—No one can beat the you I created.”*
 
 Once again, he heard the Witch’s voice.
 
@@ -332,7 +332,7 @@ So this time, too, just the same—
 
 A surging storm of abuse and contempt slammed into Aldebaran. He tried to let it wash past him as usual—only for his thoughts to be *compressed*, forcing him to process every word. Processing circuits shortened to a speed beyond anything normal processed the unnecessary thoughts, the emotions, whether he wanted them to or not.
 
-“*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*” “*—Nobody can beat the you I created.*”
+“*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*”
 
 This would not do—as urgency pressed in on Aldebaran, the voice painted over everything inside him. Loathing to surrender to it, Aldebaran searched for the girl at the root of it all.
 
@@ -394,7 +394,7 @@ That shift in voice and atmosphere meant the battle with Al had probably moved i
 
 Even in the meantime, their forces were being whittled down by the same method that had felled Old Man Rom, yet miraculously the core of the Aldebusters—centered on Ram, Garfiel, and Felt—remained intact. Their *compressed* thoughts and coordination were undeniably a huge asset, making it well worth Petra shutting her eyes to the countless drawbacks and pushing the Authority of Melancholy to its limits.
 
-“Let’s go, you lot!!”
+“Let’s do this, you bastards!!”
 
 “—Yeah!!”
 
@@ -428,7 +428,7 @@ As he spoke, still walking toward her, Al let his hand leave his helmet and reac
 
 She needed a response, a countermeasure, a plan right now—
 
-“*—Petra!* Compress *straight backward!!*”
+*“—Petra!* Compress *straight backward!!”*
 
 “—!”
 
@@ -448,7 +448,7 @@ Overlapping those words of Al’s, a different line from Al followed right on to
 
 Realizing that hesitation would be fatal, she tried to snap herself out of it at once—
 
-“Let’s go, you lot!!”
+“Let’s do this, you bastards!!”
 
 “—Yeah!!”
 

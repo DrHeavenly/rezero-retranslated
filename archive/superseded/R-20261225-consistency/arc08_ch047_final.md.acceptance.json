@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T06:53:27.513551+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch047_jp.md",
+  "source_sha256": "79a932e200a78fa03b8191ce458480895e1bf2e5873ff9fcd5748618d37a2dfa",
+  "final_path": "final_chapters/arc_8/arc08_ch047_final.md",
+  "output_sha256": "6e4b622cd99d5d6d97570936867d38e48ce967dd3174b63f98c2d6143e9062f8",
+  "reference_sha256": "f40656cd9765f266eb31a1d5b095063a6ec3d8445df154c7bf4ea6cba50e8253",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F2-arc08_ch047",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "e55868b31e7bcb9512bf55a2bb86be5c3302cc45d26fb32973655dba68e1dd0d",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch047-writer-20261121T092235440Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T09:31:59.647448+00:00",
+      "source_sha256": "79a932e200a78fa03b8191ce458480895e1bf2e5873ff9fcd5748618d37a2dfa",
+      "reference_sha256": "bdbea68eae8c98c5e6deacf119ed0aa7153409af2bc046fa3152fdca90e5ad46",
+      "output_sha256": "27a008b6c868152523e8a0215596000c36e269c5ebbdd6d94546e1b4b093af56",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-0a5deeff",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T06:53:20.646419+00:00",
+      "source_sha256": "79a932e200a78fa03b8191ce458480895e1bf2e5873ff9fcd5748618d37a2dfa",
+      "reference_sha256": "f40656cd9765f266eb31a1d5b095063a6ec3d8445df154c7bf4ea6cba50e8253",
+      "draft_sha256": "af0ef955f814029669571e5d0b9a81e8ba8cb263786432d840bdbe999007afa7",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "376e41ec402740629717492201afb9157af2ac3d9c52ae25bc7c7529f3aa2a2b",
+      "report_sha256": "aed1f1661af2b1d0afb9a73c866c1e9fee747d570fb43bb24ec18c9753f31d8f",
+      "changes_reported": 24,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "af0ef955f814029669571e5d0b9a81e8ba8cb263786432d840bdbe999007afa7",
+      "prior_receipt_sha256": "2bbb197d19a8569d9646cbf53713e4ee3d3c923983a34c0fee8ce7f1a1bab100",
+      "prior_run": "translations/work/F-arc08_ch047",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "376e41ec402740629717492201afb9157af2ac3d9c52ae25bc7c7529f3aa2a2b",
+      "output_sha256": "6e4b622cd99d5d6d97570936867d38e48ce967dd3174b63f98c2d6143e9062f8",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        3,
+        43,
+        73,
+        115,
+        149,
+        153,
+        233
+      ],
+      "findings": [
+        "space before a dash that opens a sentence"
+      ],
+      "prior_receipt_sha256": "8c9123b4cafe31ef4876f88bfc9177fcbe5d8c588834b5d6ea8647b68f871261"
+    }
+  ]
+}

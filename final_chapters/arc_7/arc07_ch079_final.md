@@ -168,21 +168,21 @@ Picking up where Al left off, Medium raised a desperate voice in Louis’s defen
 
 Her argument was wishful thinking. How Louis had behaved so far was no guarantee of how Louis would behave in the future. But that was precisely the crux of the problem.
 
-“Since I watched the Master do it before, I might be able to put an oath-binding curse mark on her…”
+“Since I watched the Master do it before, I might be able to put an oath-binding curse seal on her…”
 
 “—. Let’s not do that. Although for a split second, I did wonder if that might be an option.”
 
 When Petra hesitantly offered that suggestion, Otto shot the idea down.
 
-The *curse mark* Petra spoke of was a shackle placed upon the soul to force a target to keep a sworn pact. It was the very mark Roswaal bore upon his own body, one that would claim his life if he ever broke its terms.
+The *curse seal* Petra spoke of was a shackle placed upon the soul to force a target to keep a sworn pact. It was the very mark Roswaal bore upon his own body, one that would claim his life if he ever broke its terms.
 
 In the wake of the damage caused at the Sanctuary and the old Roswaal Manor, Roswaal—the mastermind behind it—had carved that mark into himself as proof of his surrender to their camp.
 
-Just as its name implied, a curse mark was unequivocally a *curse*.
+Just as its name implied, a curse seal was unequivocally a *curse*.
 
 Superstitious though it might sound, it was said that any curse eventually rebounded upon its user. If one kept binding others with curses out of convenience, sooner or later those fetters would scorch one’s own soul as well.
 
-Otto had no intention of burdening Petra with such karma, and even if they went through with it and managed to carve a curse mark to bind Louis’s actions, it would only serve as insurance.
+Otto had no intention of burdening Petra with such karma, and even if they went through with it and managed to carve a curse seal to bind Louis’s actions, it would only serve as insurance.
 
 “Because we don’t know the full picture well enough to say what we’d have to bind to buy ourselves some peace of mind.”
 
@@ -190,7 +190,7 @@ The full scope of a Sin Archbishop’s Authority was unknown to anyone.
 
 So long as there was no telling what hidden trump card she might pull out, ultimately, no matter what terms they bound her with, Otto could never let his guard down around Louis. Short of taking her life, at least.
 
-And if so, it would be easier to stay consistently on guard without a curse mark that might lull them into a false sense of security.
+And if so, it would be easier to stay consistently on guard without a curse seal that might lull them into a false sense of security.
 
 “Frustrating though it is, that is my conclusion.”
 

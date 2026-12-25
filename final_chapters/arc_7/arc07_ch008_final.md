@@ -66,7 +66,7 @@ Fixed with a flat stare from Subaru, the cat spirit puffed out his chest atop Em
 
 Overprotective parenting at its finest—except with a half-elf and a spirit, the scary part was that they could genuinely afford to wait a thousand years if they felt like it.
 
-Unfortunately for Subaru, as an ordinary human being, he had no way to compete on that timescale.
+Unfortunately for Subaru, as an ordinary human being, he had no way to compete on that scale.
 
 “Even if I push my lifespan to the absolute limit, a hundred and twenty is probably my ceiling…”
 

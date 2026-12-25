@@ -1,6 +1,6 @@
 # Chapter 27 — Those Who Have and Those Who Have Not
 
-*“So long as you stay alive, there’ll be a chance to wash away your shame. Die, though, and that’s the end of the line. So I’m leaving. I don’t sign up for fights I have no chance of winning.”*
+*“Long as you stay alive, you get another shot at wiping the disgrace clean. But if you die, that’s it. Anyway, I’m going—I don’t bet on fights with zero odds of winning.”*
 
 There was no lie in those words.
 
@@ -474,7 +474,7 @@ The battle had only just ended, the war zone was still in an uproar, and to top 
 
 All that remained was—
 
-“——Kh!”
+“—Kh!”
 
 The instant the whistling of wind reached his ears, a blade swung right behind Todd’s back.
 
@@ -542,7 +542,7 @@ His eyes on Jamal’s back, Todd gathered Arakiya more securely into his arms, t
 
 Hearing those instructions, Jamal ran through them in his head, slowly closed his eye, then opened it once more and stepped forward.
 
-“——Kh.”
+“—Kh.”
 
 The instant he burst out of the alley, an arrow clad in a gale hurtled straight at Jamal.
 

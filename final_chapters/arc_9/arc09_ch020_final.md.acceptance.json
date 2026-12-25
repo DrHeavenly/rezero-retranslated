@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch020_jp.md",
   "source_sha256": "d64b2b5508fc204482f17b7eccaeafb79b04ec2f0917078931d994c652961cff",
   "final_path": "final_chapters/arc_9/arc09_ch020_final.md",
-  "output_sha256": "538bb48c2780a72bb1d6a06a3e624640bcf0ecce89b223f4579430dae7de7fc2",
+  "output_sha256": "6003a602787a7fa2e73a7c1e47fa3a4c70dd01938e80c8083fca2b1f7ecb01ed",
   "reference_sha256": "dba6fb4267a2bf6d2a095f1e409c8fb0330303e3a8f621dbe83927526b60383a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,58 @@
         "shinobi is roman except where the Japanese brackets it"
       ],
       "prior_receipt_sha256": "dfda0576124ea2831b4ce45a53d4382c8647854fa78c36fbf43b27b6fd14bca8"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "538bb48c2780a72bb1d6a06a3e624640bcf0ecce89b223f4579430dae7de7fc2",
+      "output_sha256": "d49a98e182e02859cfe737a43578c8e1000ae718336729fc0a255701fc6939f8",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        64,
+        101,
+        179,
+        187,
+        189,
+        206,
+        240,
+        253,
+        260,
+        261,
+        279,
+        297,
+        348,
+        358,
+        361,
+        367,
+        379,
+        380
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "兜野郎 is “Helmet Bastard”"
+      ],
+      "prior_receipt_sha256": "9a6419422a10ac1bf54a50531f287bf7ba11e565896a42065e975fcb68dd19ba"
+    },
+    {
+      "run": "R-20261225-consistency-3",
+      "applied_utc": "2026-12-25T19:17:21.512685+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d49a98e182e02859cfe737a43578c8e1000ae718336729fc0a255701fc6939f8",
+      "output_sha256": "6003a602787a7fa2e73a7c1e47fa3a4c70dd01938e80c8083fca2b1f7ecb01ed",
+      "edits_sha256": "fc3ae94dbbb571bc389f2d73e11e806446203d79119e73940ddd4d0e88a94bd5",
+      "blocks": [
+        191
+      ],
+      "findings": [
+        "地竜 is “ground dragon”"
+      ],
+      "prior_receipt_sha256": "0bc1066d982000410c4b5ee05663307e504ff2867a3611775f19b36f009e2387"
     }
   ]
 }

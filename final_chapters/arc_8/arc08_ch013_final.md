@@ -30,7 +30,7 @@ The reason Rem was standing like this in an empty passageway was to keep watch o
 
 Inside that quieted room, now that the crowd of visitors had dispersed, Subaru and Abel were currently facing each other.
 
-Abel wore a grim expression; because he had so often worn a demon mask whenever Rem saw him, seeing his bare face up close felt fresh even to her.
+Abel wore a grim expression; because he had so often worn an oni mask whenever Rem saw him, seeing his bare face up close felt fresh even to her.
 
 That said, as far as Rem knew, Abel always wore a scowl whenever his mask was off. Today, however, his already severe face looked even stiffer than usual.
 
@@ -270,7 +270,7 @@ The man who opened his mouth, baring surprisingly even teeth, and bawled with a 
 
 He was one of the very first citizens of the Vollachian Empire Subaru had run into after being thrown into the country—and the former partner of that Todd Fang.
 
-As far as Subaru knew, back in the walled city of Guaral, when Todd had let the First General they had once captured escape, Jamal had stayed behind as the rearguard and been taken prisoner.
+As far as Subaru knew, back in the fortified city of Guaral, when Todd had let the First General they had once captured escape, Jamal had stayed behind as the rearguard and been taken prisoner.
 
 After that, with so much happening on Subaru’s end as well, Jamal’s fate had honestly slipped entirely out of his head.
 
@@ -670,7 +670,7 @@ Bursting into the passenger car amid a flurry of urgent-sounding talk were Abel 
 
 Subaru didn’t know any of their names, though.
 
-“The elderly gentleman is Prime Minister Berstetz Fondalfon, the tall man is First General Goz Ralphon, and that woman is High Countess Serina Dracroy.”
+“The elderly gentleman is Chancellor Berstetz Fondalfon, the tall man is First General Goz Ralphon, and that woman is High Countess Serina Dracroy.”
 
 “Lifesaver. …Goz is the guy I heard got captured after letting Abel escape, right?”
 
@@ -682,7 +682,7 @@ Since he was someone who could be counted on as Abel’s ally if alive, seeing h
 
 “Huh, what about Flop-san and the others?”
 
-“The manpower shortage back in the walled city was one thing, but as things stand, what use is adding a single peddler to a war council?”
+“The manpower shortage back in the fortified city was one thing, but as things stand, what use is adding a single peddler to a war council?”
 
 “That’s just it, isn’t it. Why am I even here, I wonder…”
 

@@ -1,6 +1,6 @@
 # Chapter 52 — Aldebaran I
 
-“—No one can defeat the you I created.”
+“—No one can beat the you I created.”
 
 Aldebaran could remember the Witch saying that as clearly as if it had been yesterday.
 
@@ -166,7 +166,7 @@ What Aldebaran had wanted wasn’t tears, or wounds, or comfort. It was one sing
 
 Inside his helmet, clenching his teeth until he tasted blood, Aldebaran twisted around to look behind him. At the same time, he reshaped the angle and thickness of his wings to keep the loss of speed and control to a minimum, locking eyes midair with Emilia as she closed in on him.
 
-Emilia looked right at home with her gorgeous wings of ice, yet no matter how lovely and angelic she was, you couldn’t flap artificial wings to gain speed or altitude. Her initial burst of speed had come from the recoil of Rem smashing the ice slab, yet the way she had gained on him since then was a different trick—
+Emilia looked right at home with her gorgeous wings of ice, yet no matter how lovely and angelic she was, you couldn’t flap artificial wings to gain speed or altitude. Her initial burst of speed had come from the recoil of Rem smashing the ice disk, yet the way she had gained on him since then was a different trick—
 
 “Yah! Tah! Tei!”
 
@@ -196,7 +196,7 @@ As Aldebaran took that in, Emilia kicked off another fresh ice pillar, still at 
 
 Sitting on his hands and dropping to the canyon floor was the route that walked straight into their trap.
 
-To escape it, he’d taken the all-or-nothing gamble of breaking away from the ice slab’s path of descent, and if nothing else, he supposed he should be glad he’d split Emilia and Rem apart instead of taking them both at once.
+To escape it, he’d taken the all-or-nothing gamble of breaking away from the ice disk’s path of descent, and if nothing else, he supposed he should be glad he’d split Emilia and Rem apart instead of taking them both at once.
 
 As for the answer—
 
@@ -270,7 +270,7 @@ That was the reason for existing handed to Aldebaran, the Following Star, before
 
 To make Aldebaran into this, the Witch had been condemned by the other Witches and had parted ways with her companions as well, so her resolve was absolute.
 
-“—No one can defeat the you I created.”
+“—No one can beat the you I created.”
 
 Hearing those words was Aldebaran’s pride, and the proof of his existence.
 
@@ -336,7 +336,7 @@ Of course, blinding her wasn’t the only reason he’d scattered the sand—
 
 Swinging her arm to brush off the clinging sand, Emilia let out a startled cry.
 
-Every grain that touched her limbs and white clothes clumped together with the grains around it, weighing her down and hardening to hinder her movement. It was the same debuff attack he’d used on Reinhard in the Sand Sea—Reinhard had torn it off with sheer supersonic momentum, yet even Emilia couldn’t pull that off.
+Every grain that touched her limbs and white clothes clumped together with the grains around it, weighing her down and hardening to hinder her movement. It was the same debuff attack he’d used on Reinhard in the sea of sand—Reinhard had torn it off with sheer supersonic momentum, yet even Emilia couldn’t pull that off.
 
 What was more—
 
@@ -380,7 +380,7 @@ Still, even if the giant arms fell short of a thousand, more than a hundred stil
 
 Answering Emilia’s call, those loathsome-looking ice soldiers appeared once again.
 
-The ice soldiers—who ought to have been helplessly shattered during the ice slab’s fall—bravely took their stand on the giant earthen arms swarming toward Emilia, displaying a whole range of roles: some stopping arms with their whole bodies, some punching them off course, some striking a pose even as they were overpowered and smashed to bits.
+The ice soldiers—who ought to have been helplessly shattered during the ice disk’s fall—bravely took their stand on the giant earthen arms swarming toward Emilia, displaying a whole range of roles: some stopping arms with their whole bodies, some punching them off course, some striking a pose even as they were overpowered and smashed to bits.
 
 Most infuriating of all to Aldebaran was the one that took Emilia’s hand, whisking her clear of a giant arm’s clutches and hurling her forward to boost her advance.
 
@@ -398,7 +398,7 @@ Aldebaran channeled those negative feelings welling up inside him into his next 
 
 It was—
 
-“—Sorry to recycle the bit, but it’s the return of the trump card.”
+“—Sorry to pull the same trick twice, but the trump card’s back for an encore.”
 
 Above Aldebaran’s head as he spoke—and above Emilia and the others—a colossal, overwhelming mass of rock the full width of Aguzad Canyon came plummeting straight down.
 
@@ -416,7 +416,7 @@ Aldebaran had fully understood that meaning and weight—or so he had thought.
 
 Yet when the moment finally came for that meaning to be tested, the resolve he was supposed to have built, the plan that was supposed to be ready, the soul he was supposed to have honed—all of it came to nothing.
 
-“—No one can defeat the you I created.”
+“—No one can beat the you I created.”
 
 Those words given to him by the Witch had been the guidepost of Aldebaran’s life.
 
@@ -478,7 +478,7 @@ His first campaign—the one battle in his entire life where defeat was forbidde
 
 And witnessing the unavoidable death of the Witch, the being closest to him, would surely deal Aldebaran a wound from which he could never truly recover.
 
-“—No one can defeat the you I created.”
+“—No one can beat the you I created.”
 
 So when she said it again, Aldebaran didn’t understand what it meant.
 
@@ -492,7 +492,7 @@ A changed victory condition, a newly presented goal of preventing secondary dama
 
 And yet—
 
-“—No one can defeat the you I created.”
+“—No one can beat the you I created.”
 
 Aldebaran didn’t know what made the Witch say that.
 
@@ -500,7 +500,7 @@ Without saying much more to an Aldebaran who stood frozen in a daze, the Witch r
 
 The Witch’s face—the face he had looked upon more often and for longer than any other in his life—wore an expression he had never seen before.
 
-“—Your stars were bad, that is all.”
+“—Your stars were bad.”
 
 Realizing she meant it wasn’t Aldebaran’s fault—
 
@@ -536,7 +536,7 @@ At the words of the man, who looked suspicious as if he’d been asked something
 
 Because the breath Aldebaran let out turned into a sob, and collapsing to the ground, Aldebaran wept torrents of tears.
 
-*“—No one can defeat the you I created.”*
+*“—No one can beat the you I created.”*
 
 The words of the Witch he had left behind hundreds of years ago clung to his soul and would not let go.
 

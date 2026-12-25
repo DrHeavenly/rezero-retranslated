@@ -44,7 +44,7 @@ Aldebaran, shouting from beyond the dust cloud, was in mortal peril—no, it see
 
 Activating the curse seal he had carved in order to drag Roy around at his beck and call, Aldebaran was desperately summoning him. A bizarre pain, as if his untouchable soul were being scorched, assailed Roy, making his body twitch and jerk on the ground. It was abuse inflicted upon the soul, threatening him through agony to obey if he wanted to escape the torment.
 
-“We get it, we get it, of course we get it, we said we get it, we totally get it, even if we get it, we can’t help getting it, right?! And precisely because we get it! Binge drinking! Binge eating!”
+“We get it, we get it, of course we get it, we said we get it, we totally get it, even if we get it, we can’t help getting it, right?! And precisely because we get it! Guzzling! Gluttony!”
 
 He understood what Aldebaran wanted to say. He understood what he wanted him to do. He understood that Aldebaran was cornered, too.
 
@@ -402,17 +402,17 @@ That was how momentous an event the drawing of that sword was—so great the wor
 
 It was—
 
-“—Dragon Sword Reid.”
+“—Dragonblade Reid.”
 
 An impossible flash of light cleaved the small magic orb in the Sword Saint’s hand clean in two.
 
 ***
 
-*“—No one can beat the you that I made.”*
+*“—No one can beat the you I created.”*
 
 So had said the Witch, who named Aldebaran the Following Star and taught him everything.
 
-*“—Look there, victory is mine once more.”*
+*“—Look there, once again victory is mine.”*
 
 So had said the Sun Princess, who gave Aldebaran a meaning other than the Following Star.
 
@@ -526,7 +526,7 @@ Rem could tell that this girl, too, was someone who had met Natsuki Subaru and s
 
 Someone who knew his eyes were fixed straight upon another, and still could not help wishing for that loving gaze to turn her way.
 
-*“Rem nee-sama, if it’s to save Subaru, would you be able to do anything at all?”*
+*“Rem nee-sama, if it’s to save Subaru, can you do anything?”*
 
 Looking back later, Rem wondered.
 

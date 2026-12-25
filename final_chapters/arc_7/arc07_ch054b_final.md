@@ -526,7 +526,7 @@ To fault that as premature would be nothing less than an insult to the dragons, 
 
 Any creature whose blood did not surge at this anticipation was a coward unworthy of lining up beside the white clouds.
 
-“——Hkk.”
+“—Hkk.”
 
 “I know. Just like the old geezer said, let’s do our job properly.”
 

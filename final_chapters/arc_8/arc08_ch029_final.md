@@ -178,7 +178,7 @@ A tale famous for depicting the meeting, parting, and tragic end of a young girl
 
 Iris’s soul had never ascended to heaven; bound instead to the soil of the Empire, it had undergone countless reincarnations to become Yorna Mishigure. And the one who had bound Iris’s soul to the imperial earth was none other than the *King of Thorns*, Eugard Vollachia.
 
-In other words, this was the untold sequel to Iris and the King of Thorns—
+In other words, this was the untold sequel to *Iris and the King of Thorns*—
 
 “Nay, by no means is it so lovely a tale as that.”
 
@@ -356,7 +356,7 @@ An uncharacteristic, thin sound slipped from her throat at the very same instant
 
 Bending forward, Yorna clenched her teeth tightly to stifle a sob.
 
-She must not shed tears. They were a curse that would drag the solidly built-up *Riot of Color*—Yorna Mishigure, Mistress of the Demon City—back into being Iris, an ordinary village girl.
+She must not shed tears. They were a curse that would drag the solidly built-up *Polychrome*—Yorna Mishigure, Mistress of the Demon City—back into being Iris, an ordinary village girl.
 
 Returning to Iris meant narrowing all that she loved down to only one.
 

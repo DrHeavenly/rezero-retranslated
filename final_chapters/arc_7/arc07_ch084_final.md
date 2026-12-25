@@ -290,7 +290,7 @@ Yes, there was not a shred of concern for self-preservation. That was also the t
 
 Berstetz replied thus to Vincent, who had taken a long pause before answering.
 
-Prepared inside Berstetz’s residence, the room called the “Tearoom” was a little fortress where every conceivable protective rite had been performed for the sole purpose of holding secret talks. Alongside a barrier made with magic rarely seen in Vollachia, the room reportedly used inscrutable cursecraft and devices of the “Meteor” kind.
+Prepared inside Berstetz’s residence, the room called the “Tearoom” was a little fortress where every conceivable protective rite had been performed for the sole purpose of holding secret talks. Alongside a barrier made with magic rarely seen in Vollachia, the room reportedly used inscrutable cursecraft and devices of the “Metia” kind.
 
 By all accounts, constructing this single “Tearoom” alone had cost enough gold to buy an entire city outright.
 

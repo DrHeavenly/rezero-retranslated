@@ -76,7 +76,7 @@ Ordinarily, her dour face was often a source of frustration, yet at times like t
 
 When in truth, had it not been for the shield of ice tucked inside her kimono, she would undoubtedly have been cleaved clean in two.
 
-“You all have the same face, but get out of the way, every single one of you!”
+“You’ve all got the same face, but all of you, get out of the way!”
 
 Following right after Tanza’s show of bravado came a spirited voice like silver bells.
 
@@ -92,7 +92,7 @@ Nearly twenty corpses were swallowed up almost to a man, leaving only a mere han
 
 She wanted to praise it with every word she had, yet right now—
 
-“—At last. At last, I have been granted the chance to see you once again.”
+“—At last. At last, I have been granted the chance to see you once more.”
 
 The severed shield of ice slipped from inside her garments, dispersing into mana before it could touch the ground.
 
@@ -110,7 +110,7 @@ Holding the bleeding woman whose blue eyes were round with astonishment—Yorna�
 
 And then—
 
-“Unworthy though I may be, I shall be the opponent of any ruffian who turns a blade upon Yorna-sama.”
+“Unworthy though I may be, I shall be the one to face any villain who turns a blade upon Yorna-sama.”
 
 She declared it clearly, as if announcing where she stood.
 
@@ -414,7 +414,7 @@ Indeed, that was surely true. Tanza had wanted to serve Yorna well—to obey Yor
 
 Yet a glimpse of her unsuitability for that role must already have shown itself in what triggered her separation from Yorna.
 
-To keep the Emperor and the false Emperor who had visited Chaos Flame from dragging Yorna into war, Tanza had acted on her own without Yorna’s leave, needlessly widening the chaos.
+To keep the Emperor and the fake Emperor who had visited Chaos Flame from dragging Yorna into war, Tanza had acted on her own without Yorna’s leave, needlessly widening the chaos.
 
 As a result, the events that followed separated Tanza from Yorna, and she saw and heard much.
 
@@ -510,7 +510,7 @@ With her raised hand, Tanza had seized and halted the flash of silver light sear
 
 For someone who could selfishly believe from the bottom of their heart that they were right, and that there was no doubt they were loved, its effect would be immense.
 
-*“Tanza’s mine too, so that’s practically the same as being on this side, right?”*
+*“And Tanza’s mine too, so she’s basically on our side anyway, right?”*
 
 Ah, how infuriating. That bad child, so confident in being loved, had rubbed off on her.
 

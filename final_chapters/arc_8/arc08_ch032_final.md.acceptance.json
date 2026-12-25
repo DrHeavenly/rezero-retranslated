@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch032_jp.md",
   "source_sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2",
   "final_path": "final_chapters/arc_8/arc08_ch032_final.md",
-  "output_sha256": "6fce5d28f8acc4c510bd75f23716552c2606ee7e3d32e3b3959132a423bbef66",
+  "output_sha256": "badfa7bc4e5438b8006c4f7911e733e92ff7a01c48def3ed41ad84f6370f85de",
   "reference_sha256": "4b08e23a01230cf2b290dfaa7fc7155ecca666c7edbdff89d0b58f8936c2fac7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,5 +74,28 @@
       "prior_run": "translations/work/F-arc08_ch032",
       "checker_skipped": false
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6fce5d28f8acc4c510bd75f23716552c2606ee7e3d32e3b3959132a423bbef66",
+      "output_sha256": "badfa7bc4e5438b8006c4f7911e733e92ff7a01c48def3ed41ad84f6370f85de",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        7,
+        60,
+        168
+      ],
+      "findings": [
+        "one-off term fix",
+        "『死に逃げ』 is “death-escape”",
+        "大要塞 is “great fortress”"
+      ],
+      "prior_receipt_sha256": "64c48007b747c86526e6f343076e5c28a426bf96d68ac8d409e1b7235473bfcd"
+    }
+  ]
 }

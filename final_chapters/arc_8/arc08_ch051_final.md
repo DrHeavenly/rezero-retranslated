@@ -1,6 +1,6 @@
 # Chapter 51 — Tennōzan
 
-—Under the plan Natsuki Subaru had devised, the Save-the-Vollachia-Empire-from-Destruction Squad had scattered across the imperial capital.
+—Under the plan Natsuki Subaru had devised, the Save the Vollachian Empire from Ruin Squad had scattered across the imperial capital.
 
 It was a strategy aimed at achieving *non-interfering* coordination by having each member fulfill their own role—yet the linchpin of that operation was, in truth, none of the people fighting in the imperial capital.
 
@@ -8,9 +8,9 @@ The true linchpin of this strategy was, plain and simple, the full might of the 
 
 A great city where massive military forces were deployed, housing the personnel who served as the brain and heart of Vollachia.
 
-How long could they hold back the surging army of corpses come to bring this place down? That was the time limit in this final battle for the survival of the Vollachia Empire—and, by extension, the decisive issue determining the fate not only of the Empire, but of the entire world.
+How long could they hold back the surging army of corpses come to bring this place down? That was the time limit in this final battle for the survival of the Vollachian Empire—and, by extension, the decisive issue determining the fate not only of the Empire, but of the entire world.
 
-The more corpse forces gathered at the fortress city, the easier it would be for the Save-from-Destruction Squad in the imperial capital to move. At the same time, if the fortress city fell, then even if the operation in the imperial capital succeeded, rebuilding the Empire afterward would become impossible.
+The more corpse forces gathered at the fortress city, the easier it would be for the Save from Ruin Squad in the imperial capital to move. At the same time, if the fortress city fell, then even if the operation in the imperial capital succeeded, rebuilding the Empire afterward would become impossible.
 
 In other words—
 
@@ -64,7 +64,7 @@ The defensive line originally established outside the walls had already been bro
 
 Just as Julius uttered those words—
 
-“——Hk!!”
+“—Hk!!”
 
 On the battlefield below, a group fighting in a tight cluster was blown away all at once.
 
@@ -128,7 +128,7 @@ Taritta answered Flop’s question, and when she hesitated, Julius took up the c
 
 Precisely because the young man always gave the impression of wearing a sunny smile, simply doing that lent him a strange weight. Yet it was only natural that his face should grow grave.
 
-Anyone from the Vollachia Empire knew more than well enough just how formidable a *flying dragon rider* was.
+Anyone from the Vollachian Empire knew more than well enough just how formidable a *flying dragon rider* was.
 
 “————”
 
@@ -192,7 +192,7 @@ Julius shared Taritta’s reaction. Flop’s reasoning could hardly be called pe
 
 Indeed, an immense host of corpses—enough to fill the horizon—had been mobilized.
 
-It was hard to imagine that every single one of these corpses had harbored a bone-deep grudge against the Vollachia Empire in life and taken up arms the moment they rose to fulfill their heart’s desire.
+It was hard to imagine that every single one of these corpses had harbored a bone-deep grudge against the Vollachian Empire in life and taken up arms the moment they rose to fulfill their heart’s desire.
 
 It was only natural to conclude that the caster who had raised them was manipulating the corpses to suit their own ends.
 
@@ -326,7 +326,7 @@ Even if he never stirred from his castle in peacetime, he always made sure to st
 
 This too could be called an effect of the iron-and-blood code, the imperial way.
 
-And precisely because Vincent—while hating the Vollachia Empire more than anyone—faithfully sought to fulfill his role as Emperor of Vollachia, he was certain to come to the imperial capital.
+And precisely because Vincent—while hating the Vollachian Empire more than anyone—faithfully sought to fulfill his role as Emperor of Vollachia, he was certain to come to the imperial capital.
 
 To destroy Sphinx, the ringleader of this Great Disaster, bearing the Yang Sword.
 
@@ -342,11 +342,11 @@ However—
 
 He would never let the next chance slip away.
 
-If Vincent came marching into the imperial capital himself, Balleroy would pierce his heart without fail. By doing so, he would sever the hope of the Vollachia Empire.
+If Vincent came marching into the imperial capital himself, Balleroy would pierce his heart without fail. By doing so, he would sever the hope of the Vollachian Empire.
 
 And then, without stopping, the threat of the Great Disaster would march north, swallowing even the Kingdom of Lugunica—
 
-“——Hkk.”
+“—Hkk.”
 
 In that instant, his beloved dragon’s cry drew Balleroy’s attention to *it*.
 

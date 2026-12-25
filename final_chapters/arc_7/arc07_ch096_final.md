@@ -134,7 +134,7 @@ And the ones continuing to hurl them at the colossal Moguro were the forces that
 
 To be precise, the residents of the Demon City Chaos Flame over which Yorna had ruled.
 
-Horned folk and lizardkin, beastkin and multi-legged folk—a mixed force devoid of uniformity, yet as they formed up in ranks, they were bound together by a single, unmistakable common trait.
+Horned folk and lizardkin, beastmen and multi-legged folk—a mixed force devoid of uniformity, yet as they formed up in ranks, they were bound together by a single, unmistakable common trait.
 
 —The common trait that every last one of them had a red flame lit in one eye and kept their morale high.
 
@@ -280,7 +280,7 @@ Astride his windhorse, Zikr shook his head at the appeal of the soldier riding a
 
 For an instant, his subordinate started to say something, yet did not interfere with Zikr’s resolve any further. Grateful for that consideration, Zikr gripped the reins tight, so tight.
 
-“Hah! To think Second General Zikr Osman the ‘Ladies’ Man’ has come all the way out to the front lines in person!”
+“Hah! To think Second General Zikr Osman the ‘Woman-Lover’ has come all the way out to the front lines in person!”
 
 On the opposite side from the subordinate riding beside him, a figure running on foot at the exact same speed as the galloping windhorse caught up. Zikr looked over and saw a soldier with two swords and a patch over one eye—Jamal Aurelie.
 
@@ -326,7 +326,7 @@ Even so, while those developments added slight changes to the coloring of the pi
 
 If they broke through any one of the five apexes of the star-shaped ramparts guarding the imperial capital, he had a plan to seize victory even if the other apexes remained at a stalemate.
 
-While drawing that picture, the factor that could not be shaken no matter what happened was Moguro Hagane—no, the Crystal Palace that formed the heart of the Vollachian Empire, and the “Meteor” governing it.
+While drawing that picture, the factor that could not be shaken no matter what happened was Moguro Hagane—no, the Crystal Palace that formed the heart of the Vollachian Empire, and the “Metia” governing it.
 
 The Crystal Palace boasted beauty to rival any in the world. Its crystalline sections were made of magic crystal of especially high purity even among magic stones, making the palace itself a weapon for striking down enemies from outside.
 
@@ -538,7 +538,7 @@ Pulling Beatrice close in her arms, she looked not at the girl about to vanish, 
 
 And toward that distant spot, she leaped.
 
-“Uh——”
+“Uh—”
 
 Up in the air, each leap carried her about ten meters. Using it again and again without a break strained her as though her insides were being wrung out, but she did not care.
 

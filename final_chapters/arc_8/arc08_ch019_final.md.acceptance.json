@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch019_jp.md",
   "source_sha256": "39b28861695e4bc25a5aa243742459f0e64d734562f4027efd555411cc17728b",
   "final_path": "final_chapters/arc_8/arc08_ch019_final.md",
-  "output_sha256": "ab1566797b05ad8748733bc87fb438063ba9528fcd5e2ab80413f080925cb82a",
+  "output_sha256": "6b8efbe066666630bf7ed5f5630a939769343f037a6130a723ecc17961e350dd",
   "reference_sha256": "33cf598c2048788fa5cfe2b8bd29adc8abe2358149645d73c0b495eb633c29c2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -115,6 +115,26 @@
         "要・X is “X required.”"
       ],
       "prior_receipt_sha256": "c25499046d2126a3dde30b71c8981ebc5755cde7c43410c357898720a3c26f1c"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ab1566797b05ad8748733bc87fb438063ba9528fcd5e2ab80413f080925cb82a",
+      "output_sha256": "6b8efbe066666630bf7ed5f5630a939769343f037a6130a723ecc17961e350dd",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        18,
+        19,
+        20,
+        170
+      ],
+      "findings": [
+        "陰魔法 is “Yin magic”"
+      ],
+      "prior_receipt_sha256": "687d5ea547b2fa2c51a6ca7186e668297f788b6c1543ecfc8b7c2a431e5b65ee"
     }
   ]
 }

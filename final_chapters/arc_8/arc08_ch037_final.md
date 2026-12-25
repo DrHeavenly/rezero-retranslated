@@ -24,7 +24,7 @@ The victims were probably mother and son. Unfortunately, their final expressions
 
 Not two people who had failed to get out in time, but a son who had stayed behind to protect a mother who couldn’t run—was that the picture?
 
-That was the natural way to read the scene, and it was far too bitter an irony to unfold in the imperial capital—the very heart of the Vollachia Empire, where trampling the weak was taken for granted.
+That was the natural way to read the scene, and it was far too bitter an irony to unfold in the imperial capital—the very heart of the Vollachian Empire, where trampling the weak was taken for granted.
 
 Not that he could bring himself to laugh at the irony. If only he had arrived a few minutes sooner.
 
@@ -106,9 +106,9 @@ And as if that weren’t enough of a sick joke, this Cecilus’s full name, fami
 
 “—Cecilus Segmunt. Vollachia’s Blue Lightning.”
 
-The strongest swordsman in the Vollachia Empire, and the unshakable One of the Empire’s Nine Divine Generals.
+The strongest swordsman in the Vollachian Empire, and the unshakable One of the Empire’s Nine Divine Generals.
 
-For all his failings, Heinkel was still Deputy Commander of the Kingdom of Lugunica’s Royal Guard. He at least knew the names of prominent figures in a dangerous neighboring empire. Above all, the Blue Lightning was far too famous to miss.
+For all his failings, Heinkel was still Vice-Captain of the Kingdom of Lugunica’s Royal Guard. He at least knew the names of prominent figures in a dangerous neighboring empire. Above all, the Blue Lightning was far too famous to miss.
 
 Unparalleled even in the Empire’s blood-soaked history, he was the single individual who had claimed more human lives than anyone else in the world—a powerhouse said to stand shoulder to shoulder with the Kingdom’s Sword Saint.
 

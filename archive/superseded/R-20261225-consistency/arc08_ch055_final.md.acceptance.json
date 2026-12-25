@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T06:16:07.026637+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch055_jp.md",
+  "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
+  "final_path": "final_chapters/arc_8/arc08_ch055_final.md",
+  "output_sha256": "2e96303b70d56292d34a9033aec19542b6698b9052af34d4d3755bce8479be55",
+  "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F2-arc08_ch055",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "1e4fb34168051c28937f2678e82b05afa2eb6e2bd459f14edd931d7b0a3b95fb",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch055-writer-20261121T102811680Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T10:37:00.437384+00:00",
+      "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
+      "reference_sha256": "fe61f948bd80f5e4d81a78725dfb7094837ab050612b347540091f32c59912fe",
+      "output_sha256": "2e9a843dd71fbb67099191b2707276580c93971a0bccedec044cc435ea4d7e57",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-28477af1",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-23T06:09:57.023696+00:00",
+      "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
+      "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
+      "draft_sha256": "cf45a76ed8b21b351efb304fb9b38b6d5a18c76f037d46439905d7b1c8d07d4a",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "69a29443d8af173f67bc3a9d701d738322bda9e85b2744f958af6cc896062f14",
+      "report_sha256": "cf24a97e19e3a1f3b5ef3047c25435e10d1e046731e3040c95822847188e584d",
+      "changes_reported": 101,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-3f721e1d",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-23T06:15:59.301097+00:00",
+      "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
+      "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
+      "draft_sha256": "cf45a76ed8b21b351efb304fb9b38b6d5a18c76f037d46439905d7b1c8d07d4a",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "69a29443d8af173f67bc3a9d701d738322bda9e85b2744f958af6cc896062f14",
+      "output_sha256": "cb483e3eb658db42708f6731b3c2c7832c2bc8724f08d60fcf140b4f1a1e0fa7",
+      "report_sha256": "c63c87db2555ec8b1bc145fff37c2242674809d9f8f2eb251a76534c81c35d27",
+      "changed_blocks": 98,
+      "decisions": {
+        "keep": 52,
+        "amend": 46,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "cf45a76ed8b21b351efb304fb9b38b6d5a18c76f037d46439905d7b1c8d07d4a",
+      "prior_receipt_sha256": "3557a7fca68aab3618dda651522cba0fe88a293843b0db6faa58f37c634eda7f",
+      "prior_run": "translations/work/F-arc08_ch055",
+      "checker_skipped": false
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "cb483e3eb658db42708f6731b3c2c7832c2bc8724f08d60fcf140b4f1a1e0fa7",
+      "output_sha256": "2e96303b70d56292d34a9033aec19542b6698b9052af34d4d3755bce8479be55",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        44,
+        60,
+        68,
+        84,
+        97,
+        102,
+        106,
+        108,
+        114,
+        117,
+        120,
+        133,
+        143,
+        190,
+        381
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "ed0924d8dd31e3fbc121a4b486be4fcaf5c4e5f54786e836905b230750db122f"
+    }
+  ]
+}

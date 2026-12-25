@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch058_jp.md",
   "source_sha256": "b99161dfcdfbd08d773ef4f69649791af6b249fec85d27287225bfe0b1f265c5",
   "final_path": "final_chapters/arc_9/arc09_ch058_final.md",
-  "output_sha256": "f30d8c6c330b3885e2ad556b7468cac10ad33afb1a90de60e0ce873f6e3fd626",
+  "output_sha256": "38c325d12ebfa2d294b9d7860bfdba1c188b58e7f61a9a21b1b1be6e32c6cdc5",
   "reference_sha256": "1c4c1e8ba2948e52deddf4650bea2bfc4d99bdc86503c43cca96d3e4f1d4206a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,30 @@
       "prior_run": "translations/work/arc09-ch058-neon-tasks-resume-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f30d8c6c330b3885e2ad556b7468cac10ad33afb1a90de60e0ce873f6e3fd626",
+      "output_sha256": "38c325d12ebfa2d294b9d7860bfdba1c188b58e7f61a9a21b1b1be6e32c6cdc5",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        23,
+        202,
+        205,
+        207,
+        264
+      ],
+      "findings": [
+        "one-off term fix",
+        "repeated line matches its earlier wording",
+        "『龍剣』 is “Dragonblade”"
+      ],
+      "prior_receipt_sha256": "cb3357dec1ecdaf87f0762799277040a313aaaf1a44b8c0c2b3cf6a250e408e9"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch022_jp.md",
   "source_sha256": "28f8e7b785a29e1ba3539c76d3c852515efa467774e439b6164a1c298053c9e2",
   "final_path": "final_chapters/arc_8/arc08_ch022_final.md",
-  "output_sha256": "886543dba07388790f6ad62e8b512a3ed4e6cd73587a9a0765cf5c661675aca0",
+  "output_sha256": "8cfc952f4d9316569f6b32e3716b8eba33d4de8d7fcfd68a3dd37b8569c226e2",
   "reference_sha256": "6fd7f8ccfb16c87edfbfce09d06b1a76b6e4d32081504fdc307f6daf1c617900",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,24 @@
       "prior_receipt_sha256": "52ace098856d7325764da1598d51a82aebd63f6c27033d72d8a2523bb385330f",
       "prior_run": "translations/work/arc08-ch022-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "886543dba07388790f6ad62e8b512a3ed4e6cd73587a9a0765cf5c661675aca0",
+      "output_sha256": "8cfc952f4d9316569f6b32e3716b8eba33d4de8d7fcfd68a3dd37b8569c226e2",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        23
+      ],
+      "findings": [
+        "城郭都市 is “fortified city”"
+      ],
+      "prior_receipt_sha256": "20217dbb6ab2050d94d2d0bf441f98097897073f840c5e5d0478080f2be810a1"
+    }
+  ]
 }

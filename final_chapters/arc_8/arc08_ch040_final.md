@@ -2,7 +2,7 @@
 
 —Heinkel Astrea is not even a Stargazer.
 
-As is well known, he is not the Sword Saint, nor has he been granted the sword-name “Van,” which is bestowed upon those who win distinction through their own skill with a blade, and his post as Deputy Commander of the Royal Guard of the Kingdom of Lugunica is purely ornamental.
+As is well known, he is not the Sword Saint, nor has he been granted the sword-name “Van,” which is bestowed upon those who win distinction through their own skill with a blade, and his post as Vice-Captain of the Royal Guard of the Kingdom of Lugunica is purely ornamental.
 
 A man chosen for nothing whatsoever that could only be obtained by being chosen—that is the person called Heinkel, and that does not change even now that he has come to the Vollachian Empire.
 
@@ -20,7 +20,7 @@ Put plainly, it was a sound judgment, a reasonable choice entirely free of eccen
 
 And at the end of that sound and reasonable choice, Heinkel encountered it.
 
-*“—I am Mezoreia. In accordance with my beloved child’s voice, I shall become the wind from the sky.”*
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 The imposing majesty of that white dragon, spreading its wings as if to guard the First Apex—.
 
@@ -178,7 +178,7 @@ At Balleroy’s admonishing words, Madelline clenched her back teeth hard and fe
 
 The Witch was the very mastermind who had filled the imperial capital with corpses, and the existence that had created the reason Balleroy and Kariyon were standing before Madelline like this right now.
 
-Possessing an unnatural bodily makeup resembling Mezoreia’s dragon husk, the Witch had touched upon mysteries of Od Lagna unknown even to Madelline, a dragonkin.
+Possessing an unnatural bodily makeup resembling Mezoreia’s dragon husk, the Witch had touched upon mysteries of Od Laguna unknown even to Madelline, a dragonkin.
 
 That was precisely why she was able to call back so many souls and recreate them as they had been in life.
 

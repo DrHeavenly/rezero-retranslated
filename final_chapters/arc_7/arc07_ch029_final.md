@@ -14,7 +14,7 @@ The names and epithets of the Nine Divine Generals that Abel had recited all had
 
 Given that Arakiya’s epithet, the Spirit Eater, described her defining trait to the letter, it was easy to imagine that the titles of the others were likewise tied to their unique abilities or methods of combat.
 
-“Judging purely by the names, the only ones I can kinda picture are the Cursed Tool Master and the Flying Dragon General, huh?”
+“Judging purely by the names, the only ones I can kinda picture are the Curse Tool Master and the Flying Dragon General, huh?”
 
 The two he singled out were likely epithets derived from their fighting styles or the tools they wielded.
 

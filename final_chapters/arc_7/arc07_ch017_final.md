@@ -280,7 +280,7 @@ The blood, the blood, bl-bl-bl-bl-bl-bl, blood, sto—stop it, stop-stop-sto-sto
 
 “————”
 
-“Good fortune does not visit those who lack a smile and composure. You are about to look for companions for your group’s journey, aren’t you, husband-kun? Then you must seek a fortunate match.”
+“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, husband-kun? Then you must find a good match!”
 
 Right in front of him, rubbing a finger in circles between his own eyebrows, Flop delivered his passionate pitch.
 
@@ -480,7 +480,7 @@ Something had killed Natsuki Subaru yet again.
 
 “————”
 
-“Good fortune does not visit those who lack a smile and composure. You are about to look for companions for your group’s journey, aren’t you, husband-kun? Then you must seek a fortunate match.”
+“Good fortune never visits a man who lacks a smile and a sense of composure! You are about to go looking for traveling companions to share the road ahead, aren’t you, husband-kun? Then you must find a good match!”
 
 Pressing a finger to the space between his eyebrows, Flop rubbed the skin and muscle in circles to loosen it up.
 
@@ -842,7 +842,7 @@ In that split second, a screaming premonition of dread made Subaru pull Flop ove
 
 —It happened the very next instant.
 
-“——Hkk!”
+“—Hkk!”
 
 Still groaning *fugah, fugah*, the man’s body swelled and, in the next instant, glowed bright red.
 
@@ -882,7 +882,7 @@ Yet no matter how desperately Subaru shouted, nothing could halt a mob of grown 
 
 And as a result—
 
-“——Hk?!”
+“—Hk?!”
 
 A second explosion tore through the front entrance, blasting the entire crowd of men packed in the doorway off their feet at once.
 

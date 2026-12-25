@@ -236,13 +236,13 @@ Saying so, it was Crusch who lowered the dagger first.
 
 Subaru blinked in surprise, letting out a “Huh?” as Crusch returned the dagger to the sheath at her belt.
 
-“No wind of falsehood blows from you. Not from the moment we met at Miklotov McMahon’s estate, all the way up to this very instant. That is why I allowed Beatrice to accompany me as well.”
+“No wind of lies blows from you. Not from the moment we met at Miklotov McMahon’s estate, all the way up to this very instant. That is why I allowed Beatrice to accompany me as well.”
 
 “—In the end… in the end, what do you want to do with us, Crusch-san?”
 
 Exchanging a quick glance with Beatrice beside him, Subaru asked Crusch directly.
 
-A wind of falsehood—as the bearer of the Divine Protection of Wind Indication, Crusch could reportedly sense another person’s thoughts and motives as wind, serving as a kind of living lie detector.
+A wind of lies—as the bearer of the Divine Protection of Wind Indication, Crusch could reportedly sense another person’s thoughts and motives as wind, serving as a kind of living lie detector.
 
 When Subaru had first met her, too, she had seen straight through the deceit in his gut and forced him to confront his own twisted nature. —And now, that very ability stood behind Crusch’s words and actions.
 
@@ -284,7 +284,7 @@ Crusch, too, nodded solemnly with an “Indeed.”
 
 “Yes. Right now, the nation stands in the midst of a crisis that threatens its very survival, brought on by the schemes of numerous traitors who have infiltrated all the way to the Kingdom’s very core. It is precisely in this moment that I wish to borrow your strength—the strength of Natsuki Subaru, who joined hands with my house and made a tremendous contribution to the subjugation of the White Whale.”
 
-“——Hk.”
+“—Hk.”
 
 Before Crusch, who had sheathed her dagger and now extended her free hand toward him as she spoke, Subaru involuntarily caught his breath and stared straight into her face.
 
@@ -310,7 +310,7 @@ The shock that hit him was a complicated mix of joy and indignation. That Crusch
 
 “—No, you are wrong. A Crusch Karsten without her *memories* cannot possibly be Crusch Karsten. That is why!”
 
-“——Hk.”
+“—Hk.”
 
 “…That is why Ferris, too, gave up on Crusch Karsten.”
 

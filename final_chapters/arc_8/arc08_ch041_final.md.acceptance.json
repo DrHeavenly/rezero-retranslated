@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch041_jp.md",
   "source_sha256": "3d096aa6ea22a8a93fdf0616c3d8423e005c68bb71e375d1cd5c349c178bd7ee",
   "final_path": "final_chapters/arc_8/arc08_ch041_final.md",
-  "output_sha256": "67c4c00ae571167af5cca8d1876e2f15a22beaf3c4aeea8ab85b5b6639d46953",
+  "output_sha256": "3832b2c5a9333c41a2f3a94db950b913e766670ca734621796100323fe4908a3",
   "reference_sha256": "e8b62bbc973144bdc64080c7d5def5341a9ec814994b45ff3a6a800fc1d03d45",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,27 @@
       "prior_run": "translations/work/F-arc08_ch041",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "67c4c00ae571167af5cca8d1876e2f15a22beaf3c4aeea8ab85b5b6639d46953",
+      "output_sha256": "3832b2c5a9333c41a2f3a94db950b913e766670ca734621796100323fe4908a3",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        53,
+        162,
+        225
+      ],
+      "findings": [
+        "帝国 is the Vollachian Empire",
+        "魔剣 is “magic sword”"
+      ],
+      "prior_receipt_sha256": "f20a19a56963b6ce4d2db02e0451c5129c13121ec7a8ea5a8858034457c56ca4"
+    }
+  ]
 }

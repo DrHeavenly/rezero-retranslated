@@ -78,7 +78,7 @@ Berstetz had written off the real Vincent Vollachia, judging that he had relinqu
 
 Berstetz pressed him as to whether he intended to claim to be friend or foe. Hearing that, Ubilluk clapped his hands together in front of his chest with a crisp pop of air.
 
-“Of course, as *one* who wishes to ward off the Great Disaster and keep the Vollachia Empire standing and at peace.”
+“Of course, as *one* who wishes to ward off the Great Disaster and keep the Vollachian Empire standing and at peace.”
 
 “—And for that sake, you claim the confrontation beyond these doors is necessary.”
 
@@ -240,7 +240,7 @@ The first time, he had been driven from the throne. And this second time—
 
 “————”
 
-As if sliding into that one-beat opening, the false Emperor rose from the throne.
+As if sliding into that one-beat opening, the fake Emperor rose from the throne.
 
 Rising at last, he widened ever so slightly the difference in elevation that had already allowed him to look down from above. Yet that impression vanished in the blink of an eye, ceasing to matter at all.
 
@@ -300,7 +300,7 @@ At once, the arrows that had fallen to the ground after destroying the stone dol
 
 Alternating incantations, rapid-fire casting of spells, and delicate manipulation of magic of the exact same school.
 
-In the Vollachia Empire, which had fallen behind in the development of magic, her abnormal skill went unrecognized—especially by the Shudraq, who held nothing but admiration and awe for honed martial prowess.
+In the Vollachian Empire, which had fallen behind in the development of magic, her abnormal skill went unrecognized—especially by the Shudraq, who held nothing but admiration and awe for honed martial prowess.
 
 Closing one’s eyes and threading a needle without using one’s hands. And threading ten or twenty needles with the exact same number of threads all at the same time, at that—it was a feat of divine skill.
 
@@ -330,7 +330,7 @@ However—
 
 “Scatter—!!”
 
-Astraddle the back of a Gale Horse with a beautiful coat, Zikr raised a shout, and the vanguard sprinting along the front line immediately dispersed. Right afterward, a *wall* plummeted from directly overhead into the center of where that group had been.
+Astraddle the back of a windhorse with a beautiful coat, Zikr raised a shout, and the vanguard sprinting along the front line immediately dispersed. Right afterward, a *wall* plummeted from directly overhead into the center of where that group had been.
 
 A thunderous roar and violent tremor engulfed the earth, a phenomenon that was without exaggeration like fighting a fortress itself—the threat of Moguro Hagane, fused with the city wall, did not wane no matter how many stone dolls they whittled down.
 
@@ -606,7 +606,7 @@ This split-second speculation fell away as soon as his sight returned. Then what
 
 His lips moved faster than hand or foot and let slip a sound as he glared into the black eyes before him.
 
-At those words from Abel, the snatched *oni mask* now back on his face, the false Emperor before his eyes—no, Chisha Gold—twisted his lips upon a face that was not his own.
+At those words from Abel, the snatched *oni mask* now back on his face, the fake Emperor before his eyes—no, Chisha Gold—twisted his lips upon a face that was not his own.
 
 Abel saw just how decadent that smile was on his own face, and his eyes went wide.
 

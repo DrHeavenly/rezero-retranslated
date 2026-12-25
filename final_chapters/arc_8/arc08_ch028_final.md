@@ -42,7 +42,7 @@ Whether a person turned toward good or stained themselves with evil—each drew 
 
 —Lye Batenkaitos of *Gourmet*.
 
-—Roy Alphard of *Bizarre Eating*.
+—Roy Alphard, the Bizarre Eater.
 
 —Louis Arneb of *Satiation*.
 
@@ -262,7 +262,7 @@ To the old man lying flat on his back in the dirt, endlessly cursing his own pat
 
 She did not wear human form. Yet that lithe, powerful beast’s form was perfected in the very way the people of the Vollachian Empire judged superior and beautiful.
 
-Acting alongside the unit left behind the dragon carriage and running after the linked carriage to deliver a message, she had, by her account, witnessed the very moment the old man hurled himself outside along with the flames of a *metia*.
+Acting alongside the unit left behind the dragon carriage and running after the linked carriage to deliver a message, she had, by her account, witnessed the very moment the old man hurled himself outside along with the flames of a *Metia*.
 
 And just an instant before the old man slammed into the ground, she had snatched him back from death.
 
@@ -282,7 +282,7 @@ That lady might simply have found an old man leaping at her a nuisance and shove
 
 And when it came to never knowing what they were thinking, that was true of every member of the Vollachian Imperial Family.
 
-*“—So you actually can make such a bitter face.”*
+*“—So you were capable of making a face that bitter after aaall.”*
 
 “—Ngh.”
 

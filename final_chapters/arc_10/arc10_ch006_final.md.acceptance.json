@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch006_jp.md",
   "source_sha256": "bef521945e58dd7ddf55b83e3cc21483350c0127d24a733f653491c9ee99eedc",
   "final_path": "final_chapters/arc_10/arc10_ch006_final.md",
-  "output_sha256": "0df3f7d1925607096b4a0a83c8551a25e457bea9013cb9011d682c3793b416a5",
+  "output_sha256": "963024d28a6148a62f32d0252a95a10c1e8addab7e49d27366ef0474f1a76b98",
   "reference_sha256": "e9f2f7f29b886e9385c39a48b19e09413cce8aac36f48f061638e89e522bfb08",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,25 @@
       "prior_run": "translations/work/arc10-ch006-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0df3f7d1925607096b4a0a83c8551a25e457bea9013cb9011d682c3793b416a5",
+      "output_sha256": "963024d28a6148a62f32d0252a95a10c1e8addab7e49d27366ef0474f1a76b98",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        11,
+        139
+      ],
+      "findings": [
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "0d9be8c66d5473947e08f62f204120512d28aac337fe7edea8d5636b9749023a"
+    }
+  ]
 }

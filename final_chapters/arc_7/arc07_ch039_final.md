@@ -276,7 +276,7 @@ Standing squarely in the doorway of the stable, gazing steadily at Subaru’s gr
 
 “You are…”
 
-“Forgive me for not introducing myself properly earlier. I am Tanza, attendant to Lady Yorna Mishigure.”
+“Forgive me for not introducing myself properly earlier. I am Tanza, attendant to Yorna Mishigure-sama.”
 
 The girl who said that bowed her head with impeccable courtesy. There was no mistaking the kimono and deer antlers—she was the deerkin girl who had been at Yorna’s side.
 
@@ -286,7 +286,7 @@ Slowly lifting her head, the girl who had given her name as Tanza met the gaze o
 
 “Seriously? Even though we just wrecked both this building and the wall of your castle?”
 
-“Both the castle and the stable will be mended by Lady Yorna’s hand. —Lady Yorna has recognized the three of you as envoys. No one will lay a hand upon you any longer.”
+“Both the castle and the stable will be mended by Yorna-sama’s hand. —Yorna-sama has recognized the three of you as envoys. No one will lay a hand upon you any longer.”
 
 Putting Medium’s worry to rest, Tanza added that assurance. While the corners of Medium’s brows drooped in immediate relief at her words, Subaru’s reaction was the exact opposite.
 
@@ -298,9 +298,9 @@ Feeling foolish standing there behind Medium while she shielded him, Subaru step
 
 For a girl with such adorable features, remarkably little emotion showed on her face. While a *kamuro* would ordinarily be expected to have a winsome charm, her bearing struck him as doll-like.
 
-“We do pose a threat of sorts to His Majesty the Emperor… Are you saying his retainers will overlook that? Are you telling us Lady Yorna made them agree to let us go?”
+“We do pose a threat of sorts to His Majesty the Emperor… Are you saying his retainers will overlook that? Are you telling us Yorna-sama made them agree to let us go?”
 
-“Yes. Within this Demon City, no one can defy Lady Yorna. And I believe Lord Vincent is aware of that fact.”
+“Yes. Within this Demon City, no one can defy Yorna-sama. And I believe Vincent-sama is aware of that fact.”
 
 “Oh…”
 
@@ -310,7 +310,7 @@ Looking up through the hole they’d made in the stable roof, Subaru confirmed t
 
 “And since he isn’t… it seems we really can take you at your word.”
 
-“Lord Vincent will be leaving as well. Lady Yorna says she will give you her reply to the letter tomorrow.”
+“Vincent-sama will be leaving as well. Yorna-sama says she will give you her reply to the letter tomorrow.”
 
 “…I understand.”
 
@@ -322,7 +322,7 @@ Tanza had done the bare minimum her duties required, and done it to the letter. 
 
 Pausing in her tracks, Tanza glanced back over her shoulder. Looking into that doll-like, unmoving face, Subaru asked,
 
-“To you, what sort of person is Lady Yorna?”
+“To you, what sort of person is Yorna-sama?”
 
 The reason he asked was that Subaru still had no idea what to make of Yorna’s character.
 
@@ -336,7 +336,7 @@ Between that and the way she’d spurred Subaru and the others to give it their 
 
 And so—
 
-“I would like to hear from someone who stands close by her side. Your impression of Lady Yorna Mishigure.”
+“I would like to hear from someone who stands close by her side. Your impression of Yorna Mishigure-sama.”
 
 “She is a very loving person. She loves her allies and hates her enemies. —The lover of all who live in the Demon City.”
 

@@ -6,7 +6,7 @@ The *insect-cage folk* were just such a people. Even in an Empire where demi-hum
 
 Outwardly, there was no major difference between the insect-cage folk and the human race.
 
-Apart from the brown skin common among them and their custom of tattooing themselves, they lacked any traits as immediately recognizable as the eye features of the *one-eyed folk* or *magic-eyed folk*, the limb features of the *Multi-Arm clan* or *Long-Leg clan*, or, to go even further, the *Beastkin clan* or *Half-Beast clan*.
+Apart from the brown skin common among them and their custom of tattooing themselves, they lacked any traits as immediately recognizable as the eye features of the *one-eyed folk* or *magic-eyed folk*, the limb features of the *multi-armed folk* or *Long-Leg clan*, or, to go even further, the *Beastman clan* or *Half-Beast clan*.
 
 Even so, it was the biology of the insect-cage folk that made other races see them as strange.
 
@@ -34,7 +34,7 @@ In the southern reaches of the Vollachian Empire, in the innermost depths of the
 
 No one knew just who on earth had first begun thinking of taking those unidentified creatures into themselves.
 
-In the view of the learned, it was likely an heretical art discovered by abnormal individuals seeking principles beyond the ordinary—such as curse-casters or shinobi—in order to obtain power unattainable through commonplace techniques.
+In the view of the learned, it was likely a heretical art discovered by abnormal individuals seeking principles beyond the ordinary—such as curse-users or shinobi—in order to obtain power unattainable through commonplace techniques.
 
 In any case, to those people, the insect-cage folk were merely a byproduct.
 
@@ -498,7 +498,7 @@ Clenching his open hand into a fist, Garfiel let those words spill out.
 
 He hadn’t felt it before. Fortunately, perhaps, up until now Garfiel had not clashed with an opponent against whom he had to bring out his full strength.
 
-Indeed, outside of his battle with Eight-Arms Kurgan in the Watergate City, fight after fight had left Garfiel unsatisfied, with no chance to go all out.
+Indeed, outside of his battle with Eight-Arms Kurgan in the Water Gate City, fight after fight had left Garfiel unsatisfied, with no chance to go all out.
 
 Now that the shackles were gone and he’d fought at full strength again, he could feel it unmistakably.
 

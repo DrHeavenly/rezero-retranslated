@@ -4,7 +4,7 @@
 
 ***
 
-“—This is an all-out war. Be good and let yourselves be beaten to a pulp, okay?”
+“—This is an all-out war. Just be good and get yourselves thoroughly trounced, okay?”
 
 The moment Petra declared that in the mountains from which Al had vanished, the tension swelled all at once and burst.
 
@@ -168,13 +168,13 @@ It tied heartbreakingly into Natsuki Subaru’s low opinion of himself, and to P
 
 “That goes on hold, just for now… It’s not just the outrageous Al-san we’re up against, it’s also the Divine Dragon helping him, the shinobi maid, a Sin Archbishop, and Heinkel-san too.”
 
-“Hearing it all laid out again, what a ridiculous lineup. A Dragon, a ninja, a Sin Archbishop, and Reinhard’s old man—he’s *that* Reinhard’s father, after all, so he’s gotta be no pushover.”
+*“Hearing it all laid out again, what a ridiculous lineup. A Dragon, a ninja, a Sin Archbishop, and Reinhard’s old man—he’s* that *Reinhard’s father, after all, so he’s gotta be no pushover.”*
 
 “No comment on Heinkel-san.”
 
 Facing *Subaru*’s grim expression, Petra crossed her fingers in an X over her lips and refused to answer.
 
-She had briefly traveled alongside Heinkel in the Vollachia Empire, yet because he had deliberately put on an attitude that kept everyone at arm’s length, Petra’s contact with him had been next to none.
+She had briefly traveled alongside Heinkel in the Vollachian Empire, yet because he had deliberately put on an attitude that kept everyone at arm’s length, Petra’s contact with him had been next to none.
 
 Only Garfiel had bothered with him at all, and if Garfiel found out what Heinkel was doing now, he was sure to be terribly crushed. Picturing a crestfallen Garfiel made a simmering anger toward Heinkel bubble up inside Petra as well.
 
@@ -254,7 +254,7 @@ It was proof that transport by *compression* had taken effect, succeeding in iso
 
 However—
 
-“Clind, was it? I figured it couldn’t be, but… looks like you’re the holder of the Witch Factor of Melancholy, no mistake.”
+*“Clind, was it? I figured it couldn’t be, but… looks like you’re the holder of the Witch Factor of Melancholy, no mistake.”*
 
 “——. Where did you obtain that information? Inquiry.”
 
@@ -338,7 +338,7 @@ No matter who else it might be, no one held more right to silence the usurper th
 
 “—Disciple of the Witch, Roswaal L. Mathers.”
 
-“—Divine Dragon Volcanica.”
+*“—Divine Dragon Volcanica.”*
 
 With his grand magic suspended around him, planting his feet firmly on the ground, Roswaal gave his name. Matching him, the usurper shamelessly styled himself by that title as well.
 

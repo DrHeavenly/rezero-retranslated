@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch040_jp.md",
   "source_sha256": "082d3a822a7509daf872e1c853bf952a4c99436d63260bc713e91f3455c7b657",
   "final_path": "final_chapters/arc_8/arc08_ch040_final.md",
-  "output_sha256": "9d8235ddefa75f2a6bf73477004f53b4c386fc7dd3d92adaac49270f1c158746",
+  "output_sha256": "91fdacf8a11fb8468242e6bf5997f697f053ee4794cec25391d425316d35bbb8",
   "reference_sha256": "a4ba771e48b998a17a89b95af2ec0e4bfa657bfd3f6ee092a5442c7432987d8e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -92,6 +92,27 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "8c832520eafcc35c2b2f852ebbd08a2cdd222c04acbe7f03819d30d6844c2e95"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9d8235ddefa75f2a6bf73477004f53b4c386fc7dd3d92adaac49270f1c158746",
+      "output_sha256": "91fdacf8a11fb8468242e6bf5997f697f053ee4794cec25391d425316d35bbb8",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        2,
+        11,
+        90
+      ],
+      "findings": [
+        "Royal Guard ranks are Captain and Vice-Captain",
+        "repeated line matches its earlier wording",
+        "オド・ラグナ is “Od Laguna”"
+      ],
+      "prior_receipt_sha256": "47bcc6725f90a691d8fe47120ce2592b4be57c982ccb7899479f6a0dcc06b76a"
     }
   ]
 }

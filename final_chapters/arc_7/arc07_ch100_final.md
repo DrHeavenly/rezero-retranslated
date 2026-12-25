@@ -56,7 +56,7 @@ An ice soldier that had leaped higher a beat behind the shattered one extended b
 
 With the sound of shattering ice in her ears, Emilia landed with one hand on the white ground and looked up at the majestic cloud-clad Dragon floating serenely overhead.
 
-*“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”*
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 “Honestly… that’s all he ever says…!”
 
@@ -178,7 +178,7 @@ Though she glared at Mezoreia with brimming confidence as she said it, having a 
 
 It was a rare bluff from Emilia, taking a page from Subaru and Otto.
 
-*“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”*
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 That was the answer that came back from Mezoreia in a low, full voice.
 
@@ -338,7 +338,7 @@ However—
 
 Taritta, too, arrived at the exact same conclusion as the bellicose Mizelda.
 
-They knew how Zikr, the so-called “Womanizer,” made a point of showing women a good measure of respect. Taritta and the others had no right to tell him how to conduct himself.
+They knew how Zikr, the so-called “Woman-Lover,” made a point of showing women a good measure of respect. Taritta and the others had no right to tell him how to conduct himself.
 
 However, neither did Taritta and her people have any obligation to let anyone tell them how they ought to live as the “People of Shudraq.”
 

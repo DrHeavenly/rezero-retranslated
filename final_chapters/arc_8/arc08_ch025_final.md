@@ -526,7 +526,7 @@ Put simply, Cecilus had been an obstacle to the plan, so Chisha had shrunk him a
 
 “No objections. Continue.”
 
-“All right, the second one. —I left the *Divine Domain* in the fortress city. Depending on whether or not it is there, the nature of the Great Disaster that lures the Empire to ruin shall be known.”
+“All right, the second one. —I left the *sacred ground* in the fortress city. Depending on whether or not it is there, the nature of the Great Disaster that lures the Empire to ruin shall be known.”
 
 “————”
 
@@ -576,7 +576,7 @@ Behind Vincent’s back, Flop dropped the imitation and called out in his own vo
 
 “Even if you go bolting out of the room in a hurry, it won’t change how fast we reach Garkla, will it?! Unless Your Excellency the Emperor-kun can outrun a ground dragon, of course!”
 
-“I must make haste to the fortress city. If need be, I will simply fly a dragon vessel or whatever else it takes.”
+“I must make haste to the fortress city. If need be, I will simply fly a dragonship or whatever else it takes.”
 
 “The skies aren’t necessarily safe either! There could be dead flying dragons soaring around up there! Besides, we still have one thing left to discuss… Medium!”
 
@@ -584,7 +584,7 @@ Behind Vincent’s back, Flop dropped the imitation and called out in his own vo
 
 He was impatient to get to the fortress city.
 
-Having raised a perfectly reasonable objection about the danger of taking a dragon vessel, Flop gave a command to his sister and once again had Medium block Vincent’s path.
+Having raised a perfectly reasonable objection about the danger of taking a dragonship, Flop gave a command to his sister and once again had Medium block Vincent’s path.
 
 “Whether to urge the dragon carriage onward or to share this intelligence with Berstetz and the others, speed is paramount. Stand in my way and I will have you executed.”
 

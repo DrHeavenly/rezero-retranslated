@@ -540,7 +540,7 @@ Even if it was a weapon he was wielding for the very first time, inside Cecilus�
 
 It wasn’t only the infinitely divided ribbons of light that the single slash erased. Even the dense forest of stone pillars surrounding Cecilus on left, right, and rear to seal off his escape was blown to smithereens.
 
-In that instant, Cecilus Segmunt’s sword stroke surpassed Arakiya the Spirit Eater—no, Muspel the Boulder, the very earth of the Vollachia Empire itself.
+In that instant, Cecilus Segmunt’s sword stroke surpassed Arakiya the Spirit Eater—no, Muspel the Boulder, the very earth of the Vollachian Empire itself.
 
 “————”
 
@@ -838,7 +838,7 @@ Even she could not instantly recover the power shattered by that single stroke. 
 
 What she had devoured deep into that slender frame was Muspel the Boulder, was it?
 
-To sink her fangs into the very earth of the Vollachia Empire itself—such recklessness was astonishing. Or so he might have quipped, except even Cecilus could not think that after seeing those tears.
+To sink her fangs into the very earth of the Vollachian Empire itself—such recklessness was astonishing. Or so he might have quipped, except even Cecilus could not think that after seeing those tears.
 
 Not after hearing that one line could he tease her in his usual tone.
 

@@ -28,7 +28,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **Clind** (クリンド) — Roswaal-camp butler, Subaru's whip teacher; Subaru addresses him as "Master" (師匠). Voice: crisp formal register; where the raw appends a clipped one-word evaluative tag, preserve it as its own terminal sentence rather than adding tags to unmarked lines. Subaru's nickname for Frederica: "Delica-san."
 - **Zikr** (ズィクル) — = Zikr Osman; 『将』 → "General"; 三将/二将/一将 → Third/Second/First General; 『九神将』 → **the Nine Divine Generals**.
 - **Elgina** (エルギーナ) — the giant-serpent Witchbeast of the Rite ("el = great" per Abel).
-- **Frufoo** (フルフー) — Otto's earth dragon.
+- **Frufoo** (フルフー) — Otto's ground dragon.
 - **Rozchi** (ロズっち) — Subaru's nickname for Roswaal (ch. 7).
 - **Su-bou / Gar-bou / Roz-bou** — Ryuzu's 〜坊 diminutives for Subaru/Garfiel/Roswaal, carried romanized by project convention.
 - レム嬢 → **Miss Rem** (Julius; 嬢 as title, parallel to 女史 → **Lady Ram**). 共感覚 → **Synesthesia** (both inherited from arc_6 usage).

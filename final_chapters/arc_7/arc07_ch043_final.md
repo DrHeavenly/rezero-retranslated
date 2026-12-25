@@ -138,7 +138,7 @@ More to the point, one could even say they had already done everything in their 
 
 “Hoh, and what do you mean by that?”
 
-“You said it yourself a moment ago. If you stand to gain more from our victory, then we should leave little room for last-ditch maneuvering. —Let us be clear about what each side wants.”
+“You said it yourself. If you have more to gain from our victory, we ought not leave much room for desperate last-minute tricks. —What each side wants must be made clear.”
 
 “——. Ka-ka-kakka.”
 
@@ -376,7 +376,7 @@ Heaving a deep, long-suffering sigh, Abel explained,
 
 “This mask has the effect of distorting others’ perceptions. Its effect is to conceal the wearer’s true identity.”
 
-“Wha—?! Wait, you mean *recognition interference*?! But wasn’t that mask originally at the Shudraq settlement…?”
+“Wha—?! Wait, you mean *recognition inhibition*?! But wasn’t that mask originally at the Shudraq settlement…?”
 
 “Y-Yes, that is right. According to our clan’s lore, long ago when an Emperor of Vollachia first forged a pact of friendship with the Shudraq, he used that mask to visit our forest without his identity being discovered…”
 
@@ -694,7 +694,7 @@ Leaving the puzzled Al aside, standing around puzzling over his weird remark wou
 
 “If it boasts ‘a fine view,’ would that not point to a high vantage point?”
 
-“Wait, doesn’t ‘abyss’ mean a super deep hole, though? If it’s a hole, shouldn’t it be down in the ground instead of up high?”
+“But doesn’t ‘abyss’ mean a hole? If it’s a hole, wouldn’t it be in the ground?”
 
 Or perhaps there was a spot in Chaos Flame that could be described that way.
 

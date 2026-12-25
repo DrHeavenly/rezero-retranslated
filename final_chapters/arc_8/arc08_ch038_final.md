@@ -1,6 +1,6 @@
 # Chapter 38 — Rowan Segmunt
 
-——Rowan Segmunt is a Stargazer.
+—Rowan Segmunt is a Stargazer.
 
 Not in the sense of the Vollachian Imperial post—the one under which Vincent Vollachia first took Ubilluk, one of their kind, into high service—but a Stargazer in the original meaning of the word.
 
@@ -18,17 +18,17 @@ Most Stargazers have the lives they lived up to that point twisted out of shape 
 
 On the contrary, given a grand ambition they must see through even at the cost of their entire lives, and able to believe without a shred of doubt that fulfilling it is the very reason they were born, they even feel it to be happiness.
 
-No matter how abnormal or pitiful it may appear to those around them, that is simply how it is.
+No matter how abnormal or pitiable it may look to those around them, that is simply how it is.
 
 However, when it came to that tragedy shared among Stargazers, Rowan’s position was an exception even compared to his fellow Stargazers.
 
 After all, the heavenly command bestowed upon Rowan Segmunt was to reach the Heavenly Sword.
 
-——It was none other than the very grand ambition Rowan himself had harbored even before receiving his heavenly command.
+—It was none other than the very grand ambition Rowan himself had harbored even before receiving his heavenly command.
 
 ***
 
-“To master the way of the swordsman, bearing steel through countless years——”
+“To master the way of the swordsman, bearing steel through countless years—”
 
 Swaying his head lazily from side to side, his face flushed with drink, Rowan sang in high spirits.
 
@@ -62,15 +62,15 @@ The more the world fell into disorder, the more peace was torn to shreds, the mo
 
 Had he been born in that era, there would have been no fear of the path to the Heavenly Sword ever being cut short.
 
-Much less would Rowan, to Cecilus——
+Much less would Rowan, to Cecilus—
 
-“——Hey, are you actually planning to go through with it?”
+“—Hey, are you actually planning to go through with it?”
 
 “Hmm?”
 
 Called out to from behind as he wandered unsteadily along, Rowan looked back with a blearily suspicious air.
 
-Planting both feet firmly on the cobblestones and glaring down at him from a towering height was the red-haired swordsman——Heinkel, as the man was named.
+Planting both feet firmly on the cobblestones and glaring down at him from a towering height was the red-haired swordsman—Heinkel, as the man was named.
 
 In stark contrast to Rowan, the man who had been soaking in booze right alongside him until just a short while ago now wore a completely sober expression. Strange to say, even though he ought to have been more presentable than when they had first picked him up out in the open fields, looking like this made him seem even more haggard.
 
@@ -102,21 +102,21 @@ Fathoming other people’s thoughts and feelings was something Rowan was remarka
 
 The same defect seemed to have been passed down to Cecilus, though the boy bulldozed past the problem from an entirely different angle. Rowan could not pull off the same trick.
 
-At any rate——
+At any rate—
 
 “What’s got Redhead fretting is whether yours truly says yea or nay to that helmed gentleman’s plan, is it?”
 
 “That’s right. I ended up back here by force of circumstance, but just like Aldebaran said, it’s a chance to redeem myself. I can’t afford to botch this.”
 
-Nodding, Heinkel pointed down the street——no, far beyond that, toward the stout city walls that kept anyone inside the imperial capital from glimpsing the world outside.
+Nodding, Heinkel pointed down the street—no, far beyond that, toward the stout city walls that kept anyone inside the imperial capital from glimpsing the world outside.
 
-They were the star-shaped walls that had served to shield the citizens from the rebel army during the decisive battle for the imperial capital, and——
+They were the star-shaped walls that had served to shield the citizens from the rebel army during the decisive battle for the imperial capital, and—
 
 “One of the five points we have to bring down.”
 
 In a heavy, strained voice, Heinkel named their operational objective.
 
-It was the *path* to be left open that the man in the iron helm, the one called Al, had spoken of——foreshadowing laid down for the Hero who would follow after Rowan and the others now inside the imperial capital.
+It was the *path* to be left open that the man in the iron helm, the one called Al, had spoken of—foreshadowing laid down for the Hero who would follow after Rowan and the others now inside the imperial capital.
 
 At present, Rowan and Heinkel were the only living souls on this street, and fortunately, not a single dead one was in sight. They were acting separately from Cecilus, Groovy, and Al.
 
@@ -124,7 +124,7 @@ All of them were moving to punch holes through the stout ramparts guarding the i
 
 The way Rowan, Heinkel, and Groovy had forced their entry into the imperial capital had been quite an unorthodox stunt, one others would be hard-pressed to imitate. That being the case, opening up a passage for them was a perfectly reasonable proposal.
 
-So he had parted ways even with his shrunk-down yet still noisy son, and a carefree journey for two middle-aged men——was hardly in the cards, given the feverish intensity radiating from Heinkel before him. Scratching his cheek, Rowan wondered what to do.
+So he had parted ways even with his shrunk-down yet still noisy son, and a carefree journey for two middle-aged men—was hardly in the cards, given the feverish intensity radiating from Heinkel before him. Scratching his cheek, Rowan wondered what to do.
 
 Oblivious to Rowan’s inner thoughts, Heinkel clicked his tongue.
 
@@ -134,7 +134,7 @@ Oblivious to Rowan’s inner thoughts, Heinkel clicked his tongue.
 
 “If you understand that, then…!”
 
-“——Why does yours truly choose the ‘nay’ in ‘yea or nay,’ you ask?”
+“—Why does yours truly choose the ‘nay’ in ‘yea or nay,’ you ask?”
 
 Cutting off Heinkel just as he bared his teeth to shout, Rowan gave a shrug.
 
@@ -184,13 +184,13 @@ It was the incident Groovy had spoken of so bitterly—the Attempted Assassinati
 
 Having followed his thoughts that far, Rowan suddenly cocked his head.
 
-“Still, Redhead, you certainly seem hooked on the subject of yours truly and his son. Come to think of it, you had the strongest reaction of anyone. ——Is there something to it?”
+“Still, Redhead, you certainly seem hooked on the subject of yours truly and his son. Come to think of it, you had the strongest reaction of anyone. —Is there something to it?”
 
 Upon learning that the shrunken Cecilus was indeed Cecilus, and that Rowan was the father of both the big and small versions alike, Heinkel’s reaction had been heavy and sluggish.
 
 When Rowan pressed him on what lay behind it, an unexpected answer came back.
 
-It was——
+It was—
 
 “…I am Heinkel Astrea.”
 
@@ -208,11 +208,11 @@ Above all, the current Sword Saint, Reinhard van Astrea, was said to stand in a 
 
 “Don’t tell me, Redhead—you’re not the current Sword Saint going under the false name Heinkel, are you? Which means he’s your kinsman… no, your son! Your son is Reinhard! The father of the Sword Saint! Well, well, what a bolt from the blue! What a bizarre twist of fate is this!”
 
-Reinhard was said to be of an age with Cecilus——of an age with the original Cecilus.
+Reinhard was said to be of an age with Cecilus—of an age with the original Cecilus.
 
 That being so, given that Heinkel was roughly Rowan’s own age, his relationship to Reinhard was easy enough to deduce. At the very same time, the look on Heinkel’s face, as though he had bitten into something bitter, made sense as well.
 
-Rowan and Heinkel were fellow fathers, of the Blue Lightning and the Sword Saint——
+Rowan and Heinkel were fellow fathers, of the Blue Lightning and the Sword Saint—
 
 “More importantly, that means you’re a descendant of the clan that reached the Heavenly Sword, doesn’t it?”
 
@@ -238,7 +238,7 @@ Glancing up quizzically, Rowan saw Heinkel cover his face with one palm and shak
 
 “I haven’t the foggiest what you mean, but don’t let it get you down. Yours truly is yours truly, and my son is my son. And Redhead is Redhead. Come what may, there’s no cutting in deep except by way of steel.”
 
-“——Back there, I only avoided dying because of you. For that much, at least, you have my thanks.”
+“—Back there, I only avoided dying because of you. For that much, at least, you have my thanks.”
 
 As if refusing any further exchange, Heinkel turned his back on Rowan.
 
@@ -252,7 +252,7 @@ Whether the man had factored in the possibility that he would freeze up if there
 
 Rowan, however, had his own objective, and his connection to Heinkel did not take precedence over it in the slightest.
 
-So, while it was a shame to part ways with a drinking buddy, he figured this was goodbye for now——
+So, while it was a shame to part ways with a drinking buddy, he figured this was goodbye for now—
 
 “Leaving your own son to fend for himself like this—what are you even trying to do?”
 
@@ -260,7 +260,7 @@ Just as he was about to break into a run, Rowan gave a wry smile at the voice co
 
 Just like his face and the look in his eyes, the man lived up all too well to the impression of someone dragging around a load of maudlin sentiment. Be that as it may, at the question, Rowan tapped the sword scar on his chest without hesitation.
 
-“For my own cherished wish, of course. ——Just the same as you, Redhead.”
+“For my own cherished wish, of course. —Just the same as you, Redhead.”
 
 If leaving one’s son to fend for himself was the issue, then they were no different on that score either.
 
@@ -268,7 +268,7 @@ Without a shred of interest in how Heinkel reacted to that, Rowan set off runnin
 
 ***
 
-——Now then, Rowan Segmunt is a Stargazer.
+—Now then, Rowan Segmunt is a Stargazer.
 
 On his honor, let it be said that before becoming a Stargazer—before throwing himself heart and soul into fulfilling his bestowed heavenly command—Rowan too had a personality, hopes, and a life of his own.
 
@@ -280,7 +280,7 @@ Mighty warriors seeking to master their craft just like Rowan, fearsome Witchbea
 
 He studied under numerous schools, slaying each school’s master once he had absorbed their techniques, and even tried to synthesize the many styles he had taken in—only to abandon that too upon realizing it merely ruined the balance of his own swordsmanship.
 
-Quite literally, he walked and walked and walked and walked a blood-soaked path, yet still could not reach the path to the Heavenly Sword, and yearned for it from the depths of his heart until he even contemplated taking his own life——that was when it happened.
+Quite literally, he walked and walked and walked and walked a blood-soaked path, yet still could not reach the path to the Heavenly Sword, and yearned for it from the depths of his heart until he even contemplated taking his own life—that was when it happened.
 
 That was the moment Rowan received his heavenly command and became a Stargazer.
 
@@ -298,7 +298,7 @@ If he had been singled out to reach the Heavenly Sword, there had to be a reason
 
 Thinking so, he tried aiming for the Heavenly Sword himself once again, only to abandon it after blindly slaughtering people and finding it a path blind effort could never reach.
 
-That was not it. Not Rowan himself. ——It need only be Rowan’s seed that reached it.
+That was not it. Not Rowan himself. —It need only be Rowan’s seed that reached it.
 
 Thus, through Rowan Segmunt’s tireless efforts, a vessel capable of reaching the Heavenly Sword—Cecilus Segmunt—was born into the world, and Rowan fulfilled his role.
 
@@ -316,7 +316,7 @@ What remained in the aftermath was a son recognized for his potential to reach t
 
 Confronted with that all too unbearable truth, Rowan nearly turned, this time in earnest, toward the decision to end his own life that he had once been unable to carry out.
 
-Yet——
+Yet—
 
 “Aah.”
 
@@ -334,7 +334,7 @@ Thus, Rowan forgot the grief that would close off his path and vowed anew to pre
 
 Rowan Segmunt—bestowed with a heavenly command, having fulfilled that command by bringing into the world a child who would reach the Heavenly Sword, and freed at last from his duty as a Stargazer.
 
-——Even now, without giving up on the path to reach the Heavenly Sword himself, he keeps pressing forward.
+—Even now, without giving up on the path to reach the Heavenly Sword himself, he keeps pressing forward.
 
 ***
 
@@ -344,7 +344,7 @@ Dead ahead lay the Crystal Palace, the most prominent structure in the imperial 
 
 In all likelihood, the ringleader raising the dead—whom Groovy and Al took to be the problem—was inside the castle too, yet that gave Rowan no reason to slow his stride.
 
-Let it be stated plainly: he was not heading for the Crystal Palace to storm the castle and take the enemy ringleader’s head before anyone else——or to bring the situation under control in any such way.
+Let it be stated plainly: he was not heading for the Crystal Palace to storm the castle and take the enemy ringleader’s head before anyone else—or to bring the situation under control in any such way.
 
 Everything he had told Heinkel was the complete truth; Rowan could not care less whether the Empire was saved or not. As far as he was concerned, the bigger the chaos and calamity, the better.
 
@@ -354,7 +354,7 @@ It was, of course, because of his own flesh-and-blood son, Cecilus Segmunt. Yet 
 
 “That blockhead, letting the Dream Sword and the Fiend Sword out of his hands—what an absurd blunder.”
 
-Grinding his teeth, Rowan pictured in his mind’s eye two swords harboring terrifying power——while magic swords and holy swords of various kinds existed in the world, only ten blades possessed true power.
+Grinding his teeth, Rowan pictured in his mind’s eye two swords harboring terrifying power—while magic swords and holy swords of various kinds existed in the world, only ten blades possessed true power.
 
 Two of those ten were Cecilus’s beloved blades, Dream Sword Masayume and Fiend Sword Murasame, which he had gone and let out of his hands on top of shrinking.
 
@@ -370,7 +370,7 @@ When the shrunken Cecilus returned to his normal size, having no swords would be
 
 Perhaps in the midst of this great, great calamity, Cecilus would even reach the Heavenly Sword. Should that happen, it would be disastrous if Cecilus had no blades in hand.
 
-——Even if Cecilus were to reach the Heavenly Sword, cutting down a Cecilus who lacked his proper blades would never prove that Rowan had reached the Heavenly Sword.
+—Even if Cecilus were to reach the Heavenly Sword, cutting down a Cecilus who lacked his proper blades would never prove that Rowan had reached the Heavenly Sword.
 
 For the sake of that proof, Cecilus had to get his swords back.
 
@@ -388,13 +388,13 @@ Cecilus had agreed to those terms and let the grievously wounded Rowan escape by
 
 And now, that moment was about to loom right before his eyes.
 
-“If the place hasn’t changed——”
+“If the place hasn’t changed—”
 
 Even while holding the seat of the One, Cecilus had spent nearly all of his stipend on swords.
 
 Because of that, he owned no mansion befitting a First General, instead building a shack in the open fields north of the Crystal Palace and living there. If that had not changed, there was a strong chance the two blades, the Dream Sword and the Fiend Sword, were stored inside that shack.
 
-To retrieve them and deliver them to Cecilus, Rowan headed for the far reaches beyond the Crystal Palace——
+To retrieve them and deliver them to Cecilus, Rowan headed for the far reaches beyond the Crystal Palace—
 
 “——!”
 
@@ -402,11 +402,11 @@ Having slipped past the eyes of the corpse folk and bypassed the Crystal Palace,
 
 And that proved to be the right call.
 
-——A tremendous impact plummeted straight from above, its ferocious destructive force caving the main avenue into a circular crater.
+—A tremendous impact plummeted straight from above, its ferocious destructive force caving the main avenue into a circular crater.
 
 The outer wall enclosing the Crystal Palace grounds along the avenue buckled and collapsed, and a billowing cloud of dust and smoke spread like an explosion to blot out his vision; clicking his tongue, Rowan drew his sword.
 
-Severing the smoke in the manner of cloud-cutting, which sent a slash flying far into the distance, he caught sight of the source of the impact beyond it.
+Severing the smoke in the manner of cloud-cleaving, which sent a slash flying far into the distance, he caught sight of the source of the impact beyond it.
 
 It was a slender, tall woman.
 
@@ -418,9 +418,9 @@ Unlike the corpse folk, she did not have black sclerae with golden pupils floati
 
 Yet this was a castle of the dead, a capital of corpses, and by her actions she had to be an enemy of the living.
 
-“And who might you be——”
+“And who might you be—”
 
-“——Iris.”
+“—Iris.”
 
 “…Didn’t expect you to give your name right out of the gate.”
 
@@ -434,10 +434,10 @@ With a look that seemed extraordinarily hung up on that very trifle, the woman w
 
 “Well, well, pardon me, then.”
 
-Closing one eye before the woman making her earnest plea——Iris——Rowan adjusted his grip on his sword.
+Closing one eye before the woman making her earnest plea—Iris—Rowan adjusted his grip on his sword.
 
 Whatever her intentions might be, if she stood in his way, it could not be helped. Above all, retreating before a warrior of this caliber was unthinkable for a swordsman.
 
-Which meant——
+Which meant—
 
-“——The path to the Heavenly Sword remains steep indeed. Yours truly shall cut you down and press on ahead.”
+“—The path to the Heavenly Sword remains steep indeed. Yours truly shall cut you down and press on ahead.”

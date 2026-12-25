@@ -296,7 +296,7 @@ Pressing forward with his train of thought, Subaru probed into what that silence
 
 The “Curse Rule,” which the gladiators of this island feared and which served as the number one reason binding their actions.
 
-At the whim of Governor Gustav, the gladiators carved with the curse mark would have their lives claimed. That deterrent, Subaru suspected, was something Gustav could not actually use.
+At the whim of Governor Gustav, the gladiators carved with the curse seal would have their lives claimed. That deterrent, Subaru suspected, was something Gustav could not actually use.
 
 “I heard about it from Old Man Null and the older veterans who’ve lived here as gladiators for a long time. That before you came here, Gustav-san, the Gladiator Island was a lawless zone where way more people died from injuries and sickness. Yet once you arrived, Gustav-san, the situation changed drastically. Fewer people died.”
 
@@ -366,7 +366,7 @@ In other words—
 
 Ever so slightly, Gustav narrowed his eyes at Subaru’s question.
 
-Four arms rested on the desk, two propping up his chin and the other two laid as if he were hugging the desk. Subaru waited intently for an answer from Gustav of the Multi-Arm clan.
+Four arms rested on the desk, two propping up his chin and the other two laid as if he were hugging the desk. Subaru waited intently for an answer from Gustav of the multi-armed folk.
 
 Now that Subaru had said this much, his intent must have gotten across to Gustav as well.
 
@@ -412,7 +412,7 @@ At that breezy attitude, Subaru let out a heavy sigh.
 
 “How do I put this… Ceci, are you my enemy? Or my ally?”
 
-“Oh my, what a peculiar question! I’m the curious eccentric who went out of his way to fish you and the deer-girl out of the lake, remember? Considering you two might have died without me, doesn’t my stance go without saying?”
+“Oh my, what a peculiar question! I’m the curious eccentric who went out of his way to fish you and the deerkin girl out of the lake, remember? Considering you two might have died without me, doesn’t my stance go without saying?”
 
 “Right, right. So, are you my enemy? Or my ally?”
 
@@ -680,7 +680,7 @@ A boy who looked identical to someone she knew in every way except his height an
 
 Both regarding the shocking background of that black-haired boy as reported by Hiain, and regarding Tanza’s own complicated feelings toward someone like that.
 
-“Lady Yorna…”
+“Yorna-sama…”
 
 Resting a hand against the overlap of her kimono, Tanza thought of her precious master.
 

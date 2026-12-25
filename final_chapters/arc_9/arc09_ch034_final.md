@@ -68,7 +68,7 @@ Petra nodded, still smiling, at the clumsiness of that threat, squeezed out afte
 
 Hugging to her chest, like something precious, the sleeve Meili’s fingers had gently released, Petra then looked around for *Subaru*. It wasn’t as though a phantom could be left behind, of course, but it was a matter of feeling.
 
-When she spotted his translucent back, *Subaru* was gazing out over the Sea of Sand in the distance.
+When she spotted his translucent back, *Subaru* was gazing out over the sea of sand in the distance.
 
 *“If I just had my act together a little more, I wouldn’t have to put him through all this trouble.”*
 
@@ -382,7 +382,7 @@ Garfiel was still unconscious, left in the care of a treatment clinic in the Roy
 
 Murmuring that, Petra worried for Otto, who wasn’t here with them.
 
-No matter what insects or animals he negotiated with, Otto himself had to be there to hear the information they gathered. Because of that, Otto was pursuing Al’s group alone—or more accurately, as a duo alongside his longtime partner, his beloved earth dragon Frufoo.
+No matter what insects or animals he negotiated with, Otto himself had to be there to hear the information they gathered. Because of that, Otto was pursuing Al’s group alone—or more accurately, as a duo alongside his longtime partner, his beloved ground dragon Frufoo.
 
 *“Otto, huh… I’m worried he’ll screw up when it counts, and I dunno how far I can trust him.”*
 
@@ -414,7 +414,7 @@ It was unmistakably the reaction of someone for whom it rang a bell.
 
 “…That reaaally awful, sick feeling… I think it’s probably the Sin Archbishop of Gluttony’s doing.”
 
-“*…Gluttony?*”
+*“…Gluttony?”*
 
 “Blegh~, that’s a nasty feeling~”
 

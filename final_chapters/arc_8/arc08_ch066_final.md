@@ -166,7 +166,7 @@ Subaru shot a flat stare at an Abel who always had a comeback, yet their bickeri
 
 “Heavy defenses just prove there’s something that important hidden inside. Abel! Where in the castle do we aim for?”
 
-“Given that the *stone mass* is being used for this so-called forbidden art, either the treasury housing the true body of Moguro Hagane, the core of the Crystal Palace, or the subterranean sanctuary where sacrifices are offered to bind the *stone mass*. Beside the sanctuary there is also the dungeon… No, never mind that.”
+“Given that the Boulder is being used for this so-called forbidden art, either the treasury housing the true body of Moguro Hagane, the core of the Crystal Palace, or the subterranean sanctuary where sacrifices are offered to bind the Boulder. Beside the sanctuary there is also the dungeon… No, never mind that.”
 
 “————”
 

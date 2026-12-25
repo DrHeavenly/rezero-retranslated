@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch047_jp.md",
   "source_sha256": "92c4fec380343e2c2204fb617f3e366c84a004a90940eea6ebfdf30d0b2d88fd",
   "final_path": "final_chapters/arc_10/arc10_ch047_final.md",
-  "output_sha256": "cde13a82f1b6b5696236fc1b777903c528a7de49ea0a358a4ac981ec2005a4de",
+  "output_sha256": "7b93e6d9674084f3bd4ec7e4b8684dd4769a663086caa1385735ab1a22d86938",
   "reference_sha256": "989b4a3aa87ae00a1f195f0d6dec8834d9bb02eed91088c868d2bf8b3e2bc682",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -79,6 +79,37 @@
         "organization takes the article: “the Six Tongues”"
       ],
       "prior_receipt_sha256": "7435c98cc3290d71b0ebd3392e97bb7e1b391d8668a38c67a39ee75251b95413"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "cde13a82f1b6b5696236fc1b777903c528a7de49ea0a358a4ac981ec2005a4de",
+      "output_sha256": "7b93e6d9674084f3bd4ec7e4b8684dd4769a663086caa1385735ab1a22d86938",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        12,
+        44,
+        77,
+        86,
+        92,
+        106,
+        107,
+        120,
+        138,
+        178,
+        205,
+        224,
+        228
+      ],
+      "findings": [
+        "name様 keeps “-sama” instead of Lady/Lord",
+        "review fix",
+        "嘘の風 is “wind of lies”"
+      ],
+      "prior_receipt_sha256": "a41c20aa8a3d568a70c4c57250ba0a2198feeae656a775b34205bf7f281b9b8c"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch009_jp.md",
   "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
   "final_path": "final_chapters/arc_7/arc07_ch009_final.md",
-  "output_sha256": "78d475e380074edd237de0acc464bb24b05a9d01baf43328b3c4c9f1e9a763cd",
+  "output_sha256": "63cddea6931b5a5aaecff26b02766c4c85c0621fddb244699da74c0835a1704e",
   "reference_sha256": "2c4e1bfbad50a4386d4fed0d08ffe4df6689af6449c5a260bf6228020b1dfc3f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -116,6 +116,25 @@
         "魔獣 is “Witchbeast”"
       ],
       "prior_receipt_sha256": "740a747c184a4ce45dd10b464ede1f73e46bd090530ad565ed0bec2af5ad9c22"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "78d475e380074edd237de0acc464bb24b05a9d01baf43328b3c4c9f1e9a763cd",
+      "output_sha256": "63cddea6931b5a5aaecff26b02766c4c85c0621fddb244699da74c0835a1704e",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        16,
+        26,
+        33
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "8312594578f4ce7499eaa1578ce14b4af62292ee96470ec1e617528cc52cefdc"
     }
   ]
 }

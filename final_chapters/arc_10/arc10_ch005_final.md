@@ -10,7 +10,7 @@ And as for what Reinhard did after that preface, he lightly hoisted up the drago
 
 The scenery outside the window streamed past at breakneck speed, and yet almost none of the shaking could be felt inside the carriage—a double whammy of a visual glitch that had Subaru and Beatrice clinging to each other as he trembled violently.
 
-It wasn’t that he couldn’t understand the principle. In short, what was happening was the same thing as the Divine Protection of Wind Warding that earth dragons possessed. The only problem was that Reinhard, who was manifesting it, was a human being—and was running at a speed so absurd it felt stupid to even bring up common sense.
+It wasn’t that he couldn’t understand the principle. In short, what was happening was the same thing as the Divine Protection of Wind Warding that ground dragons possessed. The only problem was that Reinhard, who was manifesting it, was a human being—and was running at a speed so absurd it felt stupid to even bring up common sense.
 
 “I got put through this once before, y’knooow. You and the others should get a taste of it too, Subaru-onii-san~”
 

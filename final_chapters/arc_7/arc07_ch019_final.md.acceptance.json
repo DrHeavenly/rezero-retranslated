@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch019_jp.md",
   "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
   "final_path": "final_chapters/arc_7/arc07_ch019_final.md",
-  "output_sha256": "21809fd8c50af854512901c99826d6397ed29ec72324cbe9eab574c0dea3c34f",
+  "output_sha256": "532c05164cc693f03164043bf20dad1b90248a679b68c557e8c473f583586dc8",
   "reference_sha256": "64106af9446e3b85ba22952e9b8fbcb52fe9468b709409f73178ec4f2456176f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,24 @@
       "prior_receipt_sha256": "1c1ae5876bb1487110ca8325be4b3256d86be85ff0c6e5e06dbc09cd37bb1ff6",
       "prior_run": "translations/work/Q20261113-arc07_ch019-fresh"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "21809fd8c50af854512901c99826d6397ed29ec72324cbe9eab574c0dea3c34f",
+      "output_sha256": "532c05164cc693f03164043bf20dad1b90248a679b68c557e8c473f583586dc8",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        115
+      ],
+      "findings": [
+        "“axe” spelling"
+      ],
+      "prior_receipt_sha256": "bc3d6ef15263edebacbb1eb89be3834d6507a34ba38ceece19faf21986494f4f"
+    }
+  ]
 }

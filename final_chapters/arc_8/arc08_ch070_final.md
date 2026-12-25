@@ -332,7 +332,7 @@ Using all of those failed ploys as groundwork, the Sphinxes scattered across fiv
 
 “—Activating multilayered magic circle; executing the final ploy. Critical importance.”
 
-It was a plan fundamentally different from the ploy that had sought to blow up the imperial capital by sending the magic core out of control, with the Crystal Palace’s magic crystals as a catalyst. Even in its runaway state, control over the *metia* known as the Crystal Palace had still belonged to its magic core, Moguro Hagane.
+It was a plan fundamentally different from the ploy that had sought to blow up the imperial capital by sending the magic core out of control, with the Crystal Palace’s magic crystals as a catalyst. Even in its runaway state, control over the *Metia* known as the Crystal Palace had still belonged to its magic core, Moguro Hagane.
 
 However, with that magic core lost and the crisis of explosion averted, the Crystal Palace was now in a defenseless state.
 

@@ -20,7 +20,7 @@ Crouching right beside him, she peered in at him and gently wiped his downcast f
 
 “Yeah, I did. Part of it was not wanting you to run into that guy, sure, but I’m glad I had you wait outside just in case. At least I kept you from having to see something like that.”
 
-“Please do not be overly protective. I saw plenty of deaths in the Vollachia Empire. At this point, a little thing like that…”
+“Please do not be overly protective. I saw plenty of deaths in the Vollachian Empire. At this point, a little thing like that…”
 
 “I get that. Still, if you don’t have to be around it, I’d rather you weren’t. When you try to save someone and you’re not strong enough and they die, that kind of thing can’t be helped, but… that was the kind of death nothing good ever comes from touching.”
 
@@ -276,7 +276,7 @@ In the end, right after delivering that parting jab at Subaru, she was led strai
 
 Seeing Ram out of the room, Otto grumbled with drooping brows.
 
-Having gone ahead to the Royal Capital with Emilia, he had been supposed to deliver a detailed report to the royal castle on the Great Disaster in the Vollachia Empire, including the news of Priscilla’s death. On that agenda had also been the future pact between the Empire and the Kingdom entrusted to him by Abel—a major responsibility for both their camp and the Kingdom, and one he must have taken pride in carrying.
+Having gone ahead to the Royal Capital with Emilia, he had been supposed to deliver a detailed report to the royal castle on the Great Disaster in the Vollachian Empire, including the news of Priscilla’s death. On that agenda had also been the future pact between the Empire and the Kingdom entrusted to him by Abel—a major responsibility for both their camp and the Kingdom, and one he must have taken pride in carrying.
 
 Instead, they’d been blindsided from out of nowhere, thrown into a situation no one could possibly have braced for. Even Subaru couldn’t find it in him to tease Otto right now.
 

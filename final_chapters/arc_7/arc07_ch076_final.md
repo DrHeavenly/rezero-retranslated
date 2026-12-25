@@ -244,7 +244,7 @@ She held the conviction and resolve that she must not go on as she was, weak and
 
 And so Rem struggled to move forward. Even if she did not know how, she would do it in her own way.
 
-*“—No one can escape from oneself. Never forget my words, and apply yourself diligently.”*
+*“—No one can escape from themselves. Never forget my words, and apply yourself diligently.”*
 
 There were things she ought to do rather than simply denying her own powerless self.
 
@@ -366,7 +366,7 @@ And yet, Flop knew full well that the man standing before him was not Abel himse
 
 “While I am dreadfully ashamed of my own lack of study, that likeness really is remarkably well done. I suppose that unless the resemblance goes that far, one could never fulfill the role of a body double.”
 
-“If you wag your tongue so carelessly, I shall have no choice but to seal that mouth of yours shut. It is only at the wish of Madelline Eschart, the Flying Dragon General, that you are being sheltered here. Yet between the wish of one general and a whim of mine, which way the scales tip is easy enough to fathom, is it not?”
+“If you wag your tongue so carelessly, I shall have no choice but to seal that mouth of yours shut. It is only at the wish of Madelline Eschart, the Flying Dragon General, that you are being sheltered here. Yet between the wish of one First General and a whim of mine, which way the scales tip is easy enough to fathom, is it not?”
 
 “Mind my tongue—I shall take your warning to heart, indeed I shall! Whether I can put that warning into practice, however, I cannot promise! After all, my feelings inside are terribly complicated right now! There are all sorts of things I want to say to that face of yours!”
 

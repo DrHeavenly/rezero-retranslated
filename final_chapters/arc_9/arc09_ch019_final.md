@@ -94,7 +94,7 @@ And now all of it was being undone by the unexpected initiative of a girl he had
 
 “Man, this world’s got way too many star players way outta my league.”
 
-“I’m telling you, this is no time for jokes!”
+“I’m telling you, this is no damn time for jokes!”
 
 As Aldebaran shrugged and grumbled, Heinkel barked at him—no, Heinkel wasn’t barking at him, he was barking at Yae.
 
@@ -624,7 +624,7 @@ That was why having Yae—who excelled at fighting groups in Aldebaran’s stead
 
 And Yae’s technique was a blessing in another way, too.
 
-“Hey, what are we doing with these guys? …We killing all of ’em?”
+“Hey, what’re we doin’ with these guys? …We killin’ ’em all?”
 
 Before he could even explain that other perk, Heinkel voiced the question.
 

@@ -128,7 +128,7 @@ And it was something Subaru and Al should have noticed before she had to point i
 
 Of course, even if they had noticed, they probably would not have had time to take any precautions. Still, they could have gathered their wits enough to talk over how to respond—
 
-“—Lady Yorna Mishigure is entering.”
+“—Yorna Mishigure-sama is entering.”
 
 Giving them zero breathing room to do even that, the deerkin guide girl announced that their time was up.
 

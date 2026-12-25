@@ -322,7 +322,7 @@ Because Zikr had gone pale as a sheet and buried his face in his hands.
 
 “Are they really that bad? I thought the name sounded like a woman’s, but…”
 
-If that impression was right, she was a woman feared even by Zikr—a man known by the epithet “the Womanizer,” who had behaved like a consummate gentleman even toward Subaru when he was merely dressed as a girl.
+If that impression was right, she was a woman feared even by Zikr—a man known by the epithet “the Woman-Lover,” who had behaved like a consummate gentleman even toward Subaru when he was merely dressed as a girl.
 
 Subaru could not begin to imagine what sort of outrageous eccentric was waiting in the wings, and yet—
 
@@ -346,7 +346,7 @@ And so, for the second time, Subaru’s roar echoed across the conference hall.
 
 ***
 
-“—It appears our course has been settled.”
+“—It appears the discussion has been settled.”
 
 Some time had passed since the bombshell about one of the Nine Divine Generals and Subaru’s roar had rung out. Judging that the discussion had reached its conclusion, Priscilla snapped her fan open with a clack.
 

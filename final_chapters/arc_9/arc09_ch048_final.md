@@ -162,7 +162,7 @@ Though it was no direct answer to Clind’s encouragement, Roswaal voiced it as 
 
 “————”
 
-—Where did the difference lie between Cloud Dragon Mezoreia and Evil Dragon Valgren on the one hand, and Divine Dragon Volcanica on the other? The answer lay in the dragon scales and the dragon halo.
+—Where did the difference lie between Cloud Dragon Mezoreia and Wicked Dragon Valgren on the one hand, and Divine Dragon Volcanica on the other? The answer lay in the dragon scales and the dragon halo.
 
 Mezoreia, still young and midway through growing as a Dragon, and Valgren, who had lost his mental balance and his future when the Dragonkin he had birthed died—neither had been able to cultivate their dragon husks sufficiently, and thus neither had forged the two armors possessed by the Divine Dragon.
 

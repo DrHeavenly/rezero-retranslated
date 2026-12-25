@@ -38,11 +38,11 @@ That raging fury became karma, and that karma was sublimated into technique, rea
 
 —In the figure of Wilhelm clashing with the Divine Dragon, Heinkel glimpsed countless battlefields.
 
-The figure crossing blades in the Watergate City with Theresia van Astrea in the form of her youth.
+The figure crossing blades in the Water Gate City with Theresia van Astrea in the form of her youth.
 
 The figure swinging his sword on the Liphas Plains against that mighty foe, the White Whale, the killer of his wife.
 
-The figure clashing with the three-headed Evil Dragon that ruled the skies of the Commercial City, severing its long, massive necks.
+The figure clashing with the three-headed Wicked Dragon that ruled the skies of the Commercial City, severing its long, massive necks.
 
 The figure clashing in that same Commercial City with the Empire’s strongest, Kurgan of the Eight Arms, carving his name into history.
 
@@ -122,7 +122,7 @@ The Sword Devil’s blade could not wake Louanna.
 
 And without her, Heinkel—Heinkel and all of them—would not be saved.
 
-“It’s not you… not you, Father. It’s me—I’m the one who has to do this.”
+“Not you… It’s not you, Father. It’s me. —This is something I have to do.”
 
 He wanted to curse how weak and sob-choked the voice he had squeezed out sounded.
 

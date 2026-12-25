@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch027_jp.md",
   "source_sha256": "d8b0c8a355a51d7740bd9f174b0dda2196de9019fe27173f75c98a668f9d175c",
   "final_path": "final_chapters/arc_9/arc09_ch027_final.md",
-  "output_sha256": "3ab6489c6996b18edfc3dc0742981772efbbf141d44556f7ad868252911d4879",
+  "output_sha256": "c9245c080869d472cab8ecd23af48a44fad3fdfa3e733f7842d6c64a0204b777",
   "reference_sha256": "d587285fe043a0d1c6ea3fff4944a9eb80ca3287b0cf8c7610d98737bdeb9210",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -131,6 +131,46 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "c8b970da179f30d2f8409c04af112b266c22c14591d5feaee46bfcda70d89bdb"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3ab6489c6996b18edfc3dc0742981772efbbf141d44556f7ad868252911d4879",
+      "output_sha256": "3dfa81eac22b1fb87e47921cb6a95472087ef5a4bd6d187fb9e494712496852b",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        217,
+        265,
+        301,
+        308
+      ],
+      "findings": [
+        "name様 keeps “-sama” instead of Lady/Lord",
+        "review fix",
+        "『龍剣』 is “Dragonblade”",
+        "竜歴石 is “Dragon Stone”"
+      ],
+      "prior_receipt_sha256": "f397209a8e266753188e1e9ab8366c32c993e3bc56f5c7c01e5370fe4ac867f3"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3dfa81eac22b1fb87e47921cb6a95472087ef5a4bd6d187fb9e494712496852b",
+      "output_sha256": "c9245c080869d472cab8ecd23af48a44fad3fdfa3e733f7842d6c64a0204b777",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        297
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "10f27e706ac6f0b0548ae264db91bc9776d29233e0dbf1338167f8db30665f66"
     }
   ]
 }

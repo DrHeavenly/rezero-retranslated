@@ -364,7 +364,7 @@ His resolve that he wouldn’t lose, and must never lose.
 
 “Ceci, something outrageous is about to happen on this island. Most likely, the guys who just arrived from the imperial capital are gonna pull it. While I can’t tell you specifically what it is…”
 
-“Going by how grave you look, it must be an event too ghastly to even speak aloud… A desperate plight for that young deerfolk lady and the members of Bassu’s *unit*. Or perhaps mortal peril is more like it?”
+“Going by how grave you look, it must be an event too ghastly to even speak aloud… A desperate plight for that young deerkin lady and the members of Bassu’s *unit*. Or perhaps mortal peril is more like it?”
 
 “—Hk.”
 
@@ -558,7 +558,7 @@ In the middle level of the isolated island, inside the place called the courtyar
 
 The black bandana and the look of someone playing the amiable young man belonged to the Grim Reaper—Todd. He slowly walked over, watching Subaru give him the finger.
 
-“As you can see, I figured the whole lot on this island were dead and gone, every last one…”
+“As you can see, I figured every last one of ’em on the island was dead…”
 
 Deftly drawing his large knife, Todd looked at Subaru with a dubious frown.
 

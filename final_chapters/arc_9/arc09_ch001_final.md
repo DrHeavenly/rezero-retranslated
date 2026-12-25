@@ -46,7 +46,7 @@ Eugard’s words—the voice of her beloved counting out his blessings one by on
 
 In that ancient age, Eugard, burned by wrath at the loss of his beloved Iris, had in his hatred left behind a wrongful law that triggered far too many tragedies—and the present Emperor of Vollachia, Eugard’s descendant and the man called the Wise Emperor, had promised its abolition.
 
-Lifting the curse surrounding the wolf-folk and the mole-folk had been Iris-Yorna’s dearest wish, and Eugard’s last lingering regret in life—at long last, they could return this world to those who had the right to live in this age.
+Lifting the curse surrounding the wolfmen and the molemen had been Iris-Yorna’s dearest wish, and Eugard’s last lingering regret in life—at long last, they could return this world to those who had the right to live in this age.
 
 And to that end—
 
@@ -64,7 +64,7 @@ Eugard was always right.
 
 Not because Eugard was wise, nor because he was strong. It was because he was a compassionate emperor who could think earnestly of the one standing before him, respect them, and wish for their happiness.
 
-Called the Thorn King and feared more than anyone, Iris-Yorna’s beloved emperor thought earnestly of Iris-Yorna, respected her, and wished for her happiness, all with a love too vast to hold.
+Called the King of Thorns and feared more than anyone, Iris-Yorna’s beloved emperor thought earnestly of Iris-Yorna, respected her, and wished for her happiness, all with a love too vast to hold.
 
 That was why Eugard’s words were always right for Iris-Yorna.
 
@@ -94,23 +94,23 @@ And then—
 
 They exchanged a kiss, passed words of love to one another, and the smile that shaped his lips was the last of it.
 
-That was, in the truest sense, the final curtain on Iris and the Thorn King, a tale begun in an ancient age whose ending had been put off, on and on, all the way until now.
+That was, in the truest sense, the final curtain on *Iris and the King of Thorns*, a tale begun in an ancient age whose ending had been put off, on and on, all the way until now.
 
 ***
 
-—One night had passed since the conclusion of the battle against the Great Disaster that had shaken the entire Vollachia Empire.
+—One night had passed since the conclusion of the battle against the Great Disaster that had shaken the entire Vollachian Empire.
 
-The menace of the corpse soldiers that had raged across every corner of the Empire had been driven back by the unity of its subjects, who upheld the Law of Iron and Blood, and at their forefront had stood the heroic figure of Vincent Vollachia, summit of Vollachia’s sword wolves, raising the Yang Sword high to cross blades head-on with the enemy’s mastermind.
+The menace of the corpse soldiers that had raged across every corner of the Empire had been driven back by the unity of its subjects, who upheld the iron-and-blood code, and at their forefront had stood the heroic figure of Vincent Vollachia, summit of Vollachia’s sword wolves, raising the Yang Sword high to cross blades head-on with the enemy’s mastermind.
 
 Centered on the imperial capital of Lupugana, damage had reached each of Vollachia’s major cities—Fortress City Garkla, Iron-Blood City Glarasia, Demon City Chaos Flame, Cloud-Sea City Mezoreia, and more—yet every single one had escaped catastrophic ruin.
 
-For that reason, even with deep scars left behind, it was the spirit of victory that enveloped the Vollachia Empire.
+For that reason, even with deep scars left behind, it was the spirit of victory that enveloped the Vollachian Empire.
 
 Of course, looking ahead, the leadership could not afford to bask in victory forever. Damage reports poured in one after another from across the realm, along with countless matters requiring the sanction of those in command; as all of it was shared among them, they had no time to sleep.
 
 Among those reports was one piece of news slipped in as though quietly tucked away.
 
-It was the notice of the death of a single woman who had contributed greatly to the Vollachia Empire’s victory in this battle against the Great Disaster, and who had captivated multitudes with her flame-like way of life—
+It was the notice of the death of a single woman who had contributed greatly to the Vollachian Empire’s victory in this battle against the Great Disaster, and who had captivated multitudes with her flame-like way of life—
 
 Hearing that news in a room of the Fortress City that served as temporary headquarters in place of the collapsed imperial capital, Emperor Vincent Vollachia—a man who, whatever the matter, weighed it in an instant and answered at once—fell into a silence quite unlike him, kept his face lowered for a while, and then left behind a single phrase—
 
@@ -202,7 +202,7 @@ Zikr’s brows drooped, and at his answer, Petra lowered her round eyes.
 
 Truth be told, Petra was inwardly thinking *I figured as much* at what Zikr said.
 
-Faced with a massive enemy, the Vollachia Empire had chosen to unite and stand together. Yet once that national crisis—the Great Disaster—was gone, people’s problems snapped right back from the scale of the nation to the scale of the individual. Taking what they lacked, stealing it, and if need be forcing everything through by strength.
+Faced with a massive enemy, the Vollachian Empire had chosen to unite and stand together. Yet once that national crisis—the Great Disaster—was gone, people’s problems snapped right back from the scale of the nation to the scale of the individual. Taking what they lacked, stealing it, and if need be forcing everything through by strength.
 
 The First Generals Zikr had named had gone out to serve as a deterrent against troubles like those.
 
@@ -248,7 +248,7 @@ Seeing Petra’s reaction as she involuntarily did just as he asked, Zikr nodded
 
 “Well… um, yes.”
 
-“It’s the very same thing. I am a General of the Vollachia Empire—the circle of people corresponding to that someone you just pictured is, most likely, wider than yours, Miss Petra. So that is enough.”
+“It’s the very same thing. I am a General of the Vollachian Empire—the circle of people corresponding to that someone you just pictured is, most likely, wider than yours, Miss Petra. So that is enough.”
 
 Closing one eye and laying a hand over his chest, Zikr smiled at Petra. There was no strain in his manner as he said it, nor any hint that he meant to fob her off.
 

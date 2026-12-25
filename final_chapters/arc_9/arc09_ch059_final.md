@@ -50,7 +50,7 @@ Once he had said aloud the sort of thing the Witch would say, it began to seem a
 
 In the first place, he had avoided even remembering the Witch as much as possible. —Yet ever since that woman had died, as if in recoil from all that time, he kept remembering the Witch.
 
-*“—No one can defeat the you I created.”*
+*“—No one can beat the you I created.”*
 
 For a split second, a thought crossed his mind. If this was an archive housing books that chronicled the lives of the dead, then naturally, the Witch’s book must also be somewhere in here.
 
@@ -84,7 +84,7 @@ A foolish star unworthy of salvation, wavering yet again.
 
 Therefore—
 
-“—The stars were bad, that’s all.”
+“—Your stars were bad.”
 
 Using those words to make himself give up, he resumed his halted steps and walked deeper into the archive.
 
@@ -110,7 +110,7 @@ The instant he called out to the muttering back, the other man jumped with an ex
 
 At the reaction of someone so terrible at keeping secrets, he deliberately gave a big shrug.
 
-“Whoa, whoa, you’re way too jumpy. I was just makin’ small talk.”
+“Whoa, whoa, talk about jumpy. I was just makin’ small talk.”
 
 “…Ah, my bad, my bad. Getting caught talking to yourself is pretty embarrassing, y’know?”
 
@@ -146,11 +146,11 @@ As he clicked at the seam of his helm, Beatrice crossed her arms, thoroughly dis
 
 “Nah, don’t sweat it. Beako and I are always flirting whenever we get the chance anyway, and right now, y’know, this archive’s top priority, right?”
 
-“Thanks for all the consideration. No, seriously, jokes aside, let me thank you again. Even just three days—carvin’ out time for my sake couldn’t have been easy. Beako-chan too, sorry for draggin’ bro along. Thanks for comin’ with us.”
+“Thanks for all the consideration. No, seriously, jokes aside, let me thank you again. Even just three days—carvin’ out time for my sake couldn’t have been easy. You too, Beako-chan, sorry for draggin’ bro along. Thanks for comin’ with us.”
 
 “Betty and Subaru are two halves of one whole, so being together is only natural, I suppose. —Furthermore, Betty is not so merciful as to give the same warning over and over, so do mend your ways properly on your own, in fact.”
 
-“Roger, roger. —Sure is a sweetheart, that kid of yours.”
+“Got it, got it. —She’s a kind one, that kid of yours.”
 
 “Yeah, she is.”
 

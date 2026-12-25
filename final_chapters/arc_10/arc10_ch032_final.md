@@ -228,7 +228,7 @@ Before Subaru could say a word, however, Ferris bent at the waist to meet Beatri
 
 With Subaru and Ferris peering into her face, Beatrice waved her hands with a flustered look. It was a cute bit of resistance, yet—
 
-“—The wind of lies is blowing.”
+“—A wind of lies is blowing.”
 
 Narrowing the eye not covered by her eyepatch, Crusch saw right through the lie in an instant.
 

@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T14:36:23.755158+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch024_jp.md",
+  "source_sha256": "65868220db55833134e8c7ba8888fced501187bface45677505fecf2d3a80e01",
+  "final_path": "final_chapters/arc_9/arc09_ch024_final.md",
+  "output_sha256": "02b63c8f57ffe7deb1cec1bed7bdddf353ff0e2682def0dc1b05086107d7a798",
+  "reference_sha256": "b7278948aad1aeaea26442f93c40228dd5312789475adcc4863da7ab964bd2ef",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch024",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "e493c4da5ca5f768b9fbee7cd08bf3884438445c02dbdc67f2dc1a150ea95803",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_4de6f4ad6e1bfeac",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-22T06:35:10.936207+00:00",
+      "source_sha256": "65868220db55833134e8c7ba8888fced501187bface45677505fecf2d3a80e01",
+      "reference_sha256": "2e574e0b506bc5b22233db56bf4fed9737fc4c4578dc8a9cb9df6812aecce549",
+      "output_sha256": "d9f6f3fdf04484f121825152a1afa54ac85bf2f6f62be0ed55cc4f7c4ca898fd",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-27f35828",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T14:36:23.616932+00:00",
+      "source_sha256": "65868220db55833134e8c7ba8888fced501187bface45677505fecf2d3a80e01",
+      "reference_sha256": "b7278948aad1aeaea26442f93c40228dd5312789475adcc4863da7ab964bd2ef",
+      "draft_sha256": "5568eed46e41572d9f88d5b0e1574371bbbe96ef291da64621bc1a1ce0f4bc51",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "64d958f71726552107fb74c18f3bb28eb10f38bd6c878a5085452790a88bad77",
+      "report_sha256": "d58fc6225f7e63adde0c5c72ca178e08d8ed7d5b399dd24328a139ddb25284c0",
+      "changes_reported": 97,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "5568eed46e41572d9f88d5b0e1574371bbbe96ef291da64621bc1a1ce0f4bc51",
+      "prior_receipt_sha256": "98a728430c4a099bc749185ef65ee89b2802f1d0f9eb3467f0d8b9c2c69e2190",
+      "prior_run": "translations/work/arc09-ch024-neon-tasks-cont-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "64d958f71726552107fb74c18f3bb28eb10f38bd6c878a5085452790a88bad77",
+      "output_sha256": "c4a8a65c6b82f384fb9d8e91aeb87e1e198fa428b32c5a34178c1ad0f2561756",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        28,
+        45,
+        47,
+        72,
+        74,
+        78,
+        93,
+        95,
+        99,
+        106,
+        108,
+        122,
+        140,
+        148,
+        160
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "824635df9450e5df63bcf764912377bc9ca54325689cb42e1b974ff861cc8eb9"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c4a8a65c6b82f384fb9d8e91aeb87e1e198fa428b32c5a34178c1ad0f2561756",
+      "output_sha256": "02b63c8f57ffe7deb1cec1bed7bdddf353ff0e2682def0dc1b05086107d7a798",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        84,
+        86,
+        155,
+        162,
+        181
+      ],
+      "findings": [
+        "review fix",
+        "『呪具師』 is “Curse Tool Master”",
+        "ガムレット is “Gamlet”",
+        "地竜 is “ground dragon”",
+        "砂海 is “sea of sand”"
+      ],
+      "prior_receipt_sha256": "112a03df61136185b00b251e67fd6b0b1d2433f4c519fd8db008d1b94f1f9d32"
+    }
+  ]
+}

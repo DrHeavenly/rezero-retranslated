@@ -4,7 +4,7 @@
 
 ***
 
-“For example, if someone else… if I could use the Witch Factor Clind nii-sama holds, does that mean I could *teleport* as much as I want without paying any compensation?”
+*“For example, if someone else… if I could use the Witch Factor Clind nii-sama holds, does that mean I could* teleport *as much as I want without paying any compensation?”*
 
 That had been the very first way to abuse it that came to Petra’s mind when Clind told her about the existence of the Witch Factor of Melancholy and its connection to the Authority of *compression*.
 
@@ -140,7 +140,7 @@ At the hoarse shout striking her eardrums, Petra’s eyes flew wide and she clen
 
 Sure enough, the two from the Felt Camp brought onto the battlefield in an instant—Felt’s retainer Gaston and the fierce-faced pigman known as the Pig King, Doltero—swung their brawny arms, sending Gluttony and Heinkel flying just as each was about to strike.
 
-“Huuuh? For reaaal? You’re kiddin’ meee?”
+“Huuuh? Reaaally? Can that even happeeen?”
 
 Deflecting the punch’s impact with acrobatic agility, Roy lifted his infuriating face, peeling his gaze off Ram—whom he had been fixated on until that moment—and looked toward Petra.
 
@@ -218,7 +218,7 @@ Figdol the Presser was an assassin specializing in burying targets alive with a 
 
 “————!!”
 
-A pack of Wolgarms, the Starving Horse King of the sand sea, and the Guiltylowe famed as the Jet-Black King of the Forest—Roy could scarcely catch his breath from sheer awe at Meili’s skill as she sent out Witchbeast after Witchbeast. He had studied Meili’s technique of commanding Witchbeasts with unbroken horns through his *memories*, yet at the Pleiades Watchtower he had been denied the chance to experience its true worth firsthand, so seeing the real thing had him thrilled out of his mind.
+A pack of Wolgarms, the Starving Horse King of the sea of sand, and the Guiltylowe famed as the Jet-Black King of the Forest—Roy could scarcely catch his breath from sheer awe at Meili’s skill as she sent out Witchbeast after Witchbeast. He had studied Meili’s technique of commanding Witchbeasts with unbroken horns through his *memories*, yet at the Pleiades Watchtower he had been denied the chance to experience its true worth firsthand, so seeing the real thing had him thrilled out of his mind.
 
 “Born with a Divine Protection like that, you must’ve had quite the rollercoaster of a life, huuuh? Come on, tell us what kind of life you’ve lived, Meiliii!”
 

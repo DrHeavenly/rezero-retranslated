@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch056b_jp.md",
   "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
   "final_path": "final_chapters/arc_7/arc07_ch056b_final.md",
-  "output_sha256": "1b625449de3d4e4e0c7b440289e6d63ce0b29c2a3a1a5571c180674c6c383cf4",
+  "output_sha256": "df2c709f2b6e661e79c04c00dea6a188d7c85d3fb37f2d705330bc81680a9f8c",
   "reference_sha256": "b25312ed9fbab13998a619ed3084597d7c116f3b5b34a7f283852fc4b29bad8a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -95,6 +95,23 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "f5c83e617a04e385491a6629132410842b26819b4452244803b93295d1787861"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1b625449de3d4e4e0c7b440289e6d63ce0b29c2a3a1a5571c180674c6c383cf4",
+      "output_sha256": "df2c709f2b6e661e79c04c00dea6a188d7c85d3fb37f2d705330bc81680a9f8c",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        440
+      ],
+      "findings": [
+        "魔剣 is “magic sword”"
+      ],
+      "prior_receipt_sha256": "85bc0597320343bbeb5d3440d8cf0d878e1ea84f7c3d50b436a5e5063c3f872c"
     }
   ]
 }

@@ -78,7 +78,7 @@ Not that Felt had any right to weigh in—she’d never studied the doctrines of
 
 So whatever answer Filore came back with after all the “Hi-yah!” and “Nngh!” sounds coming from behind that door, Felt’s stance for now was to sit back and watch.
 
-“For better or worse, Lady Filore and Heinkel’s actions served as a smokescreen. We used their arrangements to clear the castle gates and ours for this safehouse… Mixing the trails like that should throw our pursuers off.”
+“For better or worse, Filore-sama and Heinkel’s actions served as a smokescreen. We used their arrangements to clear the castle gates and ours for this safehouse… Mixing the trails like that should throw our pursuers off.”
 
 “That’s a relief. It’s all thanks to Filore and Heinkel-san coming for us. Still, Marcos-san, beating Heinkel-san to a pulp like that really was…”
 
@@ -86,7 +86,7 @@ So whatever answer Filore came back with after all the “Hi-yah!” and “Nngh
 
 “You mean you didn’t like the guy and got a little carried away?”
 
-“I mean I knew he was not a man who would stop for anything less. Indeed, even after taking all that, he neither died nor lost consciousness. Even at his worst, he is still an Astrea. …Though I hardly need to tell you that, Lady Felt.”
+“I mean I knew he was not a man who would stop for anything less. Indeed, even after taking all that, he neither died nor lost consciousness. Even at his worst, he is still an Astrea. …Though I hardly need to tell you that, Felt-sama.”
 
 “Tch. Should’ve kept my mouth shut.”
 
@@ -302,13 +302,13 @@ A high, ringing, crystalline voice painted over the bridge’s death throes with
 
 What echoed across the span now was the fragile crackle of freezing air—the guiding hand of absolute ice, sealing shut one mouth to the abyss after another as the tremors opened them in the bridge, forcibly holding it together—
 
-“Honestly! Doing something this awful just to hunt us down…!”
+“Honestly! Doing something this awful just to look for us…!”
 
 As mist-laden wind met the biting chill and sent grains of ice skittering across the bridge, a lovely girl with long silver hair whipping around her—Emilia—narrowed her almond-shaped eyes in open fury.
 
 And then—
 
-“I won’t let you! I’m reaaally angry right now!”
+“I won’t let you! I’m reaaally angry, you know!”
 
 With a thrust of her hand, she sealed the great fissure that had been on the verge of bringing Milesta Dragonback Bridge crashing down.
 
@@ -324,7 +324,7 @@ The huge crack down the middle of the bridge had been plugged with ice, but carr
 
 “Damn it, guess I’ll have to—”
 
-“—Stay here, Lady Felt.”
+“—Stay here, Felt-sama.”
 
 Just as she bent her knees to spring, a massive bulk rocketed forth, leaving its own low voice behind.
 

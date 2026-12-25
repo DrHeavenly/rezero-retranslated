@@ -6,7 +6,7 @@
 
 Lifting his face with a kiseru pipe clamped between his teeth, the strongest shinobi of the city-states murmured languidly.
 
-Letting his already sloped shoulders droop even further, the cross-legged wolfkin—Halibel—sat amid the streaming night scenery, keeping a quiet evening watch atop the roof of the dragon carriage.
+Letting his already sloped shoulders droop even further, the cross-legged wolfman—Halibel—sat amid the streaming night scenery, keeping a quiet evening watch atop the roof of the dragon carriage.
 
 Just moments ago, the linked dragon carriage itself had been targeted.
 
@@ -50,7 +50,7 @@ Even ground dragons, known as humanity’s loyal companions, did not lose their 
 
 As an invention, the linked dragon carriage was impressive, yet perils like this were ever-present. Ground dragons were already creatures of high empathy. If even one panicked, the terror would chain-react in an instant—
 
-“——Hkk!!”
+“—Hkk!!”
 
 The moment that concern crossed Halibel’s mind, a shrill cry rang out, cleaving through the evening gloom.
 
@@ -68,7 +68,7 @@ Because of it, the worst-case scenario—panicked ground dragons abandoning thei
 
 Widening his usually slit-like eyes in a rare display of surprise, Halibel let out a soft “kaka” laugh.
 
-Laughing, the wolfkin shinobi stepped casually off the speeding dragon carriage—into empty air before leaping into the sky.
+Laughing, the wolfman shinobi stepped casually off the speeding dragon carriage—into empty air before leaping into the sky.
 
 To meet the attack head-on. To keep a formidable foe that even the Admirer called troublesome from drawing any closer.
 
@@ -102,7 +102,7 @@ Cracks ran across its imposing frame and broad, outspread wings, while three pai
 
 “A dragon zombie…!!”
 
-“A black dragon with three heads… Could it be Three-Necks Valgren?”
+“A black dragon with three heads… Could it be Three-Headed Valgren?”
 
 “You know what that thing is, Nee-sama?!”
 
@@ -124,13 +124,13 @@ Hearing that the relative of someone close to them had fallen victim to it insta
 
 For the moment, Halibel had moved ahead to hold back that terrifying wicked dragon, yet—
 
-“Um, who might those wolfkin people over there be?”
+“Um, who might those wolfmen over there be?”
 
 Leaning in to peer through the same window with Subaru wedged in the middle, Tanza couldn’t hide her astonishment at the clash unfolding outside.
 
 Her astonished phrasing sounded mistaken, yet wasn’t mistaken at all.
 
-Calling the fighting Halibel “those wolfkin people” was entirely accurate.
+Calling the fighting Halibel “those wolfmen” was entirely accurate.
 
 Because—
 
@@ -260,7 +260,7 @@ That much at least was cause for relief, yet—
 
 Roswaal closed his eyes in quiet appreciation as Otto and Petra calmly picked through his list of possibilities and reached that conclusion.
 
-Their judgment was spot-on. A curse mark of the deadliest variety—one that corroded life itself—could hardly be carved from afar, so it probably wasn’t worth considering at all.
+Their judgment was spot-on. A curse seal of the deadliest variety—one that corroded life itself—could hardly be carved from afar, so it probably wasn’t worth considering at all.
 
 Still, having his whereabouts pinpointed alone was more than troublesome enough.
 
@@ -320,15 +320,15 @@ That was—
 
 “The pain from that wound on your chest…”
 
-“Detestably enough, it must be the Evil Eye of Palladio Manesque, one of my brothers. The wretch died in defeat during the Rite of Imperial Selection, yet it seems he has come back from the grave.”
+“Detestably enough, it must be the magic eye of Palladio Manesque, one of my brothers. The wretch died in defeat during the Rite of Imperial Selection, yet it seems he has come back from the grave.”
 
-“An Evil Eye…! What is its effect?”
+“A magic eye…! What is its effect?”
 
 “In life, all he could do with it was send his voice to someone whose whereabouts he knew, though it appears he has sharpened its precision in death.”
 
 Answering Flop’s question, Vincent recalled the brother whose death he had once brought about.
 
-Among the siblings who had vied for the Imperial throne, Palladio had been one of the more formidable contenders, yet resting on the laurels of his Evil Eye and failing to draw out its full potential had led to his downfall.
+Among the siblings who had vied for the Imperial throne, Palladio had been one of the more formidable contenders, yet resting on the laurels of his magic eye and failing to draw out its full potential had led to his downfall.
 
 Never had Vincent imagined Palladio would rectify that flaw after death—
 
@@ -456,7 +456,7 @@ Without denying Serina’s words, the old man nodded, his eyes so narrow it was 
 
 “Or perhaps she has risen as a corpse soldier to fulfill that cherished ambition at last? If you were to swear your loyalty anew, Lord Chancellor, she might even spare your life.”
 
-“—. Regrettably, both this servant and Lady Lamia stand defeated. That would not befit the ways of the Empire.”
+“—. Regrettably, both this servant and Lady Lamia stand defeated. That would not befit the imperial way.”
 
 As Berstetz slowly shook his head, Serina closed one eye and let out a sigh.
 

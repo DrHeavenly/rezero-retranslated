@@ -376,7 +376,7 @@ Even measured against any of those experiences, however, the indescribable revul
 
 Subaru hugged his small, narrow shoulders and clenched his back teeth as the buzz of wings echoed in his mind.
 
-It was the buzz of wings from the people who had fallen victim to the Authority of the Sin Archbishop of *Lust* back in the Watergate City—the memory of those victims whose bodies had been turned into flies, waiting even now for salvation.
+It was the buzz of wings from the people who had fallen victim to the Authority of the Sin Archbishop of *Lust* back in the Water Gate City—the memory of those victims whose bodies had been turned into flies, waiting even now for salvation.
 
 If just being remade as his younger self felt this wrong, then the tragedy of people remade into entirely different creatures was easily beyond Subaru’s shallow understanding.
 
@@ -430,7 +430,7 @@ Coming right on the heels of that conversation, every pair of eyes in the room s
 
 Subaru went rigid too. Was this the first sign of contact from Olbart, the man who’d brought about their *infantilization*? However—
 
-“—Pardon the early-morning intrusion. I have come as a messenger from Lady Yorna Mishigure.”
+“—Pardon the early-morning intrusion. I have come as a messenger from Yorna Mishigure-sama.”
 
 For that moment alone, the news carried by the voice beyond the door was a disappointment.
 
@@ -454,7 +454,7 @@ On that count, Subaru had to admit that he hadn’t taken the danger seriously e
 
 And in his current shrunken body, Subaru could be as alert as he liked and they’d still be as good as unguarded.
 
-“Pardon the intrusion. I have come to deliver Lady Yorna’s words.”
+“Pardon the intrusion. I have come to deliver Yorna-sama’s words.”
 
 Giving a neat, formal bow as she stepped across the threshold was indeed the young deerkin girl, Tanza.
 
@@ -480,7 +480,7 @@ With quiet tension hanging in the air, everyone waited for Tanza’s next words.
 
 And then—
 
-“Having read your missive, Lady Yorna will deliver her formal reply. Accordingly, she requests that your party present yourselves at the Crimson Lapis Castle.”
+“Having read your missive, Yorna-sama will deliver her formal reply. Accordingly, she requests that your party present yourselves at the Crimson Lapis Castle.”
 
 “…So she really did read it.”
 
@@ -498,7 +498,7 @@ Regardless, it was a relief that one of their two pressing problems looked likel
 
 Which meant the only giant headache left on their plate was their *infantilization*—
 
-“Lady Yorna asks that the master who penned the letter and the honored envoys from yesterday come to the keep.”
+“Yorna-sama asks that the master who penned the letter and the honored envoys from yesterday come to the keep.”
 
 “—Gweh.”
 
@@ -524,11 +524,11 @@ Having delivered the summons for their audience with Yorna, Tanza bowed once mor
 
 “I just want to double-check. The main guest is the person who wrote the letter, and the envoys from yesterday are basically along as a bonus, right? So if for some reason it’s hard for the envoys to make it…”
 
-“Lady Yorna specifically instructed that the envoys be invited as well.”
+“Yorna-sama specifically instructed that the envoys be invited as well.”
 
 “————”
 
-“Within this Demon City, pray see to it that you do not go against Lady Yorna’s word.”
+“Within this Demon City, pray see to it that you do not go against Yorna-sama’s word.”
 
 Spoken in a flat, even voice, Tanza’s parting reminder conveyed an absolute, unshakable resolve.
 

@@ -30,7 +30,7 @@ Seeing Priscilla looking down at Subaru and Abel in that tense room, Taritta wou
 
 “Oh, through my head, you say? You, who had the misfortune to arrive too late even to help your allies in their hour of need?”
 
-“——Hk.”
+“—Hk.”
 
 At the needless provocation, Taritta’s cheeks stiffened, and Priscilla leisurely turned to face her.
 

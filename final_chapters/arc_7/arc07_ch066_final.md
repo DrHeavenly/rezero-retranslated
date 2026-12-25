@@ -60,11 +60,11 @@ When Subaru sounded, for a moment, as though he had no idea what she meant, Tanz
 
 Averting her gaze from Subaru, the girl prefaced her words with an “Excuse me,”
 
-“If possible, I intended to follow your lead, Schwarz-sama. However, if you are not going to take the initiative, then that is another matter. I must return to Lady Yorna’s side.”
+“If possible, I intended to follow your lead, Schwarz-sama. However, if you are not going to take the initiative, then that is another matter. I must return to Yorna-sama’s side.”
 
 “————”
 
-“Even now, I know nothing of what became of Chaos Flame afterward. The only thing I know is that Lady Yorna is safe, since I still have her favor, but…”
+“Even now, I know nothing of what became of Chaos Flame afterward. The only thing I know is that Yorna-sama is safe, since I still have her favor, but…”
 
 As she spoke, Tanza touched her own right eye.
 
@@ -240,11 +240,11 @@ The outer corners of Tanza’s round brows dipped, and her expression turned gri
 
 Naturally, it was a problem she understood without even needing to be told—the Curse Rule.
 
-Every gladiator on the Gladiator Island bore a curse mark. If anyone broke the Curse Rule, he’d been told, the mark would activate and take that person’s life. That was the single biggest reason Gustav continued to reign as Governor and absolute ruler over this Gladiator Island.
+Every gladiator on the Gladiator Island bore a curse seal. If anyone broke the Curse Rule, he’d been told, the mark would activate and take that person’s life. That was the single biggest reason Gustav continued to reign as Governor and absolute ruler over this Gladiator Island.
 
 No one could defy Gustav, and defying him meant losing one’s life.
 
-And even without defying him directly, so long as the curse mark wasn’t dispelled, there was no telling when one’s life might be claimed for violating the Curse Rule.
+And even without defying him directly, so long as the curse seal wasn’t dispelled, there was no telling when one’s life might be claimed for violating the Curse Rule.
 
 Both how to dispel it and the exact details of the Curse Rule were known only to Gustav himself.
 
@@ -384,9 +384,9 @@ Even so, trying to cross the lake in something like a small boat would be thwart
 
 Beside the pondering Subaru, Tanza murmured as she watched the far shore.
 
-Pulling a single carriage, a massive black gale horse slowly crossed over the drawbridge. Outfitted in armor like a warhorse, the gale horse looked quite tough at a glance.
+Pulling a single carriage, a massive black windhorse slowly crossed over the drawbridge. Outfitted in armor like a warhorse, the windhorse looked quite tough at a glance.
 
-Surrounding that carriage were soldiers mounted on smaller gale horses guarding it. Apparently they’d tightened security because the carriage had overturned last time.
+Surrounding that carriage were soldiers mounted on smaller windhorses guarding it. Apparently they’d tightened security because the carriage had overturned last time.
 
 “Oh my, there’s Gustav-san. Looks like he’s greeting them in person!”
 
@@ -406,7 +406,7 @@ As he was checking the state of the drawbridge he had come to see—
 
 Letting out a cracking gasp like that was Hiain, who had been gazing down at the drawbridge alongside Subaru and the others.
 
-—No, what he was looking at wasn’t the drawbridge, but the carriage crossing over it. The carriage drawn by the massive gale horse finished crossing the bridge, and the people inside were made to get out.
+—No, what he was looking at wasn’t the drawbridge, but the carriage crossing over it. The carriage drawn by the massive windhorse finished crossing the bridge, and the people inside were made to get out.
 
 People being handed over to Gustav as gladiators—or more accurately, as gladiator candidates. Looking at their faces, Hiain’s eyes flew wide open.
 

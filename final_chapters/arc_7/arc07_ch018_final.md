@@ -100,7 +100,7 @@ It was the first time he’d called anyone else his *enemy*.
 
 And this *enemy* was an *enemy* that none other than Natsuki Subaru had made by his own actions.
 
-“——Hk”
+“—Hk”
 
 With an audible *clack* of enamel, Subaru ground his back teeth together as hard as he could.
 
@@ -114,7 +114,7 @@ Even if it was nothing more than a bluff, he could not let his mask slip until h
 
 “Husband-kun, hang in there, if you please, husband-kun! Would you like some water?!”
 
-“——Hk, I’m fine. Sorry, Flop-san, didn’t mean to make you worry…!”
+“—Hk, I’m fine. Sorry, Flop-san, didn’t mean to make you worry…!”
 
 Though his pallor and his voice were about as far from *fine* as a human being could get, Subaru repeated the lie to himself as he slowly forced his legs to stand.
 
@@ -390,7 +390,7 @@ That would be—
 
 “—Husband-kun, a scowl like that simply won’t do!”
 
-“——Hk”
+“—Hk”
 
 “When a man has neither a smile nor any composure… wh-what’s the matter? You’ve gone all pale, just like that!”
 
@@ -612,7 +612,7 @@ Behind Medium, sitting further inside the room, Rem widened her eyes at the comm
 
 “Rem!”
 
-“——Hk”
+“—Hk”
 
 Still startled, Rem had a sharp word for Subaru when he came back looking so wild. He didn’t wait to hear the rest. He hurried over to her and wrapped her in his arms.
 
@@ -728,7 +728,7 @@ And as Subaru grew more and more desperate—
 
 “Bote-chin! Ruuun! Or I’ll make you tonight’s dinneeer!”
 
-“——Hkk!!”
+“—Hkk!!”
 
 Drawing both machetes overhead and scraping their flat blades together with a ringing metallic screech, Medium shouted that threat at the top of her lungs.
 
@@ -1016,7 +1016,7 @@ Grimacing, Subaru looked and saw who’d latched onto Todd: Louis. Her blond hai
 
 Todd shook her off and drove his elbow mercilessly into the girl’s face. Louis cried out and went tumbling.
 
-“——Hk, you piece of shiiiit!”
+“—Hk, you piece of shiiiit!”
 
 Seeing Louis struck down, Subaru ground his molars together and shoved upward with every ounce of strength in his body.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch015_jp.md",
   "source_sha256": "6794105b7c971b6c2f5d7e93a986130e18e2b5c4abb5d890de1cfe751e77d976",
   "final_path": "final_chapters/arc_10/arc10_ch015_final.md",
-  "output_sha256": "a9814678eebb4a2762b7b10b3ea226550a2f490d75d545497cbb1feb08ca17c0",
+  "output_sha256": "d158e0082dcf1e86ca50743bc59b218297f774d1857d0a1f34322915dd52db2f",
   "reference_sha256": "a77b7198b71a8391dc923901415645ccce0dbc260e7f3f05f606f0454db01bc7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,43 @@
       "prior_run": "translations/work/arc10-ch015-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a9814678eebb4a2762b7b10b3ea226550a2f490d75d545497cbb1feb08ca17c0",
+      "output_sha256": "a11b4247e66c3ab93c8fd9b0fdae5150e1a0c7c9faa13e71fdb8d9a8925b578a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        119,
+        122
+      ],
+      "findings": [
+        "嘘の風 is “wind of lies”"
+      ],
+      "prior_receipt_sha256": "ce9af4f0b6ca679d5a5d23f0cc2ac61a9ec22afeb5994134bdb6dc9fafad7a00"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a11b4247e66c3ab93c8fd9b0fdae5150e1a0c7c9faa13e71fdb8d9a8925b578a",
+      "output_sha256": "d158e0082dcf1e86ca50743bc59b218297f774d1857d0a1f34322915dd52db2f",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        143,
+        156
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "793777ec039d54ac8ed131e5b68c2c1e821f55ba339c0ff825b4205504f330d6"
+    }
+  ]
 }

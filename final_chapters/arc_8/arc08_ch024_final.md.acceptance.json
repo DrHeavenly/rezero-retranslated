@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch024_jp.md",
   "source_sha256": "9db408ae4564c71efbf168d3b49dc48f022179c1e5f46365a4e2dd24448cde79",
   "final_path": "final_chapters/arc_8/arc08_ch024_final.md",
-  "output_sha256": "337d2fe675c1dd085317d5ec40994df59e3d5f2f05ff4a97190fb4ca62f505c0",
+  "output_sha256": "2a9826ece2b6106894ec9757f656af673441b27a62376f4cb7aedc778ff2da55",
   "reference_sha256": "0113a26b207ecbb0e2cec82c857c58e01934305458845f310b281721de6532b3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,27 @@
       "prior_receipt_sha256": "fed34732ba814967560ee7d6390d42cee67a761d780b2314eb739bc1fe5a873f",
       "prior_run": "translations/work/arc08-ch024-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "337d2fe675c1dd085317d5ec40994df59e3d5f2f05ff4a97190fb4ca62f505c0",
+      "output_sha256": "2a9826ece2b6106894ec9757f656af673441b27a62376f4cb7aedc778ff2da55",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        78,
+        150,
+        185
+      ],
+      "findings": [
+        "城郭都市 is “fortified city”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "6b5f0c8893b26f57ba2da1924d9f4564bf83a4f470e3c564f5938c6142472abd"
+    }
+  ]
 }

@@ -60,7 +60,7 @@ And that was—
 
 Keeping his voice low so Medium would not hear him as she sharpened her focus in his arms, Roswaal sorted through his thoughts and recalled the deeply troubled look on Julius’s face.
 
-Anastasia’s First Knight—the Finest of Knights, whose steadfast sense of duty had led him and his mistress to lend their aid even here in the Vollachia Empire—had provided genuinely useful intelligence regarding the formidable enemy Roswaal and Medium were now challenging together.
+Anastasia’s First Knight—the Finest of Knights, whose steadfast sense of duty had led him and his mistress to lend their aid even here in the Vollachian Empire—had provided genuinely useful intelligence regarding the formidable enemy Roswaal and Medium were now challenging together.
 
 —Originally, whether the battlefield turned out to be the imperial capital or the fortress city, it had been a foregone conclusion that Roswaal would be the one matched against Balleroy Temeglyph.
 
@@ -70,13 +70,13 @@ Roswaal was not devoid of sentiment, yet his habit was always to exclude decisio
 
 Naturally, Roswaal’s facing Balleroy was a purely strategic decision.
 
-It went without saying at this point, but the Vollachia Empire was the Kingdom of Lugunica’s longtime nemesis.
+It went without saying at this point, but the Vollachian Empire was the Kingdom of Lugunica’s longtime nemesis.
 
 While relations among all the Four Great Nations demanded constant vigilance, there was no denying that these two regarded each other as the adversary to watch most closely.
 
 That was precisely why concluding a non-aggression pact with the Empire for the duration of the Kingdom’s Royal Selection had been a historic feat—though it had done nothing to thaw the frigid relations between the two nations.
 
-In short, the Kingdom of Lugunica’s wariness toward the Vollachia Empire as its hypothetical enemy had persisted for years, and countermeasures against its mainstay—the Nine Divine Generals—as well as the flying dragon corps, another force to be guarded against, were continually refined.
+In short, the Kingdom of Lugunica’s wariness toward the Vollachian Empire as its hypothetical enemy had persisted for years, and countermeasures against its mainstay—the Nine Divine Generals—as well as the flying dragon corps, another force to be guarded against, were continually refined.
 
 In those strategy councils, it had already been decided. —That the Kingdom’s mage corps would confront the Empire’s flying dragon corps, and that Roswaal, standing at its pinnacle, would clash with their greatest *Flying Dragon Rider*.
 
@@ -126,7 +126,7 @@ Yet the combat conditions imposed on Roswaal did not permit that premise.
 
 *“Honestly, if our allies start getting picked off one after another from long range, there’s not a damn thing we can do about it. Hold him down somehow so he can’t just keep firing shot after shot!”*
 
-That was the role Subaru had entrusted to Roswaal when dividing up the members of the Save-from-Destruction Squad for the assault on the imperial capital.
+That was the role Subaru had entrusted to Roswaal when dividing up the members of the Save from Ruin Squad for the assault on the imperial capital.
 
 In truth, it was a rational judgment. Roswaal had no intention of claiming himself the top combatant ahead of Halibel or Olbart, yet when it came to maximum range, he was indisputably the best.
 
@@ -184,7 +184,7 @@ Neither Flop nor Miles could lay a finger on her, and even allowing for his own 
 
 Still, he had never in a million years imagined she’d go so far as to block his Magic Bullet.
 
-“——Hkk”
+“—Hkk”
 
 “——. I know, Kariyon.”
 
@@ -286,7 +286,7 @@ He had to find it strange, suspicious—the very fact that he was able to do wha
 
 It was the instant after Balleroy had that thought.
 
-“——Hkk”
+“—Hkk”
 
 With Balleroy peering through his lens, Kariyon kept watch over their surroundings in his place and let out a shrill cry.
 
@@ -394,7 +394,7 @@ A devil of an enemy, conjuring a battlefield beyond all reason.
 
 That was how Balleroy, with sharp, unmistakable hostility, regarded the mage who used Medium as a shield to seal off his tactics.
 
-In the Vollachia Empire, so-called mages were exceedingly rare and valuable.
+In the Vollachian Empire, so-called mages were exceedingly rare and valuable.
 
 Part of it was an inherited difficulty with magic rooted in the land and the ancestry of its peoples, yet ultimately it was because magic did not suit the creed of the imperial people.
 
@@ -416,7 +416,7 @@ He wanted to put a shot straight through that man’s head, through his chest, y
 
 “Kariyon—!”
 
-“——Hkk”
+“—Hkk”
 
 Balleroy slapped his beloved dragon’s back to spur it on, and with a cry the flying dragon beat its wings and picked up speed.
 
@@ -604,7 +604,7 @@ What he needed was a spell that would be new to Balleroy’s eyes, something tha
 
 Accordingly, surmising that this rainbow aurora too had been among the things the Authority of Gluttony had erased from memory, he had accepted the burden and deliberately brought it out for the final phase.
 
-“——Hk”
+“—Hk”
 
 Medium clenched her teeth; both machetes had been torn from her hands, yet she balled her fists tightly, showing no sign of losing her fighting spirit.
 
@@ -614,7 +614,7 @@ In terms of stripping away the opponent’s options, Medium had already done mor
 
 On the road to the imperial capital, Medium had thanked Subaru and Subaru had thanked Medium in return, and Roswaal was entirely of the same mind.
 
-*“What’re you saying, Medium-san? If anyone owes thanks, it’s me. It gives me the chills just thinking about what would’ve happened if I hadn’t met you and Flop-san back there.”*
+*“What’re you talking about, Medium-san? If anyone should be saying thanks, it’s me. Gives me the chills just thinking what would’ve happened if I hadn’t met you and Flop-san back there.”*
 
 Even Roswaal had felt like applauding Subaru’s fine acting as he spoke with that shy grin.
 
@@ -670,7 +670,7 @@ So he had made a mental note to keep one spare Magic Bullet ready at all times, 
 
 That was what had helped him break through the rainbow barrier just now.
 
-“——Hkk”
+“—Hkk”
 
 Roaring, Kariyon burst straight through the rainbow, breaking free of the encirclement even as wounds tore across its entire body.
 
@@ -734,7 +734,7 @@ Shot in the back, blood spilling from his lips, the man was smiling.
 
 Drive a Magic Bullet into that smile, then dive straight after Medium. He wouldn’t let things play out the way his opponent intended—
 
-“——Hkk”
+“—Hkk”
 
 In that instant, Kariyon’s cry snapped Balleroy’s attention back to Medium.
 
@@ -760,7 +760,7 @@ Only a single Magic Bullet dwelt at the tip of Balleroy’s spear, and he had on
 
 “—Ain’t that right, Miles-nii?”
 
-“——Hkk”
+“—Hkk”
 
 His beloved dragon’s cry overlapped his whispered call like absolution.
 

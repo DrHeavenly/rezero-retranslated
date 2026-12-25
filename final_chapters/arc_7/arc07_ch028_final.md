@@ -536,7 +536,7 @@ The implication of Abel’s words hit Subaru, and his eyes widened. At that reac
 
 And then—
 
-“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Wicked Elder, Olbart Dunkelken. The White Spider, Chisha Gold. The Lion Knight, Goz Ralphon. The Cursed Tool Master, Groovy Gamlet. The Polychrome, Yorna Mishigure. The Steel-Folk, Moguro Hagane. And the Flying Dragon General, Madelline Eschart.”
+“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Wicked Elder, Olbart Dunkelken. The White Spider, Chisha Gold. The Lion Knight, Goz Ralphon. The Curse Tool Master, Groovy Gamlet. The Polychrome, Yorna Mishigure. The Steel-Folk, Moguro Hagane. And the Flying Dragon General, Madelline Eschart.”
 
 “————”
 

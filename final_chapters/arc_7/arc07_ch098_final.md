@@ -22,7 +22,7 @@ That was hardly a fitting thing for a spirit arts user to say. The remark drew n
 
 Though this was a fact prone to inviting misunderstanding and not explicitly codified in writing, the uses for the mana housed within a human body were not limited to magic alone.
 
-Just as it was used in spirit arts, curse arts, and the activation of certain *Meteors*, no small number of a warrior’s martial arts were built upon mana as their foundation.
+Just as it was used in spirit arts, curse arts, and the activation of certain *Metias*, no small number of a warrior’s martial arts were built upon mana as their foundation.
 
 For a first-rate warrior in particular, it was only natural to use mana to strengthen one’s own body.
 
@@ -194,7 +194,7 @@ Each of those four attributes has a clear purpose that makes it easy to picture 
 
 While strictly speaking a mistaken understanding, the fact that such an image has taken root is also a major factor in why the magic of both attributes has seen so little development to this day.
 
-And surprising though it may sound, the one that keeps getting written off as a dud, as useless, more than any other is the *Yang attribute*—that very power to enhance abilities.
+And surprising though it may sound, the one that keeps getting written off as a dud, as useless, more than any other is the *Yang affinity*—that very power to enhance abilities.
 
 Once they learn what Yang magic mainly does, plenty of people would probably want to ask why it has such a reputation.
 
@@ -378,7 +378,7 @@ The black-haired boy he was supposed to have smashed flat together with his wind
 
 A frame even larger than Gudda’s own, and four thick, brawny arms—with the great shields held in those hands, the man had caught the single blow—no, both blows—of Gudda’s iron clubs head-on.
 
-Even factoring in the physical abilities of the Multi-Arm clan, at that astonishing sight, Gudda’s breath caught in his throat.
+Even factoring in the physical abilities of the multi-armed folk, at that astonishing sight, Gudda’s breath caught in his throat.
 
 Into that split second of stillness slipped—
 
@@ -434,7 +434,7 @@ A convergence of coincidences you could even say was possible only in this time 
 
 A miracle that could only be brought about by those who acknowledged Natsuki Subaru—no, Natsuki Schwarz—as their center, were regarded by him as comrades from the bottom of his heart, and believed from the bottom of their hearts that he was their comrade.
 
-—The Yang-attribute enhancement was cast on Subaru alone, and through the effect of *Cor Leonis* he shared it with every single comrade acting alongside him.
+—The Yang-affinity enhancement was cast on Subaru alone, and through the effect of *Cor Leonis* he shared it with every single comrade acting alongside him.
 
 He misused the power of the *Little King*—originally meant to share wounds, to share burdens—and wielded, together with the comrades who supported the king, a power the king couldn’t handle alone.
 

@@ -22,7 +22,7 @@ He had intended to discuss their next course of action with Emilia, Abel, and th
 
 Looking out the window of the speeding dragon carriage at the scenery streaming past, thinking of the imperial capital receding behind them, Subaru appealed to Abel.
 
-He hadn’t heard the details. Still, when they were in a tight spot in the walled city, Priscilla had come rushing to their aid, quite literally flying there, probably to protect Abel.
+He hadn’t heard the details. Still, when they were in a tight spot in the fortified city, Priscilla had come rushing to their aid, quite literally flying there, probably to protect Abel.
 
 Even in their exchanges afterward, sharp as blades pointed at one another though they were, there had seemed to be a certain ease between two people who knew each other’s minds well.
 
@@ -74,7 +74,7 @@ It seemed to be an extraordinarily potent support effect, persisting even on the
 
 “It’s more than just Tanza. The effect is still working on the lot who joined us from the demon city, I suppose.”
 
-“That means First General Yorna, the one using that secret art, has to be alive. That is why worrywart Emmy can stay calm without flailing around.”
+“That means First General Yorna, the one using that secret art, has to be alive. That is why worrywart Emily can stay calm without flailing around.”
 
 “Right, that’s why I’m not flailing around. And it’s the exact same thing with Priscilla.”
 
@@ -132,9 +132,9 @@ Fully aware of that himself, Al had still cooperated earnestly with Subaru. Even
 
 Eyes bulging, Subaru dredged up a foul-tasting memory from the depths of his mind.
 
-Heinkel was the man who had shattered the almost companionable mood in Priestella, the Watergate City. Come to think of it, he had seemed to be with Priscilla and her people, but finding out he was in the Empire too came as a shock.
+Heinkel was the man who had shattered the almost companionable mood in Priestella, the Water Gate City. Come to think of it, he had seemed to be with Priscilla and her people, but finding out he was in the Empire too came as a shock.
 
-He was so self-centered and selfish that Subaru would have sworn Heinkel would never want to come to a place like the Vollachia Empire. And yet.
+He was so self-centered and selfish that Subaru would have sworn Heinkel would never want to come to a place like the Vollachian Empire. And yet.
 
 “But that Heinkel-san is missing too…”
 
@@ -150,7 +150,7 @@ Still, the outcome of his having taken part in that battle left Subaru with mixe
 
 A citizen of the Kingdom of Lugunica and the father of Reinhard, the Sword Saint—that was Heinkel.
 
-That such a man had been swept up in a war in the Vollachia Empire and might even have lost his life left a bitter taste in Subaru’s mouth, even though he and Heinkel weren’t close.
+That such a man had been swept up in a war in the Vollachian Empire and might even have lost his life left a bitter taste in Subaru’s mouth, even though he and Heinkel weren’t close.
 
 No matter what, Subaru had to return to the Kingdom with every single one of his precious comrades.
 
@@ -168,11 +168,11 @@ Rising to his feet and raising a single index finger to draw everyone’s attent
 
 “Yes. —Our objective has been fulfilled. Once we enter the fortress city of Garkla, we will head north from there, pass through the Kararagi City-States, and return to the Kingdom of Lugunica.”
 
-Right here in the Vollachia Empire in the midst of an unprecedented crisis, standing before the Vollachian Emperor whose nation faced the peril of ruin, Otto declared it without hesitation.
+Right here in the Vollachian Empire in the midst of an unprecedented crisis, standing before the Vollachian Emperor whose nation faced the peril of ruin, Otto declared it without hesitation.
 
 ***
 
-“—Natsuki-san and Emmy, please remain silent.”
+“—Natsuki-san and Emily, please remain silent.”
 
 Spoken before Subaru and Emilia could utter a word, it knocked the wind right out of their sails.
 
@@ -186,7 +186,7 @@ With the imperial capital reduced to such devastation and Priscilla and Yorna’
 
 “Ram…!”
 
-“Giving me those needy eyes will not work, Emmy. Even you must understand. We only avoided losing anyone by sheer luck. Going any further is far too dangerous.”
+“Giving me those needy eyes will not work, Emily. Even you must understand. We only avoided losing anyone by sheer luck. Going any further is far too dangerous.”
 
 Speaking in place of Subaru and Emilia, who had been ordered to keep quiet, Ram voiced her full agreement with Otto.
 
@@ -312,7 +312,7 @@ Right before Subaru and the others reached the battlefield, that single blast co
 
 “Yes! I don’t know the specifics, but I think it would’ve gotten much worse!”
 
-“Emmy, it’s about time you lowered your volume, I suppose.”
+“Emily, it’s about time you lowered your volume, I suppose.”
 
 Between the tag-team assault from Subaru and Emilia, plus Serina—and, as it turned out, Berstetz too—lending covering fire, Goz’s lips trembled visibly.
 
@@ -416,7 +416,7 @@ At Emilia’s dignified, courageous call, Abel’s dark eyes turned to look at h
 
 Silently prompted, Emilia’s thin lips parted.
 
-“Roughly how many people live in the Vollachia Empire altogether?”
+“Roughly how many people live in the Vollachian Empire altogether?”
 
 “—The civil war over this past month must have reduced the number considerably, yet prior to that, roughly fifty million.”
 
@@ -490,7 +490,7 @@ Besides, if Subaru let Roswaal sweet-talk him into going along here, what would 
 
 “Ram, please…”
 
-“…Emmy, do you not have at least some argument to persuade Ram?”
+“…Emily, do you not have at least some argument to persuade Ram?”
 
 “All I want is to do my very best to help everyone… so please.”
 
@@ -514,7 +514,7 @@ However—
 
 “Otto, I’m begging you…!”
 
-“Trying the same emotional appeal as Emmy? Unfortunately, I am not like Ram-san. I do not do anything so foolish as signing a contract without knowing the price to be paid.”
+“Trying the same emotional appeal as Emily? Unfortunately, I am not like Ram-san. I do not do anything so foolish as signing a contract without knowing the price to be paid.”
 
 “Beako, you ask him too…!”
 
@@ -560,7 +560,7 @@ At the same time, the shock on the faces of the Empire’s people was even great
 
 And Goz, shock plastered across his face, flung both arms wide as though the world were ending.
 
-“Please wait, Your Excellency!! Requesting cooperation from the Kingdom… such a thing! There is no precedent for it in the Sacred Vollachia Empire!!”
+“Please wait, Your Excellency!! Requesting cooperation from the Kingdom… such a thing! There is no precedent for it in the Sacred Vollachian Empire!!”
 
 “What does precedent matter? By that logic, is there any precedent for a pathetic emperor having the imperial capital seized by insolent curs and retreating with his tail between his legs like this? A trivial fixation.”
 
@@ -576,7 +576,7 @@ Stated flatly, it left Goz staring wide-eyed in stunned silence. Looking straigh
 
 “Y-Your Excellency…”
 
-“Anything that could keep those fangs from sinking in—all of it is an ‘enemy’ under the iron-and-blood law laid down by this Vincent Vollachia. Answer carefully, Goz Ralphon.”
+“Anything that could keep those fangs from sinking in—all of it is an ‘enemy’ under the iron-and-blood code laid down by this Vincent Vollachia. Answer carefully, Goz Ralphon.”
 
 “————”
 
@@ -618,7 +618,7 @@ Snorting at the reactions of the smiling Serina and Berstetz, whose eyes had nar
 
 Then, gazing at Emilia, who was blinking in surprise—
 
-“You heard what was said, Royal Selection candidate. The Vollachia Empire formally requests the cooperation of the Kingdom of Lugunica to bring this crisis to an end. —Lend us your strength.”
+“You heard what was said, Royal Selection candidate. The Vollachian Empire formally requests the cooperation of the Kingdom of Lugunica to bring this crisis to an end. —Lend us your strength.”
 
 “…Um, Abel. I really want to help you, too. But I reaaally don’t know anything about this Royal Selection candidate business. Nothing at all…”
 
@@ -642,7 +642,7 @@ Abel waited for her to start over, a faint furrow in his brow, and Emilia cleare
 
 “I’m Emilia—just plain Emilia. One of the Royal Selection candidates to decide the next ruler of the Kingdom of Lugunica. And right now, one person who wants to help an empire in danger.”
 
-“—This is a formal request. The Vollachia Empire does not seek aid from foreigners, much less from one bearing heavy responsibility. Therefore, should this fact become public, it will give you a tailwind in your own bid for the Kingdom’s throne…”
+“—This is a formal request. The Vollachian Empire does not seek aid from foreigners, much less from one bearing heavy responsibility. Therefore, should this fact become public, it will give you a tailwind in your own bid for the Kingdom’s throne…”
 
 “Jeez! All of that stuff can wait till later! What I want to do right now is this!”
 
@@ -670,7 +670,7 @@ And so, with Abel answering in his own inimitable fashion, the two nations agree
 
 ***
 
-—And so, Emilia and Abel shook hands, etching a historic moment between the Kingdom of Lugunica and the Vollachia Empire, and yet—
+—And so, Emilia and Abel shook hands, etching a historic moment between the Kingdom of Lugunica and the Vollachian Empire, and yet—
 
 “Um, Otto-san, how does that sound…?”
 

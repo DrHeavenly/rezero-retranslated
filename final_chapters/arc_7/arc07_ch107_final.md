@@ -28,7 +28,7 @@ True precocity meant the boy before his eyes, whereas his own had been nothing m
 
 After posing the question, the boy held him in the steady gaze of those black eyes.
 
-Both the black hair that looked as though it had been cut out of shadow and the black eyes were physical traits that could hardly be called common even in the Vollachia Empire, home to so many diverse races. Though his eye color differed, Chesha too had been born with black hair and was often teased over it, so he could sympathize.
+Both the black hair that looked as though it had been cut out of shadow and the black eyes were physical traits that could hardly be called common even in the Vollachian Empire, home to so many diverse races. Though his eye color differed, Chesha too had been born with black hair and was often teased over it, so he could sympathize.
 
 Or rather, presuming to sympathize would surely be the height of insolence.
 
@@ -42,7 +42,7 @@ And that was—
 
 That was his name, and the title attached to it was the station into which he had been born.
 
-The black-haired boy—Vincent—was a biological son of Drizen Vollachia, the Emperor who ruled this Vollachia Empire, an existence granted a share in the possibility of one day standing at the pinnacle of the Empire.
+The black-haired boy—Vincent—was a biological son of Drizen Vollachia, the Emperor who ruled this Vollachian Empire, an existence granted a share in the possibility of one day standing at the pinnacle of the Empire.
 
 Granted, he had at least twenty brothers and sisters who had been given the exact same qualification, yet that could never dilute the noble blood of the boy before his eyes.
 
@@ -114,7 +114,7 @@ Even so, when the boy asked in that high-handed way whether Chesha could die for
 
 If his spirit broke and his pride in who he was died, then even if he kept his life, he might as well be dead.
 
-He was not particularly fond of the ways of the Vollachia Empire, yet in that one respect, he too was a man of the Empire.
+He was not particularly fond of the ways of the Vollachian Empire, yet in that one respect, he too was a man of the Empire.
 
 Therefore, he had no regrets about this answer either.
 
@@ -238,7 +238,7 @@ Unable to grasp the meaning of that remark, Chesha tilted his head.
 
 Looking at Vincent, whose face seemed to say that explained everything in full, it finally clicked for Chesha.
 
-This precocious boy, who freely wielded stratagems that put adults to shame and demonstrated the qualities of a prince of the Vollachia Empire to the fullest, was still twelve years old after all.
+This precocious boy, who freely wielded stratagems that put adults to shame and demonstrated the qualities of a prince of the Vollachian Empire to the fullest, was still twelve years old after all.
 
 —Because he innocently expected the people around him to be just as clever as he was.
 
@@ -542,7 +542,7 @@ Because of his impossible-to-hide brilliance, Vincent Abellux was targeted as a 
 
 When the dust settled, however, just as the initial predictions had suggested, Vincent fought his way through the Imperial Selection Ceremony with overwhelming strength, living up to the expectations others had placed on him and the reputation he had built.
 
-Having slaughtered all of his brothers and sisters and donned the Vollachia Empire’s crown of blood, Vincent Abellux—no, the seventy-seventh Emperor, Vincent Vollachia—was born.
+Having slaughtered all of his brothers and sisters and donned the Vollachian Empire’s crown of blood, Vincent Abellux—no, the seventy-seventh Emperor, Vincent Vollachia—was born.
 
 On the bloodstained road Vincent had walked and in the great river of blood Vincent had made, there was surely some trace of the work of Chisha and Cecilus, who had acted as his subordinates.
 
@@ -566,9 +566,9 @@ He had become Emperor. And he would never permit the Emperor a single moment of 
 
 —No, there was just one person with whom he could share a moment when he was not the Emperor.
 
-“When you asked for a way to keep Lady Priska alive, this one doubted his own ears.”
+“When you asked for a way to keep Priska-sama alive, this one doubted his own ears.”
 
-On the premise that no one else was eavesdropping, Chisha gave voice to the greatest secret of the Empire, one that had arisen in this Vollachia Empire and in which he himself was an accomplice.
+On the premise that no one else was eavesdropping, Chisha gave voice to the greatest secret of the Empire, one that had arisen in this Vollachian Empire and in which he himself was an accomplice.
 
 Simultaneously with the conclusion of the Imperial Selection Ceremony, the birth of the new Emperor had been proclaimed.
 
@@ -592,7 +592,7 @@ Vincent Abellux became Emperor, while Priska Benedict became another existence b
 
 He lacked any ingrained conditioning to revere authority or tradition for its own sake.
 
-While paying them a certain measure of respect and acknowledging their value, he was under no delusion that they were supreme. And in the Vollachia Empire, that way of thinking carried the day.
+While paying them a certain measure of respect and acknowledging their value, he was under no delusion that they were supreme. And in the Vollachian Empire, that way of thinking carried the day.
 
 Therefore—
 
@@ -678,9 +678,9 @@ It was an exchange of light banter where neither of them was entirely serious, y
 
 Judging by that, it seemed Chisha Gold’s standing and the role demanded of him would not change even now that Vincent had become Emperor—
 
-“—Whereas the way of being of the Sacred Vollachia Empire may well change, it seems.”
+“—Whereas the way of being of the Sacred Vollachian Empire may well change, it seems.”
 
-Already, the radiance of the Yang Sword, the absolute symbol of the Vollachia Empire, had been betrayed.
+Already, the radiance of the Yang Sword, the absolute symbol of the Vollachian Empire, had been betrayed.
 
 Now that the Imperial Selection Ceremony, which had continued unbroken since the founding of the nation, had ended in a way it never had before, everything that followed would surely take a very different shape as well.
 
@@ -698,7 +698,7 @@ Because he was all too aware that it was the bad influence of his friend, Cecilu
 
 The revival of the old Nine Divine Generals system, and the resetting of the ranks of the Imperial nobility.
 
-Vincent swept away those whose high positions had become empty formalities propped up by history alone, and made sure the Vollachia Empire, under its banner of the *wolf pierced by a sword*, upheld its defining principles at home and abroad.
+Vincent swept away those whose high positions had become empty formalities propped up by history alone, and made sure the Vollachian Empire, under its banner of the *wolf pierced by a sword*, upheld its defining principles at home and abroad.
 
 Uprooting the way of the previous Emperors, who had mindlessly believed the unwritten law that the strong were absolutely right and left the country to fall into ruin, he brought to light the original ideal of why the strong were meant to be revered.
 
@@ -740,7 +740,7 @@ Then again—
 
 Some people never changed their fundamental nature in the slightest, even after gaining high station and even as the Empire’s way of being transformed.
 
-Yet Cecilus possessed that original ideal from the most ancient of times—the reason why “the strong” had earned universal respect from everyone in the Vollachia Empire.
+Yet Cecilus possessed that original ideal from the most ancient of times—the reason why “the strong” had earned universal respect from everyone in the Vollachian Empire.
 
 Everyone across the Empire knew full well that the boy enjoyed no personal popularity, had no personality that could win everyone over, and was hardly someone anyone would look up to as an example.
 
@@ -816,7 +816,7 @@ Knitting his already furrowed brows even tighter, Chisha gave Ubilluk a chance t
 
 Receiving that prompt, Ubilluk prefaced his words with “Like I said,”
 
-“What is coming is ruin, First General Chisha. The Great Disaster is a devastating move that will bring down the Vollachia Empire. That which brings about a ruin where not even the light of the sun can reach. Hooowever…”
+“What is coming is ruin, First General Chisha. The Great Disaster is a devastating move that will bring down the Vollachian Empire. That which brings about a ruin where not even the light of the sun can reach. Hooowever…”
 
 “————”
 
@@ -1020,7 +1020,7 @@ The journals that had once come up in conversation, yet which Chisha had never h
 
 “Your Excellency, everything you have done until now—”
 
-Meeting Chisha when he was still Chesha Trim, walking alongside him, building their history together, picking up Cecilus, stepping into the Imperial Selection Ceremony, defying his own way of being for the very first time to save Priska Benedict’s life, and blazing a new path as Emperor of the Vollachia Empire.
+Meeting Chisha when he was still Chesha Trim, walking alongside him, building their history together, picking up Cecilus, stepping into the Imperial Selection Ceremony, defying his own way of being for the very first time to save Priska Benedict’s life, and blazing a new path as Emperor of the Vollachian Empire.
 
 Every single step of Vincent Vollachia’s journey had been—
 
@@ -1238,7 +1238,7 @@ And then—
 
 “The ruin the Great Disaster will bring upon us… Some Great Disaster. It is laughable, I should say.”
 
-Billed as a great calamity and apparently set to trample this Vollachia Empire underfoot and plunge it into collapse, the Great Disaster was, from Chisha’s perspective, a laughable joke.
+Billed as a great calamity and apparently set to trample this Vollachian Empire underfoot and plunge it into collapse, the Great Disaster was, from Chisha’s perspective, a laughable joke.
 
 What marked the beginning of that Great Disaster was the death of Vincent Vollachia.
 
@@ -1246,9 +1246,9 @@ A Great Disaster that could not even begin unless Vincent died—did that not me
 
 It has to steer clear of Vincent Vollachia, and it calls itself ruin? The Great Disaster?
 
-—The seventy-seventh Emperor of the Sacred Vollachia Empire, Vincent Vollachia.
+—The Seventy-Seventh Emperor of the Sacred Vollachian Empire, Vincent Vollachia.
 
-“His Excellency *is* the Vollachia Empire. Trampling across the land after His Excellency is gone and calling that ruin is a side-splitting farce of the highest order.”
+“His Excellency *is* the Vollachian Empire. Trampling across the land after His Excellency is gone and calling that ruin is a side-splitting farce of the highest order.”
 
 In a manner of speaking almost like Cecilus’s, he mocked the yet-unseen Great Disaster.
 

@@ -302,9 +302,9 @@ Yet in this situation fighting Madelline and Mezoreia, even that was difficult.
 
 The reason she had created an ice barrier with Icicle Line was not only to keep Mezoreia from getting outside, but also to limit the space in which Emilia was dropping the temperature.
 
-The idea had come from Petra. Almost all earth dragons were weak to the cold. If flying dragons and water dragons shared the same roots as earth dragons, maybe they were weak to the cold too.
+The idea had come from Petra. Almost all ground dragons were weak to the cold. If flying dragons and water dragons shared the same roots as ground dragons, maybe they were weak to the cold too.
 
-In reality, unlike earth dragons, the cold resistance of flying dragons that flew high in the chilly sky and water dragons that swam through cold water varied, but if she made it cold enough to make up for that mistaken assumption, the difference wouldn’t matter.
+In reality, unlike ground dragons, the cold resistance of flying dragons that flew high in the chilly sky and water dragons that swam through cold water varied, but if she made it cold enough to make up for that mistaken assumption, the difference wouldn’t matter.
 
 And as things stood, the extreme cold Emilia was generating had long since surpassed that threshold.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch040_jp.md",
   "source_sha256": "098ea0952be4db8be97c5e1234854ba3abca25729b966c6b15ecf10a59928a7a",
   "final_path": "final_chapters/arc_9/arc09_ch040_final.md",
-  "output_sha256": "d37381eddebd1aac7b87ae262cee804f583fc644085fc7b2fb882beaa76f5cdd",
+  "output_sha256": "d79300efcc205117cfe69196646ab971e490496020bb3cf02321a2dce24ad779",
   "reference_sha256": "99df81046b55d65a67a07a1ba82f96787299977ce711f8446de7ef73275dba09",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -75,6 +75,23 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "21cb7136ee97e562df26e1ed37983404e4e3d5bae54afecd0c67468287271c8d"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d37381eddebd1aac7b87ae262cee804f583fc644085fc7b2fb882beaa76f5cdd",
+      "output_sha256": "d79300efcc205117cfe69196646ab971e490496020bb3cf02321a2dce24ad779",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        10
+      ],
+      "findings": [
+        "review fix"
+      ],
+      "prior_receipt_sha256": "8ba5bc4f66842b880cd10aa02a3eecd34944e23c09a75ebe49711ad37df064a6"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch049_jp.md",
   "source_sha256": "fe0d491396303abcc083ec4238b728593681fb502ec0315b0824723dc42111c0",
   "final_path": "final_chapters/arc_8/arc08_ch049_final.md",
-  "output_sha256": "7b232ad44d61fee5ab9d1b9050da00f1122d2219371406e33fc41e2c4c65611f",
+  "output_sha256": "547a23dabc6f5d4d9bcade3d67e7985c1aaceb24a0d4c2f459eab4d5ed13a90a",
   "reference_sha256": "ebae79cd3f6e3d003e62479c51ff251fe43863b447e6d635bf49f9779f23a21c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -77,6 +77,48 @@
         "屍人 is “corpse soldier”, not “undead” or “zombie”"
       ],
       "prior_receipt_sha256": "57bdab6d3ebc457d8c29936914456e45abf668e5611c0cc01ee72dcca8365f45"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7b232ad44d61fee5ab9d1b9050da00f1122d2219371406e33fc41e2c4c65611f",
+      "output_sha256": "e4d569a2a1950a1e9935ffafc5c37212c061bc3185cdf7f070b7e1bac8078842",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        14,
+        46,
+        49,
+        68,
+        119,
+        147
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "『呪具師』 is “Curse Tool Master”",
+        "『邪剣』 is “Fiend Sword”",
+        "呪具 is “curse tool”"
+      ],
+      "prior_receipt_sha256": "651523793dea44f7ff5f749a8293bf1c4ecabf12fd8f4aa714307c0809d1b24e"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e4d569a2a1950a1e9935ffafc5c37212c061bc3185cdf7f070b7e1bac8078842",
+      "output_sha256": "547a23dabc6f5d4d9bcade3d67e7985c1aaceb24a0d4c2f459eab4d5ed13a90a",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        48
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "da1ec94aef7e28babadc4d8b6f5d0ab740dbb4c68934d8bcc0fd42b822bf4545"
     }
   ]
 }

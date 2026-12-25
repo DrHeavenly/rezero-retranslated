@@ -308,7 +308,7 @@ Heinkel Astrea, who had traveled beside him, was an unfortunate man never once c
 
 Rowan Segmunt, by contrast, was a man who had been chosen over and over for things that could only be obtained by being chosen—and had become unfortunate precisely as a result.
 
-Rowan had a cherished wish. Something he had never stopped seeking. A prayer he had hungered after without end.
+Rowan had a cherished dream. He had something he had never stopped seeking. He had a prayer he had never stopped thirsting for.
 
 To reach the Heavenly Sword, he had endured every hardship, carried out every necessary deed, and burned with a starvation to achieve it no matter what demon or monster people called him.
 
@@ -534,4 +534,4 @@ Then, slamming his fists powerfully together in front of his chest—
 
 “—I’ll lend ya a hand, old man! Like they say, ‘The stones of Quain don’t get lifted alone’!!”
 
-—With a beastly roar, Garfiel Tinsel, vanguard of the Save-the-Vollachian-Empire-from-Destruction Squad, let out a battle cry as he opened battle against the Cloud Dragon.
+—With a beastly roar, Garfiel Tinsel, vanguard of the Save the Vollachian Empire from Ruin Squad, let out a battle cry as he opened battle against the Cloud Dragon.

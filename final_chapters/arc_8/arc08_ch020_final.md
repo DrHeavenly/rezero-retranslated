@@ -296,7 +296,7 @@ Leaving the pair’s usual bickering aside, Beatrice continued.
 
 “The oddity Garfiel noticed was the difference in the zombies’ durability, I suppose. Some zombies fell to a single arrow, while others stayed lively even with ten arrows stuck in them. That difference, in fact.”
 
-“But couldn’t it just be that some of those *zom-bies* are stronger than others? Like how I’m stronger than Subaru, so maybe it’s a difference like that.”
+“But couldn’t it just be that some of those *zombies* are stronger than others? Like how I’m stronger than Subaru, so maybe it’s a difference like that.”
 
 “That was not it, I suppose. With two corpse soldiers about as far apart in strength as Subaru and Anastasia, we saw a difference of one arrow versus ten or so, in fact.”
 
@@ -632,4 +632,4 @@ At the sight of the two drunks, one holding a katana and the other a knight’s 
 
 “You bastards! Don’t you dare sit around getting blind drunk while the whole damn Empire’s in danger, you pieces of shit!!”
 
-So roared Groovy Gamlet, the *Curse Tool Maker*, with thoroughly righteous indignation.
+So roared Groovy Gamlet, the *Curse Tool Master*, with thoroughly righteous indignation.

@@ -628,7 +628,7 @@ As she spoke, placing the *kiseru* between her lips, a lustrous light passed thr
 
 It struck Subaru right in the chest, and he felt terribly ashamed of himself. —Hearing Yorna’s words just now, he could tell his impression of her was changing dramatically.
 
-*“She is a deeply affectionate person. She loves her allies and hates her enemies. —The lover of all who live in the Demon City.”*
+*“She is a very loving person. She loves her allies and hates her enemies. —The lover of all who live in the Demon City.”*
 
 Yesterday, when he had asked Tanza about Yorna, the deerkin girl had answered like that.
 

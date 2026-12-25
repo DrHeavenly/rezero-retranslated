@@ -90,7 +90,7 @@ Reinhard, who ought to have taken the Dragon’s breath head-on, had leaped unsc
 
 *“Not even a burn?! Never mind how not cute that is—how does that even work?!”*
 
-“I borrowed the power of the Dragon Sword. This blade will not perish even should the day come when the world itself does. That is how it is made. With it, I deflected the attack.”
+“I borrowed the power of the Dragonblade. This blade will not perish even should the day come when the world itself does. That is how it is made. With it, I deflected the attack.”
 
 *“By that answer, it’s still you that’s crazy, not the sword! And that doesn’t explain why you’re not burned, either!”*
 
@@ -116,7 +116,7 @@ That had to be avoided at all costs.
 
 Meanwhile, as Aldebaran clung to the battlefield, Reinhard—who had been trading blows with the Dragon—broke off once, leaping far back to open up some distance, and murmured those words.
 
-Resting a hand on the hilt of the Dragon Sword without even breathing hard, the Sword Saint wore an earnest expression; facing him, *Aldebaran*, likewise showing no sign of exhaustion, growled, “Huh?”
+Resting a hand on the hilt of the Dragonblade without even breathing hard, the Sword Saint wore an earnest expression; facing him, *Aldebaran*, likewise showing no sign of exhaustion, growled, “Huh?”
 
 In response, Reinhard shook his head with a “No,” and went on.
 
@@ -134,7 +134,7 @@ Having hit upon the right answer and proven his insight, Reinhard continued.
 
 “——?”
 
-*“No, no no, no no no, you’ve got every right to say it. Just like you said, mister, I can’t pilot this body all that well yet. So if you’re thinking,* hey, isn’t he kinda weak?, *there’s not a single thing weird about that. Only—”*
+*“No, no no, no no no, you’ve got every right to say it. Just like you said, mister, I can’t pilot this body all that well yet. So if you’re thinking, ‘Hey, isn’t he kinda weak?’ there’s not a single thing weird about that. Only—”*
 
 At Reinhard’s guileless doubt, *Aldebaran* cut himself off. Then, across a Dragon’s profile far too unlike a human’s, he nonetheless broke into an unmistakable grin.
 
@@ -232,7 +232,7 @@ He wasn’t optimistic enough to think Al Shario couldn’t be stopped.
 
 In fact, the Blue Lightning—regarded as the Sword Saint’s equal—had accomplished the outrageous feat of cleaving a falling star with a single swing of his blade during that decisive battle at the imperial capital.
 
-That star-cleaving had been the combined result of Cecilus’s swordsmanship and the power of the Dream Sword, and Aldebaran didn’t think Reinhard—unable to draw the Dragon Sword—could do the same.
+That star-cleaving had been the combined result of Cecilus’s swordsmanship and the power of the Dream Sword, and Aldebaran didn’t think Reinhard—unable to draw the Dragonblade—could do the same.
 
 Still, while that might be grounds for a moment’s ease, it was never a reason to underestimate him.
 
@@ -322,7 +322,7 @@ Unleashed from an incomplete state, the Dragon’s breath was a pale shadow of i
 
 “I cannot condone such methods…!”
 
-Spinning around, Reinhard unfastened the Dragon Sword, sheath and all, and cleaved the breath aside head-on.
+Spinning around, Reinhard unfastened the Dragonblade, sheath and all, and cleaved the breath aside head-on.
 
 Reinhard raised his voice in righteous indignation, and the anger that filled his chest was because *Aldebaran* had unleashed an attack that caught his supposed ally Aldebaran in the crossfire.
 
@@ -344,7 +344,7 @@ His whole body rattled by the impact, Aldebaran clung to a ridge on the Dragon�
 
 And then—
 
-“I urge you to surrender. I do not wish to cut you down.”
+“I advise you to surrender. I do not wish to cut you down.”
 
 “Don’t hold out on me, hero. I’m gonna win anyway—your stars were bad.”
 
@@ -456,11 +456,11 @@ Because a steam explosion was neither simple fire nor water, the scheme had been
 
 “—That is enough.”
 
-Generating thunderclouds from the temperature differential of fire and water magic, then applying wind and earth magic to coat the Dragon Sword in electrical charge. By the principle of a lightning rod—except with nowhere to escape—bolts of lightning rained down upon Reinhard.
+Generating thunderclouds from the temperature differential of fire and water magic, then applying wind and earth magic to coat the Dragonblade in electrical charge. By the principle of a lightning rod—except with nowhere to escape—bolts of lightning rained down upon Reinhard.
 
 Even Reinhard couldn’t outrun the true speed of lightning. Bolts reminiscent of Cecilus’s superhuman sword-speed witnessed so many times in the Empire struck erratically, piercing Reinhard.
 
-Reinhard completely nullified this with the Divine Protection of Thunderclouds; the lightning failed to catch Reinhard, yet it caught the Dragon Sword, and the blade took on a powerful magnetism.
+Reinhard completely nullified this with the Divine Protection of Thunderclouds; the lightning failed to catch Reinhard, yet it caught the Dragonblade, and the blade took on a powerful magnetism.
 
 Turning that against him, Aldebaran advanced to the next prepared plan—using that magnetism, he pinned Reinhard’s movements with the iron sand sleeping abundantly in the sea of sand, driving an attack into the fatal opening.
 
@@ -536,7 +536,7 @@ Receiving it, Aldebaran drew a breath, held it, and continued.
 
 At that declaration spoken almost on a whim, Reinhard came.
 
-The distance between them vanished in an instant; despite being in the worst possible condition in a sea of sand choked with Miasma, ignoring every bit of poor footing with the Divine Protection of Sand-Play, empowered by the night through the Divine Protection of the Night Sky, the Sword Saint—bearing the undrawable Dragon Sword at his waist—closed in straight ahead.
+The distance between them vanished in an instant; despite being in the worst possible condition in a sea of sand choked with Miasma, ignoring every bit of poor footing with the Divine Protection of Sand-Play, empowered by the night through the Divine Protection of the Night Sky, the Sword Saint—bearing the undrawable Dragonblade at his waist—closed in straight ahead.
 
 “—!!”
 
@@ -550,7 +550,7 @@ A single shot capable of gouging out the vast sea of sand forever, radiating out
 
 In a split second, a single flash rivaling the Dragon’s breath split the white light cleanly in two from head-on.
 
-What did it was Dragon Sword Reid, swung all the way from bottom to top while still resting in its sheath. Without the legendary blade ever touching the air, Reinhard severed the Dragon’s breath through the indestructible strength of the sheath and his own sheer sword-might.
+What did it was Dragonblade Reid, swung all the way from bottom to top while still resting in its sheath. Without the legendary blade ever touching the air, Reinhard severed the Dragon’s breath through the indestructible strength of the sheath and his own sheer sword-might.
 
 Yet right into that opening—
 
@@ -668,7 +668,7 @@ If he took it squarely.
 
 “—Divine Protection of Second Coming.”
 
-His blood-gushing right arm hanging limp at his side, clutching the Dragon Sword in his left hand, Reinhard had once again caught the railgun blast aimed at his center with the sheath.
+His blood-gushing right arm hanging limp at his side, clutching the Dragonblade in his left hand, Reinhard had once again caught the railgun blast aimed at his center with the sheath.
 
 Unable to bear the impact, his footing had been torn away, yet he had avoided a fatal wound—no, wrong. He hadn’t been torn away; he had leaped backward in sync with the railgun to disperse its lethal force.
 
@@ -686,9 +686,9 @@ It made contact with the flying Reinhard, shattering the Sword Saint’s life to
 
 “—Divine Protection of Bleeding.”
 
-In that split second, the tip of the Dragon Sword was jammed into the singularity, tearing the black orb apart by brute force.
+In that split second, the tip of the Dragonblade was jammed into the singularity, tearing the black orb apart by brute force.
 
-The Dragon Sword, said to be indestructible by anyone. Its durability was proven beyond a shadow of a doubt—yet Reinhard’s left arm, gripping the Dragon Sword as it churned the singularity, was destroyed.
+The Dragonblade, said to be indestructible by anyone. Its durability was proven beyond a shadow of a doubt—yet Reinhard’s left arm, gripping the Dragonblade as it churned the singularity, was destroyed.
 
 His right arm by the railgun, his left arm by the singularity—both of Reinhard’s arms had been damaged.
 
@@ -698,7 +698,7 @@ At this rate—
 
 “—Divine Protection of Arrow Striking.”
 
-The very next instant, planting his toes on the sand torn apart by the railgun and the singularity, Reinhard, both blood-soaked arms hanging limp, flicked the fallen Dragon Sword up with his foot—and kicked it flying.
+The very next instant, planting his toes on the sand torn apart by the railgun and the singularity, Reinhard, both blood-soaked arms hanging limp, flicked the fallen Dragonblade up with his foot—and kicked it flying.
 
 *“—Guh.”*
 
@@ -712,7 +712,7 @@ And then—
 
 Looking down at Aldebaran sprawled on the dirt, the blood-drenched Reinhard declared it.
 
-Both arms hanging limp at his sides, the Sword Saint stood beside the Dragon Sword planted at his feet, checking *Aldebaran*—collapsed with his eyes rolled back—before turning his gaze to Aldebaran.
+Both arms hanging limp at his sides, the Sword Saint stood beside the Dragonblade planted at his feet, checking *Aldebaran*—collapsed with his eyes rolled back—before turning his gaze to Aldebaran.
 
 Having driven him this far, having done all this, and still, he lost.
 

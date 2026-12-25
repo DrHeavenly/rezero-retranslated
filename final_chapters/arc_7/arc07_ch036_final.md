@@ -12,7 +12,7 @@ Besides, looking out at that exact same view, Subaru himself was more than a lit
 
 Subaru swallowed audibly, giving away his astonishment without meaning to.
 
-Back in Lugunica, he had been blown away by the picturesque beauty of the Watergate City of Priestella, and here in Vollachia he had already been impressed by the stark differences in architectural style. Yet the sight of the Demon City looming before his eyes hit Subaru with a shock completely unlike either of those.
+Back in Lugunica, he had been blown away by the picturesque beauty of the Water Gate City of Priestella, and here in Vollachia he had already been impressed by the stark differences in architectural style. Yet the sight of the Demon City looming before his eyes hit Subaru with a shock completely unlike either of those.
 
 In Subaru’s understanding, a city was a collective built for large numbers of people to live together, which meant some unified style or set of rules ought to govern its buildings as well.
 
@@ -140,7 +140,7 @@ First and foremost, what jumped out the moment they entered the city was a sheer
 
 The one-eyed gatekeeper had left quite an impression on his own, yet once inside the city walls, Subaru was quickly made to realize that the man did not even stand out among the locals.
 
-Starting with the more familiar types, all manner of beastkin walked the streets—not just catkin and dogkin, but rabbitkin and lionkin as well, races divided sharply between the petite and the towering.
+Starting with the more familiar types, all manner of beastmen walked the streets—not just catkin and dogkin, but rabbitkin and lionkin as well, races divided sharply between the petite and the towering.
 
 A group of reptile-like lizardkin had opened a shop, and there were multi-armed folk with arms aplenty. Another group had such strangely long hair that Subaru couldn’t tell whether it was fashion or a racial trait.
 
@@ -166,7 +166,7 @@ The sheer variety of races living shoulder to shoulder without holding back was 
 
 With their spines held straight and tall, everyone proudly showed the world what race they belonged to.
 
-Beastkin did not file down their claws or fangs, lizardkin did not polish their scales, and those deemed strange and misshapen did not cover their faces or bodies with cloth. —To Subaru, it was a strikingly fresh sight.
+Beastmen did not file down their claws or fangs, lizardkin did not polish their scales, and those deemed strange and misshapen did not cover their faces or bodies with cloth. —To Subaru, it was a strikingly fresh sight.
 
 “You asked earlier what sort of law holds sway in this place, did you not?”
 
@@ -460,7 +460,7 @@ Never, so long as one side kept tearing up the ground every time the other tried
 
 Those bitter, sentimental reflections were cut short when an attendant appeared in the waiting room and spoke.
 
-Stepping inside was the same girl who had guided them here—a deerkin girl with a pair of large deer antlers growing from her head, a half-beastkin whose features aside from those antlers remained largely human.
+Stepping inside was the same girl who had guided them here—a deerkin girl with a pair of large deer antlers growing from her head, a half-beastman whose features aside from those antlers remained largely human.
 
 Looking to be in her mid-teens, the slender girl was dressed in a kimono-like garment, her long hem brushing the floor as she led Subaru and the others onward.
 
@@ -474,7 +474,7 @@ Seeing a few people here and there in kimonos, beginning with their young guide,
 
 In any event, Subaru and the others followed their guide on their best behavior and were ushered into the audience chamber where they would meet Yorna.
 
-“Please wait here. —Lady Yorna will be with you shortly.”
+“Please wait here. —Yorna-sama will be with you shortly.”
 
 “Yes, thank you very much. …Oh my?”
 
@@ -486,7 +486,7 @@ That none of those figures was the lady of the castle, Yorna, was obvious from t
 
 “Those people over there are…”
 
-“Like yourselves, they are guests who have requested an audience with Lady Yorna. Lady Yorna is given to whims, so she said she would receive you all at once.”
+“Like yourselves, they are guests who have requested an audience with Yorna-sama. Yorna-sama is given to whims, so she said she would receive you all at once.”
 
 “Er…”
 
@@ -506,7 +506,7 @@ Indeed, while Subaru did not know the details of the letter he had brought, ther
 
 Because he did not know what kind of person Yorna was, how she would react to the letter was a complete unknown. Though at the very least, Abel had assured him that once she read the letter, she would not treat them poorly.
 
-“Please wait inside the hall. Lady Yorna will be with you.”
+“Please wait inside the hall. Yorna-sama will be with you.”
 
 Paying no heed to Subaru and Al whispering back and forth, the guide girl gave a polite bow and withdrew.
 

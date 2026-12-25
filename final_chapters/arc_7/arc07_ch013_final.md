@@ -178,7 +178,7 @@ And then—
 
 Lifting his right arm, he stared at the missing sleeve and the bare limb extending from it as he murmured.
 
-The ugly black markings that had risen across Subaru’s right arm. They were a lasting aftereffect of his encounter with a Sin Archbishop of the Witch Cult in the Watergate City of Priestella, but now they were gone without a trace.
+The ugly black markings that had risen across Subaru’s right arm. They were a lasting aftereffect of his encounter with a Sin Archbishop of the Witch Cult in the Water Gate City of Priestella, but now they were gone without a trace.
 
 —Those black markings had healed the mangled ruin of his right arm.
 

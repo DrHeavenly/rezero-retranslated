@@ -60,7 +60,7 @@ Put in terms of the human body, a group’s commander was the head or the heart.
 
 In that sense, it was the enemies who kept strictly to their role as the battlefield’s *blood vessels* who determined the flow of the battle. Eliminating them took top priority.
 
-“It’d be easy to say ‘Even women and children on a battlefield are fair game,’ but that’d leave the residents of the imperial capital catching way too much of the fallout. Besides, that’s a bit too convenient, isn’t it?”
+“It’d be easy to say, ‘Women and children? This is a battlefield.’ But that’d be awfully unfair to the residents of the imperial capital who just got caught in the middle. Besides, that’s a bit too convenient, ain’t it?”
 
 Exchanging words he ought not to be exchanging, Todd sized up his opponents.
 
@@ -100,7 +100,7 @@ All of them were targets he ought to kill while he had the chance—that was Tod
 
 —Otto Suwen frequently found himself cursing his own carelessness.
 
-The fact that Natsuki Subaru and Rem had vanished without a trace, landing them in the predicament of coming all the way to the Vollachia Empire like this, was the prime example, yet there were plenty of other points for self-reflection besides.
+The fact that Natsuki Subaru and Rem had vanished without a trace, landing them in the predicament of coming all the way to the Vollachian Empire like this, was the prime example, yet there were plenty of other points for self-reflection besides.
 
 What Petra had chided him for just moments ago was also a matter demanding deep reflection.
 
@@ -114,7 +114,7 @@ Of course, gathered intelligence would go to waste if it couldn’t be applied w
 
 Far too few people really understood just how much Otto’s work was contributing on this battlefield, yet Otto did not care about recognition.
 
-In any case, nothing that happened inside the Vollachia Empire could be leaked to the outside world at all.
+In any case, nothing that happened inside the Vollachian Empire could be leaked to the outside world at all.
 
 Had this taken place inside the Kingdom of Lugunica, it might have been worth publicizing openly, yet recognition for achievements in the Empire was nothing more than an unnecessary danger. Therefore, recognition was secondary.
 
@@ -142,7 +142,7 @@ However, the crux of information warfare lay in how one obtained the intelligenc
 
 Yet the man before his eyes was different.
 
-“It’d be easy to say ‘Even women and children on a battlefield are fair game,’ but that’d leave the residents of the imperial capital catching way too much of the fallout. Besides, that’s a bit too convenient, isn’t it?”
+“It’d be easy to say, ‘Women and children? This is a battlefield.’ But that’d be awfully unfair to the residents of the imperial capital who just got caught in the middle. Besides, that’s a bit too convenient, ain’t it?”
 
 The true intent of the man who had appeared before Otto and the girls like this was obvious—aiming not for the main camp where Abel handled the gathered intelligence, but for Otto and the others who gathered it.
 
@@ -434,7 +434,7 @@ Petra’s scream trailed on as she watched the man’s merciless axe being drawn
 
 Strictly speaking, Medium did think about all sorts of things.
 
-She was always worried about her big brother Flop O’Connell, and at the same time she trusted him. Hearing that he had been taken away from the walled city had filled her with enough shock and worry to nearly burst her chest, yet her own body had shrunk too, and if her brother found out about that, he would surely be in a frantic tizzy himself.
+She was always worried about her big brother Flop O’Connell, and at the same time she trusted him. Hearing that he had been taken away from the fortified city had filled her with enough shock and worry to nearly burst her chest, yet her own body had shrunk too, and if her brother found out about that, he would surely be in a frantic tizzy himself.
 
 So she figured they were even when it came to worrying about and trusting each other.
 

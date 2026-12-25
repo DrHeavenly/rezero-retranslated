@@ -298,7 +298,7 @@ The regret that one could have done more torments a person far worse than an unr
 
 It was not her life. Even so, the magnitude of losing one of one’s four limbs was not hard to imagine.
 
-The closest example was Al himself, a one-armed man who had lost his left arm. And back in the Watergate City of Priestella, Ricardo had lost an arm while confronting *Gluttony* in the heat of battle.
+The closest example was Al himself, a one-armed man who had lost his left arm. And back in the Water Gate City of Priestella, Ricardo had lost an arm while confronting *Gluttony* in the heat of battle.
 
 It was a terribly shocking event, yet it was not a tragedy so distant that it could never happen. Rather, for those who placed themselves upon the battlefield, it might be more accurate to say this kind of tragedy is close at hand.
 

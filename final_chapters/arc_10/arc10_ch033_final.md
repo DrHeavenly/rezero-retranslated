@@ -300,7 +300,7 @@ In silence.
 
 In silence.
 
-“What are you mumbling about, I suppose? Come on, this way—don’t go getting lost, in fact.”
+“What are you mumbling about, I suppose? Come on, this way—don’t get lost, in fact.”
 
 “Uwoaaaah—!!”
 
@@ -370,7 +370,7 @@ Still, letting that become noise was bad. In truth, it seemed related to the cur
 
 However—
 
-“—A wind of falsehood is blowing.”
+“—A wind of lies is blowing.”
 
 “Urgh…! It’s hard to explain! It’s not unrelated, it’s just, like, an allergic reaction when something bad happens!”
 

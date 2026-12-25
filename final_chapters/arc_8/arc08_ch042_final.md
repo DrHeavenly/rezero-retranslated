@@ -332,7 +332,7 @@ So saying, Sphinx once again struck the tip of her glowing staff firmly against 
 
 —Within the pale, translucent orb appeared a vision of the imperial capital beyond the dungeon walls.
 
-Was it the same sort of principle by which a communication mirror reflected what lay beyond its glass? Sensing spellwork far too grandiose for mere farsight, Priscilla narrowed her eyes against the glow.
+Was it the same sort of principle by which a Conversation Mirror reflected what lay beyond its glass? Sensing spellwork far too grandiose for mere farsight, Priscilla narrowed her eyes against the glow.
 
 Sphinx had told her to pay attention, yet—
 
@@ -390,7 +390,7 @@ All that was there was the sobbing plea of a girl who, into a slender frame bari
 
 How it had entered inside her, he could not say, yet—
 
-“From the look of things, did you swallow something bad? —You really are a handful.”
+“By the look of things, did you put something bad in your mouth? —Really, you are such a handful.”
 
 “————”
 

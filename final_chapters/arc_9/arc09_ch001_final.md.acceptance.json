@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch001_jp.md",
   "source_sha256": "1f2248c6ec92039686d98d9343e9a388b6562f597b5a3d9efbeaf09bf0760029",
   "final_path": "final_chapters/arc_9/arc09_ch001_final.md",
-  "output_sha256": "1015705d64e4b35ec89330d04ceb64c1ca8c48ae9c01147970866c735b645292",
+  "output_sha256": "067771a0f58e2efe0512f31319e83fef5f5f756cb0a7e5461c9a7a9cf406f9da",
   "reference_sha256": "427a8d265dfb93aeb3757cb1c63c0f49ada803c4fe2e1470b8478ba941cdb6ce",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,36 @@
       "prior_run": "translations/work/arc09-ch001-neon-tasks-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1015705d64e4b35ec89330d04ceb64c1ca8c48ae9c01147970866c735b645292",
+      "output_sha256": "067771a0f58e2efe0512f31319e83fef5f5f756cb0a7e5461c9a7a9cf406f9da",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        24,
+        33,
+        48,
+        50,
+        51,
+        53,
+        56,
+        102,
+        125
+      ],
+      "findings": [
+        "review fix",
+        "『茨の王』 is “King of Thorns”",
+        "帝国 is the Vollachian Empire",
+        "狼人 / 土鼠人 are “wolfman/wolfmen” and “moleman/molemen”",
+        "鉄血の掟 is “iron-and-blood code”"
+      ],
+      "prior_receipt_sha256": "d4e4133164a694d418fd9ca37d6b3c02a4ce011764c6e479b9bdd545093b6cb2"
+    }
+  ]
 }

@@ -12,7 +12,7 @@ The reason Subaru entrusted Garfiel with leading the vanguard and had him pin Me
 
 Capable of retreating high into the sky and unleashing breath attacks from extreme range, a *Dragon* was something none but a handful of combatants with off-the-charts fighting strength could survive even a single hit from.
 
-Having those attacks spammed from above and getting wiped out without being able to do a thing would be the worst possible tactic for the Squad to Save the Vollachian Empire from Ruin to face. —Garfiel had been tasked with shutting that option down.
+Having those attacks spammed from above and getting wiped out without being able to do a thing would be the worst possible tactic for the Save the Vollachian Empire from Ruin Squad to face. —Garfiel had been tasked with shutting that option down.
 
 Even so, pinning down Mezoreia didn’t mean it would be smooth sailing from there on out.
 
@@ -70,7 +70,7 @@ The very same voice that had called Gaoran’s name rattled off another string o
 
 The sheer speed made it sound almost as though he were just listing off every name that popped into his head, yet that was not the case. Every single one belonged to someone who had lived a real, distinct life.
 
-They were the names of the corpses leaping out one after another to block the Squad to Save the Empire from Ruin as it advanced through the imperial capital—
+They were the names of the corpses leaping out one after another to block the Save from Ruin Squad as it advanced through the imperial capital—
 
 Though their features and very state of being had changed beyond recognition from when they were alive, the black-haired Emperor—Vincent Vollachia—identified every last one without a single mistake, lighting the path for *Star-Eating* to devour.
 
@@ -220,7 +220,7 @@ At present, Subaru and his group were in the northwest of the imperial capital�
 
 There was no telling how much more dependable Garfiel could grow in such a short span of time, and the ones who had infiltrated through the oversized landmark he’d carved out were Subaru & Beatrice with Spica, paired with the mismatched master-and-retainer duo of Abel and Jamal—a lineup that looked sorely lacking in raw combat power on paper, yet it was the optimal deployment.
 
-With any other combination, the Squad to Save the Empire from Ruin’s operation would fail without a doubt.
+With any other combination, the Save from Ruin Squad’s operation would fail without a doubt.
 
 Even having managed to put this formation into place, however, they were still only standing at the starting line.
 
@@ -354,11 +354,11 @@ Hence—
 
 Forgetting his pain in the rush of fighting spirit and exhilaration, determined to answer unyielding trust, the boy burned every ounce of his body and soul to challenge a myth.
 
-“Let the spectators in the heavens bear witness as well—to which of us the world shall choose.”
+“Let the spectators in the heavens bear witness as well. —See which of us the world chooses.”
 
 Affecting a sing-song cadence, wearing a feigned smile, dancing along the border between what was like him and what was not, the lightning bolt in childlike form slashed into a swelling second sun with stubborn refusal to yield.
 
-“—At last. At last, my wish to see you once more has been granted.”
+“—At last. At last, I have been granted the chance to see you once more.”
 
 Her voice carrying a joy she could not fully hide, the deer-antlered girl in a kimono arrived bringing snow in her wake, rushing to the crisis of the precious person she had longed to reunite with.
 

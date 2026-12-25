@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch068_jp.md",
   "source_sha256": "4b97085dfb8d39a4565877a3bd7d4b98db2f85160c7821379f19a29906956662",
   "final_path": "final_chapters/arc_8/arc08_ch068_final.md",
-  "output_sha256": "8c7f92652d99e9f6f04db6ccd0ea70b8276b4aab1133127faea122eb2bc17f6c",
+  "output_sha256": "3e7e7c0498b2b0ebb049a23dff5e383f36985026f6b2475d8ecef438c5cade8d",
   "reference_sha256": "f1a991ac67cf01725e9135aef144204adb1e2a8c65eccb118ba3e8b6d1069ffc",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,47 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "0446bfc161d0cac4f8723bd30e98acf69b23498f52841d9b184b6da583841d66"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8c7f92652d99e9f6f04db6ccd0ea70b8276b4aab1133127faea122eb2bc17f6c",
+      "output_sha256": "7d3eea5321a365e58d4feaaf567a412db078ebaf5ac5859c8b4d971897213454",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        8,
+        86,
+        124,
+        143,
+        261
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "帝国 is the Vollachian Empire",
+        "鹿人 is “deerkin”"
+      ],
+      "prior_receipt_sha256": "0d14139379b6b324eaf73162f39da8b90f9be9ff0bbdc59f50f0b494f7dde2f6"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7d3eea5321a365e58d4feaaf567a412db078ebaf5ac5859c8b4d971897213454",
+      "output_sha256": "3e7e7c0498b2b0ebb049a23dff5e383f36985026f6b2475d8ecef438c5cade8d",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        91,
+        251
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "c0baa8e0e55422b22d296bdc51b135e7f3ce77fa0f4fda1e378e45b21354f3ef"
     }
   ]
 }

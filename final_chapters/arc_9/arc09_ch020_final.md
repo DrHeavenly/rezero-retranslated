@@ -126,7 +126,7 @@ This time, though, so things wouldn’t play out the same way, he didn’t flee 
 
 Now this time—
 
-“—What, as slow as a pig?”
+“—What’s this? Slow as a pig.”
 
 The impact he’d braced himself for arrived straight from above, accompanied by brutal black humor. Clobbered by a tremendous blow, Aldebaran was driven headfirst into the forest floor.
 
@@ -200,7 +200,7 @@ If he didn’t expose how this encirclement had been put together right here and
 
 To keep that from happening—
 
-“—What, as slow as a pig?”
+“—What’s this? Slow as a pig.”
 
 The pig-face’s familiar lame joke arrived alongside a punch, and this time Aldebaran—who had tried to use Lachins as a human shield—had his neck snapped clean through.
 
@@ -356,7 +356,7 @@ He had to break this rotten streak. And beyond that, search for the path to vict
 
 Ordering an end to the smoke-herding operation, Valga Cromwell—no, the former grand strategist of the Demi-Human Alliance now called Old Man Rom—spun his aged mind with everything he had.
 
-The encirclement of the late Priscilla Barielle’s knight, the man commonly known as Helmet-Bastard, was complete; now it was simply a matter of reeling him in steadily. Still, carelessness was forbidden.
+The encirclement of the late Priscilla Barielle’s knight, the man commonly known as Helmet Bastard, was complete; now it was simply a matter of reeling him in steadily. Still, carelessness was forbidden.
 
 This opponent had used Divine Dragon Volcanica and the Witch of Envy to devise a way to seal away the Sword Saint, Reinhard van Astrea. One could only marvel at such uncanny generalship.
 
@@ -372,15 +372,15 @@ The feat of the Royal Selection candidates repelling the Witch Cult’s calamity
 
 It hadn’t changed their relative positions in the Royal Selection. That was why Felt needed an achievement of her own.
 
-The deeds of the helmeted bastard—capable of shaking not just the Royal Selection, but the whole world—were more than enough for that achievement.
+The deeds of the Helmet Bastard—capable of shaking not just the Royal Selection, but the whole world—were more than enough for that achievement.
 
 “Of course, Felt herself wouldn’t be thinkin’ along those lines.”
 
-When Felt stepped up to face the helmeted bastard, it wasn’t out of any calculating long-term view; it was purely because she had the means to stand against an immediate crisis, and for the sake of her First Knight, who had been saddled with the duty of charging in first in times like these.
+When Felt stepped up to face the Helmet Bastard, it wasn’t out of any calculating long-term view; it was purely because she had the means to stand against an immediate crisis, and for the sake of her First Knight, who had been saddled with the duty of charging in first in times like these.
 
 So scheming to turn this situation to advantage later could be left to a petty, conniving old man like himself—for all his oversized frame—and the thoroughly tainted adults who ruled the underworld.
 
-He would use the ruffians of the three great organizations famed in Flanders, the Earth Dragon Capital—the Scales, the Flower Prison Garden, and the Black Silver Coin—and win the victory that would put the crown on Felt’s head.
+He would use the ruffians of the three great organizations famed in Flanders, the Ground Dragon Capital—the Scales, the Flower Prison Garden, and the Black Silver Coin—and win the victory that would put the crown on Felt’s head.
 
 —At first, Old Man Rom had been dead set against Felt entering the Royal Selection, or getting entangled in the heart of anything as huge as the Kingdom of Lugunica.
 
@@ -410,7 +410,7 @@ The foolish Valga Cromwell of back then hadn’t been enough—compensating for 
 
 That is to say—
 
-“From here on out, it’s a battle of wits between me and the helmeted bastard, eh.”
+“From here on out, it’s a battle of wits between me and the Helmet Bastard, eh.”
 
 ***
 
@@ -478,7 +478,7 @@ Lachins’s taunt, delivered with his tongue stuck out, landed right on top of A
 
 Catching sight of the colored rings swaying at the tip of that long tongue, Aldebaran reflexively worked his tongue to open the poison packet tucked behind his molars—at that exact instant.
 
-“—What, as slow as a pig?”
+“—What’s this? Slow as a pig.”
 
 The joke he had heard a thousand times arrived alongside a punch, and Aldebaran couldn’t tell whether the impact or the deadly poison was what severed the thread of his life.
 
@@ -504,7 +504,7 @@ Still, what shocked Lachins even more than the woman who had trussed them up in 
 
 “—Sorry, pal, but I’m gonna have to break this.”
 
-Saying that, the helmeted bastard reached straight into the coat of one of the ruffians—the very man chosen as the mirror-bearer—pulled out the Conversation Mirror, dropped it at his feet, and casually crushed it under his heel.
+Saying that, the Helmet Bastard reached straight into the coat of one of the ruffians—the very man chosen as the mirror-bearer—pulled out the Conversation Mirror, dropped it at his feet, and casually crushed it under his heel.
 
 “—Tch, screw you.”
 
@@ -518,9 +518,9 @@ In that moment, though, his anger outweighed the shallow sting of wire cutting i
 
 “Hah?”
 
-Lachins ground his teeth hard at the helmeted bastard, who clearly had no intention of giving a straight answer.
+Lachins ground his teeth hard at the Helmet Bastard, who clearly had no intention of giving a straight answer.
 
-Somehow, the helmeted bastard had seen through their use of Conversation Mirrors to coordinate around Cromwell—Old Man Rom. And to top it off, he had ignored the decoy mirrors meant to buy time even if they were found out, going straight for the real thing without a miss.
+Somehow, the Helmet Bastard had seen through their use of Conversation Mirrors to coordinate around Cromwell—Old Man Rom. And to top it off, he had ignored the decoy mirrors meant to buy time even if they were found out, going straight for the real thing without a miss.
 
 He had just finished lecturing himself a moment ago, and already it was rearing its head again.
 
@@ -556,7 +556,7 @@ So he might as well remove the reason Reinhard had to feel miserable.
 
 Even trussed up, he could still chant.
 
-Bound head to toe in creaking threads, he pulsed the Gate inside his body and floated a ball of fire right in front of his own face, drawing the helmeted bastard’s group onto high alert.
+Bound head to toe in creaking threads, he pulsed the Gate inside his body and floated a ball of fire right in front of his own face, drawing the Helmet Bastard’s group onto high alert.
 
 What appeared, however, was a tiny lump of flame no bigger than the tip of a thumb.
 
@@ -592,7 +592,7 @@ And so, with even a smile on his lips, Lachins’s body was swallowed by the fla
 
 “That’s enough.”
 
-The flames he had staked his life on, which should have erupted, were crushed inside the hand of the helmeted bastard, who had stepped in as if he’d known all along, never once unleashing their fury.
+The flames he had staked his life on, which should have erupted, were crushed inside the hand of the Helmet Bastard, who had stepped in as if he’d known all along, never once unleashing their fury.
 
 ***
 
@@ -694,7 +694,7 @@ At any rate, he’d smashed the Conversation Mirror and turned back the threat o
 
 All that remained—
 
-“—What, as slow as a pig?”
+“—What’s this? Slow as a pig.”
 
 “————”
 
@@ -714,13 +714,13 @@ The pig-face speaking in that heavy voice wasn’t alone; leading a unit just li
 
 *“Halting your feet without cause—have you lot got pig slop stuffed inside your skulls?”*
 
-Through the Conversation Mirror set into his gauntlet came the voice of the Pig King, Doltero Amul, letting Old Man Rom know that the second wave had made contact with the helmeted bastard.
+Through the Conversation Mirror set into his gauntlet came the voice of the Pig King, Doltero Amul, letting Old Man Rom know that the second wave had made contact with the Helmet Bastard.
 
 It was fortunate that Lachins and his men had been the first to make contact, and that positioned closest to them had been Doltero’s unit—some of the strongest fighters among the gathered roster.
 
 “————”
 
-However, he didn’t know whether the band Lachins had led in the clash with the helmeted bastard before Doltero arrived was safe. Naturally, the same went for Lachins himself, their commander.
+However, he didn’t know whether the band Lachins had led in the clash with the Helmet Bastard before Doltero arrived was safe. Naturally, the same went for Lachins himself, their commander.
 
 Rather, given the enemy’s cunning, it was more reasonable to assume Lachins was dead.
 
@@ -732,7 +732,7 @@ Of course there would be casualties, not only among the underworld ruffians, but
 
 So Old Man Rom blinked once, shut the lid on his own feelings, and focused on the situation before him.
 
-Doltero could finish the helmeted bastard and his group in a single breath—he could not afford to think so optimistically. And not solely because of the helmeted bastard’s track record of having, in a sense, played the Sword Saint, the Divine Dragon, and the Witch of Envy all at once.
+Doltero could finish the Helmet Bastard and his group in a single breath—he could not afford to think so optimistically. And not solely because of the Helmet Bastard’s track record of having, in a sense, played the Sword Saint, the Divine Dragon, and the Witch of Envy all at once.
 
 “…He shattered the Conversation Mirror carried by our mirror-bearer without a shred of hesitation.”
 
@@ -756,6 +756,6 @@ And he could never allow someone he loved to meet that wretched end.
 
 Speaking all at once into the open Conversation Mirrors, Old Man Rom narrowed his eyes and set his next move in motion.
 
-The helmeted bastard had to know it too.
+The Helmet Bastard had to know it too.
 
-—That for their side and for the helmeted bastard’s side alike, this battle was a race against time.
+—That for their side and for the Helmet Bastard’s side alike, this battle was a race against time.

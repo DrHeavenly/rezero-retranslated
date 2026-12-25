@@ -432,7 +432,7 @@ Freed from her suspension amid the chaos of the dragon’s strike—no, Wilhelm�
 
 Felt’s escape without Wilhelm’s aid had been no coincidence.
 
-“Could it be you came to rescue Lady Felt?”
+“Could it be you came to rescue Felt-sama?”
 
 *“In my position it’s kinda hard to say yes or no, but if I say yes right here, does that mean Felt-chan officially joins us on Team Traitor?”*
 
@@ -528,7 +528,7 @@ Answering Wilhelm’s question in place of Heinkel, who hung his head unable to 
 
 Though she had been dragged into this and made a victim herself, there was no anger in Felt’s reply. In that dignified way of looking at things, Wilhelm saw the unmistakable caliber of a ruler.
 
-Without question, Felt too, just like Crusch, was one of the five chosen by the Dragon Tablet. —And yet, for that very Divine Dragon to stand in their way like this…
+Without question, Felt too, just like Crusch, was one of the five chosen by the Dragon Stone. —And yet, for that very Divine Dragon to stand in their way like this…
 
 “Descending to the ground like this and swinging your claws without mercy—many must already have witnessed it. The foundations of the Dragonfriend Kingdom are shaking. Are you aware of that?”
 
@@ -592,7 +592,7 @@ A son absent from the place he ought to have stood, and his own weak self lackin
 
 And then—
 
-*“—It is all right, Grandfather. When she passed away, Grandmother was not the Sword Saint. Therefore, the Sword Saint did not lose.”*
+*“—It is all right, Grandfather. When she passed away, Grandmother was not the Sword Saint. So the Sword Saint did not lose.”*
 
 *“Because the Sword Saint must never lose. That is what Father told me.”*
 
@@ -600,7 +600,7 @@ And then—
 
 “—Just a child’s words.”
 
-The guileless words of a young child who had just inherited the right to draw the Dragon Sword along with the Divine Protection.
+The guileless words of a young child who had just inherited the right to draw the Dragonblade along with the Divine Protection.
 
 Recalling that day’s regret in full detail, Wilhelm opened his eyes and looked upon the Dragon. —The Divine Dragon who, as it had said itself, stood among legends and had once saved the Kingdom.
 
@@ -614,6 +614,6 @@ Therefore, demanding of this sword the same strength it had once held—no, stre
 
 “—Wilhelm Trias, the Sword Devil.”
 
-“—Divine Dragon Volcanica.”
+*“—Divine Dragon Volcanica.”*
 
 With their names declared, both moved at once. —Flash of steel and dragon’s claw left sound behind.

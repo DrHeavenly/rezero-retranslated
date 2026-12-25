@@ -100,7 +100,7 @@ Their blood was cooling as the temperature fell, but that had nothing to do with
 
 And then—
 
-“What an infuriating girl, mind. After our fight the other day, you ought to know you can’t beat this dragon—”
+“What an infuriating girl, mind. The battle the other day should have taught you that you cannot beat this dragon—”
 
 Madelline’s expression, which one could even praise as adorable, shifted into something ghastly and fierce.
 
@@ -206,7 +206,7 @@ And that was—
 
 Once, before Roswaal Manor burned down and before Puck went to sleep, he had let off too little mana and caused a problem. The whole area around the manor had ended up covered in snow.
 
-The problem had spread to the nearby Arlam Village as well and caused a huge commotion, yet for Emilia, who had never once felt cold since the day she was born, it had remained as a mysterious memory.
+The problem had spread to the nearby Earlham Village as well and caused a huge commotion, yet for Emilia, who had never once felt cold since the day she was born, it had remained as a mysterious memory.
 
 The experience and knowledge from that time were serving her well now.
 
@@ -436,7 +436,7 @@ Had she not known the truth of this affair and been summoned in her capacity as 
 
 Casting aside impossible hypotheticals, Yorna quietly faced forward.
 
-Vincent Vollachia, the true Emperor, had kept this Empire at peace. As for where the future ruled by the false Emperor who had ousted him would lead, the darkness was thick and deep.
+Vincent Vollachia, the true Emperor, had kept this Empire at peace. As for where the future ruled by the fake Emperor who had ousted him would lead, the darkness was thick and deep.
 
 If so, Yorna thought to herself.
 
@@ -450,7 +450,7 @@ And above all, she wished for something worthy of the world in which her own chi
 
 And that was—
 
-“—Rather than a future built by a false Emperor, I desire the peace maintained by the true Emperor.”
+“—Rather than a future built by a fake Emperor, I desire the peace maintained by the true Emperor.”
 
 As she spoke, twirling her kiseru, clods of earth slowly began to swirl in a spiral around Yorna. It was Yorna’s technique of imbuing inorganic matter with the *Soul Marriage Art* and bending it to her will.
 

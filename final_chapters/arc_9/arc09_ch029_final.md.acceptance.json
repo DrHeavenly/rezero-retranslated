@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch029_jp.md",
   "source_sha256": "18510c3fbde7066007ab9e4626e446fbd65a0dd2c47f6933eeab7144e5918841",
   "final_path": "final_chapters/arc_9/arc09_ch029_final.md",
-  "output_sha256": "f13b3e2edf9f75f6a050890e50a5f8dd66b81904d9696033d36d0d9e453daebb",
+  "output_sha256": "dbf73eb82aa8c3b887901daeabe9bbdc35d24b9aa5615f9cb21c0840853c45a4",
   "reference_sha256": "9d6fced43ef46ddfdcc0464baafa38147c237b2e98c04baac2cbe03ee9065294",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,27 @@
         "space before a dash that opens a sentence"
       ],
       "prior_receipt_sha256": "25f34ffbe2600e9f5adc4eaae5099b81f08c3f16033e07dfa7fe7d486a442c50"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f13b3e2edf9f75f6a050890e50a5f8dd66b81904d9696033d36d0d9e453daebb",
+      "output_sha256": "dbf73eb82aa8c3b887901daeabe9bbdc35d24b9aa5615f9cb21c0840853c45a4",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        20,
+        22,
+        62
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "『邪龍』 is “Wicked Dragon”",
+        "水門都市 is “Water Gate City”"
+      ],
+      "prior_receipt_sha256": "5da6497064f85f80952ca6b5b31647f2c69f4b447ce96912b6a37ff5ed76b6a1"
     }
   ]
 }

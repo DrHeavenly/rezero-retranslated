@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch026_jp.md",
   "source_sha256": "d88949651594f47d088a58ea529e596dac535d3987a35804c6e6f8e9127a3ac2",
   "final_path": "final_chapters/arc_9/arc09_ch026_final.md",
-  "output_sha256": "8b122f1d7d2e5878858d154c9d15172a1e94c581f124b1d149d0fb42b8c7e821",
+  "output_sha256": "af1292a60dea3fa541c406dcf8a1359ea721ef1e601460b6e8b01831fd03c17b",
   "reference_sha256": "3b5ceaf0266e9d94b01f79d938011e673e526dc700426079a778511b6525c667",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,53 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "f073b594d4101d52fffefb46b25e1a7abdf3c546bb524bcabca3723bd8cfc181"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8b122f1d7d2e5878858d154c9d15172a1e94c581f124b1d149d0fb42b8c7e821",
+      "output_sha256": "af1292a60dea3fa541c406dcf8a1359ea721ef1e601460b6e8b01831fd03c17b",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        0,
+        9,
+        41,
+        51,
+        55,
+        57,
+        61,
+        66,
+        71,
+        105,
+        108,
+        117,
+        120,
+        143,
+        146,
+        150,
+        151,
+        160,
+        161,
+        165,
+        168,
+        169,
+        180,
+        185,
+        189,
+        196,
+        211,
+        216,
+        218
+      ],
+      "findings": [
+        "one-off term fix",
+        "review fix",
+        "『剣鬼』 is “Sword Devil”"
+      ],
+      "prior_receipt_sha256": "2299452589391e5a73604524dc09315a63f57a315cf8319fd8cf11f68e415dd9"
     }
   ]
 }

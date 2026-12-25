@@ -7,8 +7,8 @@ Section-scoped reference records. Use relevant choices only; source meaning/with
 - **Scarfdna** (襟ドナ) — Subaru's nickname for Echidna in her scarf form. Use this exact closed spelling throughout Arc 6, never "Scarfdona."
 - **Ros-cchi** — Subaru's nickname for Roswaal.
 - **Albiero Juukulius / Klein Juukulius** (アルビエロ／クライン・ユークリウス) — the current head of House Juukulius / his late younger brother and Julius's biological father.
-- **Shakunar** (シャクナール) — Julius Juukulius's beloved blue-hided earth dragon.
-- **Gian** (ジャイアン) — the Gairas earth dragon pulling the party's dragon carriage, named by Subaru during the Augria Sand Dunes crossing. Keep **Gian**, never "Giant"; the raw supplies no gender.
+- **Shakunar** (シャクナール) — Julius Juukulius's beloved blue-hided ground dragon.
+- **Gian** (ジャイアン) — the Gairas ground dragon pulling the party's dragon carriage, named by Subaru during the Augria Sand Dunes crossing. Keep **Gian**, never "Giant"; the raw supplies no gender.
 - **Balroy Temeglyph / Noa Libertas / Libre Fuelmi / Palma Eure** — names encountered in the Taygeta library.
 
 ## Terminology
@@ -21,7 +21,7 @@ All roman, Title Case, not italicized, unless noted.
 - **Arc 6 expressions:** **Great Waterfall** (大瀑布), the waterfall at the world's edge; **Professor Bucket** (バケツ先生), Emilia's affectionate personification of the bucket used for singing practice; **E.M.S.** (Ｅ・Ｍ・Ｓ / エミリアたん・マジ・食の女神) → “Emilia-tan, Major Sustenance Goddess,” preserving the supplied acronym; **I-script** (イ文字).
 - **Arc 6 titles:** Chapter 35 薄氷関係 → **A Relationship on Thin Ice**.
 - **Arc 6 journey:** **Liphas Plains** (リーファウス平原); **Mirula** (ミルーラ), the town nearest the Augria Sand Dunes and the expedition's staging point; **Five Great Cities** (五大都市), the Kingdom's collective designation for its five major cities; **Water Feather Inn** (水の羽衣亭), an inn in Priestella; **Sand Time** (砂時間), the thrice-daily period of intensified sand wind in the Augria Sand Dunes (pl. **Sand Times**).
-- **Arc 6 earth dragons:** **Gairas breed** (ガイラス種), large, mild-tempered earth dragons native to the Mirula region and adapted to sand, aridity, and sand-laden winds; **Diana breed** (ダイアナ種), Patrasche's breed, regarded as the ancestor of all earth dragons and broadly adaptable to different environments.
+- **Arc 6 ground dragons:** **Gairas breed** (ガイラス種), large, mild-tempered ground dragons native to the Mirula region and adapted to sand, aridity, and sand-laden winds; **Diana breed** (ダイアナ種), Patrasche's breed, regarded as the ancestor of all ground dragons and broadly adaptable to different environments.
 - **Augria dune witchbeasts:** **Mottled King Hound** (斑王犬), **Black-Winged Rat** (黒翼鼠), **Unicorn** (一角獣; endemic), **Sand Worm** (砂蚯蚓; endemic), **Courtesan Bear** (花魁熊; flower-covered Kararagi species whose flower fields are its hunting grounds), **Pouch Rat** (袋鼠; self-explodes and marks victims with its blood and entrails), **Hell's Snipe**, **Starving Horse King**. Pluralize normally.
 - **Divine Protection of Wind Warding** (『風除けの加護』) — keeps wind and a mount's ordinary shaking from affecting its bearer.
 
@@ -56,7 +56,7 @@ All roman, Title Case, not italicized, unless noted.
 - **Gluttony trio:** 『美食家』のライ → **Lye the Gourmet**; 『悪食』のロイ → **Roy the Bizarre Eater**; 『飽食』 → **Satiety** (Louis’s self-applied title, deliberately distinct from her actual 『暴食』/Gluttony); 人生の飽食者 → “a satiate of lives”; 偏食家 → “picky eater.” Never “Gourmand” or “Foul Eater.”
 - **姉様 → Nee-sama**, the Gluttony trio and Subaru to Ram; never “Big Sister” or “Sister.” Distinct from Rem’s **Nee-sama** usage elsewhere only by speaker, not by form.
 - **Address forms:** ラム女史 → **Lady Ram**; シャウラ女史 → **Lady Shaula** (女史 is a title, not a `-dono` honorific). お兄さん → **Onii-san**, お兄ちゃん → **Onii-chan**, 兄様 → **nii-sama**, each tracked to the raw rather than normalized.
-- **Creature and place terms:** 羽土竜 → **Winged Mole** (土竜 is *mole*, never “earth dragon”), with Meili’s suffix as “Winged Mole-chan”; 餓馬王 → **Starving Horse King**; 『紅蠍』 → **Red Scorpion** (Title Case); 剣奴孤島 → **Gladiator Island**; 地下砂宮 → **Underground Sand Palace**; 大砲門 → **great gun ports**.
+- **Creature and place terms:** 羽土竜 → **Winged Mole** (土竜 is *mole*, never “ground dragon”), with Meili’s suffix as “Winged Mole-chan”; 餓馬王 → **Starving Horse King**; 『紅蠍』 → **Red Scorpion** (Title Case); 剣奴孤島 → **Gladiator Island**; 地下砂宮 → **Underground Sand Palace**; 大砲門 → **great gun ports**.
 - **Epithets:** 『跳躍者』ドルケル → **Dolkel the Leaper**; 『拳王』 → **the Fist King**, whose attack is **Fist King’s Palm**; ネイジ・ロックハート → **Neiji Rockheart**. 『棒振り』 used *of* someone contemptuously stays italic lowercase *stick-swinger*; used by Reid *of himself* it is the roman Title Case epithet-as-name **Reid the Stick-Swinger**.
 - **稚魚 → small fry**, Reid’s fish-diminutive for Subaru, kept distinct from the オメエ tic’s “you.”
 - **試験 and 試練 are different words and must stay distinct.** 『試験』 is the Watchtower's set of tests → **Examination** (the bracketed/formal name, Title Case; plural **Examinations**), or plain **exam** where the register is casual and the raw is unbracketed. 試練 is the Sanctuary's ordeal → **Trial**, as in Arc 4. Never render 試験 as "Trial." Related: 試験官 → **Examiner**.

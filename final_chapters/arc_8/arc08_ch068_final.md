@@ -14,7 +14,7 @@ So it really had been a long time since anyone had called her the Witch of Envy.
 
 A core built on knowing there were people who recognized Emilia as Emilia, and told her they loved her.
 
-“I’m Emilia—just Emilia. I’m not the Witch of Envy.”
+“I’m Emilia—just plain Emilia. I’m not the Witch of Envy.”
 
 Supported by that core, Emilia was able to answer her back, still standing tall.
 
@@ -170,7 +170,7 @@ Glancing sideways, Vincent met the eyes of Eugard, who stood beside him wielding
 
 “Go.”
 
-Leaving the field to Eugard, who had grasped his intent and answered with a single word, Vincent sprinted toward Yorna. Catching Vincent’s gaze, Yorna looked blank for a moment, then drew her lips firm, let go of the hand of the deer-folk girl at her side—Tanza—and called out.
+Leaving the field to Eugard, who had grasped his intent and answered with a single word, Vincent sprinted toward Yorna. Catching Vincent’s gaze, Yorna looked blank for a moment, then drew her lips firm, let go of the hand of the deerkin girl at her side—Tanza—and called out.
 
 “Tanza, I pray you see to His Excellency Vincent!”
 
@@ -180,7 +180,7 @@ Drawing her chin in at Yorna’s call, Tanza clasped her hands together and lowe
 
 The very next instant, with the upward swing of her slender arms, Tanza hurled Vincent into the sky—straight up toward the highest level of the Crystal Palace.
 
-“——Hk”
+“—Hk”
 
 Making up the shortfall in distance and momentum by kicking off the castle wall, Vincent reached the highest level, over fifty meters above. A fleeting thought crossed his mind that he had just pulled a stunt like Cecilus, too lazy to use the stairs, but the notion vanished at once.
 
@@ -246,7 +246,7 @@ As the Steel-Folk, Moguro Hagane, this *Metia* that was the Crystal Palace itsel
 
 There was only one way Vincent could repay so loyal a retainer as Moguro.
 
-“Your wish—the peace and security of the Vollachia Empire—I shall see fulfilled without fail.”
+“Your wish—the peace and security of the Vollachian Empire—I shall see fulfilled without fail.”
 
 “——. Your Excellency, I give thanks. Your Excellency, does not lie.”
 
@@ -284,7 +284,7 @@ What an overestimation, to claim no one in the world could devise a countermeasu
 
 Having spat out that he was a fool, Vincent readied the Yang Sword in both hands.
 
-Facing the pedestal where the magic core’s glow steadily intensified, he beseeched the radiance of the Yang Sword—the crimson treasure blade of the Vollachia Empire—to unleash its power for him as the reigning Emperor of Vollachia.
+Facing the pedestal where the magic core’s glow steadily intensified, he beseeched the radiance of the Yang Sword—the crimson treasure blade of the Vollachian Empire—to unleash its power for him as the reigning Emperor of Vollachia.
 
 The next instant, the air around Vincent—no, around the Yang Sword—took on heat, and the world began to shimmer and warp like a mirage. Dust caught fire, the air seared, and the mana in the atmosphere was forcibly repainted with the fire attribute, bolstering the Yang Sword’s brilliance.
 
@@ -500,7 +500,7 @@ Insisting like that while bright red, with a face unlike any she had worn as a s
 
 If whoever made Medium wear that face still went and brought her sorrow, Balleroy would kill the bastard with his own hands. Setting himself conveniently aside, that was what he thought.
 
-“——Hkk”
+“—Hkk”
 
 At Balleroy’s selfish big-brother sentiment, Kariyon—one in body and spirit with him—let out a high-spirited cry.
 
@@ -520,7 +520,7 @@ If anyone could, it would be only that star actor who decided the laws of this w
 
 So he would have declared in a ringing voice, bold and beaming with a radiant smile.
 
-And in this Vollachia Empire, there was not a single person who could gainsay him.
+And in this Vollachian Empire, there was not a single person who could gainsay him.
 
 That was because of his strength—and the only one who could gainsay that star actor for a reason other than strength was left to see off, from right up close, the reason everyone looked up at the sky.
 

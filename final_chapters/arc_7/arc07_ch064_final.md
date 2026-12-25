@@ -392,7 +392,7 @@ He had been that kind of boy, recklessly able to believe that he himself was the
 
 And propping up that image Natsuki Subaru had of himself were the magic words—,
 
-*“—You really are that man’s kid, huh.”*
+*“—You really are that man’s son, aren’t you?”*
 
 The boundless power poured into him from those words unshackled young Natsuki Subaru’s heart.
 

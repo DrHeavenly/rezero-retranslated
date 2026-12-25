@@ -66,7 +66,7 @@ Stepped forward, and—
 
 To create an army of corpses as the Great Disaster, ascertain the nature of the soul through their countless trials and errors, and use that to fulfill her purpose of creation by reproducing the Witch of Greed.
 
-In addition, to slay Muspel the Boulder, whom she had used to construct the spellwork of the Sacrament of the Immortal King, collapsing the earth of the Vollachia Empire and bringing an end to everything that constituted the Empire—thereby forcing Priscilla Barielle, the sole person placed within an alternate space, to witness the destruction of her homeland.
+In addition, to slay Muspel the Boulder, whom she had used to construct the spellwork of the Sacrament of the Immortal King, collapsing the earth of the Vollachian Empire and bringing an end to everything that constituted the Empire—thereby forcing Priscilla Barielle, the sole person placed within an alternate space, to witness the destruction of her homeland.
 
 By doing so, Sphinx had schemed, believing she could achieve retaliation, victory, vengeance, superiority, triumph, overthrow, subjugation, desecration, submission, ascendancy, ruin, frenzy, jubilation, happiness—at any rate, *something*—against Leip Barielle, who had taught her that loathsome, hideous *heat*, and against Priscilla, who had led him to his death.
 
@@ -76,7 +76,7 @@ All of it collapsed—completely, mercilessly, utterly beyond recovery.
 
 Sphinx was forced to acknowledge that it had lost its power.
 
-Five points, with the imperial capital of Lupugana at the center joined by the north, south, east, and west of the Vollachia Empire—the magic circles laid at these sites, designated as anchoring points for the constantly migrating Boulder, had been using the blood soaked into the Empire’s soil as a medium to keep reviving the dead through the Sacrament of the Immortal King.
+Five points, with the imperial capital of Lupugana at the center joined by the north, south, east, and west of the Vollachian Empire—the magic circles laid at these sites, designated as anchoring points for the constantly migrating Boulder, had been using the blood soaked into the Empire’s soil as a medium to keep reviving the dead through the Sacrament of the Immortal King.
 
 Yet even that was finished once the immense supply of mana from the Boulder was gone.
 
@@ -88,7 +88,7 @@ A Great Spirit far too mighty to hold within oneself, one that Arakiya should ha
 
 By now, the Spirit Eater Arakiya and Muspel the Boulder were one and the same existence.
 
-And Arakiya had no reason whatsoever to turn against the Vollachia Empire and cooperate with the Great Disaster.
+And Arakiya had no reason whatsoever to turn against the Vollachian Empire and cooperate with the Great Disaster.
 
 From this point onward—
 
@@ -98,7 +98,7 @@ An undying army, a horde of the departed rising again and again even in death—
 
 Even with the supply from the Boulder severed, the corpses would not immediately lose their lives. It merely meant their conditions had become the same—the same as the living, for whom death was the end.
 
-“——Hk.”
+“—Hk.”
 
 The mana supply to the magic circles had been severed, and she spent roughly five seconds making sense of the situation.
 
@@ -206,7 +206,7 @@ With that grievance, Subaru closed in on her, the nosebleed wiped from his face�
 
 “At least learn to tell jest from earnest. —Natsuki Subaru.”
 
-“——Ah.”
+“—Ah.”
 
 Arms still crossed, Priscilla delivered the line without changing her expression. The moment the meaning of her words sank into his brain, heat flooded Subaru’s entire body.
 
@@ -288,7 +288,7 @@ And toward Priscilla, soaring away alongside Arakiya—
 
 “Princess! Give ’em hell like you always do!”
 
-“Naturally. Whom do you take me to be?”
+“Naturally. Who do you take me for?”
 
 “Priscilla Barielle! My Princess!”
 
@@ -404,7 +404,7 @@ Before Vincent and the others, grinding their teeth at the jolt of it, a new cha
 
 “————”
 
-Moguro Hagane was a Metia—the very symbol of the Vollachia Empire known as the Crystal Palace.
+Moguro Hagane was a Metia—the very symbol of the Vollachian Empire known as the Crystal Palace.
 
 The magic core, which served as both the Metia’s control unit and its power source, had been dismantled, and the runaway core’s detonation had run its course far off in the sky to which it had been carried.
 
@@ -494,7 +494,7 @@ Thus they stood their ground, Vincent and Priska, and there—
 
 “—Children of my child, well done.”
 
-In that instant, an impossible third Yang Sword joined the deadlock; one beat, and the light burst apart, and the contest of force ended. The one who achieved it was the Thorn King, swooping fiercely back in to deliver an artful single slash.
+In that instant, an impossible third Yang Sword joined the deadlock; one beat, and the light burst apart, and the contest of force ended. The one who achieved it was the King of Thorns, swooping fiercely back in to deliver an artful single slash.
 
 Not a speck of blemish marred his elegance—Eugard Vollachia had entered the fray.
 
@@ -502,11 +502,11 @@ Not a speck of blemish marred his elegance—Eugard Vollachia had entered the fr
 
 “You need not have added that. I thank you for the aid.”
 
-“Hm. —The husband of Mother’s soul, and the Thorn King besides.”
+“Hm. —The husband of Mother’s soul, and the King of Thorns besides.”
 
 To the words of Eugard standing beside them, Vincent replied by closing one eye, while Priscilla regarded him with a sentiment distinct from gratitude for his assistance.
 
-Vincent too knew that Priscilla, an avid reader, had read *Iris and the Thorn King*. Though Priscilla’s knowledge doubtless differed from that of Vincent, who had known neither that Yorna was Sandra nor that Iris was Yorna.
+Vincent too knew that Priscilla, an avid reader, had read *Iris and the King of Thorns*. Though Priscilla’s knowledge doubtless differed from that of Vincent, who had known neither that Yorna was Sandra nor that Iris was Yorna.
 
 At any rate, as Priscilla stared intently at him, Eugard narrowed his eyes in turn.
 
@@ -526,9 +526,9 @@ In any event, here stood Vincent, Priscilla, and Eugard.
 
 Just as Vincent and Eugard said, it was an impossible state of affairs.
 
-The Great Disaster’s act of reviving corpses, combined with Vincent’s outrageous defiance of the workings of the Rite of Imperial Selection—the Vollachia Empire’s contest for the throne—had brought about this very sight.
+The Great Disaster’s act of reviving corpses, combined with Vincent’s outrageous defiance of the workings of the Rite of Imperial Selection—the Vollachian Empire’s contest for the throne—had brought about this very sight.
 
-“To be overcome with emotion on the road to the finale—both you, Brother, and the Thorn King have composure to spare, I see.”
+“To be overcome with emotion on the road to the finale—both you, Brother, and the King of Thorns have composure to spare, I see.”
 
 Standing between Vincent and Eugard as they nodded to each other, Priscilla gave a snort.
 

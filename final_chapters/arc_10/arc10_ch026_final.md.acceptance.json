@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch026_jp.md",
   "source_sha256": "ccad37ca3e1610eb8984be7b0fd16198300cb8c2adb1677a28a9bafc102e8a28",
   "final_path": "final_chapters/arc_10/arc10_ch026_final.md",
-  "output_sha256": "ac956b386906a6a3821734ada78a5c74660ca8d05c6370194c8801d21a447c0a",
+  "output_sha256": "30b5e37bf97441b92451d891acd721acf13a62fdee844aebeefb8670adebe021",
   "reference_sha256": "fb24ac6c3016eae76132c547af3da5aba91d1a5c01a187f26ab153bea7dfc772",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -82,6 +82,26 @@
         "space before a dash that opens a sentence"
       ],
       "prior_receipt_sha256": "775a8730050334705d2f5324d4965481f506aa15b3235784f607088c22dbcf4e"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ac956b386906a6a3821734ada78a5c74660ca8d05c6370194c8801d21a447c0a",
+      "output_sha256": "30b5e37bf97441b92451d891acd721acf13a62fdee844aebeefb8670adebe021",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        168,
+        215,
+        296
+      ],
+      "findings": [
+        "『剣鬼』 is “Sword Devil”",
+        "水門都市 is “Water Gate City”"
+      ],
+      "prior_receipt_sha256": "a7fbc9d460b6d78e3104a0fbdccbd97077b86b6c650e0cec3c736988dbc53947"
     }
   ]
 }

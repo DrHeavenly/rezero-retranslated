@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch036_jp.md",
   "source_sha256": "d431a94d7136593576fa69529c58d6d27a36c28fc781cadaf1939c1c1fb7ec19",
   "final_path": "final_chapters/arc_9/arc09_ch036_final.md",
-  "output_sha256": "c5676f75fca4b4fa7d7f2d8d861b699c13b82d1f7fafdb11698f4bb3f3a2096f",
+  "output_sha256": "8f52e18489868aae72230a5c89f79e0ab81659f4abcca8fec9c6cf71a87d6e83",
   "reference_sha256": "3e204dc6cc0f699d991ee8cea4489fc253e09f1284b0b338725ae7525e10603e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,44 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "c11c584320b89140211cdff5ed3ff97971bba9600e277bc188f92f7313cb0994"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c5676f75fca4b4fa7d7f2d8d861b699c13b82d1f7fafdb11698f4bb3f3a2096f",
+      "output_sha256": "b8d61327b4205187601f8eada0b054621ace625d891e4f3c23c346baa661e5ad",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        70,
+        75,
+        80
+      ],
+      "findings": [
+        "兜野郎 is “Helmet Bastard”",
+        "竜歴石 is “Dragon Stone”"
+      ],
+      "prior_receipt_sha256": "379afe16aebe4cfa626e71b11bc2f2c0c810bec62168cd87e4037dac7087f96c"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b8d61327b4205187601f8eada0b054621ace625d891e4f3c23c346baa661e5ad",
+      "output_sha256": "8f52e18489868aae72230a5c89f79e0ab81659f4abcca8fec9c6cf71a87d6e83",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        124,
+        232
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "08d4e3f28e36a02117372cb1d8f001169266c9dca96f57289c321aa321ef6e6c"
     }
   ]
 }

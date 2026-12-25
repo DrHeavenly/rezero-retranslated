@@ -46,7 +46,7 @@ It *was* before his eyes. —No, this wasn’t him picturing it. Subaru, too, kn
 
 *“Grieve, for my sake. Fight back, for my sake. Live, so you can love me.”*
 
-“If you’re gonna whine that you’ve lost and forgotten and misplaced everything, then I’ll just have to discipline you myself, won’t I? —After all, that’s a *mother*’s duty, ain’t it?”
+*“If you’re gonna whine that you’ve lost and forgotten and misplaced everything, then I’ll just have to discipline you myself, won’t I? —After all, that’s a* mother’s *duty, ain’t it?”*
 
 “—Meili.”
 

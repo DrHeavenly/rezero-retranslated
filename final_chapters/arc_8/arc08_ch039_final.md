@@ -2,13 +2,13 @@
 
 —Cecilus Segmunt is a *Stargazer*.
 
-Not in the sense of the Vollachia Empire’s official post—which began when Vincent Vollachia first took one of their kind, Ubilluk, into high favor—but a *Stargazer* in the word’s original meaning: one who has been granted a heavenly command, and who casts aside all else to fulfill that supreme imperative.
+Not in the sense of the Vollachian Empire’s official post—which began when Vincent Vollachia first took one of their kind, Ubilluk, into high favor—but a *Stargazer* in the word’s original meaning: one who has been granted a heavenly command, and who casts aside all else to fulfill that supreme imperative.
 
-The compulsion laid upon those who become *Stargazers* and receive a heavenly command is powerful.
+Once someone becomes a Stargazer and receives a heavenly command, the compulsion placed upon them is strong.
 
 It held enough power to intervene in a person’s life—granting a mere male courtesan enough of a voice to enter and leave the castle to counsel the Emperor, making a frail mother forget her love for the daughter she had risked her life to bear, and making someone lightly let go of a goal to which they had devoted their whole life and over which they had even contemplated suicide.
 
-Most *Stargazers* have the lives they had led until then twisted out of shape by their heavenly command, forced to change the course of how they live. And they do not even regard it as a tragedy.
+Most Stargazers have the lives they lived up to that point twisted out of shape by their heavenly command, forced into a wholesale change of direction. Yet they do not even consider it a tragedy.
 
 No matter how abnormal or pitiable it may look to those around them, that is simply how it is.
 
@@ -420,7 +420,7 @@ Catching Al’s quiet mutter, Groovy offered up that bit of lore.
 
 At any rate, werewolves were detested in the Empire, a hatred rooted in a very, very old tale—though since the tale was based on historical fact, it remained deeply tied to reality.
 
-Cecilus himself harbored no particular animosity toward werewolves or wolfkin, yet—
+Cecilus himself harbored no particular animosity toward werewolves or wolfmen, yet—
 
 “Considering how werewolves are treated in the Empire, being saved by a werewolf-hide cloak is, dear me, an irony one simply can’t hide. So to speak.”
 

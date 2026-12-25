@@ -330,7 +330,7 @@ Having begun speaking in a solemn tone, Zikr blinked his eyes in surprise at Yor
 
 Even though this was hardly the time for it, his gaze drifted toward Medium and another tall woman standing nearby. A brown-skinned woman dressed in somewhat masculine attire—she must be the Taritta they had spoken of.
 
-Both of them answered Zikr’s gaze with smiles and nods. For Zikr, whose gentlemanly demeanor toward women had earned him the title of the Womanizer, that praise may have felt both a little embarrassing and pleasing.
+Both of them answered Zikr’s gaze with smiles and nods. For Zikr, whose gentlemanly demeanor toward women had earned him the title of the Woman-Lover, that praise may have felt both a little embarrassing and pleasing.
 
 Giving a polite cough of “Ahem” to compose himself anew,
 
@@ -736,7 +736,7 @@ Since they had traveled to Guaral from the demon city together with Louis in the
 
 “Both the atrocities of those outlaws and the repulsiveness of their nature are well known. Naturally, that includes the vileness of the scum called Sin Archbishops.”
 
-“I hear that the fortified city of Garkla still hasn’t fully recovered from its wounds to this day.”
+“I hear that the fortress city of Garkla still hasn’t fully recovered from its wounds to this day.”
 
 A major city of the Empire said to have been destroyed when the Witch Cult’s Sin Archbishop of *Greed* went on a rampage.
 

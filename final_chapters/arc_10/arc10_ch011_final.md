@@ -464,7 +464,7 @@ Blessed with ears remarkably convenient to her own wishes, Filore had rearranged
 
 Drawing the undivided attention of Subaru’s trio—and of Sakura and Miklotov sharing the room—Filore smiled meaningfully with a soft “Heh-heh-heh,” and under everyone’s gaze, briskly threw open her thick scripture right in front of her.
 
-“Listen closely. The scripture says this: ‘A mortal arm wields the sword, yet the Dragon’s will governs life. Even the bloody tracks of the chosen knight become a road of silver!’”
+“Listen closely. The scripture says this: ‘A mortal arm wields the sword, yet the Dragon’s will governs life. The footsteps of the chosen knight turn even tracks of blood into a silver road.’”
 
 “Um, what does that mean?”
 

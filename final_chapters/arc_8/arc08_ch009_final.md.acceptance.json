@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch009_jp.md",
   "source_sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d",
   "final_path": "final_chapters/arc_8/arc08_ch009_final.md",
-  "output_sha256": "3021126383b73aec04259cd798e791c7f56eb824655e5e685feecae58e95b741",
+  "output_sha256": "0b3d0bebcd04e9a3abe0b44615db6ede6208c52207678e51150db7768fd3f7e4",
   "reference_sha256": "ab47eab0054073c3c76d47fc4423542ad1b8390a0b438724394920e63d5de00e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -91,6 +91,37 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "8976b6326c207c36e0b00dd436cb56bad189526d17acc4dd492820195cb4e057"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3021126383b73aec04259cd798e791c7f56eb824655e5e685feecae58e95b741",
+      "output_sha256": "0b3d0bebcd04e9a3abe0b44615db6ede6208c52207678e51150db7768fd3f7e4",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        16,
+        25,
+        36,
+        73,
+        80,
+        96,
+        97,
+        98,
+        99,
+        102,
+        130
+      ],
+      "findings": [
+        "『ミーティア』 is “Metia”",
+        "『茨の王』 is “King of Thorns”",
+        "帝国 is the Vollachian Empire",
+        "狼人 / 土鼠人 are “wolfman/wolfmen” and “moleman/molemen”",
+        "魔石砲 is “magic-stone cannon”"
+      ],
+      "prior_receipt_sha256": "0a4044a8a61167f9886e1f0af92d680d8b2913b9cbf25be3f7a73ef3f9001fa8"
     }
   ]
 }

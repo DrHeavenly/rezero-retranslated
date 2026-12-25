@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch066_jp.md",
   "source_sha256": "f8447458599ace7961e0beb7969e2b348190e3a288c91118bc10f9eb6acca320",
   "final_path": "final_chapters/arc_8/arc08_ch066_final.md",
-  "output_sha256": "a3bd5a080f548bdfdb571d4b9277a225ceda3768345be60cab9794c7a4a9c2d6",
+  "output_sha256": "97a8299259efd39df1b299d2c0f62e3d1a53442fd2f592343a9eb5d1280104ed",
   "reference_sha256": "8499da4469bff61c95d2037375dd8ace817755fdf98a401247e18f9fbd940b93",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc08-ch066-neon-tasks-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a3bd5a080f548bdfdb571d4b9277a225ceda3768345be60cab9794c7a4a9c2d6",
+      "output_sha256": "97a8299259efd39df1b299d2c0f62e3d1a53442fd2f592343a9eb5d1280104ed",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        84
+      ],
+      "findings": [
+        "『石塊』 is “the Boulder”"
+      ],
+      "prior_receipt_sha256": "659349a067704dc621c6e6e46b4bf1791c51b76eefbb6ba3703829044e22d53e"
+    }
+  ]
 }

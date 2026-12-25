@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch033_jp.md",
   "source_sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617",
   "final_path": "final_chapters/arc_8/arc08_ch033_final.md",
-  "output_sha256": "9655586a30261bca3924f64d86467180006f21819b3f95b130c6a87aa35b44ec",
+  "output_sha256": "f5926dfd7825077493af7d6f92cfc023ecfb7345c4eaaba9d85cf9a7ebe1b9ef",
   "reference_sha256": "475f6e24858cd0644f6a3d39eed60de26568f9ed7e569400fb3cc095bfd9900e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -92,6 +92,29 @@
         "魔弾の射手 is “Magic-Bullet Marksman”"
       ],
       "prior_receipt_sha256": "11cc8a62980e8e0a0e2368b44b1d20c654aac5165d150503d0232f2bae7a43f7"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9655586a30261bca3924f64d86467180006f21819b3f95b130c6a87aa35b44ec",
+      "output_sha256": "f5926dfd7825077493af7d6f92cfc023ecfb7345c4eaaba9d85cf9a7ebe1b9ef",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        2,
+        8,
+        16,
+        113
+      ],
+      "findings": [
+        "one-off term fix",
+        "『石塊』 is “the Boulder”",
+        "多腕族 is “multi-armed folk”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "a3115a8573cdd330e49b27edbe684ede83573402e9f1b648c616b94e1931d336"
     }
   ]
 }

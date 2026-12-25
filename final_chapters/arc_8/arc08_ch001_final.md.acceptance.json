@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch001_jp.md",
   "source_sha256": "e7565ac1e64a430cc8b696a244e23216e32efc9c6c6a9d080775c8492de44cbf",
   "final_path": "final_chapters/arc_8/arc08_ch001_final.md",
-  "output_sha256": "d2e1ff5192ea25f6bedeaca96395e925aa543c677c19ee1cb279c0f3ac8c38da",
+  "output_sha256": "03fb588aad9f9ae48525e2ef4eb45af0fe3a2b51ed1905c36e8b084bbd802e48",
   "reference_sha256": "eba9e806b32dcf956c8bbc6c5925930aa20fd5763dccc321a8d41601a2e2814d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,29 @@
       "prior_receipt_sha256": "896c4d893c125645f83ff3c40fd73f8c510897fb43603f1545c92e812c932765",
       "prior_run": "translations/work/arc08-ch001-spark-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d2e1ff5192ea25f6bedeaca96395e925aa543c677c19ee1cb279c0f3ac8c38da",
+      "output_sha256": "03fb588aad9f9ae48525e2ef4eb45af0fe3a2b51ed1905c36e8b084bbd802e48",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        1,
+        7,
+        21,
+        81,
+        82
+      ],
+      "findings": [
+        "偽皇帝 is “fake Emperor”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "697cd5aeb26aa230040f4f41e58ca62e0b878994ace943675fdfbc2fc08f7f90"
+    }
+  ]
 }

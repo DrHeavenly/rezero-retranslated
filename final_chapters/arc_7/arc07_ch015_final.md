@@ -318,7 +318,7 @@ In the end, wearing herself out to zero effect, Kuna slumped her shoulders and g
 
 Against a Holly who marched entirely to the beat of her own drum, Kuna’s protests echoed in vain into the open sky.
 
-Watching Holly run Kuna in circles like that, Subaru caught a faint resemblance between Kuna and a certain martial-minded civil official who was a born worrier too.
+Watching Holly run Kuna in circles like that, Subaru caught a faint resemblance between Kuna and a certain brawling internal affairs officer who was a born worrier too.
 
 “Kuna’s got her hair dyed green too, so even their signature color overlaps… Man, that guy really finds a way to assert his presence even when he’s nowhere near the scene.”
 
@@ -590,7 +590,7 @@ Out of the carrying frame so that she could at least say goodbye, Rem bade a rel
 
 Surprisingly enough, Louis too seemed reluctant to part with Holly and Kuna. She seemed especially close to Holly, who treated her with an easy familiarity. For a good while, Louis clung tight to Holly’s belly and refused to let go.
 
-“…See ya, Subaru. Don’t forget—I’ve got my eyes on you.”
+“See ya, Subaru. Don’t forget—I’ve got my eyes on you.”
 
 “Yuuup!”
 

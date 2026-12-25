@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch016_jp.md",
   "source_sha256": "81fbd8483665b1ad3782984c09959a5b1be2871e470aaa18e7a27be6cebda5b0",
   "final_path": "final_chapters/arc_9/arc09_ch016_final.md",
-  "output_sha256": "f8667848ba46096f8735c502fc9e164f4bf63c09ea9d526c5b264dd79816aa7a",
+  "output_sha256": "1a90f181c4975e2f64855c48105f2aa301a2345267eb4c3adbab94273265bb1e",
   "reference_sha256": "2d1e227ec872aaf611d14b94320e29df36cb205188a5e79fe6acada1d0ae3e39",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -81,6 +81,25 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "e528c9fd6ec62877259cef4db7c28528f065f818509aa2a8b89bc4a48fca77ee"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f8667848ba46096f8735c502fc9e164f4bf63c09ea9d526c5b264dd79816aa7a",
+      "output_sha256": "1a90f181c4975e2f64855c48105f2aa301a2345267eb4c3adbab94273265bb1e",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        156,
+        305
+      ],
+      "findings": [
+        "review fix",
+        "砂海 is “sea of sand”"
+      ],
+      "prior_receipt_sha256": "8c6b9fa05fbbc2ce380e5d5fa42a6bca044b18ba705879e5f1060000cefe481e"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch008_jp.md",
   "source_sha256": "6fa585fa7d1ca828835a7fc6e4a4e4937acb1b4b0815551c6bad50faa82d42e9",
   "final_path": "final_chapters/arc_9/arc09_ch008_final.md",
-  "output_sha256": "18b73f7558633061229f8adbe64cd8d7eaa1fce9a3b95b317de89233e2dde28a",
+  "output_sha256": "f3d8545d158a511bb8a2bd9f74e9fd1a6f4c04df7d6c44e00c4b5735f26f2128",
   "reference_sha256": "5ae9de7208b808187affe7adf741edac0f6d0be65d78b1e3b6b7fd9dccb105e5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,26 @@
         "ケジメ is “make things right”"
       ],
       "prior_receipt_sha256": "67592ee23b60f916db67344ae3f3666710f68cbef6c7449c8a3e5c04a1463147"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "18b73f7558633061229f8adbe64cd8d7eaa1fce9a3b95b317de89233e2dde28a",
+      "output_sha256": "f3d8545d158a511bb8a2bd9f74e9fd1a6f4c04df7d6c44e00c4b5735f26f2128",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        137,
+        159,
+        189
+      ],
+      "findings": [
+        "one-off term fix",
+        "review fix"
+      ],
+      "prior_receipt_sha256": "3ffb1030628ad02be118870f80e241fc668e1950468fc8e5ea2d4ddd08ec6106"
     }
   ]
 }

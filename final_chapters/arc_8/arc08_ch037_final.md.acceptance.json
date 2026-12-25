@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch037_jp.md",
   "source_sha256": "caaf83743e2e923a44eac8a2c5d971fdf69e5001da817ce5c53f77bf31f53e42",
   "final_path": "final_chapters/arc_8/arc08_ch037_final.md",
-  "output_sha256": "dd15cab11a207223449f9ec5efd2ec7eb77cd7bb319d623c32e324af702addb5",
+  "output_sha256": "385f95f85f3470456b78106d8d650425fea57b170ec302f780854f7a84f33378",
   "reference_sha256": "0ca641075d8a3998e38e23d5709e0ef3a107ad858a3e220801f15b2af3b94aaa",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -77,6 +77,26 @@
         "屍人 is “corpse soldier”, not “undead” or “zombie”"
       ],
       "prior_receipt_sha256": "bbe0b1404818b333db00a548d88bf46f666b09bc1a0563124c010789688be7bc"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "dd15cab11a207223449f9ec5efd2ec7eb77cd7bb319d623c32e324af702addb5",
+      "output_sha256": "385f95f85f3470456b78106d8d650425fea57b170ec302f780854f7a84f33378",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        13,
+        54,
+        55
+      ],
+      "findings": [
+        "Royal Guard ranks are Captain and Vice-Captain",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "7f84ad308e21520ab759720ca237606feaaeab31379172ab9cdbf998292a79d9"
     }
   ]
 }

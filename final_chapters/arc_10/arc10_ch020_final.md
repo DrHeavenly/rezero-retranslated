@@ -206,7 +206,7 @@ The sheer disconnect between the girl’s earnest gaze and the situation threw S
 
 “Who are you… wait, who might you be?”
 
-“Um, I’m called White Sheep. I’m afraid Black Hound over there… the masked man… must have caused you terrible trouble… I’m so sorry!”
+*“Um, I’m called White Sheep. I’m afraid Black Hound over there… the masked man… must have caused you terrible trouble… I’m so sorry!”*
 
 “S-sorry, you say…”
 
@@ -238,7 +238,7 @@ And judging by her next words, she knew it herself from facing the mirror every 
 
 “Course I am. Still, if the crisis is right here in my hands, that’s not so bad. Way better than it rolling off somewhere out of my reach while I’m fumbling around.”
 
-“—. Once again, I’m truly sorry. Black Hound meddling with you like that was because of our own misstep, and because he was looking out for me.”
+*“—. Once again, I’m truly sorry. Black Hound meddling with you like that was because of our own misstep, and because he was looking out for me.”*
 
 “Feels like I’m getting painted as some selfish, self-centered jerk here, kuhahahaha!”
 
@@ -258,11 +258,11 @@ It was easy to imagine someone targeting her for the unmistakable anomaly that h
 
 Defying Subaru’s expectation, however, White Sheep looked puzzled and echoed, “Her left eye?”
 
-“I haven’t been told anything about her eye. What we need is the power Crusch Karsten-san possesses—the Divine Protection of Wind Indication.”
+*“I haven’t been told anything about her eye. What we need is the power Crusch Karsten-san possesses—the Divine Protection of Wind Indication.”*
 
 “—Her Divine Protection.”
 
-“Yes. We need that power. —For the fight against the Beloved Children.”
+*“Yes. We need that power. —For the fight against the Beloved Children.”*
 
 She spoke that unfamiliar term with fierce determination and resolve.
 
@@ -292,7 +292,7 @@ Except—
 
 “If you need Crusch-san to fight these Beloved Children and that’s why you came to contact us, picking that masked lunatic as your negotiator was a massive casting error…”
 
-“N-no, um, the Royal Capital is pretty tense right now, and without someone as capable as Black Hound, even walking around carelessly is dangerous, so…”
+*“N-no, um, the Royal Capital is pretty tense right now, and without someone as capable as Black Hound, even walking around carelessly is dangerous, so…”*
 
 “Pluuus, the guy I tailed just happened, by pure coincidence, to be the winning ticket—it’s nooot like I was picked to be the negotiator! So don’t go blaming White Sheep for it, all right? You two hear me?”
 
@@ -320,7 +320,7 @@ On Felt’s orders, Lachins had used his knowledge of the Capital’s underbelly
 
 “Haul him ooout? A guy soaked in filthy, stinking muck like that? Leaving him sunk just like that, right as he is, would keep this talk way more sanitary, if you ask me.”
 
-“…Black Hound, if you’ve caused someone trouble…”
+*“…Black Hound, if you’ve caused someone trouble…”*
 
 “Fine, fiiine! Maybe I bear just a tiny little bit of responsibility for him jumping in. Maybe I did think, just a tiny, teeny fraction, that if only the piggybacked Duchess got dropped and everybody else got charred black, it’d save a whole lot of hassle.”
 
@@ -360,7 +360,7 @@ The racing fissures didn’t stop at the floor. They climbed the walls, spread a
 
 It looked as though everything in sight were being turned into glass.
 
-“—Black Hound!”
+*“—Black Hound!”*
 
 The upheaval reached the other side of the mirror as well, and White Sheep’s voice rang out almost in a scream.
 

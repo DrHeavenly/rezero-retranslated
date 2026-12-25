@@ -220,7 +220,7 @@ A clash against a dragonkin of the Nine Divine Generals, and the white light tha
 
 “—The roar of a Dragon.”
 
-While sharing the dragon lineage of earth dragons, water dragons, and flying dragons, a *Dragon* stood a full tier above them all.
+While sharing the dragon lineage of ground dragons, water dragons, and flying dragons, a *Dragon* stood a full tier above them all.
 
 A Dragon, one of those beings whose power was said to lie even beyond the laws of the world, had upended everything with a single breath.
 
@@ -322,7 +322,7 @@ However, at Garfiel’s attempt at comfort, Heinkel gave a servile laugh,
 
 As Heinkel’s self-mockery refused to stop, the way Garfiel looked at him shifted.
 
-At first, the impression Garfiel had held of him was revulsion and hostility over the outrageous stunt he’d heard Heinkel had pulled back in the Watergate City. And right when he had thought that impression had been confirmed in short order, watching the man curse himself like this changed his impression once again.
+At first, the impression Garfiel had held of him was revulsion and hostility over the outrageous stunt he’d heard Heinkel had pulled back in the Water Gate City. And right when he had thought that impression had been confirmed in short order, watching the man curse himself like this changed his impression once again.
 
 Standing there was a weak, worn-out, pitiful man.
 
@@ -520,7 +520,7 @@ Because Zikr’s casual compliment carried no ulterior motive behind it, Frederi
 
 There was no falsehood in his words. Perhaps it came of spending so much time with his many sisters. He praised women with such deep admiration that it made her feel almost bashful.
 
-At first, when she had been told that the representative of the city was a man known as the Womanizer, she had been forced to approach him with no small amount of tension and wariness.
+At first, when she had been told that the representative of the city was a man known as the Woman-Lover, she had been forced to approach him with no small amount of tension and wariness.
 
 “After all, it would be terrible if anything were to happen to Emily, Milady Petra, or Milady Beatrice.”
 

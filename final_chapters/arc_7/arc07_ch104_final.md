@@ -8,7 +8,7 @@ He was a mild-mannered, affable man who treated everyone without distinction. Th
 
 Not one bit since the time he had shown up in the audience chamber without a shred of deference or a single collaborator.
 
-Calling himself a *Stargazer* and accurately predicting one calamity after another befalling this Vollachia Empire, Ubilluk never let his own emotions waver in the slightest, no matter what events he foresaw.
+Calling himself a *Stargazer* and accurately predicting one calamity after another befalling this Vollachian Empire, Ubilluk never let his own emotions waver in the slightest, no matter what events he foresaw.
 
 Almost as though—
 
@@ -100,7 +100,7 @@ An utter lack of substance, as though she were not facing anyone at all despite 
 
 Never changing toward anyone meant never knowing whose wrath he might incur.
 
-With no idea how to adapt to the occasion, Ubilluk had struck many a nerve in this Vollachia Empire, provoking the anger of numerous people and at times having blades turned against him.
+With no idea how to adapt to the occasion, Ubilluk had struck many a nerve in this Vollachian Empire, provoking the anger of numerous people and at times having blades turned against him.
 
 And yet, the reason Ubilluk had survived up to today was—
 
@@ -296,7 +296,7 @@ When Emilia, set back down on the ground, pressed her hands to the earth, Cecilu
 
 Ice Brand Arts crafted weapons out of ice and set them upright in rows before Cecilus, all the way to Mezoreia.
 
-“Now this is quite a magnificent sight! Niiice, now that’s cool! If I’m being honest, I only want to wield fine blades worthy of me, famed swords or fiend swords and the like, but…”
+“Now this is quite a magnificent sight! Niiice, now that’s cool! If I’m being honest, I only want to wield fine blades worthy of me, famed swords or magic swords and the like, but…”
 
 “Then… is it no good?”
 

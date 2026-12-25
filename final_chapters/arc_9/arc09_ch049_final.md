@@ -2,7 +2,7 @@
 
 —Bursts of violet lightning danced wildly across the sky of the battlefield as Clind leaped in every direction, darting freely through the air.
 
-*“——Hkk!!”*
+*“—Hkk!!”*
 
 Chasing the flashes of those lightning blasts, dragon claws raked through the sky like a storm, tearing apart empty space with every swipe and unleashing vacuum waves that closed off the Dragonkin’s avenues of escape.
 
@@ -18,7 +18,7 @@ Accordingly, what Clind admired was not any display of the Divine Dragon’s tru
 
 Yet as the battle began to drag on past his projections, he realized something—the usurper was also adapting to the dragon husk far faster than Clind had anticipated, and continuing to grow at the very same time.
 
-“I heard you traded blows with both the Sword Saint and the Sword Demon before coming here. Convinced.”
+“I heard you traded blows with both the Sword Saint and the Sword Devil before coming here. Convinced.”
 
 Through repeated clashes against formidable foes whom even the Divine Dragon’s dragon husk could not easily overwhelm, the usurper had drawn out a considerable degree of the Dragon’s latent potential. That much was more than palpable from the radiance of the dragon scales and dragon halo shielding the *heart-core*.
 
@@ -176,7 +176,7 @@ Even as he voiced his philosophy, Ezzo never slackened his support for the battl
 
 This was a rocky wasteland with no shortage of boulders to lift. Even as Clind consumed the water spheres as footholds faster than the eye could follow, they multiplied far faster still, with a momentum that threatened to fill the sky.
 
-*“Tch, figured someone was getting cute, and it’s Mr. Professor?!”*
+*“Tch, figured someone was getting cute, and it’s Sensei-san?!”*
 
 Spotting Ezzo as the source of the footholds being used against him, the Divine Dragon bellowed roughly. Dragon claws smashed a hundred water spheres in a single sweep, and a breath attack was loosed straight toward the mages on the ground—
 
@@ -270,7 +270,7 @@ And Ezzo had arrogantly believed that no one of his generation had worked harder
 
 An absolute truth that could not be blamed on talent, race, or birth—and that was why Ezzo Cadner was so happy he was on the verge of tears.
 
-“——Hk.”
+“—Hk.”
 
 Thank goodness the man standing in the realm he had yearned for was someone who had worked even harder than he had.
 
@@ -342,7 +342,7 @@ In the very next instant, everyone saw a star in the heavens truly twinkle.
 
 From far beyond the bleached sky, plummeting straight toward the earth under immense gravitational pull, came starlight—hesitation lasted less than a blink.
 
-“——Hk!”
+“—Hk!”
 
 An especially fierce bolt of violet lightning erupted, a chain of thunderbursts propelling the Dragonkin upward into the sky from which the star was falling.
 
@@ -370,7 +370,7 @@ The light stretching skyward pierced the cloudless heavens, illuminating the far
 
 —It was an absolute miracle that neither the First Mage nor even the Witch of Greed had ever achieved since the system of magic began.
 
-*“——Ah.”*
+*“—Ah.”*
 
 Echoing far too faintly in a world stripped of sound, that utterance was a woefully modest tribute compared to the event that had just unfolded.
 

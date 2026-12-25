@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch061_jp.md",
   "source_sha256": "a4062f52829b49500de6267809aeb5a9483109b33f955f26856cdf1d960c5b5b",
   "final_path": "final_chapters/arc_8/arc08_ch061_final.md",
-  "output_sha256": "c4d84c7d5060dcfb8662d33e8655961dcab218f7f2d1f4a1d0bf94bbcf225d98",
+  "output_sha256": "e98ea8ae06e86a6ade779e04fd39910b55e555521be430b7a0539fd3553227cd",
   "reference_sha256": "21f080c0a3a33e1a09eabed59751c3235908a267264998d81d22f26d80c4d996",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -83,6 +83,26 @@
         "space before a dash that opens a sentence"
       ],
       "prior_receipt_sha256": "4c63b82db8b23c6150d458c3ea04fd4e48086ab7a4dad37ede55a0db52dc570f"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c4d84c7d5060dcfb8662d33e8655961dcab218f7f2d1f4a1d0bf94bbcf225d98",
+      "output_sha256": "e98ea8ae06e86a6ade779e04fd39910b55e555521be430b7a0539fd3553227cd",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        22,
+        36,
+        48
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "鉄血の掟 is “iron-and-blood code”"
+      ],
+      "prior_receipt_sha256": "e6f4af12797f269e4425edf1f4efe5f2e2a600111af403469ebd9fc2352ec65f"
     }
   ]
 }

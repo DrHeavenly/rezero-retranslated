@@ -18,7 +18,7 @@ Thus, once ambushed, Otto Suwen had no play left to make—his final measure was
 
 ***
 
-“Al knew Rem from before they ever got acquainted in the Empire… from before Gluttony ate her *memories*. No doubt about it.”
+*“Al knew Rem from before they ever got acquainted in the Empire… from before Gluttony ate her* memories. *No doubt about it.”*
 
 It was Imaginary Subaru who offered that piece of insight while they were hammering out the ambush plan.
 

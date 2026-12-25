@@ -56,7 +56,7 @@ The blood of an imperial sword wolf coursed through Goz. He endured its shriek a
 
 Tasting a pain as though his very soul were being torn apart, Goz understood in the truest sense from that result.
 
-—That the Great Disaster was unmistakably a threat seeking to bring the Vollachia Empire to ruin.
+—That the Great Disaster was unmistakably a threat seeking to bring the Vollachian Empire to ruin.
 
 “Why…!”
 
@@ -138,7 +138,7 @@ The very next instant, the Lamias brandished their Yang Swords and lunged at Goz
 
 Before they could reach his body, Goz’s muscles surged, and his mace swept across.
 
-“——Hk”
+“—Hk”
 
 With all hesitation gone, Goz’s single sweep struck the leaping Lamias broadside, batting five of them together in midair and reducing their porcelain-fragile bodies to fine dust.
 
@@ -176,9 +176,9 @@ Undercutting the resolve of Goz, who fought on alone against the Yang Swords, La
 
 In the distant sky, the figure of a wolfman clashed violently with a wicked dragon as immense as a black storm cloud.
 
-“I hadn’t counted on Bargren being unusable, buuut keeping that one busy worked out very niiicely.”
+“I hadn’t counted on Valgren being unusable, buuut keeping that one busy worked out very niiicely.”
 
-Even to Lamia’s narrowed golden eyes, the wolfman facing off against Bargren was in a class of his own.
+Even to Lamia’s narrowed golden eyes, the wolfman facing off against Valgren was in a class of his own.
 
 Goz, one of the Empire’s nine First Generals, was unquestionably among the strongest fighters in the world. Yet that figure, surpassing even Goz, was trading blows on equal footing with the strongest living creature in the world.
 
@@ -280,7 +280,7 @@ There was a flash of surprise. Yet transforming into a beast only made him a lar
 
 From beneath the chest of the great tiger lunging headlong at her, the Yang Sword ripped upward in a single sweep—
 
-“——Hkk!!”
+“—Hkk!!”
 
 “—Oh myyy.”
 
@@ -398,7 +398,7 @@ Stepping over the door connecting to the rear car—already battered down by the
 
 At the sight of the black-haired boy at their head, Anastasia raised her voice to welcome their arrival.
 
-Hurrying in with a clatter of footsteps were the boy named Natsuki Subaru and a girl in a dress holding his hand. Following behind them were a deerfolk girl, a blonde girl, and two girls with identical faces, one with pink hair and the other with blue—
+Hurrying in with a clatter of footsteps were the boy named Natsuki Subaru and a girl in a dress holding his hand. Following behind them were a deerkin girl, a blonde girl, and two girls with identical faces, one with pink hair and the other with blue—
 
 “Subaru! What became of Emilia-sama?”
 
@@ -462,7 +462,7 @@ Raising her voice was Rem, holding a small girl by the shoulders from behind.
 
 Berstetz had not been told the details of why the girl she called Spica was so important, though he had heard she was one of the people named in Ubilluk’s prophecy.
 
-In that respect, she was undeniably someone vital to the Vollachia Empire, yet—
+In that respect, she was undeniably someone vital to the Vollachian Empire, yet—
 
 “Spica, you say.”
 
@@ -502,7 +502,7 @@ They turned to Ubilluk at that, but he slowly shook his head back and forth with
 
 At Ubilluk’s seemingly unrepentant reply, Rem’s expression darkened with hostility. Yet while Ubilluk’s answer was unhelpful, the topic Rem had raised might well be worth examining.
 
-“With the cards we currently hold, our only option is to protect those bearing the mark and barrel straight into the fortified city aboard a linked dragon carriage liable to fall apart at any moment. Though that city should still be undergoing repairs.”
+“With the cards we currently hold, our only option is to protect those bearing the mark and barrel straight into the fortress city aboard a linked dragon carriage liable to fall apart at any moment. Though that city should still be undergoing repairs.”
 
 “I don’t think we’ve got the luxury of that much time left.”
 
@@ -584,7 +584,7 @@ Because—
 
 “—Consort? Now that is something I cannot let paaass.”
 
-“——Hk”
+“—Hk”
 
 “Do you really believe you possess the qualifications to walk beside the sword wolf among sword wooolves?”
 
@@ -802,9 +802,9 @@ Slender fingers gripped it tightly and drew forth the treasured sword that was t
 
 It was a blessing that he kept his eyes narrowed to slits. Thanks to that, even if his eyelids were burned, his eyeballs would be spared.
 
-Harboring such trivial, useless thoughts, Berstetz raised his fist. There was a ring on that hand. It was the emblem of the Chancellor of the Vollachia Empire.
+Harboring such trivial, useless thoughts, Berstetz raised his fist. There was a ring on that hand. It was the emblem of the Chancellor of the Vollachian Empire.
 
-It was a *Meteor* imbued with the power of fire mana.
+It was a *Metia* imbued with the power of fire mana.
 
 “I have already seen thaaat.”
 
@@ -824,7 +824,7 @@ And once more, he voiced the counsel he had once offered his master.
 
 As he spoke, Berstetz swung his raised fist down, aiming the ring at the floor.
 
-He triggered the *Meteor* then and there, and fire swelled and exploded beneath his feet, lending the force of its flames to the old man’s far-too-slow advance.
+He triggered the *Metia* then and there, and fire swelled and exploded beneath his feet, lending the force of its flames to the old man’s far-too-slow advance.
 
 Ferociously, Berstetz hurled his entire body straight at Lamia.
 
@@ -866,7 +866,7 @@ No one has ever proven whether that is true. Still, this much can be said.
 
 And it was also the exact moment when one of the Lamia Godwins slashed down at Vincent Vollachia, when Medium O’Connell and Jamal Aurelie failed to block her in time, and when tragedy was about to strike right before Flop O’Connell and Katya Aurelie.
 
-“——Hk”
+“—Hk”
 
 As though struck by the wind, Lamia, Yang Sword at the ready, was pulled bodily backward.
 

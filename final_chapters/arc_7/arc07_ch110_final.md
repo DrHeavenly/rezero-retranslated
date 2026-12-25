@@ -44,7 +44,7 @@ That much was clear from the fact that she was currently entrusted with serving 
 
 “Frederica-sama! Here is something to drape over yourself!”
 
-As Frederica watched the thoughtful Serina in profile, a red cloak was draped over her shoulders from behind. Though it was a cloak that only a General of the Vollachia Empire was permitted to wear, the person who had taken such a liberty in placing it over her was unfamiliar with the meaning behind such attire.
+As Frederica watched the thoughtful Serina in profile, a red cloak was draped over her shoulders from behind. Though it was a cloak that only a General of the Vollachian Empire was permitted to wear, the person who had taken such a liberty in placing it over her was unfamiliar with the meaning behind such attire.
 
 Delighted by that pure goodwill, Frederica smiled.
 
@@ -468,7 +468,7 @@ By a strange coincidence, at the very same time the one he treated as a younger 
 
 ***
 
-“—They say something called the Great Disaster that imperils the Vollachia Empire is upon us! As a First General of this Empire! As a General who has lived on in shame for all to see! No matter what it takes! Unless I can be of service to His Excellency the Emperor, I shall never rest, even in death!!”
+“—They say something called the Great Disaster that imperils the Vollachian Empire is upon us! As a First General of this Empire! As a General who has lived on in shame for all to see! No matter what it takes! Unless I can be of service to His Excellency the Emperor, I shall never rest, even in death!!”
 
 Told that by the giant of a man who had been chained to the cellar wall—the figure who had given his name as Goz Ralphon—Rem understood that a problem beyond the civil war was shaking the imperial capital.
 
@@ -508,7 +508,7 @@ A slight numerical advantage did not even amount to a rounding error. It was an 
 
 “I had heard his name from Abel-san as one of the Nine Divine Generals, yet…”
 
-In practice, the only real Nine Divine Generals Rem had witnessed firsthand until now were Arakiya and Madelline in the walled city of Guaral.
+In practice, the only real Nine Divine Generals Rem had witnessed firsthand until now were Arakiya and Madelline in the fortified city of Guaral.
 
 Compared against either of those two, Goz had every bit as commanding a presence.
 
@@ -1134,7 +1134,7 @@ The one difference was that the *enemies* reduced to violet crystal shards showe
 
 And the one who had pulled off that feat to save Rem and Flop in the nick of time was—
 
-“—Kept you waiting, Rem! The headliner has arrived!”
+“—Sorry to keep you waiting, Rem! The star of the show has arrived!”
 
 With that bold declaration, a small shadow leapt down from atop a large horse that had just vaulted clean over the outer wall to storm the grounds of the mansion.
 
@@ -1228,7 +1228,7 @@ And with that, she flung herself, in tears, at the fiancé who had appeared with
 
 Some knew how it had all come about, and some knew nothing at all of how it had come about.
 
-All those people surged together in a battlefield turned into a crucible of chaos—no, in the entire Vollachia Empire.
+All those people surged together in a battlefield turned into a crucible of chaos—no, in the entire Vollachian Empire.
 
 The very earth that forced the shedding of blood and revered the scattering of lives, the land where deeds undertaken to make ambition bloom were prized above all, began to pulse, and those carved into the history of the Empire rose up one after another.
 
@@ -1238,7 +1238,7 @@ If one did not call this a nightmare, what on earth could it be called?
 
 Yes—if not called a nightmare, it could only be called the Great Disaster.
 
-The Stargazers festering across the Vollachia Empire had loudly proclaimed that this was one of the great calamities that would drive the world to ruin, and that such a heavenly command had come down.
+The Stargazers festering across the Vollachian Empire had loudly proclaimed that this was one of the great calamities that would drive the world to ruin, and that such a heavenly command had come down.
 
 To the one at the heart of it all, the one who had set the Great Disaster in motion, that proclamation mattered not a whit.
 

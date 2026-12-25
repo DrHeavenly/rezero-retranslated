@@ -26,7 +26,7 @@ Naturally, that alone was not the reason for the name, yet appraising any oppone
 
 And precisely for that reason—
 
-“Well now, sure was a nasty-natured caster behind this, huh. —There’s no love in it at all.”
+“Well now, seems we’ve got ourselves a nasty-natured caster here. —There’s no love in it at all.”
 
 Puffing smoke from the *kiseru* held between his lips, Halibel spoke without a trace of admiration in his voice.
 
@@ -90,13 +90,13 @@ It had been his best extinction joke, yet Eugard merely nodded quietly as if con
 
 Before Groovy’s bloodshot voice could finish, that declaration took physical form and was unleashed.
 
-A slash of black light from the casually swung Wicked Sword tore forth, ignoring Groovy’s presence and driving straight through Halibel from crotch to crown to split him in two.
+A slash of black light from the casually swung Fiend Sword tore forth, ignoring Groovy’s presence and driving straight through Halibel from crotch to crown to split him in two.
 
 In the span of a single blink, there stood a Halibel split vertically down the middle.
 
-“——Hk.”
+“—Hk.”
 
-At that ghastly sight, Groovy, whose cry had come too late, fell speechless, while Eugard, who had dealt the blow, remained with the Wicked Sword raised high.
+At that ghastly sight, Groovy, whose cry had come too late, fell speechless, while Eugard, who had dealt the blow, remained with the Fiend Sword raised high.
 
 “However, your race had a hand in bringing death to my star once before. Therefore, just as with the molemen who share that guilt, I shall eradicate your kind as an example.”
 
@@ -134,7 +134,7 @@ Grumbling so, the third Halibel was hacked to pieces right atop the burning rema
 
 Slashes tore through vertically, horizontally, and diagonally, and as the body, scored with a lattice of cuts, blew apart into scattered chunks, Eugard—having sliced open the earth with the same slashes—leapt out of the ground.
 
-He was back in his fighting stance: the Yang Sword in his right hand, the Wicked Sword in his left.
+He was back in his fighting stance: the Yang Sword in his right hand, the Fiend Sword in his left.
 
 Dual-wielding those magic swords beyond human comprehension, Eugard braced himself as two fresh Halibels lunged in from left and right. In a sense, it was payback in kind for the endless corpse soldier assaults—except when the one multiplying was Halibel, he was a far cry from any ordinary corpse soldier.
 
@@ -236,7 +236,7 @@ What that meant was—
 
 “Son of a bitch…”
 
-“Judging by that reaction, looks like you landed on the same thought I did. Reassuring to have the same take as Cursed Tool Maker-san.”
+“Judging by that reaction, looks like you landed on the same thought I did. Reassuring to have the same take as Curse Tool Master-san.”
 
 “Shit kneaded into shit, makin’ one hell of a shitty answer—makes me sick to my stomach…!”
 
@@ -292,7 +292,7 @@ Had nothing intervened, that walk would surely have broken off and ended somewhe
 
 The thorns had left Eugard in solitude; even if not in its intended form, the aim of whoever had cursed him had been fulfilled.
 
-“Doesn’t counting the stars in the sky bring more peace to the heart than gazing into pitch darkness?”
+“Wouldn’t counting the stars in the sky bring your heart more peace than staring into pitch darkness?”
 
 —Save for his encounter with the girl who stepped right over Eugard’s thorns and drew near.
 

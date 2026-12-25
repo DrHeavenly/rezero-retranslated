@@ -8,7 +8,7 @@ Swaying her massive chestnut frame, the windhorse escorted the carriage carrying
 
 Watching the windhorse’s dashing figure, Subaru pictured her owner and mused aloud.
 
-The name of the beloved steed they had borrowed from Zikr was Leidi—a near match for *lady*, the word for a woman of refinement. The Womanizer would have fate working that hard on his behalf. Subaru could only marvel.
+The name of the beloved steed they had borrowed from Zikr was Leidi—a near match for *lady*, the word for a woman of refinement. The Woman-Lover would have fate working that hard on his behalf. Subaru could only marvel.
 
 In any case, thanks in no small part to Leidi’s tireless efforts, the party’s journey toward the Demon City of Chaos Flame was making brisk headway. If they kept up this smooth pace, they were projected to arrive in roughly four days.
 
@@ -192,7 +192,7 @@ Though it was a word he had never heard before, strangely enough, Subaru could p
 
 “Sounds more like a prophet type, doesn’t it? Back in the Kingdom, that stone tablet played the same role, y’know.”
 
-“Right, the Dragon Tablet, or whatever it’s called…”
+“Right, the Dragon Stone, or whatever it’s called…”
 
 Nodding at Al’s point, Subaru pulled up what he knew about the tablet of prophecy handed down in the Kingdom.
 
@@ -206,7 +206,7 @@ Frankly, for a supposedly blessed tablet of prophecy, that track record made one
 
 As Subaru had learned while broadening his horizons as the knight of a Royal Selection candidate, the Lugunican royal family had been neither tyrannical nor foolish, and had by all accounts been beloved by the populace.
 
-Many of their vassals and subjects had mourned their passing, with no one rejoicing over it. —Why the Dragon Tablet had forsaken them remained shrouded in mystery to this day.
+Many of their vassals and subjects had mourned their passing, with no one rejoicing over it. —Why the Dragon Stone had forsaken them remained shrouded in mystery to this day.
 
 “And when you’re dealing with a slab of stone, checking whether you’ve got the right answer is a pipe dream anyway.”
 

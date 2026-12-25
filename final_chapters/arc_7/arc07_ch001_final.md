@@ -22,7 +22,7 @@ Quite literally, she hadn’t even seen what was right under her feet. What a bl
 
 Ram bit her lip. The one gripping her shoulder was Emilia, who should have been on the upper floor.
 
-Breathing slightly hard, Emilia checked that Ram was unharmed and then looked over the condition of the black earth dragon, Patrasche, crouching behind her.
+Breathing slightly hard, Emilia checked that Ram was unharmed and then looked over the condition of the black ground dragon, Patrasche, crouching behind her.
 
 Seeing her like that, Ram finally recovered enough composure to take in the state of their surroundings.
 
@@ -152,13 +152,13 @@ Still, precisely because they were rivals, any debts between them ought to be se
 
 “Sooo? I think it’s a really good thing that Onii-san and the others are alive, but still~, where did the two of them gooo?”
 
-With a welcome obliviousness to the mood in the room, Meili asked while playing with the small Red Scorpion perched atop her head.
+With a welcome obliviousness to the mood in the room, Meili asked while playing with the little Red Scorpion perched atop her head.
 
 At her question, Julius began, “As for that,” and continued,
 
-“I could not determine the particulars in full, but that shadow was Yin magic… or at the very least, something of the Yin attribute. Likely of the same nature as what binds Roy Alphard in the dragon carriage and seals the Witch of Envy at the shrine. In which case, the specialist among us would be…”
+“I could not determine the particulars in full, but that shadow was Yin magic… or at the very least, something of the Yin affinity. Likely of the same nature as what binds Roy Alphard in the dragon carriage and seals the Witch of Envy at the shrine. In which case, the specialist among us would be…”
 
-“—Betty, I suppose. Betty’s assessment does not differ much from Julius’s, in fact. That was a mass of the Yin attribute, I suppose. And close in nature to a directional Shamak, in fact.”
+“—Betty, I suppose. Betty’s assessment does not differ much from Julius’s, in fact. That was a mass of the Yin affinity, I suppose. And close in nature to a directional Shamak, in fact.”
 
 “Shamak? That is basic Yin magic, is it not? It can be that powerful?”
 
@@ -326,7 +326,7 @@ And on top of that, they had to fulfill part of their original purpose in coming
 
 “Yes, we really are. Still, I’m sure Subaru and Rem have it much harder.”
 
-Clenching her fist tight, Emilia thought of Subaru flung far away. Watching her profile, Meili—with the small Red Scorpion perched on her head—narrowed her eyes and shrugged with a “Yes, yes.”
+Clenching her fist tight, Emilia thought of Subaru flung far away. Watching her profile, Meili—with the little Red Scorpion perched on her head—narrowed her eyes and shrugged with a “Yes, yes.”
 
 With that, the group moved to begin preparations—or tried to.
 

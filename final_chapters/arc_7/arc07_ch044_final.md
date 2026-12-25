@@ -80,7 +80,7 @@ Which meant it was time for the hint to the first hiding spot.
 
 “So, where’re you planning on hiding first, gramps?”
 
-“For the first round, a little warm-up… I’ll hide somewhere near this inn, *behind the eyelids*, let’s say.”
+“For round one, let’s start with a little warm-up… I’ll hide somewhere right near this inn—*behind the eyelids*, let’s say.”
 
 For an instant, Subaru tensed with dread, but there turned out to be nothing to worry about.
 
@@ -116,7 +116,7 @@ Shrunk or not, there were hardly any situations where Subaru was of much physica
 
 Now was no time for Subaru to keep letting that mental exhaustion drag him down.
 
-“…So quit looking at me like that. If you want that *oni mask* of yours to do its job, its *recognition-blocking* function alone is plenty.”
+“…So quit looking at me like that. If you want that *oni mask* of yours to do its job, its *recognition-inhibition* function alone is plenty.”
 
 “Have you regained some ability to see what is going on around you? Still, you took me by surprise. I was sure you were a fool who would never notice what this mask does.”
 
@@ -430,7 +430,7 @@ Olbart’s first hiding spot was—
 
 ***
 
-“Next time I’ll hide in a way that gives you a little more to sink your teeth into!”
+“I’ll put a little more bite into how I hide next round!”
 
 “Hold it, gramps! …Damn it, he’s already gone!”
 
@@ -442,7 +442,7 @@ When it came to sheer getaway speed, the old geezer was in a league of his own. 
 
 “Subaru, where do you suppose that man’s next hiding spot is…?”
 
-“Mhm, mhm, can you figure it out, Subaru-chin? Think you can?”
+“Mhm, mhm, do you already know where it is again, Subaru-chin?! Do ya, do ya?!”
 
 Things played out the same way as last time. Taritta and Medium looked expectantly at Subaru, who had figured out Olbart’s first hiding spot with ease.
 

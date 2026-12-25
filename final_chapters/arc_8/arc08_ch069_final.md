@@ -10,7 +10,7 @@ Until now, his priority had been landing the fists he swung with brute force, an
 
 He pictured the shockwave born from his fist slamming home, rippling out through the target’s entire body. Doing that changed both how he threw the punch and the result it produced.
 
-“——Hk.”
+“—Hk.”
 
 The blow connected with a jolt that sent a shiver down his back, and a beat behind the spot he’d struck, the corpse soldier’s entire body shattered into dust all at once. Proof that the shockwave had traveled through its whole frame and killed the core bug.
 
@@ -92,7 +92,7 @@ Just like all those times he had come to the summit of Mount Parzoa to see Madel
 
 —That she hadn’t been the one to bring that warmth back to him stung her to the bottom of her heart.
 
-“——Hk.”
+“—Hk.”
 
 Helplessness and inadequacy choked off her voice, and Madelline’s golden eyes welled with tears.
 
@@ -134,7 +134,7 @@ It was—
 
 “—Balleroy brought this dragon outside, mind.”
 
-“——Hk.”
+“—Hk.”
 
 At Madelline’s words, Balleroy’s eyes went wide.
 
@@ -202,7 +202,7 @@ For the first time in her life, Madelline was plainly turned down by the one she
 
 ***
 
-“—Well, Your Excellency? That little sister of mine is quite something, wouldn’t you say?”
+“—Well, Your Excellency? Ain’t my little sister somethin’ else?”
 
 Balleroy’s voice, making no attempt to hide his satisfaction, drew the attention of everyone in the ruined battery. —No, not everyone. Everyone except one person: Medium.
 
@@ -266,7 +266,7 @@ Receiving that protest from the magic core clutched in his hand—from Moguro—
 
 Ranked among the Nine Divine Generals as the Steel-Folk, contrary to his inorganic appearance and speech, Moguro was conscientious, understanding, and probably kind.
 
-“I, the Empire’s *metia*. That, my purpose of creation.”
+“I, the Empire’s *Metia*. That, my purpose of creation.”
 
 “—Purpose of creation.”
 
@@ -286,11 +286,11 @@ Both in life and in death, the reason Balleroy had chosen to stand against the E
 
 “—For the sake of someone important.”
 
-Maybe it was because the end loomed right before his eyes, or maybe because he thought of this inorganic *metia* as something like an easygoing friend, that Balleroy spoke those words aloud.
+Maybe it was because the end loomed right before his eyes, or maybe because he thought of this inorganic *Metia* as something like an easygoing friend, that Balleroy spoke those words aloud.
 
 It was probably the first time he had ever said it with his feelings behind it, and he’d never intended to do so to anyone.
 
-“——Hkk.”
+“—Hkk.”
 
 Perhaps sensing that feeling Balleroy found embarrassing, Kariyon glanced back while beating its wings skyward, and Balleroy gave a nod in return. By the nature of a *Flying Dragon Rider*, only Kariyon knew. —No, it seemed Medium had seen through him too, but either way, it was something he’d kept hidden.
 
@@ -326,7 +326,7 @@ Holding all of it close together with his beloved dragon, Kariyon—
 
 “—It’s been a life full of ups and downs, but it wasn’t half bad.”
 
-“——Hkk.”
+“—Hkk.”
 
 Even his dying words came out half-baked, unable to go all the way, and wound up earning him a scolding from his beloved dragon—he just couldn’t cut a sharp figure.
 
@@ -350,7 +350,7 @@ Power surging from the colossal frame interfered with the heavens, and clouds be
 
 And so the Cloud Dragon, Mezoreia—Madelline—wrung out every last ounce of strength.
 
-*“——Ah.”*
+*“—Ah.”*
 
 In that instant, the world flashed bright, and the swirling clouds were torn apart from within.
 

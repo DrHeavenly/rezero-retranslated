@@ -152,7 +152,7 @@ Going for broke with so few moves available to him, Chisha had won this present 
 
 “————”
 
-—Olbart Dunkelken harbored an ambition.
+—Olbart Dunkelken had an ambition.
 
 It was the final goal of his life: to leave his name in imperial history in a way unmatched by any other, carving and proving that his own existence had truly been there as a single life.
 
@@ -412,7 +412,7 @@ Jamal’s contribution in particular had been huge, his movements getting sharpe
 
 That in itself was something to welcome—setting aside the mental resistance to Jamal being ridiculously reliable.
 
-“Jamal Aurélie, can you still fight?”
+“Jamal Aurelie, can you still fight?”
 
 “Yes, sir! If Your Excellency commands it, I can take on a hundred or two hundred of ’em!”
 
@@ -470,7 +470,7 @@ Yet to have that premise shattered so effortlessly—
 
 The Sphinx right before their eyes was the culprit leading this Great Disaster.
 
-And just like the other corpse soldiers, she had been revived by the power of the Sacrament of the Immortal King, so Spica’s Star-Eating ought to work on her. By becoming a corpse soldier, she had gained the advantage of *fleeing into death*, yet in exchange she had also taken on the inescapable weakness that was Spica.
+And just like the other corpse soldiers, she had been revived by the power of the Sacrament of the Immortal King, so Spica’s Star-Eating ought to work on her. By becoming a corpse soldier, she had gained the advantage of *death-escape*, yet in exchange she had also taken on the inescapable weakness that was Spica.
 
 If they robbed her of that chance to revive, the battle would end.
 

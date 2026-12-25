@@ -344,7 +344,7 @@ A strangled “Gah” escaped him, and tracing the fissures left by the crushed 
 
 In the Empire, Garfiel had stood head-on against even a strike from the Cloud Dragon. Naturally he had not walked away unscathed, yet he had endured it. —That toughness could not endure this.
 
-“——Ah”
+“—Ah”
 
 Every bone in his body creaked, his muscles screamed, and he could tell his organs had chosen silence.
 
@@ -432,7 +432,7 @@ Swallowing every one of those psychological weights whole, Rem put all her might
 
 “Haaaah—!”
 
-Singing with the ring of its tautly extending chain, battering the air dead as it shot across the sky, the spiked iron ball—her morningstar—hurtled toward Reinhard’s torso.
+Singing with the ring of its tautly extending chain, battering the air dead as it shot across the sky, the spiked iron ball—her morning star—hurtled toward Reinhard’s torso.
 
 Needless to say, a direct hit from a weapon of that weight and hardness would leave no human body intact. Even so, what let Rem cast aside every shred of hesitation was trust in how far outside the norm her opponent stood.
 
@@ -448,9 +448,9 @@ The instant after she thought it would connect, Rem took a jolt to her right sho
 
 *—happened?* As Rem’s eyes flew wide, in her field of view Reinhard—who should have taken the iron ball dead-on—had swung one long leg high into the air right where he stood. No—not swung. He had kicked upward.
 
-Tracing the line of that skyward-reaching leg, Rem saw that the morningstar she had thrown had been kicked away in a single blow, sent hurtling into the sky at blinding speed. The shock of the chain snapping taut had traveled all the way back into Rem’s body, nearly tearing her shoulder apart.
+Tracing the line of that skyward-reaching leg, Rem saw that the morning star she had thrown had been kicked away in a single blow, sent hurtling into the sky at blinding speed. The shock of the chain snapping taut had traveled all the way back into Rem’s body, nearly tearing her shoulder apart.
 
-“——Ah”
+“—Ah”
 
 Before the pain could rip through her flesh, her heart nearly tore apart at understanding what had happened.
 
@@ -520,7 +520,7 @@ His left arm, gripping the Dragonblade, was occupied holding the iron ball; his 
 
 —If only Reinhard had not slowly raised his right arm, Garfiel’s entire body still clinging to it.
 
-“——Ah”
+“—Ah”
 
 With Garfiel still latched onto his arm, Reinhard meant to sweep Wilhelm aside. Yet Garfiel had no way to stop him—and if he let go of the arm now, that freed hand-blade would simply meet Wilhelm head-on. Garfiel acting as Reinhard’s bludgeon was still marginally more awkward for him.
 

@@ -150,7 +150,7 @@ Raising a hand to his hatless head, Otto smiled without a trace of malice.
 
 Feeling a chill from that smile equal to being glared at by an enemy—or earning Tanza’s displeasure—Subaru took a deep breath.
 
-Honestly, Subaru felt that neither getting flung into the Vollachia Empire nor the mess that followed had been much of his fault, yet it was a fact that he had made everyone worry endlessly.
+Honestly, Subaru felt that neither getting flung into the Vollachian Empire nor the mess that followed had been much of his fault, yet it was a fact that he had made everyone worry endlessly.
 
 Whatever grievances they threw at him, he would accept them willingly.
 
@@ -402,7 +402,7 @@ At Emilia’s slightly off-topic agreement, a relaxed, buoyant atmosphere floate
 
 In that indescribably easygoing warmth, Subaru savored the nostalgic familiarity of the Emilia Camp from which he had been separated for so long, feeling his very soul fill with contentment.
 
-After being hurled into the Vollachia Empire, he had spent time with the People of Shudraq, with Flop and Medium, and later with the members from Ginunhive after forming the Pleiades Battalion—yet the atmosphere of being together with everyone here was distinct from all of them.
+After being hurled into the Vollachian Empire, he had spent time with the People of Shudraq, with Flop and Medium, and later with the members from the Gladiator Island after forming the Pleiades Battalion—yet the atmosphere of being together with everyone here was distinct from all of them.
 
 Every one of those bonds was precious, yet he slowly took in just how precious this place was—the place he had been kept away from for so long.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch007_jp.md",
   "source_sha256": "d3d78630e0d06f44d776d30e56b8f2ab6d4b50b845587e066ba292477c9f3e79",
   "final_path": "final_chapters/arc_9/arc09_ch007_final.md",
-  "output_sha256": "c94482fb6a074051116ddd53e6029856edda5689fdfa72211832c2cf534f6944",
+  "output_sha256": "7474194ada80bafc844e7e4c43733af42ce354da6f9cddfa69035f553011f4f6",
   "reference_sha256": "50111e87f510f30f9c4e3849f18acbf1482b014b6d61c27b0561fe06f65d0708",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc09-ch007-neon-tasks-cont-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c94482fb6a074051116ddd53e6029856edda5689fdfa72211832c2cf534f6944",
+      "output_sha256": "7474194ada80bafc844e7e4c43733af42ce354da6f9cddfa69035f553011f4f6",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        64
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "55dc63bff13873c2b64a232d3b7a7c6204370ec0404e259862dd3233c4eba2ec"
+    }
+  ]
 }

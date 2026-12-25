@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch058_jp.md",
   "source_sha256": "89b1698e3000a014577d572403144eaa480319ea617482f3e35498577d44eaf5",
   "final_path": "final_chapters/arc_8/arc08_ch058_final.md",
-  "output_sha256": "8a957d96cc38a3f3e7cfc8fae3d7bcc59de89d3e7a367e0ae8579eda1d011c51",
+  "output_sha256": "d15cd7f92b283a4245cdb40d9107b62797f9d9b1755394ba70a3278feecb328e",
   "reference_sha256": "80c44b6173f4f11fc3960efd32e715949fefef1d933ea715a030a38dc05619fe",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -100,6 +100,27 @@
         "屍人 is “corpse soldier”, not “undead” or “zombie”"
       ],
       "prior_receipt_sha256": "cfd532ddcd9e77bf1b5e4aa8ef0ce369c198e9c97b3df34e32c476bf4800cb91"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8a957d96cc38a3f3e7cfc8fae3d7bcc59de89d3e7a367e0ae8579eda1d011c51",
+      "output_sha256": "d15cd7f92b283a4245cdb40d9107b62797f9d9b1755394ba70a3278feecb328e",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        77,
+        207,
+        236
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "『死に逃げ』 is “death-escape”",
+        "オーレリー is “Aurelie”"
+      ],
+      "prior_receipt_sha256": "cd20753730a8b9b6a75a9db481b220f804d2e1fbecaa02a6ea31efa6b66c9eca"
     }
   ]
 }

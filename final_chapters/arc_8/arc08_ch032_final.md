@@ -12,7 +12,7 @@ If there was a snag, it was—
 
 Arms crossed, Subaru sat planted on the floor in the middle of the room and swept his gaze around him.
 
-Inside a chamber of the grand fortress in the fortress city of Garkla—a spacious hall ideal for gathering a large crowd under one roof—Subaru’s allies, minus anyone affiliated with the Empire, were assembled in full force.
+Inside a chamber of the great fortress in the fortress city of Garkla—a spacious hall ideal for gathering a large crowd under one roof—Subaru’s allies, minus anyone affiliated with the Empire, were assembled in full force.
 
 Among them were those who had missed the earlier strategy meeting in order to tend to the wounded—Ram, Garfiel, Petra, Frederica, and Rem as well.
 
@@ -118,7 +118,7 @@ Seizing that pause, Subaru launched into his explanation for why he had to be on
 
 Spica had helped defeat the formidable foe who attacked the linked dragon carriages, the Poison Princess Lamia Godwin.
 
-If she mastered the Authority of Gluttony, she could cut off the endlessly reviving corpse soldiers’ *escape through death*. There was probably no better card to play than Spica when it came to bringing down Sphinx.
+If she mastered the Authority of Gluttony, she could cut off the endlessly reviving corpse soldiers’ *death-escape*. There was probably no better card to play than Spica when it came to bringing down Sphinx.
 
 “Neither Spica nor I can be replaced on this job. …Which naturally means I’m gonna need Beako to come to the imperial capital with me, too.”
 
@@ -334,7 +334,7 @@ Raising a single finger, Roswaal tossed out a wild claim—yet it wasn’t actua
 
 Among Emilia’s irreplaceable unit specs were the absurd reserves of mana she could supply entirely on her own and the ultra-wide-area attacks she could unleash with them.
 
-Put simply, Emilia could blanket an entire battlefield in snow all by herself and bound around through the bitter cold looking cute and full of energy. To make the most of that overwhelming sustained-combat capability, Subaru had devised Icebrand Arts, and Roswaal had praised it too.
+Put simply, Emilia could blanket an entire battlefield in snow all by herself and bound around through the bitter cold looking cute and full of energy. To make the most of that overwhelming sustained-combat capability, Subaru had devised Ice Brand Arts, and Roswaal had praised it too.
 
 There was no denying Emilia was one of their camp’s top fighters.
 

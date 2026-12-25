@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch030_jp.md",
   "source_sha256": "e2e856ee1066fef9f06d3e1b3dd9ce46cc695d3678e7c844fdf52307ab3a1efb",
   "final_path": "final_chapters/arc_8/arc08_ch030_final.md",
-  "output_sha256": "d1ec8374247fef9feccfae01fe7937f554ea37f699483a068811e6dfe08ecd39",
+  "output_sha256": "04be63600a95de2b0921d6a35ee3493d04600c1d806588ef8af67ec1b253ae8a",
   "reference_sha256": "8e9785d0cbfc23adb93efd6e1f989902399826b0b9bd873048e63f7234b5e5b6",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,6 +73,30 @@
         "大たわけ is “utter fool”"
       ],
       "prior_receipt_sha256": "899162ca0ea66f8742d0c447605fad8123cfc0d327075410b0fdbd59ae9c2219"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d1ec8374247fef9feccfae01fe7937f554ea37f699483a068811e6dfe08ecd39",
+      "output_sha256": "04be63600a95de2b0921d6a35ee3493d04600c1d806588ef8af67ec1b253ae8a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        7,
+        63,
+        115,
+        209,
+        238
+      ],
+      "findings": [
+        "one-off term fix",
+        "大要塞 is “great fortress”",
+        "神域 is “sacred ground”",
+        "飛竜乗り is “flying dragon rider”"
+      ],
+      "prior_receipt_sha256": "6c89add2a313dd90a690bd7a5f0fd373d4ac3e13644ce4522e6eaa8935421e9e"
     }
   ]
 }

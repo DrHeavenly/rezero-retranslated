@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch029_jp.md",
   "source_sha256": "194fdd8dc2c4570cd90d2abc09447e376e3fab5ec0f190c0c940dece213e0dfc",
   "final_path": "final_chapters/arc_8/arc08_ch029_final.md",
-  "output_sha256": "afc7aef73ad7a999a22deef77930dcc6542760d5a407c06d52829ecb5cb246cf",
+  "output_sha256": "91c13b8ec234d575b6c918c7272d019e5e1ec3e70ab22f6d0fce2021aae77f78",
   "reference_sha256": "7c72d87090074408925318ce37c83172f237b50c898478ec55286049e1d42a18",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -97,6 +97,25 @@
         "“imperial capital” is lowercase in prose"
       ],
       "prior_receipt_sha256": "8a948632dd4a14071488994da9a90204bdba30b8520b5266f91d556ac4135f58"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "afc7aef73ad7a999a22deef77930dcc6542760d5a407c06d52829ecb5cb246cf",
+      "output_sha256": "91c13b8ec234d575b6c918c7272d019e5e1ec3e70ab22f6d0fce2021aae77f78",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        90,
+        179
+      ],
+      "findings": [
+        "one-off term fix",
+        "review fix"
+      ],
+      "prior_receipt_sha256": "a70d9240594e9a53d6d64c250c93529bb352f1c98031702239f38c3fcc9135e7"
     }
   ]
 }

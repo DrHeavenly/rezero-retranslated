@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch065_jp.md",
   "source_sha256": "b7b487f9405294b625d49172f83fbcdc04b1f34cd26d13ad3ba6401d85e69e17",
   "final_path": "final_chapters/arc_8/arc08_ch065_final.md",
-  "output_sha256": "5ac59529c38534d7e4ec5b67ea1bc404ca01b2cc16a81252d7c27ae614433c95",
+  "output_sha256": "461b46e2f4e9311359744b711724abeef8c4ad783b110a64e40d17ab5231656a",
   "reference_sha256": "f14277b2cc5f356d026e02a8a805b7d3f2f516687b342619ebe204e1a8a2e23c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -82,6 +82,30 @@
         "運命様 is “Lady Fate”"
       ],
       "prior_receipt_sha256": "390b2f4a13d4a2df69d26c0f3c3b1fc97ab6e27e95bf878cc24340e1025c786e"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5ac59529c38534d7e4ec5b67ea1bc404ca01b2cc16a81252d7c27ae614433c95",
+      "output_sha256": "461b46e2f4e9311359744b711724abeef8c4ad783b110a64e40d17ab5231656a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        2,
+        4,
+        169,
+        185,
+        197,
+        267,
+        307
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "637129af56ef4f017e1813c2ef89532e71a3cd19e2df391afa6f0b231a04d354"
     }
   ]
 }

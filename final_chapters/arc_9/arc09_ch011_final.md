@@ -552,7 +552,7 @@ On this trip to the Pleiades Watchtower in search of a Tome of the Dead, it had 
 
 Even so, Subaru felt it was also proof that Al couldn’t bring himself to be that selfish.
 
-“Sorry to you too, Beako-chan, for draggin’ bro along with me. Thanks for comin’ with us.”
+“You too, Beako-chan, sorry for draggin’ bro along. Thanks for comin’ with us.”
 
 “—Betty being with Subaru is only natural, I suppose. Furthermore, Betty is not so merciful as to give the same warning over and over, in fact. Mend your ways on your own, I suppose.”
 
@@ -644,11 +644,11 @@ Meeting Subaru’s gaze head-on, Al nodded—
 
 ***
 
-“Three days. Give ’em three days, and they stay on guard thinkin’ somethin’ll happen on day three, right?”
+“Three days. Give it three days, and you’d stay on guard thinkin’ somethin’ might go down on day three, right?”
 
 A high, sharp clack rang out on the floor of the Taygeta archive, and he pinned the thing down with the tip of his foot so it couldn’t roll away.
 
-“Result? The first night, right after a nice heart-to-heart, is when their guard’s lowest.”
+“Turns out the night of the first day, right after a nice heart-to-heart, is when your guard’s loosest.”
 
 Crouching on the spot, he picked up the black sphere he had pinned beneath his toe.
 
@@ -664,7 +664,7 @@ You must never fight Natsuki Subaru on his own battlefield.
 
 In other words—
 
-“I’m starting, Teacher. —So that I can be me.”
+“I’m startin’, Teacher. —So that I can be me.”
 
 Priscilla Barielle was no longer anywhere.
 

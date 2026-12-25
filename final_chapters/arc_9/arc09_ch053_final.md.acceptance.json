@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch053_jp.md",
   "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
   "final_path": "final_chapters/arc_9/arc09_ch053_final.md",
-  "output_sha256": "56e1b6cccf7be726aeb52837d5ffee2a44617b9f41dc418df7d46b69cebf8a9b",
+  "output_sha256": "0c19e8cc967fc0ebceeb209217a7b54279c5cc0a2d9deda68a06d81ae62a5e99",
   "reference_sha256": "274dda486eff51b67dda70e326407114ad102a878f8bf05996062d674320df50",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -92,6 +92,32 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "0b06730fc8a4ff87f31bca66e90fd644c1105c0555d681c52bc42d88ad0d63df"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "56e1b6cccf7be726aeb52837d5ffee2a44617b9f41dc418df7d46b69cebf8a9b",
+      "output_sha256": "0c19e8cc967fc0ebceeb209217a7b54279c5cc0a2d9deda68a06d81ae62a5e99",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        68,
+        87,
+        90,
+        99,
+        245,
+        278
+      ],
+      "findings": [
+        "one-off term fix",
+        "repeated line matches its earlier wording",
+        "review fix",
+        "兜野郎 is “Helmet Bastard”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "b36697151795d723aaa0ba91bdd4562e080c64147e0ea2c8d40ffe2dc106fcf8"
     }
   ]
 }

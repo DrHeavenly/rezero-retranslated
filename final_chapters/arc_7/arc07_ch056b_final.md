@@ -878,7 +878,7 @@ Its weight, sharpness, and destructive power were all beyond comparison with an 
 
 If a conventional winged blade was about the size of a one-handed sword, this one was like two greatswords joined together. Moreover, it weighed more than ten greatswords melted down.
 
-Once, ten sacred swords, demon swords, and the like, possessed of special powers, had been made in this world.
+Once, ten sacred swords, magic swords, and the like, possessed of special powers, had been made in this world.
 
 Made from the metal said to have been used to forge them, this weapon displayed its might to the full as a far more vicious instrument of war than its appearance suggested.
 

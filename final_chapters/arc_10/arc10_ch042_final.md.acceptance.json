@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch042_jp.md",
   "source_sha256": "e81cbfc27af9c89e84f50ca93ecba8cca89d8b25c96df537af023c16d18d15df",
   "final_path": "final_chapters/arc_10/arc10_ch042_final.md",
-  "output_sha256": "0ac784d861acd6b9cd1a6b5c93553be08089fd6792de102571642767f0ef3c87",
+  "output_sha256": "77fdc881ddfe5f19e3162e210ea21f9f849a93d2b36eae8f4d0444236e978a65",
   "reference_sha256": "74b36890e8d069c29a3fb86c72b56067b0b641c6210b399d9707e85219189972",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,30 @@
       "prior_run": "translations/work/arc10-ch042-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0ac784d861acd6b9cd1a6b5c93553be08089fd6792de102571642767f0ef3c87",
+      "output_sha256": "77fdc881ddfe5f19e3162e210ea21f9f849a93d2b36eae8f4d0444236e978a65",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        40,
+        44,
+        152,
+        155,
+        163
+      ],
+      "findings": [
+        "name様 keeps “-sama” instead of Lady/Lord",
+        "repeated line matches its earlier wording",
+        "review fix"
+      ],
+      "prior_receipt_sha256": "77149cec824893dcfd2087f8adf178eaa83c15d88f6a486a728863d7c5fbf0cd"
+    }
+  ]
 }

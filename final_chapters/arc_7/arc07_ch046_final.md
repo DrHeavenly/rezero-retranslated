@@ -226,7 +226,7 @@ He had watched from afar as those hundred people fought Taritta. Something stran
 
 “When you get right down to it! We don’t know if it’s really the *Soul Marriage Art*, or if big sis Yorna’s our enemy or not, or if old man Olbart’s lying to us!”
 
-“——Hk.”
+“—Hk.”
 
 Scratching his own neck roughly with a harsh *scritch-scratch*, Al barked that out, startling Subaru. Yet Al seemed not to notice Subaru’s surprise, and kicked the wall in frustration.
 

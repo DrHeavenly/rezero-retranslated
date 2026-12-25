@@ -12,7 +12,7 @@ Deep scars have remained etched into the Fortress City ever since; to this day, 
 
 “—And that was the Kingdom’s understanding of the Fortress City’s situation, you seee.”
 
-Standing by a window in the conference room of the grand fortress—carved directly into the mountainside of adjacent Mount Gildrey at the innermost reaches of the city—Roswaal smiled as he looked out over the cityscape.
+Standing by a window in the conference room of the great fortress—carved directly into the mountainside of adjacent Mount Gildray at the innermost reaches of the city—Roswaal smiled as he looked out over the cityscape.
 
 The city possessed shelters of ample size and abundant stockpiles, into which the refugees and soldiers who had fled the imperial capital for their lives had been taken, appearing at last to find some relief.
 
@@ -124,7 +124,7 @@ The black-haired boy, who had just then opened the door and poked his head in, a
 
 “Aah-uh!”
 
-Right at the very start of the discussion in the grand fortress’s conference room, Subaru disclosed the true identity of Spica, whom he had standing at his side, without hiding a thing.
+Right at the very start of the discussion in the great fortress’s conference room, Subaru disclosed the true identity of Spica, whom he had standing at his side, without hiding a thing.
 
 Those who had already learned the circumstances aboard the linked dragon carriages naturally took the confession calmly. On the other hand, the reaction from the Imperial side, who had not known, was entirely predictable.
 
@@ -228,7 +228,7 @@ Lowering her eyes framed by long lashes, Emilia brought up Medium, who was not p
 
 Her absence had less to do with being excluded from the meeting and far more to do with her current condition. —The cause was that final corpse soldier they had encountered aboard the linked dragon carriages.
 
-Struck by Spica’s Star-Eating, Lamia had lost her power to multiply and been on the verge of perishing when a corpse flying dragon and the dragon rider turned corpse soldier who controlled it answered her call and retrieved her.
+Struck by Spica’s Star-Eating, Lamia had lost her power to multiply and been on the verge of perishing when a corpse flying dragon and the flying dragon rider turned corpse soldier who controlled it answered her call and retrieved her.
 
 In life, that individual had apparently had some connection to the siblings Flop and Medium.
 
@@ -416,7 +416,7 @@ Everyone in the conference room shared the very same question. Under their gazes
 
 A hard sound rang out, inevitably drawing Subaru and the others’ focus to his hand.
 
-“I will state it plainly. What I wished to verify in this Fortress City was the whereabouts and condition of the sacred domain that is simply there… of the Empire’s Great Spirit, the Boulder, who ranks among the Four Greats beyond reason.”
+“I will state it plainly. What I wished to verify in this Fortress City was the whereabouts and condition of the sacred ground that is simply there… of the Empire’s Great Spirit, the Boulder, who ranks among the Four Greats beyond reason.”
 
 “Four Greats, and a Great Spirit… You mean those Four Great Spirits?”
 
@@ -474,6 +474,6 @@ Amid the tense air of the conference room, Abel went on without pause.
 
 It was—,
 
-“I described it as without limit, yet that is not accurate. No matter how extraordinary the mana possessed by the Boulder may be, it will eventually run dry. When it is exhausted, the land of the Empire will meet its end. —Because the sacred domain guarded by the Boulder, the very power sustaining the earth of Vollachia, will be lost, leaving its collapse inevitable.”
+“I described it as without limit, yet that is not accurate. No matter how extraordinary the mana possessed by the Boulder may be, it will eventually run dry. When it is exhausted, the land of the Empire will meet its end. —Because the sacred ground guarded by the Boulder, the very power sustaining the earth of Vollachia, will be lost, leaving its collapse inevitable.”
 
 —Ill tidings, pure and simple, proclaiming the identity of the Great Disaster that would truly destroy the Empire.

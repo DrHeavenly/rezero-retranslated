@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch044_jp.md",
   "source_sha256": "8a82b6a0cee2af3a80e9a46544db52e3495af517c0229c031876752728fcc0db",
   "final_path": "final_chapters/arc_9/arc09_ch044_final.md",
-  "output_sha256": "2757e1555d13ef0f92fde4cfbfaff6636ab716152624c4b1036a2ccd0590f60f",
+  "output_sha256": "55b26933a3351c8c88be5713727f5a7b32c96047bfca4067f52a5de1ffcb326f",
   "reference_sha256": "6051357d0ea028dadd1aded60cf6727c4030f15fbc3e4f53649a00ad7832ee3c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -89,6 +89,44 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "74de66badf46ae3acd6e9a89375bcb75a6728b92de46b4f6d46ea5a9eec8554b"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2757e1555d13ef0f92fde4cfbfaff6636ab716152624c4b1036a2ccd0590f60f",
+      "output_sha256": "9b7ce563fdfe9d191e2983a6d777a878cb1a516ce6b51da380b64ad252aef7a9",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        83,
+        134,
+        181
+      ],
+      "findings": [
+        "name様 keeps “-sama” instead of Lady/Lord",
+        "兜野郎 is “Helmet Bastard”"
+      ],
+      "prior_receipt_sha256": "1c5c486a364f1e8b2b29c1a7dce943b58295cd95621a0a8773553daceace43de"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9b7ce563fdfe9d191e2983a6d777a878cb1a516ce6b51da380b64ad252aef7a9",
+      "output_sha256": "55b26933a3351c8c88be5713727f5a7b32c96047bfca4067f52a5de1ffcb326f",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        24,
+        162
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "d354b03dc04450db0c1dc9b67616951125064f41241a8b4f2d1c830a0274277a"
     }
   ]
 }

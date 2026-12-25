@@ -352,7 +352,7 @@ Subaru agreed with Al there. Priscilla and Yorna were both scary.
 
 Yet the certainty in Abel’s voice made his reasoning seem to have merit. —Besides, thinking back on Yorna yesterday made him feel the same way.
 
-*“I too am the mistress of this Demon City. With my own attendants present, I shall speak no falsehood.”*
+*“I am, after all, mistress of this Demon City. With my own attendants present, I shall speak no falsehood.”*
 
 Yes, those were the words Yorna had spoken with that alluring smile. She had specifically promised not to throw away the letter they had delivered without reading it.
 
@@ -514,7 +514,7 @@ Even then, life or death could be decided without talking it through.
 
 Raising a roar, several figures rushed into the alley, replacing the fallen men.
 
-Filling Taritta’s vision first was a towering bullkin beastman she had to look up at. With short, thick horns jutting from his skull, he launched a furious charge using all his bulk.
+Filling Taritta’s vision first was a towering oxkin beastman she had to look up at. With short, thick horns jutting from his skull, he launched a furious charge using all his bulk.
 
 Taking a charge of that mass head-on would probably shatter every bone in Taritta’s slender body.
 
@@ -524,9 +524,9 @@ Having weighed that much, Taritta ducked low and ran *forward*.
 
 “Wha—?!”
 
-Perhaps she had caught the bullkin off guard. His eyes went wide and his throat tightened. Taritta stretched a leg toward his face, crushing his nose with her kick as she used it as a foothold.
+Perhaps she had caught the oxkin off guard. His eyes went wide and his throat tightened. Taritta stretched a leg toward his face, crushing his nose with her kick as she used it as a foothold.
 
-Taritta bent her knee to cushion the impact and sprang lightly into the air off the bullkin’s face as blood gushed from his nose. With a half turn, she went upside down in midair.
+Taritta bent her knee to cushion the impact and sprang lightly into the air off the oxkin’s face as blood gushed from his nose. With a half turn, she went upside down in midair.
 
 “————”
 
@@ -568,13 +568,13 @@ Then something changed in the eyes trained on Taritta.
 
 “What on earth is that?”
 
-Furrowing her brow, Taritta put the question to the bullkin, who had risen to his feet. He gave no answer, but the change that had come over him was so strange it drew the eye.
+Furrowing her brow, Taritta put the question to the oxkin, who had risen to his feet. He gave no answer, but the change that had come over him was so strange it drew the eye.
 
 —His right eye was covered in a bright red flame.
 
 “————”
 
-Nor was the bullkin the only one whose eye had caught fire.
+Nor was the oxkin the only one whose eye had caught fire.
 
 Everyone Taritta had shot down was staring at her with a red flame in one eye, though it differed from person to person whether it was the right or the left.
 
@@ -582,9 +582,9 @@ The people Taritta had shot weren’t the only ones with a burning eye.
 
 The others who arrived later to surround Taritta each had a red flame in one eye, too. The flames wavered as they burned, scattering sparks.
 
-Most astonishing of all was that the same flames burned and healed the wounds of the bullkin and the others.
+Most astonishing of all was that the same flames burned and healed the wounds of the oxkin and the others.
 
-Both the bullkin’s crushed nose and the others’ arrow wounds were healed completely.
+Both the oxkin’s crushed nose and the others’ arrow wounds were healed completely.
 
 “…Were you not a little sparing with the details, Abel?”
 

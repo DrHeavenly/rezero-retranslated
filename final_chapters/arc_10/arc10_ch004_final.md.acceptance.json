@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch004_jp.md",
   "source_sha256": "4d2ba8870298216b3abdc78936f4e143e84fce3b649e2be38597794c3047f350",
   "final_path": "final_chapters/arc_10/arc10_ch004_final.md",
-  "output_sha256": "520fbe7b33b98b491a3b827c7fe77a2d68431b843e1348200c3dad2628a1b0be",
+  "output_sha256": "430bb73a0d03a77dee8dad3c8b6d251d6efaeac5adbb90b328f7efbeffaba16a",
   "reference_sha256": "029a3d74fd12f0ca1c0b832baeee3432f3e7cd54af53c63094fca0ef5c47cdb4",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,31 @@
         "space before a dash that opens a sentence"
       ],
       "prior_receipt_sha256": "64810e1828fdb9254149dcf62713d65dd1ce2a63d8ed80a443b4223c8a7a41e2"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "520fbe7b33b98b491a3b827c7fe77a2d68431b843e1348200c3dad2628a1b0be",
+      "output_sha256": "430bb73a0d03a77dee8dad3c8b6d251d6efaeac5adbb90b328f7efbeffaba16a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        6,
+        15,
+        19,
+        21,
+        23,
+        34,
+        57
+      ],
+      "findings": [
+        "地竜 is “ground dragon”",
+        "帝国 is the Vollachian Empire",
+        "水門都市 is “Water Gate City”"
+      ],
+      "prior_receipt_sha256": "cb48ba504b90b1fbaef8c3953ce529648ea610ccb695e6a2692c568891bd3bfb"
     }
   ]
 }

@@ -154,7 +154,7 @@ At that response, Subaru shrugged with a “Nah,” and said,
 
 “I get it. Still, give me some time.”
 
-“…If that is what you wish to make me do, there must be any number of methods you could use. Could you not simply say that her power is for the sake of the Vollachia Empire, and ultimately to save Yorna-sama?”
+“…If that is what you wish to make me do, there must be any number of methods you could use. Could you not simply say that her power is for the sake of the Vollachian Empire, and ultimately to save Yorna-sama?”
 
 Her lips pressed tightly together, Tanza kept pressing Subaru on the point.
 
@@ -298,7 +298,7 @@ Emilia and the others, and Garfiel too, left Otto with a sour feeling in his che
 
 Precisely because he believed that was what had to be done and had steeled his resolve, there was one fact Otto had deliberately kept from Emilia and the others.
 
-It was this: ever since joining up with the others in the walled city of Guaral, he had had plenty of chances to interact with the girl called “Louis,” who couldn’t speak—and never once had he heard any malice from her.
+It was this: ever since joining up with the others in the fortified city of Guaral, he had had plenty of chances to interact with the girl called “Louis,” who couldn’t speak—and never once had he heard any malice from her.
 
 “————”
 
@@ -368,7 +368,7 @@ During the journey across the Augria Sand Dunes while Otto and Garfiel were abse
 
 To Otto, whose gaze had sharpened, Anastasia replied with a graceful, gentle smile. Both her expression and tone were soft, yet the light dwelling in her pale-blue eyes was resolute, and Otto accepted it.
 
-Even though she had gone out of her way to cross the border into the Vollachia Empire, Anastasia still drew a crisp line between their camps. That was precisely why she had joined up with this linked dragon carriage as the one who had brought the Kararagi City-States so deeply into the affair.
+Even though she had gone out of her way to cross the border into the Vollachian Empire, Anastasia still drew a crisp line between their camps. That was precisely why she had joined up with this linked dragon carriage as the one who had brought the Kararagi City-States so deeply into the affair.
 
 In that respect, the problem was not Anastasia, but—
 

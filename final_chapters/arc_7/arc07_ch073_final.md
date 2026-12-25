@@ -6,13 +6,13 @@ The world at large had a habit of underestimating the word “ordinary.”
 
 “Ordinary” was used to mean normal, average, or unremarkable, yet viewed from the perspective of someone who was less than human, a standard like that was high up above the clouds.
 
-The City of Iron and Blood, Glarasia—that was the name of Weitz’s hometown, where he’d been born and raised.
+The Iron-Blood City, Glarasia—that was the name of Weitz’s hometown, where he’d been born and raised.
 
 A crazed city where artisans forged steel day and night, pouring their hearts into crafting weapons, armor, and all manner of tools of war used across the entire Empire for the sole purpose of hurting other people.
 
 Roughly half the residents were involved in crafting weaponry in some form or another, and Weitz had been no exception. That said, he’d had no parents for as long as he could remember, and as the one stuck with the odd jobs at an artisan’s workshop, he took neither interest nor pride in the work.
 
-Working was simply how he put food in his stomach, and the only reason he did odd jobs in a workshop was because he happened to have been born in the City of Iron and Blood.
+Working was simply how he put food in his stomach, and the only reason he did odd jobs in a workshop was because he happened to have been born in the Iron-Blood City.
 
 Had the main industry been horse tack, he would have helped make that; had it been farming, he would have held a hoe.
 
@@ -70,7 +70,7 @@ At a drinking session, word had slipped out that this very man, now shrieking an
 
 Spitting out the severed ear held in his mouth, Weitz had been seized by the guards and thrown into prison.
 
-In the City of Iron and Blood, Weitz was a notorious repeat offender. Offered no path to salvation, his sentence was quickly decided: to be shipped off as a criminal slave to the infamous Gladiator Island.
+In the Iron-Blood City, Weitz was a notorious repeat offender. Offered no path to salvation, his sentence was quickly decided: to be shipped off as a criminal slave to the infamous Gladiator Island.
 
 Without the energy to resist, he had accepted it. Without the will to defy it, he had crossed the lake.
 
@@ -202,7 +202,7 @@ Using the pain to pull his consciousness back as it started slipping away for so
 
 “Weitz…!”
 
-“Anyone ever said… they trusted… me…”
+“Anyone who… ever said… they trusted me…”
 
 Murmuring that, Weitz realized that was what had been stuck in his chest.
 
@@ -594,7 +594,7 @@ Weitz’s bloodstained lips trembled as the words spilled out.
 
 Seeing that, Subaru breathed out a pathetic, pathetic “Ah”…
 
-“Anyone ever said… they trusted… me…”
+“Anyone who… ever said… they trusted me…”
 
 “Aaaaaaah—hk!!”
 

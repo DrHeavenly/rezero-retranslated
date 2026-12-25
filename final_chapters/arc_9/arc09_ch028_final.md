@@ -190,15 +190,15 @@ Words chosen out of kindness and comfort by a young child who did not yet unders
 
 The faded sky of that moment, the earth, the people’s faces, himself, and the child—
 
-“*—It is all right, Grandfather. When she passed away, Grandmother was not the Sword Saint. So the Sword Saint did not lose.*”
+*“—It is all right, Grandfather. When she passed away, Grandmother was not the Sword Saint. So the Sword Saint did not lose.”*
 
 “…Stop it.”
 
-“*Because the Sword Saint must not lose. Father told me so.*”
+*“Because the Sword Saint must never lose. That is what Father told me.”*
 
 “Please, stop it.”
 
-*“Therefore, you need not grieve; House Astrea is secure, Grandfather.”*
+*“So there is no need to grieve, Grandfather—House Astrea is safe.”*
 
 “Here, right now… do not speak of such things.”
 
@@ -208,7 +208,7 @@ Words of comfort, layered on top of them by a young child who had fixed upon wha
 
 And then—
 
-“*I am the next Sword Saint. —I received it before Grandmother passed away.*”
+*“I am the next Sword Saint. —I received it before Grandmother passed away.”*
 
 “—Enough already! What do you want me to say?! Do not make me say that Theresia… that your grandmother died because of you!”
 
@@ -330,7 +330,7 @@ Yet the trembling of the sword impaling his body, and the intent poured into tha
 
 Behind him, clutching the hilt of the sword skewering the Sword Devil with both hands—
 
-“…With your way of doing things, I can’t get Louanna back.”
+“…Your way… can’t bring Louanna back.”
 
 “————”
 

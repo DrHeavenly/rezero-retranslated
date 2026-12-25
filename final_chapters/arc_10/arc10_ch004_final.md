@@ -10,7 +10,7 @@ Holding the reins from the driver’s box and staring straight ahead, Natsuki Su
 
 “A ‘locomotive’?”
 
-“Think of it as an iron dragon carriage that doesn’t need an earth dragon and keeps running forever as long as the magic stones don’t run out. It can only go where there are rails, so it’s got less freedom, sure, but once you connect the rails across an area, you can travel back and forth at a crazy pace. What do you think?”
+“Think of it as an iron dragon carriage that doesn’t need a ground dragon and keeps running forever as long as the magic stones don’t run out. It can only go where there are rails, so it’s got less freedom, sure, but once you connect the rails across an area, you can travel back and forth at a crazy pace. What do you think?”
 
 “What do I think? It sounds convenient enough, in fact. If one turns a blind eye to how utterly preposterous it is, I suppose.”
 
@@ -28,7 +28,7 @@ He thought it was a pretty viable idea, honestly, though it was hard to get the 
 
 “Yeah, I wanna avoid that at all costs… Come on, cheer uuup.”
 
-Even if she couldn’t picture a locomotive in detail, she had clearly grasped that its role overlapped with her own. Scratching his head at the protest from his beloved earth dragon, Subaru adjusted his grip on the reins and squinted out at the unchanging expanse of sand.
+Even if she couldn’t picture a locomotive in detail, she had clearly grasped that its role overlapped with her own. Scratching his head at the protest from his beloved ground dragon, Subaru adjusted his grip on the reins and squinted out at the unchanging expanse of sand.
 
 —Having sealed Al away at the Pleiades Watchtower, Subaru and the others had set out straight for the Royal Capital, determined to learn the truths uncovered in the loops that had been undone and the circumstances they needed to know.
 
@@ -36,15 +36,15 @@ The shock of Al’s betrayal still weighed heavily on them; partly to swallow it
 
 After all, going from the easternmost edge of the Kingdom of Lugunica to its westernmost meant crossing practically the entire kingdom.
 
-Even with a vigorous, top-notch earth dragon like Patrasche running for them, the journey would still take a considerable number of days, and the more keyed up they were, the more their impatience mounted.
+Even with a vigorous, top-notch ground dragon like Patrasche running for them, the journey would still take a considerable number of days, and the more keyed up they were, the more their impatience mounted.
 
 With his mind in that chafing state, one could probably call it more or less unavoidable that a sort of escapism—mulling over new means of transportation—would drift across Subaru’s thoughts.
 
-“Seriously though, if we actually made a locomotive or a train, how much would it cut travel time down by…? No doubt it’d move faster than an earth dragon, and without needing to rest.”
+“Seriously though, if we actually made a locomotive or a train, how much would it cut travel time down by…? No doubt it’d move faster than a ground dragon, and without needing to rest.”
 
 He had zero bandwidth for it right now, but he wondered if, once things had settled down a little more, he ought to bring the idea to Roswaal and Otto more seriously.
 
-The linked dragon carriages devised in the Empire came close in concept, yet even those still depended on the running power of earth dragons and other mounts, so a magic-stone engine ought to have the edge in convenience.
+The linked dragon carriages devised in the Empire came close in concept, yet even those still depended on the running power of ground dragons and other mounts, so a magic-stone engine ought to have the edge in convenience.
 
 “If we pulled it off, I bet it’d blow Abel’s mind. Just picturing him grudgingly asking how we did it makes it feel worth doing.”
 
@@ -66,7 +66,7 @@ Waving away the hazy image of Abel’s scowling face, Subaru rested his chin ato
 
 Beatrice gave a small nod, and Subaru thought back to the Witch of Greed he had encountered in the Sanctuary.
 
-If it were just her infuriating face, he had seen that again during the Great Disaster in the Vollachia Empire when he came face-to-face with Sphinx, who bore her likeness. Given the sheer number and depth of the scars that Witch of Greed had left behind, Subaru no longer put any faith in their exchanges back in the Tomb.
+If it were just her infuriating face, he had seen that again during the Great Disaster in the Vollachian Empire when he came face-to-face with Sphinx, who bore her likeness. Given the sheer number and depth of the scars that Witch of Greed had left behind, Subaru no longer put any faith in their exchanges back in the Tomb.
 
 Moreover, compared to the scars she had left all across this world, the existence of the Witch of Greed had been erased far too thoroughly.
 
@@ -112,7 +112,7 @@ Beatrice stirred faintly and caught her breath. That tense reaction was proof th
 
 It wasn’t limited to the Witch of Greed—no, to information on Echidna. Every single Witch bearing a deadly sin other than the Witch of Envy was having her existence scrubbed down to the last trace.
 
-And when the Sin Archbishops had appeared all at once in the Watergate City of Priestella, each of them had thrust selfish demands upon the city, claiming they wanted something in exchange for the citizens’ lives. Back then, there were types like Regulus who were merely indulging their own desires, yet mixed in among them were demands that were hard to believe the Archbishops themselves actually wanted.
+And when the Sin Archbishops had appeared all at once in the Water Gate City of Priestella, each of them had thrust selfish demands upon the city, claiming they wanted something in exchange for the citizens’ lives. Back then, there were types like Regulus who were merely indulging their own desires, yet mixed in among them were demands that were hard to believe the Archbishops themselves actually wanted.
 
 “Plus, I heard something from Otto before. Like, no matter where in the world it happens, if someone accidentally digs up something connected to a Witch, the Witch Cult shows up to snatch it away…”
 

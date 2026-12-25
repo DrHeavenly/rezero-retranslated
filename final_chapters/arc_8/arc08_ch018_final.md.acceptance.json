@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch018_jp.md",
   "source_sha256": "3885c2551aa8a94d4ddd29de904f107a151960c0e91c0150bc8d4828fa63490a",
   "final_path": "final_chapters/arc_8/arc08_ch018_final.md",
-  "output_sha256": "a0871a3976aee65137796009ebc2d0fc3a00d30612a6b0da371d53cf1c38cd95",
+  "output_sha256": "ede97d0e209d328b6fcb33feeb3a3172f2781bd0f0da7b686d06af70e339105e",
   "reference_sha256": "ab01cee932ad0debd82ea8042f2cf1bf42ae9a1da71c1128bdec2f7a8f632cb9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -106,6 +106,23 @@
         "屍人 is “corpse soldier”, not “undead” or “zombie”"
       ],
       "prior_receipt_sha256": "2e55f0712e8dca964a8f598007fd0ee0e8886a7be25b29a3a37578bf3c49d3b3"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a0871a3976aee65137796009ebc2d0fc3a00d30612a6b0da371d53cf1c38cd95",
+      "output_sha256": "ede97d0e209d328b6fcb33feeb3a3172f2781bd0f0da7b686d06af70e339105e",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        273
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "1f95a4207fe4141d1bc5ff9a0fd5cc2ef6bba9d98a19f663a2537c885a615f16"
     }
   ]
 }

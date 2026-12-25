@@ -106,7 +106,7 @@ As she spoke, the girl stuck out her tongue as if to hide her embarrassment—an
 
 Because there weren’t supposed to be two people in this world bearing that name.
 
-“Thank you all so very much for your help as well. I am sure the Dragon is pleased with your splendid work. As scripture says, ‘It is the arm of man that swings the sword, and the will of the Dragon that governs life. The footsteps of the chosen knight turn even tracks of blood into a silver road.’”
+“Thank you all so very much for your help as well. I am sure the Dragon is pleased with your splendid work. As scripture says, ‘A mortal arm wields the sword, yet the Dragon’s will governs life. The footsteps of the chosen knight turn even tracks of blood into a silver road.’”
 
 Filore called past the shaken Heinkel to the knights standing at the church entrance. At her clear, ringing voice, the knights seemed to exchange glances.
 

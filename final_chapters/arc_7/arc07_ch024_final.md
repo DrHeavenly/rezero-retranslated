@@ -124,7 +124,7 @@ Zikr still took Abel’s haughtiness in good part. Subaru answered without risin
 
 Thinking of how they were about to repay the man’s gentlemanly hospitality gave Subaru a slight twinge of conscience, yet a golden opening was a golden opening. She would make the most of it and leave him with a crushing defeat.
 
-“—What we humbly present before Your Excellency’s eyes tonight is our fair dancing princess, come from beyond the Great Waterfall! With glossy raven hair that swallows the very light of the sun, snow-white skin blessed by the spirits, and peerless beauty to rival the very denizens of heaven—tonight, with your leave, she shall dance in all her splendor!”
+“—We now have the honor of presenting our fair dancing princess, come from beyond the Great Waterfall! Her glossy black hair swallows the light of the sun, her beautiful white skin bears the blessing of the spirits, and her peerless beauty might rival even that of the denizens of heaven. Tonight, by your leave, she will dance in all her splendor!”
 
 As she rose to her feet, Subaru delivered her opening words.
 
@@ -140,7 +140,7 @@ Perhaps his earlier indulgence had left him expecting to take the performance in
 
 Literally forgetting how to breathe, the general seemed to have lost his voice as well.
 
-“—By Your Excellency’s gracious leave, allow our dancing princess to present her dance.”
+“—If you would be so kind as to grant us the chance to present our dancing princess’s dance…”
 
 Subaru bowed her head as courtesy required, and Flop did the same. They each raised their instrument and asked leave to begin the festivities.
 
@@ -148,7 +148,7 @@ When Zikr nodded, Subaru and Flop locked eyes.
 
 With a single shared nod that they were ready, they prepared to begin playing.
 
-“—Tonight we present a dance from our dancing princess’s homeland at the far reaches of the Great Waterfall. A dance carried here from the farthest reaches of all—pray, savor it to your heart’s content!”
+“—Tonight, we present a dance from our dancing princess’s homeland at the far end of the Great Waterfall. It has come to you from the farthest of far ends. Pray, savor it to your heart’s content!”
 
 *From beyond the Great Waterfall* was an exaggeration.
 
@@ -176,7 +176,7 @@ Once wine and dance had robbed a man of his judgment, he could make the sort of 
 
 Say, giving in to the urge to see a sword dance and handing over his own sword the moment the dancing princess asked. Now that was a blunder like no other.
 
-“—It is your loss, Zikr Osman.”
+“—You have lost, Zikr Osman.”
 
 Which was why, even after the drawn sword’s point was directed at his neck—and even after an unmistakably masculine voice rang out from the dancing princess’s lips—Zikr Osman the *Woman-Lover* still stared with eyes drowned in enchantment.
 
@@ -442,7 +442,7 @@ Hardly surprising, except—
 
 “—You’ve gotta be kidding me.”
 
-Burning the imperial Sword Wolf banner flying from the roof of the command post was not drunken rowdiness.
+Burning the imperial Sword Wolf banner flying from the roof of the city hall was not drunken rowdiness.
 
 Even Todd was left speechless by an outrage so far beyond drunken rowdiness. The banner fluttered in the hot wind, swaying and burning as it lit the night sky red.
 

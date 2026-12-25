@@ -94,7 +94,7 @@ Seeming to feel the quiet pressure radiating from Otto, who was angry in the way
 
 “No intent to kill? …Do you know what happened to the others at the tower?”
 
-“Flam—she’s the one who sent word—is fine. Meili and Big Sis Emilia’s maid are safe too. But our Teach and that Garfiel guy got beaten up pretty bad. Looks like he didn’t go so far as taking their lives either, though.”
+“Flam—she’s the one who sent word—is fine. Meili and Big Sis Emilia’s maid are safe too. But our Sensei and that Garfiel guy got beaten up pretty bad. Looks like he didn’t go so far as taking their lives either, though.”
 
 “—I… see. Thank you very much.”
 

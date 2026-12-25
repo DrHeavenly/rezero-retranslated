@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch031_jp.md",
   "source_sha256": "1ec233f947e1d18e8c219672602a3706e553ba3ac1aeb0ffa9463b2897595c2d",
   "final_path": "final_chapters/arc_9/arc09_ch031_final.md",
-  "output_sha256": "007d971980ba5565e9ce65b6f2fc50869c01b86cd49648b3b8f906df0f2d70bd",
+  "output_sha256": "83d7b78b61d2f6835d6d2cdf62d8a0ccc67a7f423263d8eec2f6999483c79a25",
   "reference_sha256": "7de7088ea5eab516022b1a482165f46aaa6befb3e5491cd8a735c63495a178da",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -85,6 +85,33 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "744845335c2c6bdc56b98e631bd1de586adc926587ff9547a77fa8b2f2a05959"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "007d971980ba5565e9ce65b6f2fc50869c01b86cd49648b3b8f906df0f2d70bd",
+      "output_sha256": "83d7b78b61d2f6835d6d2cdf62d8a0ccc67a7f423263d8eec2f6999483c79a25",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        42,
+        45,
+        60,
+        144,
+        160,
+        172,
+        206,
+        213
+      ],
+      "findings": [
+        "one-off term fix",
+        "repeated line matches its earlier wording",
+        "review fix",
+        "兜野郎 is “Helmet Bastard”"
+      ],
+      "prior_receipt_sha256": "0c3a0abc769899fc865799a5542c3a67b6b9be5155a475eb95b76dd14fa9b1b4"
     }
   ]
 }

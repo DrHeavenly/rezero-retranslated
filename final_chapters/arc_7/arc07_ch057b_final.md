@@ -2,7 +2,7 @@
 
 —When Natsuki Subaru went missing, Emilia panicked more than she ever had in her entire life.
 
-“Please, Subaru. —Please stay A-okay with Rem.”
+“Please, Subaru. —Please be A-okay, you and Rem together.”
 
 She knew that in the rampage of shadows that had assaulted the Pleiades Watchtower, both Subaru and Rem—no, to be precise, not just the two of them, but one other uncertain factor as well—had been sent flying away together.
 
@@ -56,7 +56,7 @@ As they grew more and more anxious, it was that dependable man who, sure enough,
 
 Hesitant though he was to broach the subject, broach it he did. It was Otto, who had returned to the mansion just as Emilia and the others came back.
 
-Having been recuperating in the Watergate City of Priestella, he had come back together with Garfiel, who had stayed behind with him, and offered Emilia and the others a hopeful way through the problem that had been troubling them so badly.
+Having been recuperating in the Water Gate City of Priestella, he had come back together with Garfiel, who had stayed behind with him, and offered Emilia and the others a hopeful way through the problem that had been troubling them so badly.
 
 However, to put that method bluntly—
 
@@ -86,7 +86,7 @@ And so, with a scuffle in Otto’s hometown against an old acquaintance out to k
 
 “—That is far enough.”
 
-Yes, it was Emilia who had brought snow to the walled city swirling with madness, and those were the words she declared.
+Yes, it was Emilia who had brought snow to the fortified city swirling with madness, and those were the words she declared.
 
 ***
 
@@ -118,7 +118,7 @@ She could not afford to carelessly botch the adjustment and freeze this town sol
 
 What Emilia had to do was bring an unbearable season of ice to this land of the Empire that knew no cold.
 
-Winds cold enough to cut into flesh, accumulating white snow crystals, and a season of magical ice that dyed exhaled breath white had to blanket this walled city struck by the flying dragon disaster.
+Winds cold enough to cut into flesh, accumulating white snow crystals, and a season of magical ice that dyed exhaled breath white had to blanket this fortified city struck by the flying dragon disaster.
 
 Once she did that—
 
@@ -254,13 +254,13 @@ And then—
 
 “I got into a fight with a huge Dragon just a little while ago, you know. So.”
 
-“——Hk.”
+“—Hk.”
 
 “Even if you want me to be scared of you, I can’t be scared just for you!”
 
 Madelline bared her white fangs in menace, and Emilia made her answer plain.
 
-Immediately after, Madelline’s eyes narrowed like an earth dragon’s, and the winged blade in her hand was hurled ferociously toward Emilia and Priscilla at tremendous speed and momentum.
+Immediately after, Madelline’s eyes narrowed like a ground dragon’s, and the winged blade in her hand was hurled ferociously toward Emilia and Priscilla at tremendous speed and momentum.
 
 Seeing it hurtling in as it spun, Emilia created a great warhammer of ice in both hands.
 
@@ -278,7 +278,7 @@ From its unbelievable destructive power, however, the ice hammer shattered to pi
 
 The diminutive Madelline stepped forward, gloating as Emilia winced in pain. —Right above Madelline’s head, a block of ice larger than City Hall plummeted from the heavens.
 
-“——Hk!?”
+“—Hk!?”
 
 Choking on her breath at the sudden appearance of the ice block and its sheer scale and weight, Madelline’s figure was crushed beneath it.
 
@@ -312,7 +312,7 @@ Had anyone watched that battle from afar, they would surely have doubted their o
 
 Was it truly reality, or else some manner of illusion?
 
-“——Hkk!!”
+“—Hkk!!”
 
 Putting enough force into her step to crush the ground, the petite dragonkin hurled whirling *death*.
 
@@ -536,7 +536,7 @@ Rising to meet it, a crimson gleam flashed out in a beautiful, vivid, and defian
 
 Sound vanished completely. That first taste of such silence lasted what felt like ten seconds.
 
-When that silence, which in reality had likely lasted less than a second, burst apart, a shockwave spread in every direction from the south side, swallowing up every quarter of the walled city alike and turning it upside down.
+When that silence, which in reality had likely lasted less than a second, burst apart, a shockwave spread in every direction from the south side, swallowing up every quarter of the fortified city alike and turning it upside down.
 
 The ground peeled up, buildings were ripped loose from their foundations and bases, people without cover were sent fluttering into the air like dead leaves, and even the flock of flying dragons swimming through the vast sky was battered by the gale.
 
@@ -636,7 +636,7 @@ If he closed his eyes, he would see his younger sister behind his eyelids, beami
 
 The younger sister he was so proud of, who had vowed to grow strong so her brother wouldn’t have to suffer, and who really had grown strong. The benefactor who had given him and that sister the chance to leap out into the world, his sworn brother—all sorts of figures flashed across his mind.
 
-*—Look after that life of yours, Flop. It takes a great fool to go sacrificing himself.*
+*—Treasure your own life, Flop. Only a damn fool goes sacrificing himself.*
 
 Once, his benefactor had laughed at Flop for living recklessly and told him that.
 

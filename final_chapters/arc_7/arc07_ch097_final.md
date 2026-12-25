@@ -14,7 +14,7 @@ First and foremost, very few people knew the Magic Crystal Cannon existed.
 
 Needless to say, those who knew were Abel, who had sat upon the Emperor’s throne, and Zikr Osman, who had been informed of the outline of the strategy. There was also Priscilla Barielle, whom it would hardly surprise anyone to find already in the know. Beyond them, only a tiny handful on the rebel side knew.
 
-Things were probably much the same on the imperial capital’s side. There was the false Emperor Vincent Vollachia, who led the rebellion, along with Chancellor Berstetz Fondalfon, who served him. And there was Moguro Hagane, the Crystal Palace itself—after all, this was a hidden trump card unknown even to the rest of the Nine Divine Generals.
+Things were probably much the same on the imperial capital’s side. There was the fake Emperor Vincent Vollachia, who led the rebellion, along with Chancellor Berstetz Fondalfon, who served him. And there was Moguro Hagane, the Crystal Palace itself—after all, this was a hidden trump card unknown even to the rest of the Nine Divine Generals.
 
 And—
 
@@ -110,7 +110,7 @@ For the Imperial Chancellor, who rarely let his emotions show, that bewilderment
 
 Feeling the gazes of those soldiers upon his profile, Berstetz immediately drew his face taut.
 
-If one showed weakness, one was looked down upon in the Empire. Even if those around one did not think so, once one thought so of oneself, one could no longer remain standing. That was the way of the Vollachian Empire.
+If one showed weakness, one was looked down upon in the Empire. Even if those around one did not think so, once one thought so of oneself, one could no longer remain standing. That was the imperial way.
 
 And it was the way Berstetz himself believed Vollachia ought to be and held sacred.
 
@@ -318,7 +318,7 @@ Renewing his conviction once more that his name truly was Natsuki Subaru—
 
 As Subaru savored his relief, a voice whispered right beside his ear like a surprise attack, making his shoulders jump. Turning around reflexively, what met his eyes was a familiar, cute face—Tanza.
 
-Wearing her usual expressionless look that made her emotions hard to read, the kimono-clad deer-kin girl looked down at Subaru sitting flat on his backside with Beatrice hugged in his arms and Louis plastered to his back.
+Wearing her usual expressionless look that made her emotions hard to read, the kimono-clad deerkin girl looked down at Subaru sitting flat on his backside with Beatrice hugged in his arms and Louis plastered to his back.
 
 “I am terribly sorry to interrupt while you are enjoying yourself. However, I believe what Hiain-sama and the others are saying is quite true. I do not think we have time to take things quite so leisurely, do we?”
 

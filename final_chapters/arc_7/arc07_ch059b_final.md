@@ -160,7 +160,7 @@ Even taking into account all the dramatic events of that bare hour or so of fier
 
 Running a hand through his thick, abundant hair, Zikr touched upon the two inexplicable anomalies.
 
-In the middle of the battle, when the temperature of the walled city had plummeted before his eyes and white snow had finally begun to flutter down, he had doubted his own eyes. Although one heard that snow could sometimes be seen atop very, very high mountains, if one wished to see snow in Vollachia, one could only hope for a natural disaster of some kind.
+In the middle of the battle, when the temperature of the fortified city had plummeted before his eyes and white snow had finally begun to flutter down, he had doubted his own eyes. Although one heard that snow could sometimes be seen atop very, very high mountains, if one wished to see snow in Vollachia, one could only hope for a natural disaster of some kind.
 
 In other words, the snowfall that had occurred during the battle was nothing short of a natural disaster.
 
@@ -196,7 +196,7 @@ In any event—
 
 “Exposed to such a fierce onslaught, our advance preparations proved their worth.”
 
-“…When capturing a walled city, using flying dragons is the standard move. Even so, I ought to have anticipated that the Flying Dragon General herself would be sent rather than a flying dragon corps.”
+“…When capturing a fortified city, using flying dragons is the standard move. Even so, I ought to have anticipated that the Flying Dragon General herself would be sent rather than a flying dragon corps.”
 
 At the words of a staff officer who had been wounded and was bleeding from the head, Zikr shook his head side to side.
 
@@ -218,7 +218,7 @@ Zikr quickly took stock of what he’d got wrong and tucked it away in a corner 
 
 Right as he moved to turn his mind toward confirming the damage and handling what lay ahead, a taut, sharp voice shook the freezing air.
 
-Zikr looked over. There in City Hall, the command post where they had repelled the raid by the flying dragons, a lone figure stood surrounded by the defending soldiers.
+Zikr looked over. There at city hall, where they had repelled the raid by the flying dragons and which now served as their command post, a lone figure stood surrounded by the defending soldiers.
 
 Drawing all the weapons and wariness that had been aimed at the flying dragons up to a moment ago onto himself alone was a man glowering insolently at everyone around him. Gripped in both of his hands were longswords, blood dripping from the tips of their blades.
 
@@ -250,7 +250,7 @@ If those swords were turned upon Zikr’s men, casualties would be more than con
 
 The man met Zikr’s opening words with a sharp voice and a hostile manner. Far from backing down, he pointed one of the two swords in his hands straight at Zikr, letting out a ferocious “Hah” of a laugh,
 
-“Telling me to quietly surrender, are you? That’s no different from what the rest of these guys are saying, Second General *Womanizer*-dono.”
+“Telling me to quietly surrender, are you? That’s no different from what the rest of these guys are saying, Second General *Woman-Lover*-dono.”
 
 “You bastard! Dare you mock Second General Zikr!?”
 
@@ -298,13 +298,13 @@ Looking slowly all around him, the man cast a provocative gaze over Zikr’s sub
 
 The man had laid down his weapons, bringing them a step closer to an understanding, so Zikr asked his name. For a moment the man hesitated over whether to answer that question, yet deciding there was no point in hiding it, he scratched his head,
 
-“—Jamal Aurélie. Superior private.”
+“—Jamal Aurelie. Superior private.”
 
 So he stated his name and rank.
 
 In acknowledgment, Zikr gave a deep nod of his own.
 
-“Jamal, is it. As you likely know, I am Zikr Osman. Granted the rank of a Second General of the Empire, I am also called the *Womanizer*. Then again…”
+“Jamal, is it. As you likely know, I am Zikr Osman. Granted the rank of a Second General of the Empire, I am also called the *Woman-Lover*. Then again…”
 
 “Huh?”
 
@@ -538,7 +538,7 @@ At Rem’s answer, the old man nodded with an “I see,”
 
 At the words of the inscrutable old man, Rem involuntarily widened her eyes.
 
-During the neither long nor short time Rem had spent with Madelline while being brought from the walled city to this mansion, she had been thoroughly plagued by how impossible it was to reason with her.
+During the neither long nor short time Rem had spent with Madelline while being brought from the fortified city to this mansion, she had been thoroughly plagued by how impossible it was to reason with her.
 
 Madelline was stubborn and headstrong. The saving grace was that she was guileless enough to be talked around, at least a little.
 
@@ -620,7 +620,7 @@ Even whether his lack of emotion meant he was lying, or speaking the truth.
 
 Even so, she wanted to believe Berstetz when he said the rebellion had not been sparked by Abel’s character.
 
-She had witnessed the blood and deaths of so many people firsthand in the walled city. Neither the dead, nor Rem herself, could ever accept that the catalyst for all of that had merely been Abel’s foul personality.
+She had witnessed the blood and deaths of so many people firsthand in the fortified city. Neither the dead, nor Rem herself, could ever accept that the catalyst for all of that had merely been Abel’s foul personality.
 
 Therefore—
 
@@ -800,7 +800,7 @@ As Flop flopped about like a fish out of water, a deep sigh echoed at the sight 
 
 Looking at the person who had walked over to the side of the bed as she spoke, Flop breathed an “Ah.”
 
-Sky-blue hair, golden eyes, and two black horns sprouting from her head—it was the girl, Madelline. A First General of the Empire, and the being called the Flying Dragon General who had attacked the walled city.
+Sky-blue hair, golden eyes, and two black horns sprouting from her head—it was the girl, Madelline. A First General of the Empire, and the being called the Flying Dragon General who had attacked the fortified city.
 
 And in Flop’s final memory—
 

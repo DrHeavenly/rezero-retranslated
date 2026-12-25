@@ -8,7 +8,7 @@
 
 Clapping his hands together, his eyes sparkling, the gentle-featured blond man—Flop O’Connell—gave his answer, and the Shudraq woman facing him, Taritta, widened her eyes slightly.
 
-She seemed surprised less by the answer itself than by the sheer vigor with which Flop delivered it, yet her lips soon softened into a smile. To hear a word as ominous as revenge and smile like that—one would expect no less from a formidable woman of the People of Shudraq, pride of the Vollachia Empire.
+She seemed surprised less by the answer itself than by the sheer vigor with which Flop delivered it, yet her lips soon softened into a smile. To hear a word as ominous as revenge and smile like that—one would expect no less from a formidable woman of the People of Shudraq, pride of the Vollachian Empire.
 
 And Flop, who could color even that formidable woman’s mood to match his own, was quite something in his own right.
 
@@ -18,7 +18,7 @@ She had only happened to pass by, yet what an amusing coincidence she had stumbl
 
 —Ever since joining forces during the decisive battle in the imperial capital, Ram had held a favorable view of the Shudraq.
 
-By and large, the only people in the Vollachia Empire whom Ram could bring herself to regret parting with were them and Serina, who stood in a rather delicate position with Roswaal between them.
+By and large, the only people in the Vollachian Empire whom Ram could bring herself to regret parting with were them and Serina, who stood in a rather delicate position with Roswaal between them.
 
 She was also grateful to Rem’s friend Katya, of course—
 
@@ -168,7 +168,7 @@ Taking in her murmur, Flop lowered both raised hands with a theatrical flourish.
 
 “Miss Taritta, I am very fond of your way of being and your way of thinking. To put it more plainly, I very much want to be with you! So, won’t you try becoming Taritta O’Connell?”
 
-“——Ah.”
+“—Ah.”
 
 “To obtain what you desire, you must never let an opportunity slip away. Every bit of this is putting into practice what I was taught and learned from you, I can assure you.”
 
@@ -240,7 +240,7 @@ Between Mizelda and Flop, a settlement had been reached right over the head of t
 
 And Ram could tell that the one whose head had been jumped over would reach her own settlement right away as well.
 
-“——Hk.”
+“—Hk.”
 
 —Because the sound of Taritta kicking off the ground and sprinting toward Flop clearly reached Ram’s ears too, even as she followed after Mizelda.
 
@@ -294,7 +294,7 @@ The Empire had won. Yet far too much had been lost in exchange. Even among those
 
 Even staying by their side and continuing to speak to them could never serve as a miracle cure for such wounds. That was a terribly cruel, inescapable, and unreasonable law—
 
-“—To the oath of our forebears, and the pride of our ancestral spirits, our gratitude.”
+“—Gratitude to the oath of our forebears, and to the pride of our ancestral spirits.”
 
 ““—Our gratitude.””
 
@@ -440,7 +440,7 @@ On the contrary, just as he himself had said, she could sense something like res
 
 Whether that had anything to do with Katya calling him a slacker, she couldn’t tell.
 
-“Young lady, you saved the Vollachia Empire. Both the dazzle of that rising sunlight and the lives people are leading within sight of here are things you wrested away from the *heavenly command*.”
+“Young lady, you saved the Vollachian Empire. Both the dazzle of that rising sunlight and the lives people are leading within sight of here are things you wrested away from the *heavenly command*.”
 
 “…Are you making fun of me?”
 

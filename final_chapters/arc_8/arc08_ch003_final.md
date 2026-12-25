@@ -164,7 +164,7 @@ Her lips quivered as she looked at her fiancé’s profile and asked him.
 
 “Rather avoid? How can you say something so self-serving…!”
 
-“If you mean what happened in the fortress city, pal, that was because I judged your companion to be dangerous. Before that, I just got my orders like any other soldier. I don’t hold any personal grudge against you, pal.”
+“If you mean what happened in the fortified city, pal, that was because I judged your companion to be dangerous. Before that, I just got my orders like any other soldier. I don’t hold any personal grudge against you, pal.”
 
 As he spoke, Todd took the handaxe from his belt. For a split second, tension shot through Subaru and the others, but he kept one arm outstretched and tossed the weapon casually.
 
@@ -186,7 +186,7 @@ Seeing Subaru and the others recognize as much, Todd raised both hands and gave 
 
 Hugging her own arms tightly, Rem stole a sidelong glance toward Subaru.
 
-Only the two of them—Subaru and Rem—shared an understanding of just how dangerous Todd was and how much vigilance he warranted. Louis had known him from the same point as Subaru, and Flop had been attacked by Todd in the fortress city, yet neither of them retained any memory of the loops where Todd’s true lethality had been unleashed.
+Only the two of them—Subaru and Rem—shared an understanding of just how dangerous Todd was and how much vigilance he warranted. Louis had known him from the same point as Subaru, and Flop had been attacked by Todd in the fortified city, yet neither of them retained any memory of the loops where Todd’s true lethality had been unleashed.
 
 Therefore—
 
@@ -242,7 +242,7 @@ The reason Subaru felt such intense revulsion and terror toward Todd was probabl
 
 With all of that averted by *Return by Death*, Todd had indeed turned his deadly blade on Subaru and the others, but had done them no further harm.
 
-Neither the great fire in the Shudraq Forest, nor the relentless assaults in the fortress city, nor the slaughter of the gladiators on Gladiator Island had ever occurred. —It was merely that he was entirely capable of carrying them out.
+Neither the great fire in the Shudraq Forest, nor the relentless assaults in the fortified city, nor the slaughter of the gladiators on Gladiator Island had ever occurred. —It was merely that he was entirely capable of carrying them out.
 
 And as for the third and final reason—
 
@@ -352,7 +352,7 @@ Of course, because it would run afoul of *Return by Death*, Subaru could hardly 
 
 “————”
 
-“You’ve shrunk down and your face looks younger, yet your way of thinking has grown more mature, or maybe more cautious, husband-kun. You never hold back even when it comes to worrying, and that’s one of your virtues, too. But you know, I also like the side of you that suggested cross-dressing to take the fortress city.”
+“You’ve shrunk down and your face looks younger, yet your way of thinking has grown more mature, or maybe more cautious, husband-kun. You never hold back even when it comes to worrying, and that’s one of your virtues, too. But you know, I also like the side of you that suggested cross-dressing to take the fortified city.”
 
 At the gentle, serene smile Flop flashed him, Subaru blinked in surprise before letting out a wry laugh.
 

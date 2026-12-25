@@ -184,7 +184,7 @@ Fiddling with the metal clasp of his helmet, Aldebaran tossed the question over 
 
 *Aldebaran*, who had been keeping watch over the surroundings alongside Yae, met the question with a “*Well now,*” and deftly scratched his snout with a foreleg before answering.
 
-“*Uh, it’s tough to make a solid comparison between this Dragon body and my way-too-fragile original body, but if you put the Dragon’s Blood in undiluted, you’d probably go boom.*”
+*“Uh, it’s tough to make a solid comparison between this Dragon body and my way-too-fragile original body, but if you put the Dragon’s Blood in undiluted, you’d probably go boom.”*
 
 “Boom… So it wouldn’t even turn out like the Duchess in Priestella.”
 
@@ -532,7 +532,7 @@ And yet no answer came to Flam’s anguished call, because even the strongest Sw
 
 Countless black arms surged forward, quite literally like crashing waves, spreading wide to fill the world from one edge of vision to the other, bearing down as inescapable destruction to crush their target.
 
-Hefting the Dragon Sword with both arms nearly torn off, Reinhard swung the legendary blade, which would not be drawn, in place of those arms, smashing through and shattering the cage of black shadows that closed off north, south, east, and west alike.
+Hefting the Dragonblade with both arms nearly torn off, Reinhard swung the legendary blade, which would not be drawn, in place of those arms, smashing through and shattering the cage of black shadows that closed off north, south, east, and west alike.
 
 Ten times, twenty times a second, without pause, over and over, until the sweat beading on his skin and the blood flowing from his wounds steamed off his body, Reinhard threw himself completely into his calling.
 

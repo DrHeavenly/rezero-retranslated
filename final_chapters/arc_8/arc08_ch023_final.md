@@ -244,7 +244,7 @@ All that remained was anguish, heavier and more bitter even after he had laid ba
 
 And what happened next only made that anguish mount faster.
 
-“Waaaah——!!”
+“Waaaah—!!”
 
 Letting out a high-pitched cry, her face crumpled in distress, Rem reached for him.
 
@@ -416,7 +416,7 @@ Still—
 
 As he voiced his thoughts and watched Rem’s eyes waver in front of him, the words a certain man had once spoken flashed through Subaru’s mind.
 
-*“How could anyone get along with someone who keeps changing their mind about who gets to live or die, however it suits them?”*
+*“Like hell I can deal with someone who flips back and forth on who lives or dies based on personal taste.”*
 
 The words spoken by a man he could never see eye to eye with dug painfully into Natsuki Subaru’s soul.
 

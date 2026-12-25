@@ -150,7 +150,7 @@ Then, slowly, he turned his gaze toward his right hand—
 
 For a second, the state of it was so bizarre he thought his eyes had to be playing tricks on him.
 
-Originally, hideous black mottled markings had run across Subaru’s right arm—an aftereffect of his clash with the Sin Archbishop of Lust in the Watergate City of Priestella.
+Originally, hideous black mottled markings had run across Subaru’s right arm—an aftereffect of his clash with the Sin Archbishop of Lust in the Water Gate City of Priestella.
 
 Capella of Lust had grandly proclaimed her own blood to be dragon’s blood and doused both Subaru and Crusch in it. As a result, Crusch had been left with a wound that would not heal, while Subaru had been branded with pitch-black markings across his right arm, as though he’d taken on the hideous blood coursing through her body.
 

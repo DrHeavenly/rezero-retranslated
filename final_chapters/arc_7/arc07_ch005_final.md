@@ -596,7 +596,7 @@ Slowly, his consciousness was dragged back up from the bottom of the cold dark.
 
 Breathing came quietly back to Subaru, and he drew air into his empty body. He needed more, more. Like someone who’d been drowning, he was desperate for oxygen, and he opened his mouth wide—
 
-“—Quit wheezin’ so damn loud, you.”
+“—Quit that noisy wheezing, you bastard.”
 
 “Mghf!”
 
@@ -624,7 +624,7 @@ To top it off, he couldn’t even rub his aching chest, with his arms tied behin
 
 “Wh-what is…”
 
-“Huh? How long’re you gonna keep screwing around…”
+“Huh? You bastard, how long’re you gonna keep screwing around…”
 
 “—Now, now, take it easy! The guy doesn’t know what’s going on yet! Can’t blame him for being confused! Here, let’s take that blindfold off him first!”
 
@@ -654,7 +654,7 @@ It wasn’t because he’d just seen a great river, a *taiga*. What flashed thro
 
 It looked like a reenactment of that scene—no, that wasn’t it.
 
-“You were found just as somebody went to fetch water, see. Sorry to break it to you, pal, but you’re our prisoner now.”
+“We found you when we’d gone to fetch water, as it happens. Sorry, pal, but you’re our prisoner now.”
 
 The man who stepped around into view in front of him was probably the one who had just untied his blindfold.
 

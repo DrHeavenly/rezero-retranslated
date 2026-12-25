@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch045_jp.md",
   "source_sha256": "2afc7f5ed0052abce33d23593c5535f6e88d659adf0b3f513483d995f8558293",
   "final_path": "final_chapters/arc_10/arc10_ch045_final.md",
-  "output_sha256": "f033c0ca6a942e1648d7d523c0a90274b0bd7faf44ba6dcd8ece627e5f9bfdcc",
+  "output_sha256": "e6b9164b0588450e8c521a9322212c7ba139f2803e13e2ff001c0a1ae1e6a888",
   "reference_sha256": "5f59c1e5bc7171efea7469e99f32fe78cbf21b87c64e79d1c43da778e24cea73",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,23 @@
         "space before a dash that opens a sentence"
       ],
       "prior_receipt_sha256": "3c726b3c777a9f0e0ba2053dc492c9a38595269f8b584ef6a7518c11a3f9bc23"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f033c0ca6a942e1648d7d523c0a90274b0bd7faf44ba6dcd8ece627e5f9bfdcc",
+      "output_sha256": "e6b9164b0588450e8c521a9322212c7ba139f2803e13e2ff001c0a1ae1e6a888",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        259
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "6a754dc947b0be661bb4528d998ef01daeb7ac8633843c023c7ad330fa660746"
     }
   ]
 }

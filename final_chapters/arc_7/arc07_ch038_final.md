@@ -180,7 +180,7 @@ The fake Emperor’s eyes narrowed, while Kafma beside him turned his attention 
 
 Catching every one of those shifts in the corner of his vision, Subaru looked Vincent dead in the eye and spoke.
 
-“It is just as Lady Yorna says. We hereby declare war upon you.”
+“It is just as Yorna-sama says. We hereby declare war upon you.”
 
 Yes, he was at a point in the game when he must not retreat, and he spoke as though clinging to a piece he must not give up.
 
@@ -412,11 +412,11 @@ As he spoke, Al turned just his head to glance back at Subaru. Catching on immed
 
 The envelope with Abel’s personal letter inside—delivering this was the entire reason they had come here in the first place.
 
-“Delivering this personal letter into Lady Yorna’s hands is our sole objective here today. If you would be so gracious as to reward my companion’s past service, we ask that you permit us to do so.”
+“Delivering this personal letter into Yorna-sama’s hands is our sole objective here today. If you would be so gracious as to reward my companion’s past service, we ask that you permit us to do so.”
 
 “A personal letter, is it.”
 
-“From our… master, a love letter to Lady Yorna.”
+“From our… master, a love letter to Yorna-sama.”
 
 Hesitating to call him *master*, Subaru inwardly stuck out his tongue at what he said next.
 
@@ -452,7 +452,7 @@ Catching the implication, Subaru’s eyes flew wide before he clenched his back 
 
 Handing the letter to her and receiving her reply was supposed to be their goal, and yet—
 
-“Assuming we hand the letter over to you now, Lady Yorna, when might we be favored with your reply?”
+“Assuming we hand the letter over to you now, Yorna-sama, when might we be favored with your reply?”
 
 “Let me see now…”
 
@@ -464,7 +464,7 @@ Then, tipping her *kiseru* upside down, she tapped the ash out into a small jar 
 
 “—. Once we leave the castle, you will read it, then?”
 
-“I am the lady of this Demon City, after all. I would not speak falsely before my own attendants.”
+“I am, after all, mistress of this Demon City. With my own attendants present, I shall speak no falsehood.”
 
 Whether the gleam dwelling in her blue eyes was genuine good faith or childlike mischief, Subaru, who did not know her, had no way of telling for sure. Regardless, they had no other cards left to play.
 
@@ -652,7 +652,7 @@ He caught up to Medium and was about to leap out through the wall alongside her�
 
 “Kaf… kh!”
 
-In that split second, dropping in out of thin air right in front of them, the old man cut squarely into Subaru and Medium’s path, his twin knifehand thrusts slamming straight into both of their chests.
+In that split second, dropping in out of thin air right in front of them, the old man cut squarely into Subaru and Medium’s path, his twin spear-hand thrusts slamming straight into both of their chests.
 
 The impact knocked the wind clean out of Subaru’s lungs. Having taken a direct hit from one of the Nine Divine Generals, Subaru’s consciousness spiderwebbed with cracks, threatening to shatter into darkness on the spot.
 
@@ -662,7 +662,7 @@ And yet—
 
 “Eh?!”
 
-With Medium’s booming voice ringing right beside his ear, Subaru yanked his slipping consciousness back from the brink. Frantically looking down at his own chest, he saw zero damage where Olbart’s knifehand had struck him.
+With Medium’s booming voice ringing right beside his ear, Subaru yanked his slipping consciousness back from the brink. Frantically looking down at his own chest, he saw zero damage where Olbart’s spear-hand had struck him.
 
 He wasn’t bleeding, and there was no sign that his heart had been pulled out without drawing blood, either.
 

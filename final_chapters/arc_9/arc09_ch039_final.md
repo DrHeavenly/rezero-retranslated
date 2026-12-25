@@ -164,17 +164,17 @@ Of course, precisely because he had judged him that great a threat, Aldebaran ha
 
 Fluttering her hand as she beckoned to Aldebaran’s group was Yae, down below them. Following her call, *Aldebaran* descended to the ground, and Aldebaran leapt off its back.
 
-Halfway up the mountainside, behind the smiling Yae who had reached the target coordinates ahead of them, hung the green-clad Internal Affairs Officer suspended from a tree, while an earth dragon lay dumped on the ground with its limbs bound.
+Halfway up the mountainside, behind the smiling Yae who had reached the target coordinates ahead of them, hung the green-clad Internal Affairs Officer suspended from a tree, while a ground dragon lay dumped on the ground with its limbs bound.
 
-Perhaps having fought with all its might against the steel-thread bindings, the earth dragon had blood seeping across its pale-blue hide here and there, and was still writhing desperately as it heaved ragged, exhausted breaths.
+Perhaps having fought with all its might against the steel-thread bindings, the ground dragon had blood seeping across its pale-blue hide here and there, and was still writhing desperately as it heaved ragged, exhausted breaths.
 
-“Gotta hand it to an earth dragon’s loyalty—that’s something else. Come to think of it, this generation’s Patrasche was like that too.”
+“Gotta hand it to a ground dragon’s loyalty—that’s something else. Come to think of it, this generation’s Patrasche was like that too.”
 
 “The thought of making an example of it did cross my mind, just in case, but he looked like the type who’d dig his heels in rather than break, so I passed. How’s Yae-chan’s judgment, huh?”
 
 “I think you made the right call too. Besides, there’s no point in making an example if he can’t see it.”
 
-Before Yae, who greeted him with a tilt of her head, Aldebaran twisted his lips inside his helmet. Within his field of view, suspended above the writhing earth dragon, the Internal Affairs Officer—Otto—had not only his eyes and mouth, but his entire body from neck to toes sealed tightly in steel thread, left completely helpless.
+Before Yae, who greeted him with a tilt of her head, Aldebaran twisted his lips inside his helmet. Within his field of view, suspended above the writhing ground dragon, the Internal Affairs Officer—Otto—had not only his eyes and mouth, but his entire body from neck to toes sealed tightly in steel thread, left completely helpless.
 
 Normally, a single strand of steel thread was so fine you had to squint just to confirm it was there. For it to look so unmistakably like a solid restraint, there was no telling how many layers she had wound around him.
 
@@ -402,7 +402,7 @@ With both options flashing through his mind, Aldebaran moved without narrowing d
 
 It was—
 
-“—It is a pleasure to meet you for the first time, Aldebaran-sama.”
+“—It is a pleasure to make your acquaintance, Aldebaran-sama.”
 
 A lovely young girl’s voice struck Aldebaran’s ears like an ambush.
 

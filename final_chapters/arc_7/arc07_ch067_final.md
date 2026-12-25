@@ -68,7 +68,7 @@ Setting that aside—
 
 “…Unbelievable. Here I thought it was the end of the world…”
 
-“Could it be we died and we’re on the far side of Od Lagna…?”
+“Could it be we died and we’re on the far side of Od Laguna…?”
 
 Gathered around the corpse of the gladiator beast were five figures, dumbfounded as they celebrated their victory in their own ways.
 
@@ -320,7 +320,7 @@ Picking up on that, Hiain let out a heavy sigh,
 
 “Seems like a huge rebellion has broken out on the outside. Word is the folks from Chaos Flame have joined up with that rebellion. Well, since they say the one at the top of the Demon City was rebelling all the time anyway, the city getting blown away was probably what came of pulling that stupid stunt… Eek!”
 
-“—Lady Yorna is not foolish.”
+“—Yorna-sama is not foolish.”
 
 “M-my bad! Dunno what the reason was, but my bad!”
 

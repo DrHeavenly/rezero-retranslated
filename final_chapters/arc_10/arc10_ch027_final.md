@@ -1,6 +1,6 @@
 # Chapter 27 — The Sun That Does Not Rise in the West
 
-“—How do you suppose one might pull off an escape from the castle?”
+“—How do you suppose one would go about successfully breaking out of the castle?”
 
 Had she murmured it in a barely audible thread of a voice, Heinkel would have taken it as a moment of weakness from Filore, worn down by being stonewalled over and over.
 
@@ -194,7 +194,7 @@ Filore pointed crisply at his face; pushing her finger back down with his hand, 
 
 How had things come to this? He didn’t even understand himself. Yet seeing how fired up Filore was, Heinkel found himself loath to let go of the hand he’d once grasped, and a thought crossed his mind.
 
-*—Am I still trying to play the knight?*
+*—Do I still want to play the knight?*
 
 Once again, Heinkel had no answer of his own to the question he’d asked himself before.
 

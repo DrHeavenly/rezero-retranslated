@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch020_jp.md",
   "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
   "final_path": "final_chapters/arc_8/arc08_ch020_final.md",
-  "output_sha256": "5006ff602c68fbfa02146a078531cac05394cb7b5a028dc25807d46dfbf9ffd1",
+  "output_sha256": "012ceba5dec349d481332296503ab5edcd26a3885588b1e77ba66457310258ad",
   "reference_sha256": "9fc7a84ce18d3559310fd064cbe535e4bd1ec219e1e7beb123c44a532be42462",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -100,6 +100,25 @@
         "獣人 is “beastman”"
       ],
       "prior_receipt_sha256": "752db111a73263c9a1359c929e71a18b6230489019ef5b6cd836772eaad7405c"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5006ff602c68fbfa02146a078531cac05394cb7b5a028dc25807d46dfbf9ffd1",
+      "output_sha256": "012ceba5dec349d481332296503ab5edcd26a3885588b1e77ba66457310258ad",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        149,
+        317
+      ],
+      "findings": [
+        "one-off term fix",
+        "『呪具師』 is “Curse Tool Master”"
+      ],
+      "prior_receipt_sha256": "2228c8a84c073b1f4f6646a8308b968a439b4a7cdb759e7ae58dea622340de50"
     }
   ]
 }

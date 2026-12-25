@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch057_jp.md",
   "source_sha256": "8ce46ff8ab113fceef85435fd3cca7d7910616b5ad575f45fb50977db0765bf0",
   "final_path": "final_chapters/arc_8/arc08_ch057_final.md",
-  "output_sha256": "8f874a332400b046015d97e7f5475948a7ce3d9587213b12e2131566da6c26f5",
+  "output_sha256": "6ee0b5ad603be5bd59331fc7dfa568a8dfb39c6d3b428b7b197539c5e78f7ad6",
   "reference_sha256": "8a5fbb5b1e7c157298d68b8ec2e91bbf763fa247df0222cad297fb7e555f7d33",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -82,6 +82,24 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "de9d653a97e0c0fe8c4cfb7e34e1c4572d7e84f21d4b5477e5b745baf1d3b97d"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8f874a332400b046015d97e7f5475948a7ce3d9587213b12e2131566da6c26f5",
+      "output_sha256": "6ee0b5ad603be5bd59331fc7dfa568a8dfb39c6d3b428b7b197539c5e78f7ad6",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        271,
+        420
+      ],
+      "findings": [
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "d09d07db6a90a86add28201200807543b7c71552072cf567011a726a4847d2ed"
     }
   ]
 }

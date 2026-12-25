@@ -516,7 +516,7 @@ Stealing a glance at Felt’s profile, he saw no sign of weakness or timidity. Y
 
 It took only a moment’s thought to realize what had put that tension there.
 
-“…Am I an idiot? No, I *am* an idiot.”
+“…Am I an idiot? No, I really am an idiot.”
 
 The same words of self-reproach he’d muttered just earlier carried a far sharper, far truer edge this time.
 

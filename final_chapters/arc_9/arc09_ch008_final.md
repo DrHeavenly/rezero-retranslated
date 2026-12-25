@@ -272,7 +272,7 @@ As long as they were just talking like this, nothing seemed wrong with his respo
 
 Having heard from his comrades how unforgiving the Augria Sand Dunes were, Garfiel, too, was convinced that would most likely have been tantamount to suicide. There was even a chance Al had given himself up to despair, not caring if he lost his life halfway to the tower.
 
-“I want to respect Al’s desire to read the Tome of the Dead. I’m taking him to the Pleiades Watchtower. …That’s what I can do for Al, and for Priscilla.”
+*“I want to respect Al’s desire to read the Tome of the Dead. I’m taking him to the Pleiades Watchtower. …That’s what I can do for Al, and for Priscilla.”*
 
 When Subaru had learned of the danger signs in Al and come out with that, no one had been able to stop him.
 
@@ -316,7 +316,7 @@ Startled, Garfiel whipped around—then let out a breath upon seeing it was a fa
 
 Pressing a raised finger to his lips and winking as he spoke was a slender-faced man with neatly trimmed navy-blue hair and a monocle over one eye—Clind.
 
-The butler serving Roswaal’s relative Annerose Miload, a man who exuded an unfathomable air and didn’t get along with Garfiel’s older sister, Frederica.
+The steward serving Roswaal’s relative Annerose Miload, a man who exuded an unfathomable air and didn’t get along with Garfiel’s older sister, Frederica.
 
 And the person they had arranged to meet here in Mirula, the town nearest the sea of sand.
 
@@ -376,7 +376,7 @@ Shaking his head, Clind denied Garfiel’s guess.
 
 If nothing rang a bell for Clind, then that was almost certainly the truth.
 
-As mentioned before, Clind could use extraordinary magic, yet even beyond that, he was an exceptionally capable butler. He was the one who had trained Frederica and Ram as servants, and the one who had taught Subaru how to use a whip. He probably wasn’t stronger than Garfiel, yet even from his bearing alone, it was clear he was no ordinary talent.
+As mentioned before, Clind could use extraordinary magic, yet even beyond that, he was an exceptionally capable steward. He was the one who had trained Frederica and Ram as servants, and the one who had taught Subaru how to use a whip. He probably wasn’t stronger than Garfiel, yet even from his bearing alone, it was clear he was no ordinary talent.
 
 If it wasn’t in his memory, then it was presumably true that, on Clind’s side at least, the two had never met.
 

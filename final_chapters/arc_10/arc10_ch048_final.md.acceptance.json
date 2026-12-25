@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch048_jp.md",
   "source_sha256": "43837ed30b5de78e1e0c6c6a9d6803056ddb941ca80c0ab686b94e4b5336ddee",
   "final_path": "final_chapters/arc_10/arc10_ch048_final.md",
-  "output_sha256": "0bebc064de3f562ad6894d3a16bf9b8cb3d0fe4faef17c3589919f9fe1ab2d9d",
+  "output_sha256": "f6073d2e164f8a9517c04a903f0445a7f70c73d9478057a2cabe7ed6ffff687d",
   "reference_sha256": "15d9ee363262ffaf08365715460c74e82f4bef761bec10461e84c1474ff6e1c2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,26 @@
       "prior_run": "translations/work/arc10-ch048-hydrogen-agent-20261210",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0bebc064de3f562ad6894d3a16bf9b8cb3d0fe4faef17c3589919f9fe1ab2d9d",
+      "output_sha256": "f6073d2e164f8a9517c04a903f0445a7f70c73d9478057a2cabe7ed6ffff687d",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        40,
+        159
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "嘘の風 is “wind of lies”"
+      ],
+      "prior_receipt_sha256": "4fb70da0446ba6a6bd2e5b40e9cf65ef191c6863fb813048041a7b2f18259718"
+    }
+  ]
 }

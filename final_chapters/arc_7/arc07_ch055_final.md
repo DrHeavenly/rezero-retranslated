@@ -762,7 +762,7 @@ Narrowing her eyes, Yorna tried to gauge the true intent of the man in front of 
 
 However, the man’s inner thoughts were hidden behind the *oni mask*, impossible to see through even if she tried. Though even supposing there were no mask, she likely could not have seen through to what lay inside his heart.
 
-An aloof, solitary figure who let no one perceive his thoughts, his heart, or his designs—that was the very nature of the seventy-seventh Emperor of this Sacred Vollachia Empire.
+An aloof, solitary figure who let no one perceive his thoughts, his heart, or his designs—that was the very nature of the seventy-seventh Emperor of this Sacred Vollachian Empire.
 
 Namely—
 

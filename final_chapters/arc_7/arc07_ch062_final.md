@@ -80,7 +80,7 @@ Saying that, the huge man—the figure called Gustav—exhaled a long breath at 
 
 Yes, four arms.
 
-The giant, with his *oni*-like face and massive frame wrapped in slabs of muscle, had four arms, two growing from each shoulder. If Subaru remembered right, he had heard from an old man he knew that a demi-human race called the Multi-Arm clan possessed that exact trait.
+The giant, with his *oni*-like face and massive frame wrapped in slabs of muscle, had four arms, two growing from each shoulder. If Subaru remembered right, he had heard from an old man he knew that a demi-human race called the multi-armed folk possessed that exact trait.
 
 Someone he knew, an old man—
 

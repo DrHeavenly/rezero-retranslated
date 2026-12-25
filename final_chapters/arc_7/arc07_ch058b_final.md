@@ -110,7 +110,7 @@ Just like that, the girl grabbed Flop by the neck and roughly hauled his body up
 
 And then—
 
-“You, why have you got a dragon’s fang… Kariyon’s fang hanging from your neck, mind!?”
+“Why are you wearing a dragon’s fang… Kariyon’s fang around your neck, mind?!”
 
 Desperation and anguish showed in the girl’s profile as she all but screamed the question.
 
@@ -334,7 +334,7 @@ Using Flop’s life as a shield in a negotiation to make her stop the attack on 
 
 With resolute will, Rem carried out this reckless act for which she might well be reviled as inhuman.
 
-She would make no fine-sounding excuse that none other than Flop himself would surely wish for this. She had caught herself thinking that using Flop’s life this way could save the walled city in its hour of crisis.
+She would make no fine-sounding excuse that none other than Flop himself would surely wish for this. She had caught herself thinking that using Flop’s life this way could save the fortified city in its hour of crisis.
 
 Even if the true meaning behind Flop’s words had been something else, Rem had already begun.
 
@@ -576,16 +576,16 @@ Priscilla left Emilia in suspense for a few seconds, watching the flying dragons
 
 —Whether Priscilla’s deduction was correct would come to light after the flock of flying dragons had departed.
 
-The flock of flying dragons, led by the Flying Dragon General Madelline Eschart, had driven the walled city to the brink of ruin in an onslaught that left many casualties among residents and defending soldiers alike.
+The flock of flying dragons, led by the Flying Dragon General Madelline Eschart, had driven the fortified city to the brink of ruin in an onslaught that left many casualties among residents and defending soldiers alike.
 
 On top of that came a harsh ice season unheard of in the Vollachian Empire, and the terrifying white light from above the clouds that had wrought destruction across the entire city—in the depths of despair, when everyone thought the city’s ruin was inevitable, those threats abruptly passed, leaving the city reeling to find that it had escaped with its life.
 
 Even to begin rebuilding, they first had to confirm the depth of the wounds suffered and whether those wounds could heal. A dizzyingly grueling ordeal, like counting every drop of spilled blood.
 
-Before the survivors of the walled city set to work on any of that, there is one fact that must be added.
+Before the survivors of the fortified city set to work on any of that, there is one fact that must be added.
 
 Taking the flock of flying dragons with her, the Flying Dragon General Madelline Eschart had withdrawn.
 
-And from that same walled city, just as she flew away with the flying dragons, there vanished two people.
+And from that same fortified city, just as she flew away with the flying dragons, there vanished two people.
 
 —The merchant named Flop O’Connell and the girl named Rem had vanished without a trace.

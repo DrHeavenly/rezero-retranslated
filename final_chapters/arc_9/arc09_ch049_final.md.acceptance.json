@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch049_jp.md",
   "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
   "final_path": "final_chapters/arc_9/arc09_ch049_final.md",
-  "output_sha256": "bdff597207993c8ee85eba73c3335191cd776606b06b727cdf8e605ec499a4fc",
+  "output_sha256": "a5ebad05d2a129634194be1e3d2a729f67271f53e75d1d2a58730af6a9deaefd",
   "reference_sha256": "16cb0ce8adcf64fd542d84437aa0588ba36e97273a7a486f7efbb8386a188d34",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -77,6 +77,45 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "ad62f6de95903b3659db8e5f7883a04a17fd9b2aedca435aef57d910e3fb4527"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bdff597207993c8ee85eba73c3335191cd776606b06b727cdf8e605ec499a4fc",
+      "output_sha256": "4db86e426d7b73957b9878d625bdb0636515f9c530dec6648a90c27a2e99e28f",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        10,
+        89
+      ],
+      "findings": [
+        "one-off term fix",
+        "『剣鬼』 is “Sword Devil”"
+      ],
+      "prior_receipt_sha256": "fcf4c2104c8f5236a8fe8c849946c603ad970b0bb17fa282471ecff4cf6b477d"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4db86e426d7b73957b9878d625bdb0636515f9c530dec6648a90c27a2e99e28f",
+      "output_sha256": "a5ebad05d2a129634194be1e3d2a729f67271f53e75d1d2a58730af6a9deaefd",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        2,
+        136,
+        172,
+        186
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "083ca318d0bd2b6232d226d2197cad61b779d1b0c53f3966ded4fbc940f9a7b0"
     }
   ]
 }

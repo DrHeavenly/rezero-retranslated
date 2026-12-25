@@ -78,17 +78,17 @@ In fact, relentless, searing agony ought to have been coursing through his body 
 
 Baring his fangs and shouting back at the teasing Olbart was Groovy Gamlet—one of the Nine Divine Generals, and quite likely the person in the Empire who had come closest to death and still returned alive.
 
-In the mortal struggle against the Great Disaster, the part he had played was absurdly huge. After all, he was the key figure in the victory who had crossed blades with the protagonist of Iris and the Thorn King—the Thorn Emperor, Eugard Vollachia—and worked alongside Halibel to dispel his curse.
+In the mortal struggle against the Great Disaster, the part he had played was absurdly huge. After all, he was the key figure in the victory who had crossed blades with the protagonist of *Iris and the King of Thorns*—the Emperor of Thorns, Eugard Vollachia—and worked alongside Halibel to dispel his curse.
 
 “Word is, if ya hadn’t pulled that off, everybody would’ve been pinned down by those thorns.”
 
-“I just squeezed out whatever shit I could. After seeing off the Thorn Emperor and the Admirer, all I did was lie flat on my back until I handed the shitty Wicked Sword off to shitty Cecilus.”
+“I just squeezed out whatever shit I could. After seeing off the Emperor of Thorns and the Admirer, all I did was lie flat on my back until I handed the shitty Fiend Sword off to shitty Cecilus.”
 
 Groovy grumbled sulkily, yet what he had accomplished before lying flat on his back was enormous.
 
-No matter how many times Garfiel heard the story of how Groovy had taken Eugard’s curse into his own body and let himself be cut down along with it by the Wicked Sword, he still could not make heads or tails of it. Then again, according to Groovy and the others, Garfiel going toe-to-toe with the Cloud Dragon made no sense either, so they were even.
+No matter how many times Garfiel heard the story of how Groovy had taken Eugard’s curse into his own body and let himself be cut down along with it by the Fiend Sword, he still could not make heads or tails of it. Then again, according to Groovy and the others, Garfiel going toe-to-toe with the Cloud Dragon made no sense either, so they were even.
 
-The piling up of each individual’s utmost effort and miracles, that was the reality that had unfolded back then in the imperial capital—no, across the entire Empire. Garfiel who had fought the Cloud Dragon, Groovy who had saved the Thorn Emperor from the thorns, Olbart who had foiled the Witch’s scheme at the cost of an arm—every last one of them had given it everything they had.
+The piling up of each individual’s utmost effort and miracles, that was the reality that had unfolded back then in the imperial capital—no, across the entire Empire. Garfiel who had fought the Cloud Dragon, Groovy who had saved the Emperor of Thorns from the thorns, Olbart who had foiled the Witch’s scheme at the cost of an arm—every last one of them had given it everything they had.
 
 There was no need to overpraise those deeds, nor any need to turn away from the facts.
 
@@ -120,7 +120,7 @@ Beside the awkward-looking Garfiel, Groovy jerked his chin and barked the order;
 
 Sitting like that, he looked much like a slightly oversized ornament.
 
-“Faithful as a well-trained earth dragon or thunder wolf. Still, go figure—even the Crystal Palace can get forgetful.”
+“Faithful as a well-trained ground dragon or thunder wolf. Still, go figure—even the Crystal Palace can get forgetful.”
 
 “Both the Crystal Palace and the Magic Crystal Cannon got blown to shit. It’s a shitty miracle just Moguro’s core survived. And it’s way too shitty convenient it happened to drop right near where I was lying.”
 

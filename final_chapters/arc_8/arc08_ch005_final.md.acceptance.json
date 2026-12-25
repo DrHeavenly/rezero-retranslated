@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch005_jp.md",
   "source_sha256": "62c3053d5553fc632233fbe2d708d70213678f5b0922e25f21f8c05cf968d817",
   "final_path": "final_chapters/arc_8/arc08_ch005_final.md",
-  "output_sha256": "c3f89d44e76e331961e1cf82c2b8d17d60d6c0cf18e5c0d15f1e2cfc0f46884e",
+  "output_sha256": "b093c19708090f03bdb1ca5b6d3f14665cd8f7828b1d2a04ffb0073ba9eff3c0",
   "reference_sha256": "0fabc4fbda157a4dc147f01796fe8d192d8262a8f9d3c013fe4a916564deef49",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -98,6 +98,23 @@
         "失敗失敗 is “My mistake, my mistake.”"
       ],
       "prior_receipt_sha256": "5e83f1fd2c53f938c75058618a92b1077dc96fbe776476a10874d22816691f02"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c3f89d44e76e331961e1cf82c2b8d17d60d6c0cf18e5c0d15f1e2cfc0f46884e",
+      "output_sha256": "b093c19708090f03bdb1ca5b6d3f14665cd8f7828b1d2a04ffb0073ba9eff3c0",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        16
+      ],
+      "findings": [
+        "name様 keeps “-sama” instead of Lady/Lord"
+      ],
+      "prior_receipt_sha256": "baca448e5fdb3db5bff82490a6f7d71503fe8ee27111ec9a7ce9a6c582fdeeaa"
     }
   ]
 }

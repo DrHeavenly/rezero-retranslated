@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch043_jp.md",
   "source_sha256": "89433b1af5620626763cd4d0f3329aa08678c7ef21882d99e10d07f7c6d13834",
   "final_path": "final_chapters/arc_9/arc09_ch043_final.md",
-  "output_sha256": "61a4bd6af050154b2c7cf4fbd937e597c64345d90c568d66841bcb06eb6ea2a2",
+  "output_sha256": "7ca761a00a5825c7e2dc209e8c2c1984f8a57822190ff0daeab8b05199eabd0b",
   "reference_sha256": "cb55e4effb501ccda84cfc20423d8d968e2ab1701c24872c7089b584cbbbe749",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,28 @@
       "prior_run": "translations/work/arc09-ch043-neon-tasks-cont-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "61a4bd6af050154b2c7cf4fbd937e597c64345d90c568d66841bcb06eb6ea2a2",
+      "output_sha256": "7ca761a00a5825c7e2dc209e8c2c1984f8a57822190ff0daeab8b05199eabd0b",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        3,
+        71,
+        110
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "review fix",
+        "砂海 is “sea of sand”"
+      ],
+      "prior_receipt_sha256": "8258b307d15b8a71c512844a2985c17fb2d2f92378e49ff896898b96943e439d"
+    }
+  ]
 }

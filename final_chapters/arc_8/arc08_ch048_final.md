@@ -2,13 +2,13 @@
 
 —The name of Eugard Vollachia, the Emperor of Thorns, is known far and wide, not only within the Vollachian Empire but throughout the world.
 
-The reason lies in Iris and the King of Thorns, a tragic love story that endures in imperial history.
+The reason lies in *Iris and the King of Thorns*, a tragic love story that endures in imperial history.
 
 The tale depicting the meeting and parting of a kind-hearted girl named Iris and the Vollachian Emperor feared as the King of Thorns, coupled with the tragedy of its finale, has moved the hearts of countless readers.
 
 Their fateful encounter and first parting; then the reunion of Iris and the King of Thorns after he was betrayed by his retainers and driven from the throne, and the start of their rebellion hand in hand—over a long, long stretch of time, even as its telling drifted from the true shape of historical fact, the most vital core of the tale, that the two deeply loved one another, continued to be passed down unchanged.
 
-That is how dearly Iris and the King of Thorns, a story of unchanging love, continues to be cherished.
+That is how dearly *Iris and the King of Thorns*, a story of unchanging love, continues to be cherished.
 
 Yet for that very reason, the tale told as a tragic romance that kindles warmth in people’s hearts had unwittingly veiled one facet of the true history.
 
@@ -98,7 +98,7 @@ At the corpse soldier’s—Eugard’s—answer, Groovy snorted rudely,
 
 Before Eugard—whose voice carried no inflection as he spoke, leaving it impossible to tell whether he cared or not—Groovy reached behind his lower back, drew two handaxes, and took his stance.
 
-He still had plenty of *cursed tools* left. The problem was not how many cursed tools remained, but how much of Groovy’s life remained.
+He still had plenty of *curse tools* left. The problem was not how many curse tools remained, but how much of Groovy’s life remained.
 
 “————”
 
@@ -148,15 +148,15 @@ The fissure running across the cheek of that pale, composed face was proof that 
 
 Groovy grinned at the puzzled Eugard, paying no mind to the handaxe sent flying away in flames.
 
-To avoid catching fire, he had released the handaxe the very instant it met the Yang Sword, yet its effect as a cursed tool—not cutting the target it struck, but driving shock straight through—had triggered.
+To avoid catching fire, he had released the handaxe the very instant it met the Yang Sword, yet its effect as a curse tool—not cutting the target it struck, but driving shock straight through—had triggered.
 
-It was a cursed tool originally crafted to kill foes clad in thick armor and steel helms right through their gear. With its blade hyper-vibrating so finely it could not be seen, even a fleeting moment of contact transmitted the vibration through flesh and blood, pulverizing bone and viscera.
+It was a curse tool originally crafted to kill foes clad in thick armor and steel helms right through their gear. With its blade hyper-vibrating so finely it could not be seen, even a fleeting moment of contact transmitted the vibration through flesh and blood, pulverizing bone and viscera.
 
 Such damage was lethal to a living creature; how effective it would be against a corpse soldier, he didn’t know, but—
 
 “Intriguing. Yet if you have no follow-up—”
 
-“Who said I don’t? I’ve got a shitload of ’em—my cursed tools!”
+“Who said I don’t? I’ve got a shitload of ’em—my curse tools!”
 
 As if to say one or two wasn’t enough, Groovy drew yet more handaxes and readied them in both hands. Hearing his answer, Eugard slightly raised an eyebrow on his cracked face.
 
@@ -168,13 +168,13 @@ Groovy hurled the handaxes at him; judging he must not block them, Eugard pivote
 
 Between the barking Groovy and the silent Eugard, split-second exchanges erupted into a fierce battle.
 
-As Groovy’s cursed tools rained down from every angle, Eugard continuously returned the favor with a duet of the Yang Sword and the Fiend Sword.
+As Groovy’s curse tools rained down from every angle, Eugard continuously returned the favor with a duet of the Yang Sword and the Fiend Sword.
 
 A battle where a single graze from either side would tip the scales at once looked evenly matched at a glance, yet in truth the odds were stacked heavily against Groovy.
 
-Remaining stamina, remaining cursed tools, the lethality of their respective weapons—every single factor worked against him.
+Remaining stamina, remaining curse tools, the lethality of their respective weapons—every single factor worked against him.
 
-The deadly poison coursing through his blood chipped away at his life moment by moment, and the cursed tools he kept hurling would eventually run dry. His own tools would inflict heavy damage if they landed, whereas if his enemy’s blades landed, death was inescapable.
+The deadly poison coursing through his blood chipped away at his life moment by moment, and the curse tools he kept hurling would eventually run dry. His own tools would inflict heavy damage if they landed, whereas if his enemy’s blades landed, death was inescapable.
 
 Even to an amateur’s eye it was obvious who held the advantage, and all the more so to the two locked in combat.
 
@@ -222,7 +222,7 @@ It was to get Groovy’s blood on him. —And with the sleeve Eugard could not q
 
 The instant Groovy flashed a grin revealing bloodstained fangs, from all around Eugard—the countless handaxes he had dodged until now closed in on him as though pulled by strings.
 
-Homing projectiles of the cursed tool Blood Axe, locking onto their target through Groovy’s blood as a medium.
+Homing projectiles of the curse tool Blood Axe, locking onto their target through Groovy’s blood as a medium.
 
 “This is…”
 
@@ -242,7 +242,7 @@ Giving the specially worked weighted chain a brief whirl, he hurled it with the 
 
 Turning his wrist, Eugard caught the strike of the weighted chain on the flat of the Yang Sword.
 
-His eye for instantly telling it apart from the Blood Axes and judging it safe to block was impressive. Yet among the armaments of Groovy Gamlet, the Cursed Tool Maker, there was nothing safe to touch.
+His eye for instantly telling it apart from the Blood Axes and judging it safe to block was impressive. Yet among the armaments of Groovy Gamlet, the Curse Tool Master, there was nothing safe to touch.
 
 The instant it struck, the weighted chain glowed red, and a tremendous explosion engulfed Eugard.
 
@@ -308,7 +308,7 @@ A sudden gust of wind saved a life that should have been severed, sparing it fro
 
 “Whoa, that was a close call, wasn’t it? Lucky for you I happened to be out for a stroll.”
 
-Cradling Groovy—who had been a hair’s breadth from losing his life after the cursed tools he’d scattered as an emergency measure were neutralized one after another—the tall figure who had strolled onto the scene spoke in an easygoing tone.
+Cradling Groovy—who had been a hair’s breadth from losing his life after the curse tools he’d scattered as an emergency measure were neutralized one after another—the tall figure who had strolled onto the scene spoke in an easygoing tone.
 
 Groovy could not hide his surprise at this sudden intruder, and neither could Eugard.
 
@@ -322,7 +322,7 @@ Responding to Groovy’s hoarse rasp—which sounded as though forced through cl
 
 With that, he cast his thread-thin eyes toward Eugard, who glared down at them,
 
-“I see. A handy thing like a cursed tool that chases its target to the ends of the earth, and he shut it down at the cost of a single arm. And on top of that—”
+“I see. A handy thing like a curse tool that chases its target to the ends of the earth, and he shut it down at the cost of a single arm. And on top of that—”
 
 The wolfman broke off there, and before his eyes, Eugard’s lost right arm regenerated.
 
@@ -346,7 +346,7 @@ Nodding at the call, the wolfman put a golden kiseru pipe between his lips and l
 
 Then, trailing a wisp of smoke, he lowered his voice slightly and went on.
 
-“Man, what a nasty piece of work this caster is. —There’s no love in it, is there?”
+“Well now, seems we’ve got ourselves a nasty-natured caster here. —There’s no love in it at all.”
 
 Looking at the very same sight as the wolfman who spoke those words, Groovy felt the exact same way.
 

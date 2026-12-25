@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch041_jp.md",
   "source_sha256": "73b9dd71ba3e93dfcde40be44745666a01b7c688f38f7bd1b1c5287aeeee5564",
   "final_path": "final_chapters/arc_9/arc09_ch041_final.md",
-  "output_sha256": "ddb71a18c79e651e72b796ad8b727d3f38ab5bf3839df1b2d03e5b85fbf9ffdb",
+  "output_sha256": "0650b7599f846765e5cdba25e02cc2e96d19de0be389f63e33a226a2fdc29285",
   "reference_sha256": "fb067a7b4eda5f3880665f8209e3c760dc452c7733d3b858b7bf3aaf550630d3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -90,6 +90,29 @@
         "魔獣 is “Witchbeast”"
       ],
       "prior_receipt_sha256": "3e4f632bf445651b6e02b08649373c988f990c45f81559d80be177ca1931e2e6"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ddb71a18c79e651e72b796ad8b727d3f38ab5bf3839df1b2d03e5b85fbf9ffdb",
+      "output_sha256": "0650b7599f846765e5cdba25e02cc2e96d19de0be389f63e33a226a2fdc29285",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        3,
+        85,
+        88,
+        128,
+        170
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "review fix",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "340a37b2b573ef55ad1b5f6633238713730e2b08a226fc67d0de892874b2c27b"
     }
   ]
 }

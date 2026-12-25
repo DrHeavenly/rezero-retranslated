@@ -114,7 +114,7 @@ So spoke Julius and Anastasia, the pair who had suddenly joined them aboard the 
 
 Naturally, running into these two here was a bolt from the blue for Subaru.
 
-The sheer shock of it rivaled the time Priscilla had abruptly dropped out of the sky in the walled city.
+The sheer shock of it rivaled the time Priscilla had abruptly dropped out of the sky in the fortified city.
 
 Moreover, Subaru liked to think he wasn’t so dense that he couldn’t guess why the two of them were in the Vollachian Empire.
 

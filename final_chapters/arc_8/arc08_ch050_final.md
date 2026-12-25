@@ -56,7 +56,7 @@ The Curse of Thorns would not activate on anything he did not love.
 
 Mixing his helpless frustration into the purple smoke, Halibel drew in the smoke from the kiseru between his lips all in one breath.
 
-The special tobacco dropped into the bowl burned to ash in a single draw, smoke filling Halibel’s extraordinarily large lungs to the brim. The next instant, he clenched his teeth and flipped the kiseru high overhead. Clad in his black kimono, he tilted his upper body, and the Wicked Sword flashed diagonally across, shearing through the black hair at the back of his head.
+The special tobacco dropped into the bowl burned to ash in a single draw, smoke filling Halibel’s extraordinarily large lungs to the brim. The next instant, he clenched his teeth and flipped the kiseru high overhead. Clad in his black kimono, he tilted his upper body, and the Fiend Sword flashed diagonally across, shearing through the black hair at the back of his head.
 
 Behind him, as the buildings of the imperial capital tilted at a slant under the slash’s shockwave, three more tall figures stepped up simultaneously alongside Halibel’s own tall frame as he surged forward.
 
@@ -80,7 +80,7 @@ Eugard’s face had the stillness of a Noh mask, save for the slightest twitch o
 
 Because the trailing pair overtook the front two and slammed matching battering-ram strikes straight into Eugard’s torso.
 
-“——gh.”
+“—gh.”
 
 Stifling a groan in the back of his throat, Eugard took the impact and went flying straight backward. Yet the blow was shallow. In a split second, he had caught Halibel’s palms against the flat of the Yang Sword and leaped backward of his own accord.
 
@@ -122,7 +122,7 @@ And then—
 
 Through the swirling plumes of dust and smoke, a calm reply answered Halibel’s voice as he looked down into the center of the crater.
 
-Doing all that for zero damage was pretty rough, though since he’d expected as much, the bruise to his pride was kept to a minimum. From that exchange, Halibel revised his assessment of the Yang Sword and the Wicked Sword. He had thought the Wicked Sword was the greater danger, yet the Yang Sword was more than formidable enough in its own right.
+Doing all that for zero damage was pretty rough, though since he’d expected as much, the bruise to his pride was kept to a minimum. From that exchange, Halibel revised his assessment of the Yang Sword and the Fiend Sword. He had thought the Fiend Sword was the greater danger, yet the Yang Sword was more than formidable enough in its own right.
 
 And more than that—
 
@@ -164,7 +164,7 @@ As the Yang Sword came down, Halibel instantly stepped inside its arc, blocking 
 
 A moment later, the shockwave tore past Halibel’s back, shredding and incinerating the buildings of the imperial capital into scattered ash and cinder.
 
-At that moment, all Eugard held was a single blade—the Yang Sword. The Wicked Sword he had been wielding in his left hand until now had been driven upright into the crater and left behind.
+At that moment, all Eugard held was a single blade—the Yang Sword. The Fiend Sword he had been wielding in his left hand until now had been driven upright into the crater and left behind.
 
 That was not a decision to give up a powerful weapon.
 
@@ -208,7 +208,7 @@ In practice, of course, nearly all of Eugard’s battles consisted of beheading 
 
 To Eugard, battle was not a contest of strength, but the business of execution.
 
-“I commend you.”
+“You have my praise.”
 
 It was a little-known fact that Eugard Vollachia had spoken those words more times than any other Emperor in the history of Vollachia.
 
@@ -466,7 +466,7 @@ Ahead of Halibel as he rolled backward lay the crater in the earth where Eugard 
 
 And diving into that crater from outside the battlefield was a small shadow—Groovy. Groovy Gamlet, who should have been out of the fight, dived in, coughing up blood.
 
-As he closed in on the crater, he reached for the Wicked Sword planted inside—
+As he closed in on the crater, he reached for the Fiend Sword planted inside—
 
 “Splendid coordination. —However.”
 
@@ -476,7 +476,7 @@ He had known of Groovy’s presence from the start. That Groovy would come to Ha
 
 Yet he would not allow it. Stepping right over that as well, Eugard would claim victory.
 
-“—I shall not let you have the Wicked Sword.”
+“—I shall not let you have the Fiend Sword.”
 
 Drawing back his arm, Eugard hurled the Yang Sword at Groovy diving into the crater.
 
@@ -500,21 +500,21 @@ Never came.
 
 Far from it—Groovy grinned with his blood-smeared mouth and pointed at Eugard with the hand he’d extended. Impertinent, but what unfolded before Eugard’s eyes was more startling by far.
 
-The Wicked Sword, still one step out of Groovy’s reach, leaped up as though flicked out of the crater, fleeing from his hand without even being touched.
+The Fiend Sword, still one step out of Groovy’s reach, leaped up as though flicked out of the crater, fleeing from his hand without even being touched.
 
 “This damn blade hates my guts…”
 
 A logic beyond comprehension—yet magic swords and treasured swords always came with such uncanny quirks.
 
-Thus flicked free from the crater, the spinning Wicked Sword was caught in a hand covered in black fur, its eerily gleaming blade flickering.
+Thus flicked free from the crater, the spinning Fiend Sword was caught in a hand covered in black fur, its eerily gleaming blade flickering.
 
-—Halibel took the Wicked Sword in hand and settled into a stance before Eugard.
+—Halibel took the Fiend Sword in hand and settled into a stance before Eugard.
 
 “————”
 
 In a split second of battle, Eugard instantly recalled the Yang Sword, and blood gushed from Groovy’s abdomen as the treasured sword was drawn from it.
 
-Still, Eugard took firm hold of his weapon and raised it high against Halibel, who now bore the Wicked Sword.
+Still, Eugard took firm hold of his weapon and raised it high against Halibel, who now bore the Fiend Sword.
 
 And then, from that high overhead guard, a crimson flash that surpassed anything Eugard had managed with a sword in life or in death went forth as his finest strike—
 
@@ -524,7 +524,7 @@ And then, from that high overhead guard, a crimson flash that surpassed anything
 
 At Halibel’s words, spoken so close to him, Eugard drew in his chin without changing expression.
 
-The Wicked Sword’s upward cut had surpassed even Eugard Vollachia’s finest strike and cleaved him diagonally in two.
+The Fiend Sword’s upward cut had surpassed even Eugard Vollachia’s finest strike and cleaved him diagonally in two.
 
 Halibel had landed that blow. Around the left side of his chest coiled the Curse of Thorns.
 

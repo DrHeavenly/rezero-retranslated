@@ -696,7 +696,7 @@ That was supposed to be the ninja method for running on water, though among the 
 
 “I-is that island master person the one casting the curse? Then what about getting that person to undo the curse? Since my being here is a mix-up…”
 
-“Hahaha, what a funny joke! Mix-up, mistake, mistaken identity, it makes no difference. The moment you step ashore on this island and have the curse mark carved into you, you’re one of the gladiators. Still, if you haven’t taken on a gladiator’s mentality, I’d call that a sign you’ve got a named role in the cast.”
+“Hahaha, what a funny joke! Mix-up, mistake, mistaken identity, it makes no difference. The moment you step ashore on this island and have the curse seal carved into you, you’re one of the gladiators. Still, if you haven’t taken on a gladiator’s mentality, I’d call that a sign you’ve got a named role in the cast.”
 
 “—Hk.”
 

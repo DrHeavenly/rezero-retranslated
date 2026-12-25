@@ -48,7 +48,7 @@ He was in good enough shape to boast that he was still going strong.
 
 Even now, Garfiel was drawing power up from the earth beneath his planted feet, and the healing magic he was using at full strength was mending his body inside and out at a ferocious rate.
 
-Ordinarily, a load that could shave away his lifespan would have been placed on his body, yet the events in the Watergate City had made Garfiel break out of his shell both physically and mentally.
+Ordinarily, a load that could shave away his lifespan would have been placed on his body, yet the events in the Water Gate City had made Garfiel break out of his shell both physically and mentally.
 
 Tearing through the invisible, thin membrane that had unmistakably been there before, Garfiel stood tall.
 
@@ -156,7 +156,7 @@ Overlapping with the sigh-tinged words were pained groans by the tens.
 
 Garfiel willed his buckling knees to hold and raised his head. What leaped into view was the band of insurgents who had started to push into the imperial capital at his call, their entire front rank collapsing before his eyes.
 
-Centaurs and beastkin alike, they had flying blades of black iron—throwing blades called kunai—driven into foreheads or chests, robbing them of their lives in a single instant.
+Centaurs and beastmen alike, they had flying blades of black iron—throwing blades called kunai—driven into foreheads or chests, robbing them of their lives in a single instant.
 
 Even if he rushed over and cast healing magic on them, it would never make it in time. They were fatal wounds dealt in a split second.
 
@@ -640,7 +640,7 @@ Even if it was not quite as bad as when his legs had been carved up in Priestell
 
 “No, without your support, Petra-chan, things would probably be much worse. It takes a lot out of what’s inside my head… brain fatigue, I suppose you could call it. The trouble is, it gets rather severe.”
 
-Though it was something even fellow holders of Divine Protections could not mutually understand, the way a Divine Protection placed a load on its user differed completely depending on its effect. For example, the Divine Protection of Wind Evasion possessed by earth dragons was, aside from the drastic gap between when it was active and when it was not, a type of nearly flawless, perfect Divine Protection.
+Though it was something even fellow holders of Divine Protections could not mutually understand, the way a Divine Protection placed a load on its user differed completely depending on its effect. For example, the Divine Protection of Wind Evasion possessed by ground dragons was, aside from the drastic gap between when it was active and when it was not, a type of nearly flawless, perfect Divine Protection.
 
 Garfiel’s Divine Protection of Earth Spirits, too, bestowed favorable effects while his feet were planted upon the earth, yet on the other hand, it was something that continually placed a high load on his physical body in order to maintain peak condition at all times.
 
@@ -806,7 +806,7 @@ In any case, he handed over the map they had just finished marking up to the mes
 
 At the title handed to him alongside the exchanged map, Otto made a bitter face.
 
-After peddler and Internal Affairs Officer, followed by Martial Internal Affairs Officer, now he was being called an Analyst. Just how many jobs was he going to have to go through before the Royal Selection was settled?
+After peddler and Internal Affairs Officer, followed by Brawling Internal Affairs Officer, now he was being called an Analyst. Just how many jobs was he going to have to go through before the Royal Selection was settled?
 
 Or would this headache still be with him even after the Royal Selection was settled?
 
@@ -936,7 +936,7 @@ Maintaining the absolute maximum vigilance possible, Otto shielded Petra behind 
 
 “Convenient?”
 
-“If you were just noncombatants left behind on the battlefield, that logic of yours might pass, pal. But I don’t recognize folks doing work on a battlefield as noncombatants.”
+“If you were just non-combatants left behind on the battlefield, that logic of yours might fly, pal. But I don’t consider anyone doing work on a battlefield a non-combatant.”
 
 He was the sort who mounted a merciless surprise attack aimed straight at their lives.
 
@@ -946,7 +946,7 @@ Even so, something did not add up.
 
 “These girls and I, working? Out here away from the camp, just what sort of work…”
 
-“Who knows. My gut’s telling me so, is all. You pals are the main source of trouble in this war. And my gut’s telling me this, too.”
+“Who knows. But my gut’s telling me something. You pals are at the very root of the mischief in this war. And my gut’s telling me this, too.”
 
 “…Telling you what?”
 
@@ -954,6 +954,6 @@ The man looked calmly over Otto and the girls as if sizing them up, then broke o
 
 When Otto prompted him to continue, the man looked over the three of them in turn.
 
-“—That you pals are the kind it’s better not to give time to, either.”
+“—That you pals are also the sort I shouldn’t give any time to.”
 
 His axe rose with the pronouncement, then flashed as he swung to take all three lives without mercy.

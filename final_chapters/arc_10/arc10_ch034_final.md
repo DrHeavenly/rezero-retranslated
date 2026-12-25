@@ -302,7 +302,7 @@ He only knew that if he didn’t choose it here, he would regret it enough to di
 
 And to those words of Subaru’s, White Sheep nodded back with a look of resolve—
 
-“I’ll make my choice, too. —So that I can look that person in the eye.”
+“I’ll choose too. —So that I can face that person without shame.”
 
 ***
 

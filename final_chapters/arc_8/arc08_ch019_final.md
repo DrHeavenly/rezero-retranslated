@@ -34,11 +34,11 @@ Sphinx flew freely through the air, her pink hair streaming, and along her fligh
 
 It was a proven finishing blow, already verified to exert maximum effect against corpse soldiers.
 
-“It is really no good that no one besides Subaru and Betty has learned Yin Magic, in fact.”
+“It is really no good that no one besides Subaru and Betty has learned Yin magic, in fact.”
 
-Even against an army of corpse soldiers, there would be nothing to fear if a whole lineup of Yin Magic users stood shoulder to shoulder.
+Even against an army of corpse soldiers, there would be nothing to fear if a whole lineup of Yin magic users stood shoulder to shoulder.
 
-Of course, even across Beatrice’s long lifespan, she had never once seen ten or more Yin Magic users gathered in a single place, so she knew perfectly well it was an impossible demand.
+Of course, even across Beatrice’s long lifespan, she had never once seen ten or more Yin magic users gathered in a single place, so she knew perfectly well it was an impossible demand.
 
 With that idle thought, Beatrice first shot dead the hesitation inside herself.
 
@@ -338,7 +338,7 @@ At once, the fake Ryuzu aimed her hand at Julius, about to unleash an ominous wh
 
 Distinct from the light kindled at the fake Ryuzu’s fingertips, a pale white radiance bathed Julius’s entire frame, while a thin veil of black light wrapped around the fake Ryuzu’s body.
 
-The instant it became clear that two quasi-spirits were simultaneously invoking Yang and Yin Magic, Julius’s knight’s sword flashed, and all strength drained from the fake Ryuzu’s light-bearing arm.
+The instant it became clear that two quasi-spirits were simultaneously invoking Yang and Yin magic, Julius’s knight’s sword flashed, and all strength drained from the fake Ryuzu’s light-bearing arm.
 
 “Explanation required.”
 

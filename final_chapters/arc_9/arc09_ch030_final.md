@@ -1,6 +1,6 @@
 # Chapter 30 — Plan B
 
-“—When you talk to me, look right at me!!”
+“—Look at me properly when you’re talking to me!!”
 
 The instant the ferocious kick landed, an alarm blared inside Aldebaran’s skull. The alarm stemmed from the kick itself—and from all the various factors surrounding it.
 

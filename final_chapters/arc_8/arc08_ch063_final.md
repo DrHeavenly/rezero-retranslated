@@ -18,9 +18,9 @@ The very same thing had happened in the turning of Eugard and Iris’s stars, to
 
 “I’m a total amateur at using this blade, but still, having just one swing drain a huge chunk of my energy is a bit much. Feels pretty rough, honestly.”
 
-So grumbled the jet-black wolfkin, the thorns that were the mark of the curse lodged in his chest, the Fiend Sword clad in ominous power swung clean through—Halibel.
+So grumbled the jet-black wolfman, the thorns that were the mark of the curse lodged in his chest, the Fiend Sword clad in ominous power swung clean through—Halibel.
 
-That expression reminded Eugard of a wolfkin he had known—one who bore no resemblance to Halibel beyond sharing the same race.
+That expression reminded Eugard of a wolfman he had known—one who bore no resemblance to Halibel beyond sharing the same race.
 
 In his memories, that man, too, seemed to have looked at Eugard with eyes like those from time to time.
 
@@ -216,7 +216,7 @@ Eugard faced the Corpse Swordmasters across a distance of roughly ten meters.
 
 “I have never called myself such, though some refer to me by that name. It is a fitting phrase that captures my time upon the throne succinctly. It should prove easy enough to record in future histories.”
 
-“Haha, hahaha! Well, well! The strongest of all emperors in the history of the Sacred Vollachia Empire! To think I’d get to meet such a personage… Sure enough, yours truly has the luck!”
+“Haha, hahaha! Well, well! The strongest of all emperors in the history of the Sacred Vollachian Empire! To think I’d get to meet such a personage… Sure enough, yours truly has the luck!”
 
 His voice buoyant, the Corpse Swordmaster ratcheted up the menacing pressure of his sword aura still further.
 
@@ -366,7 +366,7 @@ Close enough to see each other’s faces, close enough for their voices to reach
 
 Once, not a single soul besides Iris had been able to do that with Eugard without grimacing in pain.
 
-“I’m Emilia, just Emilia. Eugard, will you still help us?”
+“I’m Emilia—just plain Emilia. Eugard, will you still help us?”
 
 As if riding along on Iris-Yorna’s emotion, Emilia also spoke to Eugard without hesitation.
 

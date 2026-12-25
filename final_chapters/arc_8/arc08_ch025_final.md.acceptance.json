@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch025_jp.md",
   "source_sha256": "8259de3b2d832fe0f695c9d17963ccd6c4e8751db310a257e57be3c14ab993d9",
   "final_path": "final_chapters/arc_8/arc08_ch025_final.md",
-  "output_sha256": "3a3dc2a1621c56b0a71da41ab3d6d275856339ea373fa8d609e63f9d3f54615e",
+  "output_sha256": "3de11fb6189fbd1b296e1a84f16b1a37b9cde6721f6b47b94b7c86a5499cafe1",
   "reference_sha256": "824fe3a572387b19a9460a9f4b96ae2b2f8ed342d26d7da1cae42d96dac6f2c3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -105,6 +105,26 @@
         "屍人 is “corpse soldier”, not “undead” or “zombie”"
       ],
       "prior_receipt_sha256": "7636e1483601b41c31bda3162b7ad631be99e66532e4de3df5090fc37a2dc137"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3a3dc2a1621c56b0a71da41ab3d6d275856339ea373fa8d609e63f9d3f54615e",
+      "output_sha256": "3de11fb6189fbd1b296e1a84f16b1a37b9cde6721f6b47b94b7c86a5499cafe1",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        264,
+        289,
+        293
+      ],
+      "findings": [
+        "神域 is “sacred ground”",
+        "竜船 is “dragonship”"
+      ],
+      "prior_receipt_sha256": "d31bda4954d3960206ded200151f636e1aab9be7b6ca9bd4d477df37e5057a3d"
     }
   ]
 }

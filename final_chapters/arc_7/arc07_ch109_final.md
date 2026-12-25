@@ -18,11 +18,11 @@ Roswaal L. Mathers was a rival in love, a subversive element within their camp w
 
 Even so, Roswaal’s teaching was spot-on, and it was what was keeping him alive right now.
 
-“Garfiel, throwing stars. Coated in poison. They will explode even if you dodge them. What is the correct answer?”
+“Garfiel, shuriken. Coated in poison. They will explode even if you dodge them. What is the correct answer?”
 
 “Quit bein’ so damn roundabout, you bastard!!”
 
-Roaring, Garfiel stomped the ground, and the earth rose at once as a shield to protect the two of them. The light thuds of throwing stars embedding in the earthen wall were followed by an explosion that scorched the atmosphere as it thundered out.
+Roaring, Garfiel stomped the ground, and the earth rose at once as a shield to protect the two of them. The light thuds of shuriken embedding in the earthen wall were followed by an explosion that scorched the atmosphere as it thundered out.
 
 Just as Roswaal had anticipated, if Garfiel had tried to deflect them with his gauntlets or anything of the sort, he never would have escaped unharmed.
 
@@ -50,7 +50,7 @@ Drawing his foot back with the impact of the punch, Olbart used it as a springbo
 
 “————”
 
-Garfiel stopped short. A spinning throwing star came straight in from the side, flew past the tip of his nose, and sliced through the air.
+Garfiel stopped short. A spinning shuriken came straight in from the side, flew past the tip of his nose, and sliced through the air.
 
 Letting it pass harmlessly by, Garfiel exhaled deeply. Right beside Garfiel, Roswaal shifted his grip on his sai as his expression changed.
 
@@ -102,7 +102,7 @@ Which was why, in psychological warfare, he got wrapped around his opponent’s 
 
 “I get it already. When a bastard stronger than my awesome self refuses to fight anywhere except in the ring he knows best, my awesome self ain’t gonna see a way to win, no matter how damn hard I push. But.”
 
-The fact that Garfiel was fighting here in the Vollachia Empire right now was the result of various coincidental factors piling up—if anything, the fruit of bad luck.
+The fact that Garfiel was fighting here in the Vollachian Empire right now was the result of various coincidental factors piling up—if anything, the fruit of bad luck.
 
 Yet no matter how the dice had rolled, there was no denying the reality right in front of his eyes.
 
@@ -252,7 +252,7 @@ And that was—
 
 ***
 
-—Lamia Godwin was one of the daughters of the seventy-sixth Emperor of the Vollachia Empire, Drizen Vollachia, and an imperial princess who had contended against Vincent Abellux and Priska Benedict in the Imperial Selection Ceremony, only to die in defeat.
+—Lamia Godwin was one of the daughters of the seventy-sixth Emperor of the Vollachian Empire, Drizen Vollachia, and an imperial princess who had contended against Vincent Abellux and Priska Benedict in the Imperial Selection Ceremony, only to die in defeat.
 
 In the Imperial Selection Ceremony, where brothers and sisters were forced to slaughter one another until only the last survivor remained, she had been the rival who forged an alliance with other siblings to bring down Vincent, the favorite for the throne. With political schemes and a web of traps, she pressed him harder than any other contender.
 
@@ -290,7 +290,7 @@ Strictly speaking, by Berstetz’s reckoning the fallen Vincent was not the real
 
 Fully aware that it was disrespectful and would incur her displeasure, Berstetz declared it flatly.
 
-There had been days when he served her and put his whole soul into helping her rise, believing that she alone was worthy of ascending the throne of the Vollachia Empire. Now, after all this time, he saw Lamia actually sitting on the Emperor’s throne, and something welled up inside him.
+There had been days when he served her and put his whole soul into helping her rise, believing that she alone was worthy of ascending the throne of the Vollachian Empire. Now, after all this time, he saw Lamia actually sitting on the Emperor’s throne, and something welled up inside him.
 
 —Deep within his chest, an unbearable revulsion and fury boiled up.
 
@@ -308,7 +308,7 @@ Tilting her head, her expression frozen and unchanging, Lamia gave her reply—a
 
 He pointed the hand he had pressed to his chest at Lamia, and the ring on his finger gleamed bewitchingly.
 
-It was a Meteor granted to Berstetz as proof of his office as Chancellor.
+It was a Metia granted to Berstetz as proof of his office as Chancellor.
 
 “Prepare yourself—!”
 
@@ -326,9 +326,9 @@ Left unchecked, the fire threatened to spread to the national banner and engulf 
 
 In the hand of Lamia, who had risen from the throne, gleamed a treasured sword shining bright crimson.
 
-Impossible to mistake, it was the supreme treasure of which the Vollachia Empire was so proud—
+Impossible to mistake, it was the supreme treasure of which the Vollachian Empire was so proud—
 
-“—The Yang Sword Vollachia.”
+“—Yang Sword Vollachia.”
 
 “For a royal of Vollachia, holding it is only natural, is it nooot?”
 
@@ -340,7 +340,7 @@ He had to move. Yet he could not move.
 
 He had never undergone training of that sort, and above all, that brilliance held his gaze.
 
-By the brilliance of that Yang Sword symbolizing the Vollachia Empire—
+By the brilliance of that Yang Sword symbolizing the Vollachian Empire—
 
 “Bye-bye, Berste—”
 
@@ -386,7 +386,7 @@ Each side put its whole soul into its own objective, one side winning and the ot
 
 “How are you here… You ought to have been chained in the cellar beneath this servant’s mansion.”
 
-“I was rescued by a brave young woman! A possessor of a strong heart… Keeping her confined in that mansion alongside me was the end of your luck! She is a woman of whom the Vollachia Empire should be proud!”
+“I was rescued by a brave young woman! A possessor of a strong heart… Keeping her confined in that mansion alongside me was the end of your luck! She is a woman of whom the Vollachian Empire should be proud!”
 
 “…I see, so it was her.”
 
@@ -524,15 +524,15 @@ All around Lamia as she raised the Yang Sword with those words, all twenty or mo
 
 —The clash between Moguro Hagane, the Eight, and Madelline Eschart and Balleroy Temeglyph, the current and former holders of the seat of the Nine, still raged fiercely beside the Crystal Palace.
 
-Unfolding at point-blank range, that battle of staggering proportions was a collision between a colossal humanoid city wall and a cloud-wrapped dragon, joined by the Empire’s strongest dragon rider in a fierce struggle that would go down in Imperial history.
+Unfolding at point-blank range, that battle of staggering proportions was a collision between a colossal humanoid city wall and a cloud-wrapped dragon, joined by the Empire’s strongest flying dragon rider in a fierce struggle that would go down in Imperial history.
 
-The echoing roars and the rumble of the ground were the very screams of the Vollachia Empire itself, while water pouring from the ruined reservoir rushed into the imperial capital in a muddy torrent.
+The echoing roars and the rumble of the ground were the very screams of the Vollachian Empire itself, while water pouring from the ruined reservoir rushed into the imperial capital in a muddy torrent.
 
-Truly, the imperial capital Lupugana—no, the Sacred Vollachia Empire—was being driven into an unprecedented, tumultuous crisis that portended its very ruin.
+Truly, the imperial capital Lupugana—no, the Sacred Vollachian Empire—was being driven into an unprecedented, tumultuous crisis that portended its very ruin.
 
 Despite that dire situation—
 
-“Whether it was Your Excellency or Your Excellency, in either case, the Great Disaster is coming! Shaaall we not stand against the Great Disaster together, you and I?!”
+“His Excellency, or His Excellency. Either way, the Great Disaster is coming. Why dooon’t we stand against the Great Disaster together, you and I!”
 
 Spreading both arms with a beaming grin and not sparing a single glance for the crumbling streetscape of the imperial capital, the Stargazer went beyond looking out of place. He was like something out of a nightmare, effortlessly trampling ordinary people’s ability to make sense of him.
 
@@ -656,7 +656,7 @@ A Stargazer was a living doll obsessed with the fulfillment and execution of the
 
 That understanding did not change. With no change in that understanding, Ubilluk presented the reason for his actions, the basis for his choice, and the future he sought.
 
-That in order to save the Vollachia Empire from the Great Disaster, he had prioritized keeping Abel alive.
+That in order to save the Vollachian Empire from the Great Disaster, he had prioritized keeping Abel alive.
 
 “—Chisha Gold, you…”
 
@@ -718,7 +718,7 @@ Sliding on the soles of his *zori* and shading his eyes with one hand as he peer
 
 Having been gazing up at the clash between Moguro and the Cloud Dragon, the boy looked back and spouted those words in his unmistakable way of talking as if he already knew you.
 
-Standing there was unmistakably the strongest existence among the Nine Divine Generals, the One who stood at the martial pinnacle of the Vollachia Empire, Cecilus Segmunt himself—in the form of a young child.
+Standing there was unmistakably the strongest existence among the Nine Divine Generals, the One who stood at the martial pinnacle of the Vollachian Empire, Cecilus Segmunt himself—in the form of a young child.
 
 He looked about the age he had been when Abel first picked him up and took him into his service. Whatever you might say about the inside, he had certainly grown on the outside since then.
 
@@ -758,7 +758,7 @@ Meanwhile, Goz was still pressing the Stargazer Ubilluk for answers. Held fast i
 
 One after another, people were converging upon this exact spot.
 
-Before he knew it, over half of the Vollachia Empire’s Nine Divine Generals had gathered right here.
+Before he knew it, over half of the Vollachian Empire’s Nine Divine Generals had gathered right here.
 
 Was this, too, Chisha’s doing?
 

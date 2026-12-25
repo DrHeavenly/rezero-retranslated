@@ -64,7 +64,7 @@ Subaru had come hurtling back to this moment, and there in front of him was Weit
 
 Blood pouring in torrents from his left arm and his right eye, there was Weitz, one second away from crumpling to the floor.
 
-“Someone… who said… he trusted me…”
+“Anyone who… ever said… they trusted me…”
 
 “Aaaaaaah—hk!!”
 
@@ -266,7 +266,7 @@ In the process of milling grain with a waterwheel, plenty of millers pocketed a 
 
 Precisely because theirs was a role that easily invited suspicion, they always dealt with people openly and in good faith.
 
-Never monopolizing their wealth, sharing both hardship and joy with their neighbors. Even if that wasn’t the proper way of things in the Vollachian Empire, which revered the strong, in a poor frontier village beyond the reach of the imperial capital’s code of iron and blood, it had been respected as the right way to live.
+Never monopolizing their wealth, sharing both hardship and joy with their neighbors. Even if that wasn’t the proper way of things in the Vollachian Empire, which revered the strong, in a poor frontier village beyond the reach of the imperial capital’s iron-and-blood code, it had been respected as the right way to live.
 
 Idra too had grown up benefiting from that way of life, ever since he was little.
 

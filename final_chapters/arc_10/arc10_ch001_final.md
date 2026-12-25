@@ -64,7 +64,7 @@ Caught off guard, Emilia echoed her, and Felt nodded with a “Yeah.” Scratchi
 
 “So hearin’ it from you, Big Sis Emilia, when you were actually there—it gave me closure. …Nah, more like it got me ready to find closure. Tch, now I’m the one talkin’ all roundabout. Sorry.”
 
-“——No, I think I understand what you’re saying, Felt-chan.”
+“—No, I think I understand what you’re saying, Felt-chan.”
 
 Felt pulled a sour face at not being able to put it well, but her feelings came through to Emilia.
 
@@ -162,7 +162,7 @@ And on top of that—
 
 “Good grief, the tea has gone completely cold. I’ll go brew a fresh pot. Please continue your conversation, Emilia-sama. I’ll—”
 
-“——In that case, perhaps I shall accompany you. We could not become friends, true, yet allow me to show you the effects of my Divine Protection of Tea Ceremony.”
+“—In that case, perhaps I shall accompany you. We could not become friends, true, yet allow me to show you the effects of my Divine Protection of Tea Ceremony.”
 
 “You hold grudges more than I would have expected, and having the Sword Saint hold one against me makes me feel like my life is hanging by a thread.”
 
@@ -408,7 +408,7 @@ Otto understood that well enough not to poke his nose into another household’s
 
 All Otto could do, therefore, was make his own stance clear.
 
-“——Good grief, what an extraordinary turn of events. Never in my life did I imagine I’d find myself making small talk with the Sword Saint like this.”
+“—Good grief, what an extraordinary turn of events. Never in my life did I imagine I’d find myself making small talk with the Sword Saint like this.”
 
 Shrugging his shoulders, Otto signaled to Reinhard that he had no intention of prying further.
 

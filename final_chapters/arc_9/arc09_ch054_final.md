@@ -120,7 +120,7 @@ Whatever Aldebaran thought, the fact remained that Petra was standing right here
 
 Not only had her mind survived the shock of reading the Tome of the Dead, she had gone so far as to commit the reckless act of housing a Witch Factor in her own body to stop Aldebaran. Or perhaps the experience of reading the Tome of the Dead was precisely what had driven Petra to such extremes.
 
-*“No one can defeat the you that I created.”*
+*“—No one can beat the you I created.”*
 
 The Witch’s words flashing across his mind were meant to steel Aldebaran, never to make him arrogant and trip him up.
 
@@ -520,7 +520,7 @@ More than that, letting her keep using the Authority of Melancholy was not what 
 
 Because—
 
-“The Witch Factor of Melancholy is a defective piece. A one-of-a-kind article prepared for the Hero, incompatible with anyone else. Put the other way around, you could say it is compatible with anyone so long as they pay the price. People are creatures capable of selling off far too much of themselves, piece by piece, in exchange for resolve, after all.”
+*“The Witch Factor of Melancholy is a defective piece. A one-of-a-kind article prepared for the Hero, incompatible with anyone else. Put the other way around, you could say it is compatible with anyone so long as they pay the price. People are creatures capable of selling off far too much of themselves, piece by piece, in exchange for resolve, after all.”*
 
 Information about the Witch Factor of Melancholy he had once heard from the Witch.
 
@@ -552,7 +552,7 @@ God, Buddha, Od Laguna. I swear I will never reveal a cherished secret for as lo
 
 ***
 
-“Compress Agony.”
+“—Compress Agony.”
 
 The *compression* of thought through the Authority of Melancholy—a powerful buff that accelerated allies’ thinking, skipped the need for discussion, and let everyone make the best, most thoroughly considered move—bestowing that very effect on Al was one of the countermeasures Petra had prepared for him.
 
@@ -576,7 +576,7 @@ Cracks forming in his mind, reaching his breaking point—that was unavoidable. 
 
 No matter what of herself she traded for it—
 
-“Territory expansion, matrix redefinition.”
+“—Territory expansion, matrix redefinition.”
 
 Even as accelerated thought tormented him, she could tell Al quietly spoke those words.
 
@@ -606,7 +606,7 @@ The Grand Strategist who had not answered—the towering old man tasked with sur
 
 Time rewinds by a mere instant.
 
-“Territory expansion, matrix redefinition.”
+“—Territory expansion, matrix redefinition.”
 
 Hearing Aldebaran declare those words, Old Man Rom’s broad shoulders trembled.
 
@@ -622,7 +622,7 @@ And in fact, in the battle against Aldebaran, Old Man Rom’s calculations had h
 
 Moving their comrades swiftly, they had succeeded in cornering Aldebaran—yet what stunned Old Man Rom and bred that turmoil came right after.
 
-“Territory expansion, matrix redefinition.”
+“—Territory expansion, matrix redefinition.”
 
 Aldebaran spoke those words, and Old Man Rom’s position shifted in an instant. No—it wasn’t only Old Man Rom; Aldebaran, Felt, and every single person taking part in this battle had snapped back to where they stood a dozen-odd seconds ago, starting over.
 
@@ -648,6 +648,6 @@ Unaware of his turmoil, Felt—Star Staff in hand—sought her firing position. 
 
 Swallowing bitter saliva, Old Man Rom shouted at their backs a different order than before—
 
-“Territory expansion, matrix redefinition.”
+“—Territory expansion, matrix redefinition.”
 
 For the sixth time, the final battle against Aldebaran began.

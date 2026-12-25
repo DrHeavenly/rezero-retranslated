@@ -492,9 +492,9 @@ With a *thud-thud*, he banged his head against the ground. A strong force pulled
 
 “Guh… hk.”
 
-“Gaaah, are you serious, fox girl? You lived through that? What kind of body you got? Don’t tell me that’s why Cecilus said he couldn’t cut your head off either?”
+“Gaaah, are you serious, fox girl? Not dying from that just now—what kind of body do you have? Don’t tell me that’s also why Cecilus couldn’t cut your head off, like he said?”
 
-“…As though I would reveal a maiden’s secret to a brute who kills children.”
+“…I should hardly disclose a maiden’s secret to a brute who would kill children.”
 
 Off in the distance, someone was arguing. Caught between his own voice and the voice trying to hold him back, he couldn’t hear any of it. He didn’t understand. The hurting was at fault for everything.
 
@@ -508,7 +508,7 @@ Flailing and struggling, Subaru tried to shove everything off onto something els
 
 He would think about that after escaping. He would think about it after escaping, so, so.
 
-“That high-pitched bawling kids do is unbearable to listen to. —Shut your trap.”
+“All that high-pitched bawling—a kid’s crying is unbearable to listen to. —Shut your trap.”
 
 “Wait—!”
 

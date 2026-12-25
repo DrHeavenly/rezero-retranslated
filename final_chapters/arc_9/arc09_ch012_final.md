@@ -86,7 +86,7 @@ Taking advantage of kindness stung, but that was fine. She wasn’t anywhere any
 
 —Ninety-four.
 
-The attempt count was low, yet keeping the woman of rare blood off the Sand Sea escort roster was an absolute requirement.
+The attempt count was low, yet keeping the woman of rare blood off the sea of sand escort roster was an absolute requirement.
 
 Tactful and refined, the bearer of rare blood would have been penciled in as an escort right away if left alone. He had no doubts about or aversion to her character or abilities, but the blood flowing in her veins was an obstacle to his goal.
 
@@ -296,7 +296,7 @@ Proof that his scorched, dissolving innards had surged back up his throat and sp
 
 At once, Ezzo released the water restraint and tried to switch to healing magic, but it was too late.
 
-If you waited until your head figured it out, you couldn’t catch up to Aldebar—
+If you waited until your head figured it out, you couldn’t catch up to Aldebaran—
 
 ***
 
@@ -522,7 +522,7 @@ His body hurtled toward Al with tremendous force—and in that instant, his visi
 
 As a familiar sensation hit his eyeballs, a groan leaked from Garfiel’s throat.
 
-It was the exact same feeling as taking a sandstorm straight to the face out in the Sand Sea on the way to the tower. Fine grains of sand flew into both of Garfiel’s eyes, mercilessly robbing him of sight.
+It was the exact same feeling as taking a sandstorm straight to the face out in the sea of sand on the way to the tower. Fine grains of sand flew into both of Garfiel’s eyes, mercilessly robbing him of sight.
 
 Another one of Al’s cheap tricks. Enough to make him stop in surprise. —If he hadn’t already resolved not to stop his feet or arms no matter what.
 
@@ -582,7 +582,7 @@ Witnessing that abnormal phenomenon, Ezzo shouted at Garfiel’s back.
 
 Swinging both arms wide, Garfiel had charged straight ahead to keep Al from escaping. Ezzo could see his vision being robbed by a thin curtain of sand spread across his path.
 
-There had been no magical reaction. That was a simple sand blind—just scattering what he had grabbed on the way up from the Sand Sea outside the tower.
+There had been no magical reaction. That was a simple sand blind—just scattering what he had grabbed on the way up from the sea of sand outside the tower.
 
 And seeing the attack that followed the blind, Ezzo had cried out.
 

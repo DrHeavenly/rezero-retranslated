@@ -84,7 +84,7 @@ Yet the man himself paid the mounting tension in the room no mind as he went on,
 
 Lifting a steaming teacup, he asked the room in a breezy, neighborly tone.
 
-“——Hk!”
+“—Hk!”
 
 In the very next heartbeat, moving like a spring-loaded doll released from its catch, Taritta exploded into motion.
 
@@ -366,7 +366,7 @@ Tapping the corner of his own eye twice with two raised fingers, Olbart dropped 
 
 “Take this room right here: the girl who looks like a dancer relies on the archer girl. The kid wrapped in cloth and the little one both look to you, don’t they? And you and the archer… the youngster in the mask.”
 
-“——Kh.”
+“—Kh.”
 
 “Follow where everyone looks and you can tell most of what you need to know. —It shows even clearer when folks are in a bad way, y’know?”
 
@@ -502,7 +502,7 @@ But when Olbart broke into a smile, the tension went out of Subaru’s shoulders
 
 Olbart had grasped the full truth of the situation.
 
-Abel had been driven from the Emperor’s throne, and the Vincent Olbart had been accompanying was the false emperor.
+Abel had been driven from the Emperor’s throne, and the Vincent whom Olbart had been accompanying was the fake Emperor.
 
 “Well, well, that clears up a whole bunch of little things that weren’t sitting right in my head, y’know. Honestly, I was wondering why the heck His Excellency suddenly decided to trek all the way out here to meet that fox girl in person.”
 
@@ -550,7 +550,7 @@ He gave a cruel laugh, as befitted a man with the title of Wicked Elder, and sai
 
 “As one last grand hurrah for an old geezer with one foot in the grave, I’ve wanted to try my hand at assassinating an emperor, just once, y’know.”
 
-“——Hk!”
+“—Hk!”
 
 The split second that wicked wish left his lips, the taut spring inside the room snapped into violent motion.
 

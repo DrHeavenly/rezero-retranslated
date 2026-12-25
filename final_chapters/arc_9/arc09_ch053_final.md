@@ -134,7 +134,7 @@ Because the real agony came afterward—in the self-interrogation after he had g
 
 Recognized as a gladiator, Aldebaran earned the right to live on this island.
 
-Within the sealed-off island, he learned that this place was part of the Vollachia Empire, that the captive gladiators were forced to kill each other as spectacle, and that law and order on the island were dead. Still, there was plenty more he wanted to know.
+Within the sealed-off island, he learned that this place was part of the Vollachian Empire, that the captive gladiators were forced to kill each other as spectacle, and that law and order on the island were dead. Still, there was plenty more he wanted to know.
 
 As a result, it was his minder gladiator who got subjected to Aldebaran’s relentless questioning.
 
@@ -172,13 +172,13 @@ From what he heard, they were a bunch who championed the Witch’s resurrection 
 
 “…A Witch-crazed lunatic like you ain’t gonna die a good death.”
 
-Those were the dying words of spite from his first benefactor, cut down by Aldebaran’s heavy blade in a deathmatch arranged by the Gladiator Island’s governor at the time.
+Those were the dying words of spite from his first benefactor, cut down by Aldebaran’s machete in a deathmatch arranged by the Gladiator Island’s governor at the time.
 
 Wiping away the spray of his benefactor’s blood, Aldebaran gave a deep nod to that parting shot about not dying a good death—no doubt about it.
 
 His *territory* remained intact, and Aldebaran kept surviving the deathmatches of the Gladiator Island.
 
-Every man who called Aldebaran Witch-crazed was matched against him in a deathmatch, and every last one sank before his heavy blade.
+Every man who called Aldebaran Witch-crazed was matched against him in a deathmatch, and every last one sank before his machete.
 
 It wasn’t out of spite. He didn’t care about clearing the Witch’s name, either. To begin with, the fate of the Witches hadn’t been infamy—their very existence had been erased.
 
@@ -196,7 +196,7 @@ And then—
 
 At Aldebaran’s victory—having seized even the slimmest sliver of a chance to kill a stronger opponent—the governor offered praise caught somewhere between exasperation and admiration.
 
-Tossing aside his snapped heavy blade, Aldebaran turned his back on an arena scarce with cheers.
+Tossing aside his snapped machete, Aldebaran turned his back on an arena scarce with cheers.
 
 —Ten years since waking on the Gladiator Island had passed in the blink of an eye.
 
@@ -488,7 +488,7 @@ Whenever he closed his eyes, those words rose in the back of Aldebaran’s mind.
 
 Leaning on them, Aldebaran—
 
-*“—There, you see, again”*
+*“—Look there, once again—”*
 
 “————”
 
@@ -554,7 +554,7 @@ It was right after he let that slip out. —With the spear of ice Emilia had dri
 
 They were—
 
-“—Yo, Helmet-bastard, look at you—all beat to hell the second I take my eyes off ya.”
+“—Yo, Helmet Bastard, look at you—all beat to hell the second I take my eyes off ya.”
 
 “…Right back at ya, and didn’t your mouth get foul, Filore-chan.”
 

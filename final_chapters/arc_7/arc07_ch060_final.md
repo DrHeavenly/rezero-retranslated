@@ -386,7 +386,7 @@ In exchange, the girl’s life had been snuffed out, and the blast had done no s
 
 “…Those do not sound like your own words.”
 
-“Indeed. Iris and the King of Thorns… It is a quote from a classic.”
+“Indeed. *Iris and the King of Thorns*… It is a quote from a classic.”
 
 Speaking of something Taritta did not know, Abel shook his head side to side with a “You do not need to understand it.”
 

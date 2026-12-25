@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch086_jp.md",
   "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
   "final_path": "final_chapters/arc_7/arc07_ch086_final.md",
-  "output_sha256": "91329ae820e203e1f1f5fa8aabf966f3295695280cba441c32d669433d14df4e",
+  "output_sha256": "6a826d896fc899b751d4032252bd40489c5c26e3f4197a54f59bd306ec24c6e0",
   "reference_sha256": "f7e1aaa275b745440ae2d8d27ae9c164a53e672e1d0455202366f4df29d1e337",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -96,6 +96,38 @@
         "カチュア is “Katya”"
       ],
       "prior_receipt_sha256": "f5d108130138710a691d9a28f32fb304aec256de98b59c31d88d4895f3c7242d"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "91329ae820e203e1f1f5fa8aabf966f3295695280cba441c32d669433d14df4e",
+      "output_sha256": "6a826d896fc899b751d4032252bd40489c5c26e3f4197a54f59bd306ec24c6e0",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        13,
+        16,
+        21,
+        36,
+        46,
+        50,
+        56,
+        68,
+        73,
+        102,
+        112,
+        121,
+        132,
+        133,
+        138,
+        139
+      ],
+      "findings": [
+        "“axe” spelling"
+      ],
+      "prior_receipt_sha256": "72aaaefa8bbc16fbe03549d3b70b84bdf567d9c6b246629c5a65a799119ce531"
     }
   ]
 }

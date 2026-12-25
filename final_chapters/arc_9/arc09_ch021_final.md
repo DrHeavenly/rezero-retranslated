@@ -198,7 +198,7 @@ Then, picturing Felt and the old giant plotting their path to victory beyond the
 
 “Sure enough, he is doing more than merely seeing through our tactics.”
 
-Detaching the useless Conversation Mirror from his gauntlet—rendered dead now that its pair was gone—and tossing it aside, Old Man Rom pondered the nature of the helmet bastard’s optimal moves: the way he immediately spotted the mirror-bearers holding the Conversation Mirrors and cut off their flow of information.
+Detaching the useless Conversation Mirror from his gauntlet—rendered dead now that its pair was gone—and tossing it aside, Old Man Rom pondered the nature of the Helmet Bastard’s optimal moves: the way he immediately spotted the mirror-bearers holding the Conversation Mirrors and cut off their flow of information.
 
 Lachins had fallen, and even Doltero, who had rushed to the scene, had been defeated.
 
@@ -224,7 +224,7 @@ Even without actually being the strongest, there were those who possessed a stat
 
 It was the same with Felt: he could not imagine her matching the underworld’s heavyweights head-on in brawn or wits, and yet they looked up to her as their king.
 
-That was unshakable *stature*. —And the helmet bastard did not have it.
+That was unshakable *stature*. —And the Helmet Bastard did not have it.
 
 To put it plainly, he wasn’t scary. Which, admittedly, was precisely what made him so uncanny.
 
@@ -252,19 +252,19 @@ In other words—
 
 The Night-Banisher magic stone he had prepared in case the battle dragged into night had found its use.
 
-Judging that a rare stroke of luck, Old Man Rom moved to seal off one possibility behind the helmet bastard’s actions—surveillance from an eye in the sky.
+Judging that a rare stroke of luck, Old Man Rom moved to seal off one possibility behind the Helmet Bastard’s actions—surveillance from an eye in the sky.
 
 Even so—
 
-*“Six here, spotted the helmet bastard! Moving in to—whoa?!”*
+*“Six here, spotted the Helmet Bastard! Moving in to—whoa?!”*
 
-From the report of the mirror-bearer assigned number six and the abrupt silence that followed, Old Man Rom confirmed both that the helmet bastard had smashed the fourth Conversation Mirror and that the eye-in-the-sky theory was dead.
+From the report of the mirror-bearer assigned number six and the abrupt silence that followed, Old Man Rom confirmed both that the Helmet Bastard had smashed the fourth Conversation Mirror and that the eye-in-the-sky theory was dead.
 
 Yet he felt no disappointment. He had rated that possibility low from the start.
 
-In response to the helmet bastard’s optimal moves, the first order Old Man Rom had issued was to rotate the mirror-bearers at fixed intervals and pass the next orders in writing across the mirrors.
+In response to the Helmet Bastard’s optimal moves, the first order Old Man Rom had issued was to rotate the mirror-bearers at fixed intervals and pass the next orders in writing across the mirrors.
 
-Even so, the helmet bastard had adapted, taking down the mirror-bearer first for two mirrors in a row.
+Even so, the Helmet Bastard had adapted, taking down the mirror-bearer first for two mirrors in a row.
 
 Even if he had been watching their movements from the sky, he could not have countered that.
 
@@ -274,7 +274,7 @@ Which left—
 
 Listing the possibilities in order, he laid out his plan to eliminate them one by one.
 
-Judging from the helmet bastard’s behavior, a Great Spirit was unlikely. A spirit’s true strength lay in magic, yet the helmet bastard showed no sign of borrowing a spirit’s power to break through. A Yang-affinity or Yin-affinity spirit’s magical support would be harder to spot than that of other spirits, true, yet such spirits were themselves rare.
+Judging from the Helmet Bastard’s behavior, a Great Spirit was unlikely. A spirit’s true strength lay in magic, yet the Helmet Bastard showed no sign of borrowing a spirit’s power to break through. A Yang-affinity or Yin-affinity spirit’s magical support would be harder to spot than that of other spirits, true, yet such spirits were themselves rare.
 
 The chance he had one in tow wasn’t zero, but—
 
@@ -282,7 +282,7 @@ The chance he had one in tow wasn’t zero, but—
 
 By rights, only a single Divine Protection could dwell in one human being.
 
-Those who bore two or more could be counted on two hands across all of history, and those whose multiple protections were all usable could be counted on one. —That the current age happened to harbor two such freakishly favored individuals in the Sword Saint and the Mad Prince was bizarre enough, yet there was every chance the helmet bastard was a third.
+Those who bore two or more could be counted on two hands across all of history, and those whose multiple protections were all usable could be counted on one. —That the current age happened to harbor two such freakishly favored individuals in the Sword Saint and the Mad Prince was bizarre enough, yet there was every chance the Helmet Bastard was a third.
 
 Therefore—
 
@@ -324,7 +324,7 @@ The remaining ten percent might prove useful in a narrow specialty depending on 
 
 From here on, it was no longer magic, nor spirits, nor Divine Protections—it was time to suspect an Authority.
 
-“Twisting the laws of the world—what arrogance beyond mortal bounds, helmet bastard.”
+“Twisting the laws of the world—what arrogance beyond mortal bounds, Helmet Bastard.”
 
 ***
 
@@ -348,15 +348,15 @@ In the first place, why the hell was Valga Cromwell—that famous figure from th
 
 At this point, his worst premonition had gone beyond a shadow of a doubt—holding back the nausea rising in his chest, Old Man Rom rubbed his bald pate hard for no good reason.
 
-He was now convinced that the helmet bastard, in all likelihood, wielded an Authority—neither Divine Protection nor magic, but an out-of-bounds power once said to be controlled by the Witches, capable of warping the laws of the world. Sphinx, the Witch’s successor, with whom he had been involved back in the Demi-Human War, had once called herself a failure unable to reproduce an Authority; to run into someone possessing a power even that Witch coveted so desperately—he had said he wanted an achievement for Felt’s sake, yes, but this was a bit too troublesome a foe.
+He was now convinced that the Helmet Bastard, in all likelihood, wielded an Authority—neither Divine Protection nor magic, but an out-of-bounds power once said to be controlled by the Witches, capable of warping the laws of the world. Sphinx, the Witch’s successor, with whom he had been involved back in the Demi-Human War, had once called herself a failure unable to reproduce an Authority; to run into someone possessing a power even that Witch coveted so desperately—he had said he wanted an achievement for Felt’s sake, yes, but this was a bit too troublesome a foe.
 
-Worse still, reluctant as he was to admit it, he had narrowed the helmet bastard’s Authority down to either *reading his opponent’s mind* or *glimpsing the immediate future*. For the moment, though, he judged precognition more likely than mind-reading.
+Worse still, reluctant as he was to admit it, he had narrowed the Helmet Bastard’s Authority down to either *reading his opponent’s mind* or *glimpsing the immediate future*. For the moment, though, he judged precognition more likely than mind-reading.
 
 Given how relentlessly the man kept dodging their attacks, if he were reading anyone’s mind, it would unquestionably have to be his own—so Old Man Rom had set a test to verify it.
 
-He had issued different orders to two squads, commanding the first to pass straight by without attacking and the second to strike with everything they had; yet the helmet bastard had moved to intercept the first squad he could have ignored for the moment, walking straight into a pincer with the second. Had he been reading Old Man Rom’s mind, or the mind of anyone in the first squad, he would never have saddled himself with such needless trouble.
+He had issued different orders to two squads, commanding the first to pass straight by without attacking and the second to strike with everything they had; yet the Helmet Bastard had moved to intercept the first squad he could have ignored for the moment, walking straight into a pincer with the second. Had he been reading Old Man Rom’s mind, or the mind of anyone in the first squad, he would never have saddled himself with such needless trouble.
 
-That alone confirmed the helmet bastard’s Authority was probably not mind-reading. Which meant the front-runner for his Authority was now virtually narrowed down to *precognition*.
+That alone confirmed the Helmet Bastard’s Authority was probably not mind-reading. Which meant the front-runner for his Authority was now virtually narrowed down to *precognition*.
 
 Not that narrowing it down was any cause for celebration. Sphinx had spoken with a knowing look about a power that twisted the laws of the world, yet *precognition* was going too far.
 
@@ -366,21 +366,21 @@ What on earth was he supposed to do about something like that? It was completely
 
 “—Anybody who can’t use the Flow Method, fall back! Don’t stop movin’, though!!”
 
-Roaring in a booming voice, Gaston burst out of the crowd and threw a punch at the helmet bastard.
+Roaring in a booming voice, Gaston burst out of the crowd and threw a punch at the Helmet Bastard.
 
-Through the mirror-bearer, Gaston had already heard Old Man Rom’s guess. —Something about the helmet bastard knowing what was about to happen a moment ahead.
+Through the mirror-bearer, Gaston had already heard Old Man Rom’s guess. —Something about the Helmet Bastard knowing what was about to happen a moment ahead.
 
 “Then we just make it so knowin’ don’t do him any good!”
 
-Bellowing like thunder, Gaston switched from a sweeping haymaker meant to end it in one blow to a tight, chopping barrage, cutting off the helmet bastard’s escape routes and prioritizing landing a hit.
+Bellowing like thunder, Gaston switched from a sweeping haymaker meant to end it in one blow to a tight, chopping barrage, cutting off the Helmet Bastard’s escape routes and prioritizing landing a hit.
 
-Against that flurry, however, the helmet bastard stomped hard on the ground—
+Against that flurry, however, the Helmet Bastard stomped hard on the ground—
 
 “Used your head, Gaston. Too bad not usin’ it was the right call here.”
 
-A surging wall of earth shielded the helmet bastard, blocking Gaston’s power-trimmed blows. It had backfired, just as the helmet bastard said—and the instant after Gaston ground his teeth at that, the helmet bastard folded that earthen wall straight into a gauntlet around his arm and drove a punch into Gaston’s forehead, snapping him far backward.
+A surging wall of earth shielded the Helmet Bastard, blocking Gaston’s power-trimmed blows. It had backfired, just as the Helmet Bastard said—and the instant after Gaston ground his teeth at that, the Helmet Bastard folded that earthen wall straight into a gauntlet around his arm and drove a punch into Gaston’s forehead, snapping him far backward.
 
-Right on the heels of that stagger, Gaston sensed the helmet bastard’s follow-up.
+Right on the heels of that stagger, Gaston sensed the Helmet Bastard’s follow-up.
 
 “Raaagh!!”
 
@@ -394,9 +394,9 @@ Along with that nonsensical remark, Gaston’s kick sliced empty air.
 
 Even the attack he’d honed to the point of calling it his finishing move hadn’t worked. Before he could even regret it, a strange sensation seized Gaston’s body.
 
-With a crushing squeeze like a giant’s arm grabbing hold, his right leg was yanked upward. —When he looked, he saw it was a snare of hair-thin wire extending from the helmet bastard’s right hand.
+With a crushing squeeze like a giant’s arm grabbing hold, his right leg was yanked upward. —When he looked, he saw it was a snare of hair-thin wire extending from the Helmet Bastard’s right hand.
 
-Not just the red-haired maid with him—the helmet bastard could use that stuff too?
+Not just the red-haired maid with him—the Helmet Bastard could use that stuff too?
 
 “Mine’s just the one thread. Gotta say, she really is a genius.”
 
@@ -404,21 +404,21 @@ Hearing that listless voice praising his partner, Gaston gritted his teeth.
 
 His right leg was hoisted by the wire up to head height. His supporting left foot was up on tiptoe, leaving him no leverage at all. Trussed up in this ridiculous pose, Gaston had been neutralized.
 
-And then the helmet bastard turned his back on him.
+And then the Helmet Bastard turned his back on him.
 
 “Pops, take care of this guy. I’m goin’ to back up Yae.”
 
-With that, the helmet bastard walked off as though Gaston were already dealt with.
+With that, the Helmet Bastard walked off as though Gaston were already dealt with.
 
 Stepping forward in his place was the man Gaston had heard about—Reinhard’s old man. Same hair, same eye color as Reinhard, yet an aura that felt nothing like him.
 
-Most of all, Gaston couldn’t stand the look on his face, following the helmet bastard’s orders grudgingly, halfheartedly, like he’d been dragged into it.
+Most of all, Gaston couldn’t stand the look on his face, following the Helmet Bastard’s orders grudgingly, halfheartedly, like he’d been dragged into it.
 
 So—
 
 “—H-hey, don’t try anything stupid—*buegh*!”
 
-Smashing his fist into the face that had stiffened at his move, Gaston launched himself straight at the helmet bastard’s retreating back. Yet before his arms could grab hold, his balance collapsed; the enemy half-turned to sidestep the tackle, and Gaston crashed hard onto the ground.
+Smashing his fist into the face that had stiffened at his move, Gaston launched himself straight at the Helmet Bastard’s retreating back. Yet before his arms could grab hold, his balance collapsed; the enemy half-turned to sidestep the tackle, and Gaston crashed hard onto the ground.
 
 He’d blown it. —He’d torn his foot loose from the wire by force, and his nearly severed ankle had failed to hold his weight.
 
@@ -430,7 +430,7 @@ He’d blown it. —He’d torn his foot loose from the wire by force, and his n
 
 “What pisses me off most is that you bastards are doin’ this like you don’t even wanna! Don’t go pickin’ fights with people if you can’t even grin and cheer for what your own pals pull off!”
 
-Hurling his fury at the silent helmet bastard, Gaston scraped together every ounce of strength and forced himself back up.
+Hurling his fury at the silent Helmet Bastard, Gaston scraped together every ounce of strength and forced himself back up.
 
 Blood still gushed from his right ankle, white bone gleaming deep inside the gouged flesh. The only reason Gaston could clench his molars and stand anyway was the weight of what he carried on his back.
 
@@ -452,9 +452,9 @@ A strong woman so dazzling you could never forget her, no matter where you went.
 
 “Don’t you dare step into a ring where people are givin’ it everything they’ve got when you don’t have a single one of your own!!”
 
-Roaring from the bottom of his soul, Gaston charged the helmet bastard again—deliberately planting his right foot.
+Roaring from the bottom of his soul, Gaston charged the Helmet Bastard again—deliberately planting his right foot.
 
-If this one step shattered the foot, tore it clean off, and left him unable to walk ever again, fine. Even then, Gaston would find something he could do, and even then, he knew for a fact his friends would never abandon him. —Right now, he wanted to beat the helmet bastard.
+If this one step shattered the foot, tore it clean off, and left him unable to walk ever again, fine. Even then, Gaston would find something he could do, and even then, he knew for a fact his friends would never abandon him. —Right now, he wanted to beat the Helmet Bastard.
 
 Pushing off, Gaston’s huge frame lifted into the air, driving a rising left knee forward. Even if an earthen wall stopped it, he had a second stage ready—bringing both raised arms down like a sledgehammer.
 
@@ -462,7 +462,7 @@ Either way, he’d smash that helmet hiding the bastard’s face—
 
 “—Honestly, that stung.”
 
-Timing Gaston’s plant and leap as if he had known it was coming, the helmet bastard closed the distance.
+Timing Gaston’s plant and leap as if he had known it was coming, the Helmet Bastard closed the distance.
 
 A faint groan escaped Gaston’s throat an instant before a fist clad in a stone gauntlet met him midair, slamming into his face and snapping his head back.
 
@@ -546,7 +546,7 @@ By steadily, painstakingly beating every single one of them down, one by one, Al
 
 Stacking attempt upon attempt, twenty-nine thousand, two hundred and twenty-one times—
 
-“—Helmet bastard, you ain’t ever once staked your life on a fight, have ya?”
+“—Helmet Bastard, you ain’t ever once staked your life on a fight, have ya?”
 
 “————”
 
@@ -630,7 +630,7 @@ Steadily whittling down five hundred enemies, Aldebaran and his group had finall
 
 Made it back, and—
 
-“—Well now. Strangely, it doesn’t feel like the first time I’ve laid eyes on you, helmet bastard.”
+“—Well now. Strangely, it doesn’t feel like the first time I’ve laid eyes on you, Helmet Bastard.”
 
 “Same here. Guess ’cause I’ve been thinkin’ about you the whole time.”
 
@@ -848,9 +848,9 @@ On the contrary, it sounded as though Valga, too, had been waiting for this exac
 
 ***
 
-—In that instant, his gate kicked into overdrive by Hexel, Old Man Rom crushed the Night-Banisher magic stone in his hand and played his final move to bring down the helmet bastard.
+—In that instant, his gate kicked into overdrive by Hexel, Old Man Rom crushed the Night-Banisher magic stone in his hand and played his final move to bring down the Helmet Bastard.
 
-“Neither mind-reading nor precognition quite squares with the helmet bastard’s actions.”
+“Neither mind-reading nor precognition quite squares with the Helmet Bastard’s actions.”
 
 He had already ruled out reading minds to counter their plans.
 
@@ -862,9 +862,9 @@ Reading all of that and countering it flawlessly strained belief; it simply wasn
 
 Once you had already seen the outcome, however, that was a different story.
 
-If the helmet bastard’s Authority wasn’t reading the future ahead of time, but observing an outcome that had already happened in the future, then every move he had made so far fell into place.
+If the Helmet Bastard’s Authority wasn’t reading the future ahead of time, but observing an outcome that had already happened in the future, then every move he had made so far fell into place.
 
-Reach into someone’s coat to identify the mirror-bearer. Confirm whether it worked, then move on. Repeat that, and every action and result of the helmet bastard’s made perfect sense.
+Reach into someone’s coat to identify the mirror-bearer. Confirm whether it worked, then move on. Repeat that, and every action and result of the Helmet Bastard’s made perfect sense.
 
 “What kind of nonsense is that?!”
 
@@ -874,7 +874,7 @@ Mind-reading and precognition had been absurd enough, and now the man was seeing
 
 “Still, there is a hole.”
 
-In the first place, if it were an all-purpose power capable of observing every situation and countering everything, the helmet bastard could have avoided running into them here altogether.
+In the first place, if it were an all-purpose power capable of observing every situation and countering everything, the Helmet Bastard could have avoided running into them here altogether.
 
 He had planned for Reinhard and succeeded in trapping him, yet slipping past Reinhard altogether would have been far safer than going toe-to-toe with him.
 
@@ -882,9 +882,9 @@ If he hadn’t done that, there was a reason he couldn’t.
 
 —The window of time he could redo after seeing the outcome wasn’t very long.
 
-And if he could choose when to activate that Authority by his own will, then giving him an ebb and flow between safety and danger would naturally tempt the helmet bastard to carve out a safe spot in the lull. —And *there*, he would lay the trap.
+And if he could choose when to activate that Authority by his own will, then giving him an ebb and flow between safety and danger would naturally tempt the Helmet Bastard to carve out a safe spot in the lull. —And *there*, he would lay the trap.
 
-All he had to do was turn the place the helmet bastard thought was safe into an inescapable crucible of a trap.
+All he had to do was turn the place the Helmet Bastard thought was safe into an inescapable crucible of a trap.
 
 And the final piece he set at the heart of the trap he had built was—
 
@@ -892,7 +892,7 @@ And the final piece he set at the heart of the trap he had built was—
 
 “————”
 
-The instant that presence appeared across the sky, both the helmet bastard’s camp and, naturally, everyone in Felt’s camp knew for certain it meant the end of the battle.
+The instant that presence appeared across the sky, both the Helmet Bastard’s camp and, naturally, everyone in Felt’s camp knew for certain it meant the end of the battle.
 
 The absence of an overwhelming powerhouse was the only thing that had made this fight possible in the first place.
 
@@ -912,19 +912,19 @@ Why? —Because this had originally been one of the schemes never carried out du
 
 “Back then, it was a scheme to make someone the target and have magic aimed straight at them. Today, though, is different.”
 
-The illusion conjured by the Night-Banisher spread outward, enveloping Old Man Rom and the helmet bastard.
+The illusion conjured by the Night-Banisher spread outward, enveloping Old Man Rom and the Helmet Bastard.
 
 —As a result, to Divine Dragon Volcanica flying in from beyond the sky—to the Dragon tasked with ending this battle—what lay below ought to look like a wide-open, empty plain.
 
-Without letting the Dragon realize Old Man Rom and the helmet bastard were standing right there, he would induce friendly fire.
+Without letting the Dragon realize Old Man Rom and the Helmet Bastard were standing right there, he would induce friendly fire.
 
-Making it fire at a spot it believed empty—that was how Old Man Rom, Valga Cromwell, sealed off the helmet bastard’s safe spot.
+Making it fire at a spot it believed empty—that was how Old Man Rom, Valga Cromwell, sealed off the Helmet Bastard’s safe spot.
 
 “—Ngh!”
 
-The helmet bastard tried to bolt on reflex, yet Valga Cromwell clamped down on his leg.
+The Helmet Bastard tried to bolt on reflex, yet Valga Cromwell clamped down on his leg.
 
-Realizing he couldn’t escape, the helmet bastard sucked in a breath and looked up at the sky. The Divine Dragon’s eyes could not see them. White light swelled inside its jaws, and its breath was loosed straight toward the *empty* plain.
+Realizing he couldn’t escape, the Helmet Bastard sucked in a breath and looked up at the sky. The Divine Dragon’s eyes could not see them. White light swelled inside its jaws, and its breath was loosed straight toward the *empty* plain.
 
 “—Felt.”
 
@@ -934,7 +934,7 @@ From when she was a baby, through her childhood, all the way to who she was now,
 
 Even though this needlessly huge body of his had once been brimming with hatred and rage, not even the faces of Libre or Sphinx, with whom he had braved the brink of death, flickered into view.
 
-With that final thought, Old Man Rom, together with the helmet bastard, was about to be swallowed by the Dragon’s breath—
+With that final thought, Old Man Rom, together with the Helmet Bastard, was about to be swallowed by the Dragon’s breath—
 
 “—Don’t screw with me!!”
 
@@ -942,9 +942,9 @@ In that split second, a bolt of starlight slammed straight into the side of the 
 
 “Wh—”
 
-Tossed about by the tremendous plume of smoke and shockwave, Old Man Rom lost his footing and toppled backward. Caught up in his fall, the helmet bastard let out a pained “Gwoah!” as well.
+Tossed about by the tremendous plume of smoke and shockwave, Old Man Rom lost his footing and toppled backward. Caught up in his fall, the Helmet Bastard let out a pained “Gwoah!” as well.
 
-The unbelievable power of the Dragon’s breath—had things gone as he intended, it would undoubtedly have cornered the helmet bastard with no escape and broken him.
+The unbelievable power of the Dragon’s breath—had things gone as he intended, it would undoubtedly have cornered the Helmet Bastard with no escape and broken him.
 
 And yet—
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch006_jp.md",
   "source_sha256": "d9a9a2710518436a761e5696ca177c3bb26a878d5c38031c8ee128cb37ed4a7e",
   "final_path": "final_chapters/arc_9/arc09_ch006_final.md",
-  "output_sha256": "b4efbdc78a7864156fae4901f412bdbb083d6a1446616fd931ac9c3287920fb9",
+  "output_sha256": "b79dbe8c33d2e8897b63e548eb11d2d2bfed55e7d28e668b61d3b7f8449d2fc9",
   "reference_sha256": "c0dfeb9f6d0de3f269b56c06d087ab286e17e36d72f3ad3960e021bc0deecd1c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,37 @@
         "ケジメ is “make things right”"
       ],
       "prior_receipt_sha256": "2b3bab4f03e6837ebba91923a93a7f612edf8942ad050dbd253554c546726f65"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b4efbdc78a7864156fae4901f412bdbb083d6a1446616fd931ac9c3287920fb9",
+      "output_sha256": "b79dbe8c33d2e8897b63e548eb11d2d2bfed55e7d28e668b61d3b7f8449d2fc9",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        41,
+        42,
+        44,
+        61,
+        64,
+        118,
+        129,
+        132,
+        136,
+        208,
+        234,
+        262,
+        351
+      ],
+      "findings": [
+        "one-off term fix",
+        "『星食』 is “Star-Eating”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "911354317ebb62545f0a23e031a8aa7fef83585d253e2f06bf995a3653745a80"
     }
   ]
 }

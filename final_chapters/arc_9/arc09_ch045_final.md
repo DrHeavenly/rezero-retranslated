@@ -30,7 +30,7 @@ Not Old Man Rom’s. The pale-blue eyes of the girl perched on his shoulder.
 
 —In that instant, information flooded into Felt’s head with tremendous force.
 
-“——Ugh.”
+“—Ugh.”
 
 As Felt blinked her red eyes, a torrent raged inside her, as though it could not spare a single second.
 
@@ -46,7 +46,7 @@ For that matter, Roy had been lying from the very start. —Conspiring with Felt
 
 So—
 
-“—It’s coming out of my shadow!!”
+“—It’s comin’ out of my shadow!!”
 
 She felt not a shred of hesitation or doubt in outmaneuvering Roy like this.
 
@@ -112,7 +112,7 @@ Merely witnessing the power of an Authority and feeling a Witch Factor nearby ma
 
 And that—
 
-“——Hk.”
+“—Hk.”
 
 Clenching her back teeth tightly, Petra was enduring with a stout heart.
 
@@ -148,7 +148,7 @@ A towering pillar of black filth had surged skyward—and every living creature 
 
 Neither bluff nor bluster: the ominous legend known as the Black Serpent was truly there.
 
-“——Nngh!”
+“—Nngh!”
 
 As Old Man Rom endured the agony of his gouged flank, his thoughts blazed white-hot.
 
@@ -168,7 +168,7 @@ The crisp gleam of that silver arc stunned even the man who had swung it, and to
 
 “You…”
 
-“——Hk!”
+“—Hk!”
 
 Staring fixedly back at the wide-eyed Felt, Heinkel gritted his teeth and thrust out his hands. They shoved straight ahead—not at Felt, but at the massive body of Old Man Rom, who had pulled her close. Struck by an unexpectedly fierce shove, Old Man Rom’s frame was sent flying by the momentum.
 
@@ -204,7 +204,7 @@ Amid lethal filth welling up like spring water, Old Man Rom drowned out Roy’s 
 
 Twisting his body to keep Felt away from the lunging small frame, Old Man Rom fired an order to his sharp-witted partner—not for their retreat, but to break the deadlock.
 
-“——Hkk!!”
+“—Hkk!!”
 
 “Even I’m not sure I can stop this one~!”
 

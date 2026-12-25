@@ -170,7 +170,7 @@ One beat late, Rem realized that the murmured words were likely his name.
 
 And that she had heard the sound of it before.
 
-Unless she was mistaken, that was the name of one of the Nine Divine Generals, renowned as the strongest in all of the Vollachia Empire—
+Unless she was mistaken, that was the name of one of the Nine Divine Generals, renowned as the strongest in all of the Vollachian Empire—
 
 “His Excellency… from the Great Disaster… I must protect him—”
 
@@ -182,9 +182,9 @@ The man growled with a lion’s courage, his scar-covered face contorted.
 
 In the rebel army’s main camp, with the battle for the imperial capital underway, the formidable Serina Dracroy stood with her arms folded, watching the sky over the battlefield. At her question, Abel slowly raised his face, hidden behind his *oni* mask.
 
-With the entry into the fray of Serina’s flying dragon squadron, which had appeared from the far west as reinforcements—elite dragon riders possessing the skill of *flying dragon taming*—control of the skies over the battlefield had swung to their side in a single stroke.
+With the entry into the fray of Serina’s flying dragon squadron, which had appeared from the far west as reinforcements—elite flying dragon riders possessing the skill of *flying dragon taming*—control of the skies over the battlefield had swung to their side in a single stroke.
 
-Of course, due to the presence of the Cloud Dragon and the Spirit Eater, there were battlegrounds where the dragon riders were at a disadvantage, yet there was no need to place the entire expanse of the battlefield under their control.
+Of course, due to the presence of the Cloud Dragon and the Spirit Eater, there were battlegrounds where the flying dragon riders were at a disadvantage, yet there was no need to place the entire expanse of the battlefield under their control.
 
 All they needed was one breach. Even the walls of the imperial capital, famed for their strength, would start to crumble from a single breach.
 
@@ -252,7 +252,7 @@ In other words, what she wanted from Abel was not affirmation, but—
 
 “With what intent did you fabricate the existence of the *Crown Prince*? Once our side wins this battle, whom do you intend to seat upon the empty throne, and what do you intend to do with the Empire?”
 
-—She was asking whether he intended to entrust the future of the Vollachia Empire to that *Crown Prince*.
+—She was asking whether he intended to entrust the future of the Vollachian Empire to that *Crown Prince*.
 
 “————”
 
@@ -282,7 +282,7 @@ He was impressed that it could conceal both his true identity and his true feeli
 
 At Abel’s manner of speaking, Serina curled her lip in dissatisfaction.
 
-Yet just as he had said, he was impressed by her insight. If one assumed solely that Abel’s objective lay in winning this rebellion and seizing the throne of the Vollachia Empire, her line of thought was entirely natural.
+Yet just as he had said, he was impressed by her insight. If one assumed solely that Abel’s objective lay in winning this rebellion and seizing the throne of the Vollachian Empire, her line of thought was entirely natural.
 
 He could back someone who claimed to be the *Crown Prince*, give that person the throne, and take real power for himself. If the opportunity arose, he could even assassinate the puppet Emperor somewhere down the line and take the throne himself.
 

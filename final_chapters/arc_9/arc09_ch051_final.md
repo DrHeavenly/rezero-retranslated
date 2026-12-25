@@ -2,7 +2,7 @@
 
 —A shinobi must never give their heart to anything.
 
-That was the absolute precept imparted in the Shinobi Village of the Vollachian Empire to those permitted no way of life other than that of a shinobi—an iron rule to be obeyed even above the Law of Iron and Blood rooted in the Empire’s soil.
+That was the absolute precept imparted in the Shinobi Village of the Vollachian Empire to those permitted no way of life other than that of a shinobi—an iron rule to be obeyed even above the iron-and-blood code rooted in the Empire’s soil.
 
 Entrust your heart to something, and the honed blade known as a shinobi will easily rust.
 

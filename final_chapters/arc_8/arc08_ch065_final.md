@@ -2,11 +2,11 @@
 
 —Reconstructing her vessel as the Witch of Greed through the transmutation of the soul.
 
-That was the grand objective for which the Witch Sphinx had brought this cataclysm upon the Vollachia Empire as its Great Disaster.
+That was the grand objective for which the Witch Sphinx had brought this cataclysm upon the Vollachian Empire as its Great Disaster.
 
 The purpose of her creation, left unfulfilled through the more than three hundred years since she had been brought into this world—no matter how far she went, that remained the proposition at Sphinx’s very core.
 
-If one followed the logic of the Stargazers said to appear only in the Vollachia Empire, it could be called the heavenly command bestowed upon Sphinx from birth.
+If one followed the logic of the Stargazers said to appear only in the Vollachian Empire, it could be called the heavenly command bestowed upon Sphinx from birth.
 
 To fulfill that command, she would not hesitate to destroy either the Kingdom or the Empire.
 
@@ -336,7 +336,7 @@ Apparently the Witch found that unpleasant, though Al was no less irritated hims
 
 When he wanted to rush to Priscilla’s side at the Crystal Palace as soon as humanly possible, getting stalled by a Witch with an infuriating face was no laughing matter.
 
-“—Thought experiment resumed, territory redefined.”
+“—Thought experiment restarted. Territory redefined.”
 
 Giving himself over to his simmering fighting spirit, Al updated his matrix and glared back at the Witch.
 
@@ -368,7 +368,7 @@ Not a flicker of discomfort at having the bull’s-eye struck showed on Sphinx�
 
 Had things gone according to Sphinx’s calculations, Arakiya would have destroyed herself by taking in power beyond her measure in order to save Priscilla.
 
-Forcing Priscilla to witness Arakiya’s wretched end, just like the fall of the Vollachia Empire, must have been one of the stratagems Sphinx had prepared to torment her.
+Forcing Priscilla to witness Arakiya’s wretched end, just like the fall of the Vollachian Empire, must have been one of the stratagems Sphinx had prepared to torment her.
 
 That was the very reason Sphinx had deliberately let Arakiya devour the Boulder.
 
@@ -392,7 +392,7 @@ Looking at the outcome alone, however, that design had failed.
 
 In short, for both the living and the dead on either side of the Boulder, this state of affairs was an unforeseen *irregular*.
 
-“Nevertheless, it is still your side that is cornered. Should she… First General Arakiya lose her life, Muspel the Boulder will perish along with her. The demise of the Vollachia Empire will be inescapable.”
+“Nevertheless, it is still your side that is cornered. Should she… First General Arakiya lose her life, Muspel the Boulder will perish along with her. The demise of the Vollachian Empire will be inescapable.”
 
 “Do you imagine my eyes will cloud over should a homeland I once discarded meet its ruin? How lightly you take me.”
 
@@ -532,7 +532,7 @@ Even the water mirrors were a two-stage, three-stage trap—thorough and airtigh
 
 What it feels like to make an enemy of the world—that too was an awfully classy turn of phrase.
 
-Indeed, in the Vollachia Empire, where proper mages were scarce to begin with, one would never get a chance to cross paths with a wielder of this caliber.
+Indeed, in the Vollachian Empire, where proper mages were scarce to begin with, one would never get a chance to cross paths with a wielder of this caliber.
 
 “But it seems you haven’t heard. —That the world is always waiting for my grand performance!”
 
@@ -612,7 +612,7 @@ Therefore—
 
 “—Swordsman, Cecilus Segmunt.”
 
-Delivering that solemn introduction, the Blue Lightning, Cecilus Segmunt, swung the Dream Sword with limbs of a length befitting the strongest being in the Vollachia Empire—its leading star.
+Delivering that solemn introduction, the Blue Lightning, Cecilus Segmunt, swung the Dream Sword with limbs of a length befitting the strongest being in the Vollachian Empire—its leading star.
 
 ***
 

@@ -338,7 +338,7 @@ Only that he had still been trying to draw his sword.
 
 “Still…”
 
-—I still want to play at being a knight, do I?
+—Do I still want to play the knight?
 
 ***
 
@@ -356,7 +356,7 @@ Not a sound from this moment.
 
 It was—
 
-*“—Heinkel-sama is here.”*
+*“—I have you, Heinkel-sama.”*
 
 An irresponsible voice, coming back to life inside a head whose thoughts had drained out along with his blood.
 

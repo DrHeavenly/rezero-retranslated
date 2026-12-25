@@ -1,6 +1,6 @@
 # Chapter 108 — The Coming Great Disaster
 
-—The final action of Chisha Gold, disguised as the false Emperor, lay beyond all comprehension.
+—The final action of Chisha Gold, disguised as the fake Emperor, lay beyond all comprehension.
 
 “————”
 
@@ -18,7 +18,7 @@ He had not been named directly.
 
 Yet he had been certain that when that foretold hour arrived, he would be the one on the Emperor’s throne.
 
-He had been certain that he alone could save the Vollachia Empire.
+He had been certain that he alone could save the Vollachian Empire.
 
 That monumental role could not be entrusted to any of his other brothers or sisters.
 
@@ -26,11 +26,11 @@ Pouring in every last ounce of ability and potential he possessed, Vincent Abell
 
 That had been the plan upon which Vincent Vollachia—upon which Abel—had staked his entire life.
 
-Reviving the system of the Nine Divine Generals, whom everyone in the Vollachia Empire, where the strong were honored, would surely look upon with religious reverence, and setting the indisputably strongest of all at their head.
+Reviving the system of the Nine Divine Generals, whom everyone in the Vollachian Empire, where the strong were honored, would surely look upon with religious reverence, and setting the indisputably strongest of all at their head.
 
 Twisting the ways of an Empire where reckless lawlessness ran rampant, and steering its people toward losing their aversion to ordered violence.
 
-Leaving behind as many avenues as he could for maintaining the Vollachia Empire after he was gone.
+Leaving behind as many avenues as he could for maintaining the Vollachian Empire after he was gone.
 
 All of it had been a plan upon which he had staked his life.
 
@@ -106,7 +106,7 @@ With a sound like bursting water, the white light shattered against the obstruct
 
 What had suddenly appeared like a wall right before Abel’s eyes was the right arm of Moguro Hagane, thrust straight into the throne room.
 
-Being himself the *Meteor* known as the Crystal Palace, Moguro had incorporated the city walls of the imperial capital Lupugana as his own body and ought to have been locked in fierce combat out on the battlefield.
+Being himself the *Metia* known as the Crystal Palace, Moguro had incorporated the city walls of the imperial capital Lupugana as his own body and ought to have been locked in fierce combat out on the battlefield.
 
 However—
 
@@ -114,7 +114,7 @@ However—
 
 Moguro’s statement just now was proof that he had protected Abel under orders.
 
-And the only one who could have issued an order calling the distant Moguro back was Chisha Gold, who had been seated upon the throne, which had the power to influence the *Meteor*.
+And the only one who could have issued an order calling the distant Moguro back was Chisha Gold, who had been seated upon the throne, which had the power to influence the *Metia*.
 
 He had anticipated that immediately after he himself was shot through, they would come for Abel’s life as well.
 
@@ -186,15 +186,15 @@ And that was—
 
 Moguro twisted his body, shielding Abel from the raining hail of projectiles and backing away.
 
-From inside the fist that enclosed him, Abel looked up to see an afterimage streak across the sky too fast for the eye to follow. Rare though it was, it was a sight one could witness in the Vollachia Empire.
+From inside the fist that enclosed him, Abel looked up to see an afterimage streak across the sky too fast for the eye to follow. Rare though it was, it was a sight one could witness in the Vollachian Empire.
 
-Flight atop a flying dragon, and the acrobatic aerial maneuvers of the dragon rider handling it—no, there was no rider in the present Empire capable of gliding through midair at this speed.
+Flight atop a flying dragon, and the acrobatic aerial maneuvers of the flying dragon rider handling it—no, there was no rider in the present Empire capable of gliding through midair at this speed.
 
-Truly worthy of being called *Extreme Flight*, that level of skill was the exclusive domain of the Empire’s strongest dragon rider.
+Truly worthy of being called *Extreme Flight*, that level of skill was the exclusive domain of the Empire’s strongest flying dragon rider.
 
 In a split second, white light scattered, an impact rang out with the sound of Moguro’s massive frame breaking, and something like a wall-piercing shot grazed Abel’s cheek. Without letting the pain contort his expression, Abel caught a glimpse.
 
-Passing across the field of vision of the black eyes behind his *oni mask* was a dragon rider—ash-brown hair, cracks running across a face drained of color, and golden light floating within eyes as black as a moonless night.
+Passing across the field of vision of the black eyes behind his *oni mask* was a flying dragon rider—ash-brown hair, cracks running across a face drained of color, and golden light floating within eyes as black as a moonless night.
 
 Changed almost beyond recognition though his appearance was, Abel could never mistake him.
 
@@ -204,9 +204,9 @@ Changed almost beyond recognition though his appearance was, Abel could never mi
 
 An elegant, beautiful voice spoke. He refused to answer, yet the voice confirmed his presence all the same.
 
-Vanishing from sight once more, the enemy cleaving the sky astride his flying dragon—Balleroy Temeglyph—was none other than the culprit who had sniped into the throne room through the wall of the Crystal Palace and shot through the false Emperor’s heart.
+Vanishing from sight once more, the enemy cleaving the sky astride his flying dragon—Balleroy Temeglyph—was none other than the culprit who had sniped into the throne room through the wall of the Crystal Palace and shot through the fake Emperor’s heart.
 
-Called the Magic-Bullet Marksman, the man who had reigned at the pinnacle of all dragon riders.
+Called the Magic-Bullet Marksman, the man who had reigned at the pinnacle of all flying dragon riders.
 
 Formerly the Nine of the Nine Divine Generals, who during an internal rebellion in the Empire’s past—
 
@@ -224,23 +224,23 @@ On top of having saved Abel from the magical sniping, he had blocked every singl
 
 Even with Moguro’s swiftness, however, pinning down Balleroy as he darted across the entire sky as his personal domain proved difficult.
 
-Beyond speed, a dragon rider’s greatest advantage was the freedom to move in every direction, up, down, left, right, forward, and back, and the only way to take that away was to knock him to the ground.
+Beyond speed, a flying dragon rider’s greatest advantage was the freedom to move in every direction, up, down, left, right, forward, and back, and the only way to take that away was to knock him to the ground.
 
-And on top of that, Balleroy was no ordinary dragon rider, but the very pinnacle of dragon riders.
+And on top of that, Balleroy was no ordinary flying dragon rider, but the very pinnacle of flying dragon riders.
 
 “Wrapping wind around his dragon, is he…!”
 
 While Balleroy’s favored tactic was mobile sniping via magic, the strength of this man—a rare magic user in the Empire—was not limited to offense alone.
 
-By wrapping wind around the flying dragon he handled, he could vary the dragon’s speed and soften impacts, achieving maneuvers impossible for any other dragon rider and never allowing himself to be caught.
+By wrapping wind around the flying dragon he handled, he could vary the dragon’s speed and soften impacts, achieving maneuvers impossible for any other flying dragon rider and never allowing himself to be caught.
 
 However, pulling that off required the presence of a flying dragon in complete sync with him.
 
 “So that flying dragon came winging back from beyond death as well!”
 
-The greatest weakness of dragon riders, who boasted immense combat power, was the time it took to train them and the fact that a flying dragon would never let anyone ride upon its back save the partner it had chosen for itself.
+The greatest weakness of flying dragon riders, who boasted immense combat power, was the time it took to train them and the fact that a flying dragon would never let anyone ride upon its back save the partner it had chosen for itself.
 
-To kill a dragon rider, start with his flying dragon. The cause of Balleroy’s death had been no exception to that rule.
+To kill a flying dragon rider, start with his flying dragon. The cause of Balleroy’s death had been no exception to that rule.
 
 Yet Balleroy had come winging back. He was literally winging his way through the sky with his beloved dragon.
 
@@ -252,7 +252,7 @@ However, now that Chisha had fallen as Vincent Vollachia, any phenomenon beyond 
 
 Even so, it did not add up that Balleroy Temeglyph would be the one to bring about the Great Disaster.
 
-Certainly, Balleroy stood at the pinnacle of dragon riders and had been one of the mightiest fighters in the Empire.
+Certainly, Balleroy stood at the pinnacle of flying dragon riders and had been one of the mightiest fighters in the Empire.
 
 If he set his mind to it, taking Abel’s life would be a simple matter.
 
@@ -456,7 +456,7 @@ The new shape of the Empire Vincent Vollachia had built as Emperor both proved a
 
 By the standards of that Empire, which Berstetz himself acknowledged, Chisha had given splendid proof.
 
-Of his own strength. —And for a man of the Vollachia Empire, that was an honorable deed.
+Of his own strength. —And for a man of the Vollachian Empire, that was an honorable deed.
 
 “However, it appears it will be difficult to find the time to offer words of praise.”
 
@@ -488,7 +488,7 @@ By rights, Berstetz ought to have sharpened his voice and rebuked the insolence 
 
 Yet he could not do so. Partly because astonishment robbed him of his voice, yet even more than that, because Berstetz lacked the standing to rebuke the figure on the throne.
 
-Within this Vollachia Empire, the office of Chancellor held authority second only to the Emperor and the imperial family.
+Within this Vollachian Empire, the office of Chancellor held authority second only to the Emperor and the imperial family.
 
 While the First Generals hailed as the Nine Divine Generals could be called equals in rank, the crucial fact was that there was virtually no one within the nation’s borders against whom Berstetz, standing as Chancellor, could not utter words of rebuke.
 
@@ -496,7 +496,7 @@ And yet, Berstetz could not rebuke the figure before him.
 
 Because—
 
-“To think you’re still alive, Berstetz. Myyy, you’re hard to kill. —Saaay, which one wooon the Imperial Selection Ceremony? Brother Vincent? Or was it Priska, I wonder?”
+“Still alive after all this time. How stubborn you aaare, Berstetz. —Saaay, which of them wooon the Rite of Imperial Selection? Was it Brother Vincent? Or Priska, I wonder?”
 
 As cracks spread across her pale, beautiful face, the one who spoke those words was a royal of Vollachia.
 

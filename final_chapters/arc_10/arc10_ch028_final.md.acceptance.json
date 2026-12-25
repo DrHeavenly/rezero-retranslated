@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch028_jp.md",
   "source_sha256": "e91d59bfb388087c1222dace1b9d01ecc9a424b54dad5c75e1008a44ca0f6bf9",
   "final_path": "final_chapters/arc_10/arc10_ch028_final.md",
-  "output_sha256": "26ccde5f6b0af9922da812e123cf1a432ec3baf36b5009d3f9180bcd25ec84d8",
+  "output_sha256": "7327c93549d81a5ac6c9daf70325b2ade502861fe8054e39e0381f9737a069ca",
   "reference_sha256": "ffe0e08526e448bb1a54087da1663464f288d1f88cbe64f4de2fce34f0c35bd5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -78,6 +78,40 @@
         "space before a dash that opens a sentence"
       ],
       "prior_receipt_sha256": "4464c8d45b3d707b41c4447f987ba640a750ff8f946faa9981ff16f93148fb28"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "26ccde5f6b0af9922da812e123cf1a432ec3baf36b5009d3f9180bcd25ec84d8",
+      "output_sha256": "bc071ba26b178d7e0f50991b7f4af245e40b85e25dc87780a0d5822264b41bb8",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        179
+      ],
+      "findings": [
+        "review fix"
+      ],
+      "prior_receipt_sha256": "ed4decd09a4f93b6721c2e21f6d4881ce13bd84484b56031f4f938768c9f8ccc"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bc071ba26b178d7e0f50991b7f4af245e40b85e25dc87780a0d5822264b41bb8",
+      "output_sha256": "7327c93549d81a5ac6c9daf70325b2ade502861fe8054e39e0381f9737a069ca",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        170
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "2b0e7da244f9df55aaa19f2b86283a671f5289947bbf6859c1d462e039bff1c9"
     }
   ]
 }

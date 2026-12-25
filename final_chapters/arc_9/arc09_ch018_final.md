@@ -250,7 +250,7 @@ Standing there were familiar faces, completely out of breath—
 
 “A sturdy dragon carriage we don’t mind wrecking—why couldn’t we just use our own, Missy?!”
 
-“Idiot, it means we can’t take that earth dragon… Romy along. Just what the hell happened, anyway? Grassis wouldn’t tell us a single detail, either.”
+“Idiot, it means we can’t take that ground dragon… Romy along. Just what the hell happened, anyway? Grassis wouldn’t tell us a single detail, either.”
 
 “Dragon carriage procurement, complete.”
 
@@ -446,7 +446,7 @@ One was a beauty in the bloom of womanhood, alluringly adorned in provocative at
 
 Even standing side by side, not a shred of warmth passed between them, yet they all shared one thing in common. —Every one of them had answered Felt’s call and come together here.
 
-They were the underworld bosses ruling the shadows of Flanders, the Earth Dragon Capital, a city northeast of the Astrea domain; Felt had crossed paths with them during a previous incident and kept ties with them ever since.
+They were the underworld bosses ruling the shadows of Flanders, the Ground Dragon Capital, a city northeast of the Astrea domain; Felt had crossed paths with them during a previous incident and kept ties with them ever since.
 
 Every last one was a villain with plenty to hide, yet at the same time a necessary evil backing Felt—five hundred strong in all, trusting Felt’s gut instinct and going along with this formation.
 
@@ -468,7 +468,7 @@ Muttering that, Felt cracked her neck and turned around with her allies at her b
 
 Where her gaze fell, directly in front of the ranks lined up abreast, stood a large patch of woods—facing it, Felt filled her small frame with as much air as she could, and—
 
-“—Hey! You can hear me, right? I know you’re in there, Helmet Bastard!”
+“—Oi! You can hear me, right?! I know you’re in there, Helmet Bastard!”
 
 With that, she fired off the declaration of war that would kick off the battle.
 
@@ -546,7 +546,7 @@ In this entire world, there was no one better at killing Aldebaran than Aldebara
 
 ***
 
-“—Hey! You can hear me, right? I know you’re in there, Helmet Bastard!”
+“—Oi! You can hear me, right?! I know you’re in there, Helmet Bastard!”
 
 The sensation of lethal poison burning through his brain cut off, and immediately after, what jolted his consciousness awake was a brash voice brimming with refreshing hostility.
 

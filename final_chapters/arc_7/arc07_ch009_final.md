@@ -30,7 +30,7 @@ And while he was in that state, someone had shoved something into his mouth.
 
 “Khof! Khegh! Wh-why am I tied… Gwah?!”
 
-“You bastard, what’re you resisting for? Don’t you know what position you’re in?”
+“What the hell do you think you’re doing, fighting back? Still don’t get what position you’re in, huh?”
 
 “Ah, ghk… Hk.”
 
@@ -50,7 +50,7 @@ Suffering as he spat bloody froth, hearing the voice of Rem as she hurried to hi
 
 “Huh? You bastard, how long’re you gonna keep screwing around…”
 
-“—Now, now, calm down! He doesn’t understand anything! Can’t help it! Anyway, look! Let’s take his blindfold off!”
+“—Now, now, take it easy! The guy doesn’t know what’s going on yet! Can’t blame him for being confused! Here, let’s take that blindfold off him first!”
 
 “—Ah.”
 
@@ -64,7 +64,7 @@ He heard two men talking. One voice was rough, as though coarseness and violence
 
 There was a click of the tongue and the sound of footsteps as the man who had kicked Subaru moved away. A moment later came a sigh of “Good grief,” mingling exasperation with a rueful smile, and—
 
-“Sorry about that rude awakening. I’m sure you’re wondering what’s going on, but I’ll take the blindfold off first, all right? Can’t untie your arms and legs, so bear with me.”
+“Sorry for the rough welcome right after you woke up. Bet your head’s spinning right now, so let’s get that blindfold off you first, yeah? Can’t untie your hands and feet, though, so bear with me there.”
 
 “————”
 

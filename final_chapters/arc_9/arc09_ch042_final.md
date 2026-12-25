@@ -90,7 +90,7 @@ Behind Ram and her leveled staff, the girl clinging to the Guiltylowe’s back�
 
 “Get hiiim, Black Hound-chaaans!!”
 
-““——Hk!””
+““—Hk!””
 
 Answering Meili’s high voice, countless points of red light sprang furiously at Roy.
 
@@ -238,7 +238,7 @@ The twin granddaughters of Carol and Grimm—the servant couple who had long ser
 
 “Ugh, hff, urk—”
 
-Ever since the end of the war in the Vollachia Empire, he had scarcely eaten a proper meal. Stomach acid wrung from an empty belly, Heinkel sank pitifully to his knees on the dirt.
+Ever since the end of the war in the Vollachian Empire, he had scarcely eaten a proper meal. Stomach acid wrung from an empty belly, Heinkel sank pitifully to his knees on the dirt.
 
 ““————””
 
@@ -326,7 +326,7 @@ Only when he consciously looked did he realize it. The Divine Dragon’s massive
 
 Heaping fresh disappointment on himself for being so blind to his surroundings—how long had it been like this?—Heinkel tried to gauge Roy’s intent in calling out to him.
 
-Honestly, even he thought himself crazy for considering working with a Sin Archbishop. Yet in the Vollachia Empire, Emilia’s knight, Natsuki Subaru, had supposedly had Gluttony under his command. If he told himself this was the same, he could force down the violent revulsion.
+Honestly, even he thought himself crazy for considering working with a Sin Archbishop. Yet in the Vollachian Empire, Emilia’s knight, Natsuki Subaru, had supposedly had Gluttony under his command. If he told himself this was the same, he could force down the violent revulsion.
 
 Roy had gone to all the trouble of breaking out of the Prison Tower. Sin Archbishop or not, he surely didn’t want to die either. Even if he was someone to be spat upon, if their goals aligned there might be room to join hands—
 
@@ -472,7 +472,7 @@ Just before he could pick the top priority—
 
 The owner of the voice that appeared directly behind him slammed a massive fist straight into Roy’s small frame, following all the way through.
 
-“——Hk”
+“—Hk”
 
 Punched in the back, Roy’s body launched into the air and sailed right over the heads of the Starving Horse King and Meili. Outrunning even the bursting prismatic light, Roy skidded across the ground, jammed one hand into the dirt to kill his momentum, twisted mid-landing, and recovered with acrobatic grace, discouraging any follow-up pursuit.
 
@@ -486,7 +486,7 @@ He had assumed this instantaneous swapping was an Authority, and that it was Cli
 
 And yet—
 
-“—If you’re a father yourself, keep your damn hands off kids!!”
+“—If you’re a father yourself, keep your damn hands off the kids!!”
 
 What rang out then was a deep voice blazing with fury, followed immediately by a heavy impact—at the edge of his vision, Heinkel, still clutching the twin girls in both hands, took a fist straight to the face.
 
@@ -518,10 +518,10 @@ It was—
 
 “—Petra-chan, since when did you become a Sin Archbishop?”
 
-“That makes me sound really bad. If you’re going to call me something that makes me sound bad anyway, call me this.”
+“That sounds awful. If you’re gonna give me an awful name anyway, call me this.”
 
 Saying so, the playmaker who housed a Witch Factor and had ruled the battlefield with an Authority—Petra Leyte—laid a hand on her own chest and stuck out her tongue with a “bleh.”
 
 And then she declared—
 
-“—the Witch of Melancholy, Petra Leyte.”
+“—The Witch of Melancholy, Petra Leyte.”

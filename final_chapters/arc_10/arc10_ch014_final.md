@@ -4,7 +4,7 @@
 
 That was the phrase that surfaced intuitively in the back of Subaru’s mind.
 
-It wasn’t often anyone got the chance to lay eyes on a being called a *Dragon*—not an earth dragon, not a water dragon, not a flying dragon. Even so, having witnessed Divine Dragon Volcanica atop the Pleiades Watchtower and Cloud Dragon Mezoreia in the Vollachian Empire, Subaru probably ranked relatively high when it came to *Dragon* experience points.
+It wasn’t often anyone got the chance to lay eyes on a being called a *Dragon*—not a ground dragon, not a water dragon, not a flying dragon. Even so, having witnessed Divine Dragon Volcanica atop the Pleiades Watchtower and Cloud Dragon Mezoreia in the Vollachian Empire, Subaru probably ranked relatively high when it came to *Dragon* experience points.
 
 Yet that rich history of sightings wasn’t what gave Subaru that intuition.
 

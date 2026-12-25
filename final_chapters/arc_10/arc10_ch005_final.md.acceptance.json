@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch005_jp.md",
   "source_sha256": "55888f0325473facbcd100a1b39e5b6bd2c3b5d9da95c0485d3b923b57af8f39",
   "final_path": "final_chapters/arc_10/arc10_ch005_final.md",
-  "output_sha256": "5f2bce83e42899170eb3e1c94d623d45a57f26e7be9e5b65ccff005ec6cfb23f",
+  "output_sha256": "d6572f107e0fdc48764ac9d05a1b677096106a61aa81f4223eebfc634a378f7d",
   "reference_sha256": "16efe9af7119cae2a86c78689a186469e7339af3719544f70148df23dcc80cf9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -78,6 +78,23 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "f1b0ad40cb485f3ecff23ec9a6b9ca9551dae79431bc9198a43be260e78af91f"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5f2bce83e42899170eb3e1c94d623d45a57f26e7be9e5b65ccff005ec6cfb23f",
+      "output_sha256": "d6572f107e0fdc48764ac9d05a1b677096106a61aa81f4223eebfc634a378f7d",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        6
+      ],
+      "findings": [
+        "地竜 is “ground dragon”"
+      ],
+      "prior_receipt_sha256": "a4c2a31b72ac3fce31fdf2a48081d5fa15567f88801098b1d1ce6e0da4145e63"
     }
   ]
 }

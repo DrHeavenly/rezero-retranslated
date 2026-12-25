@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch060_jp.md",
   "source_sha256": "a908a0d11c0bd3539230abe07e363396cf6d0cf06963046d707dd0a24aea9268",
   "final_path": "final_chapters/arc_8/arc08_ch060_final.md",
-  "output_sha256": "263dc89287fc91bdb4cb1e7e527dd92223584d8582fec2acdcfe0c89e5d717ed",
+  "output_sha256": "f5658c7dad4a844961b5a640e1d34128c7a18284158f0eced58132548fcf11b7",
   "reference_sha256": "4278fe5ddf0c874c6718440bac9e082aaecf5f0516f11cce41150b7136c92b01",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -99,6 +99,28 @@
         "要・X is “X required.”"
       ],
       "prior_receipt_sha256": "e06c7cd863ee8afa729fee563dc40944b834bf0fa6edea7b585ba2fa11c95d23"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "263dc89287fc91bdb4cb1e7e527dd92223584d8582fec2acdcfe0c89e5d717ed",
+      "output_sha256": "f5658c7dad4a844961b5a640e1d34128c7a18284158f0eced58132548fcf11b7",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        5,
+        29,
+        67
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "review fix",
+        "『石塊』 is “the Boulder”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "563bb6de00b95a1851b7fe061989b8aca7aa87e6ac1f89c1d5d3a9075f75b411"
     }
   ]
 }

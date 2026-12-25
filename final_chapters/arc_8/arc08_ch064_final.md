@@ -132,7 +132,7 @@ Though his scorched, blackened, charred skin concealed one of the hallmarks, the
 
 And to Cecilus, it announced one fact beyond what any ordinary onlooker could know.
 
-“—Oh my, oh my, oh my! Just when I thought someone was charging over at full tilt, you make your entrance on fire! Now isn’t that a wonderfully flashy bit of staging?”
+“—Oh my, oh my, oh my! Just when I thought someone was charging over here at full tilt, they make their entrance on fire! Well now, isn’t this quite the flashy production?”
 
 He had not been running blindly; he must have been running with a clear purpose.
 
@@ -146,7 +146,7 @@ Rowan, too, sneered as the flames swallowed him. Cecilus, drenched in blood, lau
 
 The father and son who had no choice but to live and die by the sword laughed and sneered—
 
-“Just now, Father, I felt this about you for the first time. —I don’t hate it; in fact, I love it.”
+“Just now, for the first time, I thought this about you, Father. —I don’t dislike you. If anything, I like you.”
 
 With those words, he celebrated the chance to fulfill the promise Before-Cecilus had made—one that, ironically, After-Cecilus had forgotten.
 
@@ -234,7 +234,7 @@ To think that by experiencing death he had crossed the one-pace gap he could not
 
 People would call it foolish, unbearably ironic. Yet Cecilus alone—
 
-“I don’t hate it; in fact, I love it.”
+“I don’t dislike it. In fact, I like it.”
 
 Body and very life burning in unquenchable flames, Rowan stepped into the realm of death and unleashed his strike, and Cecilus was utterly captivated by the flash of steel racing through a world stripped of sound and color.
 

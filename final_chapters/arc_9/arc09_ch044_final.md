@@ -46,7 +46,7 @@ For the most part, *compression* saw action on the battlefield against Gluttony.
 
 Even with *compression* factored in, the back-and-forth remained razor-thin because of Gluttony’s sheer volume of attacks and deep bag of tricks—whereas the other battlefield stood in stark contrast, defined by an overwhelming barrage of blows against a dearth of options.
 
-“——gh.”
+“—gh.”
 
 Even his groans of pain were swallowed by the sounds of impact as Heinkel took a relentless beating.
 
@@ -164,7 +164,7 @@ Finding it laughable that a piece of his heart still creaked in protest every ti
 
 And then—
 
-“—Lady Filore.”
+“—Filore-sama.”
 
 Dropping to one knee, Heinkel addressed her so.
 
@@ -266,7 +266,7 @@ Receiving the result of that *handling*—Filore sealed inside a black sphere ro
 
 He had sworn it.
 
-“If you don’t want Lady Filore hurt, back off…!”
+“If you don’t want Filore-sama hurt, back off…!”
 
 —He had sworn it, and yet.
 
@@ -322,7 +322,7 @@ Even without her *memories*, unable to tell friend from foe, perhaps emotions di
 
 Her lips parted, and she spoke. What she said was—
 
-“—Old Man Rom! Tell Gaston and the rest to get back! That damn thing’s comin’!!”
+“—Old Man Rom! Pull Gaston and the others back! That thing’s coming!!”
 
 It was a cry that tossed aside the ladylike grace of royalty she had worn until just a moment before, rough and powerful—as if the call of someone dear to her had wrenched her supposedly lost *memories* back by sheer force—the brave, gallant shout of the Golden Lion.
 
@@ -360,7 +360,7 @@ Closing one eye, Felt decided Roy’s pitch was worth hearing out. At her respon
 
 “Felt-chan, you keep actin’ like you lost your *memories*, and keep waitin’ like a hawk for a chance to hit back, just like you’ve been doin’. And we’ll ride whatever opening Felt-chan might make for us and see if we can’t slip out of this ‘captive Sin Archbishop’ gig.”
 
-“—. You know, I could just tell that helmeted bastard and his bunch, start some infighting, and get rid of you real easy.”
+“—. You know, I could just tell that Helmet Bastard and his bunch, start some infighting, and get rid of you real easy.”
 
 “Yeah, yeah, that’s the spirit! Hit ’em with stuff like that, full throttle!”
 

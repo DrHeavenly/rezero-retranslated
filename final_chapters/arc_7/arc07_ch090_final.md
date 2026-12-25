@@ -122,7 +122,7 @@ One looked down, the other up. With those words, Zikr stepped into the staring m
 
 As commander, Zikr too grasped the unpredictable battle situation. Having to deal with an unreasonable Medium despite that must have been an agonizing trial.
 
-Without letting a trace of such emotion bleed into his profile, the man called the Womanizer exchanged a look with Medium, prefacing his words with “How about we do this, then?”
+Without letting a trace of such emotion bleed into his profile, the man called the Woman-Lover exchanged a look with Medium, prefacing his words with “How about we do this, then?”
 
 “That formidable rampart is composed of five apexes. The capture of the imperial capital cannot be accomplished while ignoring those apexes. At the very least, let us make sense of what we know about the enemy and clear up what remains uncertain before resuming this discussion—”
 

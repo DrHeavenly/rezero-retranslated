@@ -574,7 +574,7 @@ And so, being spoken to out of the blue left her all the more uncertain and bewi
 
 “Many people came away alive, is that what you mean to say? If you ask me, the credit for those fools coming away alive belongs to you. You used your own talent and the skill you have worked to acquire to save those who were on the verge of death. I had no intention of showing them such mercy. Do not twist my deeds to suit your own fancy.”
 
-“To do such a thing…”
+“That wasn’t my intention…”
 
 *Was never my intention*, Rem was about to say, but she stopped to examine her own motives.
 

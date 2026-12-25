@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch057_jp.md",
   "source_sha256": "0334dcb613e48f9f3dcd21ffdffa30fee3319deba1e85ba204d92c7141dd401f",
   "final_path": "final_chapters/arc_7/arc07_ch057_final.md",
-  "output_sha256": "7701ebca3278c47ca1c3fdec324d6c533059064cf8155080eff99ad6bb94da7d",
+  "output_sha256": "e1c3fe224b2a42e1390a13fc4dcd6a58b9de7787fd067d4234476fecce5b447a",
   "reference_sha256": "ff63df507cc7db2eac4c7178c6f0bafad6c054470e8ae41e6af956ee9eeab2ee",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -105,6 +105,27 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "c1d013ca295aa1291d72abb9d2997bb06a4447c346502e35f8d51a0a914070c1"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7701ebca3278c47ca1c3fdec324d6c533059064cf8155080eff99ad6bb94da7d",
+      "output_sha256": "e1c3fe224b2a42e1390a13fc4dcd6a58b9de7787fd067d4234476fecce5b447a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        50,
+        137,
+        296,
+        299
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "偽皇帝 is “fake Emperor”"
+      ],
+      "prior_receipt_sha256": "26b6b7c6e2869aea34082a0b0abf03b72d2f99fca49883b86b231a08c8d761ff"
     }
   ]
 }

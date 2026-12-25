@@ -42,7 +42,7 @@ For the baseness of nature that had led the two of them to collude and survive t
 
 Carrying the blood of the heaven-chosen magic-eyed folk and wielding his extraordinary gifts, Palladio had mowed down every foe and established his standing as a prince of Vollachia.
 
-That he, who had upheld the Empire’s law of iron and blood above all else, should lose out to weaklings who did nothing but huddle together and weave underhanded plots was not to be tolerated.
+That he, who had upheld the Empire’s iron-and-blood code above all else, should lose out to weaklings who did nothing but huddle together and weave underhanded plots was not to be tolerated.
 
 Therefore—
 
@@ -70,7 +70,7 @@ With this, Palladio would fulfill his role as commander of the corpse host with 
 
 An ordinary man might declare that with the corpse soldiers’ inexhaustible numbers, sheer brute force would suffice to win, but forcing one’s way through with so crude a tactic was no way for an Emperor to wage war.
 
-Only by bringing one’s foe to their knees through both might and stratagem could one be called a true embodiment of Vollachia’s law of iron and blood.
+Only by bringing one’s foe to their knees through both might and stratagem could one be called a true embodiment of Vollachia’s iron-and-blood code.
 
 “You have prepared capable hands and ample provisions. It seems you chanced to be blessed in your retainers… yet that, in the end, is surely your limit, Vincent.”
 
@@ -94,7 +94,7 @@ Namely—
 
 ***
 
-“—Enemy flying dragon squad has crossed the great mountain behind the great fortress and entered the airspace above the fortress! They’re dropping enemy soldiers straight down—corpse soldiers have gotten inside the city!”
+“—The enemy flying dragon corps crossed the great mountain behind the great fortress and entered the airspace above the fortress! They’re dropping enemy troops straight down—corpse soldiers have gotten inside the city!”
 
 A messenger bursting into the command room reported the turn of events between ragged breaths.
 

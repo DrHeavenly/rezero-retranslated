@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-11T01:42:13.030769+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch009_jp.md",
+  "source_sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d",
+  "final_path": "final_chapters/arc_8/arc08_ch009_final.md",
+  "output_sha256": "3021126383b73aec04259cd798e791c7f56eb824655e5e685feecae58e95b741",
+  "reference_sha256": "ab47eab0054073c3c76d47fc4423542ad1b8390a0b438724394920e63d5de00e",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch009",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "74264c4fa631b15be82000d605ef51eb814b5d248d7d1ab80e6b522e1cf012be",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch009-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-15T05:52:14.921223+00:00",
+      "source_sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d",
+      "reference_sha256": "bfbabf5e6ab99a4129d2bfb12a79ae81bf043c0af4f19050bf7257eb1e86e1bf",
+      "output_sha256": "497b63708774ad929eaeab3ba45210b0a6cc4ac697c773051913e0a61d3d70fb",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-e1877912",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-08T02:26:09.785090+00:00",
+      "source_sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d",
+      "reference_sha256": "ab47eab0054073c3c76d47fc4423542ad1b8390a0b438724394920e63d5de00e",
+      "draft_sha256": "2d34338b4670c761dce8ed35855182877740e7ed7cf3b49af6a79b1a4ce70961",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "a1979046c913c8e9ea3955420640a694fc923018edbee63a201f66972a320b91",
+      "report_sha256": "5f5b370d179f8f5da15a2105da2dee27264f99b840ab1bd6a1cbb53510555a68",
+      "changes_reported": 148,
+      "unresolved_listed": 1
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-c3a5a9d3",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-11T01:42:11.414806+00:00",
+      "source_sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d",
+      "reference_sha256": "ab47eab0054073c3c76d47fc4423542ad1b8390a0b438724394920e63d5de00e",
+      "draft_sha256": "2d34338b4670c761dce8ed35855182877740e7ed7cf3b49af6a79b1a4ce70961",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "a1979046c913c8e9ea3955420640a694fc923018edbee63a201f66972a320b91",
+      "output_sha256": "62b31aea06215788f74d94a256a80753f03f732729e0f682a8fe44690c7e0714",
+      "report_sha256": "2869a9c32888aa403e45ab6092ba433d99ab06f05cf073193bed3be0124c494c",
+      "changed_blocks": 135,
+      "decisions": {
+        "keep": 97,
+        "amend": 38,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "2d34338b4670c761dce8ed35855182877740e7ed7cf3b49af6a79b1a4ce70961",
+      "prior_receipt_sha256": "b510c462fe1bec118dbd9cc409701826751cf269d06d9283a44756a9ba76d2b0",
+      "prior_run": "translations/work/arc08-ch009-chat-20261114"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "62b31aea06215788f74d94a256a80753f03f732729e0f682a8fe44690c7e0714",
+      "output_sha256": "3021126383b73aec04259cd798e791c7f56eb824655e5e685feecae58e95b741",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        241
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "8976b6326c207c36e0b00dd436cb56bad189526d17acc4dd492820195cb4e057"
+    }
+  ]
+}

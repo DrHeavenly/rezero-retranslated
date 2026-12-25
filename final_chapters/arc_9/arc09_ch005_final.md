@@ -30,7 +30,7 @@ Slowly pushing his upper body up, smearing his mouth further with a fresh trickl
 
 And then—
 
-“——Hk.”
+“—Hk.”
 
 The fist his opponent had raised came down, and the boy was violently struck once more.
 
@@ -42,7 +42,7 @@ Had he not told her that beforehand, she would have leapt out there at once.
 
 Instead, she swallowed down that impulse, bit her lip, and respected his wishes. Right now, that was what Beatrice could do for her partner, Natsuki Subaru.
 
-“——Hk.”
+“—Hk.”
 
 A hard impact rang out, and Subaru’s face snapped to the side as a pained groan escaped him. Catching himself as his body began to tip, Subaru clenched his teeth and turned his face back to the front.
 
@@ -74,7 +74,7 @@ Yes, this ritual in which Subaru continued to be beaten one-sidedly—
 
 “—Sparka.”
 
-Beside Beatrice, who was clutching the hem of her skirt, the deer-folk girl Tanza murmured.
+Beside Beatrice, who was clutching the hem of her skirt, the deerkin girl Tanza murmured.
 
 Watching the same scene, Beatrice felt a sharp, prickling irritation at Tanza’s profile, with its dark, unreadable eyes.
 
@@ -236,7 +236,7 @@ Yet even a man whose skull tattoo gave him a vicious air could never intimidate 
 
 “That leaves… six hundred and seventy-three, huh. …It’s a long road ahead.”
 
-Beside Beatrice and the others, it was the lizard-folk Hiain who asked Tanza in a trembling voice. When Tanza gave him the count in answer, the bearded Idra shook his head gloomily.
+Beside Beatrice and the others, it was the lizardkin Hiain who asked Tanza in a trembling voice. When Tanza gave him the count in answer, the bearded Idra shook his head gloomily.
 
 At that, Hiain glanced around and said, “Hey, listen.”
 
@@ -606,7 +606,7 @@ Having slid his rear off the desk, Cecilus stepped squarely in front of Subaru a
 
 “Yes, indeed, that’s true enough. Except what I want to see is a Sparka between you and His Excellency, boss—not some impulsive, boring matchup.”
 
-“——Hk.”
+“—Hk.”
 
 Both back to their proper heights, both no longer in the bodies of children, the two glared at each other.
 

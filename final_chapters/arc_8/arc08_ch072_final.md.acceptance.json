@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch072_jp.md",
   "source_sha256": "e6e8e67d1d54b182f2b5377d46a8fb405e7ed8a8de42d7b03671a44d681f3ef7",
   "final_path": "final_chapters/arc_8/arc08_ch072_final.md",
-  "output_sha256": "06a615aa02ec5e621c6fbde4e142168b6aa0bb0d495bca9be17af4fc0af66810",
+  "output_sha256": "0a4aaafe98e407acba01ab6bc383bb869ae88fd0f8dce7fde3d763f6b3678b92",
   "reference_sha256": "a609c007d63117de8c05dcbf8e8aa07dd6f9f3078a0ffe582d65b2d16dd39394",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,45 @@
         "要・X is “X required.”"
       ],
       "prior_receipt_sha256": "82d71a2d01ba1fda55155d237e38dd8753f418192b6bcb853da4edde20aedd4d"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "06a615aa02ec5e621c6fbde4e142168b6aa0bb0d495bca9be17af4fc0af66810",
+      "output_sha256": "c9e7b3037fd7548c6cae1c63c10ab11b8912c12ad1c4a1cdfee5b387d01b8c8a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        1,
+        103,
+        132
+      ],
+      "findings": [
+        "review fix",
+        "『邪龍』 is “Wicked Dragon”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "6768cd6db3f005dc90723c84d9e866d8346dd9b599b76df6eb2004b5c27bd591"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c9e7b3037fd7548c6cae1c63c10ab11b8912c12ad1c4a1cdfee5b387d01b8c8a",
+      "output_sha256": "0a4aaafe98e407acba01ab6bc383bb869ae88fd0f8dce7fde3d763f6b3678b92",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        143,
+        217
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "bbff9cced913e47d8848220bd4e2d5abeb595aa83c5e08e8974d082cd3ae3f08"
     }
   ]
 }

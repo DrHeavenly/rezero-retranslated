@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T06:14:07.601631+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch053_jp.md",
+  "source_sha256": "4c99ffb55619680468fe20e42ce8ba0e9319b387ae61dbcbf3979a0484788efe",
+  "final_path": "final_chapters/arc_8/arc08_ch053_final.md",
+  "output_sha256": "cf753e50fb910cf190c817dd94d4c68096cf6f65d38b51e7d3e43108a5a725b6",
+  "reference_sha256": "3ff251e9fc00e3526cd3447d5d8ad3e7ef7808ae5d1b5e1e01ad12911232ed70",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F2-arc08_ch053",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "91a9679f62bdbdcbc3e3976873592266c3bf124326a79cae4eaad3f047971931",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch053-writer-20261121T102734805Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T10:34:51.972395+00:00",
+      "source_sha256": "4c99ffb55619680468fe20e42ce8ba0e9319b387ae61dbcbf3979a0484788efe",
+      "reference_sha256": "1dc07eb6e1ffb3534a9423fcedf62010811de5f7faa902df22a0e0188bda129a",
+      "output_sha256": "256f72b42a1d2caf3eaa55ce5a01f6ce247946c6bebd38fcb115e6343e9e1370",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-05de50a9",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-23T06:08:07.949026+00:00",
+      "source_sha256": "4c99ffb55619680468fe20e42ce8ba0e9319b387ae61dbcbf3979a0484788efe",
+      "reference_sha256": "3ff251e9fc00e3526cd3447d5d8ad3e7ef7808ae5d1b5e1e01ad12911232ed70",
+      "draft_sha256": "7ebfad8af3f9cedad85e09b9a12cff3322a73017487a307508d69b215986aa5b",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "4c32d75de6932b5b2fb3c1a1c5b3d3fad0478852ecdbff87a08a82caba74d348",
+      "report_sha256": "af520a043e15da6b11142e0fabdf5d5e26878da96ca167d8183b3b6dda548558",
+      "changes_reported": 126,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-ca49cb18",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-23T06:13:43.537387+00:00",
+      "source_sha256": "4c99ffb55619680468fe20e42ce8ba0e9319b387ae61dbcbf3979a0484788efe",
+      "reference_sha256": "3ff251e9fc00e3526cd3447d5d8ad3e7ef7808ae5d1b5e1e01ad12911232ed70",
+      "draft_sha256": "7ebfad8af3f9cedad85e09b9a12cff3322a73017487a307508d69b215986aa5b",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "4c32d75de6932b5b2fb3c1a1c5b3d3fad0478852ecdbff87a08a82caba74d348",
+      "output_sha256": "160d23f9d66ee2ffd1aaf9083846e9a4cc729dfafa5e6810a42463ebf4bb08f6",
+      "report_sha256": "64cdfde7d56fbd98a0e6af437411ec4caef7560f2f024d7dc6cac1d3014d165a",
+      "changed_blocks": 121,
+      "decisions": {
+        "keep": 69,
+        "amend": 42,
+        "revert": 10
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "7ebfad8af3f9cedad85e09b9a12cff3322a73017487a307508d69b215986aa5b",
+      "prior_receipt_sha256": "6edb9d6f4a6030e6bd879172b50413a7f6a4781a41928873bc3f774607804c3d",
+      "prior_run": "translations/work/F-arc08_ch053",
+      "checker_skipped": false
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "160d23f9d66ee2ffd1aaf9083846e9a4cc729dfafa5e6810a42463ebf4bb08f6",
+      "output_sha256": "873e52ee3c0190f992f31cff9985f8d04d0802b24a3578ba69cffc3748925066",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        63,
+        106,
+        128,
+        308,
+        318,
+        325,
+        358
+      ],
+      "findings": [
+        "sentence that began as a fragment",
+        "speech in 『』 is italic outside its quotation marks",
+        "屍人 is “corpse soldier”, not “undead” or “zombie”"
+      ],
+      "prior_receipt_sha256": "f1321c91877b7d530584d1535928fb009a6b012fc2e46f509755ed5506ab3ba4"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "873e52ee3c0190f992f31cff9985f8d04d0802b24a3578ba69cffc3748925066",
+      "output_sha256": "cf753e50fb910cf190c817dd94d4c68096cf6f65d38b51e7d3e43108a5a725b6",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        31,
+        36,
+        39,
+        64,
+        198,
+        308
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "the squad has one name",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "2a1b4ca9778f4b4e1d47c0ee6362e06b99a3b18d42465aa04dd98e7f5264b9de"
+    }
+  ]
+}

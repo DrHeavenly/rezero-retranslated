@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch048_jp.md",
   "source_sha256": "2d187543ca75f2206212fbe5f19626c3655b9f6d8f449c9fc1b669074e6447bb",
   "final_path": "final_chapters/arc_9/arc09_ch048_final.md",
-  "output_sha256": "c7a946a7363956f2980b9b3b44279d822a04ffc8d484b1d3c138f901f5b9762a",
+  "output_sha256": "7ac1fbac771dd48f4a7dd7b8de3ee0357f5e54a18f69920f70dacafcfff020b2",
   "reference_sha256": "1443c1939442a4e5963f09b6d47300717982c6974ce559c3a122c338f3f5a12d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -82,6 +82,23 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "239456666483b4da5876f328819f99911b4a3629bca16dbb9c59766ec0648ba0"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c7a946a7363956f2980b9b3b44279d822a04ffc8d484b1d3c138f901f5b9762a",
+      "output_sha256": "7ac1fbac771dd48f4a7dd7b8de3ee0357f5e54a18f69920f70dacafcfff020b2",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        82
+      ],
+      "findings": [
+        "『邪龍』 is “Wicked Dragon”"
+      ],
+      "prior_receipt_sha256": "4d886538fbb7e0d62fb1d33c2133c83f39e560653d3346cc2af2d6253f5614a2"
     }
   ]
 }

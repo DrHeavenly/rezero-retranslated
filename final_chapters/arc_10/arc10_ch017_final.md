@@ -342,7 +342,7 @@ The single greatest focal point of the suspicion against Subaru was—
 
 “—! Sirius’s…”
 
-“That Sin Archbishop remains bound as a prisoner in the Prison Tower even now. She has not responded properly to our interrogations, yet including during her transport from the Watergate City, she has reportedly uttered the same claim several times. —That the Sin Archbishop of Sloth resides within Natsuki Subaru.”
+“That Sin Archbishop remains bound as a prisoner in the Prison Tower even now. She has not responded properly to our interrogations, yet including during her transport from the Water Gate City, she has reportedly uttered the same claim several times. —That the Sin Archbishop of Sloth resides within Natsuki Subaru.”
 
 “————”
 

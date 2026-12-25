@@ -628,7 +628,7 @@ Knowing full well it would only buy a fleeting moment, Roy reached for escape, a
 
 “————”
 
-His gaze tugged aside by the irritating buzz and foul sensation, he spotted, dozens of meters away leaning against the trees, a light-blue earth dragon—and propping himself up against it, the man who was supposed to be empty.
+His gaze tugged aside by the irritating buzz and foul sensation, he spotted, dozens of meters away leaning against the trees, a light-blue ground dragon—and propping himself up against it, the man who was supposed to be empty.
 
 The man pointed a finger straight at him, and the moment their eyes met, he smiled. Gotcha.
 

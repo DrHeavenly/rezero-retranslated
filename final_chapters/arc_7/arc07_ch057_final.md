@@ -98,7 +98,7 @@ Olbart put the question to him as he came lumbering closer.
 
 The diminutive old man cracked his neck, then bent at the waist to peer into Al’s face as he crouched there. With a brain numbed by fear, Al barely managed to digest what he had been asked.
 
-The absent false emperor, Vincent, had come to some sort of agreement with Abel—
+The absent fake Emperor, Vincent, had come to some sort of agreement with Abel—
 
 “He went with… a girl called T-Tanza…”
 
@@ -272,7 +272,7 @@ And then—
 
 ***
 
-“You, the new *Stargazer* who has inherited the heavenly command to prevent the Great Disaster.”
+“You who have inherited the heavenly command to prevent the Great Disaster, O new *Stargazer*.”
 
 The moment he pointed that out, Taritta’s world lurched violently.
 
@@ -590,10 +590,10 @@ The reason for her surprise was clear from Abel’s reaction a moment later.
 
 Resting his palm against his face, covered by its oni mask, Abel gazed at the Great Disaster still rampaging in the center of the demon city—no, at the pitch-black darkness swallowing everything.
 
-“—So this is something other than the Empire’s ruin, that Great Disaster.”
+“—The ruin of the Empire. So this is something distinct from that Great Disaster?”
 
 Murmuring those words, Abel let a faint sound rise in his throat and exhaled briefly.
 
 To Taritta, who could not see his expression, it sounded as though he had laughed.
 
-“Then there is no reason to stumble along the way. —You shall be removed from the board, interloper.”
+“In that case, there is no reason to stumble partway along the road. —You shall vanish from the board, uninvited one.”

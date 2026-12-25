@@ -544,7 +544,7 @@ Neither Subaru nor Emilia had the slightest clue why Rem was confused, which mad
 
 “Hold on. Why did I just hear Priscilla-sama’s name? Surely Priscilla-sama has not come to the Vollachian Empire?”
 
-“Um, could you please resolve my confusion first?”
+“Um, would you mind sorting out my confusion first, please?”
 
 While trying to untangle the questions already on the table, new ones kept popping up, threatening to send them spinning in circles.
 

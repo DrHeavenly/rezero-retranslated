@@ -104,7 +104,7 @@ A bald head, sun-bronzed skin, a giant of an old man—his name was—
 
 “How shameless can you be? What happened to the scar I carved across your chest? Are you hiding it beneath that grand thicket of white chest hair?”
 
-“Now I follow you even less. It’s not me we’re talking about, but getting old is a sorry business. Even the famed Sword Demon’s wits can’t outrun his years, eh?”
+“Now I follow you even less. It’s not me we’re talking about, but getting old is a sorry business. Even the famed Sword Devil’s wits can’t outrun his years, eh?”
 
 “You bastard—”
 
@@ -116,7 +116,7 @@ Grateful as he was for Rem’s judgment in stepping in to mediate, Otto couldn�
 
 —Otto, too, was a citizen of this Dragonfriend Kingdom of Lugunica.
 
-He knew well that the Sword Demon, Wilhelm van Astrea, was a hero of the Demi-Human War, and that Valga Cromwell had been one of the commanders leading the Demi-Human Alliance in that civil war.
+He knew well that the Sword Devil, Wilhelm van Astrea, was a hero of the Demi-Human War, and that Valga Cromwell had been one of the commanders leading the Demi-Human Alliance in that civil war.
 
 He had never imagined that Valga Cromwell himself was still alive.
 
@@ -166,7 +166,7 @@ Making no effort to hide his chagrin, Wilhelm lamented his own inadequacy.
 
 Yet if Crusch had deliberately timed her departure for Wilhelm’s absence, it had only been a matter of sooner or later—there was no reason to lay the blame at his feet.
 
-Still, given what that had resulted in, it was impossible to fault the Sword Demon for blaming himself.
+Still, given what that had resulted in, it was impossible to fault the Sword Devil for blaming himself.
 
 “Naturally, it was unthinkable that Crusch-sama would commit such an outrage. I went straight to the royal castle and appealed to my old acquaintance, Lord Bordeaux Zellgef. Yet not only did he refuse to hear me out, on my way back I ended up pursued by soldiers. That was when—”
 
@@ -236,7 +236,7 @@ Only one man—
 
 “—So it really is the Divine Protection of the Sword Saint, then.”
 
-In a voice so low scarcely anyone could catch it, the Sword Demon merely murmured to himself.
+In a voice so low scarcely anyone could catch it, the Sword Devil merely murmured to himself.
 
 “…Judging from the situation, the enemy clearly intends to attack the Royal Selection. That leaves no doubt that Filore-sama, who just stepped onto the stage, and the Church of the Divine Dragon backing her are on the enemy’s side. Just to confirm, regarding the princess who vanished fifteen years ago—”
 
@@ -250,7 +250,7 @@ Perhaps thinking it a touch unkind to leave it at a blunt denial thrown over a q
 
 Holding both a firm opinion and an evasive stance, Old Man Rom was clearly hiding something.
 
-Naturally, the gaze the Sword Demon fixed on the old giant sharpened further.
+Naturally, the gaze the Sword Devil fixed on the old giant sharpened further.
 
 “————”
 
@@ -360,7 +360,7 @@ Not rising to trade insults, Wilhelm anchored his voice with unmistakable steel,
 
 Spoken slowly, those words were not meant merely to console Rem; they sounded like a declaration forcefully scrawling his own wish across the world, commanding it to be so.
 
-There was even a hint of arrogance in it—yet coming from the Sword Demon, who had once felled the Sword Saint by his own hand and wrested his bride away from fate itself, it carried a conviction that made one believe it.
+There was even a hint of arrogance in it—yet coming from the Sword Devil, who had once felled the Sword Saint by his own hand and wrested his bride away from fate itself, it carried a conviction that made one believe it.
 
 An inexplicable force that almost made you feel it really would turn out that way.
 
@@ -370,7 +370,7 @@ And that—
 
 “If so, I could ask for no greater praise.”
 
-When Garfiel voiced the very same thought Otto had felt, Wilhelm gave a deep nod. Having taken the Sword Demon’s plea at close range, Rem let the tension ease from her shoulders.
+When Garfiel voiced the very same thought Otto had felt, Wilhelm gave a deep nod. Having taken the Sword Devil’s plea at close range, Rem let the tension ease from her shoulders.
 
 Unease still lingered in her eyes and expression, yet she raised her face resolutely all the same.
 

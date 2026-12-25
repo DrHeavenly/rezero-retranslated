@@ -52,7 +52,7 @@ Emilia, who had apparently been present when Filore used the Church’s sacramen
 
 “Good grief, at this rate I dread what blunders these two will commit, in fact. Rem, if Betty and you do not keep a firm hand on things here, it could turn into a disaster, I suppose.”
 
-“Indeed. Please leave it to me should they go too far. I have gradually been getting used to the weight and handling of the morningstar as well.”
+“Indeed. Please leave it to me should they go too far. I have gradually been getting used to the weight and handling of the morning star as well.”
 
 With Subaru and Emilia so keyed up, it was deeply reassuring to have Beatrice and Rem keeping their heads like proper visitors and standing ready for the crucial moment—though the faint clink of chains whenever Rem shifted was both terrifying and thrilling.
 
@@ -424,7 +424,7 @@ Yet what was Wilhelm’s true intent in telling Subaru and the others of that pl
 
 Bowing deeply from the waist, Wilhelm saw Subaru and the others off.
 
-The anguish etched into his deeply lined face felt like a kind of prayer—that this was a problem not even the Sword Demon could solve with his blade, and yet one he hoped to see resolved, even if only at the end of bitter struggle.
+The anguish etched into his deeply lined face felt like a kind of prayer—that this was a problem not even the Sword Devil could solve with his blade, and yet one he hoped to see resolved, even if only at the end of bitter struggle.
 
 ***
 

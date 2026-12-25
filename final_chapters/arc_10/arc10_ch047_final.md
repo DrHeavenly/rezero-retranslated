@@ -22,7 +22,7 @@ It was a rather loaded tone, and what he really meant by it was—
 
 “Quite perceptive. Marcos, why did you bring him along? There is nothing to be gained from it.”
 
-“It was Lady Filore’s earnest request. I could not refuse her outright. Besides, he took an enemy’s head at Milesta Dragonback Bridge.”
+“It was Filore-sama’s earnest request. I could not refuse her outright. Besides, he took an enemy’s head at Milesta Dragonback Bridge.”
 
 “I see. His first feat of merit, then?”
 
@@ -86,7 +86,7 @@ At that unexpected explanation from Russell, Subaru’s eyes went wide. That his
 
 Reading the intent behind Subaru’s glance, however, Crusch gave a small shake of her head.
 
-“It is the truth. I sense no wind of falsehood in Silver Fox’s words.”
+“It is the truth. I sense no wind of lies in Silver Fox’s words.”
 
 “Seriously? There’s someone in a position like that?”
 
@@ -152,7 +152,7 @@ Whatever the situation of the sender, Peach Rabbit, might be, talking things ove
 
 And then—
 
-“The gist of the letter is this. —They wish to hold a parley with us, who stand in opposition to the Beloved Children. On their side, they are prepared to lift the curse seals placed upon Lady Felt and Lady Emilia.”
+“The gist of the letter is this. —They wish to hold a parley with us, who stand in opposition to the Beloved Children. On their side, they are prepared to lift the curse seals placed upon Felt-sama and Emilia-sama.”
 
 ***
 
@@ -170,7 +170,7 @@ At Subaru’s deflated mutter, Lachins slammed the table and pointed right at hi
 
 Given what was in this letter, Lachins’s attitude earlier made total sense.
 
-“…For the moment, about all we can gather from this is confirmation that the curse seals placed on Lady Felt and Lady Emilia were indeed the Beloved Children’s doing, perhaps?”
+“…For the moment, about all we can gather from this is confirmation that the curse seals placed on Felt-sama and Emilia-sama were indeed the Beloved Children’s doing, perhaps?”
 
 “See? Even Crusch-san can barely squeeze out that much of a silver lining. Though for me, having been torn apart from Emilia-tan, I’m grateful to at least know for sure who the enemy is.”
 
@@ -182,7 +182,7 @@ However—
 
 “If it was that cut-and-dried, you wouldn’t have bothered draggin’ all our mugs together in one room.”
 
-“—That you are here, Lady Felt, is owed to Jade Beauty’s thoughtfulness, I should point out.”
+“—That you are here, Felt-sama, is owed to Jade Beauty’s thoughtfulness, I should point out.”
 
 “You were schemin’ somethin’, weren’tcha? The whole vibe screams you didn’t want me here. Too bad—I’m already here, so deal with it. Let’s hear it, then. What’re you basin’ it on?”
 
@@ -210,9 +210,9 @@ Heeding his old friend’s counsel, Russell finally held the bird-letter out tow
 
 And yet, the problem lay in *how* it was written, and in the part that had been left out. Broadly, the letter consisted of the following two passages—
 
-“—We have received an offer of a parley from the Beloved Children. They are prepared to lift the curse seals on Lady Emilia and Lady Felt, and state that they will bring the caster who inscribed the seals to the parley. They will leave the location to our choosing; if you are willing to accept, please inform us of the date, time, and place.”
+*“—We have received an offer of a parley from the Beloved Children. They are prepared to lift the curse seals on Emilia-sama and Felt-sama, and state that they will bring the caster who inscribed the seals to the parley. They will leave the location to our choosing; if you are willing to accept, please inform us of the date, time, and place.”*
 
-“Regarding the offer of a parley set forth in this letter, I have confirmed that the opposing party possesses the intent to lift the curse seals, and I guarantee this in the name of the Sword Saint. I hereby pledge to attend said parley in person and to participate in negotiations aimed at lifting the curse seals placed upon the Royal Selection candidates. By the foregoing, I formally request the acceptance of this parley. —Reinhard van Astrea”
+*“Regarding the offer of a parley set forth in this letter, I have confirmed that the opposing party possesses the intent to lift the curse seals, and I guarantee this in the name of the Sword Saint. I hereby pledge to attend said parley in person and to participate in negotiations aimed at lifting the curse seals placed upon the Royal Selection candidates. By the foregoing, I formally request the acceptance of this parley. —Reinhard van Astrea”*
 
 “—R-Reinhard wrote a note on this?!”
 
@@ -238,7 +238,7 @@ The bond forged between liege and retainer left Felt certain of it. —It was ri
 
 “—?! Gah, guoh?!”
 
-“Lady Felt?!”
+“Felt-sama?!”
 
 In that instant, Felt’s red eyes flew wide, and with a cry of agony she collapsed on the spot. Held up by Crusch, who had reached out on instinct, she gasped for air while clawing at her chest.
 
@@ -274,7 +274,7 @@ The real question was—
 
 It was Felt who said so, the strain of enduring the pain seeping into her voice. Supported by Crusch after nearly collapsing, she knelt on one knee on the floor, her breathing faintly ragged. The agony of the curse seal must have been severe—even Emilia had collapsed from the shock once before.
 
-“Lady Felt, please do not push yourself. I will fetch Ferris at once—”
+“Felt-sama, please do not push yourself. I will fetch Ferris at once—”
 
 “Callin’ Cat-Ears ain’t gonna fix this right away anyway. Forget that, this comes first. If Reinhard was serious when he wrote that, then what the hell does it mean?”
 
@@ -354,7 +354,7 @@ Saying so, Marcos shook his head, his hand gripping Lachins’s arm to hold him 
 
 Beneath Lachins as he was hauled back by the arm, Russell pushed himself up and wiped the blood from his nose.
 
-“How unexpected that it was you, rather than Lady Felt.”
+“How unexpected that it was you, rather than Felt-sama.”
 
 “Shut up! If Gaston had been the one standin’ here, your whole damn face would be gone!”
 
@@ -408,7 +408,7 @@ Striding boldly into the center of the room, Black Hound held up his soot-covere
 
 “What are you even talking about right now? Is that really something to bring up in the middle of an important talk?”
 
-“Of course it is relevant. It connects directly to the very concern Gray Star raised just moments ago. There was a separate sheet with that bird-letter, you see, and it was written there. —How the enemy tracked down Lady Felt and her party at Milesta Dragonback Bridge.”
+“Of course it is relevant. It connects directly to the very concern Gray Star raised just moments ago. There was a separate sheet with that bird-letter, you see, and it was written there. —How the enemy tracked down Felt-sama and her party at Milesta Dragonback Bridge.”
 
 “Turns out it was bugs tucked away all sneaky-sneaky in their robes! Got that tip from whoever-the-hell sent the bird-letter, though it gives me the creeps, and not the fun kinda creeps, thinkin’ we had those things trailin’ us. I torched every last one of ’em, so sit back, relax, and be happy!”
 
@@ -446,7 +446,7 @@ While he could trust in Reinhard’s strength more than anyone, having just spok
 
 Echoing Subaru’s own thoughts, Felt gripped the edge of the table and rose to her feet. Standing close beside her, Crusch closed her eyes for a brief moment, then opened them with resolute clarity.
 
-“If it comes to negotiations, then it is my turn to step forward. Whatever scheme the enemy may be plotting, I shall see straight through it. Let us save Lady Felt and Lady Emilia.”
+“If it comes to negotiations, then it is my turn to step forward. Whatever scheme the enemy may be plotting, I shall see straight through it. Let us save Felt-sama and Emilia-sama.”
 
 The uncertainties loomed large. Yet in order to win something greater still, they would take up the challenge.
 
@@ -454,7 +454,7 @@ At Felt’s and Crusch’s resolute words, Subaru too gave a quiet nod. It felt 
 
 Seeing her rivals in the Royal Selection standing like this would surely have fired her up, too.
 
-“Then let us share the situation with Lady Emilia and Lady Filore as well, and prepare thoroughly for the parley without a single oversight.”
+“Then let us share the situation with Emilia-sama and Filore-sama as well, and prepare thoroughly for the parley without a single oversight.”
 
 With those words, Russell reached out to the Sky-Control Orb above the table and altered the castle’s course.
 

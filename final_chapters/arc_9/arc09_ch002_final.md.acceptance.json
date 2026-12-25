@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch002_jp.md",
   "source_sha256": "b84781439961ea893aee9615e5dee7b55d83801b8c277ef11317788ea2f30564",
   "final_path": "final_chapters/arc_9/arc09_ch002_final.md",
-  "output_sha256": "d7ddef1bdd87a75212edfa0da5d19a90c0ecd4d406835dfde69b6f5d634dbcb6",
+  "output_sha256": "bc6dee1c0b0825ca5ffcaf9940d559d0a106f0c4abc7cb0173c446101d9ec5cf",
   "reference_sha256": "69feb8c529ae3d84b2fc2085d4cc819bab16eee0f4f6d126089fb4c2a3efac3e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,6 +73,31 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "112980445b321fc62c997837e22b1cacdd6180d7c1e88cacfb3c13c049d0d123"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d7ddef1bdd87a75212edfa0da5d19a90c0ecd4d406835dfde69b6f5d634dbcb6",
+      "output_sha256": "bc6dee1c0b0825ca5ffcaf9940d559d0a106f0c4abc7cb0173c446101d9ec5cf",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        40,
+        42,
+        44,
+        45,
+        61
+      ],
+      "findings": [
+        "review fix",
+        "『茨の王』 is “King of Thorns”",
+        "『荊棘帝』 is “Emperor of Thorns”",
+        "『邪剣』 is “Fiend Sword”",
+        "地竜 is “ground dragon”"
+      ],
+      "prior_receipt_sha256": "3ac6901a1bc4137b65ae6cd0f6944a46a94a3dcc9abd010ecd4833e87fb033ca"
     }
   ]
 }

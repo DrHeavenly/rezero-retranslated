@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch028_jp.md",
   "source_sha256": "2244ff769a2e2c48c440390e3fae9ccd70757364d1df0d53984ffc20d63d466b",
   "final_path": "final_chapters/arc_8/arc08_ch028_final.md",
-  "output_sha256": "b62ea1ed552fb760e858c66262d081890b2c293183f6381e87960a511040e003",
+  "output_sha256": "4bac4c290333c9ab7c5f1f42be493cc85daf82d865aa93c10402e9f5031a8219",
   "reference_sha256": "c42b31ab7b148d94b41519384f94c8c758f8c363a0a5f0a5f300d1476a257f18",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -101,6 +101,27 @@
         "“imperial capital” is lowercase in prose"
       ],
       "prior_receipt_sha256": "abca986ce227f4f94ba0de850ce4990b0c978e80ff4f803af978b025b8e8f20c"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b62ea1ed552fb760e858c66262d081890b2c293183f6381e87960a511040e003",
+      "output_sha256": "4bac4c290333c9ab7c5f1f42be493cc85daf82d865aa93c10402e9f5031a8219",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        22,
+        132,
+        142
+      ],
+      "findings": [
+        "one-off term fix",
+        "repeated line matches its earlier wording",
+        "『ミーティア』 is “Metia”"
+      ],
+      "prior_receipt_sha256": "234857a9132df134bc07d92dbba1eb3b3cee6fe4142b0c024aab2b3484472802"
     }
   ]
 }

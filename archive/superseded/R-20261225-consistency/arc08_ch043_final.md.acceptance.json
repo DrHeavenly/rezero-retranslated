@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-22T22:51:43.348175+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch043_jp.md",
+  "source_sha256": "04091aea2d20dfe93eee45bd0884c0c76219034bbcca06a1c0d0c2dc138de01c",
+  "final_path": "final_chapters/arc_8/arc08_ch043_final.md",
+  "output_sha256": "3c321cf6b35802e807ab5e398ce07e731819818b4bea4d8f4dee125c4691249e",
+  "reference_sha256": "71c257dc232add1cb38fd9e610d354ec39de9a87f6d0961747510441ca80f979",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch043",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "31f03d4af9a98662cf305ff4ea78c9ff2df63ab8d2c7dadd7b3b20bf3fbe19ac",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch043-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-16T01:26:27.922882+00:00",
+      "source_sha256": "04091aea2d20dfe93eee45bd0884c0c76219034bbcca06a1c0d0c2dc138de01c",
+      "reference_sha256": "700826c645a5925e435e300f28d41abbd58d21ee6fe51be0286c0eba091f8744",
+      "output_sha256": "cfc4feee416542340e6a8a2bb8f21a8345acb6f9a45186f23366cf6b2901a2be",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-46a60aa9",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:51:14.910043+00:00",
+      "source_sha256": "04091aea2d20dfe93eee45bd0884c0c76219034bbcca06a1c0d0c2dc138de01c",
+      "reference_sha256": "71c257dc232add1cb38fd9e610d354ec39de9a87f6d0961747510441ca80f979",
+      "draft_sha256": "404b85ac2b0e951a2ab0a6df257ba82747605ec8a595db5d7e29e9506842fac6",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "165971b5555041ba203b812e0a23acdb4de0b316913ba2995d4ae2334f2ea834",
+      "report_sha256": "a0b03001bc2f0da0480520c88b3d1ac2615fa111ea6a839807cbb927a69b6b48",
+      "changes_reported": 69,
+      "unresolved_listed": 2
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "404b85ac2b0e951a2ab0a6df257ba82747605ec8a595db5d7e29e9506842fac6",
+      "prior_receipt_sha256": "92853c1e39941b7771030642a305501a160c9bd17eb7c8c47277c64d12173532",
+      "prior_run": "translations/work/arc08-ch043-chat-20261114",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "165971b5555041ba203b812e0a23acdb4de0b316913ba2995d4ae2334f2ea834",
+      "output_sha256": "3c321cf6b35802e807ab5e398ce07e731819818b4bea4d8f4dee125c4691249e",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        136
+      ],
+      "findings": [
+        "魔獣 is “Witchbeast”"
+      ],
+      "prior_receipt_sha256": "f77725a10561607d30d4f9017e1ad33c776a28f53a3056b8a34d0ebfa3ce4f85"
+    }
+  ]
+}

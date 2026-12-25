@@ -300,7 +300,7 @@ Beneath that question, Rem sensed Petra saying, *I can.*
 
 It wasn’t that this stirred any rivalry in her. Even so, she took less than a single second to think.
 
-“Yes, of course. —Because I am Subaru-kun’s Rem.”
+“Yes, of course. —After all, I am Subaru-kun’s Rem.”
 
 After all, answering that required no hesitation from Rem whatsoever.
 
@@ -510,7 +510,7 @@ All Otto Suwen could do was provide covering fire for that someone. —And so, i
 
 *“Being reckless is practically a hobby for you, Young Master. I’m not about to tell you to stop something you couldn’t quit even if I asked. Just don’t go dying on me, all right?”*
 
-Otto gave a wry smile at Frufoo, his beloved earth dragon, who was putting on the airs of someone who knew him inside and out.
+Otto gave a wry smile at Frufoo, his beloved ground dragon, who was putting on the airs of someone who knew him inside and out.
 
 While Otto was, for the most part, operating separately from everyone in the camp, Frufoo alone traveled with him, both as his means of transport and as someone to talk to in a pinch—so that he wouldn’t sink too deeply into the words and thoughts of other creatures through the Divine Protection of Soul Language and fail to find his way back.
 

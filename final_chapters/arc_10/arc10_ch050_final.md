@@ -352,7 +352,7 @@ The old man’s body swelled.
 
 The aged body in the wheelchair jerked, the creases in his clothes stretching taut from within until they vanished. Beneath the fabric, his chest and belly writhed grotesquely, Arbalest’s bulging flesh surging with unnatural life. The hand on the armrest bloated, the gaps between fingers sealing shut as it became a blackish-purple mass of flesh, and all at once—
 
-“—! Get back——!!”
+“—! Get back—!!”
 
 Ferris’s sharp cry was drowned out by the crack of the wheelchair shattering.
 
@@ -420,7 +420,7 @@ His eyes still covered, he had dashed gallantly to his mistress’s crisis thoug
 
 “Gah, ah…!!”
 
-“——Hkk”
+“—Hkk”
 
 The agony of the curse seal sparked by that split-second contact wrung a scream from even Felt.
 
@@ -454,7 +454,7 @@ In time with his leap, Beatrice chanted “Murak!” in his arms, and gravity-de
 
 With a “guh,” his shoulder smashed into the floor, knocking the wind out of him. Even so, he forced his head up, making sure Beatrice was still there against his chest while searching through the hell for Emilia.
 
-“Subaru——!!”
+“Subaru—!!”
 
 Silver hair whipping wildly, Emilia too was looking toward Subaru where he had fallen.
 
@@ -470,7 +470,7 @@ At that cry, every muscle in Heinkel’s body surged, and the flashes of his bla
 
 Hope kindled in Filore’s eyes at Heinkel’s advance. Held in her arms, Emilia tilted her head sideways and fixed her gaze on Subaru once more through a gap in the flesh.
 
-“Suba——”
+“Suba—”
 
 Subaru saw her lips move to call his name.
 
@@ -516,7 +516,7 @@ Wanting to be useful to someone, vowing that next time she would shine—all tha
 
 And then—
 
-“Ah, aah, aaaaaah——!!”
+“Ah, aah, aaaaaah—!!”
 
 An ear-splitting shriek, despair tearing a soul apart, echoed through the cavern.
 

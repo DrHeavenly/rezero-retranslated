@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch073_jp.md",
   "source_sha256": "ff3b37ba37793edaa1bfb55863cbb8418083d11712caf88f5648f86adac3f0bb",
   "final_path": "final_chapters/arc_8/arc08_ch073_final.md",
-  "output_sha256": "75b6eba42e8226339c99b12aaa47ac6a36ea09a3c3501bcdecc72e49af17ff96",
+  "output_sha256": "f78f293e12b11d0cd398241040e44f5ca8ecb4c64fce1031cc3e2ca68062fb3d",
   "reference_sha256": "b0aed7aaa3bff6f40dd6bc8f45b03b70e30db1ef4c9edece3c8cafe1c53219a5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,52 @@
         "皇妃/正妃 is “consort”; Empress is 女帝"
       ],
       "prior_receipt_sha256": "322bf183ad3c3bdbba2b55c6fc5ec61166447618a07e9390744ef3da713511fd"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "75b6eba42e8226339c99b12aaa47ac6a36ea09a3c3501bcdecc72e49af17ff96",
+      "output_sha256": "86c5654fe54a15b2914ec87e7710a96502049e6ee1ff6d4413d909efd2e4f15a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        34,
+        39,
+        45,
+        145,
+        203,
+        248,
+        252,
+        254,
+        264,
+        265
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "『茨の王』 is “King of Thorns”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "bc51f331ea888dc0df46609e228d38223e62cda739c4add0aaba694aa3e2d7ad"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "86c5654fe54a15b2914ec87e7710a96502049e6ee1ff6d4413d909efd2e4f15a",
+      "output_sha256": "f78f293e12b11d0cd398241040e44f5ca8ecb4c64fce1031cc3e2ca68062fb3d",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        50,
+        104
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "6fe784cd17914b027bde01555c82310bc8d708d0249bae5d1f16b5905d010824"
     }
   ]
 }

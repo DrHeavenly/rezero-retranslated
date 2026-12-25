@@ -24,13 +24,13 @@ Thus, the one-eyed folk might be called a superior race, with fertile ground for
 
 But let us return to Izmail the Great Eye.
 
-At twenty-one, Izmail was a fighter who swung an enormous battle-ax with the strength of a well-trained body. As mentioned, a single blue eye sparkled at the center of his face. Other one-eyed folk shivered at its exquisite beauty, while those of other races shuddered at its intimidating presence.
+At twenty-one, Izmail was a fighter who swung an enormous battleaxe with the strength of a well-trained body. As mentioned, a single blue eye sparkled at the center of his face. Other one-eyed folk shivered at its exquisite beauty, while those of other races shuddered at its intimidating presence.
 
 Among the one-eyed folk, beauty was often judged by the size of the eye and the grace of its shape, and the color and radiance of its iris. In every respect, Izmail’s eye was of the highest quality.
 
 With that beautiful, large blue eye, he had been expected from the moment of his birth to follow a path apart from the ordinary. Fondly called the Great Eye from early childhood, he became the boy, the young man, and the warrior his people had hoped for.
 
-The Great Eye, who wielded a battle-ax taller than he was and swept battlefields clear with mighty strokes—had he lived in an age when war raged throughout the Vollachian Empire, his name would surely have resounded not only among his people, but across the whole land.
+The Great Eye, who wielded a battleaxe taller than he was and swept battlefields clear with mighty strokes—had he lived in an age when war raged throughout the Vollachian Empire, his name would surely have resounded not only among his people, but across the whole land.
 
 Yet the times did not wait for him to grow, and plunged into the tepid waters of stagnation and laxity.
 
@@ -40,7 +40,7 @@ The flame of rebellion kindled in the east eventually spread throughout Vollachi
 
 “So long as I have a chance to fight—”
 
-With this battle-ax, he would achieve feats no one else could imitate.
+With this battleaxe, he would achieve feats no one else could imitate.
 
 That was Izmail’s pride, a promised future all his people believed in without question. The Empire had warriors called the Nine Divine Generals, the very pinnacle of martial strength, but if fortune gave him a chance as it had given them, he could leave every last one of them dumbstruck.
 
@@ -70,7 +70,7 @@ At the sight of Izmail landing atop the rampart, the soldiers stationed there wi
 
 “Soldiers of the Empire, and such a disgrace!”
 
-He grasped the haft of the battle-ax on his back. The muscles of his right arm swelled, and the blade flashed.
+He grasped the haft of the battleaxe on his back. The muscles of his right arm swelled, and the blade flashed.
 
 The enormous blade cut soundlessly through the air, obliterating the upper halves of five soldiers in its path at once. Their lower halves slowly crumpled, nothing left above the waist. Blood gushed in torrents, and the soldiers around them screamed.
 
@@ -90,7 +90,7 @@ Namely—
 
 “Cowards, begone!”
 
-He stepped in, his battle-ax swinging toward the common rabble who glowed blue, whose hearts had already left the battlefield and who sought to put saving their own skins first.
+He stepped in, his battleaxe swinging toward the common rabble who glowed blue, whose hearts had already left the battlefield and who sought to put saving their own skins first.
 
 He swept through backs turned toward him, severed legs attempting to flee, and crushed faces about to beg for mercy. Death and blood spread across the rampart.
 
@@ -98,7 +98,7 @@ As he rampaged, watching blue lights multiply throughout his world, his disappoi
 
 “What is this? This is the imperial capital, the very seat of His Excellency the Emperor of Vollachia!”
 
-Pointing his battle-ax horizontally toward the city within the walls, Izmail shouted his fury from atop the rampart.
+Pointing his battleaxe horizontally toward the city within the walls, Izmail shouted his fury from atop the rampart.
 
 It was the heart of the Vollachian Empire, the symbol of a mighty nation no one could conquer. Far in the distance stood the Crystal Palace, said to be the most beautiful castle in the world. Izmail could reach it in less than a few minutes.
 
@@ -110,7 +110,7 @@ That was Izmail’s desire. But it was—
 
 Izmail felt betrayed by what he had believed in, and his angry cry could even be heard as a wail of grief.
 
-Even so, the battle-ax honed by his tireless training aimed unerringly for his enemies’ lives. Step after step, he pressed in, taking a life with each, and the Great Eye’s disappointment deepened.
+Even so, the battleaxe honed by his tireless training aimed unerringly for his enemies’ lives. Step after step, he pressed in, taking a life with each, and the Great Eye’s disappointment deepened.
 
 Following Izmail, other warriors of the one-eyed folk reached the rampart one after another. They, too, used their weapons to drive fleeing soldiers before them, strike them down, and take their lives.
 
@@ -134,7 +134,7 @@ He thrust out both hands and shook his head frantically at Izmail, scooting back
 
 “That is enough.”
 
-The soldier’s conduct was so wretched, so abject, that Izmail’s face twisted. Finding even the thought of hearing any more repulsive, he raised his battle-ax high.
+The soldier’s conduct was so wretched, so abject, that Izmail’s face twisted. Finding even the thought of hearing any more repulsive, he raised his battleaxe high.
 
 The blood-soaked blade glinted dully, and despair filled the soldier’s eyes.
 
@@ -144,7 +144,7 @@ The blood-soaked blade glinted dully, and despair filled the soldier’s eyes.
 
 “What?”
 
-His arm stopped just before the descending battle-ax could split the man’s life along with his skull. The ax came to a perfect halt a hair’s breadth from his scalp, and the man went limp with a thin, whistling breath.
+His arm stopped just before the descending battleaxe could split the man’s life along with his skull. The axe came to a perfect halt a hair’s breadth from his scalp, and the man went limp with a thin, whistling breath.
 
 But Izmail had not spared him on a whim. It was that one thing the man had just said that stopped him.
 
@@ -202,7 +202,7 @@ A woman with one eye covered by an eyepatch, her blood-red eye turned toward him
 
 The instant he saw her, Izmail roared and kicked off from the rampart into the air.
 
-He raised his battle-ax high and hurled himself at the woman in the sky. It was a tremendous blow, one that would send a crushing shock through her whole body even if it missed a vital point and merely grazed part of her.
+He raised his battleaxe high and hurled himself at the woman in the sky. It was a tremendous blow, one that would send a crushing shock through her whole body even if it missed a vital point and merely grazed part of her.
 
 A blow with his entire body and soul behind it, on a completely different scale from those he had struck at cowards on the wall—every cell in his body screamed that this was an opponent he could not defeat unless he unleashed it, unless he drove it home.
 
@@ -222,7 +222,7 @@ His scorched throat hurt. He reached for it instinctively. His charred skin crum
 
 —No, it was no miracle.
 
-He had instantly used his battle-ax as a shield, protecting himself from the onrushing flames. It was simply that the heat had been so searing it seemed to blot out absolutely everything, leaving him in this state despite that defense.
+He had instantly used his battleaxe as a shield, protecting himself from the onrushing flames. It was simply that the heat had been so searing it seemed to blot out absolutely everything, leaving him in this state despite that defense.
 
 Still, Izmail understood that he had barely escaped with his life and was probably the only survivor.
 
@@ -240,7 +240,7 @@ And cruelest of all was—
 
 Amid the devastation and the thick stench of scorched plants and human flesh, a man appeared, treading across ground littered with charcoal.
 
-An ax slung over his shoulder, the man tilted his head and looked down at Izmail in the burned wasteland. At the sight of those terribly cold, dry eyes, Izmail knew instinctively.
+An axe slung over his shoulder, the man tilted his head and looked down at Izmail in the burned wasteland. At the sight of those terribly cold, dry eyes, Izmail knew instinctively.
 
 This was the man responsible for carrying out that brutal plan, the one who had stationed criminals on the rampart and burned them all together with Izmail and his fellow warriors as they fought.
 
@@ -262,9 +262,9 @@ This man was not even a warrior. Nor was he a coward. He was something more drea
 
 Responding to what his eye showed him and what his instincts cried out, Izmail sprang to his feet.
 
-The flames had burned his internal organs, and his left arm had been incinerated from the shoulder down. Wounded over every inch of his body, he moved incomparably slower than he would have at his best. Even so, the battle-ax lying beside him, melted and misshapen as it was, would suffice to bludgeon this man to death.
+The flames had burned his internal organs, and his left arm had been incinerated from the shoulder down. Wounded over every inch of his body, he moved incomparably slower than he would have at his best. Even so, the battleaxe lying beside him, melted and misshapen as it was, would suffice to bludgeon this man to death.
 
-He gathered his strength, hearing his scorched arm creak and his flesh buckle as he drew back his battle-ax to strike straight at the man.
+He gathered his strength, hearing his scorched arm creak and his flesh buckle as he drew back his battleaxe to strike straight at the man.
 
 “I agree. I can’t let you live either. And there’s something I’ve been thinking for a while.”
 
@@ -274,9 +274,9 @@ He gathered his strength, hearing his scorched arm creak and his flesh buckle as
 
 The man threw a little packet from his belt right in front of the charging Izmail. It opened in midair, scattering the black powder inside.
 
-Some kind of spice, used to blind him—he had no way to avoid it. His right arm, gripping the battle-ax, could not brush it aside, to say nothing of his missing left arm. The black powder blotted out his view.
+Some kind of spice, used to blind him—he had no way to avoid it. His right arm, gripping the battleaxe, could not brush it aside, to say nothing of his missing left arm. The black powder blotted out his view.
 
-With a groan, he broke off his attack with the battle-ax and leaped backward.
+With a groan, he broke off his attack with the battleaxe and leaped backward.
 
 The excellent vision of the one-eyed folk came with a weakness, and it had been deftly exploited. But he would not stand for being underestimated. Targeting their eye was standard practice, and so the one-eyed folk had a countermeasure.
 

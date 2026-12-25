@@ -30,7 +30,7 @@ It wasn’t even a question of why a child was throwing the bigger projectiles i
 
 Even so—
 
-“For one who has been granted Lady Yorna’s favor, this much is nothing.”
+“For one who has been granted Yorna-sama’s favor, this much is nothing.”
 
 When she took on the job with such dependable poise, the sheer visual shock of it had to be shelved for the moment.
 

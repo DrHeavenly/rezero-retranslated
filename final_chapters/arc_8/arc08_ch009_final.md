@@ -30,7 +30,7 @@ At any rate, the fighting withdrawal had begun.
 
 “…Just so you know, if he focuses purely on flyin’, even I won’t be able to pin him down, got it?”
 
-Overhead, the deceased Balleroy Temeglyph soared, slicing through the skies of the imperial capital. Hearing Olbart’s implicit warning of how troublesome an adversary he was—his skill as the greatest dragon-rider in the Vollachia Empire during his lifetime still intact—Vincent nevertheless entrusted the task to the eerie old man.
+Overhead, the deceased Balleroy Temeglyph soared, slicing through the skies of the imperial capital. Hearing Olbart’s implicit warning of how troublesome an adversary he was—his skill as the greatest dragon-rider in the Vollachian Empire during his lifetime still intact—Vincent nevertheless entrusted the task to the eerie old man.
 
 Just as Olbart said, differences in aptitude aside, Goz could likely fulfill the same role.
 
@@ -48,7 +48,7 @@ A voice of utterly monstrous volume challenged the trembling air of the imperial
 
 “—Hearken, sword wolves of Vollachia!! By order of the one who stands above us sword wolves, His Excellency Vincent Vollachia! Obey my voice! Obey!!”
 
-As Goz’s bellow rang out with the booming volume of a magic stone cannon barrage, Vincent, hands clamped over his ears, looked at Olbart as if testing him. Olbart, likewise covering his ears, slowly shook his head.
+As Goz’s bellow rang out with the booming volume of a magic-stone cannon barrage, Vincent, hands clamped over his ears, looked at Olbart as if testing him. Olbart, likewise covering his ears, slowly shook his head.
 
 “No way I could pull that off. Guess that’s what they call the right man for the right job.”
 
@@ -70,7 +70,7 @@ While Goz gathered the troops, Vincent addressed Ubilluk, who stood with nothing
 
 “More than anticipated. In that case, go along and open every door in turn. Tell them the Emperor and his army are abandoning the imperial capital—that remaining in the city will only mean throwing their lives away.”
 
-“Understood! This is it, thiiis! All-out war… the entire Vollachia Empire standing together to defy the ‘Great Disaster’—this is what I’ve been wanting to do!”
+“Understood! This is it, thiiis! All-out war… the entire Vollachian Empire standing together to defy the ‘Great Disaster’—this is what I’ve been wanting to do!”
 
 “Make haste and do it.”
 
@@ -144,7 +144,7 @@ All to build up national strength, to toil at drilling troops and sustaining mor
 
 There was no way to tell whether that shout, as loud as he could make it, reached Moguro, who was at that very moment fighting a Dragon, the strongest living creature in this world.
 
-Yet that earnest “Meteor” listened sincerely to human words. One could not even tell where its ears were from its appearance, but on that point, it could be trusted.
+Yet that earnest “Metia” listened sincerely to human words. One could not even tell where its ears were from its appearance, but on that point, it could be trusted.
 
 Having thus hurled his orders to the assembled “Generals,” Vincent lowered his gaze and surveyed the faces of the officers and soldiers gathered around him.
 
@@ -158,7 +158,7 @@ He made his declaration in a loud voice, sure that a way to stand against the �
 
 ***
 
-—The Imperial soldiers and rebels who together filled the battlefield had all begun to realize that the war over the fate of the Vollachia Empire had changed its shape.
+—The Imperial soldiers and rebels who together filled the battlefield had all begun to realize that the war over the fate of the Vollachian Empire had changed its shape.
 
 The shift in the degree and hue of the chaos spreading across every front was unmistakable; captivated by battle as they were, the sword wolves—ever sensitive to its flavor—sensed the intrusion of an uncouth will.
 
@@ -190,19 +190,19 @@ Yorna’s *Soul Marriage Art* could be bestowed only upon what she loved.
 
 “—And from me it was taken, too.”
 
-The girl and the Emperor of Vollachia, known in those days as the “Thorn King,” had fallen in love. Her name was Iris.
+The girl and the Emperor of Vollachia, known in those days as the “King of Thorns,” had fallen in love. Her name was Iris.
 
-For the sake of the Emperor driven from his throne, the girl resolved to shelter him, support him, and walk the path beside him; moved by her courage, wisdom, and devotion, many praised the “Thorn King” and blessed the couple’s future.
+For the sake of the Emperor driven from his throne, the girl resolved to shelter him, support him, and walk the path beside him; moved by her courage, wisdom, and devotion, many praised the “King of Thorns” and blessed the couple’s future.
 
-Yet that future lost its perfect ending through the betrayal of the mole-people, duped by a treacherous minister skilled in honeyed words, and the wolf-people, whose hunger for glory and arrogance had been exploited.
+Yet that future lost its perfect ending through the betrayal of the molemen, duped by a treacherous minister skilled in honeyed words, and the wolf-people, whose hunger for glory and arrogance had been exploited.
 
-Plans for the paradise the “Thorn King” was meant to build, for the promised world, were set aside; consumed by obsession, the Emperor used the blood of the traitors to bind the girl’s soul, which should have faded away, to the soil of the Empire.
+Plans for the paradise the “King of Thorns” was meant to build, for the promised world, were set aside; consumed by obsession, the Emperor used the blood of the traitors to bind the girl’s soul, which should have faded away, to the soil of the Empire.
 
 Ever since, time and time again, changing her name and changing her form, Iris had gone on being reborn.
 
 Loving someone, loved by someone, she had lived on.
 
-Yet at the same time, try as she might, this Vollachia Empire, the very soil of the Empire, was the one thing she had never been able to love. Perhaps she had hated it in proportion to how far it had strayed from the dream she had once envisioned.
+Yet at the same time, try as she might, this Vollachian Empire, the very soil of the Empire, was the one thing she had never been able to love. Perhaps she had hated it in proportion to how far it had strayed from the dream she had once envisioned.
 
 Yet, all the same, still, such things were trifles beside what truly mattered.
 
@@ -258,7 +258,7 @@ Suspended in midair, Yorna had no means of dodging the onslaught of wood, fire, 
 
 Spinning words from her relaxed lips, Yorna raced across the sky upon pillars of earth rising one after another beneath her feet.
 
-There was deep-seated hatred and no shortage of happy associations, but once she decided to love the Vollachia Empire whole and entire, the earth kept lending her its ardent support in answer to her affection.
+There was deep-seated hatred and no shortage of happy associations, but once she decided to love the Vollachian Empire whole and entire, the earth kept lending her its ardent support in answer to her affection.
 
 Dodging rains of fire, lances of water, tidal waves of wind, and slashes of light one after another, Yorna closed in on Arakiya once more.
 

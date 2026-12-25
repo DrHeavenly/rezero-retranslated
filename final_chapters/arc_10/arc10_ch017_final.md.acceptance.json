@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch017_jp.md",
   "source_sha256": "a899893ad94702b3c563743fb4486a1903bfdcc19f6379b25b5122ea865bb249",
   "final_path": "final_chapters/arc_10/arc10_ch017_final.md",
-  "output_sha256": "bc6ee6ab38f3e819305ac1332c1aa0dca9b91c6b21ecba81eb26a36db6c940ed",
+  "output_sha256": "90fc0a632a4c7a300b42dab75db26f4fb1309c0a106e32edfdc1dc1f8b30466b",
   "reference_sha256": "f5216814d4855f3aae933aadd4faa1f4e53a832fa665ecacc92105e96c1e5374",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc10-ch017-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bc6ee6ab38f3e819305ac1332c1aa0dca9b91c6b21ecba81eb26a36db6c940ed",
+      "output_sha256": "90fc0a632a4c7a300b42dab75db26f4fb1309c0a106e32edfdc1dc1f8b30466b",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        172
+      ],
+      "findings": [
+        "水門都市 is “Water Gate City”"
+      ],
+      "prior_receipt_sha256": "f13ee0a4d8b481d007794395f12d6fd4226b33346e681ef5af291d67a9f7df5b"
+    }
+  ]
 }

@@ -58,7 +58,7 @@ Emilia’s attendant, Beatrice, and Schult’s attendant, Utakata. Having watche
 
 “…Good grief, how reliable of you, you know.”
 
-And so, despite the gap in their inner ages beneath their youthful appearances, the two pledged to each other to fight well and shared their resolve for the battle that would decide the fate of the Vollachia Empire.
+And so, despite the gap in their inner ages beneath their youthful appearances, the two pledged to each other to fight well and shared their resolve for the battle that would decide the fate of the Vollachian Empire.
 
 ***
 
@@ -130,7 +130,7 @@ He started to shoot back a crack about what terrible timing that was for a joke,
 
 In Subaru’s place, it was Hiain who barked out, “Quit spouting crap!”
 
-The lizardman blinked his surprisingly round eyes and glared at Idra.
+The lizardkin blinked his surprisingly round eyes and glared at Idra.
 
 “Hey, hey, what the hell are you saying?! What do you mean he doesn’t have to come back?! Don’t tell me you’re telling Brother to go die!”
 
@@ -186,7 +186,7 @@ Idra cast his eyes down in frustration.
 
 “Even then, his prospects would be grim. His Excellency might recognize his merit, keep him on a tight leash, and then have him assassinated once the dust settles.”
 
-“Man, every time I think about it, the Vollachia Empire is just awful…”
+“Man, every time I think about it, the Vollachian Empire is just awful…”
 
 The fact that Idra and Hiain weren’t overthinking things with ideas like these was the Empire’s national character for you.
 
@@ -302,7 +302,7 @@ At the girl nodding with a solemn face—or at least what she likely intended as
 
 A Sin Archbishop whom Natsuki Subaru had been leading around—the power possessed by this girl with such an outrageous billing was the very thing that would serve as a miracle cure for the corpse soldiers rising up one after another.
 
-Even if that was true, incorporating a Sin Archbishop’s cooperation into a battle plan was unheard-of even in the Vollachia Empire, a nation routinely called mad by foreign lands.
+Even if that was true, incorporating a Sin Archbishop’s cooperation into a battle plan was unheard-of even in the Vollachian Empire, a nation routinely called mad by foreign lands.
 
 In the first place, the very premise of securing a Sin Archbishop’s cooperation was an impossibility.
 
@@ -372,7 +372,7 @@ Though the Aurelie family nominally held the rank of low count, he possessed not
 
 And yet—
 
-“A fine answer! That is a true soldier of the Vollachia Empire!!”
+“A fine answer! That is a true soldier of the Vollachian Empire!!”
 
 As Goz showed by puffing out his brawny chest and sending him off with those words, this attitude was the very essence of the Vollachian way.
 
@@ -394,7 +394,7 @@ And so—
 
 —Three dragon carriages were setting out, carrying a company that seemed tiny compared to the crowds pouring into the fortress city by beast-drawn cart and on foot.
 
-Yet without a doubt, they were the single arrow of hope loosed to halt the Great Disaster that had struck the Vollachia Empire—no, the Great Disaster that would surely go on to destroy it.
+Yet without a doubt, they were the single arrow of hope loosed to halt the Great Disaster that had struck the Vollachian Empire—no, the Great Disaster that would surely go on to destroy it.
 
 Each and every one of them bore fierce resolve and the hopes of countless people as they returned to the imperial capital, now a city of corpse soldiers, to strike down the mastermind behind it all—the *Witch* named Sphinx.
 
@@ -420,7 +420,7 @@ Even so, for Abel to select him as a personal guard in the final stage meant he 
 
 Unable to dodge the question as Katya looked up at her, Rem nodded.
 
-The previous night, Jamal had visited Katya to report that he had been chosen as Abel’s bodyguard to accompany him to the capital, and then laughed as he told her:
+The previous night, Jamal had visited Katya to report that he had been chosen as Abel’s bodyguard to accompany him to the imperial capital, and then laughed as he told her:
 
 *“Don’t worry, Katya. I’ll make myself useful to His Excellency and go die in a blaze of glory! That way, even without that bastard Todd around, the reward money will keep you from ever struggling to get by!”*
 

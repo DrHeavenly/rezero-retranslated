@@ -144,7 +144,7 @@ An unnecessary worry. So long as someone remained useful, he would not go out of
 
 In any event, if it would put the Schwarzes’ doubts to rest, “Viscount Moreau” spoke with rising emotion of his memories with those retainers he had tearfully been forced to dismiss, and of their past service.
 
-None of those memories were fabrications; every single one had truly happened. Take the story of the wound from a fall off an earth dragon: he could name where he had fallen, the injury sustained, and the face and name of every servant involved.
+None of those memories were fabrications; every single one had truly happened. Take the story of the wound from a fall off a ground dragon: he could name where he had fallen, the injury sustained, and the face and name of every servant involved.
 
 Only by going that far could he fulfill his duty as *poison*, rather than a mere placebo.
 

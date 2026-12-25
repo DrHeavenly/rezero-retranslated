@@ -40,7 +40,7 @@ Had Emilia taken Sphinx’s life, the Witch would have carried the memory of bei
 
 However, while Emilia intends to stop Sphinx, she has no intention of killing her.
 
-Because of that, the situation Subaru dubbed *dying to escape* never occurs, and Sphinx sends no new selves as reinforcements against the threat of Emilia, of which her other selves have not been told.
+Because of that, the situation Subaru dubbed *death-escape* never occurs, and Sphinx sends no new selves as reinforcements against the threat of Emilia, of which her other selves have not been told.
 
 This would not have worked if the one here had been a powerhouse like Cecilus or Halibel, a schemer like Vincent or Roswaal, or a rule-breaker like Subaru or Al.
 
@@ -200,7 +200,7 @@ Bringing alongside him two dependable companions—a long-haired mage and a spir
 
 “Shut up!”
 
-“——Hk.”
+“—Hk.”
 
 With all kinds of awkwardness jumbled together, Aldebaran had let that slip.
 
@@ -212,7 +212,7 @@ Yet Subaru, as if to say that what’s going on inside Aldebaran is no concern o
 
 “That you were countin’ on me! Well, I’m throwin’ the exact same thing right back at you!”
 
-“——Ah.”
+“—Ah.”
 
 At Subaru shouting red-faced, Aldebaran catches his breath.
 
@@ -572,7 +572,7 @@ Sending the Magic Crystal Cannon’s fire of ruin into another dimension with Al
 
 Thanks to Cecilus and Halibel’s aid, the trump card they’d been spared from using on the wicked dragon pierced through the Witch’s final move meant to shake them.
 
-“——Hk.”
+“—Hk.”
 
 Bathed in the shattered water mirror turning into countless raindrops and falling over the imperial capital like a passing shower, Subaru grows dizzy from an intense wave of exhaustion and blood gushes from his nose.
 
@@ -600,7 +600,7 @@ For that very Subaru to run out of gas first—like hell he’ll stand for anyth
 
 So—
 
-“——Huh?”
+“—Huh?”
 
 “Subaru? You must not push yourself, in fact. Rest even a little—”
 

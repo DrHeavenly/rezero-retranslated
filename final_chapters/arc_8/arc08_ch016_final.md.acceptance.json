@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch016_jp.md",
   "source_sha256": "3f911fcb54c427312a80b97f69cc6fe9d298240ada4d6a18bbb9d9a61f519c08",
   "final_path": "final_chapters/arc_8/arc08_ch016_final.md",
-  "output_sha256": "7c99ec41be72f05d48df70b88a5ae3d5c78b9a6668b4b722e3193455934ee172",
+  "output_sha256": "ab8fd0d5e1d27b17458148055c18bff0c8bcfee6c69c620fdbdaa9c0bd0f0eb1",
   "reference_sha256": "24f2da2c2add9f587a91ace7b7ce493dd6f6797f14b73e7c4ef2068469025723",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -140,6 +140,23 @@
         "屍人 is “corpse soldier”, not “undead”; ゾンビ stays “zombie”"
       ],
       "prior_receipt_sha256": "fd3ccfc8e3ce63f0a855f1135dba5843d1593bd9504d9648347841f35a34b257"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7c99ec41be72f05d48df70b88a5ae3d5c78b9a6668b4b722e3193455934ee172",
+      "output_sha256": "ab8fd0d5e1d27b17458148055c18bff0c8bcfee6c69c620fdbdaa9c0bd0f0eb1",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        58
+      ],
+      "findings": [
+        "城郭都市 is “fortified city”"
+      ],
+      "prior_receipt_sha256": "04424ecb7e19fddaa993f35bb61a40a6e31aa45710f51a15514a2b6ee25f63b4"
     }
   ]
 }

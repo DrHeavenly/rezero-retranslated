@@ -450,7 +450,7 @@ If he wanted it to happen twice, it couldn’t be the result of a half-measure.
 
 So Al moved to reset the next matrix—
 
-“—Cloud Cutter.”
+“—Cloud-Cleave.”
 
 Just before he could, Al was jolted by a strange change in his field of vision.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch050_jp.md",
   "source_sha256": "7b2c21d56caf0b5fe76b61a8dcd18906eb06fba59648a4556be3da49e2ab74db",
   "final_path": "final_chapters/arc_8/arc08_ch050_final.md",
-  "output_sha256": "73bdf7312da39a7218eb9e00b14a67c086384e78d02164322074f67adb0862cf",
+  "output_sha256": "2b6cc62899d202c79aac23e751aa77f7eddf89404cfb32897ef76cb8dc9f6934",
   "reference_sha256": "6572049a0ac5bba96e390a87c945a25f30bbefd6f3801952eb6a0fc7f198c5cd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -112,6 +112,51 @@
         "空の鞘 is “the scabbard of the sky”"
       ],
       "prior_receipt_sha256": "9d3093103256b331625e6f1368c4e220c75d042fad77f380dc8d7114936fb6bb"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "73bdf7312da39a7218eb9e00b14a67c086384e78d02164322074f67adb0862cf",
+      "output_sha256": "86f47d6c60557e189a35fdfeb909424f7a923aafb73c96da7f45adfaee3fdb3f",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        29,
+        62,
+        83,
+        105,
+        234,
+        239,
+        251,
+        254,
+        255,
+        258,
+        263
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "『邪剣』 is “Fiend Sword”"
+      ],
+      "prior_receipt_sha256": "b2064c596a0643348c929b8ec27c48f6bb919e13169d6a5fed3101c29a388054"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "86f47d6c60557e189a35fdfeb909424f7a923aafb73c96da7f45adfaee3fdb3f",
+      "output_sha256": "2b6cc62899d202c79aac23e751aa77f7eddf89404cfb32897ef76cb8dc9f6934",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        41
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "e2ef1d4fbe78389606c3f0d4d860992f0d28f3f7348031682417e70f5fbfc0ac"
     }
   ]
 }

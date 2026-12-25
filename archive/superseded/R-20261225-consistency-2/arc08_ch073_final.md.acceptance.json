@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T14:19:07.464440+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch073_jp.md",
+  "source_sha256": "ff3b37ba37793edaa1bfb55863cbb8418083d11712caf88f5648f86adac3f0bb",
+  "final_path": "final_chapters/arc_8/arc08_ch073_final.md",
+  "output_sha256": "86c5654fe54a15b2914ec87e7710a96502049e6ee1ff6d4413d909efd2e4f15a",
+  "reference_sha256": "b0aed7aaa3bff6f40dd6bc8f45b03b70e30db1ef4c9edece3c8cafe1c53219a5",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch073",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "b95245665143bdeb8052052670125d564f4e678b371f02fd57813cac5dd417dc",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch073-writer-20261121T172424055Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T17:31:17.206137+00:00",
+      "source_sha256": "ff3b37ba37793edaa1bfb55863cbb8418083d11712caf88f5648f86adac3f0bb",
+      "reference_sha256": "b5943f3c33d233604d79c3dab16974ca01f0ee0180a1df693ea3fa8cf3e80418",
+      "output_sha256": "e9348955a2514de60b2aca076d3e6f4547a6f18664ceaa6344420353823195c2",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-cbd385e4",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T14:19:01.692811+00:00",
+      "source_sha256": "ff3b37ba37793edaa1bfb55863cbb8418083d11712caf88f5648f86adac3f0bb",
+      "reference_sha256": "b0aed7aaa3bff6f40dd6bc8f45b03b70e30db1ef4c9edece3c8cafe1c53219a5",
+      "draft_sha256": "b462e8e00fa06ee6a23e9b0382c6999c5a4cca9c7f1703afa75603fb43d0d53d",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "7a86e0c8c61721e25d4a6ef02b73d5a2bd7a528195be3a1c344a9496e11897fa",
+      "report_sha256": "e6736ab19bae9134c247cbb836820b8af3dafeabac9e6fd4821fb88a85474d40",
+      "changes_reported": 87,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "b462e8e00fa06ee6a23e9b0382c6999c5a4cca9c7f1703afa75603fb43d0d53d",
+      "prior_receipt_sha256": "5cd8852520f27001746d6768555b1ca1d2496eb8023ec45ffe6ac308cd97553e",
+      "prior_run": "translations/work/arc08-ch073-neon-tasks-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7a86e0c8c61721e25d4a6ef02b73d5a2bd7a528195be3a1c344a9496e11897fa",
+      "output_sha256": "75b6eba42e8226339c99b12aaa47ac6a36ea09a3c3501bcdecc72e49af17ff96",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        185,
+        256
+      ],
+      "findings": [
+        "shinobi is roman except where the Japanese brackets it",
+        "皇妃/正妃 is “consort”; Empress is 女帝"
+      ],
+      "prior_receipt_sha256": "322bf183ad3c3bdbba2b55c6fc5ec61166447618a07e9390744ef3da713511fd"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "75b6eba42e8226339c99b12aaa47ac6a36ea09a3c3501bcdecc72e49af17ff96",
+      "output_sha256": "86c5654fe54a15b2914ec87e7710a96502049e6ee1ff6d4413d909efd2e4f15a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        34,
+        39,
+        45,
+        145,
+        203,
+        248,
+        252,
+        254,
+        264,
+        265
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "『茨の王』 is “King of Thorns”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "bc51f331ea888dc0df46609e228d38223e62cda739c4add0aaba694aa3e2d7ad"
+    }
+  ]
+}

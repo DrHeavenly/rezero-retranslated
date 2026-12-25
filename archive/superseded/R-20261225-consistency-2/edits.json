@@ -1,0 +1,2751 @@
+{
+ "agent": "claude-opus-5-6 (coordinator)",
+ "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+ "edits": [
+  {
+   "final": "final_chapters/arc_7/arc07_ch015_final.md",
+   "block": 296,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“…See ya, Subaru. Don’t forget—I’ve got my eyes on you.”",
+   "after": "“See ya, Subaru. Don’t forget—I’ve got my eyes on you.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch017_final.md",
+   "block": 422,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk!”",
+   "after": "“—Hkk!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch017_final.md",
+   "block": 442,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk?!”",
+   "after": "“—Hk?!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch018_final.md",
+   "block": 51,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch018_final.md",
+   "block": 58,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk, I’m fine. Sorry, Flop-san, didn’t mean to make you worry…!”",
+   "after": "“—Hk, I’m fine. Sorry, Flop-san, didn’t mean to make you worry…!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch018_final.md",
+   "block": 196,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch018_final.md",
+   "block": 307,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch018_final.md",
+   "block": 365,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk!!”",
+   "after": "“—Hkk!!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch018_final.md",
+   "block": 509,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk, you piece of shiiiit!”",
+   "after": "“—Hk, you piece of shiiiit!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch026_final.md",
+   "block": 16,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch027_final.md",
+   "block": 238,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Kh!”",
+   "after": "“—Kh!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch027_final.md",
+   "block": 272,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Kh.”",
+   "after": "“—Kh.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch039_final.md",
+   "block": 156,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Vincent-sama will be leaving as well. Lady Yorna says she will give you her reply to the letter tomorrow.”",
+   "after": "“Vincent-sama will be leaving as well. Yorna-sama says she will give you her reply to the letter tomorrow.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch040_final.md",
+   "block": 250,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Lady Yorna asks that the master who penned the letter and the honored envoys from yesterday come to the keep.”",
+   "after": "“Yorna-sama asks that the master who penned the letter and the honored envoys from yesterday come to the keep.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch041_final.md",
+   "block": 43,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch041_final.md",
+   "block": 184,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Kh.”",
+   "after": "“—Kh.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch041_final.md",
+   "block": 276,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch046_final.md",
+   "block": 114,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch054b_final.md",
+   "block": 264,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk.”",
+   "after": "“—Hkk.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch055b_final.md",
+   "block": 280,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk!”",
+   "after": "“—Hkk!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057b_final.md",
+   "block": 128,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057b_final.md",
+   "block": 140,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!?”",
+   "after": "“—Hk!?”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057b_final.md",
+   "block": 157,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk!!”",
+   "after": "“—Hkk!!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch064_final.md",
+   "block": 197,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“—You really are that man’s kid, huh.”*",
+   "after": "*“—You really are that man’s son, aren’t you?”*"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch088_final.md",
+   "block": 331,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Everyone! Get away from here! I’ll work reaaally hard here!”",
+   "after": "“Everyone! Get away from here! I’ll stay here and try reaaally hard!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch096_final.md",
+   "block": 270,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Uh——”",
+   "after": "“Uh—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch023_final.md",
+   "block": 123,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Waaaah——!!”",
+   "after": "“Waaaah—!!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch026_final.md",
+   "block": 26,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk!!”",
+   "after": "“—Hkk!!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch027_final.md",
+   "block": 70,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch027_final.md",
+   "block": 141,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk!!”",
+   "after": "“—Hkk!!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch027_final.md",
+   "block": 293,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch027_final.md",
+   "block": 434,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 1,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Rowan Segmunt is a Stargazer.",
+   "after": "—Rowan Segmunt is a Stargazer."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 10,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "No matter how abnormal or pitiful it may appear to those around them, that is simply how it is.",
+   "after": "No matter how abnormal or pitiable it may look to those around them, that is simply how it is."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 13,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——It was none other than the very grand ambition Rowan himself had harbored even before receiving his heavenly command.",
+   "after": "—It was none other than the very grand ambition Rowan himself had harbored even before receiving his heavenly command."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 15,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“To master the way of the swordsman, bearing steel through countless years——”",
+   "after": "“To master the way of the swordsman, bearing steel through countless years—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 32,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Much less would Rowan, to Cecilus——",
+   "after": "Much less would Rowan, to Cecilus—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 33,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hey, are you actually planning to go through with it?”",
+   "after": "“—Hey, are you actually planning to go through with it?”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 36,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Planting both feet firmly on the cobblestones and glaring down at him from a towering height was the red-haired swordsman——Heinkel, as the man was named.",
+   "after": "Planting both feet firmly on the cobblestones and glaring down at him from a towering height was the red-haired swordsman—Heinkel, as the man was named."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 52,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "At any rate——",
+   "after": "At any rate—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 55,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Nodding, Heinkel pointed down the street——no, far beyond that, toward the stout city walls that kept anyone inside the imperial capital from glimpsing the world outside.",
+   "after": "Nodding, Heinkel pointed down the street—no, far beyond that, toward the stout city walls that kept anyone inside the imperial capital from glimpsing the world outside."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 56,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "They were the star-shaped walls that had served to shield the citizens from the rebel army during the decisive battle for the imperial capital, and——",
+   "after": "They were the star-shaped walls that had served to shield the citizens from the rebel army during the decisive battle for the imperial capital, and—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 59,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "It was the *path* to be left open that the man in the iron helm, the one called Al, had spoken of——foreshadowing laid down for the Hero who would follow after Rowan and the others now inside the imperial capital.",
+   "after": "It was the *path* to be left open that the man in the iron helm, the one called Al, had spoken of—foreshadowing laid down for the Hero who would follow after Rowan and the others now inside the imperial capital."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 63,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "So he had parted ways even with his shrunk-down yet still noisy son, and a carefree journey for two middle-aged men——was hardly in the cards, given the feverish intensity radiating from Heinkel before him. Scratching his cheek, Rowan wondered what to do.",
+   "after": "So he had parted ways even with his shrunk-down yet still noisy son, and a carefree journey for two middle-aged men—was hardly in the cards, given the feverish intensity radiating from Heinkel before him. Scratching his cheek, Rowan wondered what to do."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 68,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Why does yours truly choose the ‘nay’ in ‘yea or nay,’ you ask?”",
+   "after": "“—Why does yours truly choose the ‘nay’ in ‘yea or nay,’ you ask?”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 93,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Still, Redhead, you certainly seem hooked on the subject of yours truly and his son. Come to think of it, you had the strongest reaction of anyone. ——Is there something to it?”",
+   "after": "“Still, Redhead, you certainly seem hooked on the subject of yours truly and his son. Come to think of it, you had the strongest reaction of anyone. —Is there something to it?”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 96,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "It was——",
+   "after": "It was—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 105,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Reinhard was said to be of an age with Cecilus——of an age with the original Cecilus.",
+   "after": "Reinhard was said to be of an age with Cecilus—of an age with the original Cecilus."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 107,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Rowan and Heinkel were fellow fathers, of the Blue Lightning and the Sword Saint——",
+   "after": "Rowan and Heinkel were fellow fathers, of the Blue Lightning and the Sword Saint—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 120,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Back there, I only avoided dying because of you. For that much, at least, you have my thanks.”",
+   "after": "“—Back there, I only avoided dying because of you. For that much, at least, you have my thanks.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 127,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "So, while it was a shame to part ways with a drinking buddy, he figured this was goodbye for now——",
+   "after": "So, while it was a shame to part ways with a drinking buddy, he figured this was goodbye for now—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 131,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“For my own cherished wish, of course. ——Just the same as you, Redhead.”",
+   "after": "“For my own cherished wish, of course. —Just the same as you, Redhead.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 135,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Now then, Rowan Segmunt is a Stargazer.",
+   "after": "—Now then, Rowan Segmunt is a Stargazer."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 141,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Quite literally, he walked and walked and walked and walked a blood-soaked path, yet still could not reach the path to the Heavenly Sword, and yearned for it from the depths of his heart until he even contemplated taking his own life——that was when it happened.",
+   "after": "Quite literally, he walked and walked and walked and walked a blood-soaked path, yet still could not reach the path to the Heavenly Sword, and yearned for it from the depths of his heart until he even contemplated taking his own life—that was when it happened."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 150,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "That was not it. Not Rowan himself. ——It need only be Rowan’s seed that reached it.",
+   "after": "That was not it. Not Rowan himself. —It need only be Rowan’s seed that reached it."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 159,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Yet——",
+   "after": "Yet—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 168,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Even now, without giving up on the path to reach the Heavenly Sword himself, he keeps pressing forward.",
+   "after": "—Even now, without giving up on the path to reach the Heavenly Sword himself, he keeps pressing forward."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 173,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Let it be stated plainly: he was not heading for the Crystal Palace to storm the castle and take the enemy ringleader’s head before anyone else——or to bring the situation under control in any such way.",
+   "after": "Let it be stated plainly: he was not heading for the Crystal Palace to storm the castle and take the enemy ringleader’s head before anyone else—or to bring the situation under control in any such way."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 178,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Grinding his teeth, Rowan pictured in his mind’s eye two swords harboring terrifying power——while magic swords and holy swords of various kinds existed in the world, only ten blades possessed true power.",
+   "after": "Grinding his teeth, Rowan pictured in his mind’s eye two swords harboring terrifying power—while magic swords and holy swords of various kinds existed in the world, only ten blades possessed true power."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 186,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Even if Cecilus were to reach the Heavenly Sword, cutting down a Cecilus who lacked his proper blades would never prove that Rowan had reached the Heavenly Sword.",
+   "after": "—Even if Cecilus were to reach the Heavenly Sword, cutting down a Cecilus who lacked his proper blades would never prove that Rowan had reached the Heavenly Sword."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 195,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“If the place hasn’t changed——”",
+   "after": "“If the place hasn’t changed—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 198,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "To retrieve them and deliver them to Cecilus, Rowan headed for the far reaches beyond the Crystal Palace——",
+   "after": "To retrieve them and deliver them to Cecilus, Rowan headed for the far reaches beyond the Crystal Palace—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 202,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——A tremendous impact plummeted straight from above, its ferocious destructive force caving the main avenue into a circular crater.",
+   "after": "—A tremendous impact plummeted straight from above, its ferocious destructive force caving the main avenue into a circular crater."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 210,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“And who might you be——”",
+   "after": "“And who might you be—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 211,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Iris.”",
+   "after": "“—Iris.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 218,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Closing one eye before the woman making her earnest plea——Iris——Rowan adjusted his grip on his sword.",
+   "after": "Closing one eye before the woman making her earnest plea—Iris—Rowan adjusted his grip on his sword."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 220,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Which meant——",
+   "after": "Which meant—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch038_final.md",
+   "block": 221,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——The path to the Heavenly Sword remains steep indeed. Yours truly shall cut you down and press on ahead.”",
+   "after": "“—The path to the Heavenly Sword remains steep indeed. Yours truly shall cut you down and press on ahead.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch042_final.md",
+   "block": 196,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“From the look of things, did you swallow something bad? —You really are a handful.”",
+   "after": "“By the look of things, did you put something bad in your mouth? —Really, you are such a handful.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch049_final.md",
+   "block": 48,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch050_final.md",
+   "block": 41,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——gh.”",
+   "after": "“—gh.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch051_final.md",
+   "block": 33,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!!”",
+   "after": "“—Hk!!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch051_final.md",
+   "block": 174,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk.”",
+   "after": "“—Hkk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch053_final.md",
+   "block": 93,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch053_final.md",
+   "block": 144,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch053_final.md",
+   "block": 209,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch053_final.md",
+   "block": 303,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch053_final.md",
+   "block": 336,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch053_final.md",
+   "block": 368,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch053_final.md",
+   "block": 381,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch054_final.md",
+   "block": 319,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“——Hkk?!”*",
+   "after": "*“—Hkk?!”*"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch055_final.md",
+   "block": 72,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“O-Ooooh——!!”",
+   "after": "“O-Ooooh—!!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch055_final.md",
+   "block": 84,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“——Hkk!!”*",
+   "after": "*“—Hkk!!”*"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch055_final.md",
+   "block": 111,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch055_final.md",
+   "block": 140,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch055_final.md",
+   "block": 333,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch055_final.md",
+   "block": 350,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch056_final.md",
+   "block": 145,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 1,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Sphinx was a failed product of the Witch of Greed’s research into immortality.",
+   "after": "—Sphinx was a failed product of the Witch of Greed’s research into immortality."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 11,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Idiot.”",
+   "after": "“—Idiot.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 14,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Jamal——!”",
+   "after": "“Jamal—!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 20,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Tch.”",
+   "after": "“—Tch.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 29,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Tch, match my timing, I suppose, Spica!”",
+   "after": "“—Tch, match my timing, I suppose, Spica!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 33,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "With all four sides blocked by the pair’s coordination, there was nothing Sphinx could do——only, that was not how it went.",
+   "after": "With all four sides blocked by the pair’s coordination, there was nothing Sphinx could do—only, that was not how it went."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 40,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Uh!”",
+   "after": "“—Uh!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 50,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“What is the matter? Your partner has plenty of spirit, yet you——”",
+   "after": "“What is the matter? Your partner has plenty of spirit, yet you—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 61,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Tch, you bastard!”",
+   "after": "“—Tch, you bastard!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 63,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——For Subaru had already bitten open the poison packet hidden against his back teeth and was in the very middle of tasting the hellish agony that led to *death*.",
+   "after": "—For Subaru had already bitten open the poison packet hidden against his back teeth and was in the very middle of tasting the hellish agony that led to *death*."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 65,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Uah-uh——?!”",
+   "after": "“Uah-uh—?!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 73,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Even so, it genuinely had meaning. It was necessary. ——This was the optimal move.",
+   "after": "Even so, it genuinely had meaning. It was necessary. —This was the optimal move."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 78,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Natsuki Subaru expired. ——Just as he had already done countless times in this final battle, once again.",
+   "after": "Natsuki Subaru expired. —Just as he had already done countless times in this final battle, once again."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 80,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——For the first several years, Sphinx’s journey of inquiry was fraught with extreme hardship.",
+   "after": "—For the first several years, Sphinx’s journey of inquiry was fraught with extreme hardship."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 95,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Since being summoned to another world, what was Natsuki Subaru’s most frequent cause of death?",
+   "after": "—Since being summoned to another world, what was Natsuki Subaru’s most frequent cause of death?"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 101,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Bring everyone back safe.”",
+   "after": "“—Bring everyone back safe.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 105,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——If the Empire was going to force *death* on him, he would bat it away no matter what it took.",
+   "after": "—If the Empire was going to force *death* on him, he would bat it away no matter what it took."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 108,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Gah, gyuh!”",
+   "after": "“—Gah, gyuh!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 110,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Yet the lethal torment he had been tasting a literal instant ago, along with the angry roars and sobbing voices that inflicted even greater pain on Subaru than that torment, vanished into the distance. ——Return by Death.",
+   "after": "Yet the lethal torment he had been tasting a literal instant ago, along with the angry roars and sobbing voices that inflicted even greater pain on Subaru than that torment, vanished into the distance. —Return by Death."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 113,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Idiot.”",
+   "after": "“—Idiot.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 120,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Tch.”",
+   "after": "“—Tch.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 125,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——An update to the Return by Death point.",
+   "after": "—An update to the Return by Death point."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 134,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Those blocks, shaped through trial and error, had been viewed from every angle in pursuit of a better finished form. They crumbled without leaving a trace behind. ——No, he smashed them.",
+   "after": "Those blocks, shaped through trial and error, had been viewed from every angle in pursuit of a better finished form. They crumbled without leaving a trace behind. —No, he smashed them."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 139,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Nope, you’re not mistaken.”",
+   "after": "“—Nope, you’re not mistaken.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 147,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Though Sphinx is now called a Witch, for several hundred years after her birth she possessed nothing resembling the power worthy of that title.",
+   "after": "—Though Sphinx is now called a Witch, for several hundred years after her birth she possessed nothing resembling the power worthy of that title."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 159,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Could a being meant to inherit the mantle of the Witch of Greed truly use only magic of this paltry level?",
+   "after": "—Could a being meant to inherit the mantle of the Witch of Greed truly use only magic of this paltry level?"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 161,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Idiot.”",
+   "after": "“—Idiot.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 170,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Got it, in fact!”",
+   "after": "“—Got it, in fact!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 176,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "To intercept Spica, Sphinx would loose ten beams of light from the fingers of both hands. ——Which was why, before she could, Subaru scooped up the sword Jamal had dropped and hurled it.",
+   "after": "To intercept Spica, Sphinx would loose ten beams of light from the fingers of both hands. —Which was why, before she could, Subaru scooped up the sword Jamal had dropped and hurled it."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 180,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Uh!”",
+   "after": "“—Uh!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 212,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“There was one matter requiring confirmation. ——You over there: you are Emperor Vincent Vollachia, are you not?”",
+   "after": "“There was one matter requiring confirmation. —You over there: you are Emperor Vincent Vollachia, are you not?”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 217,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“I have no intention of falsifying my name or station to a base brigand such as yourself. ——Indeed, I am Vincent Vollachia, Emperor of this Empire.”",
+   "after": "“I have no intention of falsifying my name or station to a base brigand such as yourself. —Indeed, I am Vincent Vollachia, Emperor of this Empire.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 225,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Priscilla Barielle, or perhaps Priska Benedict.”",
+   "after": "“—Priscilla Barielle, or perhaps Priska Benedict.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 238,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——You are her elder brother, are you not? Certainty required.”",
+   "after": "“—You are her elder brother, are you not? Certainty required.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 241,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Even after becoming able to use magic herself, Sphinx’s way of life did not drastically change.",
+   "after": "—Even after becoming able to use magic herself, Sphinx’s way of life did not drastically change."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 246,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——The first hundred years were spent learning what the Witch of Greed was.",
+   "after": "—The first hundred years were spent learning what the Witch of Greed was."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 250,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——The next hundred years were aimed at supplementing what was lacking of the Witch of Greed within herself.",
+   "after": "—The next hundred years were aimed at supplementing what was lacking of the Witch of Greed within herself."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 254,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Yet this attempt, too, proved difficult over the course of a century, and foundered.",
+   "after": "—Yet this attempt, too, proved difficult over the course of a century, and foundered."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 261,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "And so Sphinx decided. ——She would drastically change her methods from everything she had done thus far.",
+   "after": "And so Sphinx decided. —She would drastically change her methods from everything she had done thus far."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 263,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Abel and Priscilla were brother and sister.",
+   "after": "—Abel and Priscilla were brother and sister."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 269,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——No. Strictly speaking, because she *had been* imperial royalty.",
+   "after": "—No. Strictly speaking, because she *had been* imperial royalty."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 274,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "By rights, in the Vollachian Empire, those with a claim to the imperial throne had to slaughter one another until only one remained before an Emperor could be chosen. ——Abel had violated that rule.",
+   "after": "By rights, in the Vollachian Empire, those with a claim to the imperial throne had to slaughter one another until only one remained before an Emperor could be chosen. —Abel had violated that rule."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 289,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Speaking of cutting people down, that sword Priscilla’s always swinging around——”",
+   "after": "“Speaking of cutting people down, that sword Priscilla’s always swinging around—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 290,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Yang Sword Vollachia.”",
+   "after": "“—Yang Sword Vollachia.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 298,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Well, of course he did. ——She was former Vollachian royalty, a walking bombshell whose survival could threaten the Emperor’s reign if discovered, yet she strutted onto the public stage as a candidate in the Kingdom’s Royal Selection and, to top it all off, kept recklessly swinging around an imperial heirloom sword.",
+   "after": "Well, of course he did. —She was former Vollachian royalty, a walking bombshell whose survival could threaten the Emperor’s reign if discovered, yet she strutted onto the public stage as a candidate in the Kingdom’s Royal Selection and, to top it all off, kept recklessly swinging around an imperial heirloom sword."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 309,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Idiot.”",
+   "after": "“—Idiot.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 311,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "At Subaru and the others, whom he’d shoved out of the way to shield—or at Sphinx, who had mercilessly aimed at children? ——Or at Jamal himself, for narrowing their options afterward?",
+   "after": "At Subaru and the others, whom he’d shoved out of the way to shield—or at Sphinx, who had mercilessly aimed at children? —Or at Jamal himself, for narrowing their options afterward?"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 323,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“The intended targets avoided harm, it seems. However——”",
+   "after": "“The intended targets avoided harm, it seems. However—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 328,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Still, back at that camp right after he’d been blown away to the Vollachian Empire, Subaru had suffered awful treatment at Jamal’s hands. Right now, he forgave him. ——Jamal was, unmistakably, one of his comrades too.",
+   "after": "Still, back at that camp right after he’d been blown away to the Vollachian Empire, Subaru had suffered awful treatment at Jamal’s hands. Right now, he forgave him. —Jamal was, unmistakably, one of his comrades too."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 330,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Got it, in fact!”",
+   "after": "“—Got it, in fact!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 336,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Ten swords of light came into being——and straight into them, Subaru hurled Jamal’s sword.",
+   "after": "Ten swords of light came into being—and straight into them, Subaru hurled Jamal’s sword."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 338,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Uh!”",
+   "after": "“—Uh!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 350,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——No, there is no need to go out of my way to state it. Verification required.”",
+   "after": "“—No, there is no need to go out of my way to state it. Verification required.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 356,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“There was one matter requiring confirmation. You over there——”",
+   "after": "“There was one matter requiring confirmation. You over there—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 357,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——This guy’s Vincent Vollachia, Emperor of this country. And yeah, he’s definitely Priscilla’s big brother.”",
+   "after": "“—This guy’s Vincent Vollachia, Emperor of this country. And yeah, he’s definitely Priscilla’s big brother.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 362,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——And earning back every bit of that overhead, Spica pounced on Sphinx.",
+   "after": "—And earning back every bit of that overhead, Spica pounced on Sphinx."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 370,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Are you surprised? Inexperience in martial arts was also among the causes of my defeat in the Demi-Human War. Taking that into account, I resolved to learn them from the ground up. Though——”",
+   "after": "“Are you surprised? Inexperience in martial arts was also among the causes of my defeat in the Demi-Human War. Taking that into account, I resolved to learn them from the ground up. Though—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 377,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Uuh, ah-uh!”",
+   "after": "“—Uuh, ah-uh!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 382,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Sphinx had seized Spica’s right sleeve, sealing off her retreat. ——An instant later, the girl’s and the Witch’s gazes collided, and an ultra-close-quarters battle at arm’s reach began.",
+   "after": "Sphinx had seized Spica’s right sleeve, sealing off her retreat. —An instant later, the girl’s and the Witch’s gazes collided, and an ultra-close-quarters battle at arm’s reach began."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 392,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Wait, Natsuki Subaru. If you move recklessly——”",
+   "after": "“Wait, Natsuki Subaru. If you move recklessly—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 396,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Hah——!”",
+   "after": "“Hah—!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 400,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Wha—”",
+   "after": "“—Wha—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 406,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Spilling a pained groan, Spica dropped to one knee as a beam of white light pierced her left thigh. ——Loosed from the golden right eye of the corpse soldier Sphinx, whose hands were both occupied.",
+   "after": "Spilling a pained groan, Spica dropped to one knee as a beam of white light pierced her left thigh. —Loosed from the golden right eye of the corpse soldier Sphinx, whose hands were both occupied."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 408,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Spica——whoaah?!”",
+   "after": "“Spica—whoaah?!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 412,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Why are you smiling?”",
+   "after": "“—Why are you smiling?”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 417,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Minya!”",
+   "after": "“—Minya!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 420,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Reflection, required.”",
+   "after": "“—Reflection, required.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 425,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Subaru was a Spirit Arts user contracted to the adorable, capable Beatrice.",
+   "after": "—Subaru was a Spirit Arts user contracted to the adorable, capable Beatrice."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 435,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "So this was the best outcome for everyone to survive and move forward——Subaru took the place of Spica’s left leg, charging toward Sphinx.",
+   "after": "So this was the best outcome for everyone to survive and move forward—Subaru took the place of Spica’s left leg, charging toward Sphinx."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 440,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Tch.”",
+   "after": "“—Tch.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 442,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "She intended to blow her own head off in suicide and reset the board. ——If she killed herself here and carried back the knowledge of Subaru’s group, Sphinx would never appear before them again.",
+   "after": "She intended to blow her own head off in suicide and reset the board. —If she killed herself here and carried back the knowledge of Subaru’s group, Sphinx would never appear before them again."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 445,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Idiooot!!”",
+   "after": "“—Idiooot!!”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 454,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Even so, losing her left arm still left Sphinx able to do the exact same thing with her remaining right hand. ——No, she *could* have, had there not been that split-second pause with Beatrice.",
+   "after": "Even so, losing her left arm still left Sphinx able to do the exact same thing with her remaining right hand. —No, she *could* have, had there not been that split-second pause with Beatrice."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 457,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Though there might in fact have been some danger in it. ——Jamal’s sword had packed far too much force to call it a simple pass.",
+   "after": "Though there might in fact have been some danger in it. —Jamal’s sword had packed far too much force to call it a simple pass."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 473,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Jiwald.”",
+   "after": "“—Jiwald.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 474,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "The next instant, a hair’s breadth before Spica’s fingers could reach, Sphinx’s crystallizing face vanished——a fired beam of white light blew the Witch’s head away, shattering their plan.",
+   "after": "The next instant, a hair’s breadth before Spica’s fingers could reach, Sphinx’s crystallizing face vanished—a fired beam of white light blew the Witch’s head away, shattering their plan."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 477,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "And the one who had done it was——,",
+   "after": "And the one who had done it was—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 483,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Combat required,” the voices said as one.",
+   "after": "“—Combat required,” the voices said as one."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 486,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Intervening in the Demi-Human War had been extraordinarily convenient for Sphinx.",
+   "after": "—Intervening in the Demi-Human War had been extraordinarily convenient for Sphinx."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 492,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——The Sacrament of the Immortal King, too, was a forbidden art she had succeeded in reproducing thanks to the Demi-Human Alliance.",
+   "after": "—The Sacrament of the Immortal King, too, was a forbidden art she had succeeded in reproducing thanks to the Demi-Human Alliance."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 499,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Yet having at last moved a situation that had not budged for over three hundred and fifty years, Sphinx, too, had perhaps grown greedy. ——She was reunited with a threat she had forgotten.",
+   "after": "Yet having at last moved a situation that had not budged for over three hundred and fifty years, Sphinx, too, had perhaps grown greedy. —She was reunited with a threat she had forgotten."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 501,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——In the end, Sphinx would be defeated by that disciple of the Witch of Greed.",
+   "after": "—In the end, Sphinx would be defeated by that disciple of the Witch of Greed."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 512,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——The newly arrived Sphinxes had subdued Subaru’s group—who had struggled just to corner a single Sphinx—in less than a minute.",
+   "after": "—The newly arrived Sphinxes had subdued Subaru’s group—who had struggled just to corner a single Sphinx—in less than a minute."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 527,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "That wasn’t thanks to some extraordinary swordsmanship blossoming in Abel at the eleventh hour——it was because the Sphinxes were deliberately keeping Abel alive.",
+   "after": "That wasn’t thanks to some extraordinary swordsmanship blossoming in Abel at the eleventh hour—it was because the Sphinxes were deliberately keeping Abel alive."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 534,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——You are Vollachian royalty, and your Yang Sword was a threat. Caution required.”",
+   "after": "“—You are Vollachian royalty, and your Yang Sword was a threat. Caution required.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 537,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "The Yang Sword Vollachia that Sphinx was wary of——it was the Empire’s supreme treasure, holding immense power. Subaru, too, had seen the Yang Sword’s extraordinary power with his own eyes.",
+   "after": "The Yang Sword Vollachia that Sphinx was wary of—it was the Empire’s supreme treasure, holding immense power. Subaru, too, had seen the Yang Sword’s extraordinary power with his own eyes."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 539,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Priscilla Barielle. Or perhaps Priska Benedict.”",
+   "after": "“—Priscilla Barielle. Or perhaps Priska Benedict.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 545,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Tch.”",
+   "after": "“—Tch.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 559,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Reflection required.”",
+   "after": "“—Reflection required.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 571,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Reflection required.”",
+   "after": "“—Reflection required.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 577,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Tedious.”",
+   "after": "“—Tedious.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 584,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "The Sphinxes pinning Subaru and Spica each raised a single finger. ——And pressed those raised fingers against the backs of Subaru’s and Spica’s heads as they hauled them up.",
+   "after": "The Sphinxes pinning Subaru and Spica each raised a single finger. —And pressed those raised fingers against the backs of Subaru’s and Spica’s heads as they hauled them up."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 591,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Protectiveness and affection are difficult things to handle. Even you, who stand at the pinnacle of the Empire, are no exception. ——Exertion required.”",
+   "after": "“Protectiveness and affection are difficult things to handle. Even you, who stand at the pinnacle of the Empire, are no exception. —Exertion required.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 595,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Cur.”",
+   "after": "“—Cur.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 597,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "In that instant, light kindled at Sphinx’s fingertips. ——Not only on the one aiming at Abel, but on the fingers pressed against the backs of Subaru’s and Spica’s heads as well.",
+   "after": "In that instant, light kindled at Sphinx’s fingertips. —Not only on the one aiming at Abel, but on the fingers pressed against the backs of Subaru’s and Spica’s heads as well."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 598,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——He had been waiting for that vicious choice from the Witch.",
+   "after": "—He had been waiting for that vicious choice from the Witch."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 601,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "A split second before the lethal light could fire, Subaru forgot his pain and screamed. At that, one of the bewildered Sphinxes vanished from the spot. ——Dragged along as company in Spica’s warp.",
+   "after": "A split second before the lethal light could fire, Subaru forgot his pain and screamed. At that, one of the bewildered Sphinxes vanished from the spot. —Dragged along as company in Spica’s warp."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 610,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——Having warped, Spica had cut straight into the line of fire of the Sphinx firing her spell at Abel, making that beam of light shoot straight through the Sphinx restraining her.",
+   "after": "—Having warped, Spica had cut straight into the line of fire of the Sphinx firing her spell at Abel, making that beam of light shoot straight through the Sphinx restraining her."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 611,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“This is——”",
+   "after": "“This is—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 619,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Draw blade, Yang Sword Vollachia.”",
+   "after": "“—Draw blade, Yang Sword Vollachia.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 624,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——You were not supposed to possess that.”",
+   "after": "“—You were not supposed to possess that.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 625,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Fool. ——When did I ever once utter that I had relinquished the Yang Sword?”",
+   "after": "“Fool. —When did I ever once utter that I had relinquished the Yang Sword?”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 629,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“You underestimated them. ——The stratagems of my two tacticians.”",
+   "after": "“You underestimated them. —The stratagems of my two tacticians.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 631,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——The next instant, clutching the Yang Sword, Abel kicked off the ground and flew.",
+   "after": "—The next instant, clutching the Yang Sword, Abel kicked off the ground and flew."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 634,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——The Yang Sword cuts what I decree it shall cut, and burns what I decree it shall burn.”",
+   "after": "“—The Yang Sword cuts what I decree it shall cut, and burns what I decree it shall burn.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 638,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 640,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "Though the Witch had retreated with swift footwork, a single lock of her peach-colored hair had been clipped by the flash of the Yang Sword——and in an instant, Sphinx’s entire body burst into flames.",
+   "after": "Though the Witch had retreated with swift footwork, a single lock of her peach-colored hair had been clipped by the flash of the Yang Sword—and in an instant, Sphinx’s entire body burst into flames."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 642,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "——The Yang Sword Vollachia had been decreed to burn the Witch Sphinx to ashes.",
+   "after": "—The Yang Sword Vollachia had been decreed to burn the Witch Sphinx to ashes."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 651,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“For this counsel. ——Well done, Chisha Gold.”",
+   "after": "“For this counsel. —Well done, Chisha Gold.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch068_final.md",
+   "block": 91,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch068_final.md",
+   "block": 251,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch069_final.md",
+   "block": 6,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch069_final.md",
+   "block": 47,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch069_final.md",
+   "block": 68,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch069_final.md",
+   "block": 146,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk.”",
+   "after": "“—Hkk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch069_final.md",
+   "block": 164,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk.”",
+   "after": "“—Hkk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch069_final.md",
+   "block": 176,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“——Ah.”*",
+   "after": "*“—Ah.”*"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch071_final.md",
+   "block": 101,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch071_final.md",
+   "block": 107,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch071_final.md",
+   "block": 287,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch071_final.md",
+   "block": 301,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Huh?”",
+   "after": "“—Huh?”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch072_final.md",
+   "block": 143,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch072_final.md",
+   "block": 217,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch073_final.md",
+   "block": 50,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch073_final.md",
+   "block": 104,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch003_final.md",
+   "block": 85,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch003_final.md",
+   "block": 121,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch004_final.md",
+   "block": 128,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch004_final.md",
+   "block": 230,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch004_final.md",
+   "block": 236,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch005_final.md",
+   "block": 16,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch005_final.md",
+   "block": 22,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch005_final.md",
+   "block": 304,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch011_final.md",
+   "block": 333,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“I’m starting, Teacher. —So that I can be me.”",
+   "after": "“I’m startin’, Teacher. —So that I can be me.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch013_final.md",
+   "block": 9,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch013_final.md",
+   "block": 48,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch013_final.md",
+   "block": 79,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk.”",
+   "after": "“—Hkk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch019_final.md",
+   "block": 48,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“I’m telling you, this is no time for jokes!”",
+   "after": "“I’m telling you, this is no damn time for jokes!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch019_final.md",
+   "block": 313,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Hey, what are we doing with these guys? …We killing all of ’em?”",
+   "after": "“Hey, what’re we doin’ with these guys? …We killin’ ’em all?”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch024_final.md",
+   "block": 135,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Not nearly as much as Flam-chan, who was carrying Fanged Onii-san and Teacher-san~. Besides, with Sword Saint-san and the Witch fighting, the Witchbeast-chans don’t seem to have time for us anyway~”",
+   "after": "“Not nearly as much as Flam-chan, who was carrying Fanged Onii-san and Sensei-san~. Besides, with Sword Saint-san and the Witch fighting, the Witchbeast-chans don’t seem to have time for us anyway~”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch027_final.md",
+   "block": 297,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“—It is all right, Grandfather. When she passed away, Grandmother was not the Sword Saint. Therefore, the Sword Saint did not lose.”*",
+   "after": "*“—It is all right, Grandfather. When she passed away, Grandmother was not the Sword Saint. So the Sword Saint did not lose.”*"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch028_final.md",
+   "block": 98,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“Because the Sword Saint must not lose. Father told me so.”*",
+   "after": "*“Because the Sword Saint must never lose. That is what Father told me.”*"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch028_final.md",
+   "block": 100,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“Therefore, you need not grieve; House Astrea is secure, Grandfather.”*",
+   "after": "*“So there is no need to grieve, Grandfather—House Astrea is safe.”*"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch028_final.md",
+   "block": 166,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“…With your way of doing things, I can’t get Louanna back.”",
+   "after": "“…Your way… can’t bring Louanna back.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch036_final.md",
+   "block": 124,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—It seems the bastard can turn back time that’s already passed. Doesn’t look like it’s for very long, though.”",
+   "after": "“—Seems the bastard can turn back time once it’s passed. Doesn’t look like it’s for all that long, though.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch036_final.md",
+   "block": 232,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—The one who put Reinhard’s mother to sleep was that bastard Reinhard, wasn’t it.”",
+   "after": "“—So the one who put Reinhard’s mother to sleep was Reinhard, that bastard?”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch038_final.md",
+   "block": 151,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Yes, of course. —Because I am Subaru-kun’s Rem.”",
+   "after": "“Yes, of course. —After all, I am Subaru-kun’s Rem.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch039_final.md",
+   "block": 202,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—It is a pleasure to meet you for the first time, Aldebaran-sama.”",
+   "after": "“—It is a pleasure to make your acquaintance, Aldebaran-sama.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch042_final.md",
+   "block": 46,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "““——Hk!””",
+   "after": "““—Hk!””"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch042_final.md",
+   "block": 237,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk”",
+   "after": "“—Hk”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch042_final.md",
+   "block": 244,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—If you’re a father yourself, keep your damn hands off kids!!”",
+   "after": "“—If you’re a father yourself, keep your damn hands off the kids!!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch042_final.md",
+   "block": 260,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“That makes me sound really bad. If you’re going to call me something that makes me sound bad anyway, call me this.”",
+   "after": "“That sounds awful. If you’re gonna give me an awful name anyway, call me this.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch042_final.md",
+   "block": 263,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—the Witch of Melancholy, Petra Leyte.”",
+   "after": "“—The Witch of Melancholy, Petra Leyte.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch044_final.md",
+   "block": 24,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——gh.”",
+   "after": "“—gh.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch044_final.md",
+   "block": 162,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—Old Man Rom! Tell Gaston and the rest to get back! That damn thing’s comin’!!”",
+   "after": "“—Old Man Rom! Pull Gaston and the others back! That thing’s coming!!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch045_final.md",
+   "block": 16,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ugh.”",
+   "after": "“—Ugh.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch045_final.md",
+   "block": 24,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—It’s coming out of my shadow!!”",
+   "after": "“—It’s comin’ out of my shadow!!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch045_final.md",
+   "block": 57,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch045_final.md",
+   "block": 75,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Nngh!”",
+   "after": "“—Nngh!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch045_final.md",
+   "block": 85,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch045_final.md",
+   "block": 103,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk!!”",
+   "after": "“—Hkk!!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch049_final.md",
+   "block": 2,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“——Hkk!!”*",
+   "after": "*“—Hkk!!”*"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch049_final.md",
+   "block": 136,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch049_final.md",
+   "block": 172,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch049_final.md",
+   "block": 186,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“——Ah.”*",
+   "after": "*“—Ah.”*"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch050_final.md",
+   "block": 84,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch050_final.md",
+   "block": 149,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk!”",
+   "after": "“—Hk!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch050_final.md",
+   "block": 317,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 61,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“No one can beat the you I created.”*",
+   "after": "*“—No one can beat the you I created.”*"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 277,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Compress Agony.”",
+   "after": "“—Compress Agony.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 289,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Territory expansion, matrix redefinition.”",
+   "after": "“—Territory expansion, matrix redefinition.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 304,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Territory expansion, matrix redefinition.”",
+   "after": "“—Territory expansion, matrix redefinition.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 312,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Territory expansion, matrix redefinition.”",
+   "after": "“—Territory expansion, matrix redefinition.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 325,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Territory expansion, matrix redefinition.”",
+   "after": "“—Territory expansion, matrix redefinition.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch056_final.md",
+   "block": 492,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—I think I might’ve figured out Al-san’s weakness.”",
+   "after": "“—I think I might have figured out Al-san’s weakness.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch056_final.md",
+   "block": 562,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Rigel. —Natsuki Rigel!!”",
+   "after": "“Rigel. —It’s Natsuki Rigel!!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch057_final.md",
+   "block": 4,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—There is something I would like to bring to your attention, and something for which I must ask your cooperation.”",
+   "after": "“—There is something I must bring to your attention, and a matter in which I must ask for your cooperation.”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch057_final.md",
+   "block": 33,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—Roy!! If you’re out there, come! Eat me… eat my *name*!!”",
+   "after": "“—Roy!! If you’re here, come out! Eat me… eat my *name*!!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch059_final.md",
+   "block": 56,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Whoa, whoa, you’re way too jumpy. I was just makin’ small talk.”",
+   "after": "“Whoa, whoa, talk about jumpy. I was just makin’ small talk.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch001_final.md",
+   "block": 33,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——No, I think I understand what you’re saying, Felt-chan.”",
+   "after": "“—No, I think I understand what you’re saying, Felt-chan.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch001_final.md",
+   "block": 82,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——In that case, perhaps I shall accompany you. We could not become friends, true, yet allow me to show you the effects of my Divine Protection of Tea Ceremony.”",
+   "after": "“—In that case, perhaps I shall accompany you. We could not become friends, true, yet allow me to show you the effects of my Divine Protection of Tea Ceremony.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch001_final.md",
+   "block": 205,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Good grief, what an extraordinary turn of events. Never in my life did I imagine I’d find myself making small talk with the Sword Saint like this.”",
+   "after": "“—Good grief, what an extraordinary turn of events. Never in my life did I imagine I’d find myself making small talk with the Sword Saint like this.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch015_final.md",
+   "block": 143,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch015_final.md",
+   "block": 156,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hk.”",
+   "after": "“—Hk.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch018_final.md",
+   "block": 173,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah”",
+   "after": "“—Ah”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch018_final.md",
+   "block": 226,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah”",
+   "after": "“—Ah”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch018_final.md",
+   "block": 261,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah”",
+   "after": "“—Ah”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch027_final.md",
+   "block": 1,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—How do you suppose one might pull off an escape from the castle?”",
+   "after": "“—How do you suppose one would go about successfully breaking out of the castle?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch028_final.md",
+   "block": 170,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "—I still want to play at being a knight, do I?",
+   "after": "—Do I still want to play the knight?"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch032_final.md",
+   "block": 115,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—The wind of lies is blowing.”",
+   "after": "“—A wind of lies is blowing.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch033_final.md",
+   "block": 151,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“What are you mumbling about, I suppose? Come on, this way—don’t go getting lost, in fact.”",
+   "after": "“What are you mumbling about, I suppose? Come on, this way—don’t get lost, in fact.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 17,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Subaru-kun! No! Don’t die! Over here…let him come over here!”",
+   "after": "“—Subaru-kun! No! Don’t die! Over here…let him come over here!”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 23,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——‘That’s it,’ you say?”",
+   "after": "“—‘That’s it,’ you say?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 29,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Mama, thank you for everything. I love you more than anyone in the world.”",
+   "after": "“—Mama, thank you for everything. I love you more than anyone in the world.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 36,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——I am a Beloved Child whom Mama planted inside the Six Tongues.”",
+   "after": "“—I am a Beloved Child whom Mama planted inside the Six Tongues.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 37,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 62,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 87,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——The pattern where the enemy has a reason to keep Ferris alive.”",
+   "after": "“—The pattern where the enemy has a reason to keep Ferris alive.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 108,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——White Sheep-chan, there’s a plan I want you to hear out. Whether we can pull it off depends on you, White Sheep-chan, so I want your opinion.”",
+   "after": "“—White Sheep-chan, there’s a plan I want you to hear out. Whether we can pull it off depends on you, White Sheep-chan, so I want your opinion.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 123,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Then what if we set up a situation where they have no choice but to believe you?”",
+   "after": "“—Then what if we set up a situation where they have no choice but to believe you?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 132,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——When we run into a Beloved Child, you stab me with that knife. If we go that far, wouldn’t that pile on a whole lot of credibility?”",
+   "after": "“—When we run into a Beloved Child, you stab me with that knife. If we go that far, wouldn’t that pile on a whole lot of credibility?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 139,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Please wait!”",
+   "after": "“—Please wait!”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 162,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——I don’t like this power. I hate it. Because I feel like I’m trampling on everyone around me and using them for my own sake.”",
+   "after": "“—I don’t like this power. I hate it. Because I feel like I’m trampling on everyone around me and using them for my own sake.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 176,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——There’s a girl I’m crazy in love with, so I’m not gonna die for you, White Sheep-chan.”",
+   "after": "“—There’s a girl I’m crazy in love with, so I’m not gonna die for you, White Sheep-chan.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 188,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——It’s Ferris. I’m banking on him.”",
+   "after": "“—It’s Ferris. I’m banking on him.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 206,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Melty Pristis. That is my name.”",
+   "after": "“—Melty Pristis. That is my name.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 213,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Gah, ah, guh…”",
+   "after": "“—Gah, ah, guh…”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 227,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——I’ve chosen, too. To make my own wish come true.”",
+   "after": "“—I’ve chosen, too. To make my own wish come true.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 251,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Still, that would cause trouble for Mama.”",
+   "after": "“—Still, that would cause trouble for Mama.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 261,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Don’t die, you idiot!! What are you thinking, stop messing around!!”",
+   "after": "“—Don’t die, you idiot!! What are you thinking, stop messing around!!”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch035_final.md",
+   "block": 263,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Ah.”",
+   "after": "“—Ah.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch046_final.md",
+   "block": 209,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "*“—I wish to name Heinkel Astrea-sama, a member of the Sword Saint’s lineage who overcame the Dragon’s Blood poured upon his body and became an immortal knight, as my knight.”*",
+   "after": "*“—I wish to name Heinkel Astrea-sama—a member of the Sword Saint’s lineage who overcame the Dragon’s Blood poured upon his body and became an immortal knight—as my knight.”*"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch050_final.md",
+   "block": 177,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“—! Get back——!!”",
+   "after": "“—! Get back—!!”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch050_final.md",
+   "block": 211,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“——Hkk”",
+   "after": "“—Hkk”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch050_final.md",
+   "block": 228,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Subaru——!!”",
+   "after": "“Subaru—!!”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch050_final.md",
+   "block": 236,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Suba——”",
+   "after": "“Suba—”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch050_final.md",
+   "block": 259,
+   "findings": [
+    "repeated line now matches its other occurrence"
+   ],
+   "before": "“Ah, aah, aaaaaah——!!”",
+   "after": "“Ah, aah, aaaaaah—!!”"
+  }
+ ]
+}

@@ -126,7 +126,7 @@ Even so, if anyone had the right, it would be one of Abel, Yorna, or Al.
 
 So—
 
-“I want to respect how Al feels about wanting to read the Tome of the Dead. I’m taking him to the Pleiades Watchtower. …That’s what I can do for Al, and for Priscilla.”
+“I want to respect Al’s desire to read the Tome of the Dead. I’m taking him to the Pleiades Watchtower. …That’s what I can do for Al, and for Priscilla.”
 
 It was easy enough to imagine that Priscilla wouldn’t want her own Tome of the Dead to be read.
 

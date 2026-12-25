@@ -14,13 +14,13 @@ Felt knew that troubled look of his by heart, and she knew just as well that whe
 
 And the talk he wanted to steer her into here was—
 
-“All right, all right, all right. Then I will tell you neither to watch from the rear nor to cower in some corner. —You shall follow the helmeted bastard’s tracks, each in turn.”
+“All right, all right, all right. Then I will tell you neither to watch from the rear nor to cower in some corner. —You shall follow the Helmet Bastard’s tracks, each in turn.”
 
-“…You want me tailin’ Helmet-bastard? What’s the point o’ that?”
+“…You want me tailin’ Helmet Bastard? What’s the point o’ that?”
 
 “I want his position in the woods pinned down as closely as we can, and once a squad clashes with him and gets broken through, I want you gathering the survivors to form an ambush from behind.”
 
-She understood what Old Man Rom’s strategy was: hound Helmet-bastard relentlessly, seal off every escape, and surround and crush him. She understood that to do it, five hundred people would be split into squad after squad, and that the first squads to make contact might end up as sacrificial pawns.
+She understood what Old Man Rom’s strategy was: hound Helmet Bastard relentlessly, seal off every escape, and surround and crush him. She understood that to do it, five hundred people would be split into squad after squad, and that the first squads to make contact might end up as sacrificial pawns.
 
 And she understood that it put Felt in the position of knowing all that—and being unable to step in.
 
@@ -60,11 +60,11 @@ At the final moment, when Old Man Rom snapped shut the lid of the Conversation M
 
 Those had been Camberley’s words, spoken with blood leaking from every orifice on his face.
 
-She had plenty she wanted to say about the battered state he was in, but Felt snatched the Metia from his hand, left him in the care of the allies she had freed from the restraints of Helmet-bastard and his crew, and ran.
+She had plenty she wanted to say about the battered state he was in, but Felt snatched the Metia from his hand, left him in the care of the allies she had freed from the restraints of Helmet Bastard and his crew, and ran.
 
 And running faster than she ever had in her life, the instant she burst out of the woods, she stumbled straight onto it.
 
-—The sight of Old Man Rom drawing the Divine Dragon’s aim onto himself, Helmet-bastard and all.
+—The sight of Old Man Rom drawing the Divine Dragon’s aim onto himself, Helmet Bastard and all.
 
 “—Don’t screw with me!!”
 
@@ -82,11 +82,11 @@ An empty stretch of open field with nobody on it was flattened by the sheer forc
 
 She had probably just ruined the scheme Old Man Rom had poured everything into, but that was fine, too.
 
-“I get a bad feelin’ and walk straight into this! Bein’ ready to die and bein’ eager to get yourself killed are two completely different things! Old Man Rom, you damn fool!!”
+“I had a bad feeling, and sure enough, look what you pull! Bein’ ready to die and wantin’ to die at the drop of a hat are two totally different things! You damn idiot, Old Man Rom!!”
 
 Roaring out the fury surging up in her chest, Felt clenched her teeth hard.
 
-Old Man Rom and Helmet-bastard—obscured from view for a split second, two men who had probably been playing some mind game far over Felt’s head—stared at her, utterly dumbfounded.
+Old Man Rom and Helmet Bastard—obscured from view for a split second, two men who had probably been playing some mind game far over Felt’s head—stared at her, utterly dumbfounded.
 
 Serves ’em right, Felt thought, eyes humiliatingly wet with tears even as she refused to let her expression falter.
 
@@ -160,7 +160,7 @@ In short, the tables had turned.
 
 “Please accept my humblest apologies for such grave disrespect toward a person of noble standing, Felt-sama.”
 
-“I ain’t the noble type. …Why the hell are you taggin’ along with Helmet-bastard?”
+“I ain’t the noble type. …Why the hell are you taggin’ along with Helmet Bastard?”
 
 “Isn’t obeying the scariest person in the room the most natural thing in the world~?”
 
@@ -324,11 +324,11 @@ Which meant—
 
 “—Look at me.”
 
-The instant she spoke that command, the contrast between Helmet-bastard and the shinobi maid, who eyed her with suspicion, and Volcanica—no, the Divine Dragon, who snapped his head around as if jerked by a string—was unmistakable.
+The instant she spoke that command, the contrast between Helmet Bastard and the shinobi maid, who eyed her with suspicion, and Volcanica—no, the Divine Dragon, who snapped his head around as if jerked by a string—was unmistakable.
 
 The Divine Dragon’s reaction was dead-certain proof that he had felt a compulsion in Felt’s words, or a sense that they were hard to ignore, that nobody else had.
 
-And that was also the one and only counter to the time limit Old Man Rom had set on this battle beforehand—Helmet-bastard’s trump card of summoning the Divine Dragon to the field.
+And that was also the one and only counter to the time limit Old Man Rom had set on this battle beforehand—Helmet Bastard’s trump card of summoning the Divine Dragon to the field.
 
 The moment she was sure it had worked, Felt shouted.
 
@@ -338,7 +338,7 @@ The moment she was sure it had worked, Felt shouted.
 
 “The Divine Dragon can’t ignore me! This is where we call it quits!”
 
-Helmet-bastard went speechless as she talked right over his head. Taking a small measure of satisfaction solely from his stunned reaction, Felt shifted her eyes past him to Old Man Rom.
+Helmet Bastard went speechless as she talked right over his head. Taking a small measure of satisfaction solely from his stunned reaction, Felt shifted her eyes past him to Old Man Rom.
 
 Old Man Rom’s face went rigid, the deep creases across his weathered features furrowing deeper still.
 
@@ -356,7 +356,7 @@ Just like she said, Felt—who had actually talked it over—surely had far more
 
 “Hey, were you serious just now?”
 
-While Felt and Old Man Rom had their exchange, Helmet-bastard recovered from the shock and called up to the Divine Dragon’s face high above.
+While Felt and Old Man Rom had their exchange, Helmet Bastard recovered from the shock and called up to the Divine Dragon’s face high above.
 
 In answer, the Divine Dragon let out a long, heavy snort through his nostrils.
 
@@ -364,7 +364,7 @@ In answer, the Divine Dragon let out a long, heavy snort through his nostrils.
 
 “You’ve gotta be kiddin’ me, man…”
 
-Fiddling with the clasp of his helmet, Helmet-bastard let his shoulders slump at the Divine Dragon’s reply.
+Fiddling with the clasp of his helmet, Helmet Bastard let his shoulders slump at the Divine Dragon’s reply.
 
 Listening to the two of them talk, Felt had her own nagging sense that something was off—the Divine Dragon’s manner was obviously nothing like before—but she had no room to butt in about that right now.
 
@@ -386,7 +386,7 @@ Naturally, the culprit was the shinobi maid who had tied Felt up with thread in 
 
 *“—No dice, Yae. Pull that and I won’t let it slide.”*
 
-Cutting in for the tongue-tied Helmet-bastard, the Divine Dragon lowered his head slightly as he snarled his threat at the shinobi maid—Yae.
+Cutting in for the tongue-tied Helmet Bastard, the Divine Dragon lowered his head slightly as he snarled his threat at the shinobi maid—Yae.
 
 The Divine Dragon’s wrath carried enough pressure to make your skin feel scorched just from being glared at. Yet Yae bathed in it and glared calmly right back at the Dragon.
 
@@ -396,7 +396,7 @@ The Divine Dragon’s wrath carried enough pressure to make your skin feel scorc
 
 “Both of you, knock it off! Don’t start fightin’ each other—they’ll use it against us!”
 
-Breaking up the glaring match between Yae and the Divine Dragon, Helmet-bastard kept his guard up against Felt and Old Man Rom.
+Breaking up the glaring match between Yae and the Divine Dragon, Helmet Bastard kept his guard up against Felt and Old Man Rom.
 
 Truth be told, bound as she was, Felt couldn’t do a thing, but even now Old Man Rom hadn’t dropped the look of a man ready to pull something the second he saw an opening.
 
@@ -408,9 +408,9 @@ Recognizing that, Yae and the Divine Dragon both reined in their hostility for t
 
 *“Yeah, sorry. It ain’t like I’m bound by some compulsion or vow or restriction. I just genuinely hate the idea, no matter what. Feels like my ego’s gonna split in two.”*
 
-At Yae’s point, Helmet-bastard and the Divine Dragon reached an impasse.
+At Yae’s point, Helmet Bastard and the Divine Dragon reached an impasse.
 
-Helmet-bastard had his own line he wanted to hold, and it was Yae and the Divine Dragon’s place to go along with it, yet down at the root, it seemed, their wills weren’t completely aligned.
+Helmet Bastard had his own line he wanted to hold, and it was Yae and the Divine Dragon’s place to go along with it, yet down at the root, it seemed, their wills weren’t completely aligned.
 
 As things stood, this could still tip either way.
 
@@ -424,17 +424,17 @@ In that case—
 
 “————”
 
-As she spoke, Felt scrutinized every twitch of Helmet-bastard, whose expression she couldn’t see.
+As she spoke, Felt scrutinized every twitch of Helmet Bastard, whose expression she couldn’t see.
 
 Without a face to read, Felt had to scrape together every scrap of information—his breathing, the smallest shifts in his posture—and pour everything she had into seeing through him.
 
-There was a fatal hole in her argument, and she knew it herself. —Everything up to this point only held together because Helmet-bastard had happened to choose not to kill anyone.
+There was a fatal hole in her argument, and she knew it herself. —Everything up to this point only held together because Helmet Bastard had happened to choose not to kill anyone.
 
 If he broke that premise on a whim, Felt and her people were finished.
 
 Even with the Divine Dragon’s hands tied, just as Yae’s thread sat coiled around Felt’s throat, all five hundred of her allies would be strangled one after another until none were left.
 
-Helmet-bastard himself had to know that. Which was why Felt poured every ounce of her spirit into choosing her words, honing them, driving them straight into his soul so he wouldn’t take that plunge.
+Helmet Bastard himself had to know that. Which was why Felt poured every ounce of her spirit into choosing her words, honing them, driving them straight into his soul so he wouldn’t take that plunge.
 
 —To make him feel that keeping this fight going wasn’t worth the price.
 
@@ -446,7 +446,7 @@ Helmet-bastard himself had to know that. Which was why Felt poured every ounce o
 
 “—!”
 
-Felt caught the faint intake of breath, and sensed from Helmet-bastard’s movements that his eyes had widened at her proposal. Feeling a bite on the line, she resisted getting greedy and carefully reeled that glimmer of hope closer.
+Felt caught the faint intake of breath, and sensed from Helmet Bastard’s movements that his eyes had widened at her proposal. Feeling a bite on the line, she resisted getting greedy and carefully reeled that glimmer of hope closer.
 
 “Long as I’m with you bastards, my folks can’t make a move. Ain’t that the win condition you were gunnin’ for from the start?”
 
@@ -460,7 +460,7 @@ Felt caught the faint intake of breath, and sensed from Helmet-bastard’s movem
 
 Yae, who had tried to cut in, and the Divine Dragon, who had tried to refuse, both went quiet, weighing Felt’s words.
 
-While they did, Felt fixed her eyes squarely on Helmet-bastard, the one who—just like her—held the deciding voice here.
+While they did, Felt fixed her eyes squarely on Helmet Bastard, the one who—just like her—held the deciding voice here.
 
 “Well? Whether we keep goin’ is up to you.”
 
@@ -470,21 +470,21 @@ While they did, Felt fixed her eyes squarely on Helmet-bastard, the one who—ju
 
 “Still, it’s a fact I can’t afford to be fallin’ out with myself right now. I’m willin’ to take Missy Felt up on her hostage deal. On one condition—”
 
-Thinking deeply, Helmet-bastard spun out his words with quiet care. At the very end, his voice paused as if drawing out the suspense—and in that exact instant.
+Thinking deeply, Helmet Bastard spun out his words with quiet care. At the very end, his voice paused as if drawing out the suspense—and in that exact instant.
 
 “Uoooooh—!!”
 
-Slicing straight into the lull in the conversation, Old Man Rom let out a roar, thrust out both arms, and lunged at Helmet-bastard from behind.
+Slicing straight into the lull in the conversation, Old Man Rom let out a roar, thrust out both arms, and lunged at Helmet Bastard from behind.
 
-Thick arms locked around Helmet-bastard’s neck and waist from the rear, and just like Felt in Yae’s bonds, he was caught, leaving each side’s leader captured by the other—
+Thick arms locked around Helmet Bastard’s neck and waist from the rear, and just like Felt in Yae’s bonds, he was caught, leaving each side’s leader captured by the other—
 
 “—Dona.”
 
-In that instant, a left arm of stone conjured by Helmet-bastard’s chant slammed straight into Old Man Rom’s jaw.
+In that instant, a left arm of stone conjured by Helmet Bastard’s chant slammed straight into Old Man Rom’s jaw.
 
-The unexpected blow from Helmet-bastard, who had sprouted a prosthetic of rock from his missing arm, rattled Old Man Rom’s brains hard, and his massive frame crashed to the plain with a heavy thud.
+The unexpected blow from Helmet Bastard, who had sprouted a prosthetic of rock from his missing arm, rattled Old Man Rom’s brains hard, and his massive frame crashed to the plain with a heavy thud.
 
-Felt started forward on instinct, then remembered the feel of the thread at her neck and held back. Facing her, Helmet-bastard let out a sigh after knocking Old Man Rom flat.
+Felt started forward on instinct, then remembered the feel of the thread at her neck and held back. Facing her, Helmet Bastard let out a sigh after knocking Old Man Rom flat.
 
 “On the condition that you let just this one punch on the old man slide.”
 
@@ -566,9 +566,9 @@ For her part, Felt emerged from behind *Aldebaran* muttering under her breath. W
 
 It was tricky deciding how much to let her in on, yet Felt’s confusion about *Aldebaran* was only natural if she knew the Divine Dragon before the Tome of the Dead was installed. Ignoring her and letting her raise a racket would only make the road ahead harder, though—
 
-“You talk just like Big Bro over at Big Sis Emilia’s… or like you, Helmet-bastard.”
+“You talk just like Big Bro over at Big Sis Emilia’s… or like you, Helmet Bastard.”
 
-“…The agency decided the old act wasn’t sellin’, so he’s in the middle of a character crisis right now. Also, quit callin’ me ‘Helmet-bastard,’ all right? It’s Aldebaran.”
+“…The agency decided the old act wasn’t sellin’, so he’s in the middle of a character crisis right now. Also, quit callin’ me ‘Helmet Bastard,’ all right? It’s Aldebaran.”
 
 “Aldebaran? Wasn’t it shorter than that?”
 
@@ -620,7 +620,7 @@ The answer to Felt’s question—namely, Aldebaran’s destination—
 
 “…You pulled all this crazy crap just for that?”
 
-“Yeah, that’s right. I have to. —So that I can be myself.”
+“Yeah, that’s right. I have to. —So that I can be me.”
 
 Felt couldn’t possibly imagine what that act truly meant, and Aldebaran let the force of his words make clear he had no intention of helping her guess any further.
 

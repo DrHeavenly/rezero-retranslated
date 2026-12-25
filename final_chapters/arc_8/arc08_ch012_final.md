@@ -600,23 +600,23 @@ Saying that, Subaru slapped his knees firmly and stood up.
 
 Still without looking at Abel’s face, he walked slowly across the room toward the bed. Glancing past the bloodstained, rumpled sheets, Subaru reached into the fruit basket.
 
-Inside lay the ringa Abel had split in two and left behind. Its white cut surfaces were already beginning to brown from exposure to the air, but he picked it up all the same.
+Inside lay the appa Abel had split in two and left behind. Its white cut surfaces were already beginning to brown from exposure to the air, but he picked it up all the same.
 
 And then—
 
-“I’ll help you finish off that ringa you split in half.”
+“I’ll help you finish off that appa you split in half.”
 
-Tossing one half of the split ringa to Abel, Subaru bit into the remaining half.
+Tossing one half of the split appa to Abel, Subaru bit into the remaining half.
 
 The fruit gave a satisfying crunch, and sweet juice spread slowly through Subaru’s mouth. He looked at the face of Abel, who was still sitting on the floor.
 
-Catching the tossed ringa, Abel looked down at it and, after a brief hesitation, took a bite.
+Catching the tossed appa, Abel looked down at it and, after a brief hesitation, took a bite.
 
 The same crisp, satisfying crunch followed, and the sweet-tart flavor must have spread through his mouth, too.
 
 Likes and dislikes, hatred and affection—none of those had anything to do with how it tasted.
 
-Between two living people sharing a ringa, there was no difference in its flavor.
+Between two living people sharing an appa, there was no difference in its flavor.
 
 “Natsuki Subaru.”
 
@@ -628,15 +628,15 @@ Between two living people sharing a ringa, there was no difference in its flavor
 
 “—Yet I have need of your strength.”
 
-Saying so, Abel slowly rose to his feet. Still holding his partly eaten piece of ringa, he fixed his black eyes on Subaru.
+Saying so, Abel slowly rose to his feet. Still holding his partly eaten piece of appa, he fixed his black eyes on Subaru.
 
 He tucked all the uncharacteristic emotion he’d shown in this room away again behind his sense of himself as Emperor, though a faint trace still seeped into his eyes and voice.
 
 “I apologize for my many discourtesies, Knight of the Kingdom.”
 
-Seeing the Emperor of the Sacred Vollachia Empire bow his head like that, Subaru laughed.
+Seeing the Emperor of the Sacred Vollachian Empire bow his head like that, Subaru laughed.
 
-Laughing, he bit into the rest of his ringa and said,
+Laughing, he bit into the rest of his appa and said,
 
 “Well, I’m not apologizing for my many acts of insolence, Emperor of the Empire.”
 

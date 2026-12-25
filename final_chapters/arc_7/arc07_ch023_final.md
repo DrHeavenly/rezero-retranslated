@@ -130,7 +130,7 @@ He was right in the middle of speaking in all seriousness when Rem gave his ear 
 
 His eyes watered despite himself, and he scurried away. Then Subaru sidled up to Mizelda, who had been watching the exchange unfold.
 
-“Big Sister Mizelda, Rem-san is frightening me…”
+“Mizelda nee-sama, Rem-san is frightening me…”
 
 “Mm, do not weep, Natsumi. …Strangely enough, even knowing it is Subaru underneath, you look genuinely cute. Taritta, take notes from her.”
 
@@ -144,11 +144,11 @@ Where Shudraq styling brought out beauty through boldness and strength, what thi
 
 Once Subaru had set that direction for the troupe’s visual concept, doing Taritta and Kuna’s makeovers had been an absolute blast.
 
-“Why, Big Sister Taritta, your features are much younger than I expected! The makeup took to your skin wonderfully, and it’s lovely to play up your cute side once in a while.”
+“Why, Taritta nee-sama, your features are much younger than I expected! The makeup took to your skin wonderfully, and it’s lovely to play up your cute side once in a while.”
 
 “P-please do not tease me. In the first place, I could never look as cute as you do…”
 
-“Oh my, even that shy lack of confidence is downright adorable! Don’t you think so, Big Sister Mizelda?”
+“Oh my, even that shy lack of confidence is downright adorable! Don’t you think so, Mizelda nee-sama?”
 
 “Indeed—what a darling little sister she is.”
 

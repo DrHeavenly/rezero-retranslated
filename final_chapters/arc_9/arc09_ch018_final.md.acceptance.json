@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch018_jp.md",
   "source_sha256": "189a79168ea687f44401b6a468d9807a671a60a5bb7ca6f11186db99b1588341",
   "final_path": "final_chapters/arc_9/arc09_ch018_final.md",
-  "output_sha256": "db7c5659790fc4c9c01aa53803c92d45797ecfec9af54d4d0183539c3bd04df8",
+  "output_sha256": "a0ce6eeab86d74b13589892575f03b81252368a414886e35ce4845237ad8a230",
   "reference_sha256": "a3a48abb2e242a0ffac9ee74e6c581876b4bafcc2624429f0614771a76c6fefd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,45 @@
       "prior_run": "translations/work/arc09-ch018-neon-tasks-cont-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "db7c5659790fc4c9c01aa53803c92d45797ecfec9af54d4d0183539c3bd04df8",
+      "output_sha256": "609502fac4dfc68239cb7982ca4e6e96160f5bd2c4eaaabe27c33d5d412fbbe8",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        126,
+        235,
+        274
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "兜野郎 is “Helmet Bastard”",
+        "地竜 is “ground dragon”"
+      ],
+      "prior_receipt_sha256": "41ab27607ec5593cafcf449750756bd4edecc93e00ccd353fbaa18cee651c3bb"
+    },
+    {
+      "run": "R-20261225-consistency-3",
+      "applied_utc": "2026-12-25T19:17:21.512685+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "609502fac4dfc68239cb7982ca4e6e96160f5bd2c4eaaabe27c33d5d412fbbe8",
+      "output_sha256": "a0ce6eeab86d74b13589892575f03b81252368a414886e35ce4845237ad8a230",
+      "edits_sha256": "fc3ae94dbbb571bc389f2d73e11e806446203d79119e73940ddd4d0e88a94bd5",
+      "blocks": [
+        224
+      ],
+      "findings": [
+        "地竜 is “ground dragon”"
+      ],
+      "prior_receipt_sha256": "24a57f10e18ddba9b7db7f2a61ea90ae8e178f6d5f5543852149d63ffba7264b"
+    }
+  ]
 }

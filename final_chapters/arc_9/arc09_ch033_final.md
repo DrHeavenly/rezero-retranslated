@@ -12,7 +12,7 @@ Sharing the exact same confusion Petra felt, Imaginary Subaru tilted his head in
 
 Though, of course, Petra was the only one who could see that adorable display.
 
-“*Wait a sec, did this guy just say the Witch Factor of Melancholy? He did, right? A Witch Factor’s one of those super sketchy keywords Echidna brought up!*”
+*“Wait a sec, did this guy just say the Witch Factor of Melancholy? He did, right? A Witch Factor’s one of those super sketchy keywords Echidna brought up!”*
 
 “…I don’t have a very high opinion of that Witch of Greed, so I’m not sure how much we can trust what she says.”
 
@@ -38,7 +38,7 @@ Honestly—
 
 “Coming from the Subaru who forgave Spica-chan, who used to be a Sin Archbishop of Gluttony?”
 
-“*What the hell are you talking about?! Like I’d ever forgive Gluttony after what they did to Rem?!*”
+*“What the hell are you talking about?! Like I’d ever forgive Gluttony after what they did to Rem?!”*
 
 “…Maybe you should spend a little while looking through my recent memories.”
 
@@ -76,7 +76,7 @@ She wanted to believe Clind when he denied being a Sin Archbishop or a *Devil*. 
 
 If that was the payment required to use Clind’s *compression*—not *teleportation*—then,
 
-“For example, if someone else… if I could use the Witch Factor you have, Clind nii-sama, does that mean I could use *teleportation* as much as I wanted without paying a price?”
+“For example, if someone else… if I could use the Witch Factor Clind nii-sama holds, does that mean I could *teleport* as much as I want without paying any compensation?”
 
 *“Petra! That’s definitely bad news, so don’t even think about it!”*
 
@@ -92,7 +92,7 @@ Return by Death was neither magic, nor a curse, nor a martial technique, but an 
 
 “Then I don’t mind becoming a *Witch*. As long as I’m with Subaru, I’m not scared.”
 
-“*…You could be jumping to conclusions, y’know. Maybe my Return by Death has nothing to do with Authorities—maybe it’s that classic isekai pattern where some god who still hasn’t shown their face gave it to me as a gift.*”
+*“…You could be jumping to conclusions, y’know. Maybe my Return by Death has nothing to do with Authorities—maybe it’s that classic isekai pattern where some god who still hasn’t shown their face gave it to me as a gift.”*
 
 “You keep a lot of secrets, Subaru, but you’re really bad at lying.”
 
@@ -176,7 +176,7 @@ In that crisis, everyone in the camp had given everything they had to go save Su
 
 And yet, for the one who had paid the heaviest price to be Roswaal—who wouldn’t even breathe a word of it—was an outrageous humiliation to Petra.
 
-“*What do you think, like a sense of atonement? A whole ‘sorry about the Sanctuary and the manor’ kinda thing?*”
+*“What do you think, like a sense of atonement? A whole ‘sorry about the Sanctuary and the manor’ kinda thing?”*
 
 “I don’t think it’s anything that easy to understand. That’s why I hate Master…!”
 

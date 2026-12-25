@@ -310,7 +310,7 @@ Lifting the chin of his helmet to drink milk from the mug, Aldebaran muttered to
 
 At the edge of his vision, outside the window from which the Dragon had pulled back its head—what leaked in to his ears and flickered into view from there were the aftershocks of a fierce, apocalyptic battle unfolding far across the sea of sand.
 
-A battle flashing white over and over as if slashing the night of the sand sea, kicking up sandstorms visible even from afar, sending thunderous roars rolling out one after another.
+A battle flashing white over and over as if slashing the night of the sea of sand, kicking up sandstorms visible even from afar, sending thunderous roars rolling out one after another.
 
 No matter how far removed from fighting someone was, no matter how poor their intuition, anyone could tell by instinct that the sight out there was the same as what would unfold on the day the world ended.
 
@@ -608,7 +608,7 @@ However—
 
 “—!”
 
-“Sword Saint-san oughta stop it out of sheer stubbornness, but even so, there’s no guarantee the shockwaves won’t reach this far. Better leave town, just for a few days.”
+*“Sword Saint-san oughta stop it out of sheer stubbornness, but even so, there’s no guarantee the shockwaves won’t reach this far. Better leave town, just for a few days.”*
 
 “A few days… how long, exactly…?”
 

@@ -170,7 +170,7 @@ Needless to say, neither Subaru nor Beatrice would have claimed they could beat 
 
 As he said that, a dull ache throbbed in Subaru’s chest at the imposing sight of the tower before him.
 
-Part of it was that this was the place where he’d been whisked off to the Vollachia Empire, and despite everything that had happened, you could also call it the place that had brought him and Spica together.
+Part of it was that this was the place where he’d been whisked off to the Vollachian Empire, and despite everything that had happened, you could also call it the place that had brought him and Spica together.
 
 Yet what made Subaru’s chest ache most sharply right now was the girl who had vanished.
 
@@ -202,7 +202,7 @@ If you simply ranked the MVPs of conquering this sea of sand, Garfiel had a soli
 
 At Subaru’s words, Patrasche let out a whinny as if to say *naturally*.
 
-Not only throughout the Vollachia Empire, but once again on this journey back to the Pleiades Watchtower, she had pulled their dragon carriage for them—an undeniably indispensable member of the team.
+Not only throughout the Vollachian Empire, but once again on this journey back to the Pleiades Watchtower, she had pulled their dragon carriage for them—an undeniably indispensable member of the team.
 
 It had been one long trip after another with no chance to catch their breath, so once they finally got back to the mansion and settled down, he’d have to reward her for her hard work with a brushing, a picnic, anything at all.
 
@@ -316,7 +316,7 @@ Greeted by a pair of roughly the same height—though calling it a greeting was 
 
 “Sorry to interrupt while you’re in the middle of something, but you two are…”
 
-“That’s Teacher-san and Flam-chan~, Onii-san.”
+“That’s Sensei-san and Flam-chan~, Onii-san.”
 
 Before Subaru could finish asking who they were, Meili chimed in.
 

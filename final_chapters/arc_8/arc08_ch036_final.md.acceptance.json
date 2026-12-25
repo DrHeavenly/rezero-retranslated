@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch036_jp.md",
   "source_sha256": "5379230c7cd30accfbf70419852b31c8bdd1b3929d31a401ec5e748ce97f93fb",
   "final_path": "final_chapters/arc_8/arc08_ch036_final.md",
-  "output_sha256": "ca6caf8bc604d3dfdf0c34e1a563ccc82239c0926c1a0a96bf32086d37fc484f",
+  "output_sha256": "94783199121a1bb1fe41b61126747f492960accc96f37196ba89f20fbf60c9a6",
   "reference_sha256": "e1bf6ec8f2c42ad1cb816c3684465b5bb604dffb74932ea6440236bfb592a9d6",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,5 +74,24 @@
       "prior_run": "translations/work/F-arc08_ch036",
       "checker_skipped": false
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ca6caf8bc604d3dfdf0c34e1a563ccc82239c0926c1a0a96bf32086d37fc484f",
+      "output_sha256": "94783199121a1bb1fe41b61126747f492960accc96f37196ba89f20fbf60c9a6",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        226
+      ],
+      "findings": [
+        "『雲切』 is “Cloud-Cleave”"
+      ],
+      "prior_receipt_sha256": "0fbf76984fb61621a026f5683341000d9b62737a7dea0c1e1afcb4592de5deb4"
+    }
+  ]
 }

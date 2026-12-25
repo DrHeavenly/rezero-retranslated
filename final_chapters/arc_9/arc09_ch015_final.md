@@ -1,6 +1,6 @@
 # Chapter 15 — The Loser
 
-“—An associate of mine has your old man in custody.”
+“—My collaborator has your old man in custody.”
 
 The moment he played that trump card, Aldebaran felt the full sting of his own defeat.
 
@@ -530,7 +530,7 @@ Sprawled flat on his back on the sand in a display wholly unbecoming the stronge
 
 “Yeah. A half-asleep, incomplete Witch of Envy, and a Sword Saint not at his best thanks to the miasma and two busted arms… Crossing a hundred and thirty thousand snapping tightropes was worth it. You good to go?”
 
-*“Aside from my throat feeling scratchy and even this dragon husk of a mana tank losing a huge chunk of mana. Flying out of the sand sea’s no problem.”*
+*“Aside from my throat feeling scratchy and even this dragon husk of a mana tank losing a huge chunk of mana. Flying out of the sea of sand’s no problem.”*
 
 “Good enough. We can sync up later on what happened while you were out. While we’ve got the chance—”
 
@@ -554,7 +554,7 @@ Across the nocturnal sea of sand, the Sword Saint, holding back head-on the Witc
 
 Though in truth, that martyr was the one who would be left behind alone in the world after it ended.
 
-“*Right now, couldn’t we catch the Sword Saint between us and that thing and take him out too?*”
+*“Right now, couldn’t we catch the Sword Saint between us and that thing and take him out too?”*
 
 “…And what would that accomplish? If Reinhard’s gone, there’s nobody left to keep the lid on hell. I need him to play the lid.”
 

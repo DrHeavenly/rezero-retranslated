@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch013_jp.md",
   "source_sha256": "850d66811381eb58945b2505c60f71104cd154e15cfbc65c716974e7e6b5f525",
   "final_path": "final_chapters/arc_8/arc08_ch013_final.md",
-  "output_sha256": "698bedf931e1701288f2d9a9e786db3d8eb3f39b991d3accd26fe341913ccac1",
+  "output_sha256": "fe5943bb53bf62b26777bb554c7b1416a2f13070a6c5121daa8a174e23657d96",
   "reference_sha256": "d0eea5dfd8523c8ae6da00db7f28a20bf7b557bdf260c856a1e4c33636bf1914",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -138,6 +138,27 @@
         "飛竜 is “flying dragon”, not “wyvern”"
       ],
       "prior_receipt_sha256": "0ce7212a05eb097f28aabad0e3c6f3229fa34e2318ce58361f805128036f5828"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "698bedf931e1701288f2d9a9e786db3d8eb3f39b991d3accd26fe341913ccac1",
+      "output_sha256": "fe5943bb53bf62b26777bb554c7b1416a2f13070a6c5121daa8a174e23657d96",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        16,
+        136,
+        336,
+        342
+      ],
+      "findings": [
+        "one-off term fix",
+        "城郭都市 is “fortified city”"
+      ],
+      "prior_receipt_sha256": "bc335d6e0c71f86eaf0a6f32959608a9e9b4ce1b518e6cc923b807e9a8398a4b"
     }
   ]
 }

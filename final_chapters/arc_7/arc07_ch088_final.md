@@ -14,7 +14,7 @@ However, even Emilia’s party—who were an unmistakable group of good-natured 
 
 Knowing that neglecting their initial objective would be putting the cart before the horse, the party was also equipped with the judgment (Otto, Petra) to admonish the conscience (Emilia, Garfiel) that reflexively tried to help people.
 
-They had joined the fighting in the walled city, thrown into screaming chaos by the attack of the flying dragons, only because they were following a lead that the companions they sought were there.
+They had joined the fighting in the fortified city, thrown into screaming chaos by the attack of the flying dragons, only because they were following a lead that the companions they sought were there.
 
 Now that that lead had fallen through, following logic, there was no reason anywhere for Emilia and the others to join the rebel army’s assault on the imperial capital.
 
@@ -24,7 +24,7 @@ That was how it was supposed to be, yet—
 
 “—Given that the Flying Dragon General carried that girl off, she should be either at the dragonkin Madelline Eschart’s dwelling or at the mansion of that creature’s owner.”
 
-In a room on the top floor of the walled city’s municipal hall, having taken up position before a spread-out map, Abel touched the oni mask covering his face as he answered Emilia’s question.
+In a room on the top floor of the fortified city’s city hall, having taken up position before a spread-out map, Abel touched the oni mask covering his face as he answered Emilia’s question.
 
 Hearing Abel’s answer, Emilia murmured, “Madelline’s owner…”
 
@@ -226,7 +226,7 @@ Because aiming for that was what Emilia had chosen.
 
 As Emilia faced Abel squarely, a voice from behind praised her so. A familiar voice even without turning around—its owner was the reliable Otto.
 
-Having been acting separately because there was something he wanted to look into, he too must have had business at this municipal hall—no, with Abel.
+Having been acting separately because there was something he wanted to look into, he too must have had business at this city hall—no, with Abel.
 
 “Do you have business with Abel too, Otto-kun? Were you alright by yourself?”
 
@@ -578,11 +578,11 @@ What she was reluctant to voice aloud was something everyone around her could im
 
 An unavoidable great swell, one that originally ought to have been an affair of a neighboring country.
 
-“Big Sister Frederica, I am happy that you are worried about me. However…”
+“Frederica nee-sama, I am happy that you are worried about me. However…”
 
 “Of course I am worried about Petra as well. Even so, it is I myself who am afraid. Forgive me for being so easily frightened.”
 
-“Big Sister…”
+“Nee-sama…”
 
 As Frederica bravely shook her head, Petra cast her eyes downward at the kindness in her voice.
 
@@ -606,7 +606,7 @@ Yet she had long since steeled herself to see her own selfish ideas through.
 
 “I think we can cut down on how many people die if we join in.”
 
-“Emily… no, Lady Emilia. That is quite a thorny path.”
+“Emily… no, Emilia-sama. That is quite a thorny path.”
 
 To Emilia’s words as she placed a hand over her chest, Otto changed how he addressed her and replied thus.
 
@@ -620,7 +620,7 @@ Because failing to answer that seriousness in kind would be discourteous, Emilia
 
 “Otto-nii, no matter how ya slice it, that’s…”
 
-“Right now, I am speaking with Lady Emilia.”
+“Right now, I am speaking with Emilia-sama.”
 
 When Otto strung his words together in a quiet voice, Garfiel could not help trying to interject. However, Otto cut that off, seeking an answer from Emilia alone.
 
@@ -660,7 +660,7 @@ However, even if their bodies had become weapons, those who had been wounded and
 
 And so, drawing in a deep breath—
 
-“Everyone! Get away from here! I’ll work reaaally hard here!”
+“Everyone! Get away from here! I’ll stay here and try reaaally hard!”
 
 Speaking thus to the fallen people—the blade-metal folk—Emilia hurried forward with long strides.
 
@@ -670,7 +670,7 @@ Not because it failed to work. Her opponent’s eyes were already fixed firmly o
 
 Because the one waiting at the apex of the rampart toward which Emilia headed was—
 
-“—It’s you again, mind.”
+“—You again, mind?”
 
 Even in the Vollachian Empire, a melting pot of so many different peoples, the figure up there belonged to a kind so rarely seen that Emilia’s wonder at her first sight of the blade-metal folk felt shallow by comparison.
 
@@ -688,4 +688,4 @@ Regarding Emilia as an enemy and seeking to avenge her humiliation in their batt
 
 “—Hiyah!”
 
-In the next instant, just like last time, a mass of ice larger than the municipal hall plummeted from the heavens upon Madelline, and the battle between Emilia and Madelline opened with a thunderous roar.
+In the next instant, just like last time, a mass of ice larger than the city hall plummeted from the heavens upon Madelline, and the battle between Emilia and Madelline opened with a thunderous roar.

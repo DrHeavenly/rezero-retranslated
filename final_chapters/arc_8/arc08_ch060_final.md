@@ -8,7 +8,7 @@ Giving a loose shrug and a sigh, Olbart looked down at what lay sprawled before 
 
 Olbart regarded what he had done to that grotesque, unnatural thing as a mercy killing.
 
-A slain corpse soldier revived with its memories intact. Moreover, reviving a corpse soldier consumed the mana of the *stone mass* supporting the Empire’s land. —Hence the orders to keep the killing of corpse soldiers to a minimum.
+A slain corpse soldier revived with its memories intact. Moreover, reviving a corpse soldier consumed the mana of the Boulder supporting the Empire’s land. —Hence the orders to keep the killing of corpse soldiers to a minimum.
 
 “Even so, it’s better off put down. Making me, of all people, think that is seriously messed up, ain’t it?”
 
@@ -56,7 +56,7 @@ Thus, fleeing beneath the Royal Castle of Lugunica, where the decisive battle ha
 
 Yet that flight, devoid of any attachment to life, changed Sphinx’s fate.
 
-“—You have a use. You will serve me, to see my wish fulfilled.”
+“—You have a use. You will serve me well, to see my wish fulfilled.”
 
 In that man’s clouded eyes, a fierce flame of ambition seemed to flicker.
 
@@ -132,7 +132,7 @@ The outcome at each apex, the soul experiments in the Crystal Palace, the histor
 
 —Chained in her cell, Priscilla had clearly witnessed, with her own crimson eyes, the entire sequence of events that had befallen the Sphinx before her.
 
-Seeing the Witch suddenly erupt in red flames across her entire body, Priscilla recognized at a glance that it was the scarlet fire wrought by the Yang Sword handed down in the Vollachia Empire.
+Seeing the Witch suddenly erupt in red flames across her entire body, Priscilla recognized at a glance that it was the scarlet fire wrought by the Yang Sword handed down in the Vollachian Empire.
 
 And that it was Vincent Vollachia who had delivered that scarlet fire to the Witch.
 

@@ -82,13 +82,13 @@ On exceedingly rare occasions, there was an attempt spent idly just to let his m
 
 Therefore, whatever the count might be, so long as he obtained the desired outcome, Aldebaran would insist that those six thousand seven hundred twenty-four tries were the *optimal* number of attempts.
 
-“—Yo, shitty Helmet-bastard.”
+“—Yo, shitty Helmet Bastard.”
 
 The prearranged rendezvous point—some distance from the Royal Capital—was a long-abandoned quarry, ideal as a gathering place for villains wishing to stay out of sight.
 
 There in the quarry, her back against a crumbling stone wall, the one who greeted Aldebaran with that acerbic call, her red eyes blazing with anger and hostility, was Felt.
 
-Twisting her lips to flash a sharp snaggletooth, she stood with arms crossed, making no effort to hide her contempt for Aldebaran. His nickname had even been downgraded from *Helmet-bastard* to *shitty Helmet-bastard*.
+Twisting her lips to flash a sharp snaggletooth, she stood with arms crossed, making no effort to hide her contempt for Aldebaran. His nickname had even been downgraded from *Helmet Bastard* to *shitty Helmet Bastard*.
 
 Felt jerked her slender chin toward the distant Royal Capital.
 
@@ -118,7 +118,7 @@ Felt’s tongue only grew sharper; Aldebaran had heard she had once encountered 
 
 “Hahaa! Both Mister and Felt-chan figure you can say whatever you want to a hated Sin Archbishop, right? Fine, fine, that’s everybody’s consensus anyway, isn’t it?”
 
-“Hey, shitty Helmet-bastard, I ain’t got any intention of chattin’ happily with this guy. Gag his saw-toothed mouth already and answer my question.”
+“Hey, shitty Helmet Bastard, I ain’t got any intention of chattin’ happily with this guy. Gag his saw-toothed mouth already and answer my question.”
 
 “I’m with you on him being noisy, but hold off on the Q&A for a sec. Before that…”
 
@@ -286,7 +286,7 @@ The owner of his same ego dipped his great jaw, promising not to take his eyes o
 
 “Oh yeah, Plan B was a lifesaver. Got me out of there.”
 
-“*Oh, so Origin called it that? I was thinking of it as ‘Second Plan.’ Well, glad our heads landed in the same place.*”
+*“Oh, so Origin called it that? I was thinking of it as ‘Second Plan.’ Well, glad our heads landed in the same place.”*
 
 “Origin?”
 
@@ -318,7 +318,7 @@ Yet the way Felt’s anger was spilling over seemed to have other reasons behind
 
 “————”
 
-“The second I made him my knight, it stopped makin’ any sense to call anything tied to him, whatever it is, none of my business. Remember that, shitty Helmet-bastard.”
+“The second I made him my knight, it stopped makin’ any sense to call anything tied to him, whatever it is, none of my business. Remember that, shitty Helmet Bastard.”
 
 “…Remember what?”
 
@@ -342,7 +342,7 @@ Posthumous glory and infamy meant nothing to the dead. Everything mattered only 
 
 “Do everything you can while both you and the other person are still breathing. That’s all I’ve got to say.”
 
-“—. Shitty Helmet-bastard, what the hell are you, really?”
+“—. Shitty Helmet Bastard, what the hell are you, really?”
 
 “…I’m the Following Star.”
 
@@ -410,7 +410,7 @@ Only, in the distance, he thought he heard the buzzing of insects’ wings.
 
 —Otto Suwen was furious.
 
-He resolved that he must, without fail, do away with that wicked, tyrannical king. —Otto was so furious that even the nonsense Subaru had once called the customary stock phrase for when you’re angry flashed across his mind.
+He resolved that he must, without fail, remove that cunning, tyrannical king. —Otto was so furious that even the nonsense Subaru had once called the customary stock phrase for when you’re angry flashed across his mind.
 
 Neither the trigger nor the target of that fury required explanation any longer.
 
@@ -424,7 +424,7 @@ By nature he disliked conflict, and his creed was to avoid any trouble that coul
 
 Once he joined the Emilia Camp and assumed the post of Internal Affairs Officer, however, circumstances changed.
 
-Though he did not accept Subaru’s teasing talk of a combat-oriented Internal Affairs Officer, a policy of pacifism and gentle resolution could no longer take top priority in his current position.
+Though he did not accept Subaru’s teasing talk of a brawling Internal Affairs Officer, a policy of pacifism and gentle resolution could no longer take top priority in his current position.
 
 Compared to his carefree peddler days, the quality and sharpness of the malice directed at them were on a different plane entirely; muddling along with passive half-measures would never let him protect what he meant to protect.
 

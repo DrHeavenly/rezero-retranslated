@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch023_jp.md",
   "source_sha256": "ed18646f7a07f8f46e8211462cd43af4153917680159bd16069669933c4874f2",
   "final_path": "final_chapters/arc_9/arc09_ch023_final.md",
-  "output_sha256": "28a4da1034bc1dd29f9a9bbe0ccd580ccb7be8e407d453f771803db6643756b3",
+  "output_sha256": "88823f2369f3c2889b02421b9b7f920e44d1ad1b6e6735499d603c332c016074",
   "reference_sha256": "788b5e09036bda9ddf32d1ffd82d66289af6519dc1d4a8a623ea7918ff979cca",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -82,6 +82,25 @@
         "魔獣 is “Witchbeast”"
       ],
       "prior_receipt_sha256": "90060a266a72573b504fe97372025bcd9ff49b8564e098121e4d7e4e2968bc16"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "28a4da1034bc1dd29f9a9bbe0ccd580ccb7be8e407d453f771803db6643756b3",
+      "output_sha256": "88823f2369f3c2889b02421b9b7f920e44d1ad1b6e6735499d603c332c016074",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        93,
+        267
+      ],
+      "findings": [
+        "review fix",
+        "『龍剣』 is “Dragonblade”"
+      ],
+      "prior_receipt_sha256": "180e5e895c335630b2534b77b7ed40fd1ceac8a2c7a3336fbb394ce247b77311"
     }
   ]
 }

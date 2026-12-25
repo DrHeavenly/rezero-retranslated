@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch011_jp.md",
   "source_sha256": "558579db6e07bda946603f9aa9c1b3299bd5ab36c67fbcac3e88ef53ca6bcc0f",
   "final_path": "final_chapters/arc_8/arc08_ch011_final.md",
-  "output_sha256": "06704089e9ce508b24be0b5e0084f3aec3675e3892c36f41b4e92369f7351e68",
+  "output_sha256": "ab3d930f98e0a0196e164ee1a7c359f97eb05fbe75479ac9cab4f280abbabb9e",
   "reference_sha256": "50afa892f979f9e43f8963eb52e8e942e0bea84f49cf3ed0781c71c4c0b73076",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -98,6 +98,34 @@
         "カチュア is “Katya”"
       ],
       "prior_receipt_sha256": "8f218488f17d8dfc1701b25b88cab5d40e573a417fe425f61da6b95c6a6d93ed"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "06704089e9ce508b24be0b5e0084f3aec3675e3892c36f41b4e92369f7351e68",
+      "output_sha256": "ab3d930f98e0a0196e164ee1a7c359f97eb05fbe75479ac9cab4f280abbabb9e",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        47,
+        81,
+        123,
+        127,
+        141,
+        192,
+        238,
+        243,
+        244
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "城郭都市 is “fortified city”",
+        "帝国 is the Vollachian Empire",
+        "竜歴石 is “Dragon Stone”"
+      ],
+      "prior_receipt_sha256": "87dbb3ca7a994fb6160d12f1919c95f0bb008a0520606f7b38e1275d465e01c3"
     }
   ]
 }

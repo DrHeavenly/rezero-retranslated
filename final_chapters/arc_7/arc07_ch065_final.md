@@ -1,6 +1,6 @@
 # Chapter 65 — School Food Fighter
 
-“Chaos Flame was destroyed by a great, great disaster. Lady Yorna should have finished evacuating all the residents, but beyond that…”
+“Chaos Flame was destroyed by a great, great disaster. Yorna-sama should have finished evacuating all the residents, but beyond that…”
 
 The outer ends of the girl’s rounded brows drooped and she lowered her eyes, her voice full of sorrow.
 
@@ -150,7 +150,7 @@ He couldn’t afford to let this situation drag on for long.
 
 “You’ve seen him before? Ceci?”
 
-“Cecilus Segmunt-sama, yes. Previously, when he came as an assassin sent after Lady Yorna.”
+“Cecilus Segmunt-sama, yes. Previously, when he came as an assassin sent after Yorna-sama.”
 
 Tanza made a point of saying that the Cecilus she had seen was the genuine article.
 
@@ -278,7 +278,7 @@ When he already had plenty to worry about as it was, someone he didn’t have to
 
 “For now, Tanza, put Ceci on the back burner too. Whether he’s the real deal or a fake, the fact that we can’t rely on him doesn’t change.”
 
-“…Yes, I suppose you are right. Speaking for myself, I could never think well of someone who tried to harm Lady Yorna.”
+“…Yes, I suppose you are right. Speaking for myself, I could never think well of someone who tried to harm Yorna-sama.”
 
 “It helps that you’re so straightforward and honest. Now then…”
 

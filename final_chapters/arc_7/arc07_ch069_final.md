@@ -318,7 +318,7 @@ Both halves of the drawbridge, on this side and the far shore, had swung into mo
 
 Right as he was about to finish saying *that*, the carriage crossing the drawbridge came clearly into view.
 
-An armored black gale horse was pulling the carriage, but there was a slight difference from three days ago. It had to do with how well-behaved the passengers were.
+An armored black windhorse was pulling the carriage, but there was a slight difference from three days ago. It had to do with how well-behaved the passengers were.
 
 Whereas last time, Hiain’s comrades Orson and the others had apparently ridden quietly inside the carriage, the party arriving this time was different. —Up on the carriage, on its roof, someone was standing.
 
@@ -376,7 +376,7 @@ Though of course, even if she laid eyes on the current Subaru, she probably woul
 
 “Do you know her too, Tanza?”
 
-“…She is one of the individuals who previously targeted Lady Yorna in Chaos Flame. While I did not witness it with my own eyes, I heard she enveloped an entire district of the city in flames.”
+“…She is one of the individuals who previously targeted Yorna-sama in Chaos Flame. While I did not witness it with my own eyes, I heard she enveloped an entire district of the city in flames.”
 
 “C-come on, even for a joke, that’s going way too far. Right?”
 

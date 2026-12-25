@@ -166,7 +166,7 @@ At a critical moment in the battle for the imperial capital Lupugana, where scor
 
 No trained techniques, no special weapons, no overwhelming trump cards.
 
-By the standards of the Vollachia Empire, it was a life-or-death struggle on the lowest possible level—and that was the decisive showdown between Natsuki Subaru and Todd Fang, two people who could never understand each other.
+By the standards of the Vollachian Empire, it was a life-or-death struggle on the lowest possible level—and that was the decisive showdown between Natsuki Subaru and Todd Fang, two people who could never understand each other.
 
 “You don’t make a lick of sense! You walk around with eyes like you don’t care when you die, weigh other people’s lives on your own selfish scales, and then the second it comes to this, you fight back desperately. It’s creepy!”
 
@@ -250,7 +250,7 @@ It was the regenerative power of a species evolved so injuries wouldn’t handic
 
 Outwardly, he looked no different from Subaru, yet decisively different blood ran through his veins.
 
-A demihuman. And not just any—
+A demi-human. And not just any—
 
 “—You’re a demi-beast?”
 
@@ -268,11 +268,11 @@ His face twisting into a cold, cruel grin, a blood-colored rage kindling in his 
 
 Half-elves stand foremost among such reviled beings; as kin to the Witch who once nearly destroyed the world, their mistreatment is universal across every nation.
 
-Beyond them, in the Kararagi City-States, hairless demihuman tribes are shunned as ill omens, while in the Holy Kingdom of Gusteko, the closer one’s hair and eyes approach black, the more one is ostracized as hated by the spirits.
+Beyond them, in the Kararagi City-States, hairless demi-human tribes are shunned as ill omens, while in the Holy Kingdom of Gusteko, the closer one’s hair and eyes approach black, the more one is ostracized as hated by the spirits.
 
-And likewise, even in the Vollachia Empire, where myriad demihuman races live side by side, there are two peoples abhorred for their very existence—the molemen and the wolfmen.
+And likewise, even in the Vollachian Empire, where myriad demi-human races live side by side, there are two peoples abhorred for their very existence—the molemen and the wolfmen.
 
-In ancient times, the molemen and the wolfmen are said to have incurred an eternal, unforgivable sin for betraying the most beloved woman in the Vollachia Empire and driving her to her death.
+In ancient times, the molemen and the wolfmen are said to have incurred an eternal, unforgivable sin for betraying the most beloved woman in the Vollachian Empire and driving her to her death.
 
 As a result, the molemen abandoned their homeland, burrowing underground to flee beyond the borders. And the wolfmen, who knew no way to flee, were hounded to extinction, hunted down to the last.
 

@@ -52,7 +52,7 @@ Again and again, trying to come to know the girl he couldn’t understand, Natsu
 
 “The map is my heart. The compass is you guys. —Spica, Rem.”
 
-The more he looked back on it, the worse things had been when he was first thrown into the Vollachia Empire.
+The more he looked back on it, the worse things had been when he was first thrown into the Vollachian Empire.
 
 With no one to rely on, pushed away by Rem when he wanted to stay by her side, while Spica stayed by his when he told her to keep back and tried to push her away, he had kept walking with his way lost.
 
@@ -234,7 +234,7 @@ Even then, aiming for the Polychrome as she danced through midair, unable to man
 
 Cutting in between, the King of Thorns swept the Polychrome up, cradled in his arms, caught the slash head-on with his vertically held Yang Sword, and burned straight through the greatsword’s blade.
 
-In this epilogue to Iris and the King of Thorns revived in the present age, the severed tip of the greatsword bounced across the ground, flying from the north of the imperial capital to the south while gouging the city along the way.
+In this epilogue to *Iris and the King of Thorns* revived in the present age, the severed tip of the greatsword bounced across the ground, flying from the north of the imperial capital to the south while gouging the city along the way.
 
 The moment their awareness turned toward the south of the imperial capital—a white light shot northward through the city.
 
@@ -250,7 +250,7 @@ Even now, the fighting spirit of the Witch—of the Great Disaster—did not bre
 
 “————”
 
-At the very heart of the Vollachia Empire’s all-out war, the Wise Emperor turned a sliver of his awareness outward.
+At the very heart of the Vollachian Empire’s all-out war, the Wise Emperor turned a sliver of his awareness outward.
 
 A man who—however meager his strength, however keenly aware he was of being a weakling a stiff breeze could blow away—could never bear not to join in when someone was staking their life, was nowhere to be seen.
 
@@ -352,11 +352,11 @@ Twisting in midair, the girl drove a kick that gouged into the back of the Witch
 
 “Yep, yep, something else. With kids like you around, the Empire’s future’s in good hands, huh.”
 
-With her momentum nearly carrying her straight into a vortex of light, the girl was saved at the last split second by a jet-black wolfkin.
+With her momentum nearly carrying her straight into a vortex of light, the girl was saved at the last split second by a jet-black wolfman.
 
-With a swift spear-hand strike, the wolfkin neutralized the vortex of light the Witch had prepared, then caught the girl gently with that very same hand and touched down on the ground.
+With a swift spear-hand strike, the wolfman neutralized the vortex of light the Witch had prepared, then caught the girl gently with that very same hand and touched down on the ground.
 
-Realizing the same wolfkin had both thrown the girl and caught her left Al’s head spinning.
+Realizing the same wolfman had both thrown the girl and caught her left Al’s head spinning.
 
 “Another monster just joined the roster! Is he the Cecilus type?!”
 
@@ -368,7 +368,7 @@ Realizing the same wolfkin had both thrown the girl and caught her left Al’s h
 
 “Fair enough. Looks like we’re near the finish line, and we’ve even been sent a gift like this.”
 
-The kimono-clad girl he’d spotted in the Demon City—Tanza—introduced the wolfkin as Halibel. Priscilla’s blessing dwelled as flame in both their eyes as well, making them as reassuring as allies could possibly get.
+The kimono-clad girl he’d spotted in the Demon City—Tanza—introduced the wolfman as Halibel. Priscilla’s blessing dwelled as flame in both their eyes as well, making them as reassuring as allies could possibly get.
 
 And on top of that—
 
@@ -490,7 +490,7 @@ With his head and body, his heart and soul all back the way they belonged, Natsu
 
 That was Subaru’s honest question.
 
-The Witch Sphinx had triggered the Great Disaster to destroy the Vollachia Empire, toyed with countless lives, and committed mountains of unforgivable deeds. Yet had she really needed to do it that way?
+The Witch Sphinx had triggered the Great Disaster to destroy the Vollachian Empire, toyed with countless lives, and committed mountains of unforgivable deeds. Yet had she really needed to do it that way?
 
 If Sphinx’s sole objective had been recreating her Creator—the Witch of Greed.
 
@@ -530,7 +530,7 @@ And then—
 
 Exhilarating, Priscilla thought, applauding existence as she bathed in the wind scented with dusk.
 
-The rampage of the Magic Crystal Colossus that Sphinx had raised using the mechanism of the Crystal Palace, itself a Meteor, and the banquet with the Generals Vincent had assembled had made her heart leap.
+The rampage of the Magic Crystal Colossus that Sphinx had raised using the mechanism of the Crystal Palace, itself a Metia, and the banquet with the Generals Vincent had assembled had made her heart leap.
 
 She wanted to keep watching a dream that never woke, a play that never ended, a story without an *ending*.
 
@@ -722,7 +722,7 @@ Holding that slender body tight, properly, with his own arms, back to their orig
 
 Caught in a head-on embrace by Subaru, Emilia looked slightly surprised, then smiled as if there were no helping him.
 
-Of course his heart had leaped when they’d reunited in the Vollachia Empire too. Being able to touch her again after being separated, Subaru had truly felt his love for her from the bottom of his heart.
+Of course his heart had leaped when they’d reunited in the Vollachian Empire too. Being able to touch her again after being separated, Subaru had truly felt his love for her from the bottom of his heart.
 
 Still, it really was different. —With this heart, body, and soul all together, *this* was Natsuki Subaru.
 
@@ -734,4 +734,4 @@ Having sensed that same fullness in Subaru’s soul, Emilia said those words.
 
 And far beyond the two of them sharing the joy of their reunion, the Crystal Palace blazed up in dazzling flame.
 
-—That was the closing ceremony of the Great Disaster of the Vollachia Empire, which had lasted so very, very long.
+—That was the closing ceremony of the Great Disaster of the Vollachian Empire, which had lasted so very, very long.

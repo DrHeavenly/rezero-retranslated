@@ -1030,7 +1030,7 @@ Rushing over, Medium supported Al’s shoulder. She too stared at Abel as though
 
 And then—
 
-“Oh dear, oh my… This might just be a part I haven’t read.”
+“Ohhh dear, what a… Well, I might not have read this part in the stars.”
 
 “You are—”
 

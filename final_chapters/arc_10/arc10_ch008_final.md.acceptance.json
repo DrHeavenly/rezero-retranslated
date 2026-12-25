@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch008_jp.md",
   "source_sha256": "490d898c025f08e18f5c9d6c57ac9b8acc31b857a33614a32a657ae585e7c10c",
   "final_path": "final_chapters/arc_10/arc10_ch008_final.md",
-  "output_sha256": "01ced108af2270cb94ea76daca261dcb957d9f978b68e992463371d7b3bbf5aa",
+  "output_sha256": "6a241d0b1b24421ed7a727394a661cee1dfdcee62d38513f4219a7c38f24c4b9",
   "reference_sha256": "4ca181e467c32ed4ae4c51ce85a158625c48644619820efb62446cd1c8f93aeb",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -77,6 +77,25 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "04ec77dd7b8e29eb4771b813232a750e8fb20a10a56b2f7886dbc13c100fa7ae"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "01ced108af2270cb94ea76daca261dcb957d9f978b68e992463371d7b3bbf5aa",
+      "output_sha256": "6a241d0b1b24421ed7a727394a661cee1dfdcee62d38513f4219a7c38f24c4b9",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        27,
+        213
+      ],
+      "findings": [
+        "“morning star” spelling",
+        "『剣鬼』 is “Sword Devil”"
+      ],
+      "prior_receipt_sha256": "7e3c86f818c0c7d86a4033e301591b006275e60b3cf4666b9142a96e5864fa2c"
     }
   ]
 }

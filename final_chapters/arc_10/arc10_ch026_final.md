@@ -334,7 +334,7 @@ As Heinkel muttered the word, the thought of his missing father, Wilhelm, crosse
 
 Having served Crusch, who was wanted for Miklotov’s assassination, Wilhelm too was among those who had vanished from the Royal Capital. In all likelihood, he had linked up with his liege and was aiding her escape, though their overwhelming disadvantage went without saying.
 
-Of course, it wasn’t as if Heinkel didn’t harbor some pipe dream that the famed Sword Demon could cut his way through any predicament with that blade of his.
+Of course, it wasn’t as if Heinkel didn’t harbor some pipe dream that the famed Sword Devil could cut his way through any predicament with that blade of his.
 
 “You’re in a tough spot yourself, Heinkel-san.”
 
@@ -428,7 +428,7 @@ Keeping her sleepy eyes and languid air intact, she glanced over at Heinkel.
 
 Sorting letters with one hand while deftly checking the ledger at the edge of the desk with the other, Sakura gave her answer, and Heinkel let out a weary sigh.
 
-Over a hundred letters’ worth of sheer persistence—the petitions Filore had been firing off nearly every day to the royal castle and the church. Their contents were straightforward: a request that Emilia and Felt, who were detained in the castle, be granted a hearing and visitors, and a request for permission to use Filore’s sacrament to heal the Witch Cult’s victims left behind in the Watergate City of Priestella.
+Over a hundred letters’ worth of sheer persistence—the petitions Filore had been firing off nearly every day to the royal castle and the church. Their contents were straightforward: a request that Emilia and Felt, who were detained in the castle, be granted a hearing and visitors, and a request for permission to use Filore’s sacrament to heal the Witch Cult’s victims left behind in the Water Gate City of Priestella.
 
 On both fronts, Filore had been doggedly fighting to go through proper channels, yet—
 
@@ -590,7 +590,7 @@ In truth, the question troubling Filore was one Heinkel couldn’t answer either
 
 Honestly, aside from her late entry into the Royal Selection, Filore’s debut had felt as though every single detail had been meticulously orchestrated by the Church of the Divine Dragon.
 
-Yet once the lid was lifted, while Filore’s own drive and goodness were steadily winning her support in the chaotic capital, the visit to the Watergate City—the very move that would cement her base—couldn’t get approval from the church’s own leadership, the Holy Council.
+Yet once the lid was lifted, while Filore’s own drive and goodness were steadily winning her support in the chaotic capital, the visit to the Water Gate City—the very move that would cement her base—couldn’t get approval from the church’s own leadership, the Holy Council.
 
 If they wanted to make Filore king, that was unmistakably the move to make.
 

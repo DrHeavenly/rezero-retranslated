@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch048_jp.md",
   "source_sha256": "c55f1dfb3ba8664fb0c1d1123cd47a1a594c34e319bbf980f127b0ecb657935b",
   "final_path": "final_chapters/arc_8/arc08_ch048_final.md",
-  "output_sha256": "aae0b879ab31737aa00340ba5de0989a50322aab3de61eadf33c706e97dd093a",
+  "output_sha256": "bde8640bdba23240f32cd03f8acc191d7b71a24cdd4d613724af825e147453ac",
   "reference_sha256": "0e9ba8567992f82d4fd077782b55c95e2f42b382a95aa66fa2b6d5cfd021dc19",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -81,6 +81,39 @@
         "屍人 is “corpse soldier”, not “undead” or “zombie”"
       ],
       "prior_receipt_sha256": "f62764320ea2b1a11d327298b426f3bffd37ee5db1417bbcb91fa2930c8e8135"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "aae0b879ab31737aa00340ba5de0989a50322aab3de61eadf33c706e97dd093a",
+      "output_sha256": "bde8640bdba23240f32cd03f8acc191d7b71a24cdd4d613724af825e147453ac",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        2,
+        5,
+        50,
+        75,
+        76,
+        79,
+        85,
+        87,
+        88,
+        112,
+        122,
+        155,
+        162,
+        174
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "review fix",
+        "『呪具師』 is “Curse Tool Master”",
+        "呪具 is “curse tool”"
+      ],
+      "prior_receipt_sha256": "c45c803070391d8ae11499f02f99174a4eff28d479fe256665023b570d01da83"
     }
   ]
 }

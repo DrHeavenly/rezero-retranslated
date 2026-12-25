@@ -1,8 +1,8 @@
 # Chapter 31 — The Boulder
 
-—“The Boulder,” Muspel.
+—Muspel the Boulder.
 
-Ranked among the Four Great Spirits, an ancient Great Spirit rooted in the soil of the Vollachia Empire.
+Ranked among the Four Great Spirits, an ancient Great Spirit rooted in the soil of the Vollachian Empire.
 
 Unlike the other nations’ Spirit Beast, Slasher, and Mediator, it was a presence that left no voluntary deeds or assertions in history. Even though it was known to reside in Vollachia, no further information or sightings ever surfaced—a being that could perhaps be called the most spirit-like of all spirits.
 
@@ -150,7 +150,7 @@ Putting a cap on that little exchange from Subaru and the others was Flop, clapp
 
 Nodding briskly, Flop answered Roswaal’s query in the affirmative.
 
-The end of the Empire’s lands—that was the worst-case scenario of the Great Disaster set to strike the Vollachia Empire through the use of Muspel, the Boulder.
+The end of the Empire’s lands—that was the worst-case scenario of the Great Disaster set to strike the Vollachian Empire through the use of Muspel, the Boulder.
 
 And the reason Abel had brought along Flop, who ought to have been a mere civilian, before that scenario was revealed to Subaru and the others was—
 
@@ -334,7 +334,7 @@ Regardless of what her objective might be.
 
 “Betty is of the same mind as Subaru, in fact. Holding a conversation with that thing would be difficult, I suppose.”
 
-Sphinx, who had targeted the linked dragon carriages with a *Death Flight* using her own life.
+Sphinx, who had targeted the linked dragon carriages with a *death-escape*, using her own life.
 
 Quite apart from that tactic of throwing her life away like a disposable tool, there had been not a shred of warmth in their brief exchange. An opponent whose emotions did not stir would not rise to provocation either—the kind of foe Subaru was bad at dealing with.
 
@@ -350,7 +350,7 @@ As Subaru, Anastasia, and then Otto spoke in turn, gazes naturally converged upo
 
 “—We shall strike into the imperial capital with a small, elite force and secure the person of the ringleader, the Witch. In doing so, we shall dismantle the path to the Great Disaster she has so meticulously laid.”
 
-—Thus did he clearly proclaim the strategy to halt the Great Disaster in the final phase of this war that had begun in the Vollachia Empire.
+—Thus did he clearly proclaim the strategy to halt the Great Disaster in the final phase of this war that had begun in the Vollachian Empire.
 
 ***
 

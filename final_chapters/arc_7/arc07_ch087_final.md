@@ -104,7 +104,7 @@ A faint tremor traveled beneath their feet, allowing the atmosphere of a fierce 
 
 “Even though the rebels surrounding the imperial capital ought to outnumber the defenders…”
 
-“In the end, they are a hastily assembled rabble… no, they are not even united, a pack of outlaws who, depending on the circumstances, might even hinder one another. Like that, they cannot possibly contend against a pack of sword wolves governed by the code of blood and iron.”
+“In the end, they are a hastily assembled rabble… no, they are not even united, a pack of outlaws who, depending on the circumstances, might even hinder one another. Like that, they cannot possibly contend against a pack of sword wolves governed by the iron-and-blood code.”
 
 “I see. However, no matter how hot-blooded the citizens of the Empire may be, they wouldn’t storm the imperial capital without any prospect of victory, would they? Wouldn’t each tribe be throwing in their own heroes?”
 
@@ -544,7 +544,7 @@ Clenching his back teeth and hanging on to life by a thread, he stopped using hi
 
 It was a cracked head to begin with. There was no way it could be relied upon. What was needed was the instinct to live—obeying that, forcibly moving his body, and then.
 
-And then, from a magic stone cannon set atop the wall—readied to intercept enemies coming from outside the ramparts—he swallowed the magic stone loaded inside and crushed it in his belly.
+And then, from a magic-stone cannon set atop the wall—readied to intercept enemies coming from outside the ramparts—he swallowed the magic stone loaded inside and crushed it in his belly.
 
 In that instant, the stored scorching mana swelled up inside Garfiel, burning the *insects*. Once the *insects* were burned away, all Garfiel would have left were horrific wounds.
 

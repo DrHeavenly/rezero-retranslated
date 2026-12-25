@@ -44,7 +44,7 @@ His breath caught as he saw that it was Medium O’Connell, her face lit up in a
 
 “Abel-chin, you’ve been ignorin’ an-chan this whole time, haven’t you? An-chan’s all banged up and injured and needs to be lyin’ down for every second he can get, so quit bein’ mean and listen to what he has to say~”
 
-“Do not spout nonsense. In the first place, how long do you intend to keep treating me with such casual familiarity? When circumstances change, one’s standing changes as well. This is no longer like our time in the Shudraq settlement or the walled city.”
+“Do not spout nonsense. In the first place, how long do you intend to keep treating me with such casual familiarity? When circumstances change, one’s standing changes as well. This is no longer like our time in the Shudraq settlement or the fortified city.”
 
 “Well sure, maybe you’re puttin’ on your emperor airs, Abel-chin, but brushin’ us off like that just doesn’t feel right! An-chan!”
 

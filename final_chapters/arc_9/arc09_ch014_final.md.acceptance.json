@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch014_jp.md",
   "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
   "final_path": "final_chapters/arc_9/arc09_ch014_final.md",
-  "output_sha256": "7c91b0b2a435673e2e2d1b80ebfbd5fcdeb2a7c8129082eca675fd97cdddc488",
+  "output_sha256": "c6ec592df2091dc2dcb23bdd3949bb10f3b433dbcbe1725c9ef36024f74856a7",
   "reference_sha256": "5d9faab879b7ab93755c4c098b054cf29bb78094e9a71c1477c6cc541197d390",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,39 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "5e31ff5a35d6edf6b7fca0d560363cef2ad3cb28421580f00298eb93b9f34021"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7c91b0b2a435673e2e2d1b80ebfbd5fcdeb2a7c8129082eca675fd97cdddc488",
+      "output_sha256": "c6ec592df2091dc2dcb23bdd3949bb10f3b433dbcbe1725c9ef36024f74856a7",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        46,
+        59,
+        68,
+        117,
+        162,
+        173,
+        229,
+        231,
+        269,
+        276,
+        335,
+        344,
+        345,
+        350,
+        357
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "review fix",
+        "『龍剣』 is “Dragonblade”"
+      ],
+      "prior_receipt_sha256": "4246dcc25fd55890b8e76fa368fbdbaa5fb1a1dd13de3fbb5d2003e3efcbccfd"
     }
   ]
 }

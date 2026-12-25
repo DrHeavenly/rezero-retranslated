@@ -166,11 +166,11 @@ As if ignoring the appeals of the shameless heart pounding on and on deep inside
 
 Beyond this sea of sand, there was a back they had to catch up to.
 
-Using the wings of the Divine Dragon, their quarry had doubtless crossed the sand sea in a single bound, with mobility surpassing even an earth dragon bearing the Divine Protection of Wind Warding. Catching up would be no ordinary feat.
+Using the wings of the Divine Dragon, their quarry had doubtless crossed the sea of sand in a single bound, with mobility surpassing even a ground dragon bearing the Divine Protection of Wind Warding. Catching up would be no ordinary feat.
 
 And there was another reason Petra and the others had to hurry.
 
-“*—The Witch of Envy.*”
+*“—The Witch of Envy.”*
 
 Sharing her thoughts as she brooded, *Subaru* voiced the reason for their haste.
 
@@ -268,7 +268,7 @@ It was Meili, who had been resting in the passenger cabin. At her offer to switc
 
 “I’m fine, so you keep resting, Meili-chan. You carried me while I was asleep, and you’ve been driving off the Witchbeasts too.”
 
-“Not nearly as much as Flam-chan, who was carrying Fanged Onii-san and Teacher-san~. Besides, with Sword Saint-san and the Witch fighting, the Witchbeast-chans don’t seem to have time for us anyway~”
+“Not nearly as much as Flam-chan, who was carrying Fanged Onii-san and Sensei-san~. Besides, with Sword Saint-san and the Witch fighting, the Witchbeast-chans don’t seem to have time for us anyway~”
 
 Shrugging her shoulders, Meili wore deep fatigue on her face; one look was enough to tell she hadn’t been able to relax her nerves even while in the cabin. In truth, with the Witch’s presence looming in the distance, they were constantly like frogs pinned under a snake’s glare—anyone who could rest calmly in that state would have to be out of their mind.
 
@@ -308,7 +308,7 @@ A sudden, shrill cry rang out from the one who had been giving her all more desp
 
 Patrasche had shared Petra and the others’ sense of urgency after everything at the Pleiades Watchtower, and her cry announced the arrival of their destination—the end of the sea of sand.
 
-There, the town nearest the sand sea, Mirula, came into view.
+There, the town nearest the sea of sand, Mirula, came into view.
 
 “Petra-chaaan!”
 
@@ -322,7 +322,7 @@ Patrasche, who had checked back on them for only a split second, had already ret
 
 The incorporeal Imaginary Subaru offered words of gratitude and love that could never reach Patrasche.
 
-Watching an intangible hand stroke the earth dragon’s neck, Petra unfolded inside her small head the roadmap of everything that would be required once they reached Mirula.
+Watching an intangible hand stroke the ground dragon’s neck, Petra unfolded inside her small head the roadmap of everything that would be required once they reached Mirula.
 
 At the end of that roadmap, set as the final objective, was of course stopping the actions of Al, who had betrayed Natsuki Subaru—no, there was something even beyond that.
 
@@ -360,7 +360,7 @@ Opulent and extravagant, packed with paintings and ornaments whose value was los
 
 “Oi, that thread of yours shoots way out there, right? Can’t ya use it to wipe out the zodda real quick?”
 
-“Sigh~ Now listen here, Felt-sama. The steel-thread technique I use is an ultra-rare skill that went without a single practitioner for centuries, you know? Combine that skill with the custom steel-thread rings crafted by Groovy Gumlet the Cursed-Tool Artisan, and only then does Yae-chan’s mastery as a shinobi maid truly shine. You’ve got someone like me right in front of you, and of all things, you want me to go after a zodda bug?”
+“Sigh~ Now listen here, Felt-sama. The steel-thread technique I use is an ultra-rare skill that went without a single practitioner for centuries, you know? Combine that skill with the custom steel-thread rings crafted by Groovy Gamlet the Curse Tool Master, and only then does Yae-chan’s mastery as a shinobi maid truly shine. You’ve got someone like me right in front of you, and of all things, you want me to go after a zodda bug?”
 
 “That was way too long, I missed like half of it. So what’s the bottom line?”
 

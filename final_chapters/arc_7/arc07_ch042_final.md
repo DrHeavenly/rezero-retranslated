@@ -1,6 +1,6 @@
 # Chapter 42 — The Beast of Ambition
 
-“I went ahead and made myself some tea. Anyone else want any?”
+“I went ahead and made some tea, and I’m having a cup, but anybody else want any?”
 
 The instant he heard that hoarse, aged voice, all the blood in Subaru’s body began to flow backward.
 
@@ -18,9 +18,9 @@ Even without knowing that, they went on high alert at his less-than-gentlemanly 
 
 But Olbart, with an arrow aimed at him from extremely close quarters in the same room, shrugged with an “Easy, now,” as if mocking their wariness.
 
-“Put that away, put that away. I don’t like havin’ pointy things aimed at me. Old folks have to go to the toilet enough as it is. You tryin’ to scare me into wetting myself? Got me shakin’ in my boots here, eh?”
+“Ease up, ease up. Can’t say I’m a fan of having sharp pointy things aimed at me, y’know. When you get to my age, you already gotta run to the privy often enough as it is. You trying to scare this old geezer into wetting himself? Got my knees knocking together in terror, see?”
 
-“Enough of your nonsense…! Who in the world are you…”
+“Do not mock us…! Just who are you…”
 
 “—Olbart Dunkelken.”
 
@@ -92,7 +92,7 @@ That left—
 
 “…That startled me, but nice work, bro. Even the shinobi chief hadn’t figured out who you were.”
 
-“Ohh, impressive, impressive! I’d like the folks in my village to take a lesson from that disguise. How about teaching a class? We’d welcome you.”
+“Ooh, mighty impressive, mighty impressive! I’d love to have the folks back in my village take a page outta that disguise playbook of yours. How’d you like a gig as a guest instructor? We’d roll out the red carpet for you, y’know.”
 
 “————”
 
@@ -364,7 +364,7 @@ Truth was, Subaru knew that taking another step meant leaping straight into dang
 
 While Abel had prolonged his conversation with Olbart, Subaru, too, had been turning things over in his head.
 
-Since Olbart’s ambition was to murder the emperor, they could neither reveal Abel’s identity nor tell him that Chisha was the false emperor. Inevitably, the cards they could use in negotiation had vanished.
+Since Olbart’s ambition was to murder the emperor, they could neither reveal Abel’s identity nor tell him that Chisha was the fake Emperor. Inevitably, the cards they could use in negotiation had vanished.
 
 In that situation, the means Subaru had devised to keep Olbart’s hand from stripping away Abel’s mask was a tactic that turned the usual way of *negotiating* on its head—
 
@@ -388,7 +388,7 @@ For Olbart, killing Abel would have meant fulfilling his purpose in life; it had
 
 Without that certainty, Olbart would not lose his temper in the middle of negotiations.
 
-For even if he was a beast of ambition without a shred of responsibility or loyalty, he would play his role as one of the Nine Divine Generals to the end, faithfully obeying the false emperor’s order to *keep his hands off*.
+For even if he was a beast of ambition without a shred of responsibility or loyalty, he would play his role as one of the Nine Divine Generals to the end, faithfully obeying the fake Emperor’s order to *keep his hands off*.
 
 “Well, His Excellency had war declared right to his face, and he told me not to lay a hand on you. I ain’t like Kafma, who gets hot under the collar the instant His Excellency’s involved. And thinking about what comes after, making an enemy of that fox girl in this city wouldn’t be smart, either.”
 

@@ -4,9 +4,9 @@
 
 Originally, Ferris had come to the royal capital with Wilhelm to petition the royal castle directly, hoping to join the expedition setting out along the newly opened road to the Pleiades Watchtower.
 
-Aldebaran and his accomplices’ assault on the royal capital—the breakout of the Sin Archbishop of Gluttony, and the fierce battle between the Sword Demon and the Divine Dragon—had unfolded right in the middle of that visit.
+Aldebaran and his accomplices’ assault on the royal capital—the breakout of the Sin Archbishop of Gluttony, and the fierce battle between the Sword Devil and the Divine Dragon—had unfolded right in the middle of that visit.
 
-“—There is something I would like to bring to your attention, and something for which I must ask your cooperation.”
+“—There is something I must bring to your attention, and a matter in which I must ask for your cooperation.”
 
 It was Otto, the Emilia Camp’s Internal Affairs Officer, who had laid out the situation to them and requested their aid. Hearing from him about Al—about Aldebaran’s outrages and Reinhard’s entry into the fray—Ferris, unlike Wilhelm, who was raring to go, had not been all that inclined to offer his full cooperation.
 
@@ -64,7 +64,7 @@ Both then and now, Ferris’s power still fell short of the title of Blue. Even 
 
 To that end—
 
-“—Roy!! If you’re out there, come! Eat me… eat my *name*!!”
+“—Roy!! If you’re here, come out! Eat me… eat my *name*!!”
 
 From deep within the blinding dust, a voice carried through the roaring wind and the shrieking earth.
 
@@ -148,7 +148,7 @@ Yet reality was no joke. Nightmarish as it was, it was fact.
 
 —Because Aldebaran had never once made a decisive choice without his Authority.
 
-Before this battle began—in the Vollachia Empire, in the Royal Selection, on the Gladiator Island, and even in the days before that with the Witch—Aldebaran’s choices had always been optimal answers shielded by his Authority.
+Before this battle began—in the Vollachian Empire, in the Royal Selection, on the Gladiator Island, and even in the days before that with the Witch—Aldebaran’s choices had always been optimal answers shielded by his Authority.
 
 No matter how he failed, he started over, picked another option, and erased the mistake. Living by stacking redo upon redo was what Aldebaran was. And right now, that wouldn’t work.
 
@@ -170,7 +170,7 @@ Once he started thinking, nothing but bad thoughts raced through his head.
 
 Was having Roy eat his *name* really the best move? Weren’t there other plays he could make? Would it be better to use the curse seal to force Roy to rampage and exploit the opening? What about finding some novel way to die that slipped through the cracks of total healing? Or wouldn’t it be better to slip away under cover of the dust? Et cetera, et cetera—his emotions just kept spiraling in panic—
 
-*“—Look there, once again.”*
+*“—Look there, once again—”*
 
 “————”
 
@@ -322,7 +322,7 @@ Had she been lying in wait all along, counting down to the single best moment to
 
 He didn’t understand. He didn’t understand. Only, now that his feet had stopped, something caught up with Aldebaran. —The voice he most wanted to escape, the one he had covered his ears against, looked away from, and was supposed to have shoved to the bottom of his heart.
 
-*“—Look there, once again, mine is the victory.”*
+*“—Look there, once again victory is mine.”*
 
 “…Priscilla.”
 
@@ -448,7 +448,7 @@ A hoarse voice leaked from his throat, and nothing came after it.
 
 Only, he felt as though there had been a huge, huge crossed wire between them, a huge one past all taking back. —From even before his Authority was sealed, a crossed wire that could no longer be redone, could no longer be taken back.
 
-*“—Look there, once again, mine is the victory.”*
+*“—Look there, once again victory is mine.”*
 
 What about that was a victory? In the end, he still didn’t know.
 

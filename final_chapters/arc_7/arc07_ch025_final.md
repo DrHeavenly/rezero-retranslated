@@ -548,7 +548,7 @@ But Subaru hesitated to call their relationship a good one. Their camps were riv
 
 Imperious to everyone and never yielding, Priscilla was a powerful ally when they were tackling the same problem. Otherwise, she was an unpredictable bomb.
 
-When they fought in the Watergate City of Priestella, Priscilla had been a dependable ally. But what about this time?
+When they fought in the Water Gate City of Priestella, Priscilla had been a dependable ally. But what about this time?
 
 Could he think of her as an ally because she had helped drive Arakiya back?
 

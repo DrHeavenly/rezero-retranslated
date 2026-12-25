@@ -54,7 +54,7 @@ Yet the corpse that had loosed the technique widened its eyes, wearing an expres
 
 The reason was simple—the opponent’s sword-bearing right arm had been shattered clean at the wrist.
 
-“Don’t matter how many cheap tricks ya pull, the grip on an extendin’ blade stays in the same damn spot. *Even a three-headed Bargren’s only got one torso*, like they… say!”
+“Don’t matter how many cheap tricks ya pull, the grip on an extendin’ blade stays in the same damn spot. *Even a three-headed Valgren’s only got one torso*, like they… say!”
 
 He whipped around the left hand that had crushed the wrist and sank that same fist straight into the astonished enemy’s face.
 
@@ -246,7 +246,7 @@ Even if the messenger bringing him all that was Roswaal, whom he couldn’t stan
 
 “Not Dudley, then, but Roswaal… so that is your name.”
 
-“Yes, Miss Mizelda. We had our reasons, but I apologize for giving you a false name. I was not the only one. Emily was Lady Emilia, you knooow.”
+“Yes, Miss Mizelda. We had our reasons, but I apologize for giving you a false name. I was not the only one. Emily was Emilia-sama, you knooow.”
 
 “It was done by a handsome man. I forgive you.”
 
@@ -386,7 +386,7 @@ Roswaal, who had chided Beatrice for her recklessness, closed his yellow eye at 
 
 From that brief contact with the corpse, Beatrice had gained some kind of certainty. Those few words seemed to have conveyed it to Roswaal, yet unfortunately for Garfiel, it was total gibberish.
 
-“Hey, I don’t get a damn word of that! Explain it so even Lady Emilia could follow!”
+“Hey, I don’t get a damn word of that! Explain it so even Emilia-sama could follow!”
 
 “For the most part, Emilia and Garfiel’s levels of comprehension are about the same, in fact. —I have figured out how the bodies of these zombies are put together, the mechanism behind their structure, I suppose.”
 

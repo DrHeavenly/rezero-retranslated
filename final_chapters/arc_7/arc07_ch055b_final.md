@@ -1,4 +1,4 @@
-# Chapter 55B — Walled City Rhapsody
+# Chapter 55B — Fortified City Rhapsody
 
 —Time turns back a little, to just before the winged beings attacked.
 
@@ -308,9 +308,9 @@ And drawing Schult and Utakata close to him where they sat on the curbstone, Flo
 
 —When that flock was spotted in the distant sky, Heinkel was inside City Hall.
 
-Present there were the de facto commanders of the military forces stationed in the walled city.
+Present there were the de facto commanders of the military forces stationed in the fortified city.
 
-Originally dispatched to the city, and having joined the banner of Priscilla—or to be precise, the man named Abel—upon the capture of the walled city, were Second General Zikr Osman and his subordinates.
+Originally dispatched to the city, and having joined the banner of Priscilla—or to be precise, the man named Abel—upon the capture of the fortified city, were Second General Zikr Osman and his subordinates.
 
 Fewer in number than the Imperial soldiers, but with no one among them to be taken lightly, were the jungle hunters known as the People of Shudraq, and with them was their acting chieftain, Mizelda.
 
@@ -334,7 +334,7 @@ And then—
 
 Mizelda was the first to notice something amiss outside the window. She gave a snort and looked as if she’d sensed something.
 
-The former chieftain of the Shudraq, who had apparently lost one of her legs during the battle to capture the walled city. Having lost her right leg below the knee, she had attached a rod like the tip of a staff to serve as a substitute leg.
+The former chieftain of the Shudraq, who had apparently lost one of her legs during the battle to capture the fortified city. Having lost her right leg below the knee, she had attached a rod like the tip of a staff to serve as a substitute leg.
 
 Because the sound of the staff tapping rang out with every step she took, that same sound echoed when she spun around like that.
 
@@ -354,7 +354,7 @@ Swept up in her momentum, Zikr let his usually blank look sharpen, then called o
 
 “Ring the bells! Enemy attack! Coming from the sky!”
 
-Shouting thus, he kicked the back of his aide to alert the entire walled city to the crisis.
+Shouting thus, he kicked the back of his aide to alert the entire fortified city to the crisis.
 
 After taking in all of their reactions, Heinkel too rested a hand on the sword at his hip. And he let out a loud, sharp click of his tongue every bit as piercing as the clanging alarm bells.
 
@@ -382,11 +382,11 @@ Pressed by Heinkel, Zikr paused for a single beat,
 
 Hearing a familiar name brought up, Heinkel tore at his own hair.
 
-Although he was not well-versed in the internal affairs of the Empire, Heinkel was nominally the Vice-Commander of the Royal Guard of the Kingdom of Lugunica. By virtue of his position, he possessed far more knowledge regarding information on other nations than the average person.
+Although he was not well-versed in the internal affairs of the Empire, Heinkel was nominally the Vice-Captain of the Royal Guard of the Kingdom of Lugunica. By virtue of his position, he possessed far more knowledge regarding information on other nations than the average person.
 
 Even regarding the supreme military strength possessed by the Empire, the Nine Divine Generals, he had at least heard their names and epithets.
 
-Every last one of them was reportedly a peerless warrior worth a thousand men who possessed extraordinary strength, and in the Kingdom, the only ones who could trade blows with them head-on were its supreme military forces, starting with Commander Marcos of the Royal Guard.
+Every last one of them was reportedly a peerless warrior worth a thousand men who possessed extraordinary strength, and in the Kingdom, the only ones who could trade blows with them head-on were its supreme military forces, starting with Captain Marcos of the Royal Guard.
 
 And of course there was the strongest in the Kingdom, the Sword Saint, but—
 
@@ -398,7 +398,7 @@ Naturally, there were likely differences in strength even among the Nine Divine 
 
 To begin with, Heinkel had never had the slightest intention of coming to the Empire.
 
-Priscilla had arbitrarily decided to head for Vollachia on her own, and he had simply been dragged along into tagging after her. He had zero interest in the survival of this walled city, either.
+Priscilla had arbitrarily decided to head for Vollachia on her own, and he had simply been dragged along into tagging after her. He had zero interest in the survival of this fortified city, either.
 
 However—
 
@@ -418,7 +418,7 @@ That alone must never happen. Because by now, it was fair to say Priscilla was t
 
 Unlike Zikr and Mizelda, Heinkel had neither soldiers nor comrades to lead.
 
-Even supposing he did, Heinkel’s title as Vice-Commander of the Royal Guard was purely ornamental. He hadn’t touched the basics of troop command since learning them ages ago, and in the first place, no one would listen to Heinkel’s orders anyway.
+Even supposing he did, Heinkel’s title as Vice-Captain of the Royal Guard was purely ornamental. He hadn’t touched the basics of troop command since learning them ages ago, and in the first place, no one would listen to Heinkel’s orders anyway.
 
 So from the very beginning, there was only one thing Heinkel could do.
 
@@ -460,7 +460,7 @@ Heinkel howled as if to spit out his unbearable rage, his sword flashing in a si
 
 ***
 
-Clanging alarm bells and the shrieks of people fleeing in panic overlapped in an exquisitely ghastly chorus, turning the walled city of Guaral into a battlefield ruled by pandemonium.
+Clanging alarm bells and the shrieks of people fleeing in panic overlapped in an exquisitely ghastly chorus, turning the fortified city of Guaral into a battlefield ruled by pandemonium.
 
 An army of flying dragons surged in en masse from the western sky. The imposing sight of no fewer than several hundred dragons crushed the spirits of the residents, who’d taken comfort in having walls on all four sides of the city.
 
@@ -468,13 +468,13 @@ If there was a weakness in the absolute city walls that withstood even the destr
 
 A being tall enough to step right over the city walls, or else a ruler of the skies capable of flying right over them.
 
-Truly, it was no exaggeration to say that on this day, the walled city had been attacked by its worst possible enemy.
+Truly, it was no exaggeration to say that on this day, the fortified city had been attacked by its worst possible enemy.
 
 “—This is really not good at all.”
 
 Avoiding the main street where screams echoed, Flop peered out from an alleyway and furrowed his brows.
 
-The situation had gone rapidly downhill in the few minutes since they’d spotted the flying dragons in the distant sky. The walled city had forgotten its brief peace and once more become the battlefield it had been ten days before.
+The situation had gone rapidly downhill in the few minutes since they’d spotted the flying dragons in the distant sky. The fortified city had forgotten its brief peace and once more become the battlefield it had been ten days before.
 
 However, the change this time was far worse than that of ten days ago.
 
@@ -486,7 +486,7 @@ Using the bold measure of dressing as a woman, Subaru had aimed for the *bloodle
 
 That goal went unmet when someone barged in unexpectedly. Still, if they’d gone ahead with any plan other than Subaru’s, surely incomparably more blood would have been spilled.
 
-Flop also thought it was Subaru’s consideration that had kept the mood among the walled city’s residents and the Imperial soldiers stationed there from growing truly bitter.
+Flop also thought it was Subaru’s consideration that had kept the mood among the fortified city’s residents and the Imperial soldiers stationed there from growing truly bitter.
 
 However, it seemed the enemy this time had no such gentlemanly thoughts whatsoever.
 
@@ -558,7 +558,7 @@ Right at that instant, as the two young children looked at Flop at his words:
 
 “Oooooaaaah—!!”
 
-“——Hkk!”
+“—Hkk!”
 
 With a roar like someone coughing up blood, something massive plummeted from the sky onto the street. Slammed into the ground with roars and shrieks intertwined was a flying dragon bleeding murky-black blood from its entire body.
 
@@ -634,7 +634,7 @@ Even so, because he had mostly heard stories about the good sides of flying drag
 
 At the very least, if the knowledge he’d picked up didn’t let him down, covering themselves in spices to escape the flying dragons wasn’t out of the question.
 
-After all, finding Heinkel, who could fight, was a stroke of luck for Flop and the two children. It was harder to say whether it was a stroke of luck for the battle over the walled city.
+After all, finding Heinkel, who could fight, was a stroke of luck for Flop and the two children. It was harder to say whether it was a stroke of luck for the battle over the fortified city.
 
 “I can’t say for sure that using Redhead-san as our bodyguard is the right move.”
 

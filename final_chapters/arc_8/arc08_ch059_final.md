@@ -1,6 +1,6 @@
 # Chapter 59 — Sphinx
 
-——Sphinx was a failed product of the Witch of Greed’s research into immortality.
+—Sphinx was a failed product of the Witch of Greed’s research into immortality.
 
 A duplicate whose mana body was constructed on the same principle as a spirit, based on the flesh of Ryuzu Meyer—the girl who had offered up her body to become the core for creating the miniature garden known as the Sanctuary.
 
@@ -20,13 +20,13 @@ To achieve the purpose of the manufactured Witch’s creation—to become comple
 
 ***
 
-“——Idiot.”
+“—Idiot.”
 
 Spilling blood from the mouth that spat that curse, Jamal collapsed on the spot.
 
 The beam of white light had been aimed at Subaru’s and the others’ heads. Because of that, Jamal, who had shielded them, took it at the height of a child’s head—yet it was still undeniably a grievous wound that punched straight through his side.
 
-“Jamal——!”
+“Jamal—!”
 
 “The intended targets avoided harm, it seems. However, this remains within the scope of what can be handled.”
 
@@ -38,7 +38,7 @@ Collapsed as he was, Jamal could hardly keep fighting—worse, if he wasn’t tr
 
 “Subaru! Focus on what is right in front of you, in fact!”
 
-“——Tch.”
+“—Tch.”
 
 In that instant, Beatrice tugged Subaru’s arm and called out in a sharp voice.
 
@@ -56,7 +56,7 @@ And yet——,
 
 Subaru could tear his eyes off Jamal, but not his mind—and Sphinx tilted her head as she said that to him. Peered into by the corpse soldier’s golden eyes, Subaru’s thoughts grew all the more rattled.
 
-“——Tch, match my timing, I suppose, Spica!”
+“—Tch, match my timing, I suppose, Spica!”
 
 “Ah-ah-uh!”
 
@@ -64,7 +64,7 @@ In Subaru’s place, Beatrice and Spica moved simultaneously.
 
 At Beatrice’s call, Spica sent her long golden hair flying as she sprang at Sphinx. Matching Spica’s leap, Beatrice manifested violet-blue crystal arrows to the left, right, and rear of the motionless Sphinx, sealing off her escape routes in support.
 
-With all four sides blocked by the pair’s coordination, there was nothing Sphinx could do——only, that was not how it went.
+With all four sides blocked by the pair’s coordination, there was nothing Sphinx could do—only, that was not how it went.
 
 “El Jiwald.”
 
@@ -78,7 +78,7 @@ Ten fingers, ten blades of light—swinging beams with a reach longer than any m
 
 Bathed in that white light, every single one of Beatrice’s violet arrows was sheared away, and its fury bore down on Spica as she leapt in from the front.
 
-“——Uh!”
+“—Uh!”
 
 The instant before it could bisect Spica’s body, she vanished from everyone’s sight.
 
@@ -98,7 +98,7 @@ Having been saved so roughly, Beatrice puffed out her cheeks, pushed Abel off, a
 
 Snorting at Beatrice’s spirited retort, Abel stood up as well and looked down at Subaru, who remained collapsed on the ground.
 
-“What is the matter? Your partner has plenty of spirit, yet you——”
+“What is the matter? Your partner has plenty of spirit, yet you—”
 
 Are you not getting up? —Abel had likely meant to utter some taunt along those lines.
 
@@ -120,15 +120,15 @@ Sphinx’s pale corpse face had lost much of its power to express emotion, yet b
 
 “…Why have you taken poison? Explanation required.”
 
-“——Tch, you bastard!”
+“—Tch, you bastard!”
 
 The instant Sphinx voiced her question, Abel’s expression changed, and he seized Subaru by the scruff of his collar and hauled him up. To that rough treatment, however, Subaru offered no complaint.
 
-——For Subaru had already bitten open the poison packet hidden against his back teeth and was in the very middle of tasting the hellish agony that led to *death*.
+—For Subaru had already bitten open the poison packet hidden against his back teeth and was in the very middle of tasting the hellish agony that led to *death*.
 
 “Noooo! Subaru?! Subaru?!”
 
-“Uah-uh——?!”
+“Uah-uh—?!”
 
 At the sight of Subaru convulsing and frothing bloody foam, Beatrice and Spica shrieked.
 
@@ -144,7 +144,7 @@ Abel’s enraged voice, Beatrice’s sobbing voice, Spica’s agonized cries as 
 
 To that angry voice, that weeping voice, that despairing voice, he couldn’t answer in words.
 
-Even so, it genuinely had meaning. It was necessary. ——This was the optimal move.
+Even so, it genuinely had meaning. It was necessary. —This was the optimal move.
 
 To reach, a future, where I let nobody, die, the very, very very very very, best, way.
 
@@ -154,11 +154,11 @@ To reach, a future, where I let nobody, die, the very, very very very very, best
 
 Unable to convey it to anyone, leaving the Witch’s question unanswered, his breath gave out.
 
-Natsuki Subaru expired. ——Just as he had already done countless times in this final battle, once again.
+Natsuki Subaru expired. —Just as he had already done countless times in this final battle, once again.
 
 ***
 
-——For the first several years, Sphinx’s journey of inquiry was fraught with extreme hardship.
+—For the first several years, Sphinx’s journey of inquiry was fraught with extreme hardship.
 
 The body of Ryuzu Meyer that served as the duplicate’s basis lacked the aptitude to survive in a harsh world; its life was easily threatened by severe weather, shifts in heat and cold, and at times Witchbeasts or malicious humans, while possessing scant means to resist them—there had been far too many flaws from the moment the vessel was selected.
 
@@ -188,7 +188,7 @@ Days like that continued for all of a hundred and fifty years or so.
 
 ***
 
-——Since being summoned to another world, what was Natsuki Subaru’s most frequent cause of death?
+—Since being summoned to another world, what was Natsuki Subaru’s most frequent cause of death?
 
 If asked that question, Subaru could answer with absolute certainty: *suicide by poison*.
 
@@ -200,31 +200,31 @@ It was a terribly inglorious thing to say, but you could probably argue that the
 
 Be that as it may, the poison used at high frequency during his lone struggle to escape Ginunhive, the Gladiator Island, without casualties—to form the Pleiades Battalion—remained tucked inside Subaru’s mouth even now.
 
-“——Bring everyone back safe.”
+“—Bring everyone back safe.”
 
 That was the unyielding, absolute condition Subaru had set for himself going into this final battle at the imperial capital.
 
 He’d originally carried that attitude and resolve even before his body shrank, before he’d been blown away to the Empire, yet throughout his days in the Empire, that determination had only grown stronger.
 
-A huge reason for it was Subaru’s own defiant streak against the Vollachia Empire, which tried by every means imaginable to force the conclusion called *death* upon people.
+A huge reason for it was Subaru’s own defiant streak against the Vollachian Empire, which tried by every means imaginable to force the conclusion called *death* upon people.
 
-——If the Empire was going to force *death* on him, he would bat it away no matter what it took.
+—If the Empire was going to force *death* on him, he would bat it away no matter what it took.
 
 He would do everything he possibly could for that.
 
 Even if it meant tasting hellish agony time after time—dozens, hundreds of times over.
 
-“——Gah, gyuh!”
+“—Gah, gyuh!”
 
 His vision, flashing bright red, opened up, and Subaru’s throat tore with a scream at the agony of having all the blood, flesh, and bones in his body—every single blood vessel, every last cell—thrown into a blender together.
 
-Yet the lethal torment he had been tasting a literal instant ago, along with the angry roars and sobbing voices that inflicted even greater pain on Subaru than that torment, vanished into the distance. ——Return by Death.
+Yet the lethal torment he had been tasting a literal instant ago, along with the angry roars and sobbing voices that inflicted even greater pain on Subaru than that torment, vanished into the distance. —Return by Death.
 
 Suicide by poison had triggered Return by Death, and Natsuki Subaru had gone back in time.
 
 In that instant, Subaru tried to switch his mindset, assuming he must have landed back at the moment right after washing his face at the last Imperial soldier camp he’d stopped by before storming into the imperial capital——,
 
-“——Idiot.”
+“—Idiot.”
 
 “————”
 
@@ -238,7 +238,7 @@ Both this sight and those words were things he had seen and heard mere dozens of
 
 “Subaru! Focus on what is right in front of you, in fact!”
 
-“——Tch.”
+“—Tch.”
 
 Beatrice called out sharply to Subaru, whose thoughts were thrown into disarray trying to process and grasp reality.
 
@@ -248,9 +248,9 @@ There was no time to stand around stunned.
 
 While he did that, there was far too much that might be lost.
 
-——An update to the Return by Death point.
+—An update to the Return by Death point.
 
-What that meant was that in the final battle at the imperial capital, which had already begun, he could no longer reshuffle the Save-from-Destruction Squad members he had assigned to each bastion.
+What that meant was that in the final battle at the imperial capital, which had already begun, he could no longer reshuffle the Save from Ruin Squad members he had assigned to each bastion.
 
 “————”
 
@@ -266,7 +266,7 @@ At the question from Sphinx, who tilted her head, Subaru looked at the corpse so
 
 The building blocks that had been stacked up inside his head until now collapsed with a clatter.
 
-Those blocks, shaped through trial and error, had been viewed from every angle in pursuit of a better finished form. They crumbled without leaving a trace behind. ——No, he smashed them.
+Those blocks, shaped through trial and error, had been viewed from every angle in pursuit of a better finished form. They crumbled without leaving a trace behind. —No, he smashed them.
 
 Beside the stacked blocks inside his head, the Natsuki Subaru inside his head appeared and violently battered them down, wrecking them beyond recognition.
 
@@ -276,7 +276,7 @@ Having torn them down until nothing could be salvaged, he set the blocks out of 
 
 Only then could Natsuki Subaru finally get started on a brand-new round of trial and error.
 
-“——Nope, you’re not mistaken.”
+“—Nope, you’re not mistaken.”
 
 After a beat that felt long, with Beatrice and Spica holding each of his hands, Subaru fixed his gaze on Sphinx just like Abel with his narrowed black eyes, and answered.
 
@@ -292,7 +292,7 @@ To that end——,
 
 ***
 
-——Though Sphinx is now called a Witch, for several hundred years after her birth she possessed nothing resembling the power worthy of that title.
+—Though Sphinx is now called a Witch, for several hundred years after her birth she possessed nothing resembling the power worthy of that title.
 
 This, too, was something discovered only after an existence like Sphinx came into being: there was a correlation between a *soul* and its *vessel*, and any mismatch between them stood in the way as a major defect in living.
 
@@ -316,11 +316,11 @@ There were other reasons as well, yet mainly because of those two, she could not
 
 At the end of such days, when she finally succeeded in casting magic under her own power for the first time, Sphinx remembered looking at the tiny flame lit upon her fingertip and feeling profound disappointment.
 
-——Could a being meant to inherit the mantle of the Witch of Greed truly use only magic of this paltry level?
+—Could a being meant to inherit the mantle of the Witch of Greed truly use only magic of this paltry level?
 
 ***
 
-“——Idiot.”
+“—Idiot.”
 
 Spilling blood from the mouth that spat that curse, Jamal collapsed yet again.
 
@@ -338,7 +338,7 @@ However——,
 
 “Beatrice! Heal Jamal!”
 
-“——Got it, in fact!”
+“—Got it, in fact!”
 
 Cutting in ahead of Beatrice as she began to shout, Subaru instructed her to treat Jamal. Hearing that, Beatrice’s eyes went wide, and she immediately dashed to Jamal’s side.
 
@@ -350,7 +350,7 @@ Taking in Beatrice’s brisk response, Subaru signaled with a glance to Spica, w
 
 Full of momentum, bouncing like a rubber ball, Spica leapt at Sphinx.
 
-To intercept Spica, Sphinx would loose ten beams of light from the fingers of both hands. ——Which was why, before she could, Subaru scooped up the sword Jamal had dropped and hurled it.
+To intercept Spica, Sphinx would loose ten beams of light from the fingers of both hands. —Which was why, before she could, Subaru scooped up the sword Jamal had dropped and hurled it.
 
 “El Jiwald.”
 
@@ -358,7 +358,7 @@ Spinning end over end, Jamal’s sword was sheared apart by the sweep of Sphinx�
 
 Traced through by the blades of light, the sword was sliced into six equal pieces in midair, yet it succeeded in buying Spica the time to teleport. Without this cover, even Spica’s warp wouldn’t make it in time.
 
-“——Uh!”
+“—Uh!”
 
 Letting out a short bark, Spica warped onto the rubble beside the street.
 
@@ -422,7 +422,7 @@ That chill felt as though it came from a far larger, more fundamental reason tha
 
 And that became all the clearer with Sphinx’s very next words.
 
-“There was one matter requiring confirmation. ——You over there: you are Emperor Vincent Vollachia, are you not?”
+“There was one matter requiring confirmation. —You over there: you are Emperor Vincent Vollachia, are you not?”
 
 The next one Sphinx’s words were leveled at was Abel beside him.
 
@@ -432,7 +432,7 @@ With Abel, who lacked combat strength and ought to have been the person least wo
 
 “Well? Response required.”
 
-“I have no intention of falsifying my name or station to a base brigand such as yourself. ——Indeed, I am Vincent Vollachia, Emperor of this Empire.”
+“I have no intention of falsifying my name or station to a base brigand such as yourself. —Indeed, I am Vincent Vollachia, Emperor of this Empire.”
 
 “Thank you for your answer. In addition, there is another matter requiring confirmation.”
 
@@ -448,7 +448,7 @@ And into that space——,
 
 “I do not promise an answer. Still, you may speak.”
 
-“——Priscilla Barielle, or perhaps Priska Benedict.”
+“—Priscilla Barielle, or perhaps Priska Benedict.”
 
 “…Huh?”
 
@@ -462,7 +462,7 @@ Never mind Yorna of the Nine Divine Generals—this was *Priscilla* they were ta
 
 With Al having stayed behind in the imperial capital to rescue her as well, Subaru had naturally figured she was stubbornly surviving somewhere, yet hearing her name from Sphinx’s mouth—and framed as a question to Abel, no less—was completely unexpected.
 
-True, Priscilla had joined the fray back at the fortified city of Guaral, hinting at some kind of connection to both the Vollachia Empire and Abel. With how weirdly loaded the atmosphere always was, Subaru had even wondered if it was some tangle involving one of Priscilla’s past husbands.
+True, Priscilla had joined the fray back at the fortified city of Guaral, hinting at some kind of connection to both the Vollachian Empire and Abel. With how weirdly loaded the atmosphere always was, Subaru had even wondered if it was some tangle involving one of Priscilla’s past husbands.
 
 Yet——,
 
@@ -474,13 +474,13 @@ Subaru knew that tiny reaction was actually proof that Abel was more than a litt
 
 Whether she saw through that or not, Sphinx addressed the silent Emperor——,
 
-“——You are her elder brother, are you not? Certainty required.”
+“—You are her elder brother, are you not? Certainty required.”
 
 And with that, she dropped a bombshell that blew straight past Subaru’s expectations.
 
 ***
 
-——Even after becoming able to use magic herself, Sphinx’s way of life did not drastically change.
+—Even after becoming able to use magic herself, Sphinx’s way of life did not drastically change.
 
 Having succeeded in casting magic once, her control of the Gate in Ryuzu Meyer’s mana body stabilized, and she succeeded in reproducing the majority of the spells grasped by the soul of the Witch of Greed.
 
@@ -490,7 +490,7 @@ Only now, compared to before, it had become easier to slip past human notice and
 
 Thanks to that, a hundred and fifty years after her birth, Sphinx was finally able to set to work on her research into reproducing the Witch of Greed—the purpose of her creation.
 
-——The first hundred years were spent learning what the Witch of Greed was.
+—The first hundred years were spent learning what the Witch of Greed was.
 
 Despite sharing the same soul of origin as the Witch of Greed, Sphinx had dropped far too much from the Witch of Greed’s soul, leaving the final goal she aimed for far too blurry.
 
@@ -498,7 +498,7 @@ Thus, to learn of the Witch of Greed who had long since been lost, she began wit
 
 In the end, changing a course that had yielded no progress over a century, Sphinx sought another method.
 
-——The next hundred years were aimed at supplementing what was lacking of the Witch of Greed within herself.
+—The next hundred years were aimed at supplementing what was lacking of the Witch of Greed within herself.
 
 From the fact that wandering the world for a century had yielded almost nothing, Sphinx reasoned that the greatest clue to knowing the Witch of Greed was herself, who possessed the same soul.
 
@@ -506,7 +506,7 @@ Sphinx, who had been born as an incomplete failure when the attempt to reproduce
 
 If she could fill in the missing pieces of that soul and restore its original form, would that not fulfill her created purpose of reproducing the Witch of Greed?
 
-——Yet this attempt, too, proved difficult over the course of a century, and foundered.
+—Yet this attempt, too, proved difficult over the course of a century, and foundered.
 
 Though she had changed direction, she had not abandoned the search for records concerning the Witch of Greed, and a development in that search caused Sphinx to lose sight of the mountain peak she was meant to climb.
 
@@ -520,11 +520,11 @@ Those contradictory images of the Witch of Greed bred doubt in Sphinx’s resear
 
 More than three hundred years had already passed since Sphinx’s birth by this point; wishing to advance the research toward her created purpose, Sphinx was once again pressed to make a decision.
 
-And so Sphinx decided. ——She would drastically change her methods from everything she had done thus far.
+And so Sphinx decided. —She would drastically change her methods from everything she had done thus far.
 
 ***
 
-——Abel and Priscilla were brother and sister.
+—Abel and Priscilla were brother and sister.
 
 Yet the shocking truth delivered by Sphinx clicked with a certain sense of clarity inside Subaru, lining up with countless questions from before and untangling them one after another.
 
@@ -536,7 +536,7 @@ Abel being high-and-mighty made sense because he was the Emperor.
 
 Then why was Priscilla so high-and-mighty? That answer was solved too: because she was imperial royalty.
 
-——No. Strictly speaking, because she *had been* imperial royalty.
+—No. Strictly speaking, because she *had been* imperial royalty.
 
 “Wasn’t the way you pick the Emperor that totally insane rule where brothers and sisters kill each other?”
 
@@ -546,7 +546,7 @@ Then why was Priscilla so high-and-mighty? That answer was solved too: because s
 
 The more he heard, the more Abel and Priscilla’s blood relation made complete sense—yet the more he knew, the more he realized how impossible the current situation was for the Empire.
 
-By rights, in the Vollachia Empire, those with a claim to the imperial throne had to slaughter one another until only one remained before an Emperor could be chosen. ——Abel had violated that rule.
+By rights, in the Vollachian Empire, those with a claim to the imperial throne had to slaughter one another until only one remained before an Emperor could be chosen. —Abel had violated that rule.
 
 In other words, Abel and Priscilla had conspired to defy the Rite of Imperial Selection.
 
@@ -576,9 +576,9 @@ The instant the sibling secret was out in the open, Abel started tossing out fam
 
 Truth be told, between Abel, who lacked the physical clout to beat up someone for disrespect, and Priscilla, who would mercilessly cut down anyone she found displeasing, Priscilla was definitely scarier to make mad.
 
-“Speaking of cutting people down, that sword Priscilla’s always swinging around——”
+“Speaking of cutting people down, that sword Priscilla’s always swinging around—”
 
-“——The Yang Sword Vollachia.”
+“—Yang Sword Vollachia.”
 
 He’d never gotten a good look at it up close, yet he’d known that the blade Priscilla was always pulling straight out of thin air was a treasured sword packing absurd power.
 
@@ -594,7 +594,7 @@ To Subaru bringing it up, Abel gave an answer that couldn’t have been clearer.
 
 Abel answered in a stiff voice, and Subaru felt a headache coming on himself at Priscilla’s sheer audacity.
 
-Well, of course he did. ——She was former Vollachian royalty, a walking bombshell whose survival could threaten the Emperor’s reign if discovered, yet she strutted onto the public stage as a candidate in the Kingdom’s Royal Selection and, to top it all off, kept recklessly swinging around an imperial heirloom sword.
+Well, of course he did. —She was former Vollachian royalty, a walking bombshell whose survival could threaten the Emperor’s reign if discovered, yet she strutted onto the public stage as a candidate in the Kingdom’s Royal Selection and, to top it all off, kept recklessly swinging around an imperial heirloom sword.
 
 No wonder every time someone who knew the old Priscilla showed up, they acted all cryptic like they knew her past. She hadn’t been hiding a single thing herself.
 
@@ -616,11 +616,11 @@ Therefore——,
 
 ***
 
-“——Idiot.”
+“—Idiot.”
 
 Come to think of it, who was that curse even aimed at?
 
-At Subaru and the others, whom he’d shoved out of the way to shield—or at Sphinx, who had mercilessly aimed at children? ——Or at Jamal himself, for narrowing their options afterward?
+At Subaru and the others, whom he’d shoved out of the way to shield—or at Sphinx, who had mercilessly aimed at children? —Or at Jamal himself, for narrowing their options afterward?
 
 Of course, it had to be one of the first two; there was no way it was the last.
 
@@ -644,7 +644,7 @@ Jamal had taken pride in being one of the sword wolves, determined to carve out 
 
 Because life, instinct, the heart—things like that just weren’t built that way.
 
-“The intended targets avoided harm, it seems. However——”
+“The intended targets avoided harm, it seems. However—”
 
 “You made me eat your boot! But what you just did makes us even!”
 
@@ -654,11 +654,11 @@ Having missed her mark because of the collapsing Jamal, Sphinx had started to sa
 
 Whether Subaru’s shout reached Jamal right now, he didn’t know.
 
-Still, back at that camp right after he’d been blown away to the Vollachia Empire, Subaru had suffered awful treatment at Jamal’s hands. Right now, he forgave him. ——Jamal was, unmistakably, one of his comrades too.
+Still, back at that camp right after he’d been blown away to the Vollachian Empire, Subaru had suffered awful treatment at Jamal’s hands. Right now, he forgave him. —Jamal was, unmistakably, one of his comrades too.
 
 “Beatrice! Heal Jamal!”
 
-“——Got it, in fact!”
+“—Got it, in fact!”
 
 At Subaru’s next instruction, Beatrice dashed swiftly to Jamal. Feeling her slender fingers slip away from his, Subaru pulled Spica closer by his other hand.
 
@@ -670,11 +670,11 @@ With an eager look on her face, Spica kicked off the ground and flew at Sphinx w
 
 Facing Spica’s leap, her long golden hair flying, Sphinx raised both hands, paying no mind to the fact that her own line had been cut off.
 
-Ten swords of light came into being——and straight into them, Subaru hurled Jamal’s sword.
+Ten swords of light came into being—and straight into them, Subaru hurled Jamal’s sword.
 
 “El Jiwald.”
 
-“——Uh!”
+“—Uh!”
 
 The white light melted the spinning blade of Jamal’s sword and reached for Spica beyond it. Yet before it could arrive, Spica’s figure warped to the side of the street. At the same time Subaru, his head forced down by Abel’s hand reaching from behind, succeeded in dodging Sphinx’s counterattack.
 
@@ -698,7 +698,7 @@ Shooting back at the thoroughly pragmatic Abel, Subaru caught his balance before
 
 At Subaru’s taunt meant to draw her attention to himself, Sphinx shook her head. Acknowledging the persuasiveness of Subaru’s claim, she added—
 
-“——No, there is no need to go out of my way to state it. Verification required.”
+“—No, there is no need to go out of my way to state it. Verification required.”
 
 Even though she was wary of her natural enemy Subaru—or more accurately, Spica’s Star-Eating—she wore a smile that seemed the exact opposite of that mindset.
 
@@ -710,9 +710,9 @@ Told that in a low voice by Subaru, Abel, standing beside him, knitted his brows
 
 With the afterimage of her smile still lingering, Sphinx looked toward Abel.
 
-“There was one matter requiring confirmation. You over there——”
+“There was one matter requiring confirmation. You over there—”
 
-“——This guy’s Vincent Vollachia, Emperor of this country. And yeah, he’s definitely Priscilla’s big brother.”
+“—This guy’s Vincent Vollachia, Emperor of this country. And yeah, he’s definitely Priscilla’s big brother.”
 
 “————”
 
@@ -722,7 +722,7 @@ The instant he did that, Sphinx moved her brows in what was, for the first time,
 
 “Uuh, ah-uh!”
 
-——And earning back every bit of that overhead, Spica pounced on Sphinx.
+—And earning back every bit of that overhead, Spica pounced on Sphinx.
 
 Spica closed in on the Witch with supple agility reminiscent of a hunting cat, but the arm she swung packed less the scratch of a housecat than the swipe of a tiger, a lion, or a bear.
 
@@ -738,7 +738,7 @@ No wonder Spica was shocked. Her all-out blow had reached Sphinx. Except Sphinx 
 
 As Spica’s blue eyes went wide, the Witch’s golden eyes slid over the girl.
 
-“Are you surprised? Inexperience in martial arts was also among the causes of my defeat in the Demi-Human War. Taking that into account, I resolved to learn them from the ground up. Though——”
+“Are you surprised? Inexperience in martial arts was also among the causes of my defeat in the Demi-Human War. Taking that into account, I resolved to learn them from the ground up. Though—”
 
 “Uh-uh?!”
 
@@ -752,7 +752,7 @@ Whoever had beaten the Witch in a brawl back in the day had gone and done someth
 
 “Spicaaa!”
 
-“——Uuh, ah-uh!”
+“—Uuh, ah-uh!”
 
 At Subaru’s ringing shout, Spica clenched her teeth hard.
 
@@ -762,7 +762,7 @@ In that instant, just before hitting the ground headfirst, Spica twisted in mida
 
 Yet Spica’s motion to pull back stopped dead.
 
-Sphinx had seized Spica’s right sleeve, sealing off her retreat. ——An instant later, the girl’s and the Witch’s gazes collided, and an ultra-close-quarters battle at arm’s reach began.
+Sphinx had seized Spica’s right sleeve, sealing off her retreat. —An instant later, the girl’s and the Witch’s gazes collided, and an ultra-close-quarters battle at arm’s reach began.
 
 “Uh! Ah-uh! Aah-ah-uh! Ah-ah-uh!”
 
@@ -782,7 +782,7 @@ Should he wait for Beatrice, who still couldn’t return, and hold off on backin
 
 Discarding the option of standing around doing nothing, Subaru grabbed the Guiltywhip from the small of his back. At that decision, Abel roughly caught Subaru’s shoulder to stop him.
 
-“Wait, Natsuki Subaru. If you move recklessly——”
+“Wait, Natsuki Subaru. If you move recklessly—”
 
 “You idiot! Is this the time to say that?!”
 
@@ -790,7 +790,7 @@ Shouting back at Abel’s sharp warning as loudly as he could, he shook him off 
 
 He heard Abel click his tongue behind him, yet Subaru didn’t stop, raising his whip to back up Spica, who was being toyed with by Sphinx’s blend of martial arts and magic.
 
-“Hah——!”
+“Hah—!”
 
 The tip of the swung whip flew at a speed you’d be a fool to underestimate as a child’s strength.
 
@@ -798,7 +798,7 @@ Its accuracy fell short of when he’d had his original body size, yet his focus
 
 Slicing through the air, the whip shot like a serpent’s fang toward Sphinx’s back——,
 
-“——Wha—”
+“—Wha—”
 
 “Protectiveness and impatience can also become poisons that warp judgment. Precisely because I have come to understand, however slightly, what emotion is, I recognize its terror.”
 
@@ -810,11 +810,11 @@ However——,
 
 “Ah, uh…—”
 
-Spilling a pained groan, Spica dropped to one knee as a beam of white light pierced her left thigh. ——Loosed from the golden right eye of the corpse soldier Sphinx, whose hands were both occupied.
+Spilling a pained groan, Spica dropped to one knee as a beam of white light pierced her left thigh. —Loosed from the golden right eye of the corpse soldier Sphinx, whose hands were both occupied.
 
 “That casting magic requires the aid of fingers or tools is a misconception common to those ignorant of magic.”
 
-“Spica——whoaah?!”
+“Spica—whoaah?!”
 
 Groaning in pain, Spica couldn’t scream, so Subaru shouted in her place—only to have Sphinx yank the whip with brute force, hurling him flat at the Witch’s feet.
 
@@ -822,7 +822,7 @@ Gritting his teeth against the pain, Subaru endured. Right beside him he could c
 
 His eyes met those heatless golden ones——,
 
-“——Why are you smiling?”
+“—Why are you smiling?”
 
 “Because so far, everything’s gone just the way I built it.”
 
@@ -832,13 +832,13 @@ Answering that question, Subaru let go of the whip he had deliberately refused t
 
 And then——,
 
-“——Minya!”
+“—Minya!”
 
 Subaru’s fingertip glinted faintly, and an instant later, a newly formed violet-blue crystal arrow fired forth.
 
 Surprise, point-blank range, overconfidence, Academy Award-worthy acting—with all those elements intertwined, Sphinx had no way to evade Subaru’s setup.
 
-“——Reflection, required.”
+“—Reflection, required.”
 
 Tilting her face at the last instant, Sphinx murmured in a faintly cracked voice.
 
@@ -848,7 +848,7 @@ Yin magic had always acted like a corpse-slayer to begin with, and its effect wa
 
 “Thought I was just some sharp-looking brat, didn’tcha? Misconception everybody falls for.”
 
-——Subaru was a Spirit Arts user contracted to the adorable, capable Beatrice.
+—Subaru was a Spirit Arts user contracted to the adorable, capable Beatrice.
 
 Even if his body had shrunk, his connection with Beatrice was never severed. Beatrice and Subaru were linked by their Gate, and Beatrice cast magic using Subaru’s mana.
 
@@ -868,7 +868,7 @@ Masking the pain-tightened expression from her pierced leg with sheer grit, Spic
 
 The wound looked awful. Yet no matter how many times he’d tried, he hadn’t been able to get her through with anything lighter.
 
-So this was the best outcome for everyone to survive and move forward——Subaru took the place of Spica’s left leg, charging toward Sphinx.
+So this was the best outcome for everyone to survive and move forward—Subaru took the place of Spica’s left leg, charging toward Sphinx.
 
 To deliver Spica’s Star-Eating and bring Sphinx down——,
 
@@ -878,17 +878,17 @@ Even as the crystallization spread outward from her right eye, Sphinx praised Su
 
 Just like that, the Witch shaped a smile on her stiffening face and pressed the index finger of her left hand squarely beneath her own chin. That finger was formed into a finger gun, as if returning Subaru’s gesture in kind.
 
-“——Tch.”
+“—Tch.”
 
 In that instant, Subaru’s gut told him that was the preparatory motion for a *death-escape*.
 
-She intended to blow her own head off in suicide and reset the board. ——If she killed herself here and carried back the knowledge of Subaru’s group, Sphinx would never appear before them again.
+She intended to blow her own head off in suicide and reset the board. —If she killed herself here and carried back the knowledge of Subaru’s group, Sphinx would never appear before them again.
 
 Another chance to land Star-Eating would never come down their way.
 
 Faster than he could move to stop it, a faint light kindled at Sphinx’s fingertip——,
 
-“——Idiooot!!”
+“—Idiooot!!”
 
 A slash accompanied by a curse that sounded like coughing up blood severed Sphinx’s left arm at the elbow.
 
@@ -906,13 +906,13 @@ For a split second, the astonished Sphinx locked eyes with Beatrice, who had sup
 
 Sticking out her tongue, Beatrice revealed the trick behind Jamal’s miraculous comeback—no miracle at all.
 
-Even so, losing her left arm still left Sphinx able to do the exact same thing with her remaining right hand. ——No, she *could* have, had there not been that split-second pause with Beatrice.
+Even so, losing her left arm still left Sphinx able to do the exact same thing with her remaining right hand. —No, she *could* have, had there not been that split-second pause with Beatrice.
 
 “That chilled my blood.”
 
 Contrary to the content of the words, the voice that spun them was as cool and composed as ever.
 
-Though there might in fact have been some danger in it. ——Jamal’s sword had packed far too much force to call it a simple pass.
+Though there might in fact have been some danger in it. —Jamal’s sword had packed far too much force to call it a simple pass.
 
 “Praise required.”
 
@@ -944,15 +944,15 @@ That was a cue for Spica, merely laying the track for her Authority of Star-Eati
 
 To interfere with the corpse Witch’s soul and bring this Great Disaster to an end——,
 
-“——Jiwald.”
+“—Jiwald.”
 
-The next instant, a hair’s breadth before Spica’s fingers could reach, Sphinx’s crystallizing face vanished——a fired beam of white light blew the Witch’s head away, shattering their plan.
+The next instant, a hair’s breadth before Spica’s fingers could reach, Sphinx’s crystallizing face vanished—a fired beam of white light blew the Witch’s head away, shattering their plan.
 
 “————”
 
 With Sphinx so handily killed by an attack from the side, Subaru and the others sucked in their breath. The Sphinx before their eyes crumbled to pieces and turned immediately to dust.
 
-And the ones who had done it were——,
+And the one who had done it was—
 
 “From what I observed, I judged it to be an extremely dangerous situation. Action required.”
 
@@ -964,13 +964,13 @@ At the voices chattering one after another, Subaru distinctly felt Spica’s bod
 
 A shock that great was only natural.
 
-“——Combat required,” the voices said as one.
+“—Combat required,” the voices said as one.
 
 For the ones who had finished off the cornered Sphinx were multiple, unscathed Sphinxes—the Witch, gathering in a swarm.
 
 ***
 
-——Intervening in the Demi-Human War had been extraordinarily convenient for Sphinx.
+—Intervening in the Demi-Human War had been extraordinarily convenient for Sphinx.
 
 The antagonism between humans and demi-humans that had been mounting inside the Dragonfriend Kingdom of Lugunica flared from a trivial spark into a great conflagration, shattering a long, fragile peace.
 
@@ -982,7 +982,7 @@ In particular, the giant Valga was a brilliant tactician despite his fierce appe
 
 Sphinx, too, disclosed numerous pieces of the Witch of Greed’s knowledge she had never before unveiled, cooperating with Valga’s schemes—and in turn receiving his aid.
 
-——The Sacrament of the Immortal King, too, was a forbidden art she had succeeded in reproducing thanks to the Demi-Human Alliance.
+—The Sacrament of the Immortal King, too, was a forbidden art she had succeeded in reproducing thanks to the Demi-Human Alliance.
 
 While she possessed knowledge of the spell formula itself, Valga skillfully steered the Demi-Human War to support the research filling in the fine details needed to realize it and the planning of operations that actually put the art to use.
 
@@ -996,11 +996,11 @@ Valga had it, Libre had it, and countless demi-humans and humans alike had it.
 
 Confirmation of its real existence, and the certainty that it was indeed missing in herself, was Sphinx’s greatest harvest.
 
-Yet having at last moved a situation that had not budged for over three hundred and fifty years, Sphinx, too, had perhaps grown greedy. ——She was reunited with a threat she had forgotten.
+Yet having at last moved a situation that had not budged for over three hundred and fifty years, Sphinx, too, had perhaps grown greedy. —She was reunited with a threat she had forgotten.
 
 It was the disciple of the Witch of Greed, who knew Sphinx had been created for the purpose of duplicating the Witch of Greed’s soul and possessed a dogged obsession with erasing her existence.
 
-——In the end, Sphinx would be defeated by that disciple of the Witch of Greed.
+—In the end, Sphinx would be defeated by that disciple of the Witch of Greed.
 
 ***
 
@@ -1022,7 +1022,7 @@ The Witches wearing the same face peered into Subaru’s black eyes all at once�
 
 Having pinned Subaru’s arms behind his back and stripped him of his means of suicide, they asked him that in unison.
 
-——The newly arrived Sphinxes had subdued Subaru’s group—who had struggled just to corner a single Sphinx—in less than a minute.
+—The newly arrived Sphinxes had subdued Subaru’s group—who had struggled just to corner a single Sphinx—in less than a minute.
 
 “Uah, uh…”
 
@@ -1052,7 +1052,7 @@ Facing them, Abel had taken no small number of wounds during his brief resistanc
 
 Yet despite being beaten this badly, Abel had not been dealt a fatal wound.
 
-That wasn’t thanks to some extraordinary swordsmanship blossoming in Abel at the eleventh hour——it was because the Sphinxes were deliberately keeping Abel alive.
+That wasn’t thanks to some extraordinary swordsmanship blossoming in Abel at the eleventh hour—it was because the Sphinxes were deliberately keeping Abel alive.
 
 “It is true that I learned from Lamia Godwin. Her discerning eye for seeing into one’s essence was genuine. She was far closer to the truth of the *soul* than I.”
 
@@ -1066,17 +1066,17 @@ Honestly, if Spica’s Star-Eating were at full strength, multiplying corpse sol
 
 And the reason the Sphinxes were keeping Abel alone alive was——,
 
-“——You are Vollachian royalty, and your Yang Sword was a threat. Caution required.”
+“—You are Vollachian royalty, and your Yang Sword was a threat. Caution required.”
 
 “————”
 
 At the empty-handed Sphinx’s words, Abel narrowed his black eyes slightly.
 
-The Yang Sword Vollachia that Sphinx was wary of——it was the Empire’s supreme treasure, holding immense power. Subaru, too, had seen the Yang Sword’s extraordinary power with his own eyes.
+The Yang Sword Vollachia that Sphinx was wary of—it was the Empire’s supreme treasure, holding immense power. Subaru, too, had seen the Yang Sword’s extraordinary power with his own eyes.
 
 Only, the wielder of the Yang Sword at that time had not been Abel——,
 
-“——Priscilla Barielle. Or perhaps Priska Benedict.”
+“—Priscilla Barielle. Or perhaps Priska Benedict.”
 
 “Guh, Abel…!”
 
@@ -1088,7 +1088,7 @@ With that trivial slip of speech pointed out, Subaru’s face was shoved hard ag
 
 Thus, she stated plainly and decisively to Abel—to Vincent Vollachia—that he did not hold ownership of the Yang Sword, the proof of the Emperor.
 
-“——Tch.”
+“—Tch.”
 
 At Sphinx’s flat assertion, Abel stayed silent, while Subaru swallowed hard.
 
@@ -1114,9 +1114,9 @@ Not that the pinnacle of the Empire had the docility to go meekly along with suc
 
 Answering with commanding poise, Abel folded his arms and brushed aside the Witch’s offer.
 
-Dirtied, bleeding, his very life resting in the palm of his enemy’s hand, yet maintaining an unshakable bearing—Abel’s figure was unmistakably that of the sword wolf revered by the Vollachia Empire.
+Dirtied, bleeding, his very life resting in the palm of his enemy’s hand, yet maintaining an unshakable bearing—Abel’s figure was unmistakably that of the sword wolf revered by the Vollachian Empire.
 
-“——Reflection required.”
+“—Reflection required.”
 
 Neither her expression nor her tone changed, yet unmistakable disappointment colored Sphinx’s voice.
 
@@ -1140,7 +1140,7 @@ Before that resistance could bear fruit——,
 
 “Gah, gi, giaaaah…—!”
 
-“——Reflection required.”
+“—Reflection required.”
 
 Following a dull, creaking sound came the sickening crack of bone snapping. It wasn’t Spica’s—it was the result of Subaru’s right elbow being bent backward until it broke.
 
@@ -1152,7 +1152,7 @@ Only the gaze of an observer checking whether the example was effective in achie
 
 However——,
 
-“——Tedious.”
+“—Tedious.”
 
 Even with Subaru’s arm broken, Abel’s reply yielded not an ounce of emotion.
 
@@ -1166,7 +1166,7 @@ At that, Sphinx finally let out a small sigh.
 
 At Sphinx’s reply, Abel closed one eye as though weighing the matter. Yet before that thought could progress, the Sphinxes made their move.
 
-The Sphinxes pinning Subaru and Spica each raised a single finger. ——And pressed those raised fingers against the backs of Subaru’s and Spica’s heads as they hauled them up.
+The Sphinxes pinning Subaru and Spica each raised a single finger. —And pressed those raised fingers against the backs of Subaru’s and Spica’s heads as they hauled them up.
 
 “A-Abel…”
 
@@ -1180,7 +1180,7 @@ Yet it was pointless. Making an example of them hadn’t worked.
 
 “What?”
 
-“Protectiveness and affection are difficult things to handle. Even you, who stand at the pinnacle of the Empire, are no exception. ——Exertion required.”
+“Protectiveness and affection are difficult things to handle. Even you, who stand at the pinnacle of the Empire, are no exception. —Exertion required.”
 
 Saying so, the lone free Sphinx addressed Abel and slowly raised her hand.
 
@@ -1188,19 +1188,19 @@ Then, extending a single finger of that raised hand, she aimed it squarely at Ab
 
 “Please do not move. If you value their lives.”
 
-“——Cur.”
+“—Cur.”
 
 Abel’s short, teeth-grinding curse brought a twisted smile to Sphinx’s lips.
 
-In that instant, light kindled at Sphinx’s fingertips. ——Not only on the one aiming at Abel, but on the fingers pressed against the backs of Subaru’s and Spica’s heads as well.
+In that instant, light kindled at Sphinx’s fingertips. —Not only on the one aiming at Abel, but on the fingers pressed against the backs of Subaru’s and Spica’s heads as well.
 
-——He had been waiting for that vicious choice from the Witch.
+—He had been waiting for that vicious choice from the Witch.
 
 “Jump, Spica!!”
 
 “Eh?”
 
-A split second before the lethal light could fire, Subaru forgot his pain and screamed. At that, one of the bewildered Sphinxes vanished from the spot. ——Dragged along as company in Spica’s warp.
+A split second before the lethal light could fire, Subaru forgot his pain and screamed. At that, one of the bewildered Sphinxes vanished from the spot. —Dragged along as company in Spica’s warp.
 
 And with Spica’s jump as the signal, movement broke out on Subaru’s side too. Not Subaru himself moving, however——,
 
@@ -1218,9 +1218,9 @@ The attacks of the Sphinxes restraining Subaru and Spica both ended before they 
 
 Moreover, while Beatrice had stopped the one on Subaru’s side, the one who stopped the Sphinx on Spica’s side was none other than Sphinx herself.
 
-——Having warped, Spica had cut straight into the line of fire of the Sphinx firing her spell at Abel, making that beam of light shoot straight through the Sphinx restraining her.
+—Having warped, Spica had cut straight into the line of fire of the Sphinx firing her spell at Abel, making that beam of light shoot straight through the Sphinx restraining her.
 
-“This is——”
+“This is—”
 
 Lured into that unwanted friendly fire, the lone remaining Sphinx widened her eyes.
 
@@ -1236,7 +1236,7 @@ Confirming that, the last remaining Sphinx swiftly raised both hands, spawning t
 
 And because of that, she never noticed that she had taken her eyes off the single opponent she could least afford to look away from.
 
-“——Draw blade, Yang Sword Vollachia.”
+“—Draw blade, Yang Sword Vollachia.”
 
 A quiet, solemn voice struck Subaru’s eardrums—so infuriatingly dependable.
 
@@ -1246,9 +1246,9 @@ That was, in short, the vessel of a king—of one burdened with the destiny to s
 
 And as if bearing witness to it, what bathed the eyes of everyone present in dazzling crimson light was——,
 
-“——You were not supposed to possess that.”
+“—You were not supposed to possess that.”
 
-“Fool. ——When did I ever once utter that I had relinquished the Yang Sword?”
+“Fool. —When did I ever once utter that I had relinquished the Yang Sword?”
 
 Kept sheathed through every hardship that had blocked their path, solely to pull in the chance of victory in this one instant, the crimson treasured sword was drawn from the scabbard of the sky.
 
@@ -1256,17 +1256,17 @@ And then——,
 
 “We win the game of bluffs.”
 
-“You underestimated them. ——The stratagems of my two tacticians.”
+“You underestimated them. —The stratagems of my two tacticians.”
 
 Enduring the pain, Subaru crowed in triumph, while Abel boasted of the caliber of the absent tactician who had laid a scheme capable of convincing even the Witch that he had lost his trump card.
 
-——The next instant, clutching the Yang Sword, Abel kicked off the ground and flew.
+—The next instant, clutching the Yang Sword, Abel kicked off the ground and flew.
 
 It was a sprint of unmistakable power, beyond all comparison with the Abel of moments before. The Yang Sword lifted the wielder it had chosen to a plane worthy of it.
 
 As though the world itself were lit by sunlight, Abel raised the treasured sword high with mighty force——,
 
-“——The Yang Sword cuts what I decree it shall cut, and burns what I decree it shall burn.”
+“—The Yang Sword cuts what I decree it shall cut, and burns what I decree it shall burn.”
 
 “————”
 
@@ -1274,15 +1274,15 @@ A single crimson flash raced diagonally, burning away without the slightest resi
 
 The absurdity of light itself catching fire—the radiance of the Yang Sword held a supernatural power that compelled one to believe it only natural that such a thing should occur, and thus the outcome that followed was inevitable as well.
 
-“——Ah.”
+“—Ah.”
 
 Letting out a hoarse breath, Sphinx leapt far back and looked down at herself.
 
-Though the Witch had retreated with swift footwork, a single lock of her peach-colored hair had been clipped by the flash of the Yang Sword——and in an instant, Sphinx’s entire body burst into flames.
+Though the Witch had retreated with swift footwork, a single lock of her peach-colored hair had been clipped by the flash of the Yang Sword—and in an instant, Sphinx’s entire body burst into flames.
 
 And the fire did not stop at the Sphinx who had been cut; it spread to the Sphinx crumbling into dust from her own shot, and to the Sphinx turned to violet-blue crystal as well.
 
-——The Yang Sword Vollachia had been decreed to burn the Witch Sphinx to ashes.
+—The Yang Sword Vollachia had been decreed to burn the Witch Sphinx to ashes.
 
 The result was the sight of the Sphinxes blazing like that before them.
 
@@ -1300,4 +1300,4 @@ He simply kept his gaze fixed on Sphinx, burning in the rising flames—flames t
 
 Keeping his eyes locked upon her, Abel—no, Vincent Vollachia—spoke.
 
-“For this counsel. ——Well done, Chisha Gold.”
+“For this counsel. —Well done, Chisha Gold.”

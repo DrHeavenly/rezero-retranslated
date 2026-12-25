@@ -158,7 +158,7 @@ Yet if so, just how far would he rely on it?
 
 An arm or a leg, a finger, an eye—how much would have to be lost before he could decide to *rely* on it? Above all, what if it were Emilia or Rem who lost an arm or a leg instead of him?
 
-In the Watergate City of Priestella, Subaru had not used Return by Death for the arm Ricardo had lost. And today, at this very moment, he had not used Return by Death for Mizelda, who had lost her leg.
+In the Water Gate City of Priestella, Subaru had not used Return by Death for the arm Ricardo had lost. And today, at this very moment, he had not used Return by Death for Mizelda, who had lost her leg.
 
 Even knowing full well that if he used his Authority, there was a chance of drawing in a better outcome.
 
@@ -230,7 +230,7 @@ And back then, Subaru had answered all too lightly.
 
 “Don’t break, bro. Show ’em what you’re made of, bro. —Live up to those expectations, bro.”
 
-Once again, Al, who knew of Subaru’s achievements in the Watergate City, clapped him on the back.
+Once again, Al, who knew of Subaru’s achievements in the Water Gate City, clapped him on the back.
 
 Deeds of Subaru’s unknown to Rem, who had forgotten everything; unknown to Louis, who had regressed to a child; and naturally unknown to Abel, Flop, Medium, or any of the People of Shudraq.
 
@@ -246,7 +246,7 @@ As for Priscilla, even if she knew about them, Subaru had his doubts she’d bot
 
 Al’s words struck home, and Subaru caught his breath once again.
 
-He realized that his broadcast back in the Watergate City had rippled out not only to the people who had been on the verge of being swallowed up by fear and anxiety in that city, but to others beyond them as well.
+He realized that his broadcast back in the Water Gate City had rippled out not only to the people who had been on the verge of being swallowed up by fear and anxiety in that city, but to others beyond them as well.
 
 Once you hang up that sign, you cannot take it down until the day you die.
 
@@ -278,7 +278,7 @@ Echoing endlessly inside his head was that fatal single line Rem had spoken to h
 
 That he was a hero—so Rem had told him.
 
-They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling at the sight of Rem lying asleep, driven him to take on the difficult challenges of the closed-off Sanctuary and the mansion, played a part in his frantic efforts to save the Watergate City after it fell into enemy hands, and shaken the very soul of Natsuki Subaru when he’d lost his *memories*, spurring him to conquer the Pleiades Watchtower.
+They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling at the sight of Rem lying asleep, driven him to take on the difficult challenges of the closed-off Sanctuary and the mansion, played a part in his frantic efforts to save the Water Gate City after it fell into enemy hands, and shaken the very soul of Natsuki Subaru when he’d lost his *memories*, spurring him to conquer the Pleiades Watchtower.
 
 And that—
 

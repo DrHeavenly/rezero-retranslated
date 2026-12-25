@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch057_jp.md",
   "source_sha256": "bad9271ba13faf5a4068e1faa5d0afa9d55553b2ed5ea3c079a3e264473deeed",
   "final_path": "final_chapters/arc_9/arc09_ch057_final.md",
-  "output_sha256": "53c63a2afe78685ead504ab2b80a10f3095bf878957ba9c9abf7324b33bdf913",
+  "output_sha256": "908499355408ecd6952e79eaeb293368754a4649387940be54dddd28d56d5017",
   "reference_sha256": "bbad9a3e3302bd88e6706f3666c14a21b852a8523128fcbd3b887ff97367d878",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -78,6 +78,48 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "a0023a4a2e93d8282b5db1564263c0517cab1697dfcf2c26922f0c6ccb843930"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "53c63a2afe78685ead504ab2b80a10f3095bf878957ba9c9abf7324b33bdf913",
+      "output_sha256": "7b9eb3ac0df62d341faf7c7e94f1d8f33d55d6ad56fa9ac2f7e8540ea8a05aa0",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        3,
+        75,
+        86,
+        162,
+        225
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "review fix",
+        "『剣鬼』 is “Sword Devil”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "853e6d0d8a2b64ebdcff4cf9e22b4a7402d62a7a400fa207934db274bec6552e"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7b9eb3ac0df62d341faf7c7e94f1d8f33d55d6ad56fa9ac2f7e8540ea8a05aa0",
+      "output_sha256": "908499355408ecd6952e79eaeb293368754a4649387940be54dddd28d56d5017",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        4,
+        33
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "1762ab7526268ab72df993cf45fa845f10f0894413ba55b4ca899bdc2cc0d49c"
     }
   ]
 }

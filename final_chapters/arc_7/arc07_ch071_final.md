@@ -214,7 +214,7 @@ In the battle against that lion-like gladiator beast, that cowardice of his had 
 
 —This time around, however, they should have done something about that weak spot in Hiain’s camouflage.
 
-“So long as we aren’t found, there’s no need to worry about anything happening to us. The emissaries coming here are one of the Nine Divine Generals and a sharp-eyed adjutant, but if your camouflage doesn’t waver, we’ll be fine. Besides—”
+*“So long as we aren’t found, there’s no need to worry about anything happening to us. The emissaries coming here are one of the Nine Divine Generals and a sharp-eyed adjutant, but if your camouflage doesn’t waver, we’ll be fine. Besides—”*
 
 *“B-besides…?”*
 
@@ -502,7 +502,7 @@ Blood gurgled and poured in torrents from his severed neck, mercilessly staining
 
 The spreading pool of fresh blood seemed to insist that Gustav had died that easily, hard as it was to believe.
 
-“With the Multi-Arm clan, it’s all the same no matter how many arms they’ve got. If you’re gonna add more, try adding extra heads next time.”
+“With the multi-armed folk, it’s all the same no matter how many arms they’ve got. If you’re gonna add more, try adding extra heads next time.”
 
 Gazing down at the dead Gustav, Todd cracked the bones in his neck. Then he glanced back toward Arakiya, who was staring intently at the tip of her branch, and tilted his head with a “What’s wrong?”
 

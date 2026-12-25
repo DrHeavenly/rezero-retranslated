@@ -228,7 +228,7 @@ The fact that Yae Tenzen was cooperating with Aldebaran now was the direct resul
 
 —Yae Tenzen was an assassin sent to take Priscilla Barielle’s life.
 
-When Priscilla declared her candidacy in the Royal Selection, word of Priscilla Barielle inevitably reached the Vollachia Empire, and it was only a matter of time before someone realized she was Priska Benedict, who had escaped the conclusion of the Empire’s Rite of Imperial Selection and survived in a foreign land.
+When Priscilla declared her candidacy in the Royal Selection, word of Priscilla Barielle inevitably reached the Vollachian Empire, and it was only a matter of time before someone realized she was Priska Benedict, who had escaped the conclusion of the Empire’s Rite of Imperial Selection and survived in a foreign land.
 
 Yae was the assassin dispatched by Chisha Gold of the Empire’s Nine Divine Generals to throw water on the spark that was Priscilla, which had begun to send up smoke in the Kingdom.
 
@@ -514,7 +514,7 @@ Aldebaran’s cheeks stiffened at the unexpected report, while Heinkel raised hi
 
 They should never have been ambushed. The presence of Divine Dragon Volcanica could not be ignored. Unless, that is, someone was capable of looking past Divine Dragon Volcanica’s sheer might—
 
-“—Oi! You can hear me, right?! I know you’re in there, helmet-bastard!”
+“—Oi! You can hear me, right?! I know you’re in there, Helmet Bastard!”
 
 “————”
 

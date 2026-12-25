@@ -1,6 +1,6 @@
 # Arc 8 glossary
 
-Settled 2026-12-25 against the source and applied to the published Arc 7–10 finals (`archive/superseded/R-20261225-wording/`). Entries hold for Arcs 7–10 unless scoped.
+Settled 2026-12-25 against the source and applied to the published Arc 7–10 finals (`archive/superseded/R-20261225-wording*/` and `R-20261225-consistency*/`). Entries hold for Arcs 7–10 unless scoped.
 
 ## Corpse soldiers and flying dragons
 
@@ -27,3 +27,17 @@ Settled 2026-12-25 against the source and applied to the published Arc 7–10 fi
 - **空の鞘 → the scabbard of the sky**, where the Yang Sword is kept.
 - **大たわけ → utter fool** where Vincent means Chisha (ch. 30).
 - Spica's **いああいあう → Ih-ah-ah-ih-ah-uh**; **おいおうああえいあ → Oh-ih-oh-uh-ah-ah-eh-ih-ah**. One English group per kana.
+
+## One rendering per term (consistency check, 2026-12-25)
+
+- **Realm and places:** ヴォラキア帝国 → **Vollachian Empire**; 水門都市 → **Water Gate City**; 城郭都市 → **fortified city**; 城塞都市 → **fortress city** for Garkla (Guaral stays *fortified city*); 大要塞 → **great fortress**; 都市庁舎 → **city hall**; 砂海 → **sea of sand**; 神域 → ***sacred ground***; 鉄血の掟 → **iron-and-blood code**; 帝国流 → **the imperial way**.
+- **Ranks and offices:** 近衛騎士団長 / 副団長 → **Captain / Vice-Captain**; 宰相 → **Chancellor**; 武闘派内政官 → **brawling internal affairs officer**; 偽の皇帝 → **fake Emperor**.
+- **Peoples:** 獣人 → **beastman/beastmen**; 狼人 → **wolfman/wolfmen**; 土鼠人 → **moleman/molemen**; 鹿人 → **deerkin**; 牛人 → **oxkin**; 蜥蜴人 → **lizardkin**; 多腕族 → **multi-armed folk**; 亜人 → **demi-human**.
+- **Creatures and riding:** 地竜 → **ground dragon**; 疾風馬 → **windhorse**; 飛竜乗り → **flying dragon rider**; 竜船 → **dragonship**; 『邪龍』 → **Wicked Dragon**; バルグレン → **Valgren**.
+- **Weapons and tools:** 『龍剣』 → **Dragonblade**; 魔剣 → **magic sword**; 『邪剣』 → **Fiend Sword**; 呪具 → **curse tool**; 『呪具師』 → **Curse Tool Master**; 『ミーティア』 → **Metia**; 対話鏡 → **Conversation Mirror**; 竜歴石 → **Dragon Stone**; 『石塊』 → **the Boulder**; 手裏剣 → **shuriken**; 魔石砲 → **magic-stone cannon**; spell **axe**, **battleaxe**, **morning star**.
+- **Magic:** 属性 → **affinity**; 陰魔法 → **Yin magic**; オド・ラグナ → **Od Laguna**; 呪印 → **curse seal**; 呪術師 → **curse-user**; 魔眼 → **magic eye**; 認識阻害 → **recognition inhibition**; 『星食』 → **Star-Eating**; 『死に逃げ』 → ***death-escape***; 『雲切』 → **Cloud-Cleave**; 嘘の風 → **wind of lies**.
+- **Epithets:** 『剣鬼』 → **Sword Devil**; 『女好き』 → **Woman-Lover**; 兜野郎 → **Helmet Bastard**; 『茨の王』 → **King of Thorns**; 『荊棘帝』 → **Emperor of Thorns**; 『極彩色』 → **Polychrome**; 『眠り姫』 → ***Sleeping Princess***.
+- **滅亡から救い隊 → Save from Ruin Squad**; full name **Save the Vollachian Empire from Ruin Squad**.
+- **Address:** a name + 様 keeps **-sama** (*Yorna-sama*), not *Lady*/*Lord*; 姉様 → **nee-sama**; センセイさん → **Sensei-san**; エミリー → **Emily**; オーレリー → **Aurelie**.
+- **Left to context:** 煙管 (kiseru/pipe), 叛徒 (insurgent/rebel), 癒者 (healer/medic), unbracketed 大災.
+- A line that repeats an earlier line in the Japanese repeats the published English word for word. Search the finals before translating a recalled line.

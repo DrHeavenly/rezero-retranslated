@@ -1064,7 +1064,7 @@ That was the one and only point nagging at him.
 
 Governor Gustav Morello, who administered the Gladiator Island they were headed for, maintained an absolute law called the Curse Rule to keep the gladiators gathered on the island under control.
 
-The Curse Rule was a mighty convenient mechanism that activated whenever a target branded with a curse mark by Gustav defied the rules, claiming their life on the spot with no questions asked.
+The Curse Rule was a mighty convenient mechanism that activated whenever a target branded with a curse seal by Gustav defied the rules, claiming their life on the spot with no questions asked.
 
 The Curse Rule was anchored in a curse tool said to have been crafted by the “Curse Tool Master,” one of the “Nine Divine Generals.” Its trigger was simple and straightforward—
 
@@ -1072,7 +1072,7 @@ The Curse Rule was anchored in a curse tool said to have been crafted by the “
 
 “…People on the island are safe?”
 
-“Roughly speaking, the whole island is probably within the safe zone. Either way, unless the curse mark is dispelled, anyone who tries sneaking off the island dies. Even if they threaten a guard and cross the drawbridge, it stops a breakout cold. As a deterrent to keep them locked inside, it’s plenty.”
+“Roughly speaking, the whole island is probably within the safe zone. Either way, unless the curse seal is dispelled, anyone who tries sneaking off the island dies. Even if they threaten a guard and cross the drawbridge, it stops a breakout cold. As a deterrent to keep them locked inside, it’s plenty.”
 
 In fact, once you killed even a single gladiator with the Curse Rule as an example, nobody would ever be stupid enough to test it for themselves afterward. Nobody would be fool enough to risk their life like that.
 

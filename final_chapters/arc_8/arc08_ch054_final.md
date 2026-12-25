@@ -636,7 +636,7 @@ Heinkel was nearly blown off his feet by the wind alone from the wingbeats that 
 
 In an instant, the Cloud Dragon’s body blurred in midair, and its entire frame slammed into the imperial capital’s rampart wall.
 
-*“——Hkk?!”*
+*“—Hkk?!”*
 
 Flipped upside down and smashed back-first into the rampart, Mezoreia gasped raggedly, seeming to have no idea what had just happened, and Heinkel’s jaw hung open at the sight.
 

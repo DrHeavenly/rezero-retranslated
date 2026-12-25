@@ -260,7 +260,7 @@ Yet no matter how strong Al might be, he could not match Reinhard.
 
 “Yeah. Still, Al-san managed to do something about even Reinhard-san. Because Flam-chan definitely called Reinhard-san with her Divine Protection…”
 
-“At the very least, he didn’t get taken out in an instant by Reinhard. Even with a helper character like the Divine Dragon, that’s not something you can pull off easily—we’re all agreed on that, right?”
+*“At the very least, he didn’t get taken out in an instant by Reinhard. Even with a helper character like the Divine Dragon, that’s not something you can pull off easily—we’re all agreed on that, right?”*
 
 “Does that have something to do with our group’s lineup?”
 

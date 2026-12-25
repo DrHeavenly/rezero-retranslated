@@ -338,7 +338,7 @@ And that resemblance to the Witch of Envy could hardly be something the Church o
 
 All the more so for Filore, the bearer of the church’s secret sacrament, standing in a role akin to a Saint’s. Raised as she was under the teachings of the Church of the Divine Dragon, there would be nothing strange about it no matter what impression of Emilia she had.
 
-“Am I an idiot? No, I *am* an idiot.”
+“Am I an idiot? No, I really am an idiot.”
 
 This wasn’t something Rem should have had to point out; Subaru should have realized it himself.
 
@@ -656,7 +656,7 @@ Swept up in the whirlwind of events and conversation, she truly hadn’t even ha
 
 Narrowing his yellow eyes, Tiga studied Filore’s profile—
 
-“Still, Lady Emilia, of all people, huh.”
+“Still, Emilia-sama, of all people, huh.”
 
 “…What is it? Don’t tell me even you have something to say about a silver-haired half-elf.”
 

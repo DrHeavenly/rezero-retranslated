@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch002_jp.md",
   "source_sha256": "97908f8f76f8d20cb35e72c4dc4996f8dcd77ca9770b1e57fb2b860f38e76e98",
   "final_path": "final_chapters/arc_8/arc08_ch002_final.md",
-  "output_sha256": "5fe88712391f6833fca18e75a0193d9ca7aa101af3e36ffb742317d63ad3d5dc",
+  "output_sha256": "db7a5f8786e308c8d9d20e9be35a0dbfc57196365890753c4667a892a432e6f3",
   "reference_sha256": "4ca24a4eb28d2c8c35e936944caaadaa5b288150d4e420306989519ba3bd209d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -102,6 +102,27 @@
         "カチュア is “Katya”"
       ],
       "prior_receipt_sha256": "506767b5ca2fcc72b0427080ed23ec02544c79688ce8701ef6c3b1439089d9de"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5fe88712391f6833fca18e75a0193d9ca7aa101af3e36ffb742317d63ad3d5dc",
+      "output_sha256": "db7a5f8786e308c8d9d20e9be35a0dbfc57196365890753c4667a892a432e6f3",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        35,
+        79,
+        135,
+        237
+      ],
+      "findings": [
+        "one-off term fix",
+        "鹿人 is “deerkin”"
+      ],
+      "prior_receipt_sha256": "77e75c2385a17cffc27b65bab92f44970f9f62d8ac3bad3180dd5dd3aaa1ec80"
     }
   ]
 }

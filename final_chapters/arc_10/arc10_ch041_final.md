@@ -106,9 +106,9 @@ Subaru felt a deep, wide line being drawn between them.
 
 He didn’t think Russell was trying to blow smoke in his eyes with hollow, inscrutable logic. Russell was probably treating them with his own kind of sincerity. It was just that, as the man himself admitted, his standards of judgment were vastly different from theirs.
 
-Position and circumstance did a lot to shape who a person became. Still, even more than his post as head of the Six Tongues, the biggest factor defining Russell’s way of being had to be the Divine Protection of Appraisal.
+Position and circumstance did a lot to shape who a person became. Still, even more than his post as Director of the Six Tongues, the biggest factor defining Russell’s way of being had to be the Divine Protection of Appraisal.
 
-“—I am told that the famed Hoshin of the Wastes possessed the very same Divine Protection.”
+*“—I am told that the famed Hoshin of the Wastes possessed the very same Divine Protection.”*
 
 That had come up in passing during an earlier chat with Russell.
 
@@ -406,7 +406,7 @@ Before Emilia’s eyes, across the dragonback bridge where rupturing cracks were
 
 And they dared—
 
-“I won’t let you! Because I’m reaaally angry!”
+“I won’t let you! I’m reaaally angry, you know!”
 
 Against pursuers willing to stop at nothing and mercilessly snuff out the lives of over a thousand people, Emilia took her stance in white-hot fury.
 

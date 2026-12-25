@@ -274,7 +274,7 @@ Even if someone complained that it made for a boring story, this was not a story
 
 “And yet, for us to be the very last ones to arrive is just pathetic!”
 
-Rocking atop the back of a bright red Gale Horse, Subaru glared straight ahead in frustration.
+Rocking atop the back of a bright red windhorse, Subaru glared straight ahead in frustration.
 
 The fighting around the besieged imperial capital would decide the fate of the Empire. He could not say for sure whom he ought to complain to, so for the time being, Subaru burned with anger at his own sluggishness.
 
@@ -308,7 +308,7 @@ It was not as though he had laid down an ironclad rule against killing.
 
 Even so, he had chosen a method where as few people died as possible. Doing so was best for Natsuki Subaru’s own peace of mind, and at the same time—
 
-“—I hate the Vollachia Empire.”
+“—I hate the Vollachian Empire.”
 
 It was his way of spiting the Empire that forced people to fight, to kill each other, and to be warriors.
 
@@ -360,7 +360,7 @@ That was what made them the comrades who had fought alongside him all the way he
 
 “Isn’t it obvious?! We’re making a grand entry straight past the wall just like this!”
 
-Gripping the reins of the Gale Horse and riding with Subaru, Idra called out the question.
+Gripping the reins of the windhorse and riding with Subaru, Idra called out the question.
 
 Giving a spirited reply to a question whose answer went without saying, Subaru pointed at the city wall before their eyes. Then, staring squarely at that imposing wall, he opened his mouth:
 
@@ -446,7 +446,7 @@ Thus, with unerring aim, the soldier’s sword was drawn straight toward Subaru�
 
 In an instant, the arms hugging Subaru from behind tightened, and in a split second their field of vision shifted.
 
-What had happened was simple and clear: from the spot where the Gale Horse had been standing an instant before, they had moved in the blink of an eye—no, they had teleported.
+What had happened was simple and clear: from the spot where the windhorse had been standing an instant before, they had moved in the blink of an eye—no, they had teleported.
 
 “Wh-what the…? *Urp.*”
 
@@ -494,11 +494,11 @@ Subaru pulled himself together and called out, and the people gathered before th
 
 Entrusting their respective posts to those reliable comrades—Gustav’s group heading off toward another battlefield and Weitz’s group staying behind to defend the collapsed wall to the death—Subaru nudged Idra’s chest with the back of his head.
 
-Riding the Gale Horse with his arms around Subaru, Idra answered that reverse headbutt:
+Riding the windhorse with his arms around Subaru, Idra answered that reverse headbutt:
 
 “Then let us storm inside. It appears we are the first to enter the city.”
 
-Laughing bravely, Idra spurred the Gale Horse onward, vaulting over the rubble of the city wall and entering the urban district. Rocking atop the same horse, Subaru too rode into the imperial capital Lupugana.
+Laughing bravely, Idra spurred the windhorse onward, vaulting over the rubble of the city wall and entering the urban district. Rocking atop the same horse, Subaru too rode into the imperial capital Lupugana.
 
 Hidden inside the high city walls, the streetscape of the imperial capital—whose full picture could not be seen from outside—was a meticulous layout of buildings standing in orderly, disciplined rows.
 

@@ -104,7 +104,7 @@ Stealing an instant’s glance at Cecilus’s profile, Groovy fell silent.
 
 Various thoughts flickered through his mind, yet if the enemy had chosen a purely brute-force approach to begin with, clashing head-on with an Empire that boasted Cecilus and Arakiya was a flawed premise.
 
-An opponent foolish enough to get that premise wrong could never threaten the Vollachia Empire.
+An opponent foolish enough to get that premise wrong could never threaten the Vollachian Empire.
 
 Of course, if reducing Cecilus to this shrunken state had been part of the enemy’s design all along, that would be quite a feat, though Groovy’s own sense of smell ruled that out.
 
@@ -322,7 +322,7 @@ When it came to his own body, he knew it down to the count of his hairs and the 
 
 Not that he lacked the desire to test whether even Cecilus would die from poison—but suppressing his swelling curiosity, Groovy set his sights on the fourth apex.
 
-Circumstances were what they were. Right now, saving the Vollachia Empire from the brink of annihilation took absolute priority.
+Circumstances were what they were. Right now, saving the Vollachian Empire from the brink of annihilation took absolute priority.
 
 Under normal circumstances, he would have exploited this resurrection of the corpses for all it was worth, harvesting materials left and right from races already extinct and rare peoples whose numbers were few, but he had no choice but to swallow his tears and pass it up.
 
@@ -448,4 +448,4 @@ And it was a weapon Groovy had never imagined seeing in this corpse’s grasp he
 
 “—Just how far is this damn sword gonna damn well defy me?!”
 
-Roaring in sheer fury, Groovy stared at what the corpse Emperor held in hand: the Fiend Sword Murasame—the Yang Sword and the Fiend Sword, two impossible demonic blades standing before Groovy Gamlet, the Curse Tool Master, as his enemy.
+Roaring in sheer fury, Groovy stared at what the corpse Emperor held in hand: the Fiend Sword Murasame—the Yang Sword and the Fiend Sword, two impossible magic swords standing before Groovy Gamlet, the Curse Tool Master, as his enemy.
