@@ -516,7 +516,7 @@ Yet while each could explain their own reason, none could explain why *everyone*
 
 If anyone could, it would be only that star actor who decided the laws of this world all on his own—and to hear him tell it, the answer was plain and simple—
 
-“—Of course, it’s because it’s someone’s climax!”
+*“—Of course, it’s because it’s someone’s climax!”*
 
 So he would have declared in a ringing voice, bold and beaming with a radiant smile.
 

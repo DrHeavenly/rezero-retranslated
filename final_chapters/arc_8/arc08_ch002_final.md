@@ -34,7 +34,7 @@ Echidna—Beatrice’s creator, whom she adored as her mother—was herself one 
 
 That age, in which several other Witches bearing the names of the Deadly Sins existed as well—that age in which everyone was desperate merely to survive—had been a dark period like a child’s nightmare made flesh.
 
-That age had come again in the imperial capital.—Just what could have brought it on? Anxious impatience rose in her chest.
+That age had come again in the imperial capital. —Just what could have brought it on? Anxious impatience rose in her chest.
 
 All the while, Beatrice held that impatience in her chest—
 
@@ -306,7 +306,7 @@ To secure the chance to have those lively, noisy conversations later, they had t
 
 “So with that, I want to get as many people out of here as possible, including you and Flop-san, Rem—is there anyone else in this mansion?”
 
-“There is a woman I met here named Kachua-san. And then, inside this annex…”
+“There is a woman I met here named Katya-san. And then, inside this annex…”
 
 “In here?”
 
@@ -450,19 +450,19 @@ The boys all looked startled, their half-doubtful expressions vanishing on the s
 
 “Where’s that friend you met here that you mentioned earlier?”
 
-“—If you mean Kachua-san…”
+“—If you mean Katya-san…”
 
-With her hand still on Louis’s head, Rem grew visibly serious and turned to look back outside the annex. Judging by Rem’s reaction, this Kachua person was probably in the main house.
+With her hand still on Louis’s head, Rem grew visibly serious and turned to look back outside the annex. Judging by Rem’s reaction, this Katya person was probably in the main house.
 
 They’d managed to take down the three zombies outside the annex on these same grounds, yet more of them had probably gotten inside. They had to rescue the woman before those things found her.
 
-“What does this Kachua person look like?”
+“What does this Katya person look like?”
 
 “She has curly brown hair and eyes with a certain depth to them. And also…”
 
 “And also?”
 
-“Miss Kachua has a bad leg. So while the missus and I headed for the annex, we had her hide in the building over there.”
+“Miss Katya has a bad leg. So while the missus and I headed for the annex, we had her hide in the building over there.”
 
 “Her leg…”
 
@@ -482,7 +482,7 @@ Of course, Idra would have to hold the windhorse’s reins, so he couldn’t rel
 
 “If they’ve been made to play the part of a fake crown prince, at least one of them probably knows how to ride a horse…”
 
-“Um, I am worried about Kachua-san, so if possible—”
+“Um, I am worried about Katya-san, so if possible—”
 
 “—My bad, you’re right.”
 
@@ -490,15 +490,15 @@ As Subaru tried to work through the logistics, Rem pleaded, impatience showing o
 
 He needed to remove the source of her worry as quickly as possible, so Subaru nodded back. For now, as long as Subaru and Beatrice were together, they had ways to deal with zombies.
 
-“Come along just in case, Tanza. And to put this Kachua person at ease, if either Rem or Flop-san could come too—”
+“Come along just in case, Tanza. And to put this Katya person at ease, if either Rem or Flop-san could come too—”
 
 It would spare them needless confusion—just as Subaru started to say that, it happened.
 
-“—No need to worry about that. I already got Kachua out safely.”
+“—No need to worry about that. I already got Katya out safely.”
 
 “————”
 
-A voice rang out from outside the annex, cutting Subaru off.—No, he hadn’t stopped merely because he’d been interrupted.
+A voice rang out from outside the annex, cutting Subaru off. —No, he hadn’t stopped merely because he’d been interrupted.
 
 It was because the voice he had just heard drove something ice-cold straight through his heart.
 
@@ -508,7 +508,7 @@ Subaru’s whole body suddenly tensed in spite of himself, and Beatrice, still h
 
 Yet Subaru couldn’t respond to Beatrice’s call; he hurried straight to the annex entrance and stepped out in front before Rem and Flop, standing there, could even turn around.
 
-To confirm who it was.—And to keep him from getting anywhere near Rem.
+To confirm who it was. —And to keep him from getting anywhere near Rem.
 
 Standing there, the owner of that voice was—
 

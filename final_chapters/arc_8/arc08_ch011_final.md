@@ -92,7 +92,7 @@ Leaving only those words behind, he ended his exchange with Rem.
 
 And then—
 
-“Just how eloquently will you speak, Natsuki Subaru?—O Stargazer of the Dragonfriend Kingdom.”
+“Just how eloquently will you speak, Natsuki Subaru? —O Stargazer of the Dragonfriend Kingdom.”
 
 ***
 
@@ -464,7 +464,7 @@ At the glare of Abel’s blood-dripping figure and those words, Subaru caught hi
 
 Even the pain of his bleeding cut grew distant. What froze Subaru’s thoughts was that Abel’s words meant exactly the same thing as the words that had tormented him so recently.
 
-“—But you think you get to choose whether to save Kachua or not, don’t you, pal?”
+*“—But you think you get to choose whether to save Katya or not, don’t you, pal?”*
 
 “————”
 
@@ -474,7 +474,7 @@ The blade of words aimed at him by Todd Fang—who had declared that he and Nats
 
 He, too, hadn’t labeled Subaru as having Return by Death or being a Stargazer, yet perhaps it was an eye honed by living as a werewolf that let him see exactly what set Subaru apart and call him a monster for it.
 
-“You’re all over the place! You look like you wouldn’t care if you died at any second, you weigh other people’s lives on your own selfish scales, and then the moment things turn on you, you fight back desperately. It makes my skin crawl!”
+*“You’re all over the place! You look like you wouldn’t care if you died at any second, you weigh other people’s lives on your own selfish scales, and then the moment things turn on you, you fight back desperately. It makes my skin crawl!”*
 
 “—Hk.”
 
@@ -484,9 +484,9 @@ Abel’s eyes and voice burned with the heat of anger, yet the two overlapped al
 
 A prelude to rejecting Natsuki Subaru, whose very way of existing couldn’t coexist with theirs, and removing him from the world.
 
-“What makes it nasty is that you don’t even realize it. You’re picking and choosing lives, pal. You decide freely who to save and who to let die. Anyone who sucks up to you and shows their belly, you dote on, while anyone who doesn’t, you don’t spare a thought for. Me, I never hesitate to suck up to someone or show my belly, but…”
+*“What makes it nasty is that you don’t even realize it. You’re picking and choosing lives, pal. You decide freely who to save and who to let die. Anyone who sucks up to you and shows their belly, you dote on, while anyone who doesn’t, you don’t spare a thought for. Me, I never hesitate to suck up to someone or show my belly, but…”*
 
-“Like hell I’m gonna associate with someone who’s that fickle about deciding who lives and who dies, all depending on who he likes.”
+*“Like hell I’m gonna associate with someone who’s that fickle about deciding who lives and who dies, all depending on who he likes.”*
 
 Todd had claimed it was Subaru’s mindset and attitude that drove Todd to such violence.
 
@@ -572,7 +572,7 @@ Vincent Vollachia couldn’t understand Natsuki Subaru either.
 
 And so this barren moment would end with nothing more than the two of them shedding blood—
 
-“You’re a monster, pal. Way worse than that zombie.”
+*“You’re a monster, pal. Way worse than that zombie.”*
 
 He’d been told he couldn’t be understood, that the gulf couldn’t be bridged, that a break was inevitable. They had judged it all on their own say-so, decided it all on their own say-so, ended it all on their own say-so.
 

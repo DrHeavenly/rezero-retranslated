@@ -24,7 +24,7 @@ And precisely because of that true identity of Moguro Hagane, Abel had regarded 
 
 The impact struck his whole body and sent him skyward, where he met the eyes of an overwhelmingly powerful being.
 
-The next blow would come right on the heels of the first and scatter his life to the four winds, and there was no escaping it. He was sure his fate had finally reached the end of the line.—Or so he had thought.
+The next blow would come right on the heels of the first and scatter his life to the four winds, and there was no escaping it. He was sure his fate had finally reached the end of the line. —Or so he had thought.
 
 “Kafh—!”
 
@@ -56,7 +56,7 @@ Piling up yet another reason to hate himself by his own hand, Heinkel shook off 
 
 He was not dead. He was alive. Yet that fact in itself was strange.
 
-In that instant, Heinkel had met the eyes of a being that called itself one of the “Nine Divine Generals,” and it had directed its unmistakable killing intent at him.—It had declared quite plainly that it would kill him.
+In that instant, Heinkel had met the eyes of a being that called itself one of the “Nine Divine Generals,” and it had directed its unmistakable killing intent at him. —It had declared quite plainly that it would kill him.
 
 In fact, once Heinkel had been launched into the air, a single follow-up blow would have torn him to pieces and killed him, and there would have been nothing he could do.
 
@@ -146,7 +146,7 @@ Needless to say, from the direct hits of the massive boulders, the ramparts and 
 
 Even from afar, the futility of those attacks came through with painful clarity.
 
-Even so, the reason they kept throwing was simple and clear.—Because while their attacks held Moguro’s giant frame in check, the other insurgents were charging in with ferocious momentum.
+Even so, the reason they kept throwing was simple and clear. —Because while their attacks held Moguro’s giant frame in check, the other insurgents were charging in with ferocious momentum.
 
 “…This is absurd.”
 
@@ -296,7 +296,7 @@ Taken prisoner during the fall of the fortified city, he was a swordsman who had
 
 Wearing a wild grin as he said so, Jamal accelerated, effortlessly outpacing Leidi and plunging straight into the pack of stone dolls ahead.
 
-Riding after him, Zikr found Jamal’s courage reassuring, though he also felt guilty for making him come along.—But he cast that hesitation aside at once.
+Riding after him, Zikr found Jamal’s courage reassuring, though he also felt guilty for making him come along. —But he cast that hesitation aside at once.
 
 He had to play the part that was needed where it was needed.
 
@@ -558,7 +558,7 @@ And then—
 
 “—I know. You were both way too reckless.”
 
-A breath like a wry smile reached her ears, and the girl was snatched from her outstretched arms.—No, she hadn’t been snatched. She had been gently lifted into an embrace.
+A breath like a wry smile reached her ears, and the girl was snatched from her outstretched arms. —No, she hadn’t been snatched. She had been gently lifted into an embrace.
 
 And right before the eyes of the kneeling Louis, Beatrice’s body was hugged tight.
 
@@ -578,4 +578,4 @@ Louis watched it all from the very front row and let out a little breath. Right 
 
 Smiling, he declared:
 
-“Alright then, let’s get started.—Bring it on, Lady Fate.”
+“Alright then, let’s get started. —Bring it on, Lady Fate.”

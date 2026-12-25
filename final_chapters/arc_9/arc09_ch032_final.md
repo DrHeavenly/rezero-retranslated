@@ -26,19 +26,19 @@ Consequently, Clind stood almost as the founding ancestor of the servants tied t
 
 Yet the one who corrected that impression of Petra’s was none other than Clind himself.
 
-“I had no intention of taking on so grand a role as teaching and guiding. Misunderstanding. I am merely passing along what was handed down to me by those who came before. It is simply that I happen to have lingered long in this position, affording me more opportunities to do so. Declined.”
+*“I had no intention of taking on so grand a role as teaching and guiding. Misunderstanding. I am merely passing along what was handed down to me by those who came before. It is simply that I happen to have lingered long in this position, affording me more opportunities to do so. Declined.”*
 
 One could call that outlook of Clind’s a sign of a modest or unassuming nature.
 
 Yet Petra had somehow sensed that these were the unmistakable true feelings of Clind, a man who scarcely ever let a flicker of emotion show on his face.
 
-“In the end, that man sells himself short, you know. Because his opinion of himself is so low, he claims his work is nothing worthy of praise and such… He is making fools of us all!”
+*“In the end, that man sells himself short, you know. Because his opinion of himself is so low, he claims his work is nothing worthy of praise and such… He is making fools of us all!”*
 
 Such was the critique of Frederica, who was unusually harsh toward Clind alone—and while Petra believed Frederica to be absolutely right and more wonderful than anyone else in the world, on this one view of hers, and only this one, she partly agreed and partly held a different opinion.
 
 Certainly, at first glance, Clind’s demeanor seemed like that of someone with low self-regard. On the other hand, however, Clind almost never showed doubt or hesitation when passing something on to his juniors or younger charges through his words and deeds. Someone with truly low self-regard would doubt more, would hesitate more.
 
-Clind’s way of being held none of that commonplace doubt.—Just like Petra.
+Clind’s way of being held none of that commonplace doubt. —Just like Petra.
 
 “I can do anything if I put my mind to it.”
 
@@ -78,19 +78,19 @@ Pulling the reins to halt the dragon carriage, Petra called out again in the squ
 
 No answer to Petra’s earnest plea came from the man she sought. Yet, believing with certainty that her voice had reached him, Petra swept her gaze around the surroundings.
 
-“What’s going on? Nobody’s in town?”
+*“What’s going on? Nobody’s in town?”*
 
 Looking out over the same scene as Petra, Imaginary Subaru spoke up.
 
-Just as Imaginary Subaru said, although the sun was still high, not a single soul was to be seen in the square.—No, not just the square. Not a trace of human presence could be felt anywhere in the entire town.
+Just as Imaginary Subaru said, although the sun was still high, not a single soul was to be seen in the square. —No, not just the square. Not a trace of human presence could be felt anywhere in the entire town.
 
 Mirula left a strong impression as a desolate post town, yet no fewer than a hundred or two hundred residents ought to have been living there. For not a single one to be in sight was abnormal.
 
 “…Maaaybe Mr. Helmet erased everyone, or somethiiing?”
 
-“What a terrifying thing to blurt out! He’s not you or Elsa, you know!”
+*“What a terrifying thing to blurt out! He’s not you or Elsa, you know!”*
 
-“Meili-chan, don’t say scary things.—And Subaru, Meili-chan doesn’t do things like that anymore. That’s the fruit of education.”
+“Meili-chan, don’t say scary things. —And Subaru, Meili-chan doesn’t do things like that anymore. That’s the fruit of education.”
 
 The first half was meant for Meili, the second half for Imaginary Subaru.
 
@@ -102,7 +102,7 @@ Rather than such violent devastation, the state of this town looked more like—
 
 “Like they fled in the night.”
 
-“Looks like they fled in the night.”
+*“Looks like they fled in the night.”*
 
 Petra’s and Imaginary Subaru’s impressions unexpectedly overlapped.
 
@@ -118,11 +118,11 @@ He was a figure who preserved a refined air that stood out vividly amid the blea
 
 It was an innate quality, one that made you think that even if this had not been a desolate post town, but the bustling crowds of the Capital or a jam-packed fireworks venue where summer’s signature fireworks boomed overhead one after another, you would surely never overlook this man.
 
-“Hold on. I’m now-loading your knowledge as fast as I can, Petra.”
+*“Hold on. I’m now-loading your knowledge as fast as I can, Petra.”*
 
 “—Clind nii-sama.”
 
-“Aw, you beat me to it!”
+*“Aw, you beat me to it!”*
 
 Beside Imaginary Subaru, who at that point in his memories had yet to meet the newcomer and looked frustrated at the interception, Petra hopped lightly down from the driver’s box and looked straight at the man.
 
@@ -158,11 +158,11 @@ That Garfiel, whose toughness was his trademark, had suffered heavy damage just 
 
 Without that self-sacrifice, Ezzo might not have survived.
 
-“So Garfiel took a hit from a dragon head-on, huh… I still haven’t fully processed that the guy’s willing to put his body on the line like that, or that he’s fourteen and in his middle-school phase.”
+*“So Garfiel took a hit from a dragon head-on, huh… I still haven’t fully processed that the guy’s willing to put his body on the line like that, or that he’s fourteen and in his middle-school phase.”*
 
 “For the record, Garf-san’s already fifteen now. By the way, I’m almost fourteen myself.”
 
-“Time sure flies. No wonder I thought you’d gone from a pretty girl to a real beauty, Petra.”
+*“Time sure flies. No wonder I thought you’d gone from a pretty girl to a real beauty, Petra.”*
 
 “————”
 
@@ -184,11 +184,11 @@ Telling a story neither Petra nor Meili had known, Clind lowered his eyes with a
 
 At that awkward predicament, even Imaginary Subaru, who didn’t know Clind, felt a pang of sympathy.
 
-“Man, the more I hear, the more this is on me and Beatrice. I mean, Clind-san actually reported in and kept folks in the loop, right? And we didn’t keep anyone in the loop, right? And this is the result, so, verily, ’tis no wonder…”
+*“Man, the more I hear, the more this is on me and Beatrice. I mean, Clind-san actually reported in and kept folks in the loop, right? And we didn’t keep anyone in the loop, right? And this is the result, so, verily, ’tis no wonder…”*
 
 “None of this is on you or Beatrice-chan. Be quiet, Subaru.”
 
-“I don’t even get a say in my own letter of apology!”
+*“I don’t even get a say in my own letter of apology!”*
 
 Subaru lamented as if he’d run straight into sheer unreasonableness, yet Petra would not tolerate anyone carelessly putting Subaru down, even if it was Subaru himself. Still less when phrasing it like that dragged Beatrice in as well. Beatrice was adorable and earnest, and therefore blameless.
 
@@ -202,7 +202,7 @@ Prompted by Meili, Clind kept his eyes lowered as he put his impression into wor
 
 The *setup of the situation* that weighed on Clind’s mind must have referred to when he saw Petra and the others off at Mirula.
 
-“It did not go so far as to be unnatural. Once I heard the explanation, the roster made sense as well.—Yet it also felt like a combination that could not come together without laboriously pushing through two or three justifications for it. Contrivance.”
+“It did not go so far as to be unnatural. Once I heard the explanation, the roster made sense as well. —Yet it also felt like a combination that could not come together without laboriously pushing through two or three justifications for it. Contrivance.”
 
 “Contrivance…”
 
@@ -228,27 +228,27 @@ A longing not to be separated for even a moment from Subaru after being apart so
 
 That was why she hadn’t even had the room to notice the unease that had snagged at Clind—
 
-“—Petra, come on, you’re overthinking this way too much.”
+*“—Petra, come on, you’re overthinking this way too much.”*
 
 Over Petra’s hand, clutching tightly at the hem of her skirt, Imaginary Subaru’s untouchable hand came to rest, and a gentle voice whispered by her ear.
 
 Yet Petra could not simply let herself be saved by those words of Subaru’s.
 
-“I mean, it’s kinda weird for me to say this, but sure, it’s plenty possible you weren’t at zero on ulterior motives, like wanting to be with me or whatever. Still, there’s nothing wrong with that. And even if a tiny bit of that feeling was in there, it was only one percent. I know full well the other ninety-nine percent was your kindness, Petra.”
+*“I mean, it’s kinda weird for me to say this, but sure, it’s plenty possible you weren’t at zero on ulterior motives, like wanting to be with me or whatever. Still, there’s nothing wrong with that. And even if a tiny bit of that feeling was in there, it was only one percent. I know full well the other ninety-nine percent was your kindness, Petra.”*
 
 “I hate this… Even that is just something I’m making the Subaru in my head say…”
 
-“If you say that, then I can’t say anything at all anymore, can I?! That’s a banned card!”
+*“If you say that, then I can’t say anything at all anymore, can I?! That’s a banned card!”*
 
 At the sight of Imaginary Subaru protesting with faintly flushed cheeks, when it must have been embarrassing to say himself that she’d wanted to be with him, Petra let out a long breath.
 
 She truly hated how easily she was swayed by that consideration of his. Probably it wasn’t that Petra was an easy girl, but that Subaru’s words carried far too much power.
 
-“Besides, I’m betting there’s a real chance that what you’re beating yourself up over isn’t even your fault in the first place.”
+*“Besides, I’m betting there’s a real chance that what you’re beating yourself up over isn’t even your fault in the first place.”*
 
 “Does that… have something to do with Al-san being too strong?”
 
-“Well, I’ve never actually seen Al fight with a sword, so maybe I’m way off base here… but I *do* know Reinhard.”
+*“Well, I’ve never actually seen Al fight with a sword, so maybe I’m way off base here… but I* do *know Reinhard.”*
 
 Even if Al’s strength was an unknown quantity, he knew the pinnacle of this world—Reinhard’s strength.
 
@@ -256,7 +256,7 @@ Both Garfiel and Ezzo were formidable fighters far beyond Petra’s reach. Since
 
 Yet no matter how strong Al might be, he could not match Reinhard.
 
-“When I first saw him at the Loot House, I didn’t really get this world’s common sense yet, so, well, y’know… but even by this world’s standards, that guy’s plenty monstrous.”
+*“When I first saw him at the Loot House, I didn’t really get this world’s common sense yet, so, well, y’know… but even by this world’s standards, that guy’s plenty monstrous.”*
 
 “Yeah. Still, Al-san managed to do something about even Reinhard-san. Because Flam-chan definitely called Reinhard-san with her Divine Protection…”
 
@@ -264,7 +264,7 @@ Yet no matter how strong Al might be, he could not match Reinhard.
 
 “Does that have something to do with our group’s lineup?”
 
-“Maybe. I just get the feeling there’s a lot here you can’t explain just by him being strong.”
+*“Maybe. I just get the feeling there’s a lot here you can’t explain just by him being strong.”*
 
 Petra, too, carefully turned over the snag Imaginary Subaru had voiced.
 
@@ -272,11 +272,11 @@ Indeed, the moment one faced Reinhard, all strength ceased to have meaning. Thro
 
 In other words, there was a reason other than strength for how frightening Al was.
 
-“Honestly, up to this point, things have just kept breaking way too luckily and conveniently for Al.”
+*“Honestly, up to this point, things have just kept breaking way too luckily and conveniently for Al.”*
 
 “But someone who’s always lucky has a reason other than luck, right?”
 
-“Yep, that’s it.”
+*“Yep, that’s it.”*
 
 She could not grasp the core of it, yet Petra thought that point was well worth keeping hold of.
 
@@ -292,7 +292,7 @@ And by exploring other possibilities like this, her self-reproach, which had now
 
 “————”
 
-“It’s only us. Only we can stop Al-san.—We have to stop him, and then bring Subaru and Beatrice-chan back.”
+“It’s only us. Only we can stop Al-san. —We have to stop him, and then bring Subaru and Beatrice-chan back.”
 
 Pressing a hand to her chest, Petra appealed fiercely to Clind.
 
@@ -314,13 +314,13 @@ Because—
 
 “After the book I saw, did Subaru really make it all this way without dying even once?”
 
-“Feels like a pretty negative kind of trust, huh. Still, from what you know… a full lineup of Sin Archbishops, an adventure in the Pleiades Watchtower, the hellhole of the Vollachian Empire… Even I find it hard to believe I cleared all that without a single mistake.”
+*“Feels like a pretty negative kind of trust, huh. Still, from what you know… a full lineup of Sin Archbishops, an adventure in the Pleiades Watchtower, the hellhole of the Vollachian Empire… Even I find it hard to believe I cleared all that without a single mistake.”*
 
 “…Yeah.”
 
 When she learned that the brilliant achievements Subaru had built up—already thought to have come at the end of terrible ordeals—were in fact an assortment of hells far beyond anything Petra had imagined, far from being disappointed in Subaru, Petra felt her heart shattered by his devotion.
 
-And at the same time, she realized it.—The depth of the wound in Subaru’s heart from having let Priscilla die.
+And at the same time, she realized it. —The depth of the wound in Subaru’s heart from having let Priscilla die.
 
 Subaru had been hurt deeply, deeply—more deeply than anyone could imagine. That was surely why he had taken the blame onto himself and resolved to do anything for Al’s sake.
 
@@ -336,7 +336,7 @@ Murmuring in a thin voice, Meili gently rested her head against Petra’s should
 
 Even Meili, who was never honest about her feelings, was worried for Subaru and Beatrice from the bottom of her heart. Making the people around him feel that way was the result of the path Subaru had walked so far.
 
-“Between Beatrice and Meili, what the heck did the me I don’t know do?”
+*“Between Beatrice and Meili, what the heck did the me I don’t know do?”*
 
 Imaginary Subaru muttered in exasperation at deeds of his own he knew nothing about. Softening her lips at Imaginary Subaru’s reaction, Petra turned back to face Clind anew.
 
@@ -354,7 +354,7 @@ Meeting Petra’s gaze head-on, Clind quietly let a breath slip from his thin li
 
 Clind had begun to speak, and Petra cut him off midway.
 
-It was not out of fear that his speech would run long or veer off track.—To put it in Clind’s terms, it was a kind of snag she could not quite articulate. Yet with him of all people, who regretted having overlooked a snag, Petra could not overlook this one.
+It was not out of fear that his speech would run long or veer off track. —To put it in Clind’s terms, it was a kind of snag she could not quite articulate. Yet with him of all people, who regretted having overlooked a snag, Petra could not overlook this one.
 
 What had snagged at Petra was the way Clind phrased it.
 
@@ -384,7 +384,7 @@ Feeling Meili’s hand brush her sleeve, Petra flung the words out so fiercely s
 
 Partway through, she had lost track of whether she was even saying what she meant to say, and she wasn’t sure she had conveyed what she wanted to. Surely it was the influence of the Subaru from the Tome of the Dead.
 
-“Hey now, isn’t blaming that on me part of the cheating you just talked about?”
+*“Hey now, isn’t blaming that on me part of the cheating you just talked about?”*
 
 So said Imaginary Subaru with drooping brows, though for now she deliberately ignored him. Far more important than that was Clind’s reaction—
 
@@ -398,7 +398,7 @@ Partly it was the terribly poignant emotion carried in Clind’s whisper-like vo
 
 Clind scarcely ever let his emotions show on his face. Smiles, anger—Petra could not recall ever seeing him grieve, but in any case, Clind was one to express all of it through an absence of expression.
 
-Now, a change came over that expression of Clind’s.—It was sorrow.
+Now, a change came over that expression of Clind’s. —It was sorrow.
 
 A poignant voice and a sorrowful expression. When those two overlap, people call it fragile.
 
@@ -422,7 +422,7 @@ Yet even feeling that shame, Petra still wanted to say it.
 
 “Huh?”
 
-“Once, long ago, I let go of everything. Even if it is true that doing so left me empty, along the road I have walked since then, there are things I have gained and built up as well. Introspection.—My relationship with all of you, Petra, is one of them, is it not. Revelation.”
+“Once, long ago, I let go of everything. Even if it is true that doing so left me empty, along the road I have walked since then, there are things I have gained and built up as well. Introspection. —My relationship with all of you, Petra, is one of them, is it not. Revelation.”
 
 After speaking those words, Clind closed his eyes and turned his face up to the sky.
 
@@ -436,13 +436,13 @@ What did he see in that sky—where the clouds were being torn into scattered sh
 
 “Meili-chan!”
 
-“Whoa, Meili-paisen, tellin’ it like it is!”
+*“Whoa, Meili-paisen, tellin’ it like it is!”*
 
 While Petra stood bewildered, Meili came right out and said it, taking her by surprise. Next to a wide-eyed Petra, an impressed-looking Subaru called Meili “paisen,” and that, too, struck her as a very Subaru reaction, even without his having any memory of it.
 
 Yet paying no mind to Petra’s fluster, Clind gave a soft “Heh” of a laugh.
 
-“I apologize for lacking a sense of personal investment and causing you anxiety. Apology. And on top of that, Petra, I thank you. Great debt.—I too wish to cooperate enthusiastically.”
+“I apologize for lacking a sense of personal investment and causing you anxiety. Apology. And on top of that, Petra, I thank you. Great debt. —I too wish to cooperate enthusiastically.”
 
 “Clind nii-sama…!”
 
@@ -456,7 +456,7 @@ Yet as if to pour cold water on Petra’s emotion, Meili added, “I mean,” an
 
 “No, that is not the case, Meili. Correction. Having a sense of personal investment means I will also take the initiative in putting forward solutions. That is vastly different from a bystander. A different person.”
 
-“‘A different person’ is way too much of an exaggeration!”
+*“‘A different person’ is way too much of an exaggeration!”*
 
 “Still, that means we can count on you that much, right? Then! With your mysterious powaaah, Clind nii-sama, take us to where everyone is…”
 
@@ -474,7 +474,7 @@ So Petra had psyched herself up, practically snorting with determination, yet—
 
 “You liar, Clind nii-sama! Traitor!”
 
-“Getting our hopes up and then pulling that! You false-hope-giver, Clind nii-sama!”
+*“Getting our hopes up and then pulling that! You false-hope-giver, Clind nii-sama!”*
 
 “Th-That’s too haaarsh, Petra-chan. I don’t think Mr. Steward meant any haaarm.”
 
@@ -484,7 +484,7 @@ To begin with, it was a power whose mechanics she didn’t understand, yet if th
 
 “Strictly speaking, that is not *teleportation*, but *compression* of space and time. Explanation. It *compresses* the distance one would ordinarily travel and the time required to do so. However, because it risks greatly affecting the state of the world, it requires Od Laguna to look the other way. Expediency.”
 
-“Od Laguna? What the heck is that?”
+*“Od Laguna? What the heck is that?”*
 
 “The source of mana and stuff—in your terms, Subaru, something like an unconscious god… probably.”
 
@@ -516,7 +516,7 @@ Clind’s reaction confirmed that Petra’s deduction was right.
 
 Namely, by offering a price to Od Laguna, one was granted permission to use Clind’s off-the-charts power. To put it in Clind’s words, it looked the other way.
 
-“So it’s a bribe or a kickback, huh? …Super worldly, for a god.”
+*“So it’s a bribe or a kickback, huh? …Super worldly, for a god.”*
 
 Petra completely agreed with Imaginary Subaru, grumbling with a sour face. Yet on the other hand, she also felt she could trust a god who asked for a price more than one who handed out charity for nothing.
 
@@ -546,4 +546,4 @@ There was no hesitation or wavering in him, nor any doubt or anguish over tellin
 
 Clind had accepted the crisis as his own and recognized Petra and the others facing the same problem as true comrades. On that basis, he continued.
 
-“The influence—the possibility—that one would bring upon the world, upon Od Laguna: that is what is offered as the price. That is the condition for using the Authority of the Witch Factor of Melancholy that I possess.—Confession.”
+“The influence—the possibility—that one would bring upon the world, upon Od Laguna: that is what is offered as the price. That is the condition for using the Authority of the Witch Factor of Melancholy that I possess. —Confession.”

@@ -276,7 +276,7 @@ Of course, just like the vast majority of Stargazers, the moment Rowan was given
 
 Because even before receiving his heavenly command, Rowan Segmunt’s cherished wish had been to reach the Heavenly Sword, and he had already been pouring his lifeblood into everything he could do toward that end.
 
-Mighty warriors seeking to master their craft just like Rowan, fearsome witchbeasts that raided villages, the villagers nearly wiped out by those witchbeasts, villains who oppressed the weak, saints who gave charity to others—he cut them all down indiscriminately if he thought it might temper his steel, yet had little to show for it.
+Mighty warriors seeking to master their craft just like Rowan, fearsome Witchbeasts that raided villages, the villagers nearly wiped out by those Witchbeasts, villains who oppressed the weak, saints who gave charity to others—he cut them all down indiscriminately if he thought it might temper his steel, yet had little to show for it.
 
 He studied under numerous schools, slaying each school’s master once he had absorbed their techniques, and even tried to synthesize the many styles he had taken in—only to abandon that too upon realizing it merely ruined the balance of his own swordsmanship.
 

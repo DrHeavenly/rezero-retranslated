@@ -4,7 +4,7 @@
 
 Most nobles were fond of evening parties and banquets, hosting such affairs time and again to display their influence, yet Miklotov never chose to indulge in that aristocratic pastime. Having distinguished himself as a civil official of the Kingdom from his youth and earned recognition for his ability, the wise elder had never taken a wife, working himself to the bone in service to the Kingdom as though to show he had devoted his entire life to it.
 
-For that reason, eye-catching ostentation had never once ruled the McMahon estate in the Noble District.—And that, too, held true only until this moment, today.
+For that reason, eye-catching ostentation had never once ruled the McMahon estate in the Noble District. —And that, too, held true only until this moment, today.
 
 Until this moment, when a grisly scene of many lives cruelly cut down—scattered corpses filling the air with the scent of blood and death—had brought Miklotov McMahon’s life to an end as well.
 
@@ -18,7 +18,7 @@ Judging by the desk and bookshelves arranged inside, this was likely Miklotov’
 
 A room steeped in history, where the wise elder must have worried over the Kingdom’s future and racked his mind to deal with countless problems—and leaning against its far wall was Miklotov himself.
 
-With his legs stretched out and his back resting against the wall, he looked almost like a child who had played himself to exhaustion and drifted off, and that description was, broadly speaking, not wrong.—The wise elder had fallen asleep.
+With his legs stretched out and his back resting against the wall, he looked almost like a child who had played himself to exhaustion and drifted off, and that description was, broadly speaking, not wrong. —The wise elder had fallen asleep.
 
 Draped in a severed Lugunican flag, into a sleep from which he would never wake.
 
@@ -34,7 +34,7 @@ Standing there was a beautiful woman clad in deep-navy attire resembling a milit
 
 At Subaru’s halting call, Crusch narrowed her lone amber eye. Shifting her grip on the slender sword in her hand, she kept her gaze sharp as she parted her thin lips.
 
-“A wind of fear blows from you, Natsuki Subaru.—What is it you fear?”
+“A wind of fear blows from you, Natsuki Subaru. —What is it you fear?”
 
 “F-fear…? You mean me? That’s…”
 
@@ -42,7 +42,7 @@ At Subaru’s halting call, Crusch narrowed her lone amber eye. Shifting her gri
 
 “Well, he invited me himself, and I had stuff I wanted to ask him too…”
 
-“On this day of all days? I cannot make sense of it. And what might you have wished to ask? Something concerning the Royal Selection, or some other clandestine matter? I have not struck the mark, yet your agitation only feeds the wind. Allow me to ask you once more.—Are you the true Natsuki Subaru whom I know?”
+“On this day of all days? I cannot make sense of it. And what might you have wished to ask? Something concerning the Royal Selection, or some other clandestine matter? I have not struck the mark, yet your agitation only feeds the wind. Allow me to ask you once more. —Are you the true Natsuki Subaru whom I know?”
 
 “—Kh!”
 
@@ -68,7 +68,7 @@ Meanwhile, Tiga faced Crusch with his crescent-shaped curved blade in hand. Pull
 
 “Misunderstand?”
 
-“Right, misunderstand. After all, this is a scene where a whole lot of people have lost their lives, including a pillar of the Kingdom. Anyone seeing you standing here with a sword in your hand is going to think the same thing.—That maybe Duchess Crusch Karsten is the one who killed everyone in this mansion.”
+“Right, misunderstand. After all, this is a scene where a whole lot of people have lost their lives, including a pillar of the Kingdom. Anyone seeing you standing here with a sword in your hand is going to think the same thing. —That maybe Duchess Crusch Karsten is the one who killed everyone in this mansion.”
 
 Though he never abandoned his characteristic way of speaking, it was a straight, blunt question. And it was the very truth Subaru himself wanted to confirm above all else.
 
@@ -100,7 +100,7 @@ Paying no mind to Subaru’s silent prayer, Crusch fixed her gaze on Tiga, her e
 
 “————”
 
-“Were you the one who killed Lord Miklotov McMahon?—Duchess Crusch Karsten.”
+“Were you the one who killed Lord Miklotov McMahon? —Duchess Crusch Karsten.”
 
 “—I was.”
 
@@ -162,7 +162,7 @@ Back and forth the exchange went; with both of them fighters of high caliber, th
 
 With that, Beatrice hopped up and slapped his cheek, jolting Subaru’s eyes wide.
 
-At that crisp sting, Subaru realized he had once again let his mind go blank, staring transfixed at the fight between Tiga and Crusch.—He owed Beatrice a deep debt of thanks.
+At that crisp sting, Subaru realized he had once again let his mind go blank, staring transfixed at the fight between Tiga and Crusch. —He owed Beatrice a deep debt of thanks.
 
 He really was in shock. If he stepped back and examined the situation calmly, there was no way he could keep his composure. So right now, before turning to face the situation with a cool head, he had to do what needed doing.
 
@@ -232,11 +232,11 @@ Yet believing she could not possibly ignore him, Subaru raised his voice.
 
 “Put down your sword! Please! I dunno what we’re supposed to do here! I don’t know, okay, but I’ll talk too! I’ll try talking it through so we can work something out!”
 
-Before he knew it, his other hand—the one not held by Beatrice—was clutching the black orb hanging at his neck tighter and tighter.—With Al, he had been forced to seal away the man’s will without ever getting to exchange so many of the words they needed to say.
+Before he knew it, his other hand—the one not held by Beatrice—was clutching the black orb hanging at his neck tighter and tighter. —With Al, he had been forced to seal away the man’s will without ever getting to exchange so many of the words they needed to say.
 
 Priscilla’s death, which had driven Al to his atrocities, had branded onto Subaru the absolute weight of a loss where what was gone could never be reclaimed.
 
-He might lose someone he knew without even getting the chance to talk.—To Natsuki Subaru now, that was far more terrifying than his own death.
+He might lose someone he knew without even getting the chance to talk. —To Natsuki Subaru now, that was far more terrifying than his own death.
 
 “I don’t wanna end things like this! Like this… without understanding a damn thing, I don’t wanna be torn apart from the people I care about!”
 
@@ -256,7 +256,7 @@ There had been times before when his relationship with someone he met changed dr
 
 Yet most of those had meant turning a negative impression into a positive one.
 
-The reverse had happened with no one other than Todd and Al.—Adding Crusch to that list was more than he could possibly bear.
+The reverse had happened with no one other than Todd and Al. —Adding Crusch to that list was more than he could possibly bear.
 
 “————”
 
@@ -296,7 +296,7 @@ Still holding tight to Beatrice as she cried, “Subaru!” his body rode the ga
 
 Crushed by an ache that made every inch of his body creak, the last breath spilled from his lungs, and a sudden chill seeped deep into the back of his skull; instinct screamed that this was bad.
 
-It was not *death*. Yet his consciousness was slipping away. The price of putting Beatrice’s safety so far ahead of his own. As if a hole had been punched into his struck head, his awareness was draining right out of it.—Bad, bad, bad.
+It was not *death*. Yet his consciousness was slipping away. The price of putting Beatrice’s safety so far ahead of his own. As if a hole had been punched into his struck head, his awareness was draining right out of it. —Bad, bad, bad.
 
 “No… I can’t…”
 
@@ -308,7 +308,7 @@ Because if they just talked, she would understand.
 
 “…she’ll… under…stand…”
 
-So please, don’t shut your ears to my words.—Wishing that down to the very last shred of his receding awareness, Subaru’s consciousness sank with a soft plunge into darkness.
+So please, don’t shut your ears to my words. —Wishing that down to the very last shred of his receding awareness, Subaru’s consciousness sank with a soft plunge into darkness.
 
 Sank—
 
@@ -328,7 +328,7 @@ His feet were planted on the ground. Naturally—he was standing. Standing. Natu
 
 What Subaru needed to focus on right now was not the feeling that heaven and earth had flipped. It was the reason why he felt that way.
 
-And that reason went without saying.—He had gone back in time.
+And that reason went without saying. —He had gone back in time.
 
 “————”
 
@@ -354,7 +354,7 @@ He put a hand to his mouth, and a stifled whisper escaped him. An unstoppable sh
 
 —Return by Death. He had undergone Return by Death.
 
-Just before his consciousness had cut out, it was Crusch’s wind that had blown Subaru away, slamming him into the ceiling and wall, dropping him to the floor, and knocking him out.—For Subaru to have returned to this moment afterward meant he had undergone Return by Death without ever waking up.
+Just before his consciousness had cut out, it was Crusch’s wind that had blown Subaru away, slamming him into the ceiling and wall, dropping him to the floor, and knocking him out. —For Subaru to have returned to this moment afterward meant he had undergone Return by Death without ever waking up.
 
 If his unconscious life had been taken in that situation, then the one who had dealt the blow was—
 
@@ -372,7 +372,7 @@ Brushing the back of his hand over his slapped cheek, Subaru clenched his teeth 
 
 Even with *death* wedged between, not a shred of Subaru’s confusion and shock over this situation had faded. Still, denying what had happened as a lie and screaming that he refused to accept it would only lead to the same outcome.
 
-Unable to muster the courage to intervene in the fight between Crusch and Tiga, Subaru would wail pathetic pleas and die.—He would let Crusch’s own hands snuff out his life.
+Unable to muster the courage to intervene in the fight between Crusch and Tiga, Subaru would wail pathetic pleas and die. —He would let Crusch’s own hands snuff out his life.
 
 “That’s no good.”
 
@@ -418,7 +418,7 @@ The effect of the deployed field swallowed not only Subaru and Beatrice, but als
 
 Just as he had claimed, E.M.T. had no effect on Tiga’s magicless fighting style, but the same could not be said for Crusch, who had been weaving wind as her trump card.
 
-Seemingly braced for whatever might follow Subaru and Beatrice’s chant, Crusch flicked her lone eye toward them as she felt the effect of E.M.T.’s field take hold.—Before Return by Death, too, Subaru’s gaze had crossed with Crusch’s.
+Seemingly braced for whatever might follow Subaru and Beatrice’s chant, Crusch flicked her lone eye toward them as she felt the effect of E.M.T.’s field take hold. —Before Return by Death, too, Subaru’s gaze had crossed with Crusch’s.
 
 Back then his hope had been betrayed and Subaru had miserably lost his life, yet—
 
@@ -428,7 +428,7 @@ Masking a voice on the verge of trembling beneath bravado, Subaru projected an u
 
 He had learned the hard way that reality could not be changed by a spineless, tearful, anguished plea. What he needed right here and now were words with enough raw force to drive his will into her.
 
-He had to pour his soul into those words.—From the bottom of his heart, fool her, and fool himself completely.
+He had to pour his soul into those words. —From the bottom of his heart, fool her, and fool himself completely.
 
 Make her believe that Natsuki Subaru was an opponent not worth the cost of fighting.
 
@@ -452,7 +452,7 @@ There was no way Tiga knew what had passed between Subaru and Crusch.
 
 If anything, knowing about the Royal Selection, he ought to have assumed they were rivals from opposing camps. Yet from Subaru’s brief words and actions here, Tiga had deduced that his relationship with Crusch was nowhere near simple rivalry.
 
-Subaru rode on Tiga’s quick perception.—He would get Crusch restrained.
+Subaru rode on Tiga’s quick perception. —He would get Crusch restrained.
 
 Restrain her first, and then figure out the rest. He would think of a way to make everything work out from there.
 
@@ -518,13 +518,13 @@ The tension packed into his voice declared unmistakably that this was an ultimat
 
 “—Are none? To declare so would be premature, Natsuki Subaru.”
 
-Crisply cutting across him as if trampling his bravado underfoot, Crusch spoke and slowly raised her free left hand.—Her slender fingers, clad in a white glove, touched the large eyepatch covering her left eye.
+Crisply cutting across him as if trampling his bravado underfoot, Crusch spoke and slowly raised her free left hand. —Her slender fingers, clad in a white glove, touched the large eyepatch covering her left eye.
 
 That eyepatch hiding much of the left side of her face covered the area she herself had said was not yet fully healed, even after the effects of the Dragon’s Blood had been treated by the power of Filore’s sacrament. Seeing her slender fingertips hook under it and peel it away as though tearing it off, Subaru’s eyes went wide.
 
 Because—
 
-“It is not a sight I wish to show for long.—I am a woman, after all.”
+“It is not a sight I wish to show for long. —I am a woman, after all.”
 
 As Crusch spoke, the left eye laid bare beneath the removed eyepatch shone gold, unlike her natural amber. A slit pupil like a reptile’s, and lines of light branching beneath the eye like fine capillaries—seeing it, a single phrase flashed through Subaru’s mind like lightning.
 

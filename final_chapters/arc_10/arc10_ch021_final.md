@@ -244,11 +244,11 @@ And just like that, following ninjas, he gave an answer that promised Subaru wou
 
 ***
 
-“Originally, Six Tongues was organized for the Kingdom’s counterintelligence efforts, with the Demi-Human War as the impetus. Behind the civil war dragging on lay the fact that we had underestimated just how capable the demi-humans were at espionage.”
+“Originally, the Six Tongues was organized for the Kingdom’s counterintelligence efforts, with the Demi-Human War as the impetus. Behind the civil war dragging on lay the fact that we had underestimated just how capable the demi-humans were at espionage.”
 
 “Ah, yeah, I can see that. Even one of my friends can camouflage himself against walls and the ground.”
 
-“Indeed. Traits such as those, Divine Protections, or Metias… A specialized organization was needed, one equipped with knowledge of such things and the operational capability to counter them. That is why Six Tongues was founded, and I currently hold the position of its Director.”
+“Indeed. Traits such as those, Divine Protections, or Metias… A specialized organization was needed, one equipped with knowledge of such things and the operational capability to counter them. That is why the Six Tongues was founded, and I currently hold the position of its Director.”
 
 “Director…! That’s the first time I’ve heard that title over on this side…!”
 
@@ -260,9 +260,9 @@ Poking the cheek of a sulking Beatrice, Subaru stole a glance at Russell.
 
 Russell met him with the same unruffled posture and expression as ever, yet knowing his true identity as the head of an intelligence agency made his bearing and the pressure he exuded newly convincing.
 
-In fact, the history of Six Tongues’ founding made total sense. —Subaru’s friend who could camouflage himself was Hiain of the Pleiades Battalion, and plenty of demi-humans had apparently taken part in the Demi-Human War against the Kingdom. And in war, combat strength wasn’t the only thing that mattered.
+In fact, the history of the Six Tongues’ founding made total sense. —Subaru’s friend who could camouflage himself was Hiain of the Pleiades Battalion, and plenty of demi-humans had apparently taken part in the Demi-Human War against the Kingdom. And in war, combat strength wasn’t the only thing that mattered.
 
-“By the way, where did you hear of Six Tongues’ existence, Lachins-dono? From your father, perhaps?”
+“By the way, where did you hear of the Six Tongues’ existence, Lachins-dono? From your father, perhaps?”
 
 “Huh? Like hell my old man’s gonna blab state secrets just ’cause I’m family. I just figured something like that had to exist, and a phrase I’d caught in rumors here and there clicked together. Never in a million years guessed you were the head, though.”
 
@@ -306,11 +306,11 @@ And standing at the center of it all was—
 
 Hit with an unthinkable number delivered completely flatly, Subaru’s eyes bulged in shock.
 
-He’d imagined five or ten years, never thirty. For that matter, if Six Tongues had been formed after the Demi-Human War, it should only be around forty years old.
+He’d imagined five or ten years, never thirty. For that matter, if the Six Tongues had been formed after the Demi-Human War, it should only be around forty years old.
 
 “Thirty years out of that… You’ve basically been fighting them almost since you started…”
 
-“Yes. One might even say the history of Six Tongues is a history of covert struggle against the Beloved Children. However, the Beloved Children were an enemy whose true nature remained unknown, leaving us constantly on the back foot… To our shame, we had our hands full merely keeping them from running completely rampant inside the country.”
+“Yes. One might even say the history of the Six Tongues is a history of covert struggle against the Beloved Children. However, the Beloved Children were an enemy whose true nature remained unknown, leaving us constantly on the back foot… To our shame, we had our hands full merely keeping them from running completely rampant inside the country.”
 
 “Hah, supposed to be a Kingdom-backed outfit and that’s all you’ve got? Pathetic. Just getting pushed around the whole time?”
 
@@ -338,7 +338,7 @@ As Subaru wondered how on earth they’d managed that, White Sheep placed a hand
 
 White Sheep looked hesitant and self-deprecating, though that didn’t seem to match Russell’s assessment of her.
 
-After all, she was the key figure who had finally moved a battle stalled for thirty years—for Six Tongues, it must have felt like finding an oasis in the desert.
+After all, she was the key figure who had finally moved a battle stalled for thirty years—for the Six Tongues, it must have felt like finding an oasis in the desert.
 
 At Subaru’s reaction, White Sheep lowered her gaze slightly.
 
@@ -536,6 +536,6 @@ Beatrice, too, hunched her shoulders inside the hollow of Subaru’s crossed leg
 
 To Subaru’s question—dreading the answer, yet unable not to ask—Russell, who had already finished wrestling with that shock and moved on to the next stage, gave a deep nod.
 
-And then the man who served as Director of Six Tongues, bearing the mission to protect the Kingdom, declared:
+And then the man who served as Director of the Six Tongues, bearing the mission to protect the Kingdom, declared:
 
 “There is a strong likelihood that the majority of the Kingdom’s Sage Council and high nobility have been replaced by Capella Emerada Lugunica, leader of the Beloved Children—and that the Dragon Stone now lies in the hands of Lust herself.”

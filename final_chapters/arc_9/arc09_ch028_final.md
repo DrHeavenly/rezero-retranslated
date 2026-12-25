@@ -130,19 +130,19 @@ Sword-aura that welled up rather than ran dry and draconic pressure that crushed
 
 ***
 
-“*Do you like flowers?*”
+*“Do you like flowers?”*
 
 In a world hazed white, he heard the woman he loved ask her question, a field of yellow flowers at her back.
 
 As he wrenched his body into the lethal winds surging through a world being warped by draconic aura, and swung the gleaming steel borne in both hands all the way through, countless thoughts raced through Wilhelm’s mind.
 
-“*Have you come to like flowers?*”
+*“Have you come to like flowers?”*
 
 She had been the woman he loved. Drawn to her at first sight, the foolish man had clamped a lid over that unfathomable feeling.
 
 Even so, the bond between them had not been severed; taking that comfortable state of affairs for granted, afraid to cut his way in, soaking mind and body in terribly, terribly cowardly and languid hours, Wilhelm had squandered his time.
 
-“*Swinging a sword to protect someone. I think that’s good.*”
+*“Swinging a sword to protect someone. I think that’s good.”*
 
 His homeland wrapped in raging flames; the beautiful flash of a sword that had saved Wilhelm when his life was nearly taken.
 
@@ -154,7 +154,7 @@ By cutting down and subjugating every last bit of that anger, by devoting himsel
 
 And thus he had reclaimed the woman he loved from the hated Sword God’s grasp and made her his own.
 
-“*Do you love me?*”
+*“Do you love me?”*
 
 —No, had he made her his own, or had she made him hers? He did not know the right answer.
 
@@ -198,7 +198,7 @@ The faded sky of that moment, the earth, the people’s faces, himself, and the 
 
 “Please, stop it.”
 
-“*Therefore, you need not grieve; House Astrea is secure, Grandfather.*”
+*“Therefore, you need not grieve; House Astrea is secure, Grandfather.”*
 
 “Here, right now… do not speak of such things.”
 
@@ -232,11 +232,11 @@ That was because, after blurting out what should never have been said, he had be
 
 And the one who receives words once spoken is not always just a single person.
 
-“*…I heard you berated him at Mother’s funeral. And yet you want to see Reinhard? A father who can’t even tell what should and shouldn’t be said has no right to apologize to that boy.*”
+*“…I heard you berated him at Mother’s funeral. And yet you want to see Reinhard? A father who can’t even tell what should and shouldn’t be said has no right to apologize to that boy.”*
 
-“*He’s mine and Louanna’s son… Got Mother killed, stole the Divine Protection—what nonsense! That’s got to be some kind of mistake! I’ll… I’ll prove it!*”
+*“He’s mine and Louanna’s son… Got Mother killed, stole the Divine Protection—what nonsense! That’s got to be some kind of mistake! I’ll… I’ll prove it!”*
 
-“*It’s not you, Father. It’s me. —This is something I have to do.*”
+*“It’s not you, Father. It’s me. —This is something I have to do.”*
 
 Words once uttered can never be taken back.
 

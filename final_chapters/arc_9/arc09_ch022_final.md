@@ -74,7 +74,7 @@ She knew full well how tough the Dragon was, having gone with Ezzo and the other
 
 It was simply that, even when barging in to tell him not to screw with her, punching Old Man Rom had never been an option for Felt.
 
-“—Ow!!”
+*“—Ow!!”*
 
 The starlit blast she loosed smacked the Dragon across the cheek, wringing out a yelp devoid of any majesty befitting the Divine Dragon, and his breath veered wildly off course.
 
@@ -182,17 +182,17 @@ Of course, reworking his derailed plan made Aldebaran’s seven-day timetable ev
 
 Still, right now, the deep emotion of being able to end the fight with the first opponent besides the Witch to ever beat him won out—
 
-“—Yo, me. Looked like you were in pretty deep trouble there.”
+*“—Yo, me. Looked like you were in pretty deep trouble there.”*
 
 The one calling out to Aldebaran was *Aldebaran*, beating his wings as he dropped down to the ground.
 
 Honestly, he sounded way too shameless for someone who had nearly ruined everything with friendly fire, but Aldebaran had made him abandon, after half a day, his job of drawing as much of the Kingdom’s attention elsewhere as he could, and called him back here. When it came to being pathetic, they were even, so he decided to let it slide for now.
 
-“So? Looks like you were unexpectedly buttin’ heads with Missy Felt and her crew, but what the hell was that just now?”
+*“So? Looks like you were unexpectedly buttin’ heads with Missy Felt and her crew, but what the hell was that just now?”*
 
 “A trap to make the other me blow me away by mistake. Felt like bein’ checkmated on a *shatranj* board with nowhere left to turn. …Actually, it came damn close to that.”
 
-“Man, that brings back nasty memories of Teacher wreckin’ us over and over.”
+*“Man, that brings back nasty memories of Teacher wreckin’ us over and over.”*
 
 At the remark from *Aldebaran*, who shared his memories through the Tome of the Dead, Aldebaran was reminded of all the times the Witch who had given him all manner of knowledge had beaten him to a pulp at the *shatranj* board without a shred of grown-up restraint, and his mood soured.
 
@@ -254,7 +254,7 @@ There was nothing she could possibly do from a spot like that. —Or so you’d 
 
 And then—
 
-“Uh, slight problem here, me.”
+*“Uh, slight problem here, me.”*
 
 It was *Aldebaran*, using a forepaw to rub the cheek that had taken the Star Staff’s blast.
 
@@ -266,13 +266,13 @@ It wasn’t a matter of bad manners. The Dragon’s eyes were fixed on Felt.
 
 Before Aldebaran could dissect what that meant, *Aldebaran* stopped rubbing his cheek and reached by force of habit for the metal clasp of a helmet he wasn’t wearing, his claws closing on empty air.
 
-“Far as I can tell, I really don’t wanna turn down Farsale’s… Missy Felt’s requests.”
+*“Far as I can tell, I really don’t wanna turn down Farsale’s… Missy Felt’s requests.”*
 
 And just like that, he laid bare a very real problem.
 
 ***
 
-“—Farsale, thy recklessness has utterly exhausted both me and all the others.”
+*“—Farsale, thy recklessness has utterly exhausted both me and all the others.”*
 
 The Divine Dragon had spoken those words to Felt back when she crossed the Augria Sand Dunes with Meili Portroute, heading for the Pleiades Watchtower to prove the girl’s usefulness.
 
@@ -360,7 +360,7 @@ While Felt and Old Man Rom had their exchange, Helmet-bastard recovered from the
 
 In answer, the Divine Dragon let out a long, heavy snort through his nostrils.
 
-“Dead, stone-cold serious. Honestly, you oughta praise my self-control for not flippin’ straight over to Missy Felt’s side right here. Anyone but me would’ve betrayed you in a heartbeat.”
+*“Dead, stone-cold serious. Honestly, you oughta praise my self-control for not flippin’ straight over to Missy Felt’s side right here. Anyone but me would’ve betrayed you in a heartbeat.”*
 
 “You’ve gotta be kiddin’ me, man…”
 
@@ -384,7 +384,7 @@ Naturally, the culprit was the shinobi maid who had tied Felt up with thread in 
 
 “That’s…”
 
-“—No dice, Yae. Pull that and I won’t let it slide.”
+*“—No dice, Yae. Pull that and I won’t let it slide.”*
 
 Cutting in for the tongue-tied Helmet-bastard, the Divine Dragon lowered his head slightly as he snarled his threat at the shinobi maid—Yae.
 
@@ -392,7 +392,7 @@ The Divine Dragon’s wrath carried enough pressure to make your skin feel scorc
 
 “Terribly sorry, but the one I’m scared of is Al-sama, not Divine Dragon-sama~. You can glare at me all you like, and it won’t scare me one bit.”
 
-“Yaeee…!”
+*“Yaeee…!”*
 
 “Both of you, knock it off! Don’t start fightin’ each other—they’ll use it against us!”
 
@@ -406,7 +406,7 @@ Recognizing that, Yae and the Divine Dragon both reined in their hostility for t
 
 “I know. …Me, is there seriously nothin’ you can do about it?”
 
-“Yeah, sorry. It ain’t like I’m bound by some compulsion or vow or restriction. I just genuinely hate the idea, no matter what. Feels like my ego’s gonna split in two.”
+*“Yeah, sorry. It ain’t like I’m bound by some compulsion or vow or restriction. I just genuinely hate the idea, no matter what. Feels like my ego’s gonna split in two.”*
 
 At Yae’s point, Helmet-bastard and the Divine Dragon reached an impasse.
 
@@ -454,7 +454,7 @@ Felt caught the faint intake of breath, and sensed from Helmet-bastard’s movem
 
 “Then leave this thread on me. And your Divine Dragon over there—if I break my word, try to bolt, and get myself killed, that’s on me. No need to get mad about it.”
 
-“Whoa, whoa, whoa, don’t say stuff like that, Farsale.”
+*“Whoa, whoa, whoa, don’t say stuff like that, Farsale.”*
 
 “I ain’t Farsale.”
 
@@ -498,11 +498,11 @@ Watching that hopelessly lopsided pair haul him away, Aldebaran kept his guard u
 
 He even had *Aldebaran* sweep the area thoroughly to make sure the whole force retreated beyond the horizon and nobody lingered behind trying to tail them on the sly.
 
-“Nobody left. They all pulled back.”
+*“Nobody left. They all pulled back.”*
 
 “You sure? I can trust you on that, right? You’re not gonna betray me?”
 
-“In manga and stuff, gettin’ betrayed by yourself is practically a classic trope, sure, but relax for now. Right now my loyalty’s split about fifty-fifty between you and Missy Felt.”
+*“In manga and stuff, gettin’ betrayed by yourself is practically a classic trope, sure, but relax for now. Right now my loyalty’s split about fifty-fifty between you and Missy Felt.”*
 
 “That’s already well into the danger zone…”
 
@@ -558,7 +558,7 @@ For her part, Felt emerged from behind *Aldebaran* muttering under her breath. W
 
 “Heh, that so, that so? Well, my Old Man Rom really is somethin’ else. …Though I’m never forgivin’ him for tryin’ to pull one over on me.”
 
-“Sounds like you’ve got some deep-seated grudges over there, too. Guess callin’ it a draw really fits.”
+*“Sounds like you’ve got some deep-seated grudges over there, too. Guess callin’ it a draw really fits.”*
 
 *Aldebaran* gave a wry laugh as Felt’s mood swung up and down all on its own at the praise of Valga. Hearing him, she looked up at the laughing Dragon’s face.
 
@@ -588,11 +588,11 @@ It did bother him that the Kingdom’s forces, which were supposed to be massed 
 
 “By the way, tyin’ Missy Felt up and dumpin’ her right here isn’t an option, is it?”
 
-“Might’ve been, if she hadn’t gone and told me to look at her.”
+*“Might’ve been, if she hadn’t gone and told me to look at her.”*
 
 “Thought you said there wasn’t any compulsion.”
 
-“There ain’t. I just really wanna grant whatever she asks.”
+*“There ain’t. I just really wanna grant whatever she asks.”*
 
 It sounded like a pretty severe case, and the answer made Aldebaran want to bury his head in his hands.
 

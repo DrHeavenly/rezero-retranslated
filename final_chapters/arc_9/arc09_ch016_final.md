@@ -36,7 +36,7 @@ And yet, *why*?
 
 To that question that would not fade—
 
-“Let me invite you—to the Witch’s Tea Party.”
+*“Let me invite you—to the Witch’s Tea Party.”*
 
 There came a voice brimming with delight, like a blessing, like a curse.
 
@@ -254,11 +254,11 @@ The tavern seemed to double as his home, and the proprietor, hauled out of bed i
 
 Though, about that too—
 
-“Hey, hey, honestly, no matter what you say, it just sounds like you’re threatening him, me.”
+*“Hey, hey, honestly, no matter what you say, it just sounds like you’re threatening him, me.”*
 
 “Well, yeah, any way you look at it, I guess it does.”
 
-“Gotta be the one-armed guy hiding his face in a helmet, barging in outta nowhere at the dead of night. Ain’t that the reason we’re not playing well with the folks at home?”
+*“Gotta be the one-armed guy hiding his face in a helmet, barging in outta nowhere at the dead of night. Ain’t that the reason we’re not playing well with the folks at home?”*
 
 “Look who’s talking—the biggest reason right there.”
 
@@ -274,11 +274,11 @@ After taking plenty of time to steady his nerves, the proprietor finally set dow
 
 “Hate to tack this on, but could you haul a barrel of water or milk out to my buddy outside, too? Skip the booze. No telling what’d happen.”
 
-“What, booze is fine by me. No way a legendary dragon’s a lightweight.”
+*“What, booze is fine by me. No way a legendary dragon’s a lightweight.”*
 
 “Giving a mythological dragon booze is literally how it gets slain. I can’t have you getting slain for a while yet. …Even if you’re a partner who’s gonna be useless for a while.”
 
-“Tch—countin’ on ya, boss.”
+*“Tch—countin’ on ya, boss.”*
 
 Clicking its tongue loud as a gunshot, *Aldebaran*, who had been peering in through the window, pulled its head back out. Watching it go, the proprietor hesitated for a long moment before steeling himself, hoisting a barrel onto his shoulder, and heading outside.
 
@@ -378,7 +378,7 @@ Saying it would be pointless, and she above all must never find out.
 
 Anyway—
 
-“Sure is one ugly scene after another, me.”
+*“Sure is one ugly scene after another, me.”*
 
 “Don’t talk like it’s somebody else’s problem, me.”
 
@@ -502,7 +502,7 @@ So—
 
 “…Do me a favor, me.”
 
-“You got it.”
+*“You got it.”*
 
 The next instant, *Aldebaran*’s foreleg came crashing down from directly above, smashing Heinkel—still glaring at Yae—flat into the ground.
 
@@ -512,7 +512,7 @@ The next instant, *Aldebaran*’s foreleg came crashing down from directly above
 
 “You’re acting all cool and brooding, but didn’t Heinkel-sama just die? That hit looked like it would’ve put even me at death’s door.”
 
-“He won’t die. I held back… well, no, I didn’t, but he won’t die. Always figured the old man was weirdly tough, but now I get it.”
+*“He won’t die. I held back… well, no, I didn’t, but he won’t die. Always figured the old man was weirdly tough, but now I get it.”*
 
 “…I haven’t really asked properly yet, but what’s the trick behind this Divine Dragon-sama talking kinda like you, Al-sama?”
 
@@ -546,7 +546,7 @@ Sticking her tongue out with a *bleh*, Yae crouched down and started digging up 
 
 “Did you say something about the old man earlier?”
 
-“Huh? Oh, nothing much. Just that he’s lively and tough.”
+*“Huh? Oh, nothing much. Just that he’s lively and tough.”*
 
 “…With the old man’s position and personality, that sounds like a life full of misery. Poor guy.”
 
@@ -604,7 +604,7 @@ Seeing the legendary Divine Dragon Volcanica right before their eyes, they thoug
 
 However—
 
-“Sorry, pal. Stopping that ain’t my job right now.”
+*“Sorry, pal. Stopping that ain’t my job right now.”*
 
 “—!”
 

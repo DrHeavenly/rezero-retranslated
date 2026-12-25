@@ -12,7 +12,7 @@ No questions. No hesitation. Action dedicated purely to eliminating an obstacle�
 
 Just imagining how much blood-and-sweat training she must have piled up to attain this kind of skill at so young an age made respect well up inside him.
 
-He’d heard she was one of twin sisters—was her older or younger twin just as strong?—Even without asking here, he’d probably get the chance to find out firsthand.
+He’d heard she was one of twin sisters—was her older or younger twin just as strong? —Even without asking here, he’d probably get the chance to find out firsthand.
 
 After all, from here on out, Aldebaran was going to make an enemy of the entire world.
 
@@ -36,7 +36,7 @@ Extending a prosthetic arm of packed earth to the spot the ambusher girl was sli
 
 Trading glares with the ambusher—Flam, bound hand and foot with only her head left free—Aldebaran said,
 
-“I’m weaker than you, little lady. I’m short an arm. I can’t see well in this helmet. I’m dead tired from fighting back-to-back. I’ve got no real skill and no talent.—That’s why I win.”
+“I’m weaker than you, little lady. I’m short an arm. I can’t see well in this helmet. I’m dead tired from fighting back-to-back. I’ve got no real skill and no talent. —That’s why I win.”
 
 “Al-sa—”
 
@@ -86,7 +86,7 @@ He could understand Meili keeping her nerve—she was a former assassin used to 
 
 Having timed his move for the exact moment everyone’s guard was lowest, Aldebaran had acted without letting anyone catch the slightest sign. Which meant Petra and the others couldn’t possibly understand what was going on.
 
-Inside that small head of hers, every kind of question had to be swirling, along with enough anxiety and confusion to make her want to burst into tears and scream.—Yet she didn’t let a single hint of it show.
+Inside that small head of hers, every kind of question had to be swirling, along with enough anxiety and confusion to make her want to burst into tears and scream. —Yet she didn’t let a single hint of it show.
 
 “I got what I came for. I don’t have any more business in this tower. So I came to say goodbye on my way out.”
 
@@ -108,7 +108,7 @@ And unfortunately, even against young girls, Aldebaran had no room to show mercy
 
 Cursed by a fiercely glaring Petra, Aldebaran reproached himself for the nasty adult he’d become.
 
-Still, it seemed reality let that nasty, cowardly adult have his way.—Because clever, brave Petra was perfectly capable of calculating what she’d be risking if she lost.
+Still, it seemed reality let that nasty, cowardly adult have his way. —Because clever, brave Petra was perfectly capable of calculating what she’d be risking if she lost.
 
 She couldn’t take on a fight with such slim odds here and risk letting Garfiel and Ezzo die.
 
@@ -150,7 +150,7 @@ On one side of that battle was the jet-black earth dragon named Patrasche, who h
 
 And facing Patrasche head-on was—
 
-“Yo, me. You finish cleaning up whatever you left undone?”
+*“Yo, me. You finish cleaning up whatever you left undone?”*
 
 A colossal creature addressing him in a heavy, solemn voice—and a tone completely devoid of dignity.
 
@@ -160,7 +160,7 @@ Holding the tower’s massive main doors open with one effortless hand as it tra
 
 Confronting *Aldebaran*, Patrasche whinnied defiantly without yielding a single step.
 
-Honestly, every single woman in Subaru’s circle had a screw loose.—No, thinking back on it, the women Aldebaran had met were all pretty much as bad.
+Honestly, every single woman in Subaru’s circle had a screw loose. —No, thinking back on it, the women Aldebaran had met were all pretty much as bad.
 
 As for weak women, he could think of maybe one, tops.
 
@@ -168,7 +168,7 @@ In any case—
 
 “You’re the one who oughta knock off picking on the weak, Dragon-me. You look dangerous enough as it is—you’re just making yourself look even more dangerous.”
 
-“Quit it with the ‘dangerous, dangerous.’ If I’m dangerous, you’re pretty damn unhinged yourself. Normal people don’t actually go through with it even if they think of it.—Hijacking the Divine Dragon, of all things.”
+“Quit it with the ‘dangerous, dangerous.’ If I’m dangerous, you’re pretty damn unhinged yourself. Normal people don’t actually go through with it even if they think of it. —Hijacking the Divine Dragon, of all things.”
 
 With an unfamiliar voice and an unfamiliar appearance, *Aldebaran* spoke while flexing its wings. At *Aldebaran*’s words, Aldebaran shrugged.
 
@@ -176,11 +176,11 @@ His own self could call him dangerous and unhinged, but it was a desperate ploy 
 
 In the first place, the *Aldebaran* mouthing off at him *was* Aldebaran too, so he’d have done the exact same thing in the same situation—getting lectured by him was completely unfair.
 
-“Sorry, little earth dragon. Still, staying put’s the right call. If you go down, nobody’s getting your people out of this sea of sand.”
+*“Sorry, little earth dragon. Still, staying put’s the right call. If you go down, nobody’s getting your people out of this sea of sand.”*
 
 “————”
 
-“What?”
+*“What?”*
 
 “Nah, just thinking—classic me. Our way of making threats is literally identical.”
 
@@ -190,13 +190,13 @@ Anyway—
 
 “How’s the flying?”
 
-“I can manage… I think. Let’s call it a break-in period as we go.”
+*“I can manage… I think. Let’s call it a break-in period as we go.”*
 
 “That doesn’t exactly inspire confidence…”
 
 Less than reassured by *Aldebaran*’s answer, Aldebaran couldn’t quite hide his slight unease, yet he still used the tail as a stepping stone to leap onto its back. Clinging to the many protruding ridges of the Dragon’s scales, he called out, “Good to go.”
 
-“—Liftoff!”
+*“—Liftoff!”*
 
 The next instant, beating its wings with the shout, *Aldebaran* rose into the sky.
 
@@ -204,7 +204,7 @@ Scattering sand in a roaring gale, the Dragon climbed rapidly, drawing level wit
 
 Looking back at the rapidly receding tower and all he had left behind there, Aldebaran—
 
-“Don’t tell me you’re having regrets?”
+*“Don’t tell me you’re having regrets?”*
 
 “Already had ’em. A whole four hundred years ago.”
 
@@ -214,7 +214,7 @@ What *Aldebaran* meant was the plain fact that he couldn’t afford to look back
 
 Aiming for that starlight an eternity away that he had resolved to reach at any cost, Aldebaran could not afford to misplay even a single move.
 
-“Hey, don’t shoulder it all by yourself. From here on out, you’ve got me too. Makes it at least a little better, doesn’t it?”
+*“Hey, don’t shoulder it all by yourself. From here on out, you’ve got me too. Makes it at least a little better, doesn’t it?”*
 
 *Aldebaran* said breezily, its wings slicing swiftly through the night sky above the sea of sand.
 
@@ -246,7 +246,7 @@ It was an explanation of how he had managed to rush to the scene—a thoroughly 
 
 “…Thanks for the explanation. By any chance, are you used to getting complaints?”
 
-“I wished to clear up your question first.—There is much I have to ask you.”
+“I wished to clear up your question first. —There is much I have to ask you.”
 
 “————”
 
@@ -260,7 +260,7 @@ That imposing bearing, that gallant stance, a presence dazzling even in the dead
 
 He’d sure gone and said whatever he pleased, but—
 
-“Don’t be so dramatic, hero. I’m gonna win anyway.—Your stars were bad.”
+“Don’t hold out on me, hero. I’m gonna win anyway—your stars were bad.”
 
 Upon the great sea of sand, looked down on by a sky full of stars, Aldebaran faced off against Reinhard.
 

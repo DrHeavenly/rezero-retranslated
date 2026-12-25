@@ -54,7 +54,7 @@ For all he knew, it might end up a foolish blunder that did nothing more than re
 
 Even so, if—by some one-in-a-million chance—Ferris could become the deciding factor in this battle.
 
-“*Do not grieve, Ferris. Your heart is noble. Take pride in your gift. …It is the gentlest power in this world.*”
+*“Do not grieve, Ferris. Your heart is noble. Take pride in your gift. …It is the gentlest power in this world.”*
 
 “—Your Highness.”
 
@@ -170,7 +170,7 @@ Once he started thinking, nothing but bad thoughts raced through his head.
 
 Was having Roy eat his *name* really the best move? Weren’t there other plays he could make? Would it be better to use the curse seal to force Roy to rampage and exploit the opening? What about finding some novel way to die that slipped through the cracks of total healing? Or wouldn’t it be better to slip away under cover of the dust? Et cetera, et cetera—his emotions just kept spiraling in panic—
 
-“*—Look there, once again.*”
+*“—Look there, once again.”*
 
 “————”
 
@@ -180,11 +180,11 @@ Doubt and fear—the negative emotions that had erupted all at once the moment h
 
 In stark contrast to that searing heat—fierce enough to burn on contact, to scorch the skin just by being near it—a chill froze him down to the last drop of his blood, and Aldebaran let out a breath.
 
-“*Once again, mine—*”
+*“Once again, mine—”*
 
 “…Stop it.”
 
-“*Mine—*”
+*“Mine—”*
 
 “Stoooop it—!!”
 
@@ -290,7 +290,7 @@ Why? She asked her own stunned self. —Yae was terrified of Al, which was why s
 
 “I…”
 
-“*—It is love.*”
+*“—It is love.”*
 
 At the question rising in her, the image of Rem, who had declared that without hesitation, flashed through her mind, and Yae’s breath caught.
 
@@ -322,7 +322,7 @@ Had she been lying in wait all along, counting down to the single best moment to
 
 He didn’t understand. He didn’t understand. Only, now that his feet had stopped, something caught up with Aldebaran. —The voice he most wanted to escape, the one he had covered his ears against, looked away from, and was supposed to have shoved to the bottom of his heart.
 
-“*—Look there, once again, mine is the victory.*”
+*“—Look there, once again, mine is the victory.”*
 
 “…Priscilla.”
 
@@ -448,7 +448,7 @@ A hoarse voice leaked from his throat, and nothing came after it.
 
 Only, he felt as though there had been a huge, huge crossed wire between them, a huge one past all taking back. —From even before his Authority was sealed, a crossed wire that could no longer be redone, could no longer be taken back.
 
-“*—Look there, once again, mine is the victory.*”
+*“—Look there, once again, mine is the victory.”*
 
 What about that was a victory? In the end, he still didn’t know.
 

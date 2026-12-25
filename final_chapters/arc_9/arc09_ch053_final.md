@@ -120,7 +120,7 @@ As the other men charged, fled, begged for their lives, and were slaughtered one
 
 And yet—
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 The instant those words flashed through his mind, Aldebaran had deployed his *territory*.
 
@@ -202,13 +202,13 @@ Tossing aside his snapped heavy blade, Aldebaran turned his back on an arena sca
 
 ***
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 Ten years was a long time, mercilessly whittling away at Aldebaran’s humanity.
 
 The face, the voice, the warmth he should have been able to recall vividly just by closing his eyes seemed to be painted over by the dead faces, the death throes, and the cold blood of those he had killed.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 True. Those words were true. Indeed, no one could kill Aldebaran.
 
@@ -216,7 +216,7 @@ Over those ten years, he had been dragged out into the Gladiator Island’s Spar
 
 As the upsets piled up, outrageous deathmatches had been arranged more than once or twice specifically to get Aldebaran killed—and each time, a promising gladiator ended up dead instead, until Aldebaran gradually came to be treated as something untouchable.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 After ten years, the faces on the Gladiator Island were completely different from the early days.
 
@@ -224,19 +224,19 @@ Aldebaran had long since become one of the oldest veterans, and not a single sou
 
 Yet that wasn’t a change born of disappointment or resignation at never getting the answers he wanted—it was something far more grave.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 For ten years, left behind on the Gladiator Island, forced to kill over and over in a space where nothing existed but the exchange of lives, what came to dominate Aldebaran was an immense despair.
 
 The despair of questioning whether the Witch had ever truly existed at all.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 If he closed his eyes, he could certainly hear that voice. He remembered being told those words.
 
 But, even so, had that, really, ever happened?
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 He couldn’t remember the Witch’s face.
 
@@ -252,7 +252,7 @@ And when the memories themselves scattered and the last of the dust slipped thro
 
 —Were Aldebaran’s memories things that had actually happened?
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 Sometimes, he felt an uncontrollable urge to destroy his own existence.
 
@@ -260,7 +260,7 @@ At times like those, Aldebaran would deliberately release his *territory* and st
 
 Yet it was precisely at times like those that his *territory* would save Aldebaran in an unexpected way.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 As if to prove the words of that Witch whose very existence he doubted, opponents who had been a single step away from killing Aldebaran suffered complete mental collapses right before his eyes, over and over.
 
@@ -270,19 +270,19 @@ Even after ten years, the meaning Aldebaran sought in having been kept alive rem
 
 Worse still, he doubted whether anyone had ever tried to keep him alive in the first place.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 He was simply terrified.
 
 Was everything that had shaped him a sham, had none of the care the Witch had taken over him or the words she had given him ever really existed, was Aldebaran truly a madman bewitched by the Witch—with that self-interrogation eating away at his heart, the sleepless nights stretched on for years.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 The very words he had clung to so desperately, the foundation that had defined who he was, now terrified him beyond measure.
 
 To keep suspecting that all of this was the product of delusion—that the mission Aldebaran had borne, and the meetings and partings that should have been, had never existed at all.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 An endless spiral of self-interrogation.
 
@@ -292,7 +292,7 @@ That stretch of time where the only thing he couldn’t decide was how to die wo
 
 That turning point was—
 
-“*—Hear me, you rabble scattered across the Gladiator Island.*”
+*“—Hear me, you rabble scattered across the Gladiator Island.”*
 
 —The voice of a girl, echoing across the entire island through the speaking tubes, charged with a heat as fierce as flame.
 
@@ -314,11 +314,11 @@ The silver-haired girl was just a passing dogkin girl, with no connection whatso
 
 —To step outside this closed-off world and verify whether the Witch truly existed.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 Killed over and over by the aquatic Witchbeasts released into the lake, Aldebaran finally escaped the island that had held him captive for more than ten years and set foot on dry land not surrounded by water—though strictly speaking, since the entire world was ringed by the Great Waterfall, you could argue there was no dry land anywhere not surrounded by water; at least he had enough hollow cheer left in him to think of a quip like that.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 To Aldebaran, it was a curse, a comfort, a shackle, and a pardon.
 
@@ -346,7 +346,7 @@ Even compared to the Witches of Sin—whose existence was just as suspect as the
 
 At any rate—
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 Having gotten the information he wanted, Aldebaran figured he’d at least lived up to those words—if he wanted to verify the Witch’s existence, the group most likely to hold the information he needed was the heretical cult he had heard about time and again even on the Gladiator Island: the Witch Cult.
 
@@ -360,7 +360,7 @@ How much stock one could put in the words of a Sin Archbishop who piled deranged
 
 Yet even if that madman’s outburst held no meaning for anyone else, it did for Aldebaran.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 Patiently, he redid his encounter with the Sin Archbishop—drawing out words, trading the exchanges he needed, provoking him into an outburst and giving up his life, starting over from the beginning—repeating it relentlessly until he extracted the information he wanted from the Sin Archbishop.
 
@@ -480,7 +480,7 @@ Along the way, he’d been papering over it with *Aldebaran*’s healing magic, 
 
 Even so, just one more push, he told himself.
 
-“*—No one can beat the you I created.*”
+*“—No one can beat the you I created.”*
 
 “Yeah, that’s right, Teacher—no one can beat me. Yeah. Damn right they can’t.”
 
@@ -488,15 +488,15 @@ Whenever he closed his eyes, those words rose in the back of Aldebaran’s mind.
 
 Leaning on them, Aldebaran—
 
-“*—There, you see, again*”
+*“—There, you see, again”*
 
 “————”
 
-“*Again, my—*”
+*“Again, my—”*
 
 “————”
 
-“*My—*”
+*“My—”*
 
 Broken and indistinct, a voice reached him.
 

@@ -2,7 +2,7 @@
 
 Gazing out through the gaping hole blown in the wall of the great hall, Kafma twisted his lips with loathing.
 
-Far below, dust trailed in the howling wind from the building where the three had vanished after making good their escape from the hall. He strained his eyes at it.—There was no sign of the fugitives.
+Far below, dust trailed in the howling wind from the building where the three had vanished after making good their escape from the hall. He strained his eyes at it. —There was no sign of the fugitives.
 
 “————”
 
@@ -74,7 +74,7 @@ Vincent, who had not budged an inch throughout the commotion, gave voice to what
 
 Meeting the silent Vincent’s gaze without once straightening the lounging posture she had maintained before the Emperor from start to finish, the lady of the Demon City, Yorna Mishigure, smiled,
 
-“This is the Demon City, my city.—Even the blade of that blue brat cannot reach me here.”
+“This is the Demon City, my city. —Even the blade of that blue brat cannot reach me here.”
 
 While that declaration suited the ruler of the Demon City, it was quite improper to say it to the Emperor.
 
@@ -126,7 +126,7 @@ Pulled deep over his head was a blue robe, concealing his features entirely from
 
 Letting out a quiet sigh, the young man ducked his head beneath the Emperor’s silent gaze,
 
-“Myself, I think I’ll stay quiet as a clam here in the Demon City.—It seems the stars wish it too.”
+“Myself, I think I’ll stay quiet as a clam here in the Demon City. —It seems the stars wish it too.”
 
 “The stars wish it, do they? Utter drivel.”
 
@@ -242,7 +242,7 @@ And to make good on that promise, this man named Al had thrown himself into a li
 
 “Whoa, whoa, harsh.”
 
-“Yet you put your life on the line for my sake back there.—I shall never forget that.”
+“Yet you put your life on the line for my sake back there. —I shall never forget that.”
 
 Pressing a hand over his fake bust, Subaru voiced his genuine resolve to Al.
 
@@ -286,7 +286,7 @@ Slowly lifting her head, the girl who had given her name as Tanza met the gaze o
 
 “Seriously? Even though we just wrecked both this building and the wall of your castle?”
 
-“Both the castle and the stable will be mended by Lady Yorna’s hand.—Lady Yorna has recognized the three of you as envoys. No one will lay a hand upon you any longer.”
+“Both the castle and the stable will be mended by Lady Yorna’s hand. —Lady Yorna has recognized the three of you as envoys. No one will lay a hand upon you any longer.”
 
 Putting Medium’s worry to rest, Tanza added that assurance. While the corners of Medium’s brows drooped in immediate relief at her words, Subaru’s reaction was the exact opposite.
 
@@ -338,7 +338,7 @@ And so—
 
 “I would like to hear from someone who stands close by her side. Your impression of Lady Yorna Mishigure.”
 
-“She is a very loving person. She loves her allies and hates her enemies.—The lover of all who live in the Demon City.”
+“She is a very loving person. She loves her allies and hates her enemies. —The lover of all who live in the Demon City.”
 
 “————”
 
@@ -422,7 +422,7 @@ In short order, Louis was scooped up under Medium’s arm and hauled right back 
 
 Catching Subaru’s sigh, Al—looking like Halloween gone wrong—grumbled from the floor. Right beside him, Taritta was wiping her brow with a satisfied look. Her sense of style was something else, too.
 
-Finding another person who could give Emilia and Beatrice a run for their money in the questionable-taste department made him miss the two of them all over again.—No, he missed more than those two. He missed everyone across the border.
+Finding another person who could give Emilia and Beatrice a run for their money in the questionable-taste department made him miss the two of them all over again. —No, he missed more than those two. He missed everyone across the border.
 
 Nearly twenty days had passed since Subaru had been flung into Vollachia.
 
@@ -450,7 +450,7 @@ Keeping his voice low enough not to carry outside the room, he made sure to get 
 
 At that question, Abel gave a single nod behind his *oni mask* with an “Indeed.”
 
-“If it were merely a matter of resembling my outward form, there would be any number of candidates, yet if there is someone capable of embodying my very presence, there is only one.—Chisha Gold.”
+“If it were merely a matter of resembling my outward form, there would be any number of candidates, yet if there is someone capable of embodying my very presence, there is only one. —Chisha Gold.”
 
 “Chisha Gold… One of the Nine Divine Generals, yes? Known as the White Spider, if I recall?”
 
@@ -478,7 +478,7 @@ That was the key Subaru and the others had come all the way to Chaos Flame to ge
 
 “—? Then what did he come here for?”
 
-“That is obvious.—He came because he reckoned I would come to the Demon City.”
+“That is obvious. —He came because he reckoned I would come to the Demon City.”
 
 Hearing Abel’s answer, Subaru did not understand, question marks floating above his head.
 
@@ -658,7 +658,7 @@ Pinching the chin of his *oni mask*, Abel lifted it slightly to bare his real fa
 
 “Looks like it, yeah. Honestly, learning that word of it actually reached the Emperor’s ears and that you still remembered it eight years later freaks me out way more. Makes me feel like you’ve probably memorized every dumb joke I’ve cracked during this whole trip too.”
 
-“Well done.—I shall reward you for your service. No matter what may come.”
+“Well done. —I shall reward you for your service. No matter what may come.”
 
 “Oh…”
 
@@ -680,7 +680,7 @@ Even so—
 
 “Even if I were to demand that you tell us what is going on…”
 
-“I alone decide which information to share and which to withhold. You may know only what you can know without causing a problem.—For a while longer, at least.”
+“I alone decide which information to share and which to withhold. You may know only what you can know without causing a problem. —For a while longer, at least.”
 
 “For a while longer… huh.”
 

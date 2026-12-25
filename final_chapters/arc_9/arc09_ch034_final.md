@@ -10,7 +10,7 @@ She had meant it out of consideration, worried Flam might panic if no one proper
 
 “Please do not trouble yourself; very few surprises can surpass the Young Master.”
 
-“*Wait, even his own household treats him like a walking shock-and-awe machine? Just how ridiculous is he?*”
+*“Wait, even his own household treats him like a walking shock-and-awe machine? Just how ridiculous is he?”*
 
 *Subaru* tossed in an exasperated remark at that overly stout-hearted answer.
 
@@ -30,7 +30,7 @@ At Petra’s question, Clind raised a finger with an “Indeed. Contemplation.�
 
 “No matter how many times I hear it, it makes no sense~”
 
-“*So basically, I can think of it like King Crimson? No, it’s doubtful it can blow away the results in between, so maybe it’s different from KC after all…*”
+*“So basically, I can think of it like King Crimson? No, it’s doubtful it can blow away the results in between, so maybe it’s different from KC after all…”*
 
 “We don’t have to worry about getting sick, and it’s a power that buys us the time we need most right now. Knowing just that is plenty for now.”
 
@@ -70,7 +70,7 @@ Hugging to her chest, like something precious, the sleeve Meili’s fingers had 
 
 When she spotted his translucent back, *Subaru* was gazing out over the Sea of Sand in the distance.
 
-“*If I just had my act together a little more, I wouldn’t have to put him through all this trouble.*”
+*“If I just had my act together a little more, I wouldn’t have to put him through all this trouble.”*
 
 In the eastern sky—across a battlefield where the air shrieked, the sky was stained a harrowing, ghastly hue, and the roar of the earth being gouged away thundered on—the battle between the Sword Saint and the Witch of Envy was still raging.
 
@@ -122,7 +122,7 @@ Resolutely bracing herself anew—
 
 At their *compression* destination, they were met with a grand welcome, one so loud and restless it practically poured cold water on Petra’s resolve.
 
-“*Huh?! Old Man Rom I get, but Tom, Dick, and Harry?! That’s Tom, Dick, and Harry! Why are they together?! Why, oh why?!*”
+*“Huh?! Old Man Rom I get, but Tom, Dick, and Harry?! That’s Tom, Dick, and Harry! Why are they together?! Why, oh why?!”*
 
 It should be added, in closing, that *Subaru*, the very first to react to that grand welcome, had likewise raised his voice at so unexpected a surprise.
 
@@ -132,7 +132,7 @@ It should be added, in closing, that *Subaru*, the very first to react to that g
 
 “—!”
 
-“*Emilia-tan…!*”
+*“Emilia-tan…!”*
 
 The instant Petra laid eyes on Emilia rushing up to them, pale with worry, a sweet emotion burst open and flooded her chest.
 
@@ -176,7 +176,7 @@ Pulled into an embrace by an overwhelmed Emilia, Petra wrapped her arms around h
 
 On the opposite side from Petra, Meili, hugged just as tightly, muttered a contrary “I can’t breathe~…” while gingerly putting her arms around Emilia’s back.
 
-“*Whoa! Seeing Emilia-tan safe and sound is such a massive relief! Wait, huh? Did she get even cuter while we were apart for a bit? Isn’t her growth potential insane?*”
+*“Whoa! Seeing Emilia-tan safe and sound is such a massive relief! Wait, huh? Did she get even cuter while we were apart for a bit? Isn’t her growth potential insane?”*
 
 Floating in midair, *Subaru* gazed at Emilia hugging Petra and Meili from every angle, overcome with emotion. Way too excited. Still, it couldn’t be helped.
 
@@ -184,11 +184,11 @@ After all, given the point in time the Tome of the Dead came from, the last Emil
 
 Back then, Petra hadn’t been as close to Emilia as she was now, so she hadn’t been able to help her. Even Petra felt bitter about that, so the frustration *Subaru* had tasted right up close must have been beyond comparison.
 
-“*Ah! This is huge, Petra! Look! Emilia-tan is walking around all full of energy!*”
+*“Ah! This is huge, Petra! Look! Emilia-tan is walking around all full of energy!”*
 
 “Yeah. Walking around on those long legs of hers. Good for you.”
 
-“*Thank goodness…! Really, thank goodness…!*”
+*“Thank goodness…! Really, thank goodness…!”*
 
 Because of that, Petra hesitated to throw cold water on *Subaru* as he trembled with emotion. Offering measured replies to his rapture, she quietly savored a secret relief of her own.
 
@@ -244,7 +244,7 @@ Come to think of it, these three shared an unexpectedly strange bond of fate. Co
 
 “Yes, that’s fine. Nice to properly meet you, Old Man Rom.”
 
-“*Whoa… Those two actually introducing themselves properly feels like some kind of historic moment.*”
+*“Whoa… Those two actually introducing themselves properly feels like some kind of historic moment.”*
 
 “You’re exaggerating.”
 
@@ -312,7 +312,7 @@ Spurred by Meili’s and Old Man Rom’s words, Emilia firmed her cheeks and pul
 
 Just as everyone said, faintheartedness dressed up as reflection was a bad habit. The path only ever lay forward.
 
-“*Al’s probably thinking the exact same thing. …Otherwise he wouldn’t cross the line by breaking a Sin Archbishop out of prison. Seriously, what the hell is that guy thinking?*”
+*“Al’s probably thinking the exact same thing. …Otherwise he wouldn’t cross the line by breaking a Sin Archbishop out of prison. Seriously, what the hell is that guy thinking?”*
 
 Picking up on Petra’s thoughts, *Subaru* grimaced at the outrage Al had committed in the Royal Capital.
 
@@ -322,7 +322,7 @@ The Sin Archbishop of Gluttony, with whom Petra and the others shared such bitte
 
 “Listin’ off what the bastard’s done in one breath makes your head spin. Attacks folks tied to a Royal Selection candidate and abducts one of her knights. Turns the Kingdom’s guardian, Divine Dragon Volcanica, against us, and uses the Witch of Envy to pin down the Sword Saint. Then marches into the Royal Capital with a Royal Selection candidate as his hostage, leaves the Noble District half-wrecked, and springs a captive Sin Archbishop to boot.”
 
-“*Isn’t that insane? How many years in prison is that?*”
+*“Isn’t that insane? How many years in prison is that?”*
 
 “Feels like he’d get the death penalty about a hundred times…”
 
@@ -384,7 +384,7 @@ Murmuring that, Petra worried for Otto, who wasn’t here with them.
 
 No matter what insects or animals he negotiated with, Otto himself had to be there to hear the information they gathered. Because of that, Otto was pursuing Al’s group alone—or more accurately, as a duo alongside his longtime partner, his beloved earth dragon Frufoo.
 
-“*Otto, huh… I’m worried he’ll screw up when it counts, and I dunno how far I can trust him.*”
+*“Otto, huh… I’m worried he’ll screw up when it counts, and I dunno how far I can trust him.”*
 
 “If Otto-san heard that, I think we’d see the angriest face he’s ever made.”
 
@@ -436,7 +436,7 @@ At Emilia’s answer, Petra glanced over at Old Man Rom; the brains of the Felt 
 
 “It’d be easier to tell if Fang-onii-san were awake, or if Hat-onii-san were sitting tight here, or if Subaru-onii-san hadn’t been captured~”
 
-“*Including present-day me, what a trio of idiots with terrible timing…*”
+*“Including present-day me, what a trio of idiots with terrible timing…”*
 
 Al’s involvement was just as Petra had suspected, yet with Gluttony unexpectedly tied into it, the gravity of their unease over this unidentified attack jumped by orders of magnitude. —Just a little, it started to feel like a mistake to have left Spica behind in the Empire.
 
@@ -466,7 +466,7 @@ Petra’s chest warmed at Emilia’s answer, unbound by the concept of percentag
 
 Even so, answering what Old Man Rom actually wanted to know was just like Emilia.
 
-“*…She’s not just cute—Emilia-tan’s gotten crazy strong, hasn’t she?*”
+*“…She’s not just cute—Emilia-tan’s gotten crazy strong, hasn’t she?”*
 
 *Subaru* gazed at Emilia as if looking at something dazzling.
 
@@ -478,7 +478,7 @@ She wanted to tell him. —That the Emilia standing here now had been forged sid
 
 “What do you mean, what am I gonna do—what are you even talking about~? It’s scary when you suddenly start talking like Subaru-onii-san~”
 
-“*Okay, that really did sound like something I’d say, but isn’t Meili’s grasp of me weirdly high?*”
+*“Okay, that really did sound like something I’d say, but isn’t Meili’s grasp of me weirdly high?”*
 
 Still carrying a trace of deep emotion, *Subaru* smiled wryly at Petra and Meili’s banter.
 
@@ -522,7 +522,7 @@ Was it just the perfectionism of a capable man? Thinking that, Petra looked at C
 
 “As for the reason for my delay, rather than my explaining in words, I believe experiencing it directly would be the swiftest and surest aid to your understanding. Realization.”
 
-“*Directly*”
+*“Directly”*
 
 “Experience it?”
 

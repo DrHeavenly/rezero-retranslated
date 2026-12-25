@@ -56,9 +56,9 @@ Pointing at the bird-letter, Lachins said, “Listen,” stretching out his long
 
 At Lachins’s low, ruthless verdict, Subaru twisted his lips and Felt crossed her arms.
 
-It was a grim truth, yet Lachins wasn’t just spouting some extreme take—this was the basic tactic that Six Tongues had kept to all along under Russell. In fact, members carved with the curse seal forbidding the leak of secrets would have their lives ended by it the moment they looked ready to betray their duty.
+It was a grim truth, yet Lachins wasn’t just spouting some extreme take—this was the basic tactic that the Six Tongues had kept to all along under Russell. In fact, members carved with the curse seal forbidding the leak of secrets would have their lives ended by it the moment they looked ready to betray their duty.
 
-That was how Six Tongues had sustained its brutal intelligence war against the Beloved Children for so long.
+That was how the Six Tongues had sustained its brutal intelligence war against the Beloved Children for so long.
 
 So Lachins wasn’t wrong in what he was saying, except—
 
@@ -66,19 +66,19 @@ So Lachins wasn’t wrong in what he was saying, except—
 
 “Huh? What about it? You mean it’s crazy makin’ folks work under those kinda lethal terms?”
 
-“Well, that too, yeah, but that’s not what I mean… A bird-letter showing up with a message from the enemy attached—doesn’t that flat-out violate the curse seal’s rules? Preventing that exact sort of thing was supposed to be the whole point of Six Tongues’ bird-letters.”
+“Well, that too, yeah, but that’s not what I mean… A bird-letter showing up with a message from the enemy attached—doesn’t that flat-out violate the curse seal’s rules? Preventing that exact sort of thing was supposed to be the whole point of the Six Tongues’ bird-letters.”
 
 That was the rule of the curse seal—to keep Six Tongues members’ positions, abilities, and secrets from ever being exploited. The moment a bird-letter was used by the enemy, or the method for using it was exposed, the rule had already been broken.
 
 Which meant—
 
-“The enemy broke Six Tongues’ curse seal?”
+“The enemy broke the Six Tongues’ curse seal?”
 
 “—No, that is not the case. You as well, Long Tongue—kindly refrain from jumping to conclusions.”
 
 “Jumpin’ to conclusions? Then what, huh? You’re tellin’ me you can give us a proper explanation for this situation that makes no damn sense, one that’s actually gonna convince us? This ain’t a game!”
 
-“That goes without saying. —Peach Rabbit is a member in a special position. The curse seal carved into their body serves solely as a key for the bird-letters—in other words, it is assigned no role beyond proving affiliation with Six Tongues. Consequently, the binding of the curse seal does not trigger.”
+“That goes without saying. —Peach Rabbit is a member in a special position. The curse seal carved into their body serves solely as a key for the bird-letters—in other words, it is assigned no role beyond proving affiliation with the Six Tongues. Consequently, the binding of the curse seal does not trigger.”
 
 “A special… position?”
 
@@ -302,9 +302,9 @@ To Russell, the bird-letter showed great value, and the curse seal proved Reinha
 
 Following the thread Subaru laid out, every pair of eyes turned toward the silent Russell.
 
-The only one who knew about Peach Rabbit was him, the director of Six Tongues. By his own admission, Peach Rabbit was a special member entrusted with a special mission. Yet by its very nature, Six Tongues was an organization so vital that every one of its jobs could be called a special mission.
+The only one who knew about Peach Rabbit was him, the director of the Six Tongues. By his own admission, Peach Rabbit was a special member entrusted with a special mission. Yet by its very nature, the Six Tongues was an organization so vital that every one of its jobs could be called a special mission.
 
-For a task to be considered special even within Six Tongues—
+For a task to be considered special even within the Six Tongues—
 
 “—Surveillance of the highest-priority watch target in the defense of the Kingdom.”
 
@@ -312,7 +312,7 @@ For a task to be considered special even within Six Tongues—
 
 Hit with such a grand-sounding phrase, Subaru couldn’t help echoing it like an idiot.
 
-If it was a mission to monitor the party requiring the greatest vigilance of all, then even by Six Tongues’ standards, calling it a special mission might indeed be fair.
+If it was a mission to monitor the party requiring the greatest vigilance of all, then even by the Six Tongues’ standards, calling it a special mission might indeed be fair.
 
 Yet in terms of shaking the Kingdom’s foundations, wouldn’t that watch target have to be the Beloved Children, or Capella who led them—?
 

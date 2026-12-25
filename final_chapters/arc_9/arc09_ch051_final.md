@@ -162,7 +162,7 @@ Her peer had suggested, “Ahh, if you want, pal, wanna get out of here together
 
 In both skill and talent, Yae was far superior. And yet her instincts had screamed at her. —If Yae were ever to meet her death, it would be the moment she stood side by side with him.
 
-“—Whoops, my bad.”
+“—My mistake, my mistake.”
 
 From the peer who had walked away leaving those words behind, she had sensed a desire to erase everyone who knew he was alive, yet thanks to him being rational enough to abandon that goal, only Yae and that peer survived this *kodoku*.
 

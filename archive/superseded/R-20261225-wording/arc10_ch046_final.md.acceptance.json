@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T18:20:44.648100+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch046_jp.md",
+  "source_sha256": "1cda3beb94b4ed3d6a04dadb40d06493dc9db615966509100fbcd93d76adc552",
+  "final_path": "final_chapters/arc_10/arc10_ch046_final.md",
+  "output_sha256": "d336904e5ddd621c2e32f838c5b5fb8121945904cb49a362ce0aae2b934d484e",
+  "reference_sha256": "d1aac1aba27b4762802efc066fdf35bc71a2cf33d4182efa4fe9c96388c32173",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch046",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "a0f9f93736ca0998974b7ffd8308e26a1d769c43d5e1b6814fb77a1662311dae",
+    "writer": {
+      "role": "writer",
+      "agent": "antigravity-task-88f5bf55",
+      "model": "gemini-4-hydrogen",
+      "effort": "high",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-11T02:52:13.914955+00:00",
+      "source_sha256": "1cda3beb94b4ed3d6a04dadb40d06493dc9db615966509100fbcd93d76adc552",
+      "reference_sha256": "d25e5f53b5c435e0252856a6bf1dbd5e6cec441dadb9b3409fbe5a4807066c56",
+      "output_sha256": "cb2f6e165eefd43696f0e4681c14c77da317716029a4fbd1bfb605aa9dc50bef",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-5a104f10",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T18:20:37.735002+00:00",
+      "source_sha256": "1cda3beb94b4ed3d6a04dadb40d06493dc9db615966509100fbcd93d76adc552",
+      "reference_sha256": "d1aac1aba27b4762802efc066fdf35bc71a2cf33d4182efa4fe9c96388c32173",
+      "draft_sha256": "74879ebfd31bf7fa1d8b6076076114bc6658bf61055ed288beeaa6c77f56552f",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "d336904e5ddd621c2e32f838c5b5fb8121945904cb49a362ce0aae2b934d484e",
+      "report_sha256": "68f22179f3d65c928fd81753c880abe331aff9aaf8fd2a0aa4ed423369943702",
+      "changes_reported": 49,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "74879ebfd31bf7fa1d8b6076076114bc6658bf61055ed288beeaa6c77f56552f",
+      "prior_receipt_sha256": "38ed9d824717d703f7f4edf73b110120e21af32796db2ed5e5206aec65811914",
+      "prior_run": "translations/work/arc10-ch046-hydrogen-agent-20261210",
+      "checker_skipped": true
+    }
+  }
+}

@@ -66,7 +66,7 @@ Even so—
 
 “Even if no one else is present, is that not a matter one should refrain from speaking of so casually?”
 
-“Ah, putting the qualifier ‘real’ on it was uncalled for, wasn’t it? It is no wonder His Excellency the Emperor and His Excellency the Chancellor are angry. It’s just, if I don’t vent it once in a while, I feel as though it might all come bursting out by accident.—Wouldn’t that be terribly unfair to the soldiers risking their lives right this very moment to defend the imperial capital?”
+“Ah, putting the qualifier ‘real’ on it was uncalled for, wasn’t it? It is no wonder His Excellency the Emperor and His Excellency the Chancellor are angry. It’s just, if I don’t vent it once in a while, I feel as though it might all come bursting out by accident. —Wouldn’t that be terribly unfair to the soldiers risking their lives right this very moment to defend the imperial capital?”
 
 “————”
 
@@ -132,7 +132,7 @@ Certainly, every last one of the insurgents was coming to take the head of Vince
 
 However, that very notion was mistaken from the root, and many of them had misunderstood the situation from the start.
 
-Naturally so.—Just what on earth did they think the Nine Divine Generals were?
+Naturally so. —Just what on earth did they think the Nine Divine Generals were?
 
 “If they measure by so small a yardstick as the heroes of each tribe, they will surely err. By what standard do they think I selected the First Generals—the Nine Divine Generals—in the first place?”
 
@@ -222,7 +222,7 @@ As he spoke, Ubilluk pulled his clothes farther open with the hand hooked at his
 
 It was the scar from when Ubilluk had once pressed a branding iron to his own chest and burned out the magic eye that had been there.
 
-Despite being of the magic-eyed folk, he had burned out the magic eye that was his very reason for existing.—It was an act to prove that he posed no danger, and had he not been stopped, he might even have crushed his own four limbs.
+Despite being of the magic-eyed folk, he had burned out the magic eye that was his very reason for existing. —It was an act to prove that he posed no danger, and had he not been stopped, he might even have crushed his own four limbs.
 
 Therefore—
 
@@ -238,7 +238,7 @@ Slowly shaking his head from side to side, Ubilluk smiled.
 
 Wearing an utterly mechanical smile devoid of joy or deference, he continued.
 
-“Heaven’s own arrangements will not upset the board you have set.—Virtually every person in the Empire is in the palm of your hand.”
+“Heaven’s own arrangements will not upset the board you have set. —Virtually every person in the Empire is in the palm of your hand.”
 
 “————”
 
@@ -392,7 +392,7 @@ Drawing his dignified brows together, Kafma wondered what Garfiel had really mea
 
 From his perspective, the thought that people from another country—and people from the Kingdom at that—were involved in this grave affair of the Empire had likely never even crossed his mind.
 
-“If they find out where we are from and who we are, it could very well develop into a grave diplomatic crisis. Therefore, please do not carelessly rise to your opponent’s provocations and say anything unnecessary.”
+*“If they find out where we are from and who we are, it could very well develop into a grave diplomatic crisis. Therefore, please do not carelessly rise to your opponent’s provocations and say anything unnecessary.”*
 
 That was what Otto, remaining behind at the main camp, had told Garfiel over and over before Garfiel leaped onto the battlefield like this.
 
@@ -418,7 +418,7 @@ It was the instant he tried to demand what those words meant.
 
 Garfiel tried to take a step forward. His knee buckled, and he dropped to one knee where he stood. A raspy “Huh?” leaked out as Garfiel clutched his chest, his eyes turning bloodshot.
 
-Thud, thud went his heart, its beating loud, dire.—Hearing that frantic alarm his instincts sounded, crying out that his life was in danger, Garfiel realized it.
+Thud, thud went his heart, its beating loud, dire. —Hearing that frantic alarm his instincts sounded, crying out that his life was in danger, Garfiel realized it.
 
 —Something was crawling around inside his own body.
 
@@ -440,7 +440,7 @@ A powerful wave of healing wrapped Garfiel’s body in pale light, forcibly clos
 
 “—Hk, ah, oah!”
 
-“The objective of the *insects* circulating through your body is not to inflict wounds, but to make your body their seedbed.—Even if you can heal wounds, you cannot heal transformation.”
+“The objective of the *insects* circulating through your body is not to inflict wounds, but to make your body their seedbed. —Even if you can heal wounds, you cannot heal transformation.”
 
 Kafma had made a cruel declaration, and the affliction that would not heal proved him right.
 
@@ -448,7 +448,7 @@ Raising gasping cries of agony, Garfiel cursed the result as he clawed at his ow
 
 His breathing grew labored, and his vision was dyed bright red. Unable to bear watching Garfiel writhe in agony like that, Kafma stepped forward with a heavy-hearted expression.
 
-“Your skill and prowess, I, Kafma Irulux, shall engrave firmly upon my heart.—Sleep valiantly.”
+“Your skill and prowess, I, Kafma Irulux, shall engrave firmly upon my heart. —Sleep valiantly.”
 
 Kafma covered his right arm once more in black carapace, and his fist drove straight into the immobilized Garfiel. Blood spray flew at the skull-shattering impact, and Garfiel’s body tumbled violently head over heels.
 
@@ -460,15 +460,15 @@ The sound that slipped from his throat was far too faint for a death cry, and th
 
 ***
 
-“Listen to me, Garfiel, please remember this well.”
+*“Listen to me, Garfiel, please remember this well.”*
 
-“If they find out where we are from and who we are, it could very well develop into a grave diplomatic crisis. Therefore, please do not carelessly rise to your opponent’s provocations and say anything unnecessary.”
+*“If they find out where we are from and who we are, it could very well develop into a grave diplomatic crisis. Therefore, please do not carelessly rise to your opponent’s provocations and say anything unnecessary.”*
 
-“That said, since this is you we are talking about, I do not expect that much patience from you. A sharp word on offer, a sharp word in return. As a merchant, I cannot tell you not to buy and sell. Therefore—”
+*“That said, since this is you we are talking about, I do not expect that much patience from you. A sharp word on offer, a sharp word in return. As a merchant, I cannot tell you not to buy and sell. Therefore—”*
 
-“Therefore, please make sure you remember this one thing.”
+*“Therefore, please make sure you remember this one thing.”*
 
-“If you ever do end up buying and selling words—”
+*“If you ever do end up buying and selling words—”*
 
 ***
 
@@ -550,15 +550,15 @@ In that instant, the stored scorching mana swelled up inside Garfiel, burning th
 
 —No, wounds, and the enemy alone.
 
-“Listen to me, Garfiel, please remember this well.”
+*“Listen to me, Garfiel, please remember this well.”*
 
-“If they find out where we are from and who we are, it could very well develop into a grave diplomatic crisis. Therefore, please do not carelessly rise to your opponent’s provocations and say anything unnecessary.”
+*“If they find out where we are from and who we are, it could very well develop into a grave diplomatic crisis. Therefore, please do not carelessly rise to your opponent’s provocations and say anything unnecessary.”*
 
-“That said, since this is you we are talking about, I do not expect that much patience from you. A sharp word on offer, a sharp word in return. As a merchant, I cannot tell you not to buy and sell. Therefore—”
+*“That said, since this is you we are talking about, I do not expect that much patience from you. A sharp word on offer, a sharp word in return. As a merchant, I cannot tell you not to buy and sell. Therefore—”*
 
-“Therefore, please make sure you remember this one thing.”
+*“Therefore, please make sure you remember this one thing.”*
 
-“If you ever do end up buying and selling words—”
+*“If you ever do end up buying and selling words—”*
 
 “If I, dooo…”
 
@@ -570,9 +570,9 @@ He needed that enemy.
 
 To do what his older-brother figure had told him, he needed the enemy.
 
-Because he had said it.—Otto Suwen had said to Garfiel:
+Because he had said it. —Otto Suwen had said to Garfiel:
 
-“—Make absolutely sure you beat that opponent to a pulp until they can no longer stand!”
+*“—Make absolutely sure you beat that opponent to a pulp until they can no longer stand!”*
 
 “I’m gonna crush ya flat—!!”
 

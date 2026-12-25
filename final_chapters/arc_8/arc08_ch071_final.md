@@ -292,7 +292,7 @@ And in the middle of that trial and error—
 
 “…Get lost. Don’t lump me in with the rest of you, brat.”
 
-“*Go away, mind… This dragon, now, no more, nothing…*”
+*“Go away, mind… This dragon, now, no more, nothing…”*
 
 “Go away, mind… This dragon, now, no more, nothing…”
 

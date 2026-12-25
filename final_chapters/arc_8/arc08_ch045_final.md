@@ -52,7 +52,7 @@ And then—
 
 “Gaoran Peishit!!”
 
-“Iaah-iauh.”
+“Ih-ah-ah-ih-ah-uh.”
 
 Peeling away the proof of what that once-living being had been in life, as if to verify it, a star named Spica devoured the role that had him driven hard as a corpse.
 
@@ -104,7 +104,7 @@ Spica understood her role as well; with outstretched hands against the oncoming 
 
 “Last one! Bellum Joyt!!”
 
-“Iaah-iauh!”
+“Ih-ah-ah-ih-ah-uh!”
 
 Dead ahead, a sword slash bore down to split Subaru’s forehead; locking eyes with the pale, deeply wrinkled face of the corpse wielding it—Bellum Joyt—Subaru clenched his back teeth.
 

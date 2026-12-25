@@ -2,7 +2,7 @@
 
 —Halibel, called the Admirer, who held unchallenged claim to the title of strongest in the Kararagi City-States.
 
-It was said that across all Four Great Nations there was no *shinobi* greater than he—a powerhouse whom even Olbart, the strongest shinobi in the Empire, acknowledged with a sour face. Ranked as an equal alongside the Sword Saint, the Mad Prince, and the Blue Lightning, he also possessed a record fully worthy of a man counted among the strongest of the nations.
+It was said that across all Four Great Nations there was no shinobi greater than he—a powerhouse whom even Olbart, the strongest shinobi in the Empire, acknowledged with a sour face. Ranked as an equal alongside the Sword Saint, the Mad Prince, and the Blue Lightning, he also possessed a record fully worthy of a man counted among the strongest of the nations.
 
 If there was just one respect in which Halibel differed from the other three, it was that he belonged to no nation, styling himself a masterless wanderer.
 
@@ -32,7 +32,7 @@ Puffing smoke from the *kiseru* held between his lips, Halibel spoke without a t
 
 His tone dipped slightly, carrying a rough edge; anyone who knew him would surely have been startled by such rare ill humor.
 
-For his own part, Halibel had no favorable impression of zombies as such, yet he had still found something to admire in the effect and scale of so formidable an art, and in the capability of the enemy caster behind it.
+For his own part, Halibel had no favorable impression of corpse soldiers as such, yet he had still found something to admire in the effect and scale of so formidable an art, and in the capability of the enemy caster behind it.
 
 Before the state of the opponent in front of him, however, not a shred of admiration welled up.
 
@@ -136,7 +136,7 @@ Slashes tore through vertically, horizontally, and diagonally, and as the body, 
 
 He was back in his fighting stance: the Yang Sword in his right hand, the Wicked Sword in his left.
 
-Dual-wielding those magic swords beyond human comprehension, Eugard braced himself as two fresh Halibels lunged in from left and right. In a sense, it was payback in kind for the endless zombie assaults—except when the one multiplying was Halibel, he was a far cry from any ordinary zombie.
+Dual-wielding those magic swords beyond human comprehension, Eugard braced himself as two fresh Halibels lunged in from left and right. In a sense, it was payback in kind for the endless corpse soldier assaults—except when the one multiplying was Halibel, he was a far cry from any ordinary corpse soldier.
 
 “A sheer menace.”
 
@@ -174,7 +174,7 @@ Gazing from afar at Eugard, left on the battlefield far behind them, Halibel sho
 
 Far from being mastered by those mighty magic swords, Eugard wielded them with consummate skill.
 
-On top of that high caliber of skill, he had a zombie’s immortality and keen insight. He had even seen through the lie that Halibel’s clones topped out at three, and his ability to respond to lethal situations was top-notch to boot.
+On top of that high caliber of skill, he had a corpse soldier’s immortality and keen insight. He had even seen through the lie that Halibel’s clones topped out at three, and his ability to respond to lethal situations was top-notch to boot.
 
 “Just what you’d expect from the guy who turned a losing war around practically single-handed. Must be pretty proud of himself, eh?”
 
@@ -228,7 +228,7 @@ The greatest problem was that very fact.
 
 Carried by Halibel as he kicked briskly off the ground and ran, Groovy peered at Halibel’s chest. At the loosely overlapped front of his *wasou*, the *Curse of Thorns* that ought to have been there had vanished.
 
-It stood to reason that a curse radiating a nagging, festering ache would be regarded as one of the greatest obstacles to eliminate in the battle against the zombies. Yet Halibel had still not taken a single active measure to remove it.
+It stood to reason that a curse radiating a nagging, festering ache would be regarded as one of the greatest obstacles to eliminate in the battle against the corpse soldiers. Yet Halibel had still not taken a single active measure to remove it.
 
 The thorns had vanished without him doing a thing. Flip that around, and it meant Halibel was not the one who had made the thorns disappear.
 

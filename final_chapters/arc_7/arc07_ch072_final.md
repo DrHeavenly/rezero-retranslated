@@ -158,7 +158,7 @@ He was pointing at the gladiators who had arrived late in the courtyard—that s
 
 After pointing at those gladiators, Todd brought that same finger to his own neck,
 
-‘—Do it.’
+*“—Do it.”*
 
 Even without an audible voice, Subaru could see his lips form those words.
 
@@ -686,7 +686,7 @@ If he could skip over the middlemen and get his hands on the gladiator beasts al
 
 Most likely, that too was either a safety valve prepared by the dead Gustav, or else the judgment of His Excellency the Emperor whom Gustav had so stubbornly obeyed.
 
-“Both the bastards eager to start a war and the ones rising up to meet them are out of their minds. Please, just don’t disturb the peace and quiet Kachua and I have…”
+“Both the bastards eager to start a war and the ones rising up to meet them are out of their minds. Please, just don’t disturb the peace and quiet Katya and I have…”
 
 Both the signs of rebellion that had broken out in the fortified city and the events in the demon city of Chaos Flame afterward were nothing more than irritating noise to Todd.
 
@@ -702,7 +702,7 @@ He was a *child of war* who loved war and whom war, you might say, loved in retu
 
 Given his position, if he was siding with the rebel army, then once that calamity spread, that guy would show up.
 
-And if that guy started rampaging, Todd would take Kachua and get away from there—
+And if that guy started rampaging, Todd would take Katya and get away from there—
 
 “—Todd Fang!!”
 

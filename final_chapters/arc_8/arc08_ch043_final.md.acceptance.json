@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch043_jp.md",
   "source_sha256": "04091aea2d20dfe93eee45bd0884c0c76219034bbcca06a1c0d0c2dc138de01c",
   "final_path": "final_chapters/arc_8/arc08_ch043_final.md",
-  "output_sha256": "165971b5555041ba203b812e0a23acdb4de0b316913ba2995d4ae2334f2ea834",
+  "output_sha256": "3c321cf6b35802e807ab5e398ce07e731819818b4bea4d8f4dee125c4691249e",
   "reference_sha256": "71c257dc232add1cb38fd9e610d354ec39de9a87f6d0961747510441ca80f979",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc08-ch043-chat-20261114",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "165971b5555041ba203b812e0a23acdb4de0b316913ba2995d4ae2334f2ea834",
+      "output_sha256": "3c321cf6b35802e807ab5e398ce07e731819818b4bea4d8f4dee125c4691249e",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        136
+      ],
+      "findings": [
+        "魔獣 is “Witchbeast”"
+      ],
+      "prior_receipt_sha256": "f77725a10561607d30d4f9017e1ad33c776a28f53a3056b8a34d0ebfa3ce4f85"
+    }
+  ]
 }

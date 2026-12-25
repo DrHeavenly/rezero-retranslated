@@ -40,9 +40,9 @@ As the girl blinked those sparkling, jewel-like eyes at him, Heinkel raked a han
 
 As he spoke, Heinkel snatched the medicine manifest out of the young man’s hands.
 
-Every item listed on it was familiar to him, and he could roughly picture the condition of the patients who needed them.—Ever since his wife fell asleep, he had investigated every remedy for every ailment he could get his hands on. Living in the Royal Capital with a prestigious house behind him, Heinkel had used both to amass more knowledge of medicine than your average healer.
+Every item listed on it was familiar to him, and he could roughly picture the condition of the patients who needed them. —Ever since his wife fell asleep, he had investigated every remedy for every ailment he could get his hands on. Living in the Royal Capital with a prestigious house behind him, Heinkel had used both to amass more knowledge of medicine than your average healer.
 
-“Still, I haven’t examined the patients myself. The final call’s up to the healers, obviously, but it’s a hell of a lot more realistic than cooking up some scheme to get a whole dragon carriage through. While that stopgap buys time, we clear a route to the East Ward, and next time deliveries go through smoothly.—So, how’s that for starters, Miss Filore?”
+“Still, I haven’t examined the patients myself. The final call’s up to the healers, obviously, but it’s a hell of a lot more realistic than cooking up some scheme to get a whole dragon carriage through. While that stopgap buys time, we clear a route to the East Ward, and next time deliveries go through smoothly. —So, how’s that for starters, Miss Filore?”
 
 “Huh? Oh, yes! You’re right! Ah, but what about the people who can’t be moved from the clinic…?”
 
@@ -118,7 +118,7 @@ Which was why—
 
 Filore looked frustrated at his answer, yet since he was the very one making her wear that expression, Heinkel had no words of comfort or encouragement to offer.
 
-To tell the truth, he still regretted his own choice.—He really never should have accepted Filore’s request, which he still couldn’t see as anything other than a moment of madness on her part.
+To tell the truth, he still regretted his own choice. —He really never should have accepted Filore’s request, which he still couldn’t see as anything other than a moment of madness on her part.
 
 Watching the girl who had become his liege throw herself earnestly into the Royal Selection, however clumsily, only made him curse himself all the more for being nothing but a hindrance to her ambitions.
 
@@ -234,7 +234,7 @@ Yet on the other hand, the adult Heinkel had admired more than anyone else in th
 
 Admiring something he could never reach, never even lay a finger on—
 
-Perhaps that was where Heinkel’s curse had begun.—Not that Tiga would have the slightest interest in hearing about any of that.
+Perhaps that was where Heinkel’s curse had begun. —Not that Tiga would have the slightest interest in hearing about any of that.
 
 “—. I took the liberty of looking into your circumstances. Don’t hold it against me. I didn’t want a dangerous man beside Filore. Besides, it was already fairly well known in certain circles.”
 
@@ -284,7 +284,7 @@ Honestly, Heinkel couldn’t quite nod along to that claim.
 
 Having been entrusted with Filore’s protection from the start, Tiga—who wore a curved blade at his hip—possessed considerable ability even to Heinkel’s eyes. A lithe, well-honed build, a bearing that spoke of ample real combat experience, and above all, nerves of steel that didn’t easily rattle.
 
-Not a swordsman or a knight, perhaps, but a warrior.—That was Heinkel’s appraisal of him.
+Not a swordsman or a knight, perhaps, but a warrior. —That was Heinkel’s appraisal of him.
 
 Still—
 
@@ -372,7 +372,7 @@ Having been appointed her knight and watched Filore up close, what had been dril
 
 Giving her all in every single thing before anyone and everyone, Filore—setting aside the dubious judgment that led her to name Heinkel her knight—didn’t dither when faced with a choice; she made decisions on her own responsibility and had the drive to see them through.
 
-To that end, she spoke freely, laughed freely, cried freely, and acted freely.—That charisma, the gift of moving those around her simply by voicing her wishes, was unmistakably the bloodline of Lugunican royalty.
+To that end, she spoke freely, laughed freely, cried freely, and acted freely. —That charisma, the gift of moving those around her simply by voicing her wishes, was unmistakably the bloodline of Lugunican royalty.
 
 Filore herself claimed she neither knew nor cared whether she was truly the princess who had vanished fifteen years ago, yet—
 
@@ -386,7 +386,7 @@ And that single child had vanished from the royal castle on that night fifteen y
 
 The missing princess—she could only be one of the two girls who had stepped onto the stage together as Royal Selection candidates: Filore or Felt.
 
-Which meant someone was scheming.—Trying to prop up one of the two girls, Filore or Felt, as the surviving royal heir in order to manipulate her at will.
+Which meant someone was scheming. —Trying to prop up one of the two girls, Filore or Felt, as the surviving royal heir in order to manipulate her at will.
 
 Seen in that light, including the circumstances of Filore’s entry into the Royal Selection, Heinkel couldn’t help harboring deep distrust toward the Church of the Divine Dragon.
 
@@ -446,7 +446,7 @@ On both fronts, Filore had been doggedly fighting to go through proper channels,
 
 Offering a reply with zero intention of complying, Sakura handed Heinkel the letter returned from the royal castle. He flipped it open to find contents he could have written with his eyes closed.
 
-At present, the request was under careful deliberation led by the Sage Council, and they asked for her patience until a conclusion was reached.—Whether regarding the treatment of the two detainees or the use of the sacrament in Priestella, they’d merely shuffled a few words around; the answer hadn’t changed a bit.
+At present, the request was under careful deliberation led by the Sage Council, and they asked for her patience until a conclusion was reached. —Whether regarding the treatment of the two detainees or the use of the sacrament in Priestella, they’d merely shuffled a few words around; the answer hadn’t changed a bit.
 
 “They won’t reject it. Won’t approve it either. How long do they plan to keep this up?”
 
@@ -598,7 +598,7 @@ Despite that, the Church of the Divine Dragon wasn’t just failing to back this
 
 At this point, Heinkel’s distrust of the church had begun to take on a different shape from what it had been at the start.
 
-Still, even if the shape of his distrust changed, one thing didn’t.—Filore was an inexperienced child whom the adults around her had to stand behind.
+Still, even if the shape of his distrust changed, one thing didn’t. —Filore was an inexperienced child whom the adults around her had to stand behind.
 
 “Filore, I know how you feel, but let’s head back for now.”
 
@@ -640,7 +640,7 @@ Behind Reinhard walked two men clad in the white uniforms of the knights. At a g
 
 Yet the two men’s eyes weren’t scanning their surroundings; they remained fixed constantly on Reinhard’s every move.
 
-Above all, Heinkel didn’t recognize their faces.—At the very least, they were knights of unknown origin, unfamiliar to Heinkel.
+Above all, Heinkel didn’t recognize their faces. —At the very least, they were knights of unknown origin, unfamiliar to Heinkel.
 
 Why were these knights accompanying Reinhard—
 
@@ -758,7 +758,7 @@ Just before his shoulder brushed past Heinkel’s, his footsteps paused.
 
 Spoken before he could get a single insult out, the word left Heinkel speechless.
 
-Close enough that their shoulders nearly touched, Reinhard turned his gaze straight onto Heinkel.—Faced with the eyes of his son, who had caught up to his height before he’d even realized it, Heinkel couldn’t bear it and looked away.
+Close enough that their shoulders nearly touched, Reinhard turned his gaze straight onto Heinkel. —Faced with the eyes of his son, who had caught up to his height before he’d even realized it, Heinkel couldn’t bear it and looked away.
 
 “…Who the hell knows if there’s anything to congratulate.”
 

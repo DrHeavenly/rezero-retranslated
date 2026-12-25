@@ -138,7 +138,7 @@ And upon learning the reason Leip had not appeared, she understood for the very 
 
 ***
 
-“Countermeasure required—no, stop it if you can.”
+“Countermeasures required—no, stop it if you can.”
 
 The trump card of Sphinx, who had flung out those words—her hidden ace, her concealed trap—was overturned.
 

@@ -156,7 +156,7 @@ That remark Ezzo added spoke volumes about the harshness of a voyage across this
 
 ***
 
-“—I am Volcanica. By the ancient covenant, I shall question the will of those who reach the summit.”
+*“—I am Volcanica. By the ancient covenant, I shall question the will of those who reach the summit.”*
 
 A vast, solemn voice—the voice of an existence on another plane altogether, one that shook the very soul of all who heard it.
 
@@ -176,7 +176,7 @@ Having, if only after a fashion, gone toe-to-toe in a slugfest with one of the b
 
 And yet—
 
-“—Thou who hast reached the summit of the tower. The omnipotent petitioner who treads the first floor.”
+*“—Thou who hast reached the summit of the tower. The omnipotent petitioner who treads the first floor.”*
 
 At the tower’s peak, resting his wings with unhurried poise, was the Divine Dragon Volcanica, gleaming a bluish white. This was a dragon in a dimension clearly a tier apart even from the Cloud Dragon Mezoreia—so Garfiel’s instincts understood.
 
@@ -230,7 +230,7 @@ If only they could help them look forward again, one piece at a time, one person
 
 “No one has any reason to fault you, I suppose. If anyone has the right to fault you, it’s the Dragon himself, in fact. Still—”
 
-“—I am Volcanica. By the ancient covenant, I shall question the will of those who reach the summit.”
+*“—I am Volcanica. By the ancient covenant, I shall question the will of those who reach the summit.”*
 
 “As you see, I suppose.”
 
@@ -490,6 +490,6 @@ Clenching his fist so tightly the bones creaked, Garfiel took his duty squarely 
 
 To fulfill what had been entrusted to him by Emilia, Frederica, Otto, Ram, and Rem, who weren’t here. —And, well, Roswaal too.
 
-“—Thou who hast reached the summit of the tower. The omnipotent petitioner who treads the first floor.”
+*“—Thou who hast reached the summit of the tower. The omnipotent petitioner who treads the first floor.”*
 
 And so, as Garfiel and the others resolved to blot out that ominous possibility, the eyes of the Divine Dragon—gazing at no one could tell where—watched over them with the same unchanging haze.

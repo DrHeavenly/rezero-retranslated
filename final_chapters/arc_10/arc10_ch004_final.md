@@ -70,7 +70,7 @@ If it were just her infuriating face, he had seen that again during the Great Di
 
 Moreover, compared to the scars she had left all across this world, the existence of the Witch of Greed had been erased far too thoroughly.
 
-It wasn’t the sort of thing that simply weathered away with time; it made far more sense to assume she had been deliberately scrubbed from history.—The question was, who had done it?
+It wasn’t the sort of thing that simply weathered away with time; it made far more sense to assume she had been deliberately scrubbed from history. —The question was, who had done it?
 
 “Technically, Echidna’s been dead, so she couldn’t have done it herself. Well, if we’re talking about her slipping in and out of people’s dreams to stir up trouble even after death, that gets a little dicey too.”
 
@@ -264,7 +264,7 @@ Looking reluctant even as she obliged, Beatrice switched from holding his hand t
 
 The reason Reinhard and Rom had gone out of their way to wait for them here—
 
-“Naturally, we came to fetch you.—An urgent situation has arisen in the Royal Capital. Felt-sama instructed us to come, thinking Emilia-sama must be beside herself with worry.”
+“Naturally, we came to fetch you. —An urgent situation has arisen in the Royal Capital. Felt-sama instructed us to come, thinking Emilia-sama must be beside herself with worry.”
 
 “Emilia nee-sama? Wait, then why would Felt-sama…?”
 
@@ -346,7 +346,7 @@ And so, before they set off once more for the Royal Capital—
 
 “Hm? What is it?”
 
-“You probably won’t get what I mean, but just hear me out.—Thanks.”
+“You probably won’t get what I mean, but just hear me out. —Thanks.”
 
 Reinhard raised a brow at Subaru’s words of thanks, presumably not getting what they meant, just as he had been warned. Letting a smile tug at his lips at having caught the Sword Saint off guard, Subaru went on.
 

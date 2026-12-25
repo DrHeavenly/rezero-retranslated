@@ -882,7 +882,7 @@ Todd gave a little laugh and clapped Subaru on the shoulder as Subaru looked dow
 
 So it seemed Rem had been overthinking it yesterday, and Subaru’s unease had been for nothing.
 
-Todd really did seem to have overlooked it. He murmured, “My bad, my bad,” then went on.
+Todd really did seem to have overlooked it. He murmured, “My mistake, my mistake,” then went on.
 
 “Oh, wait. That’s important, but I’ve got something more important to tell you. Thanks to what you told me yesterday, pal, the Generals changed their plan!”
 

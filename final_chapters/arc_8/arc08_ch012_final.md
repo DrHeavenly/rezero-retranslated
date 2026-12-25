@@ -170,7 +170,7 @@ Scorching Subaru right in front of him with eyes harboring that blue fire, the E
 
 “————”
 
-“Chisha, curse him, was every bit my equal in ability. Whichever of us survived would have taken over the battle to resist the Great Disaster and done everything that could be done.—Why?”
+“Chisha, curse him, was every bit my equal in ability. Whichever of us survived would have taken over the battle to resist the Great Disaster and done everything that could be done. —Why?”
 
 Fixed on Subaru’s black eyes, the Emperor’s—no, Abel’s black eyes wavered.
 
@@ -202,7 +202,7 @@ Unbeknownst to Subaru, Abel and Chisha had been placed on opposite pans of a sca
 
 And Abel had intended for himself to be the one to share the fate of the crumbling scale.
 
-That had been overwritten.—In all likelihood, by the late Chisha himself.
+That had been overwritten. —In all likelihood, by the late Chisha himself.
 
 —Just how long had Abel been prepared for his own death?
 
@@ -356,7 +356,7 @@ That opening mix of gratitude and teasing toward Otto was, without a doubt, how 
 
 Once, when Subaru had tried to shoulder everything alone and was on the verge of being crushed, Otto had decked him across the jaw and thrown the exact words he needed at him.
 
-He’d told him to quit putting on that dumb front with a friend.—That experience was what had given Subaru the courage to bounce off the bedsprings.
+He’d told him to quit putting on that dumb front with a friend. —That experience was what had given Subaru the courage to bounce off the bedsprings.
 
 Though—
 
@@ -426,7 +426,7 @@ That was why Subaru had parted ways with Abel’s group and headed toward Yorna�
 
 “That was then, and this is now. Besides, if you held on to first impressions, finding out who I’m friends with now would make you question my sanity.”
 
-“I have doubted your sanity since the Shudraq settlement.—There is no need for concern.”
+“I have doubted your sanity since the Shudraq settlement. —There is no need for concern.”
 
 “Huh?”
 
@@ -550,7 +550,7 @@ Yet without a doubt, the enemy to whom Abel had unconsciously conceded defeat wa
 
 And at the same time, by using his own life to keep Abel alive, Chisha had proven it.
 
-“You can fight fate.—There’s not one reason to give up. That’s what he proved.”
+“You can fight fate. —There’s not one reason to give up. That’s what he proved.”
 
 “————”
 
@@ -586,7 +586,7 @@ He hadn’t been able to save everyone.
 
 Nor could Subaru swear that he would save everyone from here on out.
 
-Blustering *Bring it on, O Great Fate*, vowing to keep fighting against fate, and yet for every life still lost despite it all, Natsuki Subaru would feel regret, and grieve, and keep saying it.
+Blustering *Bring it on, Lady Fate*, vowing to keep fighting against fate, and yet for every life still lost despite it all, Natsuki Subaru would feel regret, and grieve, and keep saying it.
 
 And in order to cut down on the times he’d have to feel that regret, the times he’d have to shed those tears—
 

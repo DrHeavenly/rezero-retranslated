@@ -16,7 +16,7 @@
 - **商業組合 → Merchants’ Guild** for Russell Fellow’s Lugunican organization. **親竜王国 → Dragonfriend Kingdom** for Lugunica’s formal epithet.
 - **ボルドー・ツェルゲフ → Bordeaux Zellgef** and **リッケルト・ホフマン → Rickert Hoffman**. Preserve the source’s full or short form.
 - **『白羊』 → White Sheep** and **『黒狗』 → Black Hound** for the codenames. **『割り物』クラリッサ → Clarissa the Breaker** when both the name and epithet appear. Preserve **『割り物』 → Breaker** where the source uses the epithet alone.
-- **『六枚舌』 → Six Tongues** for the Lugunican intelligence organization. **『銀狐』 → Silver Fox** and **『青蛇』 → Blue Snake** for its codenames.
+- **『六枚舌』 → the Six Tongues** (with the article, singular verb; bare only as a title, a label or before a noun, as in *Six Tongues agents*) for the Lugunican intelligence organization. **『銀狐』 → Silver Fox** and **『青蛇』 → Blue Snake** for its codenames.
 - For the Six Tongues, use **『灰星』 → Gray Star**, **『司書』 → Librarian**, **『長っ舌』 → Long Tongue**, **『翠麗』 → Jade Beauty**, and **『桃兎』 → Peach Rabbit**. The Chapter 29 title uses **Gray Star Mission**.
 - **『戦乙女』 → Valkyrie** for Crusch’s epithet. **騎士ゼオル → Knight Zeol** where the source supplies his title.
 - **メイエルズ → the Meyers** for the group of Ryuzu Meyer’s clones.

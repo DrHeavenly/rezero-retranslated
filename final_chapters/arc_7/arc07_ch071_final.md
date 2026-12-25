@@ -216,9 +216,9 @@ In the battle against that lion-like gladiator beast, that cowardice of his had 
 
 “So long as we aren’t found, there’s no need to worry about anything happening to us. The emissaries coming here are one of the Nine Divine Generals and a sharp-eyed adjutant, but if your camouflage doesn’t waver, we’ll be fine. Besides—”
 
-“B-besides…?”
+*“B-besides…?”*
 
-“—You’ve got me with you.”
+*“—You’ve got me with you.”*
 
 Beforehand, right before slipping into the office, Subaru had looked him dead in the eye and told him that.
 

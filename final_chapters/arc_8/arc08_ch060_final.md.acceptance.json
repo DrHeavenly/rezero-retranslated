@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch060_jp.md",
   "source_sha256": "a908a0d11c0bd3539230abe07e363396cf6d0cf06963046d707dd0a24aea9268",
   "final_path": "final_chapters/arc_8/arc08_ch060_final.md",
-  "output_sha256": "ce27997a7cb220112473b476fb054496f3099d8497b7a131e41817fc92289e4b",
+  "output_sha256": "263dc89287fc91bdb4cb1e7e527dd92223584d8582fec2acdcfe0c89e5d717ed",
   "reference_sha256": "4278fe5ddf0c874c6718440bac9e082aaecf5f0516f11cce41150b7136c92b01",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,51 @@
       "prior_run": "translations/work/arc08-ch060-neon-tasks-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ce27997a7cb220112473b476fb054496f3099d8497b7a131e41817fc92289e4b",
+      "output_sha256": "daa6750904a4edb32c5a2a0670287b09dfc3edb23656e34f2878c54ee777cda2",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        3,
+        5,
+        12,
+        35,
+        37,
+        40,
+        51,
+        55,
+        61,
+        73
+      ],
+      "findings": [
+        "屍人 is “corpse soldier”, not “undead” or “zombie”",
+        "要・X is “X required.”"
+      ],
+      "prior_receipt_sha256": "2f9d10ec1229e20f4e4c2ecf09911651379d7568d10b054c458f29b64f545714"
+    },
+    {
+      "run": "R-20261225-wording-3",
+      "applied_utc": "2026-12-25T18:50:46.373300+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "daa6750904a4edb32c5a2a0670287b09dfc3edb23656e34f2878c54ee777cda2",
+      "output_sha256": "263dc89287fc91bdb4cb1e7e527dd92223584d8582fec2acdcfe0c89e5d717ed",
+      "edits_sha256": "7a0dcd837caa4d156cff016eb9448ed86973135959761aa7e2eaa0f47f59c361",
+      "blocks": [
+        36
+      ],
+      "findings": [
+        "要・X is “X required.”"
+      ],
+      "prior_receipt_sha256": "e06c7cd863ee8afa729fee563dc40944b834bf0fa6edea7b585ba2fa11c95d23"
+    }
+  ]
 }

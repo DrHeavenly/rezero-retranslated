@@ -36,7 +36,7 @@ To that end as well—
 
 Combing his fingers through his wavy green hair and twisting his corpse’s countenance, Palladio pictured the hated figures of Vincent and Priska in his mind’s eye.
 
-For the baseness of nature that had led the two of them to collude and survive together, in defiance of the unwritten law of the Rite of Imperial Selection that only one may be left alive, he had nothing but contempt as a fellow member of Vollachia’s imperial line. By the look of things, it would be no surprise if during the Rite of Imperial Selection itself they had carried out vile schemes that trampled the long history and weight of the Vollachian Empire.—No; rather, it was more natural to assume such schemes had been at work.
+For the baseness of nature that had led the two of them to collude and survive together, in defiance of the unwritten law of the Rite of Imperial Selection that only one may be left alive, he had nothing but contempt as a fellow member of Vollachia’s imperial line. By the look of things, it would be no surprise if during the Rite of Imperial Selection itself they had carried out vile schemes that trampled the long history and weight of the Vollachian Empire. —No; rather, it was more natural to assume such schemes had been at work.
 
 “Otherwise, how could I possibly have fallen behind the likes of you?”
 
@@ -80,7 +80,7 @@ After all, Palladio’s magic eye had seen straight through to the city’s inne
 
 Defending their thickest, largest rampart to the last was the single thread they had to cling to.
 
-“I shall teach the benighted fools who cannot see that this is nothing more than a fragile, fleeting illusion.—Just how pitiably narrow a world you two-eyed creatures see.”
+“I shall teach the benighted fools who cannot see that this is nothing more than a fragile, fleeting illusion. —Just how pitiably narrow a world you two-eyed creatures see.”
 
 Mocking their foolish resistance, Palladio raised a hand and cast his voice to a distant place.
 
@@ -128,7 +128,7 @@ Otto gave a light wave of his hand to Serina, who had tilted her head at the unf
 
 Receiving it, Berstetz opened his thread-thin eyes a fraction.
 
-“Give them the order.—Tell them it is time for the Special Force.”
+“Give them the order. —Tell them it is time for the Special Force.”
 
 And so he put even a phrase unfamiliar to his tongue to perfectly proper use.
 
@@ -204,7 +204,7 @@ He had never expected the scope of his duties as Governor to prove useful in suc
 
 The lone wolf Jozro, along with hot-blooded crack fighters like Fenmel and Milzac, swung their weapons alongside Gustav on the dragonships, overpowering the corpse soldiers one after another.
 
-The mysterious surge of fighting spirit enveloping the Pleiades Battalion turned battle-hardened gladiators into seasoned champions, letting them bring their full strength to bear even in dire straits like a falling dragonship.—No; rather, it was when their lives were on the line that it went so far as to draw out more than their full strength.
+The mysterious surge of fighting spirit enveloping the Pleiades Battalion turned battle-hardened gladiators into seasoned champions, letting them bring their full strength to bear even in dire straits like a falling dragonship. —No; rather, it was when their lives were on the line that it went so far as to draw out more than their full strength.
 
 “That is just what makes it worth having chosen them for a suicide squad… no, the Special Force.”
 
@@ -280,7 +280,7 @@ As a small mercy, however, their foe still did not know how to make proper use o
 
 “This is why I can’t stand the Vollachian way!”
 
-“Being greedy for victory is a virtue.—You’re the same sort as me, aren’t you?”
+“Being greedy for victory is a virtue. —You’re the same sort as me, aren’t you?”
 
 At Serina’s gaze, which looked as though she had sized him up as having a nasty streak of his own, Otto pulled a thoroughly sour face.
 
@@ -288,7 +288,7 @@ In any case, it was fair to say that in the quality of its command post, their s
 
 And that was—
 
-“So he’s brought out his prized trump card.—Piecemeal commitment of forces is the crowning glory of a losing battle.”
+“So he’s brought out his prized trump card. —Piecemeal commitment of forces is the crowning glory of a losing battle.”
 
 ***
 
@@ -346,7 +346,7 @@ The shot from the mighty bow drawn by their combined strength struck the blinded
 
 Even so, Valgren, stripped of both its left and right heads, threw its remaining head back toward the sky and generated tremendous heat within its huge black frame.
 
-The breath of destruction synonymous with dragons turned toward the fortress city below.—In that instant, the crazed dragon locked eyes with someone watching it from inside the great fortress it was meant to bring down.
+The breath of destruction synonymous with dragons turned toward the fortress city below. —In that instant, the crazed dragon locked eyes with someone watching it from inside the great fortress it was meant to bring down.
 
 And that figure standing by the window raised a hand toward the wicked dragon that, up in the heavens, was ripping the thorns apart—
 
@@ -376,7 +376,7 @@ Because of them, Palladio had tumbled from a position of overwhelming dominance,
 
 Having the corpse Flying Dragon Riders haul dragonships for a surprise assault over the mountain had been flawless.
 
-Whether they had foreseen it or responded instantly with forces kept in reserve was unclear, yet the surprise assault had been foiled. Still, displeasing as that was, it was not fatal.—Or so it should have been.
+Whether they had foreseen it or responded instantly with forces kept in reserve was unclear, yet the surprise assault had been foiled. Still, displeasing as that was, it was not fatal. —Or so it should have been.
 
 “Some wicked dragon you are, Three-Headed…!”
 
@@ -400,7 +400,7 @@ To flaunt such things and presume to best Palladio—shameless wretches unfit to
 
 In the Rite of Imperial Selection as well, Vincent and the others had dodged the schemes Palladio laid, or snatched victory through ways that outflanked his expectations.
 
-The same thing was happening again.—He could not go on letting that outrage pass.
+The same thing was happening again. —He could not go on letting that outrage pass.
 
 “Someone, offer a plan! Do so now, and I shall raise you up!”
 
@@ -456,7 +456,7 @@ Higher than the flock of corpse flying dragons that had crossed Mount Gildray, h
 
 Beside Anastasia as she stared wide-eyed at that outlandish spectacle, while Otto and Berstetz stood speechless, Serina gazed at the same sight, the blade scar on her face twisting as she laughed.
 
-“The air is changing.—Win or lose, the finish is near.”
+“The air is changing. —Win or lose, the finish is near.”
 
 ***
 
@@ -470,12 +470,12 @@ Once that raining light reached the ground, what use would the fortress city’s
 
 Delight seeping into his three golden eyes, Palladio asked the white-haired woman who had wrought that sight. As the woman turned at his question and he took her in straight on anew, Palladio caught his breath.
 
-Beautiful white hair and features so finely sculpted they sent a shiver down the spine; above all, neither her face nor her eyes showed any of the outward marks of a corpse soldier.—A form easily mistaken for one of the living.
+Beautiful white hair and features so finely sculpted they sent a shiver down the spine; above all, neither her face nor her eyes showed any of the outward marks of a corpse soldier. —A form easily mistaken for one of the living.
 
 Yet if so, why did she side with them?
 
 To Palladio’s silent question, the woman bent deeply at the waist in a formal bow.
 
-And then she returned her answer.—She named who she was.
+And then she returned her answer. —She named who she was.
 
 “I am in a rather difficult position when it comes to what name would be the correct one to give. So for now, if you would simply… call me the Witch of Greed,” she said.

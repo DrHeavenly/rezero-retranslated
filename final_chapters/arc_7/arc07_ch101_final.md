@@ -110,7 +110,7 @@ All they held was love, respect, and trust. And so no price could be put on them
 
 The hem of Priscilla’s red dress flared as she landed beside Yorna, who let the shattered fragments fall through her fingers.
 
-Priscilla held the brilliantly shining Yang Sword, her beautiful profile set in a look of bold assurance.—At her daughter’s words and bearing, Yorna narrowed her eyes slightly.
+Priscilla held the brilliantly shining Yang Sword, her beautiful profile set in a look of bold assurance. —At her daughter’s words and bearing, Yorna narrowed her eyes slightly.
 
 “Know that I find it most disagreeable to have the gifts from my beloved children counted as though they were merely a tally of how many times my life could still be spared.”
 
@@ -118,7 +118,7 @@ Priscilla held the brilliantly shining Yang Sword, her beautiful profile set in 
 
 “————”
 
-“You will not even indulge a jest?—Then I shall oblige you and speak of practical matters, as you wish.”
+“You will not even indulge a jest? —Then I shall oblige you and speak of practical matters, as you wish.”
 
 Priscilla shrugged her bare white shoulders and looked straight ahead. Taking in her stance and her words, Yorna tossed back the question, “Practical matters, you say?”
 
@@ -126,7 +126,7 @@ In response, Priscilla drew her chin back slightly.
 
 “Just how much longer we can trade blows with that thing.”
 
-Priscilla’s crimson eyes turned toward the sky.—Immediately afterward, aimed squarely at Yorna and Priscilla on the ground below, spears of rushing water rained down in a torrential hail.
+Priscilla’s crimson eyes turned toward the sky. —Immediately afterward, aimed squarely at Yorna and Priscilla on the ground below, spears of rushing water rained down in a torrential hail.
 
 “—Hk!”
 
@@ -156,7 +156,7 @@ Priscilla had just remarked on the number of ornaments Yorna had left, and many 
 
 There was a limit to how much longer Priscilla could hold out, too.
 
-“Even if it means tearing off my arms and legs, is it?—She has been captivated by a hideous hope indeed.”
+“Even if it means tearing off my arms and legs, is it? —She has been captivated by a hideous hope indeed.”
 
 A strike pierced Priscilla squarely through the center of her ample chest, and the gem in her necklace burst apart.
 
@@ -166,9 +166,9 @@ But at the sight of Priscilla’s profile as she gazed up at Arakiya, Yorna doub
 
 And that was—
 
-“Are you feeling regret, Priscilla?—Over First General Arakiya’s way of being.”
+“Are you feeling regret, Priscilla? —Over First General Arakiya’s way of being.”
 
-“Do not talk nonsense.—This entire world is made to suit me.”
+“Do not talk nonsense. —This entire world is made to suit me.”
 
 Snorting at Yorna’s question, Priscilla leaned her body forward and broke into a run.
 
@@ -204,7 +204,7 @@ As if to show that she would meet it head-on with her own body, with her own swo
 
 “—Love me.”
 
-In that split second, Priscilla swung the Yang Sword up. The water and lightning that should have collided with it head-on both vanished.—No, they had not vanished like smoke.
+In that split second, Priscilla swung the Yang Sword up. The water and lightning that should have collided with it head-on both vanished. —No, they had not vanished like smoke.
 
 Unmistakably, they had been sliced clean away by the slash of the Yang Sword.
 
@@ -238,7 +238,7 @@ She had the strength and skill to fight and held the treasured sword that none o
 
 “Have you finally decided to acknowledge me as your own child, Mother?”
 
-“Such impertinence.—Still, I cannot be so dull a mother as to do nothing but watch my child’s back as she rushes impatiently ahead. If you go, I too shall walk through that very same hell.”
+“Such impertinence. —Still, I cannot be so dull a mother as to do nothing but watch my child’s back as she rushes impatiently ahead. If you go, I too shall walk through that very same hell.”
 
 She had no intention of letting Priscilla go on ahead all by herself.
 
@@ -246,7 +246,7 @@ At Yorna’s answer, Priscilla snorted and gave her assent to Yorna’s resolve 
 
 The sensation came from around her eye—most likely, the very same flame as Priscilla’s was burning there.
 
-Here were two practitioners of the *Soul Marriage Art*, an art that required the proper qualification, each meeting the conditions for the other, each complementing the other’s soul.—Something that should have been absolutely impossible came to pass.
+Here were two practitioners of the *Soul Marriage Art*, an art that required the proper qualification, each meeting the conditions for the other, each complementing the other’s soul. —Something that should have been absolutely impossible came to pass.
 
 And seeing it unfold before her very eyes,
 
@@ -296,7 +296,7 @@ Staring steadily back at her, in the midst of hell, Yorna placed her kiseru betw
 
 Then she smiled, rather brightly for someone in her predicament, and said,
 
-“You have looked at me at last, First General Arakiya.—The opportunity has come to atone for a failing of my own, for being unable to give you and Priscilla the discipline I should have.”
+“You have looked at me at last, First General Arakiya. —The opportunity has come to atone for a failing of my own, for being unable to give you and Priscilla the discipline I should have.”
 
 “What are you…”
 

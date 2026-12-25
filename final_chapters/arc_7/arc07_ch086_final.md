@@ -80,7 +80,7 @@ His ears caught the deep wariness in those cries and the faint fear mingled with
 
 Wariness and tension in a warrior were one thing, but with those driven by cowardice, disappointment won out. Izmail blinked his blue eye once and changed the world he saw.
 
-In an instant, bright colors vanished from the vivid world, and his vision filled with dark hues.—No, not just dark hues. Red, yellow, and blue lights surfaced in the gloom. They were the emotions of living creatures, perceived as colors by the special ability of Izmail’s eye.
+In an instant, bright colors vanished from the vivid world, and his vision filled with dark hues. —No, not just dark hues. Red, yellow, and blue lights surfaced in the gloom. They were the emotions of living creatures, perceived as colors by the special ability of Izmail’s eye.
 
 With this power, Izmail could glimpse whether an enemy had the will to fight, what sorts of techniques they had mastered—their history as a warrior.
 
@@ -250,7 +250,7 @@ This was the man responsible for carrying out that brutal plan, the one who had 
 
 Izmail caught his breath at the man’s tone. He was neither mocking nor joking; he believed that from the bottom of his heart. At once, Izmail changed the vision in his single eye and stared, trying to see through the man.
 
-But what he saw left him aghast.—The man was blue.
+But what he saw left him aghast. —The man was blue.
 
 Those with a strong will to fight turned red. Those who were tense turned yellow if their anxiety was strong, and those who shrank from battle out of fright, fear, or the like turned blue.
 
@@ -344,7 +344,7 @@ It would be best if he never needed that last plan, but the course of a battle w
 
 For that matter, the very fact that the rebels had reached the imperial capital and this siege had begun went beyond anything Todd had imagined before the civil war started in earnest.
 
-“Thanks to that, I’ve made it back to the imperial capital and still haven’t seen Kachua. …Just how long do they have to keep getting in the way of my date with Kachua before they’re satisfied?”
+“Thanks to that, I’ve made it back to the imperial capital and still haven’t seen Katya. …Just how long do they have to keep getting in the way of my date with Katya before they’re satisfied?”
 
 Unable to say who was to blame or who his complaint was meant for, Todd voiced it to the world itself, if he had to name anyone, as he looked up at the sky thick with the scent of death and kicked off across the scorched ground.
 
@@ -420,7 +420,7 @@ Therefore—
 
 A figure had dodged both the thorns and the white bombardment, kicked off from the farmland, and leaped onto the rampart. Looking down at the short newcomer, Kafma narrowed his slender eyes.
 
-A new opponent, with the skill to reach a place the centaur champions had failed to reach.—Put simply, a formidable enemy.
+A new opponent, with the skill to reach a place the centaur champions had failed to reach. —Put simply, a formidable enemy.
 
 He had never been good at holding back. Nor was he good at going easy on someone or playing around.
 
@@ -436,7 +436,7 @@ It was only natural for one warrior facing another to give his name. Of course, 
 
 “————”
 
-“You’re lookin’ at the Gorgeous Tiger, Garfiel Tinsel.—Truth is, they told me not to give my name, but sometimes ya just gotta.”
+“You’re lookin’ at the Gorgeous Tiger, Garfiel Tinsel. —Truth is, they told me not to give my name, but sometimes ya just gotta.”
 
 With that, the man wearing a ferocious grin—Garfiel—brought the beautiful gauntlets on his arms together before his chest, making them ring brightly.
 

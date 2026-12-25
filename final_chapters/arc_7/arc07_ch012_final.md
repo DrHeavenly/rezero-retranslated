@@ -16,7 +16,7 @@ A curse of *death*, never to be untangled, endlessly intertwined, knotted togeth
 
 A greedy curse-mark declaring this life already spoken for, refusing to sell it off to anyone else.
 
-Curses of malice that by rights ought to eat away at his life interfere with one another, hate one another, refuse to surrender their prize to one another, resist, and fight to claim it.—The result is a contradictory answer.
+Curses of malice that by rights ought to eat away at his life interfere with one another, hate one another, refuse to surrender their prize to one another, resist, and fight to claim it. —The result is a contradictory answer.
 
 The curses are determined not to let this vessel die.
 
@@ -80,7 +80,7 @@ Feeling all of it swell so strangely, with himself at its center—
 
 *Splat*—something cold and soaking wet landed square across his face, making Subaru’s whole body jolt in shock.
 
-Whatever had happened, his consciousness was yanked rapidly to the surface; as he blinked repeatedly, his field of vision was covered in white.—No, that was the answer to the wet sensation.
+Whatever had happened, his consciousness was yanked rapidly to the surface; as he blinked repeatedly, his field of vision was covered in white. —No, that was the answer to the wet sensation.
 
 Draped over Subaru’s face was a soaked rag that had barely been wrung out at all.
 
@@ -104,7 +104,7 @@ Evidently it had not been torture after all; in his cleared sight, the sky peeke
 
 Giggling brightly and declaring all that in a high-pitched voice was the girl with the tips of her black hair dyed pink—yes, Utakata.
 
-One of the People of Shudraq, and the girl he had met back at the settlement.—And also the one who had once killed Subaru with a poisoned arrow.
+One of the People of Shudraq, and the girl he had met back at the settlement. —And also the one who had once killed Subaru with a poisoned arrow.
 
 Granted, judging by that beaming smile, they were on friendly terms this time around, leaving no need to worry about having his life snuffed out by a poisoned arrow like before.
 
@@ -118,7 +118,7 @@ To make the People of Shudraq recognize them, they had challenged the Rite of Bl
 
 It was a coming-of-age rite handed down among the Shudraq, a way to earn recognition as a full-fledged member. Subaru and Abel, who had been taken prisoner just as he had, had tackled it together.
 
-Their opponent in that ritual had been Elgina, the giant snake witchbeast inhabiting the Buddheim Jungle.
+Their opponent in that ritual had been Elgina, the giant snake Witchbeast inhabiting the Buddheim Jungle.
 
 At the risk of their lives, Subaru and Abel had somehow attempted to break the giant snake’s horn—
 
@@ -196,7 +196,7 @@ Even the black markings that had originally been left on that right hand were go
 
 “—I heard shouting and came to see, and what drivel are you spouting now?”
 
-As a flustered Subaru checked over his intact right hand, someone walked up to him.—No, not just “someone.” Only two people he knew spoke with that arrogant, imperious cadence, and since one was a man and the other a woman, telling them apart was effortless.
+As a flustered Subaru checked over his intact right hand, someone walked up to him. —No, not just “someone.” Only two people he knew spoke with that arrogant, imperious cadence, and since one was a man and the other a woman, telling them apart was effortless.
 
 This was the man’s voice—namely—
 
@@ -358,7 +358,7 @@ Caught in a surprise attack by the People of Shudraq, the imperial soldiers’ e
 
 “This… is…”
 
-“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout.—An unsightly display for Sword Wolves.”
+“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout. —An unsightly display for Sword Wolves.”
 
 “————”
 
@@ -396,7 +396,7 @@ He had thought it could be granted without bloodshed. He had believed it could b
 
 Because—
 
-“Allow me to rephrase it for you, Natsuki Subaru.—Did you imagine your wish would be granted without the shedding of any blood save your own?”
+“Allow me to rephrase it for you, Natsuki Subaru. —Did you imagine your wish would be granted without the shedding of any blood save your own?”
 
 “—Ah.”
 
@@ -420,7 +420,7 @@ Even after coming to another world, Natsuki Subaru’s moral compass remained th
 
 He could not accept the ways and common sense of the battlefield as normal.
 
-“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. I bear all things upon my back and lead them toward prosperity.—A hero cannot do that.”
+“I have no desire for a hero. I do not cling to them, rely upon them, or entrust matters to them. I bear all things upon my back and lead them toward prosperity. —A hero cannot do that.”
 
 “Wh-what the hell… what is it you’re trying to do…?”
 
@@ -428,11 +428,11 @@ Strength draining from his fingers, Subaru sank back to his knees on the spot, u
 
 This was the man who had challenged the Rite of Blood and Life beside him and had presumably snatched victory from it. Their conversational tempo meshed surprisingly well, and he thought they got along well enough. Yet Subaru had no idea what went on inside his head.
 
-Of course.—How could he and a man who would not even show his face ever come to understand each other like that?
+Of course. —How could he and a man who would not even show his face ever come to understand each other like that?
 
 “A guy who won’t even show his face… how am I supposed to…”
 
-“My face, is it.—Then I shall show you.”
+“My face, is it. —Then I shall show you.”
 
 Subaru was not even given time to let out a “Huh?” of surprise.
 
@@ -442,7 +442,7 @@ Caught by the strong wind, the mask whipped free and sailed into the air.
 
 Flying, flying, it soared out over the encampment-turned-battlefield, riding the wind into the distance, flying on and on, farther and farther away—
 
-“Perhaps it will fly all the way to the imperial capital.—To the capital where stands the throne upon which I ought to sit.”
+“Perhaps it will fly all the way to the imperial capital. —To the capital where stands the throne upon which I ought to sit.”
 
 “————”
 
@@ -772,4 +772,4 @@ The heart of the Sacred Vollachian Empire, the imperial capital of Lupugana, whe
 
 And then—
 
-“Now that you have managed to survive, you shall join me, Natsuki Subaru.—To take the Vollachian Empire back into my own hands.”
+“Now that you have managed to survive, you shall join me, Natsuki Subaru. —To take the Vollachian Empire back into my own hands.”

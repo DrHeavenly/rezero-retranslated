@@ -20,7 +20,7 @@ It was a stratagem to make Al’s faction, each member of which was a formidable
 
 “First we cut Al-san out of the group and give the ones left behind the shock of their lives. And when we do—”
 
-“Ready, set, go, and everyone starts doing whatever they want!”
+*“Ready, set, go, and everyone starts doing whatever they want!”*
 
 Before the eyes of Petra and Imaginary Subaru, their voices following one upon the other, the Dragon, the Sin Archbishop, and Heinkel all acted on their own individual judgment.
 
@@ -38,7 +38,7 @@ Just as Petra had lodged Natsuki Subaru into a part of her own consciousness via
 
 Petra gambled on that—on Al and Volcanica sharing the *no-kill* vow.
 
-“—Hkk!”
+*“—Hkk!”*
 
 The first to make a move was the Divine Dragon, who sprang nimbly into motion for all his massive frame.
 
@@ -122,7 +122,7 @@ Under an impact that felt as if it were squeezing his innards out, Heinkel’s e
 
 All that was left was, on top of that—
 
-“—Game change.”
+*“—Game change.”*
 
 The snap of Imaginary Subaru’s fingers, audible only to Petra, rang out loud and clear. At that signal, the state of the battle shifted.
 
@@ -140,11 +140,11 @@ When she was told the true nature of Al’s extraordinary command of fate—his 
 
 That was, of course, because of the truth about Natsuki Subaru she had learned by reading the Tome of the Dead.
 
-“If Al’s got a leaping ability too… then I know better than anyone how nasty that is. Plus, unlike me with my pathetic personal combat stats, Al’s the type who can actually fight on his own, so we’re basically up against a straight-up superior version of me.”
+*“If Al’s got a leaping ability too… then I know better than anyone how nasty that is. Plus, unlike me with my pathetic personal combat stats, Al’s the type who can actually fight on his own, so we’re basically up against a straight-up superior version of me.”*
 
 “…You’re super reliable too, Subaru, when you’re with Beatrice-chan. And when it comes to cheap tricks and dirty schemes, even Otto-san can’t beat you.”
 
-“Yeah, well, the original me got captured right along with Beatrice, and ‘cheap tricks and dirty schemes’ isn’t exactly the kind of skillset a strong guy proudly shows off…”
+*“Yeah, well, the original me got captured right along with Beatrice, and ‘cheap tricks and dirty schemes’ isn’t exactly the kind of skillset a strong guy proudly shows off…”*
 
 Imaginary Subaru sounded lacking in confidence, yet setting aside her feelings for him or any sympathy for the underdog, Petra did not for a second think Subaru was inferior to Al, much less a lesser version of him.
 
@@ -154,7 +154,7 @@ On that point, she had also heard an intriguing analysis from Old Man Rom, who h
 
 “If it really were the exact same power as yours, Subaru, he should’ve been able to avoid running into Felt-sama and Grandpa Rom and the others before it ever happened, right?”
 
-“Still, we can’t get overconfident about that either. It’s plenty possible his restart point just happened to land at a moment when he couldn’t avoid Felt and the rest. It’s not like I managed to completely stop Petelgeuse from attacking Emilia-tan and everyone, either.”
+*“Still, we can’t get overconfident about that either. It’s plenty possible his restart point just happened to land at a moment when he couldn’t avoid Felt and the rest. It’s not like I managed to completely stop Petelgeuse from attacking Emilia-tan and everyone, either.”*
 
 “I think that was practically a shutout, though—”
 
@@ -166,7 +166,7 @@ Subaru had done everything he possibly could. That was Petra’s judgment, yet h
 
 It tied heartbreakingly into Natsuki Subaru’s low opinion of himself, and to Petra that was unbearably frustrating, yet—
 
-“That goes on hold, just for now… It’s not just the outrageous Al-san we’re up against, it’s also the Divine Dragon helping him, the *shinobi* maid, a Sin Archbishop, and Heinkel-san too.”
+“That goes on hold, just for now… It’s not just the outrageous Al-san we’re up against, it’s also the Divine Dragon helping him, the shinobi maid, a Sin Archbishop, and Heinkel-san too.”
 
 “Hearing it all laid out again, what a ridiculous lineup. A Dragon, a ninja, a Sin Archbishop, and Reinhard’s old man—he’s *that* Reinhard’s father, after all, so he’s gotta be no pushover.”
 
@@ -182,7 +182,7 @@ The Emilia camp was the kind of camp where everyone got furious as one against a
 
 “Phew… I need to calm down. Garf-san’s feelings are something Garf-san has to work through himself or there’s no point, so we’ve got to pave the way for him.”
 
-“Easy to say ‘pave the way,’ but where do we even start…?”
+*“Easy to say ‘pave the way,’ but where do we even start…?”*
 
 “Yeah, I know. It’s hard to figure out. Still—”
 
@@ -244,7 +244,7 @@ Even so, the objective of their initial ambush had been achieved—in the combat
 
 Only Clind and Roswaal L. Mathers remained.
 
-“…Same trick you used to send Origin flying, huh.”
+*“…Same trick you used to send Origin flying, huh.”*
 
 Pushing himself upright with the hand planted on the ground, the Divine Dragon muttered in a low, weighty voice.
 
@@ -258,7 +258,7 @@ However—
 
 “——. Where did you obtain that information? Inquiry.”
 
-“Learned it from a know-it-all deity I’m acquainted with. Though it was mixed in with a bunch of idle chatter, so I hadn’t even remembered it myself until right this second.”
+*“Learned it from a know-it-all deity I’m acquainted with. Though it was mixed in with a bunch of idle chatter, so I hadn’t even remembered it myself until right this second.”*
 
 Shrugging his shoulders in an absurdly human gesture, the Divine Dragon let the word *Melancholy* slip from his lips and pointed him out as the Witch Factor’s holder, setting Clind to deep thought.
 
@@ -272,21 +272,21 @@ For both of those to make sense, it would mean that the usurper, while not in fu
 
 “You are a man capable of meticulous work, yet taken too far it becomes the sort of thing people call neurotic. How our opponent came by his knowledge is noooot the issue. In point of fact, the plan is working, after all.”
 
-“The plan, huh.”
+*“The plan, huh.”*
 
 As Roswaal admonished Clind, the usurper spread wide the wings on his back. That alone whipped up a violent gust, sending Clind’s and Roswaal’s hair streaming back in the wind.
 
-“Not really my place to say, but my own allies like Roy and the old man aside, wasn’t splitting off from your buddies a blunder?”
+*“Not really my place to say, but my own allies like Roy and the old man aside, wasn’t splitting off from your buddies a blunder?”*
 
 “Oh? Now isn’t thaaaat an interesting opinion. Might I hear the details?”
 
-“You already know, don’t ya? With a whole crowd in range, there’s a higher chance I’d hold back and make things easier for you. With this huge body and all this overflowing powah, going easy ain’t exactly a walk in the park.”
+*“You already know, don’t ya? With a whole crowd in range, there’s a higher chance I’d hold back and make things easier for you. With this huge body and all this overflowing powah, going easy ain’t exactly a walk in the park.”*
 
 “I see, an understandable point. If we were aiming for a situation in which you could not display your full performance, that would indeeeed be the way to go, however…”
 
 “—Unfortunately, that is a condition that applies to us as well. Equal.”
 
-“Say what?”
+*“Say what?”*
 
 The usurper of the dragon husk, who had implicitly warned them not to prepare an environment where he could cut loose in earnest, narrowed his eyes at Clind’s single remark—and then immediately widened them.
 
@@ -318,9 +318,9 @@ Having received that final push, he could no longer keep standing still.
 
 Therefore—
 
-“…Hey, hey.”
+*“…Hey, hey.”*
 
-With the sound of creaking bone, two black horns pushed forth from Clind’s blue-haired head. They were neither the horns that marked the Oni clan nor the horns borne by witchbeasts—they were neither of those, and there was only one race in this world that grew pitch-black horns.
+With the sound of creaking bone, two black horns pushed forth from Clind’s blue-haired head. They were neither the horns that marked the Oni clan nor the horns borne by Witchbeasts—they were neither of those, and there was only one race in this world that grew pitch-black horns.
 
 Beings whose numbers had dwindled so far they were thought to have gone extinct—Dragonkin.
 
@@ -328,7 +328,7 @@ The next generation of mighty Dragons, a new race that had cast off their dragon
 
 Because—
 
-“I finally figured out what that weird feeling was—you’re this body’s…”
+*“I finally figured out what that weird feeling was—you’re this body’s…”*
 
 “Any further words would be uncouth. Unnecessary.”
 

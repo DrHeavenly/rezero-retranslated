@@ -368,7 +368,7 @@ Bathed in the high-altitude wind, Vincent instructed Medium, “Hold on.” Conf
 
 With the momentum of that kick, he evaded the follow-up beam of searing light and touched down upon the ground.
 
-“Whoa, whoa, close one, close one. At this point, ’bout the only thing left I can do that other *shinobi* can’t is dyin’ of old age, an’ yet here we are.”
+“Whoa, whoa, close one, close one. At this point, ’bout the only thing left I can do that other shinobi can’t is dyin’ of old age, an’ yet here we are.”
 
 “Indeed, I have never heard of a shinobi dying of old age.”
 
@@ -510,7 +510,7 @@ Vincent too knew that Priscilla, an avid reader, had read *Iris and the Thorn Ki
 
 At any rate, as Priscilla stared intently at him, Eugard narrowed his eyes in turn.
 
-“Are you also of the present imperial line? You bear a likeness to my Empress… to Teriola.”
+“Are you also of the present imperial line? You bear a likeness to my consort… to Teriola.”
 
 “—Hmph.”
 

@@ -214,7 +214,7 @@ To that end—
 
 At Subaru’s utterly unconvincing defense, Russell pulled an unmistakably sour face.
 
-Subaru really wanted to believe human relationships weren’t built purely on profit-and-loss ledgers, though measuring the values of the Director of Six Tongues by ordinary common sense was a tall order.
+Subaru really wanted to believe human relationships weren’t built purely on profit-and-loss ledgers, though measuring the values of the Director of the Six Tongues by ordinary common sense was a tall order.
 
 “Especially when the other guy’s Roswaal… You can never tell what yardstick he’s using to size people up anyway, so I kinda feel like he’s got no room to complain about how folks look at him.”
 
@@ -372,7 +372,7 @@ Leaving just those words behind, Ferris stepped through the port too. Watching h
 
 Seeing the others file into the port one after another, Subaru looked at Russell, the last one remaining.
 
-As the Director of Six Tongues, Russell held an irreplaceable position. Subaru had asked thinking he couldn’t very well go heading into the field himself, but to his surprise, Russell shook his head.
+As the Director of the Six Tongues, Russell held an irreplaceable position. Subaru had asked thinking he couldn’t very well go heading into the field himself, but to his surprise, Russell shook his head.
 
 “Ideally, I would prefer to confine myself to giving orders, but when examining the research of a Witch, there is no reason not to make use of the value of these eyes.”
 
@@ -390,7 +390,7 @@ Not having to grab things at random or break their backs for nothing was a huge 
 
 So saying, Russell snapped his fingers and sent a series of intricate hand signs toward the dragon carriage.
 
-They appeared to be signals unique to Six Tongues; Subaru had seen them used here and there and tried picking them up when he could, with little success.
+They appeared to be signals unique to the Six Tongues; Subaru had seen them used here and there and tried picking them up when he could, with little success.
 
 “It would be troubling if they were easily learned, so that is as it should be. Though someone like Black Hound, who has no intention of learning them at all, is troubling in his own right.”
 

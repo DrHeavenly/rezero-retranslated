@@ -88,11 +88,11 @@ Pressing a hand over her chest to quell her racing heart, Petra told herself, �
 
 If she stayed sandwiched between Emilia and Rem any longer, her heart felt like it was going to split right apart.
 
-“*Way to go, Petra! You really hung in there!*”
+*“Way to go, Petra! You really hung in there!”*
 
 “Subaru, you’d better brace yourself for an earful of snark from me later. You two-timer.”
 
-“*That’s way too cruel to a guy who can’t even touch Emilia-tan or Rem!*”
+*“That’s way too cruel to a guy who can’t even touch Emilia-tan or Rem!”*
 
 Having somehow cut off her pathetic, lingering attachment, Petra directed her pent-up anger at Imaginary Subaru. Holding a handkerchief to dab at his tears, *Subaru* was twirling in circles around the parlor to express his explosive emotions over Rem regaining her memories, earning a sigh from Petra.
 
@@ -234,7 +234,7 @@ Unaware of Petra’s particular circumstances, Old Man Rom glanced over at Emili
 
 “I’ll tell Emilia and the others later as well, but… that Aldebaran fellow is most likely using a cheat of a trick called an Authority.”
 
-“*—An Authority.*”
+*“—An Authority.”*
 
 Before Petra could react to Old Man Rom’s carefully chosen words, *Subaru* responded first.
 

@@ -38,7 +38,7 @@ Precisely because he was aware of that, the heat of rage welled up from the bott
 
 Meanwhile—
 
-“—Hearin’ that you’ve crossed blades with *shinobi* before is somethin’ I can’t just let slide, y’know.”
+“—Hearin’ that you’ve crossed blades with shinobi before is somethin’ I can’t just let slide, y’know.”
 
 The one who murmured that was an old man with a build so small he could be mistaken for a dwarf.
 
@@ -100,7 +100,7 @@ His yellow eye gleaming bewitchingly, he looked back at Olbart.
 
 “I appreciate the compliment, yet I shall decline. Both the talent I desire and the path I wish to walk were settled well over forty years ago.”
 
-“Ka-ka-kakka! Is that right, is that right?—Well then, can’t be helped, y’know.”
+“Ka-ka-kakka! Is that right, is that right? —Well then, can’t be helped, y’know.”
 
 Shaking his head, Roswaal brushed aside Olbart’s praise.
 
@@ -288,7 +288,7 @@ The late-arriving hero was the one who made the biggest difference, and surely t
 
 Because the hero felt all too keenly that while he was delayed, his comrades, the people he needed to protect, and the ones he could not bear to lose had been going through painful, agonizing straits. That had to be why.
 
-For the very first time, Subaru understood why heroes who missed the start of a battle fought so fiercely once they arrived.—They were blaming themselves, too.
+For the very first time, Subaru understood why heroes who missed the start of a battle fought so fiercely once they arrived. —They were blaming themselves, too.
 
 “Let’s do this, Beatrice!”
 
@@ -324,7 +324,7 @@ Capturing each of the apexes was the condition for winning the upper hand in thi
 
 “What do you think, Gustav-san?! Should we attack, or should we attack even harder?!”
 
-“This officer does not make the decisions. I merely present the conceivable advantages and disadvantages.—If we enter the imperial capital and reach the Crystal Palace, we can bring this to an end sooner. If we circle around to reinforce the other apexes, this officer and his comrades can reduce casualties on both sides. That is all.”
+“This officer does not make the decisions. I merely present the conceivable advantages and disadvantages. —If we enter the imperial capital and reach the Crystal Palace, we can bring this to an end sooner. If we circle around to reinforce the other apexes, this officer and his comrades can reduce casualties on both sides. That is all.”
 
 “What a dilemma! What a dilemma, though…”
 
@@ -552,7 +552,7 @@ Yet there was no loyal retainer to rebuke those words, no soldier to strike off 
 
 And in that throne room devoid of those who ought to have been there, there was one further inexplicable detail.
 
-A fact that would have made anyone else present knit their brows.—No, perhaps they would not even have been able to knit their brows.
+A fact that would have made anyone else present knit their brows. —No, perhaps they would not even have been able to knit their brows.
 
 Because one needed reason enough to press past the obstruction to one’s perception before the fact could register at all.
 
@@ -566,6 +566,6 @@ Thus, possessing the exact same voice as the Emperor, a lone figure who strode b
 
 And that was—
 
-“Surprisingly, it stirs no particular emotion in me.—Even looking up from below like this at the throne from which I was driven.”
+“Surprisingly, it stirs no particular emotion in me. —Even looking up from below like this at the throne from which I was driven.”
 
 It was the composed, triumphal return of the rightful Emperor, come back to the throne he had once been forced to leave behind.

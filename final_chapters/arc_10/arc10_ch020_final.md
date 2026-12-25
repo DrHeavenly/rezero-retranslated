@@ -190,7 +190,7 @@ Then, keeping a wary eye on Clown Mask in case he tried anything funny, the two 
 
 Floating on the mirror’s surface was the image of the person Clown Mask had been speaking with—
 
-“—Ah, it’s showing! Um, can you see my face?”
+*“—Ah, it’s showing! Um, can you see my face?”*
 
 “————”
 
@@ -216,7 +216,7 @@ Clown Mask—the man the girl called Black Hound—was unmistakably dangerous. Y
 
 “…To be blunt, I don’t know what to make of you people. My own position is already shaky enough, and my head and my heart are both a total mess. Give me something to go on.”
 
-“Something to go on?”
+*“Something to go on?”*
 
 “If you’re enemies, just say you’re enemies. —Because I’ll smash right through you.”
 
@@ -234,7 +234,7 @@ She must be the type whose feelings showed right on her face. You could see her 
 
 And judging by her next words, she knew it herself from facing the mirror every morning.
 
-“You really don’t mince words, do you. …Aren’t you scared?”
+*“You really don’t mince words, do you. …Aren’t you scared?”*
 
 “Course I am. Still, if the crisis is right here in my hands, that’s not so bad. Way better than it rolling off somewhere out of my reach while I’m fumbling around.”
 
@@ -248,7 +248,7 @@ Ignoring Black Hound, who wasn’t worth covering for, the girl’s gaze shifted
 
 Confirming it, White Sheep looked steadily at Crusch sleeping against Subaru’s shoulders and said,
 
-“We want to take Crusch Karsten-san into protective… no, into custody. Because we need her power.”
+*“We want to take Crusch Karsten-san into protective… no, into custody. Because we need her power.”*
 
 “Crusch-san’s power…? Wait, you mean her left eye?”
 
@@ -278,11 +278,11 @@ For that matter, he had never imagined having a completely unknown enemy dangled
 
 “My head’s starting to spin all over again… What are these ‘Beloved Children’?”
 
-“Our enemies. And probably yours as well, Natsuki Subaru-san…”
+*“Our enemies. And probably yours as well, Natsuki Subaru-san…”*
 
 “…Can I take that to mean they’re tied to the tight spot we’re in right now?”
 
-“—Yes. They’re the ones pulling the strings behind the current chaos in the Royal Capital.”
+*“—Yes. They’re the ones pulling the strings behind the current chaos in the Royal Capital.”*
 
 Having them flatly declared the true enemy at the heart of all this made Subaru’s breath catch.
 
@@ -482,7 +482,7 @@ With those words, Black Hound hurled himself straight into the sewage, dragging 
 
 Looking around, he saw that Black Hound had conjured a half-formed giant sphere of packed earth, wrapping around them to seal them completely inside—
 
-“Please! Trust us!”
+*“Please! Trust us!”*
 
 Amidst the split-second chaos, White Sheep pleaded desperately from the mirror’s face.
 

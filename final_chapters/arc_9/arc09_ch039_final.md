@@ -1,6 +1,6 @@
 # Chapter 39 — The Final Line
 
-“—Al-sama, why don’t we stop yearning for the sun?”
+*“—Al-sama, why don’t we stop yearning for the sun?”*
 
 What feelings, what designs she had harbored when she spoke those words, he did not know.
 
@@ -22,7 +22,7 @@ With it removed, Aldebaran’s options expanded to an infinite breadth—
 
 “Aim, twelve o’clock to three o’clock. —Do it, Alter.”
 
-“All right, Origin.”
+*“All right, Origin.”*
 
 Responding without the slightest hesitation, *Aldebaran*, waiting just behind him, spread its wings.
 
@@ -80,7 +80,7 @@ Confirming that, Aldebaran—
 
 “—Next.”
 
-—muttered, broke open the poison packet inside his mouth, and gulped down the deadly toxin.
+—he muttered, then broke open the poison packet inside his mouth and gulped down the deadly toxin.
 
 And then—
 
@@ -260,7 +260,7 @@ Yet to his deepest, most bitter frustration, there was nothing left Otto could d
 
 Though he continued picking up the voices around him through his Divine Protection of Soul Language, with his mouth gagged, his limbs sealed, and any way of projecting his own intent cut off, Otto was utterly powerless.
 
-“What are you doing to Young Master… Stop it, please stop it…!”
+*“What are you doing to Young Master… Stop it, please stop it…!”*
 
 Hearing Frufoo’s pained plea from right beneath his dangling feet tore at his heart.
 

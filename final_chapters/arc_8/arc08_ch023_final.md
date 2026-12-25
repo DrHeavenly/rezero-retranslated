@@ -416,7 +416,7 @@ Still—
 
 As he voiced his thoughts and watched Rem’s eyes waver in front of him, the words a certain man had once spoken flashed through Subaru’s mind.
 
-“How could anyone get along with someone who keeps changing their mind about who gets to live or die, however it suits them?”
+*“How could anyone get along with someone who keeps changing their mind about who gets to live or die, however it suits them?”*
 
 The words spoken by a man he could never see eye to eye with dug painfully into Natsuki Subaru’s soul.
 

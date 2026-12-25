@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch008_jp.md",
   "source_sha256": "6fa585fa7d1ca828835a7fc6e4a4e4937acb1b4b0815551c6bad50faa82d42e9",
   "final_path": "final_chapters/arc_9/arc09_ch008_final.md",
-  "output_sha256": "6c6771fad2f0900841414f0553d74fabcb3e12b380bcad96b641d6b9488246c4",
+  "output_sha256": "18b73f7558633061229f8adbe64cd8d7eaa1fce9a3b95b317de89233e2dde28a",
   "reference_sha256": "5ae9de7208b808187affe7adf741edac0f6d0be65d78b1e3b6b7fd9dccb105e5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc09-ch008-neon-tasks-cont-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6c6771fad2f0900841414f0553d74fabcb3e12b380bcad96b641d6b9488246c4",
+      "output_sha256": "18b73f7558633061229f8adbe64cd8d7eaa1fce9a3b95b317de89233e2dde28a",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        133
+      ],
+      "findings": [
+        "ケジメ is “make things right”"
+      ],
+      "prior_receipt_sha256": "67592ee23b60f916db67344ae3f3666710f68cbef6c7449c8a3e5c04a1463147"
+    }
+  ]
 }

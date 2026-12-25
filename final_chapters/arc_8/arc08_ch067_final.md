@@ -116,7 +116,7 @@ Chisha was certainly capable of exploiting the fierce temperament he had known s
 
 Behind that white, masklike face of his, there was no telling whether he had even thought through how the Imperial throne was to be handled after the war—
 
-‘If such thorough arrangements are required, this one would be forced to revise his assessment of Your Excellency, such is the case.’
+*“If such thorough arrangements are required, this one would be forced to revise his assessment of Your Excellency, such is the case.”*
 
 Vincent clicked his tongue at that echo of Chisha, a man who was one solid mass of insolence and disloyalty toward the Emperor.
 
@@ -288,7 +288,7 @@ At its center, at the pedestal housing the magic core—the heart of the Magic C
 
 And then—
 
-“Your presence here is undesirable. —Required: elimination.”
+“Your presence here is undesirable. —Elimination required.”
 
 “No good, Olbart. Opponent, the Witch.”
 
@@ -302,7 +302,7 @@ Kicking off the floor, the Wicked Elder brought his own dream to an end—and de
 
 ***
 
-“Like hell I’ll let you! —Bring it on, Fate!!”
+“Like hell I’ll let you! —Bring it on, Lady Fate!!”
 
 Beatrice’s Al Shamak, cast as they held each other tight, hurled the shot fired by the Magic Crystal Cannon off into the far beyond.
 

@@ -396,11 +396,11 @@ And then—,
 
 “You showed up late with way too much majesty, so it caught me off guard. You told us to start without you, so what were you doing?”
 
-“There was something I needed to verify at once. That was the primary reason I had us hasten to the Fortress City. —To ascertain the true meaning of the words left behind by that great fool.”
+“There was something I needed to verify at once. That was the primary reason I had us hasten to the Fortress City. —To ascertain the true meaning of the words left behind by that utter fool.”
 
 At Abel’s shameless reply, Subaru hesitated to press him further.
 
-That was because he could guess that the *great fool* Abel had mentioned was likely the retainer who had bested Abel in a contest of deception and spared his life.
+That was because he could guess that the *utter fool* Abel had mentioned was likely the retainer who had bested Abel in a contest of deception and spared his life.
 
 At the same time, however, Subaru was curious about their reason for hurrying to this Fortress City.
 

@@ -172,7 +172,7 @@ Serina had laid out, point by point, just how secure her position was. But Roswa
 
 As a High Countess of the Empire, bold and openhearted though she seemed on the surface, she was a master of political poker when it counted. Which was precisely why he needed to look her dead in the eye for this part of the talk.
 
-“When you’re talking with someone, look properly at the face of the person you’re talking to!”
+*“When you’re talking with someone, look properly at the face of the person you’re talking to!”*
 
 Out of nowhere, those words flashed across Roswaal’s mind.
 

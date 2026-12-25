@@ -10,7 +10,7 @@ Muttering this with genuine feeling, Subaru nevertheless did not regret having t
 
 If anything, he was glad he had gotten to hear the Beloved Children’s true feelings, something he had never had the chance to learn before. They had been in the same circumstances as Melty and Black Hound to begin with. On top of that, he had found out this time that Meili had been in the same boat.
 
-If, as with Melty and the others, they could talk things out and hope for a change of heart, that would be best.—Though thinking back on the Beloved Children he had run into so far, he couldn’t say he had zero doubts about whether a sane conversation was even possible.
+If, as with Melty and the others, they could talk things out and hope for a change of heart, that would be best. —Though thinking back on the Beloved Children he had run into so far, he couldn’t say he had zero doubts about whether a sane conversation was even possible.
 
 “Anyway, first step is Emilia-tan and the others’ curse seals.”
 
@@ -48,7 +48,7 @@ Heinkel’s gaze, as he said this, was turned toward Reinhard, still seated in h
 
 At the close of the parley, Reinhard had seemed to speak with hardly any trouble, yet the strain must have been considerable after all—everyone around had stopped him from standing up, and now his young attendant was devotedly wiping the sweat beaded on his forehead and neck.
 
-Partway through, Grassis had bristled at Heinkel’s heartless words. That had been anger on behalf of Reinhard as he took the abuse.—Subaru wanted to believe that affection outweighed duty there.
+Partway through, Grassis had bristled at Heinkel’s heartless words. That had been anger on behalf of Reinhard as he took the abuse. —Subaru wanted to believe that affection outweighed duty there.
 
 “Putting that aside, instead of thanking me, how about apologizing to Reinhard?”
 
@@ -90,7 +90,7 @@ Letting out a goofy squeak, Filore looked completely thrown. Reclaiming his hand
 
 “Well… I mean, they are my dearest friend and my little sister. How could I possibly leave them be?”
 
-“Same for me. I couldn’t leave them be, so I stuck my nose into that parley too. And let me say this as well.—Thank you for staying with Emilia-tan while I couldn’t be by her side. I’m sure it gave her a lot of strength.”
+“Same for me. I couldn’t leave them be, so I stuck my nose into that parley too. And let me say this as well. —Thank you for staying with Emilia-tan while I couldn’t be by her side. I’m sure it gave her a lot of strength.”
 
 “————”
 
@@ -106,7 +106,7 @@ Patting his stunned mistress on the shoulder, Heinkel called, “Miss Filore.”
 
 Seeing Heinkel give up on explaining it to her on the spot, Filore began thumping his shoulder with a “Why?!” Watching the two of them, Subaru couldn’t help laughing.
 
-Speaking of the unexpected, it wasn’t just Dandon. With Heinkel, too, this was the unexpected.—Back when they first crossed paths in Priestella, Subaru had thought him unforgivable on the level of a Sin Archbishop.
+Speaking of the unexpected, it wasn’t just Dandon. With Heinkel, too, this was the unexpected. —Back when they first crossed paths in Priestella, Subaru had thought him unforgivable on the level of a Sin Archbishop.
 
 “Well, greedy guy that I am, I’m still gunning for a historic thaw across three generations of House Astrea.”
 
@@ -162,11 +162,11 @@ Then, as everyone held their breath and watched, Dandon knelt in front of the wh
 
 “Even if that ends up stopping his heart, I’m here, so it’ll be fine. Just don’t push him too hard.”
 
-“Having Felix Argyle-dono the Blue at hand is reassuring indeed.—Now then.”
+“Having Felix Argyle-dono the Blue at hand is reassuring indeed. —Now then.”
 
 Nodding at Ferris’s words, Dandon let his smile fade and held a hand over Arbalest.
 
-Eyes covered by black cloth, Arbalest leaned back against the chair. In him, there was no sign of change.—No, there was a change. Only, it was in Dandon.
+Eyes covered by black cloth, Arbalest leaned back against the chair. In him, there was no sign of change. —No, there was a change. Only, it was in Dandon.
 
 “————”
 
@@ -196,7 +196,7 @@ Both his eyes were covered, and the old man’s consciousness must have been haz
 
 “…Sorry to have kept you waiting, Grandfather. The talks came together safely.”
 
-“…I… see. I see, I see.—I see.”
+“…I… see. I see, I see. —I see.”
 
 Called by name and nudged by a glance from Ferris, Dandon took his grandfather’s free hand. At the touch of that hand and the answer he received, Arbalest murmured the words over and over in a raspy voice, pouring a lifetime of feeling into them.
 
@@ -246,7 +246,7 @@ Yet without touching on what his grandson was hiding, the grandfather simply pra
 
 At that, Dandon finally bowed his head; whatever spilled from his downcast eyes or parted lips needed no explanation.
 
-Just one man had, beyond any doubt, received the reward for a bitter, grueling battle.—And that was enough.
+Just one man had, beyond any doubt, received the reward for a bitter, grueling battle. —And that was enough.
 
 “…I have kept you all waiting.”
 
@@ -306,7 +306,7 @@ Taking the halting warning to heart, Crusch gave a quiet, courteous bow.
 
 Seeing that exchange, Ferris pressed his lips tight beside Arbalest—likely because he hated the thought of yet another fated tie binding Crusch to Capella.
 
-Subaru understood how he felt. Still, he also thought it was an unavoidable fight.—Surely, that was what people called a fated tie.
+Subaru understood how he felt. Still, he also thought it was an unavoidable fight. —Surely, that was what people called a fated tie.
 
 “Um, dragging this out only makes everyone anxious, so perhaps we should get started soon? That gentleman looks to be in quite a bit of physical discomfort, too, and I would like to let him rest as soon as possible.”
 
@@ -338,13 +338,13 @@ At the words of prayer offered so earnestly from right in front of him, the corn
 
 Encouraged in that voice, anyone—even without being able to see her face—could picture the kind of smile she was wearing. Subaru, having just seen it up close, knew the real thing was several times livelier.
 
-And so, the long-awaited curse-lifting began, and Emilia would be saved.—That was the very moment.
+And so, the long-awaited curse-lifting began, and Emilia would be saved. —That was the very moment.
 
 “—Gah.”
 
 A strange sound escaped. From Arbalest’s throat.
 
-At first, Subaru thought he was coughing. For an old man who could scarcely move, even a fit of coughing was heavy labor. Just as Ferris reached a hand toward Arbalest’s back to steady him, the old man abruptly sat upright.—No, wrong. That wasn’t it.
+At first, Subaru thought he was coughing. For an old man who could scarcely move, even a fit of coughing was heavy labor. Just as Ferris reached a hand toward Arbalest’s back to steady him, the old man abruptly sat upright. —No, wrong. That wasn’t it.
 
 The old man’s body swelled.
 
@@ -372,7 +372,7 @@ As if welcoming fresh prey beyond an aged body—
 
 First to reach out, Emilia caught Filore’s arm.
 
-Right beside her as she yanked Filore back, Crusch stepped in with a single stride, grabbed Ferris by the scruff of his collar, and pulled him clear of the fleshy onslaught.—An instant later, an especially thunderous stomp rang out, and a mighty fist lashed forward like a hurricane, punching straight through the mass and blowing a gaping hole in it.
+Right beside her as she yanked Filore back, Crusch stepped in with a single stride, grabbed Ferris by the scruff of his collar, and pulled him clear of the fleshy onslaught. —An instant later, an especially thunderous stomp rang out, and a mighty fist lashed forward like a hurricane, punching straight through the mass and blowing a gaping hole in it.
 
 “Stay back!!”
 
@@ -410,13 +410,13 @@ Yet the groan of straining ice and the slash of severed meat lacked a decisive b
 
 Before any backup could reach Emilia and Filore, however, a fresh disaster rained down.
 
-The rapidly swelling meat burst, scattering in every direction like shrapnel. Caught right beside the eruption, Felt kicked off the floor on reflex and leaped toward the wall.—That wall had already been blanketed by the fleshy growth, and as she clicked her tongue with a “Damn…!” the wall of flesh writhed to welcome her.
+The rapidly swelling meat burst, scattering in every direction like shrapnel. Caught right beside the eruption, Felt kicked off the floor on reflex and leaped toward the wall. —That wall had already been blanketed by the fleshy growth, and as she clicked her tongue with a “Damn…!” the wall of flesh writhed to welcome her.
 
 In the next instant, that sickening sight was blown away by a burst of flame—no, by the Sword Saint.
 
 “—Felt-sama!”
 
-His eyes still covered, he had dashed gallantly to his mistress’s crisis though he shouldn’t have been able to see it, catching her slender falling body gently in his outstretched arms.—The instant they touched, an ominous curse struck both lord and vassal.
+His eyes still covered, he had dashed gallantly to his mistress’s crisis though he shouldn’t have been able to see it, catching her slender falling body gently in his outstretched arms. —The instant they touched, an ominous curse struck both lord and vassal.
 
 “Gah, ah…!!”
 
@@ -550,11 +550,11 @@ There was no way he could ever forget that *monster*.
 
 Vision swimming red with surging rage, Subaru was about to scream before he even knew it.
 
-Yet that scream died in his throat.—He had seen what was in the monster’s arm.
+Yet that scream died in his throat. —He had seen what was in the monster’s arm.
 
 “————”
 
-The monster’s red eyes narrowed with delight as they swept over Subaru and the others, and its other arm, held tucked in close, came into Subaru’s view.—Cradled in that arm was a single bird chick.
+The monster’s red eyes narrowed with delight as they swept over Subaru and the others, and its other arm, held tucked in close, came into Subaru’s view. —Cradled in that arm was a single bird chick.
 
 It was big enough to cradle in both arms, a chick whose feathers had not yet grown in. The soft down wrapping its round little body gleamed silver in the light of the fallen lamps, its tiny wings trembling helplessly.
 

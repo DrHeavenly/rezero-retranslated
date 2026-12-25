@@ -6,7 +6,7 @@ Not anyone’s in particular. What stopped was the breathing of the world itself
 
 The strongest man in the Vollachian Empire, whom Garfiel had once had the chance to speak with, had told him this when Garfiel pressed to know the conviction sustaining that outlandish strength:
 
-“In other words, the world is a stage! Sunlight, the sound of wind, the scent of earth, the lushness of greenery—all of it is merely stagecraft meant to make the actors shine. And why does the world go so far to adorn its actors in such dazzling splendor and color? Because none other than the world itself is the super-duper-mega fan whose anticipation runs highest of all for the actors’ swordplay, their performances, their iconic lines, and their climactic scenes!”
+*“In other words, the world is a stage! Sunlight, the sound of wind, the scent of earth, the lushness of greenery—all of it is merely stagecraft meant to make the actors shine. And why does the world go so far to adorn its actors in such dazzling splendor and color? Because none other than the world itself is the super-duper-mega fan whose anticipation runs highest of all for the actors’ swordplay, their performances, their iconic lines, and their climactic scenes!”*
 
 That philosophy shattered common sense so thoroughly that, honestly, it had been pretty hard to wrap his head around.
 
@@ -18,7 +18,7 @@ Wasn’t that why he could tell so vividly, right now, that the world had just h
 
 Behind Garfiel and the others rose the tall rampart separating the Noble District from the Commoner District. Blocking the road stretching straight ahead of them stood a single man with blazing red hair and sky-blue eyes.
 
-Not *standing*—blocking their way.—Yes, the man was blocking their way.
+Not *standing*—blocking their way. —Yes, the man was blocking their way.
 
 “Reinhard-san, is it. …The worst pursuer imaginable.”
 
@@ -48,7 +48,7 @@ At that, Rem spoke up from diagonally behind Garfiel.
 
 Garfiel and Otto stood in front; behind them, Rem shielded Petra and Meili—who had instinctively pressed their shoulders together—with her arm as she met Reinhard’s gaze unflinchingly.
 
-Garfiel wanted the answer to Rem’s question too.—Though Otto, who had made the split-second call to leave the Royal Guest Hall, had probably anticipated this turn of events.
+Garfiel wanted the answer to Rem’s question too. —Though Otto, who had made the split-second call to leave the Royal Guest Hall, had probably anticipated this turn of events.
 
 “Regrettably, I did not meet either of them inside the castle. However, I know the circumstances under which they were summoned there. They are most likely being held in custody.”
 
@@ -120,7 +120,7 @@ Even so, it rubbed him the wrong way.
 
 Because—
 
-“For a guy claimin’ he ain’t makin’ light of us, ain’t ya missin’ one big possibility?—The one where right here! Ya get! Clobbered! By the great me!”
+“For a guy claimin’ he ain’t makin’ light of us, ain’t ya missin’ one big possibility? —The one where right here! Ya get! Clobbered! By my amazin’ self!”
 
 In an instant, roaring, Garfiel kicked off the street and lunged at Reinhard.
 
@@ -170,9 +170,9 @@ Petra was a citizen of the Kingdom too, and tales of how far outside the norm th
 
 Long ago, when the Sword Saint had been even younger than Petra was now, the other three of the Four Great Nations had simultaneously attempted to infiltrate Lugunica—and his feat of crushing that ambition single-handedly had filled the hearts of countless citizens with hope, driving home the terrifying might of the current Sword Saint to the common folk.
 
-Back in Petra’s hometown of Earlham Village, the Sword Saint had been the idol of the boys, and Petra herself, as a dreaming young girl, had not been entirely immune to picturing a romantic Cinderella story.—Though for Petra, her prince had turned out to be someone completely different from the Sword Saint adorned in endless flowery praise—just a boy who happened to be the most wonderful one in the world.
+Back in Petra’s hometown of Earlham Village, the Sword Saint had been the idol of the boys, and Petra herself, as a dreaming young girl, had not been entirely immune to picturing a romantic Cinderella story. —Though for Petra, her prince had turned out to be someone completely different from the Sword Saint adorned in endless flowery praise—just a boy who happened to be the most wonderful one in the world.
 
-In any case, for Petra, whose path had crossed that living legend’s through a rival camp in the Royal Selection, the man’s sheer abnormality went far beyond imagination; everything she had heard in rumors was nothing more than a child’s clumsy daydream beside the real thing.—On the road back from the Pleiades Watchtower, Petra had seen him in the flesh and felt it in her bones.
+In any case, for Petra, whose path had crossed that living legend’s through a rival camp in the Royal Selection, the man’s sheer abnormality went far beyond imagination; everything she had heard in rumors was nothing more than a child’s clumsy daydream beside the real thing. —On the road back from the Pleiades Watchtower, Petra had seen him in the flesh and felt it in her bones.
 
 That was why, seeing Garfiel go head-to-head with that extraordinary being, Petra felt an out-of-place surge of awe—and even pride.
 
@@ -272,7 +272,7 @@ Perhaps feeling that keenly himself, the Sword Saint’s cheek stiffened ever so
 
 Determined to wrench praise not from words but from victory itself, Garfiel stepped in.
 
-Driving his opponent back with a blow meant Garfiel’s offense was reaching Reinhard as more than a passing breeze.—Of course, Garfiel was not foolish enough to mistake this strong showing for proof that he had surpassed Reinhard in true ability.
+Driving his opponent back with a blow meant Garfiel’s offense was reaching Reinhard as more than a passing breeze. —Of course, Garfiel was not foolish enough to mistake this strong showing for proof that he had surpassed Reinhard in true ability.
 
 “—Damn pisses me off, though.”
 
@@ -336,13 +336,13 @@ Instantly, the power on the verge of erupting lost its outlet and radiated outwa
 
 At that sight, Garfiel’s emerald eyes flew wide—
 
-“The residents of this area have already been evacuated.—There is no need to worry.”
+“The residents of this area have already been evacuated. —There is no need to worry.”
 
 A single flash—light and impact streaked from one edge of his vision to the other, piercing diagonally through Garfiel’s body and slamming his upper torso headfirst into the pavement.
 
 A strangled “Gah” escaped him, and tracing the fissures left by the crushed upheaval of earth just moments before, an even larger, deeper network of cracks split the street, carving out a semicircular crater.
 
-In the Empire, Garfiel had stood head-on against even a strike from the Cloud Dragon. Naturally he had not walked away unscathed, yet he had endured it.—That toughness could not endure this.
+In the Empire, Garfiel had stood head-on against even a strike from the Cloud Dragon. Naturally he had not walked away unscathed, yet he had endured it. —That toughness could not endure this.
 
 “——Ah”
 
@@ -358,7 +358,7 @@ He had taken a blow so devastating that all of it blurred beyond understanding. 
 
 Spinning round and round, his consciousness was churned, shredded, on the verge of scattering to pieces. Yet even inside that haze, he felt someone right beside him catch their breath.
 
-The one who had caught his breath and widened his eyes was the red man. The blue-eyed man. The opponent he had to stop.—Wrapped tightly in both of Garfiel’s arms was the right arm that had delivered that chop—and Garfiel was not letting go.
+The one who had caught his breath and widened his eyes was the red man. The blue-eyed man. The opponent he had to stop. —Wrapped tightly in both of Garfiel’s arms was the right arm that had delivered that chop—and Garfiel was not letting go.
 
 This one thing, the thing he had decided to do—he would do it. He had done it. He had to.
 
@@ -466,7 +466,7 @@ The one and only chance forged by all five of them acting as one—
 
 “————”
 
-Everyone present caught their breath and turned toward the voice that had arrived like an ambush.—Its owner was a white-haired man in a butler’s uniform, gripping twin swords gleaming with silver light in both hands.
+Everyone present caught their breath and turned toward the voice that had arrived like an ambush. —Its owner was a white-haired man in a butler’s uniform, gripping twin swords gleaming with silver light in both hands.
 
 Overflowing with a staggering sword aura from every inch of his body, the man spoke.
 
@@ -494,7 +494,7 @@ And into that moment, Wilhelm’s stepping slash—
 
 “Aaaah—!!”
 
-Faster still, raising a high cry, Rem had swung her right arm down with all her strength.—Sprouting a horn wreathed in pale light from her forehead, driving her body past its mortal limits, the oni girl had hauled back the iron ball once kicked skyward and brought it crashing down from directly above.
+Faster still, raising a high cry, Rem had swung her right arm down with all her strength. —Sprouting a horn wreathed in pale light from her forehead, driving her body past its mortal limits, the oni girl had hauled back the iron ball once kicked skyward and brought it crashing down from directly above.
 
 For Reinhard, whose attention had been claimed by the rising earth and the Sword Devil closing right in front of him, an attack dropping from straight overhead—one he had supposedly already dealt with—should have been the ultimate blindside.
 
@@ -588,7 +588,7 @@ Glancing over at them, Otto stirred faintly under Wilhelm’s arm.
 
 “Otto-san! You’re alive—”
 
-“I’m alive…! To the west, there are no insect voices, no presence at all.—No way to be tricked.”
+“I’m alive…! To the west, there are no insect voices, no presence at all. —No way to be tricked.”
 
 “—Understood.”
 
@@ -656,7 +656,7 @@ She honestly thought that was amazing. She couldn’t help admiring it.
 
 She could never do something like that. Without an example to follow, how could they manage it?
 
-So, taking them as her example, she would do what needed to be done.—Even though she was sure to get scolded for it.
+So, taking them as her example, she would do what needed to be done. —Even though she was sure to get scolded for it.
 
 She would do what needed to be done.
 
@@ -698,7 +698,7 @@ Immense Sand Worms native to the Augria Sand Dunes, beyond comparison with ordin
 
 To the trump cards she had ordered to trail quietly behind them and lie hidden beneath the Royal Capital, Meili sent a command through her Divine Protection of Beast Mastery to stir up terror as flashily as possible.
 
-If Reinhard did not go, there might be casualties.—And Meili wouldn’t feel a single pang of guilt if that happened.
+If Reinhard did not go, there might be casualties. —And Meili wouldn’t feel a single pang of guilt if that happened.
 
 As long as the people here, and Subaru, and Beatrice, and Emilia weren’t hurt, that was all that mattered.
 

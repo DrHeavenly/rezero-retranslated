@@ -158,7 +158,7 @@ As Kuna made that assessment, Taritta glanced at the quiver on Kuna’s back.
 
 “They just won’t die from one hiiit!”
 
-“There is a knack to bringing them down in a single shot. You aim for the heart.—Like this.”
+“There is a knack to bringing them down in a single shot. You aim for the heart. —Like this.”
 
 In front of the struggling pair, Taritta nocked arrows to her own bow and loosed three shots in rapid succession. Farther off, three stone dolls were closing in behind Mizelda. To show the pair how it was done, she pierced one in the back, one in the head, one in the thigh, killing all three.
 
@@ -248,7 +248,7 @@ His head was full of questions, all beginning with “Why.” He blew them away 
 
 In sword training, he had often been taught to empty his mind.
 
-That by heightening one’s concentration, emptying one’s mind, and becoming one with the sword, one’s technique would be honed to a razor’s edge.—No matter how many times they told him, he could never understand what they meant.
+That by heightening one’s concentration, emptying one’s mind, and becoming one with the sword, one’s technique would be honed to a razor’s edge. —No matter how many times they told him, he could never understand what they meant.
 
 “Damn it all.”
 
@@ -276,13 +276,13 @@ Failing to do what needed to be done when it needed to be done, making the very 
 
 By repeating an act like this, what could he possibly repay, and by how much?
 
-“Sorry to say, but I ain’t got a clue what kinda baggage you’re carryin’, pops.”
+*“Sorry to say, but I ain’t got a clue what kinda baggage you’re carryin’, pops.”*
 
 Inside his head, heard mingling with his own curses, was someone else’s voice.
 
 He had heard that still-young—one could even call it green—voice when he had been dead drunk up on the watchtower, hadn’t he? Even though he had shut himself away as a declaration that he did not want to talk to anyone, it was the voice of a boy who had barged right in with zero tact.
 
-“I don’t even know how badly you screwed up, either. But when it comes to screwin’ up, I’ve got experience myself.”
+*“I don’t even know how badly you screwed up, either. But when it comes to screwin’ up, I’ve got experience myself.”*
 
 Even after Heinkel had brushed him off once with an offhand remark, the boy had kept showing his face from time to time.
 
@@ -290,7 +290,7 @@ And despite wearing the face of someone harboring his own doubts, the boy kept t
 
 And with terribly childish, cheap, green idealism that made one want to snort with laughter, at that.
 
-“When you go and screw up, you’re the only one who can make it right. So if there’s anythin’ you can do, pops—”
+*“When you go and screw up, you’re the only one who can make it right. So if there’s anythin’ you can do, pops—”*
 
 “Shut the hell up, you damn brat!!”
 
@@ -310,7 +310,7 @@ So long as his breath held out, let them bring ten or twenty. Yet what meaning w
 
 He was scoring points without even showing the person who needed to see it. What could that possibly—
 
-“—If there’s anythin’ you can do, pops, it’s makin’ up for it with your own sword.”
+*“—If there’s anythin’ you can do, pops, it’s makin’ up for it with your own sword.”*
 
 “Son of a bitch…!”
 
@@ -366,7 +366,7 @@ That alone made Heinkel freeze from head to toe.
 
 All the various thoughts that had crossed his mind until a moment ago—about emptying his mind, about his own desires, about making up for his blunders—were painted over in solid white and vanished from sight.
 
-All he knew was that he had run straight into it.—A threat against which he was utterly powerless.
+All he knew was that he had run straight into it. —A threat against which he was utterly powerless.
 
 And that was—
 
@@ -382,7 +382,7 @@ In the apex of the star-shaped rampart—in that thick wall itself, called the t
 
 “—Ah.”
 
-As that breath escaped Heinkel, countless *lights* sprang into being across the rampart that filled his vision from left to right.—No, opinions might differ on whether to call them *lights*.
+As that breath escaped Heinkel, countless *lights* sprang into being across the rampart that filled his vision from left to right. —No, opinions might differ on whether to call them *lights*.
 
 The *lights* born upon the rampart were fist-sized, brightly shining green spheres, appearing at first glance to be harmless things that posed no danger.
 

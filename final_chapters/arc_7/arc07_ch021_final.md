@@ -76,7 +76,7 @@ Word straight from the imperial capital of Lupugana had flatly decreed that the 
 
 Even so, he had heard there was some sort of trouble in the imperial capital, and he could see how it might be connected to the purpose of this expedition.
 
-The order to carry out the expedition while keeping its purpose from the officers and men made that much clear.—What His Excellency the Emperor was thinking, Zikr could not fathom.
+The order to carry out the expedition while keeping its purpose from the officers and men made that much clear. —What His Excellency the Emperor was thinking, Zikr could not fathom.
 
 “Though I doubt anyone could ever tell what truly goes on in His Excellency’s mind.”
 
@@ -110,7 +110,7 @@ They were spending a little time in a tavern in the fortified city of Guaral, wh
 
 Of course, most soldiers probably had little desire to go out of their way to drink with a superior officer.
 
-Even so, wanting to keep abreast of the thoughts and tastes of the men who accompanied him, Zikr liked to make a ritual of this on every campaign.—Though that night, he might have said a little too much.
+Even so, wanting to keep abreast of the thoughts and tastes of the men who accompanied him, Zikr liked to make a ritual of this on every campaign. —Though that night, he might have said a little too much.
 
 The foot soldier who had shared his table that evening had been a remarkably engaging, quick-witted conversationalist.
 
@@ -368,7 +368,7 @@ The two accompanying musicians—one with black hair and the other with golden h
 
 Never once in his life had he been so acutely aware of his nickname, Woman-Lover.
 
-Zikr really was a Woman-Lover, then, it seemed.—After all, in the face of such beauty, there was no way he could keep his composure.
+Zikr really was a Woman-Lover, then, it seemed. —After all, in the face of such beauty, there was no way he could keep his composure.
 
 Zikr was still in that feverish daze when the banquet began.
 
@@ -398,7 +398,7 @@ Then the dancing princess slowly appeared, and her beautiful *dance* began.
 
 She made full use of those long limbs, her black hair swaying as she danced, and everyone watching her was struck speechless.
 
-They forgot to breathe, their eyes fixed on her.—No, she had them transfixed. Anyone who could see a dance like that and keep their composure had something wrong with them.
+They forgot to breathe, their eyes fixed on her. —No, she had them transfixed. Anyone who could see a dance like that and keep their composure had something wrong with them.
 
 That was the sensibility of a beast incapable of appreciating the dance.
 

@@ -154,13 +154,13 @@ The *territory*’s bug, which twisted the very shape of a person’s mind, brou
 
 Therefore, Aldebaran could not rejoice at this resolution. —Truly?
 
-“*—Nobody can beat the you I created.*”
+*“—Nobody can beat the you I created.”*
 
 He heard the voice, the expectations, the ideals of the Witch he had once betrayed.
 
 Because he had feared, guarded against, and resented his opponents’ tenacity, their strategy, their unity—the one-in-ten-thousand, one-in-a-hundred-million, one-in-a-trillion chance—the *territory* had met the conditions for a bug. —In other words, it was for no other reason than that Aldebaran had doubted his Authority, himself, and the Witch.
 
-“*—Nobody can beat the you I created.*”
+*“—Nobody can beat the you I created.”*
 
 Once again, he heard the Witch’s voice.
 
@@ -178,7 +178,7 @@ The situation shifted. —And in a bad direction for Petra and the others.
 
 Petra’s eyes went wide at the sight of Old Man Rom’s huge frame swaying abruptly and collapsing to the ground. Shock, incomprehension, bewilderment, dismay, and countless other emotions surged inside her chest, threatening to take over her whole body—
 
-“*—Petra!!*”
+*“—Petra!!”*
 
 “—!”
 
@@ -200,7 +200,7 @@ Leaving the field to Ram, who had stepped in as command center in place of the f
 
 Petra’s slender arms could not lift Old Man Rom’s massive frame from where he lay facedown. Peering at the old giant’s face turned to the side, however, Petra felt her throat catch at the unmistakable abnormality. —There was no life in the fallen Old Man Rom’s face, only a weariness that made him look as though he had aged a hundred years all at once.
 
-“*Not that he had the kinda face that screamed bursting with life energy to begin with…*”
+*“Not that he had the kinda face that screamed bursting with life energy to begin with…”*
 
 “He wasn’t like this a minute ago, no way. Besides, if he’d felt something wrong with his body, Grandpa Rom would’ve kept us in the loop—report, contact, consult.”
 
@@ -208,11 +208,11 @@ Old Man Rom knew well that carelessly hiding a physical ailment would only end u
 
 If the Authority of Melancholy had been putting an excessive strain on him, or if there had been any sign he might collapse like this, he would definitely have spoken up on his own.
 
-“*What about the not-funny theory that spamming the Authority used up the rest of Old Man Rom’s lifespan?*”
+*“What about the not-funny theory that spamming the Authority used up the rest of Old Man Rom’s lifespan?”*
 
 “Rejected because that’s really not funny… I still don’t think it’s my Authority. Al-san did something to Grandpa Rom.”
 
-“*Yeah, but what?*”
+*“Yeah, but what?”*
 
 Hitting the same dead end of a question, Petra was at a loss for an answer alongside *Subaru*.
 
@@ -240,11 +240,11 @@ Having spent only a few seconds on the exchange with Felt, Petra looked at Old M
 
 Old Man Rom was shrewd and, Petra thought, also someone who lived up to Felt’s expectations. So if Felt believed there was something there, then there surely was.
 
-“*Even so, if he got slammed with an Authority outta nowhere, how’s he supposed to leave anything behind…!*”
+*“Even so, if he got slammed with an Authority outta nowhere, how’s he supposed to leave anything behind…!”*
 
 “…You think it’s an Authority?”
 
-“*Has to be! If it were magic, Nee-sama would’ve noticed!*”
+*“Has to be! If it were magic, Nee-sama would’ve noticed!”*
 
 “Right.”
 
@@ -260,7 +260,7 @@ Throwing her weight against the huge body that had shifted from the impact of hi
 
 It was—
 
-“*A mark? Kanji… no, a map symbol…*”
+*“A mark? Kanji… no, a map symbol…”*
 
 “No, it’s simpler than that!”
 
@@ -290,7 +290,7 @@ The instant he thought of his own inadequacy, another member dropped out of the 
 
 Aldebaran was not counterattacking. He could not. As their baseline tactic, they kept shoving Garfiel—whose raw physical stats were on an entirely different level—to the front, leaving Aldebaran unable to strike back as he wished. And yet his opponents’ numbers were steadily eroding, all as a result of a bug Aldebaran had never intended.
 
-“*—Nobody can beat the you I created.*”
+*“—Nobody can beat the you I created.”*
 
 Once again, he heard the Witch’s voice.
 
@@ -374,11 +374,11 @@ That chant, which she had already heard several times during this battle, was pr
 
 Its span was shorter than Natsuki Subaru’s Return by Death, and what was more, he was fully aware of it.
 
-“*In a baseball game where you can save manually, you could save and load on every single pitch at bat, memorize the next pitch type and location, and crank out home runs back to back.*”
+*“In a baseball game where you can save manually, you could save and load on every single pitch at bat, memorize the next pitch type and location, and crank out home runs back to back.”*
 
 “I get it, sort of, but it’s hard to follow. Do people really do that?”
 
-“*It’s tough explaining video game concepts to a kid who only knows ’em on the surface…*”
+*“It’s tough explaining video game concepts to a kid who only knows ’em on the surface…”*
 
 Having read Natsuki Subaru’s Tome of the Dead, she thought she understood more than just the surface, yet in the sense that they were *memories* without lived sensation, Imaginary Subaru was right.
 
@@ -386,7 +386,7 @@ Even if she had peeked into Subaru’s *memories*, Petra’s sensibilities remai
 
 In any case—
 
-“*—Don’t take your eyes off him.*”
+*“—Don’t take your eyes off him.”*
 
 “I know.”
 
@@ -460,7 +460,7 @@ Unfolding before her were the Aldebusters—the very ones who had just been wipe
 
 Yet—
 
-“*Hey, hey, hey, hey, hey—is this—*”
+*“Hey, hey, hey, hey, hey—is this—”*
 
 Aghast, Imaginary Subaru, floating beside her, voiced his bewilderment. Even knowing his bewilderment felt the same as hers brought no comfort to Petra’s heart.
 

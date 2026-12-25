@@ -124,7 +124,7 @@ In that case, you naturally ceded to the enemy the very unilateral assault you h
 
 Yet the combat conditions imposed on Roswaal did not permit that premise.
 
-“Honestly, if our allies start getting picked off one after another from long range, there’s not a damn thing we can do about it. Hold him down somehow so he can’t just keep firing shot after shot!”
+*“Honestly, if our allies start getting picked off one after another from long range, there’s not a damn thing we can do about it. Hold him down somehow so he can’t just keep firing shot after shot!”*
 
 That was the role Subaru had entrusted to Roswaal when dividing up the members of the Save-from-Destruction Squad for the assault on the imperial capital.
 
@@ -210,7 +210,7 @@ All his worries would vanish, and be gone.
 
 “—Let’s do this.”
 
-In Balleroy’s bloodless zombie face, his golden eyes took on an unmistakable readiness to fight.
+In Balleroy’s bloodless corpse face, his golden eyes took on an unmistakable readiness to fight.
 
 Gone was the hesitation of a moment before, when he had balked at attacking Medium; in its place was the face of the Magic-Bullet Marksman, having reconciled his nature with his purpose and resolved to see it through.
 
@@ -254,7 +254,7 @@ Admiring that as no small feat, Balleroy let out a breath,
 
 “—Hit, hit, hit, hit, hit.”
 
-and, in a single unbroken breath, hammered out shots four through eight in quick succession.
+—and, in a single unbroken breath, hammered out shots four through eight in quick succession.
 
 “————”
 
@@ -614,7 +614,7 @@ In terms of stripping away the opponent’s options, Medium had already done mor
 
 On the road to the imperial capital, Medium had thanked Subaru and Subaru had thanked Medium in return, and Roswaal was entirely of the same mind.
 
-“What’re you saying, Medium-san? If anyone owes thanks, it’s me. It gives me the chills just thinking about what would’ve happened if I hadn’t met you and Flop-san back there.”
+*“What’re you saying, Medium-san? If anyone owes thanks, it’s me. It gives me the chills just thinking about what would’ve happened if I hadn’t met you and Flop-san back there.”*
 
 Even Roswaal had felt like applauding Subaru’s fine acting as he spoke with that shy grin.
 
@@ -634,7 +634,7 @@ Convinced this was how it would end for the Empire’s supreme *Flying Dragon Ri
 
 The instant rainbow light spread before his eyes, a chill ran through Balleroy’s entire body.
 
-It was ironic that, even in a zombie’s body, a warrior’s intuition—what might be called survival instinct—kept right on working.
+It was ironic that, even in a corpse soldier’s body, a warrior’s intuition—what might be called survival instinct—kept right on working.
 
 Obeying the cry of that dead survival instinct, Balleroy fired a *hidden bullet* he had literally kept concealed straight into the barrier formed by the aurora, making it the foothold for his breakthrough.
 
@@ -648,7 +648,7 @@ Yet if he forgot all that, he wouldn’t even be himself anymore—he could say 
 
 In any event, Balleroy had been unable to recall the moment of his death.
 
-However, from what he heard of the other zombies, aside from those who had died without ever knowing what hit them, there didn’t seem to be a single one who had forgotten the events leading up to their end.
+However, from what he heard of the other corpse soldiers, aside from those who had died without ever knowing what hit them, there didn’t seem to be a single one who had forgotten the events leading up to their end.
 
 All the more reason Balleroy had thought about it—searching for an answer that wouldn’t come, wondering why he had died.
 
@@ -714,7 +714,7 @@ If anything, it was Medium’s usual airheaded tone, yet the strangeness of hear
 
 “Wha—”
 
-A zombie with golden irises floating in black eyes, Balleroy stared wide-eyed and speechless.
+A corpse soldier with golden irises floating in black eyes, Balleroy stared wide-eyed and speechless.
 
 Balleroy saw Medium leave the flying mage’s arms and plummet toward the ground—no, she wasn’t falling. She had been thrown away.
 

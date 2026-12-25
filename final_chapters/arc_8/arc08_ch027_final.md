@@ -644,7 +644,7 @@ With that battle raging between them, the standoff between Abel and the princess
 
 “If you are exploiting the mechanism of corpse soldiers to bring about a phenomenon outside natural law, why do you not deploy your numbers before me?”
 
-There was no getting anywhere with the princess—Lamia—when she took that mocking tone. But Lamia gave him no answer, and Abel went and found a clue of his own in her silence.
+The princess—Lamia—seemed to be mocking him, but Abel gave her nothing to latch onto. Yet in the silence of a Lamia who offered no answer, he went and found a clue of his own.
 
 Gazing through narrowed dark eyes at his sister, who must have changed beyond recognition, Abel spoke.
 
@@ -888,6 +888,6 @@ A ringing shout—the cry of a black-haired boy clasping hands with the girls on
 
 The girl in the dress conjured the light, the black-haired boy called out the name, and the last of the three to dive in stretched out the hand not linked with the boy’s—
 
-“—Ih-ah-ah-ih-ah-uh”
+“—Ih-ah-ah-ih-ah-uh.”
 
 —Her hand met the back hurtling toward her and swept onward, stripping away the name of the Poison Princess.

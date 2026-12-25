@@ -480,7 +480,7 @@ If she could get Yorna out of the way, the space would belong solely to her and 
 
 Once that happened, surely everything would go right again.
 
-“If there’s something you want, it’s more constructive to go take it than sit around waiting, right?”
+*“If there’s something you want, it’s more constructive to go take it than sit around waiting, right?”*
 
 Yes, Todd had said so too.
 

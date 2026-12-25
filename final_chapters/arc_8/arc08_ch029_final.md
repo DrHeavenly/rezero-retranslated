@@ -50,15 +50,15 @@ When he turned around, a faint surprise showed in his eyes—and somehow, that f
 
 One ought, perhaps, to call it a prank of fate, or a strange twist of destiny.
 
-Within the Vollachian Empire, now exposed to an unprecedented peril, almost everyone had learned the full scope of the *Great Disaster* at the same moment.
+Within the Vollachian Empire, now exposed to an unprecedented peril, almost everyone had learned the full scope of the Great Disaster at the same moment.
 
 The march of the dead, risen anew as corpses, had plunged every living soul into chaos.
 
 Yet there were those who tasted the unavoidable fall into that chaos and crawled back out of it.
 
-Individuals who rose to their feet as the strong in spirit, regardless of strength in body—those who appeared as heroes or extraordinary figures in the eyes of ordinary folk. More often than not, such strong-willed people possessed physical strength to match, and their actions heavily swayed the fate of the Imperial Capital.
+Individuals who rose to their feet as the strong in spirit, regardless of strength in body—those who appeared as heroes or extraordinary figures in the eyes of ordinary folk. More often than not, such strong-willed people possessed physical strength to match, and their actions heavily swayed the fate of the imperial capital.
 
-Thus, the opening strike of the *Great Disaster*—the worst possible surprise attack upon the living—ended in damage far below what a simple projection would have suggested.
+Thus, the opening strike of the Great Disaster—the worst possible surprise attack upon the living—ended in damage far below what a simple projection would have suggested.
 
 That signified a valiant struggle by the living, yet it did not signify the best possible outcome.
 
@@ -80,7 +80,7 @@ The fact that she had been laid upon a soft bed inside this spacious room only r
 
 Measured against her memories from moments before, it was an utterly unnatural state of affairs.
 
-“I was at the battle in the Imperial Capital, was I not…”
+“I was at the battle in the imperial capital, was I not…”
 
 She ought to have been taking part in it, she reflected.
 
@@ -234,7 +234,7 @@ For Eugard was the great emperor who had subjugated the people of the Empire wit
 
 Tormented by unbearable agony, Yorna gasped, her throat trembling.
 
-And then she remembered—how, during that battle for the Imperial Capital, right after she and Priscilla had subdued a weeping, rampaging Arakiya, she had let her guard down.
+And then she remembered—how, during that battle for the imperial capital, right after she and Priscilla had subdued a weeping, rampaging Arakiya, she had let her guard down.
 
 It was nothing complicated.
 
@@ -308,7 +308,7 @@ That, Eugard Vollachia had correctly seen through.
 
 And Vincent Vollachia, too, had seen through the exact same thing.
 
-That was precisely why Yorna had joined hands with Vincent and chosen to throw herself into the battle to retake the Imperial Capital from the rebels. Naturally, the ruined Demon City accounted for a large part of it as well, yet Yorna considered it dishonest even to waver over which of the two her true feelings lay with.
+That was precisely why Yorna had joined hands with Vincent and chosen to throw herself into the battle to retake the imperial capital from the rebels. Naturally, the ruined Demon City accounted for a large part of it as well, yet Yorna considered it dishonest even to waver over which of the two her true feelings lay with.
 
 Therefore, Yorna nodded at Eugard’s question.
 

@@ -32,7 +32,7 @@ Still, if they were going to meet, she wished she could have brought back better
 
 Following Felt’s lead as she tapped between her own eyebrows, Emilia rubbed the spot between hers with her fingers.
 
-People often told her that her thoughts showed easily on her face, yet even she was surprised they came through that specifically. It made her uneasy, too.—After all, she had been bracing herself with the thought that she’d already bounced back and was totally A-okay now—that nobody needed to worry about her.
+People often told her that her thoughts showed easily on her face, yet even she was surprised they came through that specifically. It made her uneasy, too. —After all, she had been bracing herself with the thought that she’d already bounced back and was totally A-okay now—that nobody needed to worry about her.
 
 “But I’m just no good at it. At this rate, Subaru and the others are going to scold me.”
 
@@ -400,7 +400,7 @@ Two steps, then three, the two of them closed the distance to the kitchen, unabl
 
 “…He wants to win the Royal Selection. Yet he doesn’t want you to win, Reinhard-san?”
 
-“That is right. On that single point, my father and I are irreconcilable. Whatever my father may wish, I am the Sword Saint.—I must be the Sword Saint.”
+“That is right. On that single point, my father and I are irreconcilable. Whatever my father may wish, I am the Sword Saint. —I must be the Sword Saint.”
 
 Everyone, no doubt, had their own circumstances.
 
@@ -448,7 +448,7 @@ Just as Reinhard said, for those who bore a Divine Protection, the troubles it b
 
 It was like constantly trying to answer an impossible question with no model solution—one that couldn’t be shared not only with those without a Divine Protection, but even between people who bore different ones.
 
-His answer to Reinhard’s flattery, too, had unmistakably been how Otto truly felt.—He had never once been conceited enough to think he had mastered the Divine Protection of Soul Language. And he probably never would.
+His answer to Reinhard’s flattery, too, had unmistakably been how Otto truly felt. —He had never once been conceited enough to think he had mastered the Divine Protection of Soul Language. And he probably never would.
 
 “Unlike your Divine Protection of the Sword Saint, Reinhard-san, mine isn’t the sort of thing that leaves a name in history.”
 
@@ -468,11 +468,11 @@ At least right now, Otto had no reason to rush into political maneuvering agains
 
 Above all, right about now, in a distant land, Subaru was in the very midst of devoting himself heart and soul to helping Al.
 
-“Even I have a guilty conscience about scheming behind the scenes while Natsuki-san and the others are trying to save someone’s heart.—Margrave Mathers is another story, of course.”
+“Even I have a guilty conscience about scheming behind the scenes while Natsuki-san and the others are trying to save someone’s heart. —Margrave Mathers is another story, of course.”
 
 Unlike Subaru and the others, who had headed for the Pleiades Watchtower with Al, Roswaal had accompanied Schult, who had been Priscilla’s attendant, back to her territory, the Barielle Domain. Behind that concern and solicitude, there was no doubt he also aimed to seize this opening to meddle in the Barielle Domain.
 
-For someone involved in the Royal Selection, such conduct was proper, zealous, and worthy of contempt.—At the same time, Otto felt that being unable to go quite that far in ruthlessness made him soft, and also made him the better for it.
+For someone involved in the Royal Selection, such conduct was proper, zealous, and worthy of contempt. —At the same time, Otto felt that being unable to go quite that far in ruthlessness made him soft, and also made him the better for it.
 
 “Well then, shall I brew the tea? Allow me to show off my skill.”
 

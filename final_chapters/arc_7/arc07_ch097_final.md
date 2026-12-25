@@ -40,7 +40,7 @@ And so it was at the third apex, where the tide seemed unfavorable, on the battl
 
 There was no need on Moguro’s battlefield to account for the Magic Crystal Cannon’s drawback, the risk of devastating losses on their own side. Every one of the stone-block dolls scattered across the field was simply an offshoot of Moguro, and even the colossal Moguro unified with the rampart was not his true body.
 
-Therefore, the designs of both sides had overlapped, and the unleashed Magic Crystal Cannon would annihilate a contingent of the rebel army, yet it would also remove the very thing that would otherwise have doomed the rebels to a helpless defeat.—Or so it should have gone.
+Therefore, the designs of both sides had overlapped, and the unleashed Magic Crystal Cannon would annihilate a contingent of the rebel army, yet it would also remove the very thing that would otherwise have doomed the rebels to a helpless defeat. —Or so it should have gone.
 
 “————”
 
@@ -52,7 +52,7 @@ Countless thoughts flew back and forth through the resulting void, and everyone 
 
 The event had taken everyone by surprise, including Abel in the rebel army’s command post.
 
-He, too, was transfixed by the unforeseen phenomenon, his mind briefly going blank.—The only difference was that he recovered faster than anyone else.
+He, too, was transfixed by the unforeseen phenomenon, his mind briefly going blank. —The only difference was that he recovered faster than anyone else.
 
 Who had done it, how, and where it had gone were all still mysteries, yet—
 
@@ -132,11 +132,11 @@ Seeking maximum efficiency in that case, Berstetz had turned the sights of the M
 
 The battlefield where the greatest number of insurgent forces had gathered, and where casualties to their own allies would be kept to an absolute minimum—while making them fire there was surely Vincent’s scheme as well, it did not change the fact that doing so would put the enemy in a tight spot.
 
-Devour what was offered up on a platter, and crush the enemy, scheme and all, with the power of the Nine Divine Generals.—Thinking thus, he had sought permission from the other Vincent upon the throne as well, just to be thorough.
+Devour what was offered up on a platter, and crush the enemy, scheme and all, with the power of the Nine Divine Generals. —Thinking thus, he had sought permission from the other Vincent upon the throne as well, just to be thorough.
 
 And then—
 
-“Once each side’s unorthodox stratagems are gone, all that remains is the pure difference in military strength.—Do it.”
+*“Once each side’s unorthodox stratagems are gone, all that remains is the pure difference in military strength. —Do it.”*
 
 Seeing that his opinion matched that of the Vincent on the throne, Berstetz had ignited the Magic Crystal Cannon.
 
@@ -150,7 +150,7 @@ Vincent had revived the Magic Crystal Cannon that lay sealed within the Crystal 
 
 The skill of keeping his hole card face-down until the absolute last second—truly, that was Vincent’s way of doing things. Even as he regretted having been so thoroughly ensnared, something came to a boil within Berstetz’s chest.
 
-One thought rose above all others.—What a shame.
+One thought rose above all others. —What a shame.
 
 “Your Excellency, this servant laments it with all his heart.”
 
@@ -202,7 +202,7 @@ A reserve force meant more than pieces held back because one was reluctant to us
 
 It ought to be a trump card in the truest sense, committed in order to decisively alter the tide of battle. Naturally, there was no point unless the troops had enough power to make that decisive difference.
 
-What force could possibly fit the bill?—Thinking thus, Berstetz opened his thread-narrow eyes wide and turned them toward the far west.
+What force could possibly fit the bill? —Thinking thus, Berstetz opened his thread-narrow eyes wide and turned them toward the far west.
 
 “Impossible.”
 
@@ -216,7 +216,7 @@ The High Countess who had declined to join the decisive battle for the imperial 
 
 Discovering among the flying dragon corps surging in from the far side of the sky a dragon-ship with sails as red as flame unfurled in the wind, Berstetz understood the menace of the reserve force the rebel army had prepared.
 
-In terms of commanding flying dragons, their own camp had Madelline Eschart, one of the Nine Divine Generals. Before her, as a dragonkin, every flying dragon obeyed her will.—Except, however, for flying dragons that had forged a bond with their handlers through the art of *flying dragon taming*.
+In terms of commanding flying dragons, their own camp had Madelline Eschart, one of the Nine Divine Generals. Before her, as a dragonkin, every flying dragon obeyed her will. —Except, however, for flying dragons that had forged a bond with their handlers through the art of *flying dragon taming*.
 
 “Even so, that will only bring the struggle for air superiority to parity. No, if she has summoned the Cloud Dragon, even that premise changes.”
 
@@ -442,7 +442,7 @@ In any case, beside Subaru as he took things so positively, Beatrice knitted her
 
 As if to make sure, Beatrice squeezed harder with her fingers, her long lashes trembling. Subaru tilted his head as soundless words slipped from her lips.
 
-There was no mistaking what she had murmured.—Too much.
+There was no mistaking what she had murmured. —Too much.
 
 Yet faster than he could ascertain the true meaning of her words—
 
@@ -480,9 +480,9 @@ Even so, judging by how she refused to budge from his side, he did not seem to h
 
 “——. Betty has no intention of leaving your side, in fact.”
 
-“Yeah, you stay right here with me.—Tanza, are we ready?”
+“Yeah, you stay right here with me. —Tanza, are we ready?”
 
-“Yes.—The Pleiades Battalion is ready to sally forth at any time.”
+“Yes. —The Pleiades Battalion is ready to sally forth at any time.”
 
 Tanza bowed deeply. Behind her, the comrades stood side by side, raising their banners, raising their weapons, and raising their fighting spirit high. At the sight, Subaru grinned to himself.
 
@@ -508,4 +508,4 @@ Meeting their gazes, Subaru closed one eye, firmly channeling the excitement wel
 
 And then, he declared unequivocally:
 
-“Isn’t it obvious?—We’re gonna wreck this stupid war my shitty old man started.”
+“Isn’t it obvious? —We’re gonna wreck this stupid war my shitty old man started.”

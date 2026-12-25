@@ -608,13 +608,13 @@ Letting out a long, deep breath, Garfiel cracked his neck.
 
 Heinkel was struck speechless by the sight of him—nothing like someone who had just taken a blow that Heinkel was certain had killed him. Yet there was someone else who couldn’t hide an astonishment even greater than Heinkel’s.
 
-“Wh-a… hk…”
+*“Wh-a… hk…”*
 
 The Dragon was supposed to have finally shot down Garfiel, who had been darting all over the place and landing unbelievably heavy blows that made a mockery of their size difference.
 
 It had killed him for certain. Watching that certainty shatter in a mere five seconds, even Heinkel felt a pang of sympathy. —Though what good was sympathy, directed at a creature beyond nature like the Cloud Dragon?
 
-“You, why… why won’t you die, mind…?”
+*“You, why… why won’t you die, mind…?”*
 
 “Huh? Don’t talk stupid—I would’ve been dead, right? If the old man hadn’t bought me five seconds.”
 
@@ -624,7 +624,7 @@ Garfiel bared his teeth at the stunned Dragon’s words, though Heinkel shook hi
 
 Right after Garfiel had been blown back and buried under rubble, it was true that Heinkel had locked eyes with Mezoreia, sword still in hand. Yet he had only met its gaze because he knew that with Garfiel down, he himself would be the next prey.
 
-“—Hk! Diiiiie!!”
+*“—Hk! Diiiiie!!”*
 
 With no regard for what Heinkel had realized, Mezoreia reached the limit of its patience.
 
@@ -636,7 +636,7 @@ Heinkel was nearly blown off his feet by the wind alone from the wingbeats that 
 
 In an instant, the Cloud Dragon’s body blurred in midair, and its entire frame slammed into the imperial capital’s rampart wall.
 
-“——Hkk?!”
+*“——Hkk?!”*
 
 Flipped upside down and smashed back-first into the rampart, Mezoreia gasped raggedly, seeming to have no idea what had just happened, and Heinkel’s jaw hung open at the sight.
 

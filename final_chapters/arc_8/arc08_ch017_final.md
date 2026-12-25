@@ -76,7 +76,7 @@ To intercept them, the delaying detachment—Garfiel included—was fighting too
 
 At first, Garfiel had been assigned to the medical unit to put his healing magic to use, but keeping people from getting hurt in the first place suited him better than treating the wounded afterward.
 
-‘Garf-san, your fidgeting is distracting! If you’re that restless, go help the people out there fighting!’
+*“Garf-san, your fidgeting is distracting! If you’re that restless, go help the people out there fighting!”*
 
 Those had been Petra’s words, spoken while she was hard at work in the same medical unit as Garfiel.
 

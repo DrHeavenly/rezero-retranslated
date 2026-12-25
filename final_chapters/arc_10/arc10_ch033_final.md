@@ -438,9 +438,9 @@ About to turn briskly away, Crusch looked at Black Hound’s hand holding her ba
 
 Swapping his mask for a weeping face, Black Hound appealed forcefully to Crusch.
 
-For a member of Six Tongues, his logic was sound. To see through the Authority of Lust plaguing the Kingdom, her Divine Protection of Wind Indication was indispensable.
+For a member of the Six Tongues, his logic was sound. To see through the Authority of Lust plaguing the Kingdom, her Divine Protection of Wind Indication was indispensable.
 
-Yet that was purely Six Tongues’ logic.
+Yet that was purely the Six Tongues’ logic.
 
 “Let me correct one misconception, Black Hound.”
 
@@ -496,7 +496,7 @@ Catching her as she shrieked “Kyaah!”, Subaru looked up to find battle alrea
 
 Supporting White Sheep in his arms, Subaru let his fury at Black Hound for sparking the fight boil over, spitting his words like curses from the corner of his mouth.
 
-Black Hound took things too far. Subaru got Six Tongues’ logic. He got their reason for obeying. Even so, there was no excuse for pulling a stunt like that on an ally. It pissed him off. Black Hound deserved to hurt for it.
+Black Hound took things too far. Subaru got the Six Tongues’ logic. He got their reason for obeying. Even so, there was no excuse for pulling a stunt like that on an ally. It pissed him off. Black Hound deserved to hurt for it.
 
 “Ngh, *sniff*… why, why this… this isn’t right…”
 

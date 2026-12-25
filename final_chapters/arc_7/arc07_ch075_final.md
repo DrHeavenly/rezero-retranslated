@@ -756,7 +756,7 @@ And so—
 
 “…Find me, Satella.”
 
-“—I love you.”
+*“—I love you.”*
 
 It was the exact instant he called her name.
 
@@ -768,17 +768,17 @@ His hands and feet wouldn’t move. His tongue went dry and numb. He could neith
 
 —Clad in a dress woven of pitch-black shadows, the beloved “Witch” materialized right before his eyes.
 
-“I love you.”
+*“I love you.”*
 
 As the “Witch” spoke, her sinister black hand reached for him.
 
 Caressing Subaru’s cheek, it slid quietly down the side of his neck as though cherishing him, traced across his collarbone, descended past his solar plexus, and reached the promised land.
 
-“I love you. I love you. I love you.”
+*“I love you. I love you. I love you.”*
 
 As she whispered that familiar love in his ear, her fingers slipped through Subaru’s chest, the chest of a child, and gently cupped the organ of life tucked safely away inside.
 
-“I love you. I love you. I love you. I love you. I love you.”
+*“I love you. I love you. I love you. I love you. I love you.”*
 
 Surely, Subaru must have lost his mind.
 
@@ -786,7 +786,7 @@ The countless potent words of love whispered in his ear, the fingertips wrapping
 
 Because—
 
-“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”
+*“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.”*
 
 —Not even those horrific words of power filling the entire world could shatter Natsuki Subaru.
 
@@ -968,7 +968,7 @@ A darkness he could never fight off alone moved to swallow everything up and car
 
 Even when he was tormented by helplessness, forsaken by everything around him, on the verge of giving up on himself, with a sense of defeat scorching his body as though there were nothing left he could do.
 
-“—I love you.”
+*“—I love you.”*
 
 “—Not everything. Still, I know.”
 
@@ -978,7 +978,7 @@ He wasn’t anybody that grand. Which was why he made mistakes, and why his reso
 
 Even so—
 
-“—I love you.”
+*“—I love you.”*
 
 “I know, too. I really do. —I know.”
 
@@ -1094,7 +1094,7 @@ If the man had misplaced pride in his work and raised a fuss, it would be a pain
 
 Having him quietly, smoothly cooperate in slaughtering the gladiators without incident would be ideal. That way, he could wrap up the job, fulfill the purpose of this trip, and head home as fast as possible.
 
-“Kachua…”
+“Katya…”
 
 Because they had been apart for so long, their brief reunion had only made his attachment to her fiercer.
 

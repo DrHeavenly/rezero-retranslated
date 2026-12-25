@@ -26,13 +26,13 @@ And in a world where there was no end to those who lost their lives because they
 
 Thanks to his imperial birth, even without family or anyone close at his side, Eugard had been able to go on living without ever knowing hunger. That being so, he would fulfill his duty as a member of the imperial family.
 
-Much as he regretted letting his mother and the rest of his house down, he could not seize the Emperor’s seat.—Then at the very least, he would spend the short years left until his allotted time ran out for the sake of the world that had sheltered him.
+Much as he regretted letting his mother and the rest of his house down, he could not seize the Emperor’s seat. —Then at the very least, he would spend the short years left until his allotted time ran out for the sake of the world that had sheltered him.
 
 —For that very reason, meeting her was the greatest mistake of Eugard’s life.
 
 Not because he coveted the throne he thought he had given up. Nor because he cast aside his duty as royalty.
 
-He simply found himself wishing to live.—He found himself wishing to live with Iris.
+He simply found himself wishing to live. —He found himself wishing to live with Iris.
 
 ***
 
@@ -86,7 +86,7 @@ Stifling a groan in the back of his throat, Eugard took the impact and went flyi
 
 Even so, he could not completely kill the force of Halibel’s attack—yet for someone who held the station of Emperor, what extraordinary prowess he had as a martial artist.
 
-It made Halibel look bad, considering he was only a *shinobi* and had no emperor’s duties to attend to.
+It made Halibel look bad, considering he was only a shinobi and had no emperor’s duties to attend to.
 
 Still, it was no wonder.
 
@@ -196,7 +196,7 @@ How far his body had answered that resolve was unclear.
 
 Before he knew it, however, Eugard’s body had become entirely unperturbed by the effects of the Curse of Thorns, capable of performing flawlessly in service of his own aims.
 
-In other words, Eugard’s body had grown to withstand a mortal peril to which it was ceaselessly exposed.—Such was the irony behind how the strongest Emperor in imperial history came to be born.
+In other words, Eugard’s body had grown to withstand a mortal peril to which it was ceaselessly exposed. —Such was the irony behind how the strongest Emperor in imperial history came to be born.
 
 Honed to perfection simply to survive, Eugard’s body served as the finest foundation for cultivating his own near-mechanical diligence.
 
@@ -244,11 +244,11 @@ Despite the sickly look of its skin, this revived body was in fine condition, an
 
 In reality, of course, that was not the case. This body was no sturdier than it had been in life, and demanding anything beyond its ability to repair itself when damaged would be asking too much.
 
-Even in a zombie’s body, one still felt pain.
+Even in a corpse soldier’s body, one still felt pain.
 
-For that very reason, Eugard stood alone as the guardian of this place. Anyone else, even a zombie, would be tormented by its bindings upon entering the curse’s range.
+For that very reason, Eugard stood alone as the guardian of this place. Anyone else, even a corpse soldier, would be tormented by its bindings upon entering the curse’s range.
 
-Even if they were zombies, Eugard had no intention of needlessly tormenting his own citizens.
+Even if they were corpse soldiers, Eugard had no intention of needlessly tormenting his own citizens.
 
 And above all—
 
@@ -282,7 +282,7 @@ Next time, he would try stepping another half step deeper.
 
 It was a feat of swordsmanship Eugard could not have managed just ten seconds earlier, yet he was certain he could do it next time. He had never performed that move in life or in death, yet countless techniques branching from it sprang to mind.
 
-It was the ravenous, even despair-inducing growth of a zombie.
+It was the ravenous, even despair-inducing growth of a corpse soldier.
 
 —Because the Curse of Thorns had forced solitude upon him and turned battle into execution, Eugard Vollachia had been deprived of the chance to hone his prowess as a warrior.
 
@@ -292,7 +292,7 @@ Now, that very swordsmanship was being honed at breakneck speed as he gained an 
 
 Eugard did not know that the being facing him was the strongest in the Kararagi City-States—that is, one of the five mightiest warriors in the world today.
 
-Yet the vast combat experience he drank in from that unwitting clash was driving Eugard, zombie though he was, to grow stronger with an appetite that surpassed anything he had shown in life.
+Yet the vast combat experience he drank in from that unwitting clash was driving Eugard, corpse soldier though he was, to grow stronger with an appetite that surpassed anything he had shown in life.
 
 “I commend… No, I thank you.”
 
@@ -318,7 +318,7 @@ Yet there was no need to be fooled by sleight of hand. Presences closed in from 
 
 Then he took half a step deeper, into the space that had been behind him.
 
-“You scatter your presence so plainly.—Then the direction with no presence at all is the true strike.”
+“You scatter your presence so plainly. —Then the direction with no presence at all is the true strike.”
 
 “Guh.”
 
@@ -378,7 +378,7 @@ Just as he meant to incinerate the fallen Halibel in a single flash—he could n
 
 “What?”
 
-Eugard raised an eyebrow at the impact, which carried no sensation of having been pierced. But the greatest shock came a moment later.—The zombie’s arm did not begin to regenerate.
+Eugard raised an eyebrow at the impact, which carried no sensation of having been pierced. But the greatest shock came a moment later. —The corpse soldier’s arm did not begin to regenerate.
 
 Shards of his right arm scattered like shattered porcelain, and the Yang Sword plunged into the ground.
 
@@ -402,7 +402,7 @@ What had accomplished it, it seemed, was Halibel before him—and what he had ca
 
 Chuckling low in his throat, Halibel nodded as smoke drifted from his nose.
 
-Time and again this wolfman’s versatility had impressed him, yet this was of the highest order. He had never imagined Halibel would have a way to kill a zombie as well. That kind of mastery was a fearsome thing.
+Time and again this wolfman’s versatility had impressed him, yet this was of the highest order. He had never imagined Halibel would have a way to kill a corpse soldier as well. That kind of mastery was a fearsome thing.
 
 “And with that, can you put even my life to death, just as you did my arm?”
 
@@ -448,13 +448,13 @@ Therefore, for victory’s sake, Eugard took half a step deeper, this time menta
 
 Mid-exchange, the treasured sword whose name he had called vanished from Eugard’s hand.
 
-It was a supreme treasured sword that could be placed in a sheath of air and drawn freely at will. Letting it go, he caught Halibel’s knee with his newly empty left hand, and his gaze locked with his opponent’s narrow, slit-like eyes.
+It was a supreme treasured sword that could be sheathed in the scabbard of the sky and drawn again freely at will. Letting it go, he caught Halibel’s knee with his newly empty left hand, and his gaze locked with his opponent’s narrow, slit-like eyes.
 
-Ironically, the eyes of both wolfman and zombie were gold; whatever Halibel saw in those eyes, he clamped his jaw down hard enough to crush the mouthpiece of his kiseru and threw his torso violently backward.
+Ironically, the eyes of both wolfman and corpse soldier were gold; whatever Halibel saw in those eyes, he clamped his jaw down hard enough to crush the mouthpiece of his kiseru and threw his torso violently backward.
 
-The Yang Sword burst from its sheath of air and skimmed just over his head.
+The Yang Sword burst from the scabbard of the sky and skimmed just over his head.
 
-The Yang Sword went into a sheath of air and emerged from that same sheath of air when drawn again. A single stroke meant to kill, making use of the way the sword was sheathed and drawn—Eugard had tried it for the first time, and Halibel had evaded it beautifully.
+Once sheathed in the scabbard of the sky, the Yang Sword emerged from that same scabbard when drawn again. A single stroke meant to kill, making use of the way the sword was sheathed and drawn—Eugard had tried it for the first time, and Halibel had evaded it beautifully.
 
 Yet thrown off balance, Halibel planted a hand behind him from that arched-back posture and rode the momentum into a fierce backward roll, dodging the next slash, dodging, dodging.
 
@@ -468,7 +468,7 @@ And diving into that crater from outside the battlefield was a small shadow—Gr
 
 As he closed in on the crater, he reached for the Wicked Sword planted inside—
 
-“Splendid coordination.—However.”
+“Splendid coordination. —However.”
 
 A sudden intruder—he would not call it cowardly.
 
@@ -518,7 +518,7 @@ Still, Eugard took firm hold of his weapon and raised it high against Halibel, w
 
 And then, from that high overhead guard, a crimson flash that surpassed anything Eugard had managed with a sword in life or in death went forth as his finest strike—
 
-“Really, good job, good job.—If it had been anyone but me, they’d have been wiped out.”
+“Really, good job, good job. —If it had been anyone but me, they’d have been wiped out.”
 
 “What an arrogant way to speak. Yet in deference to that extraordinary feat, I shall forgive it.”
 

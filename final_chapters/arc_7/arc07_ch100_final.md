@@ -56,7 +56,7 @@ An ice soldier that had leaped higher a beat behind the shattered one extended b
 
 With the sound of shattering ice in her ears, Emilia landed with one hand on the white ground and looked up at the majestic cloud-clad Dragon floating serenely overhead.
 
-“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”
+*“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”*
 
 “Honestly… that’s all he ever says…!”
 
@@ -172,13 +172,13 @@ Therefore—
 
 “If you still intend to keep going, I have a plan of my own, you know.”
 
-Emilia gave Mezoreia a steely glare and made her declaration.—It was a lie.
+Emilia gave Mezoreia a steely glare and made her declaration. —It was a lie.
 
 Though she glared at Mezoreia with brimming confidence as she said it, having a plan was a huge fib on Emilia’s part. She hoped that if she insisted she did, perhaps Mezoreia would think Emilia was dangerous and back down.
 
 It was a rare bluff from Emilia, taking a page from Subaru and Otto.
 
-“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”
+*“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”*
 
 That was the answer that came back from Mezoreia in a low, full voice.
 
@@ -186,11 +186,11 @@ Whether he could even see what stood right before his eyes or not, Emilia’s sp
 
 Thereupon—
 
-“—I am Mezoreia. My beloved child’s voice”
+*“—I am Mezoreia. My beloved child’s voice”*
 
 “…Huh?”
 
-“My beloved child’s… voice… voice, I heed…”
+*“My beloved child’s… voice… voice, I heed…”*
 
 Mezoreia had done nothing but repeat those words over and over, no matter what Emilia said. Now he broke off halfway through, stumbled over the words, and suddenly couldn’t go on.
 
@@ -214,7 +214,7 @@ In other words, that was proof that will and intelligence had taken up residence
 
 “Finally, we can talk—”
 
-“I told you already, human.”
+*“I told you already, human.”*
 
 “Huh?”
 
@@ -226,13 +226,13 @@ That was because the fury in that voice seemed identical to the fury that had be
 
 Yes, as if to confirm what had made Emilia go rigid with surprise, the Dragon went on.
 
-“This dragon has no words to speak with you, mind.”
+*“This dragon has no words to speak with you, mind.”*
 
 “Madelli—”
 
 Witnessing something hard to believe, Emilia involuntarily froze in her tracks.
 
-The Dragon opened its mouth toward her. All it did was breathe out.—The breath turned to white light and dyed the world white. That was the “Cloud Dragon” in its element.
+The Dragon opened its mouth toward her. All it did was breathe out. —The breath turned to white light and dyed the world white. That was the “Cloud Dragon” in its element.
 
 The terror of a Dragon’s power with unmistakable intent behind it rained down on Emilia without mercy.
 
@@ -346,7 +346,7 @@ So Taritta gripped her bow tight and said:
 
 “Let’s take that complaint straight to Zikr.”
 
-“Heh. Good answer. It would gall me to stand by and let Zikr and Jamal steal all the glory.—Did you hear that, my kin?!”
+“Heh. Good answer. It would gall me to stand by and let Zikr and Jamal steal all the glory. —Did you hear that, my kin?!”
 
 Deftly planting her prosthetic leg into the earth and raising her great cleaver high, Mizelda called out to her companions.
 
@@ -386,7 +386,7 @@ To the question of those pale-pink eyes, Mizelda nodded solemnly in reply.
 
 Though she had said “we” as a representative of them all, Taritta had no objection to that whatsoever. Moreover, every last one of the Shudraq had a good idea of the true identity of the girl standing before their eyes.
 
-They’d been told. By Natsuki Subaru.—She had an older twin sister.
+They’d been told. By Natsuki Subaru. —She had an older twin sister.
 
 After murmuring “I see” a second time in the exact same way, that older twin sister wearing the exact same face as the girl Taritta and the others knew spoke:
 
@@ -406,7 +406,7 @@ She had seen right through why the “People of Shudraq” had been placed at a 
 
 Having seen through it, and fully aware that such consideration lay behind it, she spoke:
 
-“Men go on with their ‘I’m woooorried about you’ and ‘Do stand baaack for me,’ but let’s teach them a lesson.—It’s none of their business.”
+“Men go on with their ‘I’m woooorried about you’ and ‘Do stand baaack for me,’ but let’s teach them a lesson. —It’s none of their business.”
 
 “I agree completely.”
 
@@ -418,7 +418,7 @@ When Ram, whose words had carried quite a bit of personal feeling behind them, f
 
 And then—
 
-“First time we’ve met, and I’m sure of it.—You’re a warrior, just like Rem.”
+“First time we’ve met, and I’m sure of it. —You’re a warrior, just like Rem.”
 
 ***
 
@@ -446,7 +446,7 @@ The backfist had spun him around, and someone tapped his shoulder from behind. S
 
 The diminutive old man touched his shoulder with a deft motion, flashed his even teeth, and slipped back out of reach.
 
-He had only been touched. Neither punched nor slashed. Had the old man just been playing around? Mocking him?—No, Olbart would never do something devoid of meaning. There had to be a meaning, a meaning, a meaning, a meaning—
+He had only been touched. Neither punched nor slashed. Had the old man just been playing around? Mocking him? —No, Olbart would never do something devoid of meaning. There had to be a meaning, a meaning, a meaning, a meaning—
 
 “—Gzaaah!?”
 
@@ -592,7 +592,7 @@ Pulling out the tip of the blade stuck in his chest and closing up the wound, he
 
 As he spoke, the man moved from behind Garfiel to stand at his side and stare down the troublesome “Wicked Elder” with him. In place of the familiar painted face was an unfamiliar face bare of makeup—Roswaal L. Mathers. With his identity still concealed, he closed one eye, leaving the blue one open.
 
-“—Because I’ve fought *shinobi* to the death before, too.”
+“—Because I’ve fought shinobi to the death before, too.”
 
 His smile deepened, every bit as wicked as his enemy’s, as he made that declaration.
 
@@ -640,7 +640,7 @@ The reason she created a sword of ice was that Priscilla had sliced the breath a
 
 And there she stood, braced with everything she had—
 
-“Disappear, mind, human—”
+*“Disappear, mind, human—”*
 
 The breath was unleashed, white light rained down, and it closed in upon Emilia.
 
@@ -658,7 +658,7 @@ Bracing her legs and enduring the blast, Emilia looked up at Mezoreia to see wha
 
 Having unleashed its breath, Mezoreia’s head was tilted diagonally upward.
 
-The Dragon hadn’t thought better of it at the last instant. Its head had been wrenched aside.—The impact had come from a weapon that slammed into its face from the side, the winged blade.
+The Dragon hadn’t thought better of it at the last instant. Its head had been wrenched aside. —The impact had come from a weapon that slammed into its face from the side, the winged blade.
 
 “That should be the one I threw way over there…”
 

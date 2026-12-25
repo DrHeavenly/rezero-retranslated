@@ -206,7 +206,7 @@ An elegant, beautiful voice spoke. He refused to answer, yet the voice confirmed
 
 Vanishing from sight once more, the enemy cleaving the sky astride his flying dragon—Balleroy Temeglyph—was none other than the culprit who had sniped into the throne room through the wall of the Crystal Palace and shot through the false Emperor’s heart.
 
-Called the Magic Bullet Marksman, the man who had reigned at the pinnacle of all dragon riders.
+Called the Magic-Bullet Marksman, the man who had reigned at the pinnacle of all dragon riders.
 
 Formerly the Nine of the Nine Divine Generals, who during an internal rebellion in the Empire’s past—
 

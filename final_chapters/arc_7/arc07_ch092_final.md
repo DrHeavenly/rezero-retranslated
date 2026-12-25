@@ -2,7 +2,7 @@
 
 —The air screamed, and little by little, the world grew sluggish.
 
-Heat dominated the battlefield.—No, it wasn’t the battlefield that heat dominated. It was the Empire.
+Heat dominated the battlefield. —No, it wasn’t the battlefield that heat dominated. It was the Empire.
 
 Heat dominated the whole Empire, and the land was being swallowed up in a vast upheaval unlike any it had ever seen.
 
@@ -66,7 +66,7 @@ Amid that freezing air that made even gripping a weapon difficult, they saw a fi
 
 With white skin, violet-blue eyes, and a breathtakingly well-proportioned profile, the beautiful girl stepped forward with majestic dignity, treating the surrounding scenery as though it were the most natural thing in the world.
 
-The blade-metal folk stared, transfixed, and realized something.—Who had brought all this about.
+The blade-metal folk stared, transfixed, and realized something. —Who had brought all this about.
 
 “—You again, mind?”
 
@@ -148,7 +148,7 @@ Even if thinking up strategies to win was Abel’s role, Emilia could not accept
 
 Truthfully, she hadn’t found anything to settle where it would be best to rush to, though.
 
-“Emily, I’ll tell you where to go.—I have a lead, you see.”
+“Emily, I’ll tell you where to go. —I have a lead, you see.”
 
 As Emilia was about to dash out, Otto had said so and lent her his strength.
 
@@ -376,7 +376,7 @@ She felt as though she were being doubted, yet Emilia was bad at lying. She figu
 
 “Wait, really…?”
 
-“Whatever a little girl like you is thinking has nothing to do with this dragon.—It’s infuriating that that red woman isn’t here, mind, though if that’s how it is, it’s convenient enough, mind.”
+“Whatever a little girl like you is thinking has nothing to do with this dragon. —It’s infuriating that that red woman isn’t here, mind, though if that’s how it is, it’s convenient enough, mind.”
 
 As she spoke, Madelline’s entire body slowly began to give off steam.
 
@@ -432,7 +432,7 @@ Deliberately starting a small fire himself to sharpen minds dulled by peace was 
 
 Had she not known the truth of this affair and been summoned in her capacity as the ruler of the Demon City and one of the Nine Divine Generals, which side would she have joined, she wondered.
 
-“But I have no leisure to indulge in idle sentiment.—I have my own duty to fulfill.”
+“But I have no leisure to indulge in idle sentiment. —I have my own duty to fulfill.”
 
 Casting aside impossible hypotheticals, Yorna quietly faced forward.
 
@@ -530,7 +530,7 @@ The profile of Priscilla as she asked the question was cool and incisive, her ga
 
 At that gentle question cloaked in severity, Arakiya’s breath caught, and she nodded.
 
-“I’ll take Princess back.—I’ll kill His Excellency, and Princess… the true Emperor.”
+“I’ll take Princess back. —I’ll kill His Excellency, and Princess… the true Emperor.”
 
 “Do you desire a formal conclusion to the Rite of Imperial Selection? That, too, will do.”
 
@@ -562,7 +562,7 @@ Swelling flames covered the sky completely, then came down as a vast mass of hea
 
 On the other side of the flames, dyeing the whole world a single shade of red, Arakiya cried out.
 
-“I will take Princess back, with my own strength!!—That is what I was taught.”
+“I will take Princess back, with my own strength!! —That is what I was taught.”
 
 ***
 

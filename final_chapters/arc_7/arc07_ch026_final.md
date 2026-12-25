@@ -52,7 +52,7 @@ Alongside his unexpected appraisal of Taritta, Abel’s question struck Priscill
 
 Frankly, Subaru could not grasp the intent behind that question. She had been holding the Yang Sword—a treasured blade that shone a dazzling crimson and whose overwhelming power scarcely needed mentioning.
 
-Yet now that she had cut down Arakiya, she had put the sword away in its sheath of empty air. Of course, should the need arise, she would surely draw it once more, and yet—
+Yet now that she had cut down Arakiya, she had put the sword away in the scabbard of the sky. Of course, should the need arise, she would surely draw it once more, and yet—
 
 “Taritta, lower your arrow. This woman is not your enemy.”
 
@@ -596,7 +596,7 @@ In that split second, right before Subaru’s eyes, he had the illusion that Pri
 
 “—Even I may err, you say. How utterly vexing.”
 
-never came.
+—never came.
 
 “Eh…”
 

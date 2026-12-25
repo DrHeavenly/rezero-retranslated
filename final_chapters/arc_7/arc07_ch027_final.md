@@ -1,6 +1,6 @@
 # Chapter 27 — Those Who Have and Those Who Have Not
 
-“So long as you stay alive, there’ll be a chance to wash away your shame. Die, though, and that’s the end of the line. So I’m leaving. I don’t sign up for fights I have no chance of winning.”
+*“So long as you stay alive, there’ll be a chance to wash away your shame. Die, though, and that’s the end of the line. So I’m leaving. I don’t sign up for fights I have no chance of winning.”*
 
 There was no lie in those words.
 
@@ -204,7 +204,7 @@ He attempted to persuade him using family love as a shield.
 
 Todd watched his companion, hoping it would work. The next instant, an arm reached out without a sound and grabbed him by the collar. Then the one-eyed Jamal leaned in sharply, bringing his face close as he bared his fangs.
 
-“You bastard, if you think bringing up Kachua will get me to back down every single time, you’ve got another thing coming.”
+“You bastard, if you think bringing up Katya will get me to back down every single time, you’ve got another thing coming.”
 
 “I see. …That’s a shame.”
 
@@ -242,11 +242,11 @@ Making an utterly unexpected statement, Jamal genuinely astonished Todd.
 
 While he had his merits on the battlefield, in everything else his hotheadedness and conduct were so atrocious that Todd had wondered what on earth his head was even attached to his neck for.
 
-“If you’re a spineless coward, then there’s no helping it. Kachua had no eye for men. I’ll get the First General out of there even if I have to do it alone. She had a real nice ass on her, after all.”
+“If you’re a spineless coward, then there’s no helping it. Katya had no eye for men. I’ll get the First General out of there even if I have to do it alone. She had a real nice ass on her, after all.”
 
 “—Wait, I’m coming too.”
 
-“Haaah?! You bastard, are you saying Kachua’s ass ain’t enough to satisfy you…”
+“Haaah?! You bastard, are you saying Katya’s ass ain’t enough to satisfy you…”
 
 “I had no intention of tagging along for a suicide run, but if that’s not what this is, that’s a different story.”
 
@@ -520,7 +520,7 @@ If Jamal failed to cut down the incoming arrows, both of them would die right th
 
 Even so, he proposed it. With Jamal’s skill with a sword, the odds were not zero.
 
-“…Guess Kachua really didn’t have an eye for men after all. Here I thought you were smarter than this.”
+“…Guess Katya really didn’t have an eye for men after all. Here I thought you were smarter than this.”
 
 “Quit badmouthing my fiancée, Onii-sama.”
 
@@ -594,7 +594,7 @@ In all sorts of ways, he had been jerked around by Todd’s thinking and actions
 
 Yet in the very end, Todd too had chosen to muster every last drop of his strength like a true Imperial soldier.
 
-“I’ve done wrong by Kachua, but it can’t be helped. She’s an Imperial noble too, even if only barely. She must’ve been prepared for you and me to end up like this.”
+“I’ve done wrong by Katya, but it can’t be helped. She’s an Imperial noble too, even if only barely. She must’ve been prepared for you and me to end up like this.”
 
 Thinking of the little sister he had left behind in the imperial capital, Jamal felt a faint pang in his chest. Yet that was immediately drowned out by his fighting spirit toward the enemies before him, the scent of blood painting over everything else.
 
@@ -622,7 +622,7 @@ Just as Jamal had said, it wasn’t like him.
 
 Entrusting his life to a desperate gamble was something Todd would never do even if it killed him. —No, precisely so that he would not die, he would never pull a stunt like that.
 
-“Once you bolted out of the alley, pal, I just had to get them to chase you, and they’d take their eyes off me. Well, I’ve done wrong by Kachua, though…”
+“Once you bolted out of the alley, pal, I just had to get them to chase you, and they’d take their eyes off me. Well, I’ve done wrong by Katya, though…”
 
 He could no longer fulfill his promise to bring his future brother-in-law home, and his fiancée would surely be heartbroken.
 

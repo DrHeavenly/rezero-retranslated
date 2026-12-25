@@ -2,7 +2,7 @@
 
 —Great Eye Izmail was a brave warrior of the one-eyed folk and the hope of his clan.
 
-In the center of his gallant face, his large blue eye is clear and bright, fixed unhesitatingly on the future.—No, it had been fixed on it.
+In the center of his gallant face, his large blue eye is clear and bright, fixed unhesitatingly on the future. —No, it had been fixed on it.
 
 Now, Izmail’s single eye was a sign of impending calamity, like a golden moon hanging in the dark of night.
 
@@ -14,7 +14,7 @@ However, Izmail’s triumphant advance ended there.
 
 The unleashed hellfire consumed Great Eye Izmail and every last warrior of the one-eyed folk who followed him, and though he survived the flames half-dead, a merciless follow-up strike from a deadly blade claimed his life.
 
-Yes, he had lost his life.—Or so he should have.
+Yes, he had lost his life. —Or so he should have.
 
 “————”
 
@@ -44,7 +44,7 @@ A powerhouse zombie lying in wait—it was his way of telling them just how leth
 
 “B-But you’re crafty, aren’t you? You can figure something out, right? You’ve gotten us this far just fine by making use of these little kids’ strength, too, haven’t you?”
 
-It was Kachua, her voice pitching high as she looked to Todd as if clinging to him.
+It was Katya, her voice pitching high as she looked to Todd as if clinging to him.
 
 The “little kids” she meant were Subaru and Beatrice—who had been crystallizing zombies with magic—and Tanza, who mopped up any stragglers that might slip past.
 
@@ -58,7 +58,7 @@ However—
 
 “In other words, you’re judging that taking this road is going to be rough, soldier-kun?”
 
-“That’s right.—Or at least, that’s what I’d like to say, except we can’t just casually switch routes either.”
+“That’s right. —Or at least, that’s what I’d like to say, except we can’t just casually switch routes either.”
 
 Todd started to nod at Flop’s words, then shook his head. He carried the motion through, turning his head back the way they’d come and toward the Crystal Palace as he spoke.
 
@@ -102,9 +102,9 @@ Yes—Tanza wasn’t the only one looking to Subaru with expectant eyes.
 
 “————”
 
-Gripping the handles of Kachua’s wheelchair from behind until her fingers turned white, Rem asked the question with her pale-blue eyes wavering.
+Gripping the handles of Katya’s wheelchair from behind until her fingers turned white, Rem asked the question with her pale-blue eyes wavering.
 
-Kachua, beside her, put her complete trust in Todd as though clinging to him, but what Rem offered was probably something far more fragile, like thin ice underfoot or a sandcastle.
+Katya, beside her, put her complete trust in Todd as though clinging to him, but what Rem offered was probably something far more fragile, like thin ice underfoot or a sandcastle.
 
 Even so, Subaru’s heart surged with heat.
 
@@ -114,7 +114,7 @@ Enough to take his mind off keeping a constant eye on Todd as they traveled toge
 
 As Subaru shifted mental gears, Todd added one more constraint, as if to drive the point home.
 
-If they pushed forward, what they needed was fighting strength. If they turned back, what they needed was luck and time.—Assuming he used *Return by Death*, the latter might have higher odds of success.
+If they pushed forward, what they needed was fighting strength. If they turned back, what they needed was luck and time. —Assuming he used *Return by Death*, the latter might have higher odds of success.
 
 “Nah, you can’t say that for sure.”
 
@@ -128,7 +128,7 @@ On the other hand, if they chose to fight—
 
 Among their fleeing group, the ones who could actually count as combat personnel were Subaru and Beatrice, Louis and Tanza, plus Todd—with Idra in reserve.
 
-Of those, Subaru was basically just an add-on that came with Beatrice, and he wanted to leave Idra on guard duty for the noncombatants—Rem, Kachua, Flop, and the fake crown prince.
+Of those, Subaru was basically just an add-on that came with Beatrice, and he wanted to leave Idra on guard duty for the noncombatants—Rem, Katya, Flop, and the fake crown prince.
 
 Practically speaking, that left four real fighters: Beatrice, Louis, Tanza, and Todd—and Subaru didn’t even have the luxury of laughing off the fact that every single trustworthy fighter on that list was a little girl.
 
@@ -190,7 +190,7 @@ The *enemy* was in the direction from which both the house and the stone had bee
 
 —Through the ocular art of the one-eyed folk, the world Izmail saw shifted.
 
-To Izmail’s eye, which perceived the emotions of his targets as colors, multiple flickers of red shimmered in the direction the attacks had come from.—The color of fighting spirit.
+To Izmail’s eye, which perceived the emotions of his targets as colors, multiple flickers of red shimmered in the direction the attacks had come from. —The color of fighting spirit.
 
 That alone pleased him, sending strength surging through every inch of Izmail’s frame.
 

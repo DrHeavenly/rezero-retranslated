@@ -2,7 +2,7 @@
 
 His silver gauntlets howled as they smashed through the head and torso of a corpse soldier blocking his path.
 
-Inside a corpse soldier’s body was a core bug, and unless you crushed it, even blowing away its head or heart wouldn’t prove fatal.—Then all he had to do was punch so the shockwave spread through the whole body.
+Inside a corpse soldier’s body was a core bug, and unless you crushed it, even blowing away its head or heart wouldn’t prove fatal. —Then all he had to do was punch so the shockwave spread through the whole body.
 
 “Like this!”
 
@@ -64,17 +64,17 @@ Roaring at the top of his lungs, Garfiel slammed his gauntlets together with a t
 
 Let the corpse soldiers hear it and come flocking here, out to get a living man overflowing with vitality.
 
-“Yeah, that’s it.—Every tough one of ya, c’mon right to me!”
+“Yeah, that’s it. —Every tough one of ya, c’mon right to me!”
 
 Because the harder he dug in and held the line, the easier things ought to be for the people Garfiel cared about, even if only by a little.
 
 “…You’re out of your mind.”
 
-Heinkel listened to Garfiel’s war cry with a twisted grimace.—Never noticing that behind him, the fallen Cloud Dragon had faintly stirred.
+Heinkel listened to Garfiel’s war cry with a twisted grimace. —Never noticing that behind him, the fallen Cloud Dragon had faintly stirred.
 
 ***
 
-The moment she was gently lifted from the bed, Madelline knew for certain this was the end.—Because there, in the chest of Balleroy standing before her, gaped a painfully large hole.
+The moment she was gently lifted from the bed, Madelline knew for certain this was the end. —Because there, in the chest of Balleroy standing before her, gaped a painfully large hole.
 
 It was a corpse’s body. Madelline knew well enough that a mortal wound wasn’t simply mortal to it. Yet the fact that a wound meant to close at once remained unhealed made her sense Balleroy’s will.
 
@@ -204,7 +204,7 @@ For the first time in her life, Madelline was plainly turned down by the one she
 
 “—Well, Your Excellency? That little sister of mine is quite something, wouldn’t you say?”
 
-Balleroy’s voice, making no attempt to hide his satisfaction, drew the attention of everyone in the ruined battery.—No, not everyone. Everyone except one person: Medium.
+Balleroy’s voice, making no attempt to hide his satisfaction, drew the attention of everyone in the ruined battery. —No, not everyone. Everyone except one person: Medium.
 
 Her nerve in holding down Vincent’s hand as he gripped the Yang Sword was in a league of its own.
 
@@ -224,7 +224,7 @@ Vincent lowered the tip of the Yang Sword and faced Balleroy steadily.
 
 Witnessing for a brief instant a baffling, intricate swirl of colors in Vincent’s black eyes, Balleroy thought that this emperor needed Medium.
 
-He needed someone to narrow down his choices, brace his back so he could make the best of what he chose, and smile beside him looking toward the future.—Though Balleroy, who had taken Chisha from him, had no right to say so.
+He needed someone to narrow down his choices, brace his back so he could make the best of what he chose, and smile beside him looking toward the future. —Though Balleroy, who had taken Chisha from him, had no right to say so.
 
 Then again, if it were Chisha Gold, Balleroy wouldn’t put it past him to have calculated even the guilt Balleroy would feel once he’d become a corpse.
 
@@ -292,11 +292,11 @@ It was probably the first time he had ever said it with his feelings behind it, 
 
 “——Hkk.”
 
-Perhaps sensing that feeling Balleroy found embarrassing, Kariyon glanced back while beating its wings skyward, and Balleroy gave a nod in return. By the nature of a *Flying Dragon Rider*, only Kariyon knew.—No, it seemed Medium had seen through him too, but either way, it was something he’d kept hidden.
+Perhaps sensing that feeling Balleroy found embarrassing, Kariyon glanced back while beating its wings skyward, and Balleroy gave a nod in return. By the nature of a *Flying Dragon Rider*, only Kariyon knew. —No, it seemed Medium had seen through him too, but either way, it was something he’d kept hidden.
 
 Moguro could hardly be happy to have that revealed to him, he thought, yet—
 
-“I see. Understood. We, the same.—Someone important, for their sake.”
+“I see. Understood. We, the same. —Someone important, for their sake.”
 
 “————”
 
@@ -304,7 +304,7 @@ Moguro could hardly be happy to have that revealed to him, he thought, yet—
 
 Moguro’s inorganic forgiveness, reaching out to stand beside him all the same, made Balleroy’s cheeks stiffen.
 
-Color—not a corpse’s, but that of the living—returned to Balleroy’s cheeks, and his eyes regained their true gleam, unlike that gold floating in black.—It was Balleroy Temeglyph’s final radiance.
+Color—not a corpse’s, but that of the living—returned to Balleroy’s cheeks, and his eyes regained their true gleam, unlike that gold floating in black. —It was Balleroy Temeglyph’s final radiance.
 
 “Much obliged, Moguro.”
 
@@ -336,7 +336,7 @@ In that instant, dragon claws drove into the earth, and the fallen body heaved i
 
 Far more than such a trifle, right now—
 
-“Balleroy——!”
+*“Balleroy——!”*
 
 The shock of the blows it had taken was too great; it couldn’t possibly stand. Yet it didn’t need to stand. What it needed wasn’t the strength to rise to its feet, but its power as a celestial being.
 
@@ -344,19 +344,19 @@ Quivering its long whiskers, pouring strength into its sharp eyes, it focused it
 
 His will, his resolve, his determination, his selfishness—all of it, forgiven.
 
-“————Hk.”
+*“————Hk.”*
 
 Power surging from the colossal frame interfered with the heavens, and clouds began to swirl in the sky above the Crystal Palace. Drawing the green light into the heart of the vortex, the clouds thickened rapidly, the spin of the maelstrom accelerating.
 
 And so the Cloud Dragon, Mezoreia—Madelline—wrung out every last ounce of strength.
 
-“——Ah.”
+*“——Ah.”*
 
 In that instant, the world flashed bright, and the swirling clouds were torn apart from within.
 
 What that meant, what had been lost from the world, what had slipped far away from her—she felt it with excruciating clarity.
 
-“A, aah, aaah, aaaaah——!!”
+*“A, aah, aaah, aaaaah——!!”*
 
 Looking up at the sky where the clouds had scattered to shreds, thinking of the beloved of whom not even a remnant remained, through the Cloud Dragon’s great maw and thick throat, Madelline burst into unrestrained weeping.
 

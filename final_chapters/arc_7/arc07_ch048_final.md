@@ -654,6 +654,6 @@ To that end—
 
 Subaru snapped his head up, his face set, and Louis answered by raising both hands, looking eager.
 
-From their high perch they looked down over the Demon City. To anyone watching, they were two little children getting all fired up together. Yet here they were, making enemies of the people of Chaos Flame and the Emperor driven from his throne, and setting themselves the lofty goal of tracking down the head of the *shinobi*.
+From their high perch they looked down over the Demon City. To anyone watching, they were two little children getting all fired up together. Yet here they were, making enemies of the people of Chaos Flame and the Emperor driven from his throne, and setting themselves the lofty goal of tracking down the head of the shinobi.
 
 —Unintentionally, Subaru and Louis had become both “it” in a game of *hide-and-seek*, and the ones being chased by “it” in a game of *tag*.

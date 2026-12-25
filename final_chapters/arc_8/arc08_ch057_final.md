@@ -28,7 +28,7 @@ No matter what had happened to his body, even if—as everyone around him kept s
 
 Therefore, he would prove it.
 
-“Let the spectators in the heavens bear witness as well.—See which of us the world chooses.”
+“Let the spectators in the heavens bear witness as well. —See which of us the world chooses.”
 
 Having finished tying his hair up tightly with a strip of cloth torn from his clothes, he used both freed hands to slap his own cheeks sharply.
 
@@ -432,7 +432,7 @@ He had been there a few times when a stray thought began to sprout and show sign
 
 Yet this once, unusually, it carried across the ending into the opening of the next restart.
 
-What if it wasn’t?—What if there really was room to intervene?
+What if it wasn’t? —What if there really was room to intervene?
 
 “————”
 
@@ -468,7 +468,7 @@ The struggle from there was long. Nobody would ever understand. Nobody needed to
 
 He had to stay alive until that instant, get into position by that instant, make it in time for that instant, and intervene at that exact instant.
 
-To do it, he piled grueling trial upon grueling trial. Still, fine.—It wasn’t as many as the stars in the sky.
+To do it, he piled grueling trial upon grueling trial. Still, fine. —It wasn’t as many as the stars in the sky.
 
 So—
 
@@ -582,7 +582,7 @@ In an imperial capital crawling with corpses, Cecilus had, as far as he knew, be
 
 Breaking someone else’s belongings pained even Cecilus’s heart. Still, objects too had their lifespans and destinies. When the moment came around, breaking was unavoidable. Al’s broadsword fell into that category. Once everything was neatly wrapped up, he could just ask Schwarz or someone to pay Al back.
 
-Just as he reached that conclusion, a change came over the room.—Across from the window letting in the sunset, the door to the unfamiliar room opened.
+Just as he reached that conclusion, a change came over the room. —Across from the window letting in the sunset, the door to the unfamiliar room opened.
 
 And then—
 
@@ -646,7 +646,7 @@ On appearance alone, he packed just the sort of visual impact Cecilus loved.
 
 At a rough guess, *Cecilus* looked to be twenty, give or take a year or two. That put about a ten-year gap between him and the current Cecilus, placing his acquaintance with Chisha somewhere within that span.
 
-Ten years felt about right, too, considering how widely the name of the Blue Lightning had spread.—In other words, this past scene Cecilus was watching had likely taken place only a year or two ago in reality.
+Ten years felt about right, too, considering how widely the name of the Blue Lightning had spread. —In other words, this past scene Cecilus was watching had likely taken place only a year or two ago in reality.
 
 Noting that, Cecilus pushed his thoughts further and tilted his head.
 
@@ -656,7 +656,7 @@ What nagged at him, naturally, was why he was seeing this past, and why *this* p
 
 Having no memory of shrinking, he didn’t really understand the mechanism, yet ten whole years of Cecilus’s life couldn’t simply be erased as if they’d never happened. If he still couldn’t recall those ten years, it could only be because body and mind influenced each other.
 
-Just as Cecilus’s body made real whatever he believed he could do, once his body proved it had shrunk, his mind had to regress to match.—Probably something like that.
+Just as Cecilus’s body made real whatever he believed he could do, once his body proved it had shrunk, his mind had to regress to match. —Probably something like that.
 
 So this memory itself had merely been asleep, residing inside Cecilus all along. Since he figured as much, seeing it wasn’t the issue.
 
@@ -720,7 +720,7 @@ Resting his chin in his hand atop his knee, *Cecilus* winked one of his blue eye
 
 “Indeed, I should say. …We must prepare for a great, great battle, such is the case.”
 
-“*—A great battle.*”
+*“—A great battle.”*
 
 Reacting to Chisha’s words, the voices of past and present Cecilus overlapped.
 
@@ -800,7 +800,7 @@ At *Cecilus*’s cheap provocation, Chisha closed his eyes for a single beat.
 
 Then, opening them, reflecting *Cecilus* in his eyes,
 
-“Cecilus.—Please, I beg you, take care of His Excellency.”
+“Cecilus. —Please, I beg you, take care of His Excellency.”
 
 ——.
 
@@ -860,7 +860,7 @@ At the end of that flashback, Cecilus had thought he’d learn how to return his
 
 A person on the brink of death had searched their own memories for a way out.
 
-He had seen Chisha’s face, and heard his plea.—More than enough reason for Cecilus Segmunt to reject death.
+He had seen Chisha’s face, and heard his plea. —More than enough reason for Cecilus Segmunt to reject death.
 
 “Not that there was any chance of me losing in the first place.”
 
@@ -904,7 +904,7 @@ An otherworldly sword whose whereabouts Rowan had lamented not knowing, permitte
 
 Small wonder it had gone missing alongside Cecilus’s memories and left everyone scratching their heads over where it was.
 
-Yang Sword Vollachia took the sky as its scabbard. And Dream Sword Masayume took dreams as its scabbard.—Thus Cecilus had borrowed Masayume right from the waist of *Cecilus* inside his daydream.
+Yang Sword Vollachia took the sky as its scabbard. And Dream Sword Masayume took dreams as its scabbard. —Thus Cecilus had borrowed Masayume right from the waist of *Cecilus* inside his daydream.
 
 Pulsing in his hand, Masayume acknowledged the small-framed Cecilus as its master. With Murasame it would never have gone this smoothly. For now, he thanked his lucky stars for the turn of fate.
 

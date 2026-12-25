@@ -64,7 +64,7 @@ If someone accused him of setting the bar pathetically low, he would have had no
 
 Tugging insistently at Subaru’s sleeve and pointing toward the waiting line was Louis, her long hair tied back.
 
-The witchbeast horn Kuna and Holly had entrusted to them—wrapped in white, it was slung across Louis’s back. She seemed utterly mystified as to why Subaru was not getting in line.
+The Witchbeast horn Kuna and Holly had entrusted to them—wrapped in white, it was slung across Louis’s back. She seemed utterly mystified as to why Subaru was not getting in line.
 
 Yet marching straight into the queue without a plan the way Louis wanted would have been sheer recklessness.
 
@@ -332,7 +332,7 @@ The sole condition the O’Connell siblings had named for their cooperation was 
 
 Upon spotting the frame carrying Rem, Flop had admired its unusual and clever construction, promising on the spot to vouch for them at the checkpoint in exchange for it.
 
-Since Subaru had honestly braced himself for the possibility that they might ask for the witchbeast horn as part of the bargain, the condition had almost felt like an anticlimax.
+Since Subaru had honestly braced himself for the possibility that they might ask for the Witchbeast horn as part of the bargain, the condition had almost felt like an anticlimax.
 
 “Once we got into town, I was planning to build a new one out of better materials anyway, and at worst, Rem might not agree to ride in it anymore.”
 
@@ -504,17 +504,17 @@ Sitting cross-legged atop the bed, Subaru gave a wry smile at Flop’s words.
 
 Not only had Flop and Medium gotten them past the checkpoint, the siblings had continued to be an immense help to Subaru’s group after entering the city as well.
 
-Recommending a safe, reputable inn was part of it, and the biggest help by far had been selling the witchbeast horn.
+Recommending a safe, reputable inn was part of it, and the biggest help by far had been selling the Witchbeast horn.
 
 “If we’d gone in to sell that thing by ourselves, I can’t even imagine how badly we would’ve gotten fleeced.”
 
-The witchbeast horn Louis had carried on her back was already out of their hands.
+The Witchbeast horn Louis had carried on her back was already out of their hands.
 
 That was because they’d taken Kuna and Holly’s advice and had it cashed in at a shop here in Guaral. And for some reason Flop had come along and helped them negotiate the price.
 
 The fierce haggling match that had unfolded between Flop and the shopkeeper had been like a courtroom battle to someone with no knowledge of the law: the intensity was about all Subaru could grasp.
 
-Thanks to Flop’s intervention, however, the witchbeast horn had been converted cleanly into imperial gold coins.
+Thanks to Flop’s intervention, however, the Witchbeast horn had been converted cleanly into imperial gold coins.
 
 That fairly heavy pouch of gold coins now served as their war chest in the Empire. Since all of their upcoming travel expenses would have to come out of this pouch, he needed to be very careful with it.
 

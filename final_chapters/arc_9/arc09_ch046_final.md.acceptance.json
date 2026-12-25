@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch046_jp.md",
   "source_sha256": "b897e506c3591e42bd1e9e400481f3e12c4d173c8ea709081c9299fb075e8c53",
   "final_path": "final_chapters/arc_9/arc09_ch046_final.md",
-  "output_sha256": "801c35fc02abf2080e75f4d4408bdcf9f3d982f2831aae323edc1ec70a7f3059",
+  "output_sha256": "e9d879ac1445f9ace42d301f9ac5b41a60252c566d3a88feed0bd15ba9176c4e",
   "reference_sha256": "3125e2c2882a41cea136101ffb207c507400145740622547488fb3139108e83d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,56 @@
       "prior_run": "translations/work/arc09-ch046-neon-tasks-resume-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "801c35fc02abf2080e75f4d4408bdcf9f3d982f2831aae323edc1ec70a7f3059",
+      "output_sha256": "e9d879ac1445f9ace42d301f9ac5b41a60252c566d3a88feed0bd15ba9176c4e",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        13,
+        29,
+        34,
+        36,
+        48,
+        70,
+        82,
+        86,
+        87,
+        92,
+        93,
+        96,
+        136,
+        139,
+        142,
+        144,
+        155,
+        159,
+        164,
+        172,
+        182,
+        184,
+        191,
+        206,
+        238,
+        245,
+        248,
+        259,
+        293,
+        343,
+        345,
+        350
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "c07603d12fa45a30e225c2c66ad350dd8396070b0df1b7c82cda7c7b3f5a501d"
+    }
+  ]
 }

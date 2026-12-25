@@ -160,7 +160,7 @@ Toward Chesha, who had plunged into a state of mind that could easily be taken f
 
 “Even tearing to pieces the vanguard unit of the retainer who first showed signs of rebellion, and lining every last one of them up along the highway?”
 
-“If it is a life that must die, then that life ought to count for as much as possible.—A person must die efficiently.”
+“If it is a life that must die, then that life ought to count for as much as possible. —A person must die efficiently.”
 
 Resting his chin on his hand inside the cabin of the dragon carriage, Vincent answered. At that ferocious way of thinking and the power to carry it out, Chesha quietly swallowed his words.
 
@@ -390,7 +390,7 @@ He showed no mercy to those who fell short of carrying out their appointed role 
 
 “…However, if he is an existence no one is supposed to know of, how did he come to your knowledge, Master Vincent? Did you hear of him from someone of high station and a loose tongue?”
 
-“As ever, your manner of speaking insolently steps right across the divide of rank.—Journals.”
+“As ever, your manner of speaking insolently steps right across the divide of rank. —Journals.”
 
 “Journals?”
 
@@ -408,7 +408,7 @@ Though he was fully aware that his real interest had shifted less toward the con
 
 Whether he noticed Chisha’s inner thoughts or not, Vincent closed one eye, piercing him with that black pupil of his.
 
-“I will not show them to you.—A collection of rubbish poetry raving on about Spectators and whatnot.”
+“I will not show them to you. —A collection of rubbish poetry raving on about Spectators and whatnot.”
 
 ***
 
@@ -508,7 +508,7 @@ Of course, there were colleagues toward whom he felt professional goodwill, yet 
 
 “What’s the matter? Ah, would you rather we start with ‘-san’ after all? Starting out distant at first and gradually closing the gap until we finally become equals! I think that’s a pretty neat development too, so steering things that way…”
 
-“No, that is unnecessary.—His Excellency is one who values speed over perfection; such is the case.”
+“No, that is unnecessary. —His Excellency is one who values speed over perfection; such is the case.”
 
 It was not as though he had listened closely to all of Cecilus’s prattle, yet if the destination they ultimately reached was the same, a faster road there was preferable.
 
@@ -572,7 +572,7 @@ On the premise that no one else was eavesdropping, Chisha gave voice to the grea
 
 Simultaneously with the conclusion of the Imperial Selection Ceremony, the birth of the new Emperor had been proclaimed.
 
-In truth, however, the ceremony could end only when a single royal with a right to the throne survived, and that condition had yet to be met.—The last two were still alive.
+In truth, however, the ceremony could end only when a single royal with a right to the throne survived, and that condition had yet to be met. —The last two were still alive.
 
 Vincent Abellux, and Priska Benedict.
 
@@ -914,7 +914,7 @@ That being the case, Chisha had no right to reject it either. Besides, his patie
 
 “I advise you to choose your words carefully, without dragging them out for dramatic effect; such is the case.”
 
-“I appreciate your kind consideration. Then I shall state it plainly.—The Great Disaster of ruin that will be brought upon the Empire, you see…”
+“I appreciate your kind consideration. Then I shall state it plainly. —The Great Disaster of ruin that will be brought upon the Empire, you see…”
 
 Despite being warned not to drag it out, Ubilluk paused there for a beat.
 
@@ -926,7 +926,7 @@ And that was—
 
 ***
 
-Once the boorish Stargazer had left the room, only the pinnacle of the Empire and his confidant remained in the office.—No, Chisha was no longer confident whether calling himself that was even accurate.
+Once the boorish Stargazer had left the room, only the pinnacle of the Empire and his confidant remained in the office. —No, Chisha was no longer confident whether calling himself that was even accurate.
 
 If a master’s innermost thoughts were not shared with him, he could hardly be called a confidant.
 
@@ -1016,7 +1016,7 @@ And so, feeling the full numbness in his brain, Chisha voiced the question.
 
 Quietly, Vincent pulled open a drawer of his work desk, took out a single book with an aged binding, and set it atop the desk.
 
-The journals that had once come up in conversation, yet which Chisha had never had the chance to lay eyes upon.—If the journals left behind by Stride Vollachia had conveyed those signs all along—
+The journals that had once come up in conversation, yet which Chisha had never had the chance to lay eyes upon. —If the journals left behind by Stride Vollachia had conveyed those signs all along—
 
 “Your Excellency, everything you have done until now—”
 
@@ -1164,7 +1164,7 @@ He remembered the laughing face of his friend spouting off whatever came into hi
 
 And suddenly, a thought struck him.
 
-“Ubilluk-dono, there is something I wish to ask.—In what form is the heavenly command that you receive handed down to you?”
+“Ubilluk-dono, there is something I wish to ask. —In what form is the heavenly command that you receive handed down to you?”
 
 At the question, Ubilluk widened his eyes slightly.
 
@@ -1254,7 +1254,7 @@ In a manner of speaking almost like Cecilus’s, he mocked the yet-unseen Great 
 
 Mocking the Great Disaster that he himself would likely never lay eyes upon, he stuck out his tongue at it.
 
-“As if a cur trying to snatch a base victory could ever slay our Sword Wolf.—Do not underestimate the Vincent Vollachia whom this one supported and helped shape.”
+“As if a cur trying to snatch a base victory could ever slay our Sword Wolf. —Do not underestimate the Vincent Vollachia whom this one supported and helped shape.”
 
 If you can kill him, try and kill him. If you mean to take what is ours, go on and take it.
 

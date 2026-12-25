@@ -378,7 +378,7 @@ With the blocked slope at their backs, standing side by side with Abel, Subaru s
 
 Slowly slithering across the ground and looming suddenly out of the darkness was a mass of green scales glistening with a slick, wet sheen—a giant snake.
 
-The giant snake witchbeast he had already run into twice inside this Buddheim Jungle.
+The giant snake Witchbeast he had already run into twice inside this Buddheim Jungle.
 
 “Don’t tell me… Elgina…?”
 
@@ -396,7 +396,7 @@ If so, the wall Subaru and Abel had to break through here and now was—
 
 “Gaaaah! I knew iiiit!!”
 
-From the top of the cliff, down toward Subaru and Abel facing the witchbeast below, Mizelda’s spirited voice rang out, followed by the other Shudraq women’s high, high cries of “Waaah—!”
+From the top of the cliff, down toward Subaru and Abel facing the Witchbeast below, Mizelda’s spirited voice rang out, followed by the other Shudraq women’s high, high cries of “Waaah—!”
 
 As the onlookers shouted what could have been cheers or encouragement, the giant snake coiled itself to strike—
 
@@ -408,7 +408,7 @@ Just then, the giant snake writhed with enough force to drown out Subaru’s lam
 
 ***
 
-—The witchbeast inhabiting the Buddheim Jungle, Elgina.
+—The Witchbeast inhabiting the Buddheim Jungle, Elgina.
 
 According to Abel, *el* meant “great” or “large,” which meant the word for snake probably lay in the *gina* part.
 
@@ -422,7 +422,7 @@ Throwing its maw wide and baring razor-sharp fangs, the giant snake lunged. Meas
 
 Its trunk of a body was as thick as several logs bundled together, and the momentum of its thrashing tail packed enough force to inflict a critical wound with a mere graze.
 
-As was always the case, witchbeasts were built from the ground up with the physical specs to murder human beings.
+As was always the case, Witchbeasts were built from the ground up with the physical specs to murder human beings.
 
 “Bea—”
 
@@ -464,7 +464,7 @@ From the way he put it, Subaru understood what he had been banking on all too pa
 
 The contents of the Rite of Blood and Life apparently differed each time it was held.
 
-There must surely have been ways to clear it other than fighting a witchbeast head-on. Yet what Subaru and Abel had been thrown into was the path of battling a giant snake to raise the proof of the warrior.
+There must surely have been ways to clear it other than fighting a Witchbeast head-on. Yet what Subaru and Abel had been thrown into was the path of battling a giant snake to raise the proof of the warrior.
 
 “Both of my hands are out of commission, and Abel’s swordsmanship is second-rate… what a shit situation.”
 
@@ -498,21 +498,21 @@ Even so, given their equipment and physical condition, that was the only divisio
 
 Subaru on support, Abel on offense—a fairly familiar arrangement for him. As ever, all Natsuki Subaru was good for was the assist.
 
-“At present, the witchbeast has lost sight of us. Draw its attention with the fire of the ring. I shall strike into that opening.”
+“At present, the Witchbeast has lost sight of us. Draw its attention with the fire of the ring. I shall strike into that opening.”
 
 “Yeah, got—”
 
 Pouring resources into the opening move to aim for maximum effect was a fundamental rule of combat.
 
-The witchbeast had happened to kick up a smokescreen for them. They would use it and their surroundings to bring the enemy down.
+The Witchbeast had happened to kick up a smokescreen for them. They would use it and their surroundings to bring the enemy down.
 
 Just as Subaru reached that same conclusion, a sudden sense of wrongness prickled at him.
 
-The source of that unease was the witchbeast Elgina.
+The source of that unease was the Witchbeast Elgina.
 
-A witchbeast in the shape of a giant snake—matching an anaconda in sheer scale, yet far more dangerous given how actively it hunted humans.
+A Witchbeast in the shape of a giant snake—matching an anaconda in sheer scale, yet far more dangerous given how actively it hunted humans.
 
-And if their opponent was a snake-type witchbeast, and its biology closely mirrored that of an actual snake—
+And if their opponent was a snake-type Witchbeast, and its biology closely mirrored that of an actual snake—
 
 “—Hk”
 
@@ -538,7 +538,7 @@ And damn it all, this giant snake appeared to be equipped with pit organs as wel
 
 Having crept silently closer only to be intercepted the instant it lunged, the giant snake shrieked at the firepower scorching its snout and jerked its head back—whereupon Abel slashed at it without missing a beat.
 
-Abel seized the opening. His most piercing stroke, a thrust, closed in on the giant snake’s throat, and the keen blade dug deep into the witchbeast’s scales—or so it seemed.
+Abel seized the opening. His most piercing stroke, a thrust, closed in on the giant snake’s throat, and the keen blade dug deep into the Witchbeast’s scales—or so it seemed.
 
 “Kuh…!”
 
@@ -550,9 +550,9 @@ And it had failed to pierce through.
 
 “One mooore!!”
 
-As the witchbeast glared down at the retreating Abel and coiled to unleash a follow-up strike, a fireball slammed into the side of its face.
+As the Witchbeast glared down at the retreating Abel and coiled to unleash a follow-up strike, a fireball slammed into the side of its face.
 
-Red light burst alongside a blast of hot wind, scorching the humid jungle air, though the actual damage dealt to the giant snake was negligible. Flicking out its long tongue to lick its singed cheek, the witchbeast turned its yellow eyes toward Subaru, threw open its maw, and roared.
+Red light burst alongside a blast of hot wind, scorching the humid jungle air, though the actual damage dealt to the giant snake was negligible. Flicking out its long tongue to lick its singed cheek, the Witchbeast turned its yellow eyes toward Subaru, threw open its maw, and roared.
 
 “Damn it—!”
 
@@ -566,7 +566,7 @@ It had always been one of Subaru’s limitations that he stood no chance against
 
 Swinging his left hand toward the lunging giant snake, Subaru fired off a blind barrage of magic.
 
-Flashing with each shot, the flames from the ring missed the witchbeast and blasted apart the cliffside of the ravine battlefield, temporarily cutting off the witchbeast from Subaru and Abel.
+Flashing with each shot, the flames from the ring missed the Witchbeast and blasted apart the cliffside of the ravine battlefield, temporarily cutting off the Witchbeast from Subaru and Abel.
 
 “Hey, Mizelda-san! This thing is—”
 
@@ -604,11 +604,11 @@ What was required was following their rules and winning the Rite of Blood and Li
 
 Snatching victory by dealing a fatal wound seemed like a long shot.
 
-Then there was no choice except to snatch victory without dealing a fatal wound. If this had been the witchbeast’s nest, some underhanded tactic like taking the giant snake’s eggs hostage to force its surrender might have worked, except no such luck.
+Then there was no choice except to snatch victory without dealing a fatal wound. If this had been the Witchbeast’s nest, some underhanded tactic like taking the giant snake’s eggs hostage to force its surrender might have worked, except no such luck.
 
-In that case, the only option left was to target the weak point shared by all witchbeasts.
+In that case, the only option left was to target the weak point shared by all Witchbeasts.
 
-“If we break its horn, a witchbeast submits to whoever broke it. —That’s our only shot.”
+“If we break its horn, a Witchbeast submits to whoever broke it. —That’s our only shot.”
 
 “Your plan?”
 
@@ -722,7 +722,7 @@ His raised sword traced a silver arc, flashing straight toward the twisted horn 
 
 “————Hkk”
 
-It was a hair’s breadth away from severing the horn and robbing the witchbeast of its sense of self.
+It was a hair’s breadth away from severing the horn and robbing the Witchbeast of its sense of self.
 
 The giant snake roared and wrenched its head aside in a last desperate bid to escape the blade. But flailing was still just flailing. That last desperate bid could never work.
 
@@ -748,7 +748,7 @@ Seeing that unfold right before his eyes left no time to think.
 
 Blurting out those words was something he had not done in a very long time.
 
-Yet at the Pleiades Watchtower, Subaru had relived his own past through the Tome of the Dead. To him, the memory of trying to draw witchbeasts to himself that way was as vivid as if it had happened only the other day.
+Yet at the Pleiades Watchtower, Subaru had relived his own past through the Tome of the Dead. To him, the memory of trying to draw Witchbeasts to himself that way was as vivid as if it had happened only the other day.
 
 You could say that was exactly why the idea struck him in that split second.
 
@@ -794,7 +794,7 @@ Planting his foot on the giant snake’s upper jaw, he lunged clumsily forward i
 
 Right before his eyes stood the white horn with the blade buried halfway through it; twisting his whole body into the swing, Subaru slammed his right fist with every ounce of strength he possessed straight onto the pommel of the sword that was one push away from severing the horn.
 
-Of course, Subaru was under no illusion that a bare-knuckled punch from him could sever the thick horn of this witchbeast.
+Of course, Subaru was under no illusion that a bare-knuckled punch from him could sever the thick horn of this Witchbeast.
 
 Yet this was no ordinary punch. —It was a mana-charged blow, magic stone and all.
 

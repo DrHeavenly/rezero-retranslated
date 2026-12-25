@@ -34,15 +34,15 @@ There, Priscilla had given him a cold shoulder harsher than anything imaginable,
 
 The exact reason remained a mystery, yet—
 
-“Al mixed up Ram and Rem’s names, and he was crazy shocked about it himself. When I asked Rem, she said it was her first time meeting him, though.”
+*“Al mixed up Ram and Rem’s names, and he was crazy shocked about it himself. When I asked Rem, she said it was her first time meeting him, though.”*
 
 “So Al-san knew about the two of them one-sidedly? Like, maybe he did his homework on a rival camp in the Royal Selection… or something?”
 
-“You think Al was the one handling proper Royal Selection prep for Priscilla’s camp? I guess the odds aren’t zero, but either way, it doesn’t matter. The point is that Al knows Rem. Which means—”
+*“You think Al was the one handling proper Royal Selection prep for Priscilla’s camp? I guess the odds aren’t zero, but either way, it doesn’t matter. The point is that Al knows Rem. Which means—”*
 
 “Just like all of us, when Al-san sees Rem nee-sama, his *memories* will get scrambled.”
 
-“Bingo. —You might even call it a Flash Remnade.”
+*“Bingo. —You might even call it a Flash Remnade.”*
 
 *Subaru* snapped his fingers without a sound and winked; Petra gave him a thumbs-up right back.
 
@@ -426,7 +426,7 @@ Facing Heinkel, whose breath hitched and whose eyes darted wildly, a hulking fig
 
 None other than the Dragon itself, singled out for attack.
 
-“Hate to say it, but I’m kinda stunned how badly we’re getting walked over here. Really starting to feel what it means to make an enemy of the whole world.”
+*“Hate to say it, but I’m kinda stunned how badly we’re getting walked over here. Really starting to feel what it means to make an enemy of the whole world.”*
 
 Wearing that awe-inspiring form, the Dragon raised a hand to its head in an eerily human gesture.
 

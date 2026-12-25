@@ -1,0 +1,24 @@
+{
+ "agent": "claude-opus-5-6 (coordinator)",
+ "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+ "edits": [
+  {
+   "final": "final_chapters/arc_8/arc08_ch016_final.md",
+   "block": 188,
+   "findings": [
+    "屍人 is “corpse soldier”, not “undead”; ゾンビ stays “zombie”"
+   ],
+   "before": "“According to Mr. Halibel’s investigation, tracing the harm done by the undead in question… or rather, by the zombies, suggests that the incidents were moving gradually toward the Empire. Accordingly, the City-State Alliance, in order to investigate the disturbance within its own borders and to alert your nation—”",
+   "after": "“According to Mr. Halibel’s investigation, tracing the harm done by the corpse soldiers in question… or rather, by the zombies, suggests that the incidents were moving gradually toward the Empire. Accordingly, the City-State Alliance, in order to investigate the disturbance within its own borders and to alert your nation—”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch016_final.md",
+   "block": 273,
+   "findings": [
+    "屍人 is “corpse soldier”, not “undead”; ゾンビ stays “zombie”"
+   ],
+   "before": "“Allow me once more to convey the intentions of Kararagi’s City-State Alliance. In order to stem the devastation wrought by the undead… by these zombies—the City-States wish to extend every possible form of support to the Empire.”",
+   "after": "“Allow me once more to convey the intentions of Kararagi’s City-State Alliance. In order to stem the devastation wrought by the corpse soldiers… by these zombies—the City-States wish to extend every possible form of support to the Empire.”"
+  }
+ ]
+}

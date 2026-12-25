@@ -352,7 +352,7 @@ Subaru agreed with Al there. Priscilla and Yorna were both scary.
 
 Yet the certainty in Abel’s voice made his reasoning seem to have merit. —Besides, thinking back on Yorna yesterday made him feel the same way.
 
-“I too am the mistress of this Demon City. With my own attendants present, I shall speak no falsehood.”
+*“I too am the mistress of this Demon City. With my own attendants present, I shall speak no falsehood.”*
 
 Yes, those were the words Yorna had spoken with that alluring smile. She had specifically promised not to throw away the letter they had delivered without reading it.
 

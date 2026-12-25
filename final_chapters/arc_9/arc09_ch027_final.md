@@ -34,7 +34,7 @@ Talent, sloth, sickness, age—all of it ceased to matter the instant one steppe
 
 Naturally. A sword could not choose its wielder.
 
-Then it was only right and proper that the one who held the sword be allowed no excuses.—No; in this world, there did exist a *sword* that chose its wielder.
+Then it was only right and proper that the one who held the sword be allowed no excuses. —No; in this world, there did exist a *sword* that chose its wielder.
 
 And the wielder of that *sword* was the very one who stood at the pinnacle of a world where excuses did not hold.
 
@@ -46,7 +46,7 @@ Regardless of Wilhelm’s own self-assessment, a battle in which he had displaye
 
 Among all the shinobi Wilhelm had ever faced, she was unquestionably a practitioner of the highest rank.
 
-He could not even imagine how much training the girl had endured to reach such heights, yet the world of combat awarded no prizes for effort.—That was the cruelest thing about the sword.
+He could not even imagine how much training the girl had endured to reach such heights, yet the world of combat awarded no prizes for effort. —That was the cruelest thing about the sword.
 
 Even if one loved the sword above all else, whether the sword answered had nothing whatsoever to do with the depth or magnitude of that love.
 
@@ -54,7 +54,7 @@ Rather, the deeper that love, the greater that love, the worse it cracked the he
 
 Setting that sentiment in a corner of his mind, Wilhelm did not lower his guard even with the outcome decided.
 
-As the girl fell, he saw her body snag on a single surviving thread that had not snapped, leaving her dangling in midair. Blood ran down her inverted frame and dripped away, yet her slender torso had not been cleaved in two.—That was why he stayed on guard.
+As the girl fell, he saw her body snag on a single surviving thread that had not snapped, leaving her dangling in midair. Blood ran down her inverted frame and dripped away, yet her slender torso had not been cleaved in two. —That was why he stayed on guard.
 
 In a battle to the death, neither side had any margin to hold back.
 
@@ -106,7 +106,7 @@ Even so, he could not allow the world to be broken on account of that dark, ragi
 
 —He would thwart Al’s scheme, every last piece of it.
 
-That meant stopping every last person who had joined that scheme and aided Al for whatever reason.—No matter who might be among them.
+That meant stopping every last person who had joined that scheme and aided Al for whatever reason. —No matter who might be among them.
 
 This shinobi girl, too, was one of the cogs that had to be removed from that scheme—
 
@@ -124,7 +124,7 @@ Had she not been hanging upside down, tears might even have accompanied that rem
 
 If that remorse had been aimed solely at the outcome of her battle with Wilhelm, perhaps he would finally have released the last scrap of his vigilance.
 
-It was not. Immediately after the girl’s murmur, a sound rang out.—From overhead, outside the pit.
+It was not. Immediately after the girl’s murmur, a sound rang out. —From overhead, outside the pit.
 
 A heavy thud, like something toppling onto the floor. And right after it—
 
@@ -138,9 +138,9 @@ Rebounding from wall to wall, Wilhelm burst out of the pit—and his eyes went w
 
 Kicking her legs wildly, Felt hung suspended in midair, clawing frantically at her throat with her fingers.
 
-She was strung up by a thread looped around her neck. Yet the thread-wielding girl should have had no strength left for this.—Then Wilhelm spotted a collapsed section of wall in the corner of the room, and understood at once that it was both the source of the sound he had heard and the mechanism that had hoisted Felt into the air.
+She was strung up by a thread looped around her neck. Yet the thread-wielding girl should have had no strength left for this. —Then Wilhelm spotted a collapsed section of wall in the corner of the room, and understood at once that it was both the source of the sound he had heard and the mechanism that had hoisted Felt into the air.
 
-A timed trap: a thread looped around Felt’s neck, rigged so that when a pre-cut slanted section of wall gave way on schedule, it would yank the thread taut and hang her.—That way, regardless of how the battle unfolded, the contraption would trigger independently of whether the girl lived or died, and Felt would be strung up.
+A timed trap: a thread looped around Felt’s neck, rigged so that when a pre-cut slanted section of wall gave way on schedule, it would yank the thread taut and hang her. —That way, regardless of how the battle unfolded, the contraption would trigger independently of whether the girl lived or died, and Felt would be strung up.
 
 “At once—”
 
@@ -152,7 +152,7 @@ Originally, she must have rigged this timed trap so that if her fight with Wilhe
 
 Yet the duel had been decided before the trap could spring, and the girl had suffered wounds too severe to flee.
 
-The trap granted her neither an opening for a surprise blow nor a window to run. In a manner of speaking, Felt had simply been caught in the crossfire and strung up for nothing.—So Wilhelm reasoned.
+The trap granted her neither an opening for a surprise blow nor a window to run. In a manner of speaking, Felt had simply been caught in the crossfire and strung up for nothing. —So Wilhelm reasoned.
 
 Wilhelm’s train of thought in that moment was entirely natural, and no one could fault him for it.
 
@@ -174,7 +174,7 @@ It was not “Save me.”—It was “Run.”
 
 “————”
 
-It came the very moment after Wilhelm’s eyes had clearly caught that.—The colossal arm of the Dragon, smashing straight through the wall of the Barielle villa to strike Wilhelm mercilessly from the side.
+It came the very moment after Wilhelm’s eyes had clearly caught that. —The colossal arm of the Dragon, smashing straight through the wall of the Barielle villa to strike Wilhelm mercilessly from the side.
 
 ***
 
@@ -202,7 +202,7 @@ Normally, liquor was the surest remedy for this ache that was like being lost in
 
 Unhealthy as he knew it was, Heinkel could barely so much as open his eyes to look at things properly unless wrapped in the haze liquor made.
 
-Even so, he could not touch a drop now in search of that numbing stupor.—At long last, the moment might actually have come.
+Even so, he could not touch a drop now in search of that numbing stupor. —At long last, the moment might actually have come.
 
 The moment of his dearest wish, pursued for nearly twenty years, craved and longed for until his very soul cracked.
 
@@ -218,7 +218,7 @@ If that came true, Heinkel would never need to ask anything more of his life—
 
 “I…”
 
-“—Aaah, old man, you gettin’ all gloomy again? Sure feels like that kind of vibe.”
+*“—Aaah, old man, you gettin’ all gloomy again? Sure feels like that kind of vibe.”*
 
 At the voice rising suddenly from right beneath him, Heinkel’s breath caught. Calling out to Heinkel as he kept digging his fingers into his temples was the Divine Dragon, its wings spread wide.
 
@@ -226,21 +226,21 @@ Despite its majestic, overwhelming presence, the Divine Dragon spoke with utter 
 
 At that question from the Divine Dragon—which might or might not have been concern—Heinkel was at a loss for an answer.
 
-Naturally.—For Heinkel, being left alone like this with the Divine Dragon was exactly like a flying dragon or a water dragon having its favorite treat dangled right in front of its nose.
+Naturally. —For Heinkel, being left alone like this with the Divine Dragon was exactly like a flying dragon or a water dragon having its favorite treat dangled right in front of its nose.
 
 To awaken Louanna Astrea from her endless sleep, Heinkel had searched every possible avenue, clinging to magic, curses, Metia, and magic devices alike. Every single one of those hopes had been severed, leaving Heinkel one last hope: Dragon’s Blood.
 
-With that supreme treasure—said to banish every malady and bring fertility even to barren earth—he could wake Louanna.—And right now, it pulsed and asserted its presence so close that Heinkel could reach it merely by drawing his sword.
+With that supreme treasure—said to banish every malady and bring fertility even to barren earth—he could wake Louanna. —And right now, it pulsed and asserted its presence so close that Heinkel could reach it merely by drawing his sword.
 
 Though, of course—
 
 “…Leave me alone. Don’t bother with me.”
 
-“Aw, don’t get all sulky on me. I get that you’re in a hurry, old man, and I know bein’ stuck with me is rough. That’s why I tried to be considerate in my own way, so you’d have a proper brake on you, yeah?”
+*“Aw, don’t get all sulky on me. I get that you’re in a hurry, old man, and I know bein’ stuck with me is rough. That’s why I tried to be considerate in my own way, so you’d have a proper brake on you, yeah?”*
 
 “Considerate? Don’t tell me you mean this.”
 
-“I was gonna say I meant this, yeah—wait, am I not supposed to say that?”
+*“I was gonna say I meant this, yeah—wait, am I not supposed to say that?”*
 
 What the Divine Dragon’s words—spoken so guilelessly it might as well have been tilting its head—referred to was where Heinkel and the dragon currently were: far above the clouds, with the ground lost in the distance below.
 
@@ -248,15 +248,15 @@ Heinkel rode on the Divine Dragon’s back, high, high up in the sky. Perhaps be
 
 It was maintaining an altitude from which there would be no surviving if Heinkel ever drew his sword.
 
-“Even if you gouged out my heart and got hold of the heart’s blood, there’d be no point if we both plummeted to our deaths, right? So even with just the two of us, you can’t lay a finger on me up here, old man. Well? Not a bad idea, huh?”
+*“Even if you gouged out my heart and got hold of the heart’s blood, there’d be no point if we both plummeted to our deaths, right? So even with just the two of us, you can’t lay a finger on me up here, old man. Well? Not a bad idea, huh?”*
 
 “Don’t praise yourself. First of all, nobody calls that considerate or calculating. What if your plan backfires and I draw my sword without caring what happens after…”
 
-“Nah, no way that happens. You’re a decent guy, old man.”
+*“Nah, no way that happens. You’re a decent guy, old man.”*
 
 “Wha—”
 
-“Decent folks can properly think about what’s scary. I’ve seen plenty of people with screws loose in my time, and you just can’t become like them, old man.”
+*“Decent folks can properly think about what’s scary. I’ve seen plenty of people with screws loose in my time, and you just can’t become like them, old man.”*
 
 At the Divine Dragon’s oracle—spouting whatever it pleased without restraint—Heinkel’s mouth opened and closed helplessly, unable to muster an immediate retort.
 
@@ -284,17 +284,17 @@ Still, though Heinkel had never pledged her his loyalty, he had never doubted th
 
 Superb ability, keen foresight, and her beautiful looks as well were all worthy qualities of a queen.
 
-Priscilla had been qualified to become Queen of the Kingdom of Lugunica.—And once that came to pass, she was supposed to grant him permission to use Dragon’s Blood as his reward.
+Priscilla had been qualified to become Queen of the Kingdom of Lugunica. —And once that came to pass, she was supposed to grant him permission to use Dragon’s Blood as his reward.
 
 That hope had scattered in that empire along with Priscilla’s life.
 
-He regretted it from the bottom of his heart.—Both failing to obtain Dragon’s Blood, and never seeing a Kingdom of Lugunica ruled by Priscilla.
+He regretted it from the bottom of his heart. —Both failing to obtain Dragon’s Blood, and never seeing a Kingdom of Lugunica ruled by Priscilla.
 
 And to a crushed Heinkel who had lost all hope, Aldebaran had extended a hand.
 
-If he cooperated, in exchange for making an enemy of the world, he could obtain Dragon’s Blood.—To Heinkel, it had been an offer far too sweet to resist.
+If he cooperated, in exchange for making an enemy of the world, he could obtain Dragon’s Blood. —To Heinkel, it had been an offer far too sweet to resist.
 
-Losing a hope that had drawn right before his eyes, one that should have been his, was agony.—And having the light of hope snuffed out one step from the goal was happening to Heinkel for the second time.
+Losing a hope that had drawn right before his eyes, one that should have been his, was agony. —And having the light of hope snuffed out one step from the goal was happening to Heinkel for the second time.
 
 That helplessness from the first time, when his own foolish blunder had let the chance slip away, was hard to forget.
 
@@ -302,11 +302,11 @@ That was precisely why Heinkel clung so shamelessly to this possibility, swearin
 
 To call that decent—the Divine Dragon’s remark was the height of missing the mark.
 
-“Withdrawn back into your grumpy shell again? Might be rich comin’ from me, but nobody’s gonna love a sulky middle-aged guy, you know?”
+*“Withdrawn back into your grumpy shell again? Might be rich comin’ from me, but nobody’s gonna love a sulky middle-aged guy, you know?”*
 
 “…Bit late to bring that up now.”
 
-“Man, you’re twisted up good. …Well, that’s a real boomerang on me, so I’ll stop there.”
+*“Man, you’re twisted up good. …Well, that’s a real boomerang on me, so I’ll stop there.”*
 
 Even a simple shrug looked absurdly exaggerated on the Divine Dragon’s massive frame.
 
@@ -318,11 +318,11 @@ He was not fool enough to spout some pathetic whine about never having been love
 
 And far from merely failing to repay the affection turned his way, he had betrayed it, walking on through the drizzling mist.
 
-“—. Come to think of it, we don’t get many chances to be alone together, so there’s somethin’ I wanted to double-check with you real quick, old man.”
+*“—. Come to think of it, we don’t get many chances to be alone together, so there’s somethin’ I wanted to double-check with you real quick, old man.”*
 
 “Can’t you just wait in silence?”
 
-“I’m the type who can’t stand quiet. Maybe ’cause I always had a chatterbox stuck to my side.”
+*“I’m the type who can’t stand quiet. Maybe ’cause I always had a chatterbox stuck to my side.”*
 
 The Divine Dragon’s true nature was a complete unknown, yet it did not volunteer much, and Heinkel had no desire to ask much. Either way, once this business was finished, he was going to have it die so he could claim its heart’s blood. There was no need to pile on reasons to feel guilty.
 
@@ -332,35 +332,35 @@ Talking about something else might at least distract him a little from this head
 
 “So? What does the august Divine Dragon wish to ask of me?”
 
-“Yeah, nothin’ big—just, you’re crazy durable, aren’t you, old man? I was wonderin’ if you actually know why you’re that tough.”
+*“Yeah, nothin’ big—just, you’re crazy durable, aren’t you, old man? I was wonderin’ if you actually know why you’re that tough.”*
 
 “————”
 
-“Huh? Did I just do somethin’?”
+*“Huh? Did I just do somethin’?”*
 
 At the Divine Dragon’s feigned innocence, Heinkel ground his teeth in bitter irritation.
 
-The sharper spike in his headache proved his hope of a moment ago had missed the mark.—He had hoped the subject would change, and this was proof that it had not.
+The sharper spike in his headache proved his hope of a moment ago had missed the mark. —He had hoped the subject would change, and this was proof that it had not.
 
 “————”
 
 Falling silent, Heinkel looked down at his open palm and let out a breath.
 
-The Divine Dragon’s question was about Heinkel’s body. It was his own body, naturally. He was aware of its abnormality, and he knew the reason for it well enough.—Among the many sins Heinkel had committed, this was the punishment for one of the heaviest.
+The Divine Dragon’s question was about Heinkel’s body. It was his own body, naturally. He was aware of its abnormality, and he knew the reason for it well enough. —Among the many sins Heinkel had committed, this was the punishment for one of the heaviest.
 
-Louanna Astrea’s unbroken sleep.—That had unquestionably been the beginning of the fracture in House Astrea, Heinkel included, yet what had made it decisive was the event fifteen years ago.
+Louanna Astrea’s unbroken sleep. —That had unquestionably been the beginning of the fracture in House Astrea, Heinkel included, yet what had made it decisive was the event fifteen years ago.
 
-Theresia van Astrea’s sortie in the White Whale subjugation, the change of Sword Saints brought about by the transfer of the Divine Protection of the Sword Saint in the midst of that battle, and Theresia’s death.—And the trigger for it all: the kidnapping of the daughter of Ford Lugunica, the King’s younger brother.
+Theresia van Astrea’s sortie in the White Whale subjugation, the change of Sword Saints brought about by the transfer of the Divine Protection of the Sword Saint in the midst of that battle, and Theresia’s death. —And the trigger for it all: the kidnapping of the daughter of Ford Lugunica, the King’s younger brother.
 
-The unforgivable betrayal Heinkel had committed on the night of that incident, and the worst of failures, which had rendered that betrayal meaningless.—Heaven’s retribution for it was Heinkel as he was now.
+The unforgivable betrayal Heinkel had committed on the night of that incident, and the worst of failures, which had rendered that betrayal meaningless. —Heaven’s retribution for it was Heinkel as he was now.
 
 “Why on earth would I go out of my way to confess that to you…”
 
-“Oh, that’s how we’re playin’ it? What if I threaten to tattle to the other me that you’re bein’ uncooperative, old man, and get the deal called off?”
+*“Oh, that’s how we’re playin’ it? What if I threaten to tattle to the other me that you’re bein’ uncooperative, old man, and get the deal called off?”*
 
 “You—!”
 
-“Kiddin’, kiddin’. Everybody’s got fifty or a hundred things they don’t wanna talk about. Me and you both, old man.”
+*“Kiddin’, kiddin’. Everybody’s got fifty or a hundred things they don’t wanna talk about. Me and you both, old man.”*
 
 “…A hundred’s a bit much.”
 
@@ -378,13 +378,13 @@ Sensing a faint shift in the air, Heinkel put the question to the Divine Dragon.
 
 And then—
 
-“—Hang on tight, old man!”
+*“—Hang on tight, old man!”*
 
 “Gwah—?!”
 
 The next instant, a violent blast of wind slammed down from directly above, pinning Heinkel flat against the Divine Dragon’s back in a forced prostration. Before he could even gasp at the sudden impact, the Divine Dragon dove straight down with Heinkel still plastered to its back, piercing through the sky above the Royal Capital.
 
-Lying hidden above the clouds while Aldebaran tackled the Prison Tower had all gone to waste.—Which meant a need to reveal itself had arisen.
+Lying hidden above the clouds while Aldebaran tackled the Prison Tower had all gone to waste. —Which meant a need to reveal itself had arisen.
 
 At a speed that did not allow Heinkel even to lift his head, the Divine Dragon reached its destination. The raging dragon’s forelimb swung out, smashing straight through a building’s wall with a tremendous crash.
 
@@ -392,13 +392,13 @@ Both the reason for this sudden outrage and its aim were completely unclear.
 
 All that was certain was that the building struck by the appalling calamity of the Divine Dragon’s blow lay brutally wrecked, and the dragon’s claws had smashed everything inside to pieces, sparing nothing—
 
-“—No way!”
+*“—No way!”*
 
 That voice, bursting from the mouth of the Divine Dragon that had just wrought merciless destruction, was pure astonishment.
 
 Narrowing its golden eyes, the Divine Dragon peered into the building where it had thrust its arm, voicing its shock at the outcome of its ruthless blow.
 
-Small wonder.—The Divine Dragon’s claws, sharper and harder than virtually any blade in the world, had been severed, sheared away, and turned into particles.
+Small wonder. —The Divine Dragon’s claws, sharper and harder than virtually any blade in the world, had been severed, sheared away, and turned into particles.
 
 And the one who had done it was, of all people—
 
@@ -414,11 +414,11 @@ It was none other than Wilhelm van Astrea, the Sword Devil.
 
 Mindful of the numbness in both arms from parrying and barely turning aside the dragon’s claws, Wilhelm spoke thus to Felt, who had warned him of the approaching threat.
 
-Felt, suspended in midair with a thread around her neck.—Even with her own life in danger, she had not begged Wilhelm for help, but had ordered him to brace himself.
+Felt, suspended in midair with a thread around her neck. —Even with her own life in danger, she had not begged Wilhelm for help, but had ordered him to brace himself.
 
 Thanks to that, he had managed to assume a defensive stance by a hair’s breadth.
 
-“Hey, even if you made it in time, nobody’s supposed to be able to stop that!”
+*“Hey, even if you made it in time, nobody’s supposed to be able to stop that!”*
 
 The one that raised its voice at this sentiment of Wilhelm’s was the colossal form standing outside the villa—an absolute powerhouse whose terrifying yet mystical presence made many fall prostrate at the mere sight of it.
 
@@ -434,7 +434,7 @@ Felt’s escape without Wilhelm’s aid had been no coincidence.
 
 “Could it be you came to rescue Lady Felt?”
 
-“In my position it’s kinda hard to say yes or no, but if I say yes right here, does that mean Felt-chan officially joins us on Team Traitor?”
+*“In my position it’s kinda hard to say yes or no, but if I say yes right here, does that mean Felt-chan officially joins us on Team Traitor?”*
 
 “I ain’t on your side. Still, no doubt you flew in here to save my neck…”
 
@@ -446,17 +446,17 @@ Even so—
 
 “It appeared to be a bitter choice for her. After all, your coming here means…”
 
-“Means I can’t back up the other me over there.”
+*“Means I can’t back up the other me over there.”*
 
-“Indeed.—By the way, your manner of speech has changed considerably. You seem an entirely different person—no, a different dragon—from the one who cast a glance my way some forty years ago.”
+“Indeed. —By the way, your manner of speech has changed considerably. You seem an entirely different person—no, a different dragon—from the one who cast a glance my way some forty years ago.”
 
-“They say if you don’t see a man for three days, you ought to look at him with fresh eyes. Forty years is a hell of a long time. Summer works magic on a girl, Gramps.”
+*“They say if you don’t see a man for three days, you ought to look at him with fresh eyes. Forty years is a hell of a long time. Summer works magic on a girl, Gramps.”*
 
 “I see.”
 
 Though he replied with those words, it was hardly a convincing explanation for Volcanica’s change. Still, Wilhelm had no time here to pursue that shift in demeanor.
 
-There was a more urgent matter.—Volcanica, who had burst in upon them, was not alone. The Dragon carried someone else upon its back. That the rider had kept silent until now and tried to hide their presence was not to take Wilhelm by surprise, but rather—
+There was a more urgent matter. —Volcanica, who had burst in upon them, was not alone. The Dragon carried someone else upon its back. That the rider had kept silent until now and tried to hide their presence was not to take Wilhelm by surprise, but rather—
 
 “—Can you not even show your face before me, Heinkel?”
 
@@ -480,7 +480,7 @@ However—
 
 “Do you truly believe Lord Al—no, that traitor Al—will keep his word? That man is betraying what was left behind by the mistress he served, Lady Priscilla Barielle, and deceiving even those around him who worried for him, all to set this scheme in motion. Why on earth would he grant your wish alone?”
 
-“Hey, look, I get why you’d be suspicious, all right? Still, ain’t that a little too one-sided—”
+*“Hey, look, I get why you’d be suspicious, all right? Still, ain’t that a little too one-sided—”*
 
 “Venerable Dragon of Lugunica, I am not speaking to you.”
 
@@ -514,7 +514,7 @@ Beneath Wilhelm’s mounting questions, the figure on the Dragon’s back—Hein
 
 Where had the momentum of his outburst a moment ago gone? His deflation was plain to see. Nor was it anything new for Heinkel to shrink before Wilhelm.
 
-It had been that way for a long, long time.—Ever since before he swore to become a knight and was entrusted with Astrea, Wilhelm’s beloved sword.
+It had been that way for a long, long time. —Ever since before he swore to become a knight and was entrusted with Astrea, Wilhelm’s beloved sword.
 
 “No mistake about it—the old guy’s after Dragon’s Blood so he can wake up his sleeping wife.”
 
@@ -528,11 +528,11 @@ Answering Wilhelm’s question in place of Heinkel, who hung his head unable to 
 
 Though she had been dragged into this and made a victim herself, there was no anger in Felt’s reply. In that dignified way of looking at things, Wilhelm saw the unmistakable caliber of a ruler.
 
-Without question, Felt too, just like Crusch, was one of the five chosen by the Dragon Tablet.—And yet, for that very Divine Dragon to stand in their way like this…
+Without question, Felt too, just like Crusch, was one of the five chosen by the Dragon Tablet. —And yet, for that very Divine Dragon to stand in their way like this…
 
 “Descending to the ground like this and swinging your claws without mercy—many must already have witnessed it. The foundations of the Dragonfriend Kingdom are shaking. Are you aware of that?”
 
-“Yeah, I feel bad about it. Truly, I do. Still, even if the Dragonfriend Kingdom goes back to being the Lion Kingdom, that’s a hell of a lot better than the world gettin’ wrecked.”
+*“Yeah, I feel bad about it. Truly, I do. Still, even if the Dragonfriend Kingdom goes back to being the Lion Kingdom, that’s a hell of a lot better than the world gettin’ wrecked.”*
 
 “I would say your treason is grave enough to break the world on its own.”
 
@@ -542,11 +542,11 @@ That tremor might crack the Kingdom’s precarious foundations, and the resultin
 
 “Even with a transcendent Dragon among you, this is not a matter for a mere handful of people to decide. Still more inexcusable that an immature fool who can see no further than his own feet should be counted among that handful.”
 
-“Hey, it’s a miraculous oracle with the venerable Dragon right in the mix, you know?”
+*“Hey, it’s a miraculous oracle with the venerable Dragon right in the mix, you know?”*
 
 “Then, just as you once did, save the multitudes of suffering, gasping people right here and now. And with them, let far greater numbers save the world together. If you cannot do that—”
 
-“And if I can’t?”
+*“And if I can’t?”*
 
 “—Then I have no choice but to regard you, too, as having been led astray by sweet words, just like my foolish son.”
 
@@ -554,7 +554,7 @@ So saying, Wilhelm adjusted his grip on his twin swords, raising them to face Di
 
 The numbness from turning aside that first strike had left his hands. Yet if a single exchange had done that much, three would see his blades wrenched away. He would have to evade completely—or parry with far greater precision.
 
-“Don’t move, Little Miss Felt. I ain’t confident I can manage a soft touch.”
+*“Don’t move, Little Miss Felt. I ain’t confident I can manage a soft touch.”*
 
 “Not sure I’m in the mood to listen anymore. Ever since Old Man Rom tried to pull a fast one on me, I’ve had a whole lot of pent-up steam.”
 
@@ -564,9 +564,9 @@ The numbness from turning aside that first strike had left his hands. Yet if a s
 
 Shouting that, Felt glared at Wilhelm and Volcanica in turn and stuck out her tongue.
 
-Sparing her only the barest fraction of his attention, Wilhelm focused on Volcanica’s every movement. The Dragon, too, had rushed here to rescue the shinobi girl. Its figure had already been sighted; as time passed, the uproar would spread and leave it unable to move freely.—Here too, it would be a short, decisive battle.
+Sparing her only the barest fraction of his attention, Wilhelm focused on Volcanica’s every movement. The Dragon, too, had rushed here to rescue the shinobi girl. Its figure had already been sighted; as time passed, the uproar would spread and leave it unable to move freely. —Here too, it would be a short, decisive battle.
 
-“For the record, I’m still a legendary dragon, y’know? Shouldn’t you be lookin’ for an option besides throwin’ down?”
+*“For the record, I’m still a legendary dragon, y’know? Shouldn’t you be lookin’ for an option besides throwin’ down?”*
 
 “Unfortunately, I was just thinking that I must once more surpass a legend. My apologies for using you so conveniently, but I must ask you to indulge me.”
 
@@ -602,13 +602,13 @@ And then—
 
 The guileless words of a young child who had just inherited the right to draw the Dragon Sword along with the Divine Protection.
 
-Recalling that day’s regret in full detail, Wilhelm opened his eyes and looked upon the Dragon.—The Divine Dragon who, as it had said itself, stood among legends and had once saved the Kingdom.
+Recalling that day’s regret in full detail, Wilhelm opened his eyes and looked upon the Dragon. —The Divine Dragon who, as it had said itself, stood among legends and had once saved the Kingdom.
 
 In a crisis threatening the Kingdom’s survival, with so many hearts thrown into turmoil, he knew it was improper.
 
-Yet just as the Kingdom and the world had to be saved, Wilhelm had a vital duty he had to fulfill with his sword.—A vital duty that could only be fulfilled by the sword.
+Yet just as the Kingdom and the world had to be saved, Wilhelm had a vital duty he had to fulfill with his sword. —A vital duty that could only be fulfilled by the sword.
 
-Because Wilhelm knew no other way.—No other way to return the Sword Saint to being a human being.
+Because Wilhelm knew no other way. —No other way to return the Sword Saint to being a human being.
 
 Therefore, demanding of this sword the same strength it had once held—no, strength greater than it had ever held—he would challenge even the Dragon. All to surpass the legend that awaited beyond, the legend that rewrote legends.
 
@@ -616,4 +616,4 @@ Therefore, demanding of this sword the same strength it had once held—no, stre
 
 “—Divine Dragon Volcanica.”
 
-With their names declared, both moved at once.—Flash of steel and dragon’s claw left sound behind.
+With their names declared, both moved at once. —Flash of steel and dragon’s claw left sound behind.

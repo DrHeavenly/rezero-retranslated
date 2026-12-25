@@ -120,7 +120,7 @@ Whatever Aldebaran thought, the fact remained that Petra was standing right here
 
 Not only had her mind survived the shock of reading the Tome of the Dead, she had gone so far as to commit the reckless act of housing a Witch Factor in her own body to stop Aldebaran. Or perhaps the experience of reading the Tome of the Dead was precisely what had driven Petra to such extremes.
 
-“No one can defeat the you that I created.”
+*“No one can defeat the you that I created.”*
 
 The Witch’s words flashing across his mind were meant to steel Aldebaran, never to make him arrogant and trip him up.
 
@@ -150,7 +150,7 @@ These were the Aldebusters, reorganized for the final battle with Al once the fi
 
 Petra could not help feeling gratitude and admiration that so many had stayed with a team reorganized without a moment to catch their breath right after that fierce battle. Yet that was in no way meant to belittle those who could not keep up with the reorganized unit.
 
-“Can’t push Otto or Meili any harder than we already have, after all.”
+*“Can’t push Otto or Meili any harder than we already have, after all.”*
 
 Just as Imaginary Subaru said, Otto and Meili—both of whom had been decisive in the fight against Gluttony—were inevitably out of the fight: Otto, of course, having had his *memories* eaten, and Meili severely drained from overusing her Divine Protection to stop the Black Serpent.
 
@@ -164,11 +164,11 @@ Honestly, the way Meili let herself be persuaded once Subaru was brought up had 
 
 Besides, Meili also had the task of keeping watch for the Black Serpent that Gluttony had summoned and that had vanished after the battle. Petra felt sorry that she couldn’t go so far as to let her rest completely.
 
-“All we can do is have whoever can cover a spot cover it. Though there’s also that crazy guy jumping into a war zone even without his memories.”
+*“All we can do is have whoever can cover a spot cover it. Though there’s also that crazy guy jumping into a war zone even without his memories.”*
 
 “It really is amazing. It makes you realize Otto-san is just like that even without his memories.”
 
-“Must be his natural temperament. Maybe he’s a risk junkie.”
+*“Must be his natural temperament. Maybe he’s a risk junkie.”*
 
 Memories or no memories, if the man himself heard that, he would surely shoot back, “Could you please not say things that make me sound so disreputable?!”—though he could hardly blame them for thinking so.
 
@@ -178,7 +178,7 @@ Even so—
 
 “We’re the ones who are going to win, Subaru.”
 
-“Yeah, let’s go win this. So that nothing we’ve built up to this point goes to waste.”
+*“Yeah, let’s go win this. So that nothing we’ve built up to this point goes to waste.”*
 
 ***
 
@@ -200,7 +200,7 @@ Using the ice anchor Emilia had driven in as a landmark, Petra had brought the A
 
 Honestly, the fact that Emilia and Rem were nowhere to be seen—and that Al’s attendant *kunoichi*, who had been dragged out unexpectedly, was missing too—remained an unavoidable source of anxiety, yet—
 
-“Al’s got no reason to lift his no-kill rule.”
+*“Al’s got no reason to lift his no-kill rule.”*
 
 Taking comfort in that meant expecting a little too much of their opponent’s ability and creed.
 
@@ -216,7 +216,7 @@ The reason was a slab of stone that had sprung out of nowhere directly across hi
 
 Coming next were three fighters: Ram, along with Flam and Grassis.
 
-“What a coincidence—it’s the pink-haired sisters! Now, how’s this gonna play out?!”
+*“What a coincidence—it’s the pink-haired sisters! Now, how’s this gonna play out?!”*
 
 ***
 
@@ -398,7 +398,7 @@ Hidden behind his iron helmet, Al’s eyes could not be seen—yet their eyes me
 
 Somehow, Al knew Witch Factors even better than Petra did.
 
-“Petra!!”
+*“Petra!!”*
 
 “Flower Eight, Witch!!”
 
@@ -414,7 +414,7 @@ His shoulders heaving, Al stood back at square one with the distance between the
 
 Yet Petra felt no sense of triumph whatsoever.
 
-“Petra, what Al just said…”
+*“Petra, what Al just said…”*
 
 “I know. …He really is able to redo things.”
 
@@ -426,11 +426,11 @@ Garfiel’s opening strike, the coordinated assault of Ram with Flam and Grassis
 
 And all of it by threading the one and only optimal path there was.
 
-“Our thought compression can pull off kinda similar results, sure, but…”
+*“Our thought compression can pull off kinda similar results, sure, but…”*
 
 “All that does is let us think as hard as we can until we find the right answer. It’s still a little different from your power, Subaru, or Al-san’s.”
 
-“…By rights, I oughta be this strong too, huh.”
+*“…By rights, I oughta be this strong too, huh.”*
 
 *Subaru* scratched his head, then hung it at how pathetic he was. But Petra did not think so at all.
 
@@ -442,7 +442,7 @@ Even as she thought that—
 
 As far as Petra knew, Al’s strength as a fighter was only passable—nowhere near Ram or Garfiel, and probably not even a match for Heinkel. Despite that, Al had toyed with the Aldebusters single-handedly and nearly put them in check.
 
-“Not just ten times—he might’ve repeated it twenty times.”
+*“Not just ten times—he might’ve repeated it twenty times.”*
 
 “…It might be even more than that.”
 
@@ -460,7 +460,7 @@ A being who had numbed even the living instinct to fear *death* and keep it at b
 
 To surpass that absoluteness, they too had to pay a commensurate price.
 
-“Petra.”
+*“Petra.”*
 
 “It’s all right, Subaru. …I’m all right.”
 

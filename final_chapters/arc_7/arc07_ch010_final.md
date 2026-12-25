@@ -8,7 +8,7 @@ Surely this insolent man was the very same one who had pointed Subaru the way an
 
 Subaru had been laid on the bare dirt inside a wooden cage. His arms and legs were a mess, and so was the rest of him. His thread of fate had evidently continued unbroken.
 
-He had led Todd and the other imperial soldiers into the forest, used his own miasma as bait to draw out a witchbeast, and tried to seize the opening while it attacked them to make his escape—
+He had led Todd and the other imperial soldiers into the forest, used his own miasma as bait to draw out a Witchbeast, and tried to seize the opening while it attacked them to make his escape—
 
 “And after that, I…”
 
@@ -94,13 +94,13 @@ When Subaru thought back, he realized he’d been stabbed with the very knife th
 
 In any case—
 
-“I left Rem behind at the imperial encampment… If I don’t get back before the imperial soldiers I sicced the witchbeast on in the forest return to camp, Rem’s gonna…”
+“I left Rem behind at the imperial encampment… If I don’t get back before the imperial soldiers I sicced the Witchbeast on in the forest return to camp, Rem’s gonna…”
 
 There was precious little time before Todd and the others made it out of the forest, returned to the encampment, and delivered their full report.
 
-When the giant snake had smashed their formation, Jamal and the rest had naturally prioritized dealing with the witchbeast. Yet out of everyone there, Todd alone had prioritized killing Subaru.
+When the giant snake had smashed their formation, Jamal and the rest had naturally prioritized dealing with the Witchbeast. Yet out of everyone there, Todd alone had prioritized killing Subaru.
 
-In all likelihood, Todd had figured out that it was Subaru who had drawn the witchbeast in. And right then and there, Todd had moved to dispose of him immediately so that Subaru could not call a second one. That split-second judgment and ability to act on it could not be underestimated—and must never be underestimated.
+In all likelihood, Todd had figured out that it was Subaru who had drawn the Witchbeast in. And right then and there, Todd had moved to dispose of him immediately so that Subaru could not call a second one. That split-second judgment and ability to act on it could not be underestimated—and must never be underestimated.
 
 Subaru had tried to emphasize how thin his connection to Rem and the child was, hoping to leave the impression that nothing about him could be pried out of them, yet—
 
@@ -290,7 +290,7 @@ He started to say that he could mediate and set up a place for talks, then shut 
 
 True, if that were possible, fighting between the imperial soldiers and the People of Shudraq might be averted, yet there was no way Subaru could broker that anymore.
 
-In the eyes of Todd and his men, Subaru was the culprit who had lured them into a witchbeast trap. There was no chance they would ever trust him, and expecting it after that would be asking far too much.
+In the eyes of Todd and his men, Subaru was the culprit who had lured them into a Witchbeast trap. There was no chance they would ever trust him, and expecting it after that would be asking far too much.
 
 Subaru had put Rem on one side of the scales and Todd and his men on the other, plain and simple.
 
@@ -438,13 +438,13 @@ He could plead with all the sincerity and desperation in the world, but unless h
 
 At Subaru’s words, Abel’s breath caught slightly for the first time.
 
-Flames loosed upon the forest—that was what had happened once Todd learned of the witchbeasts lurking in the woods. Last time, merely hearing Subaru’s account had been enough for the imperial army to choose to burn the Buddheim Jungle to the ground.
+Flames loosed upon the forest—that was what had happened once Todd learned of the Witchbeasts lurking in the woods. Last time, merely hearing Subaru’s account had been enough for the imperial army to choose to burn the Buddheim Jungle to the ground.
 
 If they’d confirmed its presence for themselves, it was hard to see how the jungle could escape being burned this time, either.
 
 “…It’s a different story if Todd and his men all got wiped out, though.”
 
-The moment he had chosen to sic a witchbeast on them, he had weighed that possibility in full.
+The moment he had chosen to sic a Witchbeast on them, he had weighed that possibility in full.
 
 A plan that drew in a foe that might kill Todd and his men was no different from indirect murder. Subaru had carried out the decoy plan knowing that full well, and people might genuinely have died back there.
 
@@ -454,13 +454,13 @@ Yet while he would carry that revulsion and guilt over taking life for the rest 
 
 “————”
 
-Roughly twenty personnel, and a lack of experience fighting witchbeasts.
+Roughly twenty personnel, and a lack of experience fighting Witchbeasts.
 
 Even so, factoring in Todd’s quick judgment and Jamal’s unexpected readiness to act, hoping that a single giant snake had wiped out Todd’s entire unit for him was wishful thinking beyond reason.
 
 Naturally, he had to assume Todd and the others had survived and would withdraw from the forest and return to the encampment.
 
-Once back at camp, Todd and his men would report Subaru’s betrayal and the presence of the witchbeast. Depending on how things went, the one detail of Subaru’s story they might still credit was that he was one of the People of Shudraq, and from that they might conclude that the tribe had taken hostile action against them.
+Once back at camp, Todd and his men would report Subaru’s betrayal and the presence of the Witchbeast. Depending on how things went, the one detail of Subaru’s story they might still credit was that he was one of the People of Shudraq, and from that they might conclude that the tribe had taken hostile action against them.
 
 If that happened, then naturally the imperial soldiers would set fire to the forest without hesitation, just as last time, to keep their own losses to a minimum. —The People of Shudraq would likely burn.
 

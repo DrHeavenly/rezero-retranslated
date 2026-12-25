@@ -10,15 +10,15 @@ At once, his opponent collapsed without so much as a cry. Catching the falling b
 
 Grumbling thus, the white-haired, white-browed old man—Olbart—held the downed foe in his left arm alone and lightly tapped the castle wall beside him with the tip of his toe. At that, the stone wall rippled like the surface of water where he had struck it, swallowing the enemy’s body as he shoved it in and closing right back over it.
 
-Fortunately, zombies didn’t seem to die even without breathing, so he could bury them in a wall without killing them.
+Fortunately, corpse soldiers didn’t seem to die even without breathing, so he could bury them in a wall without killing them.
 
 Their hearts weren’t beating, so no blood flowed either. Even if you killed one, you only had to sweep up the shattered fragments with a broom, making cleanup nice and easy when disposing of them.
 
 “Problem is, everything else about ’em is no good at all. When some of the bastards get right back up the second they die, killing ’em carelessly might just pile on more trouble.”
 
-Among the traits of the zombies they faced, the one Olbart regarded as most dangerous was the revival of defeated enemies.
+Among the traits of the corpse soldiers they faced, the one Olbart regarded as most dangerous was the revival of defeated enemies.
 
-Not because being revived over and over would break the spirit of even battle-hungry imperial soldiers—the problem was that a zombie revived after being killed retained its memories from before it died.
+Not because being revived over and over would break the spirit of even battle-hungry imperial soldiers—the problem was that a corpse soldier revived after being killed retained its memories from before it died.
 
 That let the enemy instantly share any and all information in exchange for a replaceable life.
 
@@ -30,15 +30,15 @@ Normally you killed them to prevent information from being passed along; having 
 
 Harassment was supposed to be a shinobi’s bread and butter, yet this was putting him right out of business.
 
-According to the tests carried out during the delaying actions of the retreat from the imperial capital to the fortress city, inside a zombie lived something called a *core bug*, which served as its vital spot and was apparently the source of its revival. Some zombies regenerated even after losing their heads, and that was because the core bug hadn’t been killed.
+According to the tests carried out during the delaying actions of the retreat from the imperial capital to the fortress city, inside a corpse soldier lived something called a *core bug*, which served as its vital spot and was apparently the source of its revival. Some corpse soldiers regenerated even after losing their heads, and that was because the core bug hadn’t been killed.
 
-To top it off, the source of the core bugs’ power was said to be the Great Spirit, the Boulder, meaning that if too many zombies were killed along with their core bugs, a drained Muspel would no longer be able to hold up the Empire’s land.
+To top it off, the source of the core bugs’ power was said to be the Great Spirit, the Boulder, meaning that if too many corpse soldiers were killed along with their core bugs, a drained Muspel would no longer be able to hold up the Empire’s land.
 
-Therefore, Olbart was, at great pains, sticking strictly to a *no-killing* policy against the zombies.
+Therefore, Olbart was, at great pains, sticking strictly to a *no-killing* policy against the corpse soldiers.
 
-The zombie he had just buried in the wall had likewise been robbed of its mobility and neutralized by accurately striking its pressure points, the vital spots of the human body. In that fashion, Olbart had buried around fifty zombies in the walls—and even if their frames and insides were papier-mâché fakes, he was relieved that pressure points still worked on them as vital spots.
+The corpse soldier he had just buried in the wall had likewise been robbed of its mobility and neutralized by accurately striking its pressure points, the vital spots of the human body. In that fashion, Olbart had buried around fifty corpse soldiers in the walls—and even if their frames and insides were papier-mâché fakes, he was relieved that pressure points still worked on them as vital spots.
 
-Still, compared to the sheer, staggering number of zombies, that was only a drop in the bucket.
+Still, compared to the sheer, staggering number of corpse soldiers, that was only a drop in the bucket.
 
 “Telling imperial folk, whose best subject is killing and being killed, not to die and not to kill—that’s just cruel, ain’t it.”
 
@@ -68,7 +68,7 @@ To keep that from happening, Olbart was exercising the utmost caution in every m
 
 That was the plan adopted for the final phase of the war against the Great Disaster, and it could be called the best possible move, one to which Olbart, to say nothing of Vincent, had no objection.
 
-The zombies outnumbered the entire imperial army, and even if they fought a war of attrition, it would only whittle away the Boulder’s life and shorten the Empire’s lifespan—a thoroughly underhanded trap.
+The corpse soldiers outnumbered the entire imperial army, and even if they fought a war of attrition, it would only whittle away the Boulder’s life and shorten the Empire’s lifespan—a thoroughly underhanded trap.
 
 It was obvious to anyone’s eyes that they had to force a swift conclusion.
 
@@ -92,7 +92,7 @@ Olbart wasn’t fool enough to provoke Cecilus carelessly either.
 
 In any case, given the low odds, Olbart put retrieving the swords on the back burner.
 
-Ideally, he would pinpoint Sphinx’s location and take the ringleader into custody. If he could manage that, then with the power of that eccentric boy who’d been shrunk yet didn’t want to change back—Schwarz—and the girl with him, they could even destroy the zombies, souls and all.
+Ideally, he would pinpoint Sphinx’s location and take the ringleader into custody. If he could manage that, then with the power of that eccentric boy who’d been shrunk yet didn’t want to change back—Schwarz—and the girl with him, they could even destroy the corpse soldiers, souls and all.
 
 Bringing that about was the most desirable conclusion to this war against the Great Disaster.
 
@@ -120,7 +120,7 @@ Just bringing back this piece of information was more than enough to justify Olb
 
 If so, that keen eye was both reassuring and a future threat.
 
-The Kingdom and the City-States were cooperating for now, yet there was no telling what attitude they would take toward the Empire once the zombie Great Disaster was stopped in its tracks.
+The Kingdom and the City-States were cooperating for now, yet there was no telling what attitude they would take toward the Empire once the Great Disaster of corpse soldiers was stopped in its tracks.
 
 After all, when that time came, Chisha would no longer be at Vincent’s side.
 
@@ -170,7 +170,7 @@ To go out in a blaze of glory at the end of his life, he had thought taking the 
 
 “When the foe is ruin itself, there’s no point in turning traitor.”
 
-With the enemy being the Great Disaster—an army of zombies whose aim was the destruction of the Vollachian Empire—Olbart’s scheme had no choice but to crumble away, fleeting and fragile.
+With the enemy being the Great Disaster—an army of corpse soldiers whose aim was the destruction of the Vollachian Empire—Olbart’s scheme had no choice but to crumble away, fleeting and fragile.
 
 Olbart wanted to leave his name in imperial history.
 
@@ -208,9 +208,9 @@ At the Witch’s handiwork sitting inside that utterly transformed hall, the shi
 
 —That thing’s soul had already lost sight of its original form and been torn to shreds.
 
-Called back to the earth by forbidden arts, wretched captive souls brought to submit to the banner meant to destroy the very Empire to which they had once belonged—such was the plight of the zombies.
+Called back to the earth by forbidden arts, wretched captive souls brought to submit to the banner meant to destroy the very Empire to which they had once belonged—such was the plight of the corpse soldiers.
 
-To a greater or lesser degree, the zombies had their mental structures tampered with, altered from how they had been in life. Otherwise, the resurrected dead would surely not all have ended up aiding in the Empire’s destruction.
+To a greater or lesser degree, the corpse soldiers had their mental structures tampered with, altered from how they had been in life. Otherwise, the resurrected dead would surely not all have ended up aiding in the Empire’s destruction.
 
 The degree of tampering ranged from light to heavy, yet the heavier the burden placed on their original nature, the more obedient they became to orders—at the risk of being unable to bring out their true strength.
 
@@ -220,7 +220,7 @@ In fact, with skilled fighters like the Emperor of Thorns and the Magic-Bullet M
 
 Had even those mighty warriors been fashioned into docile puppets, they would have made a pathetic showing, unable to bring out even half their true power.
 
-In any event, aside from those few exceptionally mighty warriors and beings like Lamia Godwin, who had taken the initiative in showing a willingness to cooperate with the Witch, the souls of the zombies were ruthlessly toyed with.
+In any event, aside from those few exceptionally mighty warriors and beings like Lamia Godwin, who had taken the initiative in showing a willingness to cooperate with the Witch, the souls of the corpse soldiers were ruthlessly toyed with.
 
 No matter what wishes they had held in life, no matter how noble a warrior they had been, no matter what they had cherished, all of it was trampled underfoot and exploited.
 
@@ -230,7 +230,7 @@ That thing, too, could be no exception.
 
 Robbed of its free will, reduced to an existence used up and discarded as a tool for fighting, even when it tasted *death* time and again, its soul was summoned once more, reviving in a new vessel of earth.
 
-Sadly enough, that thing had matched the conditions the Witch had set for turning someone into a zombie all too well.
+Sadly enough, that thing had matched the conditions the Witch had set for turning someone into a corpse soldier all too well.
 
 Moderately high skill, a more-than-average obsession with battle, no drop in combat utility even when turned into a docile puppet, and fierce regret and hatred seared into its final moments—
 
@@ -262,7 +262,7 @@ Did not kn—
 
 “Izmail!”
 
-“Iaaiau”
+“Ih-ah-ah-ih-ah-uh.”
 
 Doubt bred stagnation in its thoughts, and every one of its many arms and legs meant for killing had stopped dead. Threading through that opening, an outstretched hand brushed across its thin, flat torso and skimmed something away.
 
@@ -302,21 +302,21 @@ And then—
 
 “—Izmail the Great Eye.”
 
-With a sharp gleam in his eyes, Abel fixed his gaze on the monstrously transformed zombie and called its name.
+With a sharp gleam in his eyes, Abel fixed his gaze on the monstrously transformed corpse soldier and called its name.
 
-For a split second, Subaru thought *no way*, yet he had decided from the start that if Abel called out a zombie’s name here in the imperial capital, he would trust it completely. In fact, up until now, Abel had never once gotten a zombie’s name wrong.
+For a split second, Subaru thought *no way*, yet he had decided from the start that if Abel called out a corpse soldier’s name here in the imperial capital, he would trust it completely. In fact, up until now, Abel had never once gotten a corpse soldier’s name wrong.
 
 Even so—
 
 “Izmail!”
 
-“Iaaiau”
+“Ih-ah-ah-ih-ah-uh.”
 
 At the end of their joined hands, Spica, all but swung around and sent charging in, slapped her palm against what looked like the chest of the monstrous being he had called Izmail.
 
 Star-Eating, which neither punched through nor struck, activated, and Subaru and the others held their breath.
 
-If the conditions were met, then even if its form had strayed far from human, it ought to meet the same end as the other zombies.
+If the conditions were met, then even if its form had strayed far from human, it ought to meet the same end as the other corpse soldiers.
 
 Sure enough, before Subaru and the others watching with bated breath, Izmail’s huge body slowly trembled, and with the golden pupil of his large, round single eye, he fixed his gaze on Abel.
 
@@ -332,7 +332,7 @@ Leaving behind some last words in a voice that was no voice, that monstrous, gia
 
 “So the one-eyed folk ain’t just folks with one eyeball, they’re damn monsters like that, huh… sir.”
 
-Having finished the fight with a powerful zombie, Jamal grumbled while wiping the blood and sweat running down his chin.
+Having finished the fight with a powerful corpse soldier, Jamal grumbled while wiping the blood and sweat running down his chin.
 
 He was repentant about forgetting he was speaking to Abel and slipping into rough language, but his remark was surely wide of the mark.
 
@@ -354,7 +354,7 @@ But that endless hell, too, should have been brought to a close by Spica’s Sta
 
 “Still, it’s amazing you figured out who he was when he’d ended up looking like that.”
 
-“From the moment they are revived as zombies, their features are affected to some degree. That being so, it is essential to distinguish them by their traits. That one was among the easier sort.”
+“From the moment they are revived as corpse soldiers, their features are affected to some degree. That being so, it is essential to distinguish them by their traits. That one was among the easier sort.”
 
 “*Easier*, you say…”
 
@@ -422,7 +422,7 @@ That in itself was something to welcome—setting aside the mental resistance to
 
 Cursing at Abel, who hadn’t joined the fighting and was the only one with a cool look on his face, Subaru then checked on Beatrice and Spica.
 
-It was one tightrope walk after another, and every battle against the zombies was an all-out effort with their current forces. Given their aim to proceed cautiously, moving forward while anyone was a weak link was not a wise move.
+It was one tightrope walk after another, and every battle against the corpse soldiers was an all-out effort with their current forces. Given their aim to proceed cautiously, moving forward while anyone was a weak link was not a wise move.
 
 “Betty is no-prob, I suppose.”
 
@@ -444,9 +444,9 @@ It was just as he tried to call out to his companions.
 
 Suddenly, they spun around as if jolted by a voice coming from outside everyone’s awareness.
 
-In Subaru’s wide-eyed view was the figure of a third party who hadn’t been there until now—a short, pale-skinned zombie crouched down, testing the dust piled on the ground with a finger.
+In Subaru’s wide-eyed view was the figure of a third party who hadn’t been there until now—a short, pale-skinned corpse soldier crouched down, testing the dust piled on the ground with a finger.
 
-Toying with the dust of Izmail, who had been destroyed by Star-Eating, was a familiar pink-haired zombie—
+Toying with the dust of Izmail, who had been destroyed by Star-Eating, was a familiar pink-haired corpse soldier—
 
 “—Hk, you.”
 
@@ -460,7 +460,7 @@ The ringleader of the Great Disaster, the very objective of this final battle’
 
 At that entrance, far too bold and composed, Subaru’s mind was swallowed by a blank for an instant.
 
-With the Curse of Thorns and the Magic-Bullet Marksman in play, it had been difficult for Subaru and his group, carrying their trump card Spica, to come face-to-face with Sphinx, who ought to have been inside the Crystal Palace. For that reason, they had sent Olbart, skilled in concealment, ahead to scout, while Subaru and the others planned to keep hunting zombies until a path opened, whittling down the enemy’s forces to gain an advantage for the coming decisive battle.
+With the Curse of Thorns and the Magic-Bullet Marksman in play, it had been difficult for Subaru and his group, carrying their trump card Spica, to come face-to-face with Sphinx, who ought to have been inside the Crystal Palace. For that reason, they had sent Olbart, skilled in concealment, ahead to scout, while Subaru and the others planned to keep hunting corpse soldiers until a path opened, whittling down the enemy’s forces to gain an advantage for the coming decisive battle.
 
 Yet to have that premise shattered so effortlessly—
 
@@ -470,7 +470,7 @@ Yet to have that premise shattered so effortlessly—
 
 The Sphinx right before their eyes was the culprit leading this Great Disaster.
 
-And just like the other zombies, she had been revived by the power of the Sacrament of the Immortal King, so Spica’s Star-Eating ought to work on her. By becoming a zombie, she had gained the advantage of *fleeing into death*, yet in exchange she had also taken on the inescapable weakness that was Spica.
+And just like the other corpse soldiers, she had been revived by the power of the Sacrament of the Immortal King, so Spica’s Star-Eating ought to work on her. By becoming a corpse soldier, she had gained the advantage of *fleeing into death*, yet in exchange she had also taken on the inescapable weakness that was Spica.
 
 If they robbed her of that chance to revive, the battle would end.
 

@@ -22,7 +22,7 @@ All roman, Title Case, not italicized, unless noted.
 - **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
 - **Arc 9:** **Yang Sword**; 一将 / 二将 → **First General / Second General**, the same ranks as in Arcs 7–8 (*First-Class General* retired 2026-12-24). The nine First General posts are those of the Nine Divine Generals.
 - **Arc 10:** **Zodda bug** is a lowercase common noun.
-- **Romanized Japanese common nouns** — *hikikomori, zori, kiseru, kunai, shinobi, kata*: italicize on first appearance per chapter/story. *Kimono* stays roman (naturalized).
+- **Romanized Japanese common nouns** — *hikikomori, zori, kiseru, kunai, kata*: italicize on first appearance per chapter/story. *Kimono* and *shinobi* stay roman (naturalized); *shinobi* takes italics only where the source brackets it as 『シノビ』.
 
 ## Voice notes
 Read the relevant note before translating a character's lines. Voice notes describe effects observed in cited Japanese; they never authorize adding a tic, self-reference, dialect spelling, or register marker where the current raw does not carry it. Absence and change are equally meaningful. IF-variant voices (Pride/Wrath/Greed Subaru, Greed Ram and Roswaal, the Vollachian registers) are in `glossary/if_routes.md`.

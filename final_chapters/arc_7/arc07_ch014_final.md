@@ -260,7 +260,7 @@ There had been casualties in the battle against the White Whale, and in the batt
 
 Yet the number of lives lost right here exceeded all of those unavoidable casualties combined.
 
-And there had been neither witchbeasts nor evil beings on the other side. It had been human beings fighting each other.
+And there had been neither Witchbeasts nor evil beings on the other side. It had been human beings fighting each other.
 
 They hadn’t faced anyone beyond reason. If only they had talked, they could have come to an understanding.
 

@@ -2,7 +2,7 @@
 
 —The loathsome workings of an art left behind by the “Wicked Elder,” Olbart Dunkelken.
 
-A secret *shinobi* art that interfered with another person’s Od, turning back their physical development so drastically that it infantilized them.
+A secret shinobi art that interfered with another person’s Od, turning back their physical development so drastically that it infantilized them.
 
 Every living creature was nothing more than a vessel for the Od that came into being from nothingness. Depending on the shape of the Od, the appropriate size and shape of the vessel differed as well.
 
@@ -340,7 +340,7 @@ Gradually fading knowledge and memories reforged Subaru into a weak, fragile boy
 
 The art was meant to strip away the threat a person posed, physically and mentally alike.
 
-For *shinobi* who used every means available to accomplish their objectives, it could be called a secret art worthy of their craft.
+For shinobi who used every means available to accomplish their objectives, it could be called a secret art worthy of their craft.
 
 As a matter of fact, memories peeled away from Subaru and grew faint, while precious faces receded into the distance.
 

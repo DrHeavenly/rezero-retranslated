@@ -1,5 +1,16 @@
 # Commands
 
+`repair` applies small, explicitly requested wording fixes to published finals, one or many chapters at once. Write a JSON plan with `agent`, `authorization` and `edits`; each edit has `final`, `block` (0 is the title), `findings` (IDs) and the block's full `before` and `after` text. Check every edited block against its Japanese first: the command verifies exact bytes and mechanics, not meaning.
+
+```sh
+python3 tools/translation.py repair <plan.json> --run <repair-id>           # validate only
+python3 tools/translation.py repair <plan.json> --run <repair-id> --apply
+```
+
+A receipt keeps its writer and reviewer evidence and gains a `repairs` entry that claims no new review. A final published through `docs/publication-exceptions.json` has its exact bytes and `last_repair` updated. The plan, a diff and the prior finals and receipts go to `archive/superseded/<repair-id>/`. Nothing is written unless every edit validates. Use a full review for anything that needs more than listed block edits.
+
+The older per-chapter route is below.
+
 For explicitly requested repairs to saved finals lacking original writer provenance,
 prepare a new run and preserve the exact saved bytes in draft.md. The coordinator
 records the actual repair scope, authorization, finding IDs, source/reference

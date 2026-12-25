@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch018_jp.md",
   "source_sha256": "72ce19f60cb60f326b0094ae288a97c8be2121b2a2830009c598f9dc02a6419b",
   "final_path": "final_chapters/arc_10/arc10_ch018_final.md",
-  "output_sha256": "125473c33187ea9d31fe42c53ae994dbefb284f4a1aed7873aa7d1c3ec6e465e",
+  "output_sha256": "d4648b0690951d2085b8ba3532983a7cc98d8ef08b27b35e1fe7779d40285306",
   "reference_sha256": "7900d15b8daba1f55707f8c438c3e2b12f1f158e9ea0764223729ca365b3f01e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,40 @@
       "prior_run": "translations/work/arc10-ch018-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "125473c33187ea9d31fe42c53ae994dbefb284f4a1aed7873aa7d1c3ec6e465e",
+      "output_sha256": "d4648b0690951d2085b8ba3532983a7cc98d8ef08b27b35e1fe7779d40285306",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        4,
+        10,
+        25,
+        61,
+        86,
+        87,
+        137,
+        169,
+        172,
+        180,
+        234,
+        248,
+        295,
+        329,
+        350
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks",
+        "俺様 is “my amazin’ self”"
+      ],
+      "prior_receipt_sha256": "8222768ef14396ba753eceaab3d8d3088510c1f71ae4586f319cab8ea1c019c9"
+    }
+  ]
 }

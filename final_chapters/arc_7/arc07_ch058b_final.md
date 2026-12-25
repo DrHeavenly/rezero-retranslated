@@ -196,7 +196,7 @@ If she reached for that awareness of what it meant to intervene in life itself, 
 
 As Rem sought to make the most of what little strength she had left, her healing art, honed to its utmost, showed its true worth.
 
-She tied the threads of life that had to be tied, stemmed the flow of life that had to be kept inside, and made the dying flame of life burn strong again.—She would pull Flop’s life back from the brink.
+She tied the threads of life that had to be tied, stemmed the flow of life that had to be kept inside, and made the dying flame of life burn strong again. —She would pull Flop’s life back from the brink.
 
 “Flop-san…!”
 
@@ -372,7 +372,7 @@ She could not look to the outside for a breakthrough here. Everything rested on 
 
 Her further urging for a decision was cut short by the sensation of a palm pressing down on her throat.
 
-Madelline’s small hand pinned Rem’s neck, keeping her from uttering another word.—No, Madelline would not brook so much as the intention to negotiate with her.
+Madelline’s small hand pinned Rem’s neck, keeping her from uttering another word. —No, Madelline would not brook so much as the intention to negotiate with her.
 
 Golden eyes burning with rage cursed Rem’s reckless bravado in thrusting conditions at her.
 
@@ -386,7 +386,7 @@ However—
 
 She remembered Subaru standing in front of her to shield her from an opponent every bit as formidable.
 
-Dressed in a ridiculous woman’s outfit and making a spectacle of himself that was almost too painful to watch, Subaru had stood his ground, risking his life to protect Rem.—No, that was not the only time.
+Dressed in a ridiculous woman’s outfit and making a spectacle of himself that was almost too painful to watch, Subaru had stood his ground, risking his life to protect Rem. —No, that was not the only time.
 
 Even in Rem’s eyes, Subaru was neither strong nor special by any means.
 
@@ -526,7 +526,7 @@ So she thought she would rush over and lend a hand where the flying dragons were
 
 “I’d like to wait for you, but we can’t afford to rest. Unless we hurry…”
 
-“That is not what I mean.—The situation is about to change.”
+“That is not what I mean. —The situation is about to change.”
 
 Stopped from dashing hurriedly off, Emilia turned back and went wide-eyed. “Eh?”
 

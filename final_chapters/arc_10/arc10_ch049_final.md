@@ -42,9 +42,9 @@ Dandon’s flat, deliberately unemotional delivery sounded as though he were afr
 
 It *was* before his eyes. —No, this wasn’t him picturing it. Subaru, too, knew it.
 
-“Forgot how to grieve, how to fight back, how to live, did you? Oh my, oh my, you can line up all those boring excuses you want, and I couldn’t care less, y’know.”
+*“Forgot how to grieve, how to fight back, how to live, did you? Oh my, oh my, you can line up all those boring excuses you want, and I couldn’t care less, y’know.”*
 
-“Grieve, for my sake. Fight back, for my sake. Live, so you can love me.”
+*“Grieve, for my sake. Fight back, for my sake. Live, so you can love me.”*
 
 “If you’re gonna whine that you’ve lost and forgotten and misplaced everything, then I’ll just have to discipline you myself, won’t I? —After all, that’s a *mother*’s duty, ain’t it?”
 
@@ -118,7 +118,7 @@ Immunity for the Beloved Children’s crimes. Having made that demand, Dandon we
 
 “—Kh.”
 
-“Furthermore—though this is merely conjecture drawn from our intelligence battles thus far—I suspect your organization… Six Tongues… has a Beloved Child who faked their own death working with you. Surely you have no intention of prosecuting that *collaborator* for their crimes?”
+“Furthermore—though this is merely conjecture drawn from our intelligence battles thus far—I suspect your organization… the Six Tongues… has a Beloved Child who faked their own death working with you. Surely you have no intention of prosecuting that *collaborator* for their crimes?”
 
 Faced with Dandon’s smooth, relentless arguments, Subaru found himself completely shut down without a rebuttal.
 
@@ -308,7 +308,7 @@ Honestly, both his reason for betraying Capella and his certainty that the rest 
 
 —Titled: Organization-Building 101, as Taught by the Sin Archbishop of Lust.
 
-In that vein, Russell—hiding his true role as Director of Six Tongues—and Marcos—standing in as the one in charge—kept up their blatantly put-on exchange. For anyone who knew the truth, it was a conversation that kept you sweating bullets. Still, they really did get along great, that best-buddy triangle.
+In that vein, Russell—hiding his true role as Director of the Six Tongues—and Marcos—standing in as the one in charge—kept up their blatantly put-on exchange. For anyone who knew the truth, it was a conversation that kept you sweating bullets. Still, they really did get along great, that best-buddy triangle.
 
 At any rate—
 

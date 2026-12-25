@@ -124,7 +124,7 @@ So that from here on, Garfiel could go forward as someone who had shed his old s
 
 Tilting his head and rolling the ankle of his raised foot, Olbart heaved a sigh.
 
-Yet there was genuine hostility in the Wicked Elder’s bantering insults.—Yes, hostility. And this from Olbart, who until now had seen Garfiel as beneath him and meant only to get him out of the way.
+Yet there was genuine hostility in the Wicked Elder’s bantering insults. —Yes, hostility. And this from Olbart, who until now had seen Garfiel as beneath him and meant only to get him out of the way.
 
 It was proof that he had finally acknowledged Garfiel as a true enemy.
 
@@ -138,7 +138,7 @@ Once more, he drew a long, deep breath through his nose and let it out through h
 
 All of a sudden, a dopey, bewildered voice rang out, disrupting Garfiel’s concentration.
 
-He looked and saw that it had come from Olbart, who stood directly in front of them. For a split second, Garfiel thought it might be a *shinobi* ploy to throw off their composure. Yet it was not.
+He looked and saw that it had come from Olbart, who stood directly in front of them. For a split second, Garfiel thought it might be a shinobi ploy to throw off their composure. Yet it was not.
 
 Because on the contrary, the one who had just exposed an opening was Olbart himself.
 
@@ -392,7 +392,7 @@ Each side put its whole soul into its own objective, one side winning and the ot
 
 Rising in Berstetz’s mind was the blue-haired girl he had kept captive in his mansion.
 
-She was a valuable practitioner of healing magic and, according to Madelline, a girl of the Oni Clan. Berstetz had intended to put her forward as a candidate for Empress on the strength of both her ability and her clan heritage.
+She was a valuable practitioner of healing magic and, according to Madelline, a girl of the Oni Clan. Berstetz had intended to put her forward as a candidate for consort on the strength of both her ability and her clan heritage.
 
 He had rated her as a strong-willed, spirited woman, yet it seemed even that had been an underestimation.
 
@@ -458,7 +458,7 @@ Beloved by many officers and soldiers, Goz Ralphon was a General second only to 
 
 When that very Goz unleashed an attack intending to strike an opponent down, any ordinary person’s body taking it ought to have been blown to pieces by a single graze.
 
-Yet that had not happened to Lamia.—No, strictly speaking, that was not quite true.
+Yet that had not happened to Lamia. —No, strictly speaking, that was not quite true.
 
 “Well, with this body… it seems I do not feel pain or anything, which certainly saved me back theeere.”
 
@@ -504,7 +504,7 @@ And Lamia herself could hardly be blind to that gap in strength between them, ye
 
 If she would not listen, he would advance. Goz was just about to take another great stride when it happened.
 
-Lamia’s bewitchingly glowing golden eyes flickered, and the situation changed.—Shadows with the same gold glinting in black darkness as in Lamia’s eyes rose up one after another all around her.
+Lamia’s bewitchingly glowing golden eyes flickered, and the situation changed. —Shadows with the same gold glinting in black darkness as in Lamia’s eyes rose up one after another all around her.
 
 “What is this?!”
 
@@ -556,7 +556,7 @@ Nose to nose at point-blank range, Abel glared fiercely into Ubilluk’s eyes.
 
 “Chisha’s scheme… no, that is not it. How much did you know about whose death would bring about the arrival of the Great Disaster?! You told me it was *my* death—”
 
-“Yes. Myself, I said this.—That the death of Vincent Vollachia would mark the beginning of the Great Disaster bringing ruin upon the Empire.”
+“Yes. Myself, I said this. —That the death of Vincent Vollachia would mark the beginning of the Great Disaster bringing ruin upon the Empire.”
 
 Abel glared from close enough for Ubilluk to feel his breath, yet Ubilluk remained outwardly composed. In all likelihood, this was not even composure. It could be called something altogether different and more gruesome—anticipation, or elation.
 
@@ -650,7 +650,7 @@ What Ubilluk pointed at was not the clash in the sky, but the Crystal Palace tre
 
 Saying that with shameless nonchalance and a laugh, Ubilluk lowered the hand pointing at the Crystal Palace and, in one smooth motion, pointed that same finger straight at Abel.
 
-“Myself, I place top priority on the fulfillment of the heavenly command. My objective is for the Great Disaster to occur, and to haaalt the ruin that it brings about.—My order of priorities has never wavered.”
+“Myself, I place top priority on the fulfillment of the heavenly command. My objective is for the Great Disaster to occur, and to haaalt the ruin that it brings about. —My order of priorities has never wavered.”
 
 A Stargazer was a living doll obsessed with the fulfillment and execution of the heavenly command, a prisoner to that sole purpose.
 
@@ -766,7 +766,7 @@ Abel had trained Chisha Gold to be able to do anything Vincent Vollachia could d
 
 Staking his own life to keep Abel alive, what had he envisioned beyond that—
 
-“—I am terribly sorry, but I am afraid I cannot do that, I should say.”
+*“—I am terribly sorry, but I am afraid I cannot do that, I should say.”*
 
 “————”
 
@@ -790,4 +790,4 @@ Receiving their gazes, Abel reached up to his *oni* mask and gripped its cheek. 
 
 And then—
 
-“I am your Emperor, Vincent Vollachia.—The Empire’s Sword Wolves. I am one of them.”
+“I am your Emperor, Vincent Vollachia. —The Empire’s Sword Wolves. I am one of them.”

@@ -64,11 +64,11 @@ Had he come, Serina’s heart would have been pierced through long ago.
 
 Tracing with her hand the scar running vertically down the left side of her face, Serina closed her eyes for a few seconds.
 
-What rose behind her eyelids was the grubby boy she had picked up in her youth—growing up, then losing his life, and in the end rising again as a zombie to turn his spear upon her—
+What rose behind her eyelids was the grubby boy she had picked up in her youth—growing up, then losing his life, and in the end rising again as a corpse soldier to turn his spear upon her—
 
 “That last part is only my own imagining.”
 
-Pale skin and lifeless golden eyes—Serina had never once laid eyes on Balleroy as a zombie.
+Pale skin and lifeless golden eyes—Serina had never once laid eyes on Balleroy as a corpse soldier.
 
 During the battle for the imperial capital, he had targeted Vincent at the Crystal Palace, and at the linked dragon carriage he had carried off the soul-shattered Lamia. Yet on neither occasion had Serina been able to come face to face with Balleroy.
 
@@ -76,7 +76,7 @@ And Balleroy was not at this fortress city either. That was the reality.
 
 “…And yet you have every right to hate me.”
 
-Murmuring those words, Serina stood by the window, picturing the zombie Balleroy who had not appeared. Standing there, she could not help acknowledging an unexpected state of mind within herself.
+Murmuring those words, Serina stood by the window, picturing the corpse soldier Balleroy who had not appeared. Standing there, she could not help acknowledging an unexpected state of mind within herself.
 
 She had thought that if it were Balleroy, she wouldn’t mind being killed. That was why she had deliberately exposed herself by the window, waiting for the Magic-Bullet Marksman’s shot.
 
@@ -104,7 +104,7 @@ Otto raised his voice as though he had just received a most unfair assessment, b
 
 Serina agreed with both the woman and the spirit, though in any case her expectation had missed the mark.
 
-“If Balleroy is absent and no zombie flying dragon corps is showing itself, then there is less value in holding my living flying dragon corps in reserve. Wherever the tide turns against us on the battlefield, I will commit them there. We shall overturn the disadvantage in an instant.”
+“If Balleroy is absent and no corpse flying dragon corps is showing itself, then there is less value in holding my living flying dragon corps in reserve. Wherever the tide turns against us on the battlefield, I will commit them there. We shall overturn the disadvantage in an instant.”
 
 “Right, then. Tricklin’ forces in piecemeal’s a fool’s move, sure, but gettin’ pushed back while holdin’ your hardest-hittin’ unit off the field’s bad gamblin’. I think you’re right to send ’em in. Only…”
 
@@ -112,7 +112,7 @@ Serina agreed with both the woman and the spirit, though in any case her expecta
 
 Otto murmured, picking up the thread from Anastasia, whose slender brows had knitted in concern. In response to that concern, Serina let out a quiet “Hmm,” and said,
 
-“The likelihood of a pairing between a zombie *Flying Dragon Rider* and a dead flying dragon is not high… Even so, having none at all is undeniably unnatural. In that case—”
+“The likelihood of a pairing between a corpse *Flying Dragon Rider* and a dead flying dragon is not high… Even so, having none at all is undeniably unnatural. In that case—”
 
 “—It would mean there’s a high likelihood they’re being put to an exceptional use, rather than deployed as an ordinary flying dragon corps.”
 
@@ -134,7 +134,7 @@ Yet no enemy flying dragon corps was anywhere in sight. Behind the puzzled Serin
 
 And it was—
 
-“—The enemy flying dragon corps crossed the great mountain behind the great fortress and entered the airspace above the fortress! They’re dropping enemy troops straight down—zombies have gotten inside the city!”
+“—The enemy flying dragon corps crossed the great mountain behind the great fortress and entered the airspace above the fortress! They’re dropping enemy troops straight down—corpse soldiers have gotten inside the city!”
 
 ***
 
@@ -156,7 +156,7 @@ The first time was when Miles, one of her family, died.
 
 The second time was when Balleroy, likewise one of her family, died.
 
-And the third time was when she learned that Balleroy, who was supposed to be dead, had become a zombie.
+And the third time was when she learned that Balleroy, who was supposed to be dead, had become a corpse soldier.
 
 Both the first time and the second, she had cried and wailed her eyes out, taking days upon days to get back on her feet.
 
@@ -174,7 +174,7 @@ Yet Flop had not left Medium alone as she crouched there hugging her knees.
 
 “Sister of mine, I’m sorry I didn’t tell you. With the dead rising one after another as they are, it’s not as though I hadn’t considered the possibility that Balleroy might come back.”
 
-After the linked dragon carriage arrived at the fortress city, Flop had come to the assigned room where Medium remained shut inside, and that was what he told her about his encounter with the zombie Balleroy.
+After the linked dragon carriage arrived at the fortress city, Flop had come to the assigned room where Medium remained shut inside, and that was what he told her about his encounter with the corpse soldier Balleroy.
 
 When she heard her brother’s words, part of Medium did think, “That’s my an-chan!”—yet she couldn’t bring herself to say it aloud as she always did.
 
@@ -204,13 +204,13 @@ She was grateful, but it also filled her with regret.
 
 “Even though I love him so much, I was trying not to think about someone I love.”
 
-The possibility that the dead Balleroy might rise again as a zombie.
+The possibility that the dead Balleroy might rise again as a corpse soldier.
 
 Flop, who said he hadn’t been able to say it aloud, had kept silent, yet he had still thought about it. Medium, on the other hand, hadn’t even thought of it.
 
 That wasn’t because Medium wasn’t smart; it was because she had been looking away.
 
-Even though she loved her family, even though they were her beloved family, she hadn’t noticed because she had looked away.—Even though Medium was supposed to have already regretted that very thing to death once before.
+Even though she loved her family, even though they were her beloved family, she hadn’t noticed because she had looked away. —Even though Medium was supposed to have already regretted that very thing to death once before.
 
 “When Miles-nii died, and then Bal-nii did what he did and ended up dying too, I regretted it so, so much.”
 
@@ -286,7 +286,7 @@ Yet right away, Subaru’s face softened into the gentle expression he turned to
 
 With a bashful smile like that, he had arranged the chance to grant Medium’s selfish wish.
 
-Settling things with the zombie Magic-Bullet Marksman, Balleroy Temeglyph.—And for that, he had even assigned her an outrageously reliable helper.
+Settling things with the corpse soldier Magic-Bullet Marksman, Balleroy Temeglyph. —And for that, he had even assigned her an outrageously reliable helper.
 
 “Thanks, Ros-chin. For helping me out.”
 
@@ -356,7 +356,7 @@ Once they started, there would be no turning back. Even so, that was fine.
 
 “Ros-chin.”
 
-“Let us begin. Come now, there is no need to tense up.—I am the strongest mage in the world, after aaall.”
+“Let us begin. Come now, there is no need to tense up. —I am the strongest mage in the world, after aaall.”
 
 Right after Roswaal said that, Medium felt, for an instant, goosebumps rise across her entire body.
 

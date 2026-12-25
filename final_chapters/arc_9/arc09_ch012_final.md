@@ -1012,6 +1012,6 @@ Eyes that had been looking down at the soaking-wet pages of the Tome of the Dead
 
 And the creature clad in pale-blue scales, said to be the mightiest being in the world, spread both wings and spoke.
 
-“—The stars were bad.”
+*“—The stars were bad.”*
 
 The next instant, aimed straight at the mage and warrior standing rooted to the spot, the breath of the Divine Dragon Volcanica—no, of the Divine Dragon Aldebaran—was unleashed without mercy.

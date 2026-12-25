@@ -6,7 +6,7 @@ Testing on her tongue the words she had just been told, Petra knitted her finely
 
 Possibility—that was what had to be given in exchange to use Clind’s mysterious powah, *teleportation*. She had pictured straightforward prices like an enormous amount of mana or a rare magic crystal, yet—
 
-“*Possibility as a price—what the heck does that even mean?*”
+*“Possibility as a price—what the heck does that even mean?”*
 
 Sharing the exact same confusion Petra felt, Imaginary Subaru tilted his head in an exaggerated show of puzzlement. Taking full advantage of being an incorporeal phantom, he spun round and round sideways in midair, doing everything he could to broadcast how unconvinced he was by Clind’s explanation.
 
@@ -16,7 +16,7 @@ Though, of course, Petra was the only one who could see that adorable display.
 
 “…I don’t have a very high opinion of that Witch of Greed, so I’m not sure how much we can trust what she says.”
 
-“*Yeah, well, she’s the type who invites misunderstandings, as you can tell. Not like I’ve opened my heart to her either, but if you think of it as her having terrible people skills, it kinda changes how you look at her, I guess. She’s definitely rotten to the core, though. Definitely rotten.*”
+*“Yeah, well, she’s the type who invites misunderstandings, as you can tell. Not like I’ve opened my heart to her either, but if you think of it as her having terrible people skills, it kinda changes how you look at her, I guess. She’s definitely rotten to the core, though. Definitely rotten.”*
 
 “Right. With my handkerchief… Never mind.”
 
@@ -34,7 +34,7 @@ It was a term Petra had never heard before reading the Tome of the Dead, yet Mei
 
 Honestly—
 
-“*If this Clind-san really is a Sin Archbishop like Petelgeuse, then how much of that friendly little chat we just had can we even trust…*”
+*“If this Clind-san really is a Sin Archbishop like Petelgeuse, then how much of that friendly little chat we just had can we even trust…”*
 
 “Coming from the Subaru who forgave Spica-chan, who used to be a Sin Archbishop of Gluttony?”
 
@@ -56,7 +56,7 @@ She believed Clind wasn’t a bad person, and she knew the precedent of Spica, w
 
 “Devil…”
 
-“*A Devil instead of a Witch! Yeah, I get that. I was worried he was gonna say ‘Man-Witch’ or something.*”
+*“A Devil instead of a Witch! Yeah, I get that. I was worried he was gonna say ‘Man-Witch’ or something.”*
 
 It must have struck a chord with his sensibilities, because Imaginary Subaru snapped his fingers in admiration. Meanwhile, Petra looked at Clind with the word she had just murmured under her breath in mind.
 
@@ -68,7 +68,7 @@ If she applied that earlier explanation to Clind as well,
 
 “The right to rewrite the world, huuuh. I hear that a lot, buuut, I wish this Od Laguna person would be a little pickier about who they hand it tooo.”
 
-“*I’m with Meili.*”
+*“I’m with Meili.”*
 
 While Meili pouted in dissatisfaction and Imaginary Subaru stroked her head with a hand that couldn’t touch her, Petra pressed a finger to her lips and organized the information.
 
@@ -78,11 +78,11 @@ If that was the payment required to use Clind’s *compression*—not *teleporta
 
 “For example, if someone else… if I could use the Witch Factor you have, Clind nii-sama, does that mean I could use *teleportation* as much as I wanted without paying a price?”
 
-“*Petra! That’s definitely bad news, so don’t even think about it!*”
+*“Petra! That’s definitely bad news, so don’t even think about it!”*
 
 “Why? You know it too, don’t you, Subaru? …Your Return by Death is definitely the same thing as the Witch Factor Clind nii-sama is talking about.”
 
-“*That’s…*”
+*“That’s…”*
 
 Something clearly hit close to home, because Imaginary Subaru fell silent with a bitter expression.
 
@@ -180,7 +180,7 @@ And yet, for the one who had paid the heaviest price to be Roswaal—who wouldn�
 
 “I don’t think it’s anything that easy to understand. That’s why I hate Master…!”
 
-“*Hmm, Petra’s anger is totally justified…*”
+*“Hmm, Petra’s anger is totally justified…”*
 
 It was frustrating that Imaginary Subaru, perhaps because he still hadn’t read as far as the Empire portion of her memories, wasn’t on the same emotional wavelength as her, yet she didn’t want him to understand even this ugly, murky jealousy—so Petra tossed that sludge down the well of her heart, slammed the lid shut, and nailed it down so no one could ever peer inside.
 
@@ -200,13 +200,13 @@ And so, Petra—
 
 “—I don’t mind offering something up, you knooow.”
 
-“*Hey, hey.*”
+*“Hey, hey.”*
 
 Perhaps having arrived at the same thought as Petra, Meili murmured that quietly. While Imaginary Subaru blinked in surprise, Meili went on, “I meaaan,”
 
 “The only reason I’m alive in the first place is because Onii-san and the others let me off the hoook. I don’t mean it as repaying the favor, buuut, doesn’t that make pretty clear seeense?”
 
-“*Petra, stop this kid… stop Meili! I dunno what happened between her and the present me, but I sure didn’t save her for anything like that!*”
+*“Petra, stop this kid… stop Meili! I dunno what happened between her and the present me, but I sure didn’t save her for anything like that!”*
 
 “Yeah, you’re right.”
 
@@ -244,11 +244,11 @@ The moment she woke up, she must have wanted to contact her family about the cla
 
 Without a doubt, Felt’s camp, having received word from Flam, also knew about Al’s outrage, and would be moving to resolve the situation.
 
-“*With Reinhard tied up, it feels like too much of an unknown how much we can even rely on Felt or Old Man Rom…*”
+*“With Reinhard tied up, it feels like too much of an unknown how much we can even rely on Felt or Old Man Rom…”*
 
 “—No. We can’t insist on doing this on our own.”
 
-“*Petra…*”
+*“Petra…”*
 
 “This isn’t just our problem anymore—it’s a problem for everyone in the Kingdom.”
 

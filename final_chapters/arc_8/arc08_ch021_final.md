@@ -348,7 +348,7 @@ By adding a curse-based approach on top of a magical one, they could find some e
 
 “—. Ignoring part of that remark, we shall need to have them tell us what they know as well.”
 
-The word going around was that the aftereffects of being bitten and cursed by a pack of Wolgarm mabeasts some time ago were still lurking inside Subaru’s body.
+The word going around was that the aftereffects of being bitten and cursed by a pack of Wolgarm Witchbeasts some time ago were still lurking inside Subaru’s body.
 
 Fortunately, it didn’t interfere with his daily life so he’d left it alone, though it felt like having an unidentified wart somewhere on his body—he’d be lying if he claimed it never bothered him.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch042_jp.md",
   "source_sha256": "c62e98f1dc6fc9f8a7537b7654c8fa82672890e6adcac067bc851e9bf676fca3",
   "final_path": "final_chapters/arc_7/arc07_ch042_final.md",
-  "output_sha256": "d1cc171381f1f59f95ffca197538ef528d87404e3f4c4f2129208d08b0c35636",
+  "output_sha256": "223412edbc40ac06169988358863e3c84bc28d767c26f4faed102d8cc816dbd4",
   "reference_sha256": "9c568a6dab455c9f47d3c617219a2e187f57b1526b7a20bb1b0e0a83b02af568",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,35 @@
       "prior_receipt_sha256": "31bad2b8ac1d2ea4aa58979da9780c854ea4e27de07719a7579c01653ce300f9",
       "prior_run": "translations/work/Q20261110-arc07_ch042-fresh"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d1cc171381f1f59f95ffca197538ef528d87404e3f4c4f2129208d08b0c35636",
+      "output_sha256": "223412edbc40ac06169988358863e3c84bc28d767c26f4faed102d8cc816dbd4",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        18,
+        37,
+        42,
+        44,
+        74,
+        87,
+        106,
+        137,
+        144,
+        152,
+        223,
+        253
+      ],
+      "findings": [
+        "space before a dash that opens a sentence"
+      ],
+      "prior_receipt_sha256": "0d5088f5bfc4fe0d3c6b2de6c7cebb3ca0cfac6a5e393a039c4dde608604f985"
+    }
+  ]
 }

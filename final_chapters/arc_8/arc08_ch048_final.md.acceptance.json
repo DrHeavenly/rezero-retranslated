@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch048_jp.md",
   "source_sha256": "c55f1dfb3ba8664fb0c1d1123cd47a1a594c34e319bbf980f127b0ecb657935b",
   "final_path": "final_chapters/arc_8/arc08_ch048_final.md",
-  "output_sha256": "aa1c38436866c3849d099d069b3533fd0a6af07a78f7e76aac7e9fa2b4587507",
+  "output_sha256": "aae0b879ab31737aa00340ba5de0989a50322aab3de61eadf33c706e97dd093a",
   "reference_sha256": "0e9ba8567992f82d4fd077782b55c95e2f42b382a95aa66fa2b6d5cfd021dc19",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,33 @@
       "prior_run": "translations/work/F-arc08_ch048",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "aa1c38436866c3849d099d069b3533fd0a6af07a78f7e76aac7e9fa2b4587507",
+      "output_sha256": "aae0b879ab31737aa00340ba5de0989a50322aab3de61eadf33c706e97dd093a",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        9,
+        39,
+        44,
+        45,
+        77,
+        109,
+        165,
+        167,
+        174
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "屍人 is “corpse soldier”, not “undead” or “zombie”"
+      ],
+      "prior_receipt_sha256": "f62764320ea2b1a11d327298b426f3bffd37ee5db1417bbcb91fa2930c8e8135"
+    }
+  ]
 }

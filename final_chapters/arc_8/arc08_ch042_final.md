@@ -58,7 +58,7 @@ There was a limit to how far one’s eyes could adjust to the dark—and she cer
 
 “I will not stoop to anything so unsightly as blending into unlit darkness. When I step forth, I step proudly into the light.”
 
-“An arrogant manner of speaking, and very like you indeed. Caution: required.”
+“An arrogant manner of speaking, and very like you indeed. Caution required.”
 
 Immediately after that emotionless voice sounded, a hardness unlike a shoe’s heel struck sharply against the stone floor. A high ringing note sliced through the cold air, and then a pale blue light faintly yet forcefully pushed back the subterranean dark.
 
@@ -76,7 +76,7 @@ If there was any difference, it was that this corpse soldier in the form of a yo
 
 “It was one of your underlings who brought my meals. Had you left him so starved for conversation? Even without my asking, he chattered on about this and that to stave off boredom.”
 
-“To First General Temeglyph—warning: required. However—”
+“To First General Temeglyph—warning required. However—”
 
 There the young corpse soldier broke off and took a single step closer to Priscilla.
 
@@ -102,7 +102,7 @@ Not a matter of physical distance, but of psychological proximity.
 
 The child’s nodding reply, however, was no complete answer to Priscilla’s suspicion.
 
-Yet precisely because her remark once again left a deliberate hook behind, her true intent was plain.—She was testing Priscilla. Watching to see whether the chained beast would snap at the bait.
+Yet precisely because her remark once again left a deliberate hook behind, her true intent was plain. —She was testing Priscilla. Watching to see whether the chained beast would snap at the bait.
 
 Sensing that design, Priscilla gave a small snort.
 
@@ -110,9 +110,9 @@ Sensing that design, Priscilla gave a small snort.
 
 “It is true that I do not know the emotion called fear. Fear is not the only thing I do not know, though as a substitute for Mother, who was a servant to her thirst for knowledge, that is a grave—”
 
-“So you know me by sight, though the acquaintance is one-sided.—The specter behind that village, Kaffleton, was you.”
+“So you know me by sight, though the acquaintance is one-sided. —The specter behind that village, Kaffleton, was you.”
 
-“—. Explanation: required.”
+“—. Explanation required.”
 
 Cut off just as she was launching into a flat, matter-of-fact account of herself, the child caught her breath when Priscilla named what had come to mind.
 
@@ -126,7 +126,7 @@ Granted, back then it could scarcely have been called raising the dead; it had b
 
 “It seems you merely shifted your nest and continued your ‘tests.’ Your revolting puppetry of slipping insects into dead husks appears to have improved somewhat.”
 
-“Under the previous approach, there were too many obstacles to achieving the objective. Improvement: required.”
+“Under the previous approach, there were too many obstacles to achieving the objective. Improvement required.”
 
 “So you do not deny your involvement with Kaffleton.”
 
@@ -176,7 +176,7 @@ In order—leaving for last the possibility furthest removed from the child’s 
 
 And yet—
 
-“Praise: required.”
+“Praise required.”
 
 The moment the child responded thus to Priscilla’s deduction was when Priscilla spoke the very possibility that should have been least likely.
 
@@ -200,7 +200,7 @@ And, fixing the child’s face—now stripped of its smile—firmly within her c
 
 “No, that is not it. It did not sprout after death. You cast away your own life in order to prove it.”
 
-“I did not take my own life. The opportunity simply presented itself of its own accord. Therefore, your deduction that I faced an unavoidable ‘death’ was not incorrect either. Correction: required.”
+“I did not take my own life. The opportunity simply presented itself of its own accord. Therefore, your deduction that I faced an unavoidable ‘death’ was not incorrect either. Correction required.”
 
 As she replied, the child’s lips curved once more into the very same smile as before.
 
@@ -226,7 +226,7 @@ The hollowness of speaking to an empty doll had vanished, replaced by the tensio
 
 “Chosen, you say. Is that supposed to be your reason for summoning calamity?”
 
-“Correction: required. That is not my motive. It is my basis.”
+“Correction required. That is not my motive. It is my basis.”
 
 An unhesitating answer to Priscilla’s question.
 
@@ -290,7 +290,7 @@ That much was plain from the fact that Priscilla was still being kept alive even
 
 “And conversing with me like this—is that the result of prioritizing rationality, or irrationality?”
 
-“Which, indeed. Deliberation: required… though the very act of deliberating feels quite novel.”
+“Which, indeed. Careful consideration required… though the very act of considering feels quite novel.”
 
 Did Sphinx realize it as she gave that answer?
 
@@ -326,7 +326,7 @@ What sort of tale would this “Witch”—who now claimed to understand what sh
 
 Sure enough, before Priscilla, whose silence urged her on, Sphinx continued.
 
-“And precisely for that reason, one can discover a new rationality within the irrational. Attention: required.”
+“And precisely for that reason, one can discover a new rationality within the irrational. Attention required.”
 
 So saying, Sphinx once again struck the tip of her glowing staff firmly against the floor. The gleam of the orb set into the staff flared brighter, and in the next instant, a change came over its surface.
 
@@ -346,7 +346,7 @@ And Priscilla’s realization came at the exact instant the image within the orb
 
 The scene reflected there was—
 
-“Emotion and fixation—only upon understanding them did I grasp how they might be put to use. She is admirably devoted, is she not? If it is for your sake, she does not spare herself.—Deliberation: required.”
+“Emotion and fixation—only upon understanding them did I grasp how they might be put to use. She is admirably devoted, is she not? If it is for your sake, she does not spare herself. —Careful consideration required.”
 
 ***
 
@@ -390,7 +390,7 @@ All that was there was the sobbing plea of a girl who, into a slender frame bari
 
 How it had entered inside her, he could not say, yet—
 
-“From the look of things, did you swallow something bad?—You really are a handful.”
+“From the look of things, did you swallow something bad? —You really are a handful.”
 
 “————”
 
@@ -400,6 +400,6 @@ Before he could reel it in, wondering what it might be, there was movement overh
 
 Light flashed, and an immense force came plummeting down from above to annihilate Cecilus and Al. Facing it, Cecilus licked his lips, while Al beside him tossed aside the leather cloak—
 
-“Ah, dammit!—Re-deploy Territory!!”
+“Ah, dammit! —Re-deploy Territory!!”
 
 That desperate roar was swallowed whole by the impact, and the greatest clash in the Corpse Capital began.

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch045_jp.md",
   "source_sha256": "2afc7f5ed0052abce33d23593c5535f6e88d659adf0b3f513483d995f8558293",
   "final_path": "final_chapters/arc_10/arc10_ch045_final.md",
-  "output_sha256": "5f26f136dddc719641e4e684fccb307d061297ece89b8f5b8047017a14ee107b",
+  "output_sha256": "f033c0ca6a942e1648d7d523c0a90274b0bd7faf44ba6dcd8ece627e5f9bfdcc",
   "reference_sha256": "5f59c1e5bc7171efea7469e99f32fe78cbf21b87c64e79d1c43da778e24cea73",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,26 @@
       "prior_run": "translations/work/arc10-ch045-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5f26f136dddc719641e4e684fccb307d061297ece89b8f5b8047017a14ee107b",
+      "output_sha256": "f033c0ca6a942e1648d7d523c0a90274b0bd7faf44ba6dcd8ece627e5f9bfdcc",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        98,
+        107,
+        160
+      ],
+      "findings": [
+        "space before a dash that opens a sentence"
+      ],
+      "prior_receipt_sha256": "3c726b3c777a9f0e0ba2053dc492c9a38595269f8b584ef6a7518c11a3f9bc23"
+    }
+  ]
 }

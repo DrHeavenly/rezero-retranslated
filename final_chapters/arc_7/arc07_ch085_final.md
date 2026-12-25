@@ -26,7 +26,7 @@ As someone who had been right there on the ground, Rem knew the withdrawal of Ma
 
 From the rebel army’s perspective, of course, a win was a win, and they had no reason to pass up a golden opportunity to trumpet their victory and say whatever they liked about it. And in fact, thanks to that propaganda, rebels in various parts of the Empire had ridden the momentum of the uprising.
 
-From a strategic standpoint, there was nothing strange about it at all.—Yes, there was nothing strange about it at all.
+From a strategic standpoint, there was nothing strange about it at all. —Yes, there was nothing strange about it at all.
 
 Nor about the other factor getting the rebels all fired up.
 
@@ -44,7 +44,7 @@ In everything that had unfolded there, just how much of a role had Subaru actual
 
 Even as she voiced the possibility that he hadn’t been of any use at all, Rem had to admit to herself that her own words lacked conviction. The only way Subaru would ever be completely useless was if all his words and actions were suppressed.
 
-And since she couldn’t begin to picture Subaru keeping his mouth shut and sitting still, he must have contributed in some way or another.—Perhaps he was even the one who got the First General to switch sides.
+And since she couldn’t begin to picture Subaru keeping his mouth shut and sitting still, he must have contributed in some way or another. —Perhaps he was even the one who got the First General to switch sides.
 
 Though thinking that far was surely reading too much into it.
 
@@ -62,7 +62,7 @@ In all likelihood, he had even calculated that the rebellion would spread and th
 
 And Subaru, too, was being used as a pawn to bring Abel’s grand plan to fruition.
 
-Even Subaru, though, had probably never been told the full scope of the plan. Subaru was nothing more than a pawn being used for Abel’s ends.—As for the reason for that, Rem wouldn’t say she didn’t understand.
+Even Subaru, though, had probably never been told the full scope of the plan. Subaru was nothing more than a pawn being used for Abel’s ends. —As for the reason for that, Rem wouldn’t say she didn’t understand.
 
 She wasn’t shameless enough to play dumb and avert her eyes from that truth.
 
@@ -82,9 +82,9 @@ And right in the middle of that maelstrom, just what was Rem herself supposed to
 
 Called back from her train of thought, Rem blinked her round eyes.
 
-Rem looked down at the woman whose dark brown hair was in her hands—Kachua. Through the mirror of the dressing table before them, Kachua was staring back at Rem with a stern look in her eyes.
+Rem looked down at the woman whose dark brown hair was in her hands—Katya. Through the mirror of the dressing table before them, Katya was staring back at Rem with a stern look in her eyes.
 
-Her wavy hair was twined around Rem’s fingertips. Only natural, since Rem was right in the middle of doing up Kachua’s hair.
+Her wavy hair was twined around Rem’s fingertips. Only natural, since Rem was right in the middle of doing up Katya’s hair.
 
 “I am sorry. I was lost in thought.”
 
@@ -94,15 +94,15 @@ Her wavy hair was twined around Rem’s fingertips. Only natural, since Rem was 
 
 “—Ah, it’s just… it’s not like I’m telling you not to say it, though.”
 
-Perhaps feeling she had snapped a little too harshly at the apologizing Rem, Kachua haltingly walked back her words.
+Perhaps feeling she had snapped a little too harshly at the apologizing Rem, Katya haltingly walked back her words.
 
 At the small-animal timidity with which she lowered her eyes, Rem, still feeling apologetic, couldn’t help finding her rather endearing.
 
-Kachua Aurelie—a woman held captive here in Chancellor Berstetz’s residence, placed under house arrest in the exact same manner as Rem.
+Katya Aurelie—a woman held captive here in Chancellor Berstetz’s residence, placed under house arrest in the exact same manner as Rem.
 
-Unlike Rem, who had been brought here as a healer for the wounded Flop and kept under house arrest afterward because Berstetz had taken an interest in her, Kachua was apparently being held here for a different set of reasons altogether.
+Unlike Rem, who had been brought here as a healer for the wounded Flop and kept under house arrest afterward because Berstetz had taken an interest in her, Katya was apparently being held here for a different set of reasons altogether.
 
-Although they hadn’t traded the full details of their respective circumstances, simply being on speaking terms like this was a massive step forward compared to when they first met. Though with her personality, if Rem ever said that out loud, Kachua would fly into a fiery rage and back away twice the distance Rem had worked so hard to close between them.
+Although they hadn’t traded the full details of their respective circumstances, simply being on speaking terms like this was a massive step forward compared to when they first met. Though with her personality, if Rem ever said that out loud, Katya would fly into a fiery rage and back away twice the distance Rem had worked so hard to close between them.
 
 “…What’s with that look on your face? That face of yours really gets on my nerves.”
 
@@ -110,13 +110,13 @@ Although they hadn’t traded the full details of their respective circumstances
 
 “C-could you not say creepy stuff like that? When I hear you talk about having no memories and all that, I can’t tell if you’re being serious or not, and it creeps me out.”
 
-Glaring sulkily into the mirror, Kachua bit the nail of the finger she had brought to her mouth.
+Glaring sulkily into the mirror, Katya bit the nail of the finger she had brought to her mouth.
 
-Whenever anything happened, Kachua had a habit of biting her nails like that. Brief as their acquaintance had been, Rem had noticed she did it most often whenever her emotions were rubbed raw for better or worse.
+Whenever anything happened, Katya had a habit of biting her nails like that. Brief as their acquaintance had been, Rem had noticed she did it most often whenever her emotions were rubbed raw for better or worse.
 
-Kachua bit her nail and glowered resentfully at both her own reflection and Rem standing behind her. Behind Kachua, who was sitting in her wheelchair, Rem, too, studied her own reflection in the dressing table mirror.
+Katya bit her nail and glowered resentfully at both her own reflection and Rem standing behind her. Behind Katya, who was sitting in her wheelchair, Rem, too, studied her own reflection in the dressing table mirror.
 
-Granted, what she had just told Kachua was a bit of an exaggeration.
+Granted, what she had just told Katya was a bit of an exaggeration.
 
 Even without her *memories*, Rem had long since accepted that this face wasn’t a stranger’s, but her own. She couldn’t go on snapping and biting at everything she saw and touched forever.
 
@@ -130,9 +130,9 @@ And knowing that full well, when it came to the very first person who had reache
 
 “I said you’re good at doing hair! Did you do this kind of work before you forgot everything, or… no, that can’t be it. There’s no job where all you do is style people’s hair, right? I-I said something stupid. Forget it. Forget it, forget it!”
 
-As Rem looked away from her reflection in the mirror after absently finishing up the braids, Kachua flushed bright red. Apparently, she was praising Rem’s handiwork now that her hair was done.
+As Rem looked away from her reflection in the mirror after absently finishing up the braids, Katya flushed bright red. Apparently, she was praising Rem’s handiwork now that her hair was done.
 
-As she gently held the braids hanging down on either side of her head with both hands, Kachua glared at Rem, her lips trembling.
+As she gently held the braids hanging down on either side of her head with both hands, Katya glared at Rem, her lips trembling.
 
 “Spacing out again… H-hanging around with someone like me is boring, isn’t it? In that case! Instead of wasting your time fussing over me like this, go see somebody, yes, go see somebody else!”
 
@@ -144,11 +144,11 @@ As she gently held the braids hanging down on either side of her head with both 
 
 “L-look who’s talking…!”
 
-Spinning the wheels of her wheelchair, Kachua retreated toward the back of the room. Biting her nail as she glared up from beneath her brows, she looked every inch a ferocious cat whose territory had been invaded.
+Spinning the wheels of her wheelchair, Katya retreated toward the back of the room. Biting her nail as she glared up from beneath her brows, she looked every inch a ferocious cat whose territory had been invaded.
 
-Rem’s noncommittal manner had ended up making Kachua anxious.
+Rem’s noncommittal manner had ended up making Katya anxious.
 
-“Kachua-san, I am sorry for giving you the wrong impression. The reason I come to visit you, Kachua-san, is not because you are the only one in the mansion with free time.”
+“Katya-san, I am sorry for giving you the wrong impression. The reason I come to visit you, Katya-san, is not because you are the only one in the mansion with free time.”
 
 “Then, then what is it!? Why come to me…?”
 
@@ -156,25 +156,25 @@ Rem’s noncommittal manner had ended up making Kachua anxious.
 
 Pressed for a proper reason, Rem paused to think for a moment.
 
-Just as she had told Kachua, Rem didn’t take her current predicament so lightly that she was just looking for someone to kill boredom with. Still, even in their short time together, Rem had realized that Kachua wasn’t anyone especially important or privy to any imperial secrets.
+Just as she had told Katya, Rem didn’t take her current predicament so lightly that she was just looking for someone to kill boredom with. Still, even in their short time together, Rem had realized that Katya wasn’t anyone especially important or privy to any imperial secrets.
 
-For Rem, who felt a constant urgency that she needed to do something to help their situation, there was no denying that spending time with Kachua offered her little to gain.
+For Rem, who felt a constant urgency that she needed to do something to help their situation, there was no denying that spending time with Katya offered her little to gain.
 
-And yet, the reason Rem actively sought out Kachua’s company was—
+And yet, the reason Rem actively sought out Katya’s company was—
 
 “W-well, why is it!? Say it! If you can’t even answer that…”
 
-“Is it not because you and I are *yuujin*, Kachua-san?”
+“Is it not because you and I are *yuujin*, Katya-san?”
 
 “————”
 
-“Kachua-san?”
+“Katya-san?”
 
 She had looked earnestly into her heart and searched for the right words, but all she had come up with was that simple, rough idea.
 
-Toward Kachua, Rem harbored no calculating ulterior motive whatsoever. Which was why she couldn’t produce the sort of concrete, practical reason Kachua was demanding.
+Toward Katya, Rem harbored no calculating ulterior motive whatsoever. Which was why she couldn’t produce the sort of concrete, practical reason Katya was demanding.
 
-Rem was at a loss, thinking that answer probably wouldn’t satisfy Kachua, but…
+Rem was at a loss, thinking that answer probably wouldn’t satisfy Katya, but…
 
 “Yuujin… Who the heck is Yuujin!?”
 
@@ -182,9 +182,9 @@ Rem was at a loss, thinking that answer probably wouldn’t satisfy Kachua, but�
 
 “Yuuji… huh, frien-d…?”
 
-Her eyes flying wide open in shock, Kachua stared as though she had just heard the most unbelievable word in the world. Seeing Kachua’s reaction, Rem wondered if calling them friends out of the blue had been overly familiar of her.
+Her eyes flying wide open in shock, Katya stared as though she had just heard the most unbelievable word in the world. Seeing Katya’s reaction, Rem wondered if calling them friends out of the blue had been overly familiar of her.
 
-In the first place, her relationship with Kachua amounted to Rem foisting her company on Kachua.
+In the first place, her relationship with Katya amounted to Rem foisting her company on Katya.
 
 Even if they were fellow captives held under house arrest in Berstetz’s residence against their will, calling a relationship born under those circumstances “friends” might have been a little thoughtless of her.
 
@@ -196,9 +196,9 @@ Even if they were fellow captives held under house arrest in Berstetz’s reside
 
 “You said we’re friends. You already said it out loud, didn’t you? …Not that I mind if we go with that.”
 
-Kachua said it with both hands pressed to her face, her eyes averted.
+Katya said it with both hands pressed to her face, her eyes averted.
 
-As Rem blinked her eyes in surprise at those words, Kachua let out a sharp “Ah,”
+As Rem blinked her eyes in surprise at those words, Katya let out a sharp “Ah,”
 
 “Still, if you decide… if you don’t like it, um, you can quit whenever you want, okay?”
 
@@ -206,15 +206,15 @@ As Rem blinked her eyes in surprise at those words, Kachua let out a sharp “Ah
 
 “Y-you’re quitting already!?”
 
-“I am not quitting. Rather, I mean that you and I are friends, Kachua-san.”
+“I am not quitting. Rather, I mean that you and I are friends, Katya-san.”
 
-Kachua herself had agreed, much to Rem’s surprise, so Rem nodded. At that, Kachua’s eyes went round before she tugged on her braided pigtails, bit her nail, and muttered a quiet “I see.”
+Katya herself had agreed, much to Rem’s surprise, so Rem nodded. At that, Katya’s eyes went round before she tugged on her braided pigtails, bit her nail, and muttered a quiet “I see.”
 
-Rem had figured that Kachua bit her nails when her feelings were rubbed raw. Now she’d done it again, right in front of Rem. Had Rem made her angry or anxious?
+Rem had figured that Katya bit her nails when her feelings were rubbed raw. Now she’d done it again, right in front of Rem. Had Rem made her angry or anxious?
 
-Since Kachua didn’t look displeased at all, however, Rem needed to revise her theory on why she bit her nails.
+Since Katya didn’t look displeased at all, however, Rem needed to revise her theory on why she bit her nails.
 
-Even that hard-to-read side of Kachua was part of what made Rem feel she couldn’t simply leave her alone. Rem wasn’t an expert on the subject herself, but surely feeling this way was enough to qualify them as friends.
+Even that hard-to-read side of Katya was part of what made Rem feel she couldn’t simply leave her alone. Rem wasn’t an expert on the subject herself, but surely feeling this way was enough to qualify them as friends.
 
 “…Even so, you’re, well, you know.”
 
@@ -222,25 +222,25 @@ Even that hard-to-read side of Kachua was part of what made Rem feel she couldn�
 
 “Yes, that, you know. …You’re awfully well-informed about what’s going on outside, about the rebellion, aren’t you?”
 
-Kachua had been biting her nail with her eyes closed. She changed the subject as though something had just come back to her.
+Katya had been biting her nail with her eyes closed. She changed the subject as though something had just come back to her.
 
-For a split second, Rem blinked in confusion at what she meant, before realizing Kachua was referring to how lost in thought she’d been while doing Kachua’s hair earlier.
+For a split second, Rem blinked in confusion at what she meant, before realizing Katya was referring to how lost in thought she’d been while doing Katya’s hair earlier.
 
-“While I do not know if I can call myself well-informed, since I was originally brought here from a place where fighting was underway, I naturally take an interest in it. Is it different for you, Kachua-san?”
+“While I do not know if I can call myself well-informed, since I was originally brought here from a place where fighting was underway, I naturally take an interest in it. Is it different for you, Katya-san?”
 
 “…Not that I don’t care at all. Still, I don’t really want to think about it. My big bro… my idiot of a big brother died, after all, so I hate war and all that.”
 
 “—Ah.”
 
-Dropping her gaze, Kachua intertwined the fingers of both hands in her lap and murmured.
+Dropping her gaze, Katya intertwined the fingers of both hands in her lap and murmured.
 
-The death of Kachua’s older brother wasn’t news to Rem. He must have been someone deeply precious to Kachua. She frequently brought up her dead brother like this whenever they talked.
+The death of Katya’s older brother wasn’t news to Rem. He must have been someone deeply precious to Katya. She frequently brought up her dead brother like this whenever they talked.
 
-Some part of Abel’s recent rebellion had brought about the death of Kachua’s brother. His death might even have had something to do with the fighting Rem herself had been involved in.
+Some part of Abel’s recent rebellion had brought about the death of Katya’s brother. His death might even have had something to do with the fighting Rem herself had been involved in.
 
 If someone close to Rem lost their life, she too would surely come to hate war. Even right now, she wished there were no such thing as war.
 
-“Even so, plugging your ears will not make it go away. You mentioned that your fiancé has also gone out to the battlefield, Kachua-san. You are worried, are you not.”
+“Even so, plugging your ears will not make it go away. You mentioned that your fiancé has also gone out to the battlefield, Katya-san. You are worried, are you not.”
 
 “That guy is…! N-no matter what happens, he’s not the type to die easily anyway. Even so…”
 
@@ -250,7 +250,7 @@ If someone close to Rem lost their life, she too would surely come to hate war. 
 
 When one was born in the Empire—and into a noble family, at that—was that just something one couldn’t avoid?
 
-Her older brother had died in battle, and her fiancé had gone to the battlefield too. Knowing that he was marching into battle as an imperial soldier left Rem with deeply conflicted feelings.—Abel was hardly likely to show his enemies any mercy.
+Her older brother had died in battle, and her fiancé had gone to the battlefield too. Knowing that he was marching into battle as an imperial soldier left Rem with deeply conflicted feelings. —Abel was hardly likely to show his enemies any mercy.
 
 That would hold even if the soldiers he faced had once been his own subjects, as they presumably had.
 
@@ -266,9 +266,9 @@ Yes, *she should have had no such obligation*. She was already thinking of it in
 
 People she had connected with, who had looked after her and whom she had looked after in turn.
 
-All of those people were walking the same road alongside Abel. And before she knew it, Rem’s own heart had grown unable to walk away from them, either. Yet none of that mattered to the imperial soldiers fighting against them, nor to Kachua.
+All of those people were walking the same road alongside Abel. And before she knew it, Rem’s own heart had grown unable to walk away from them, either. Yet none of that mattered to the imperial soldiers fighting against them, nor to Katya.
 
-If Kachua ever learned the truth of where Rem stood, would she ever forgive Rem?
+If Katya ever learned the truth of where Rem stood, would she ever forgive Rem?
 
 “————”
 
@@ -280,9 +280,9 @@ Rem simply couldn’t summon the courage to tell her when she was grieving the l
 
 “The annex… Aah, that lot.”
 
-Hearing Rem bring that up, Kachua’s voice dropped a pitch lower as her eyes hardened.
+Hearing Rem bring that up, Katya’s voice dropped a pitch lower as her eyes hardened.
 
-Kachua’s sour reaction was understandable enough. Kachua tended to be shy around strangers and distrustful of people, and even Rem had struggled to get close to her.
+Katya’s sour reaction was understandable enough. Katya tended to be shy around strangers and distrustful of people, and even Rem had struggled to get close to her.
 
 From her perspective, having more and more strangers brought into the mansion one after another was deeply unwelcome. Especially when those strangers were rebel figureheads rounded up from across the provinces.
 
@@ -292,7 +292,7 @@ From her perspective, having more and more strangers brought into the mansion on
 
 “…Well, since the secret’s already out in the open, he’s not really hidden anymore, though.”
 
-Cutting into Rem’s reply, Kachua pulled an awkward face.
+Cutting into Rem’s reply, Katya pulled an awkward face.
 
 Although she looked as though she felt she had made another unnecessary quip, Rem didn’t mind it at all. Far more than that, the implications of those words held Rem’s thoughts captive.
 
@@ -302,7 +302,7 @@ In the annex of Berstetz Fondalfon’s estate, the very mansion where Rem and th
 
 “People used to whisper that it was strange His Excellency had no children, sure…”
 
-At Kachua’s hoarse murmur, Rem thought back to her one-on-one conversation with Berstetz right after she had been brought to this mansion.
+At Katya’s hoarse murmur, Rem thought back to her one-on-one conversation with Berstetz right after she had been brought to this mansion.
 
 Berstetz, who had driven Abel from the throne and joined hands with the fake Emperor who usurped his place. He had told Rem that the reason he had staged his rebellion lay in Abel’s dereliction of his duty as Emperor.
 
@@ -316,23 +316,23 @@ And in leaving no heir, he had said, Abel had forsaken that very duty.
 
 “You think it is ridiculous?”
 
-As Kachua muttered that with genuine disgust while looking down at her lap, Rem raised her brows slightly.
+As Katya muttered that with genuine disgust while looking down at her lap, Rem raised her brows slightly.
 
-Kachua’s rebellious-sounding mutter seemed driven less by irritation at what had brought on the war and more by raw anger toward those who had started the fighting in the first place.
+Katya’s rebellious-sounding mutter seemed driven less by irritation at what had brought on the war and more by raw anger toward those who had started the fighting in the first place.
 
-“Do you hold Emperor Vincent in high regard, Kachua-san?”
+“Do you hold Emperor Vincent in high regard, Katya-san?”
 
 “A-as if I’d put on airs and pass judgment on His Excellency the Emperor! …Still, in an Empire where the strong throw their weight around everywhere, there’s no place for somebody like me, and… Well, when there wasn’t any fighting, that difference wasn’t there, was it? So it was easier to breathe.”
 
 “Easier to breathe, is it…”
 
-As Kachua mumbled out how she felt, stumbling over the words, Rem lowered her eyes.
+As Katya mumbled out how she felt, stumbling over the words, Rem lowered her eyes.
 
-For all that, Abel hadn’t done a bad job of governing, it seemed, and even Berstetz himself had stated that he never would have contemplated treason had it not been for the issue of an heir. In fact, the Empire had been at peace for a long time. There were probably quite a few people who felt much as Kachua did.
+For all that, Abel hadn’t done a bad job of governing, it seemed, and even Berstetz himself had stated that he never would have contemplated treason had it not been for the issue of an heir. In fact, the Empire had been at peace for a long time. There were probably quite a few people who felt much as Katya did.
 
 So long as there was no war, fewer people had their lives placed in jeopardy.
 
-And the instant war broke out, Kachua’s brother had died, and her fiancé had been dragged out onto the battlefield as well. It would be hard to expect Kachua to feel anything good about war.
+And the instant war broke out, Katya’s brother had died, and her fiancé had been dragged out onto the battlefield as well. It would be hard to expect Katya to feel anything good about war.
 
 That being said—
 
@@ -340,7 +340,7 @@ That being said—
 
 Setting aside whether Abel actually had a child or not, Rem had come to that conclusion.
 
-Hearing Rem’s assessment, Kachua asked, “Why?” in a low voice. Rem dipped her chin at Kachua’s upturned gaze and looked toward the annex.
+Hearing Rem’s assessment, Katya asked, “Why?” in a low voice. Rem dipped her chin at Katya’s upturned gaze and looked toward the annex.
 
 “I hear those held captive in the annex are the ‘Crown Princes’ who took part in rebellions across the provinces… or at the very least, the boys who claimed that title.”
 
@@ -348,7 +348,7 @@ Hearing Rem’s assessment, Kachua asked, “Why?” in a low voice. Rem dipped 
 
 “Claiming to be the child of His Excellency the Emperor to incite a rebellion, only to be captured right away—does that not seem far too thoughtless?”
 
-It was hard to speak with conviction to Kachua. There were too many circumstances and details Rem couldn’t tell her about.
+It was hard to speak with conviction to Katya. There were too many circumstances and details Rem couldn’t tell her about.
 
 The “Crown Princes” had been taken prisoner on battlefields across the Empire, taken alive so the facts could be verified. That was how things stood for the boys gathered in the annex, waiting for a decision on their fate.
 
@@ -388,27 +388,27 @@ It was remarkably convenient to put up a candidate for the next Emperor as a fig
 
 “They would be accomplices in treason, I suppose…”
 
-At Kachua’s question, Rem thought not of the captive “Crown Princes” themselves, but of the people who had probably surrounded them. If they could be called comrades, then with their “Crown Prince” snatched away from them, they were unlikely to have escaped unscathed.
+At Katya’s question, Rem thought not of the captive “Crown Princes” themselves, but of the people who had probably surrounded them. If they could be called comrades, then with their “Crown Prince” snatched away from them, they were unlikely to have escaped unscathed.
 
 For those who defied the Emperor, there was only one destination waiting at the end of the road.
 
 “Using people, getting used by people, and ending up dead or captured for it… What a bunch of idiots.”
 
-“Kachua-san…”
+“Katya-san…”
 
 “W-what? Did I say something wrong? Or are you gonna tell me not to talk big when I’m just a hostage myself? Are you saying that lot over there is better than me!?”
 
-Kachua’s voice shook as though she were throwing a tantrum, and her eyes welled up with tears.
+Katya’s voice shook as though she were throwing a tantrum, and her eyes welled up with tears.
 
 Perhaps the reason she went out of her way to make herself sound so nasty and insist she was nothing like those captives in the annex was precisely because, despite herself, she had seen something of herself in them.
 
-Kachua so often cursed herself for being such a failure because she knew all too well that she was a captive and blamed herself for the burden her captivity placed on someone close to her—her fiancé.
+Katya so often cursed herself for being such a failure because she knew all too well that she was a captive and blamed herself for the burden her captivity placed on someone close to her—her fiancé.
 
 “————”
 
 Because Rem understood that feeling all too well, she didn’t know what words to offer her.
 
-If she denied it, Kachua would cry that she was lying; if she said she understood, Kachua would snap that she was being arrogant. Nor did Rem feel they had grown close enough yet for Rem to ease Kachua’s mind just like that.
+If she denied it, Katya would cry that she was lying; if she said she understood, Katya would snap that she was being arrogant. Nor did Rem feel they had grown close enough yet for Rem to ease Katya’s mind just like that.
 
 Wondering what she ought to say, Rem gripped her cane tightly in frustration.
 
@@ -418,19 +418,19 @@ And right at that moment—
 
 “————”
 
-As an icy-cold voice rang out across the room, both Rem and Kachua caught their breath.—No, while Rem merely caught her breath, for Kachua it went far beyond that.
+As an icy-cold voice rang out across the room, both Rem and Katya caught their breath. —No, while Rem merely caught her breath, for Katya it went far beyond that.
 
-Wide-eyed with shock, Kachua was staring past Rem at the room’s window, which looked out on the courtyard. That was where the voice had come from, which meant its owner was there.
+Wide-eyed with shock, Katya was staring past Rem at the room’s window, which looked out on the courtyard. That was where the voice had come from, which meant its owner was there.
 
-Having made direct eye contact with the speaker, Kachua had frozen solid on the spot.
+Having made direct eye contact with the speaker, Katya had frozen solid on the spot.
 
 “Ah, ugh…”
 
 “Don’t make grating noises. Don’t do unsightly things. Before this dragon, that is insolence.”
 
-As Kachua let out a hoarse gasp with her eyes wide, the cold voice struck her again. It was as if the voice had closed its grip around Kachua’s entire body. Her throat wouldn’t let her get a coherent reply out.
+As Katya let out a hoarse gasp with her eyes wide, the cold voice struck her again. It was as if the voice had closed its grip around Katya’s entire body. Her throat wouldn’t let her get a coherent reply out.
 
-Seeing Kachua trembling like a leaf, Rem bit her lip and turned around to face the window behind her.
+Seeing Katya trembling like a leaf, Rem bit her lip and turned around to face the window behind her.
 
 There—
 
@@ -440,7 +440,7 @@ There—
 
 “I had no such intention.”
 
-With the point of that harsh voice now turned on her, Rem felt its oppressive force herself. Shielding Kachua behind her from that gaze, Rem faced the girl head-on.
+With the point of that harsh voice now turned on her, Rem felt its oppressive force herself. Shielding Katya behind her from that gaze, Rem faced the girl head-on.
 
 Standing in the courtyard just outside the room’s window was a girl with a petite frame, cute attire, and two distinctive black horns jutting from her head—Madelline Eschart.
 
@@ -504,19 +504,19 @@ The bone-chilling, ferocious presence made Rem feel herself shrink a little,
 
 “I-idiot! Stop saying things you don’t need to say! Y-you’ve got it all wrong!”
 
-Making her wheels creak loudly, Kachua frantically rolled forward between them.
+Making her wheels creak loudly, Katya frantically rolled forward between them.
 
-Her already pale face draining even whiter, Kachua faced Madelline through the window, her throat trembling under that stare, and still managed to say,
+Her already pale face draining even whiter, Katya faced Madelline through the window, her throat trembling under that stare, and still managed to say,
 
 “Y-you don’t have to take anything this girl says seriously… please, there’s no need! Sh-she just doesn’t understand anything. She’s forgotten everything, so she’s an idiot!”
 
-“K-Kachua-san…”
+“K-Katya-san…”
 
 “She’s an idiot, but having her around is better than nothing, so st-stop, please stop… Um, I’ll make sure! I’ll make sure she does her job properly! I’ll make her heal that blond guy, too… hk!”
 
-As Kachua desperately scrambled for words to appease her, Rem quietly caught her breath. At Kachua’s frantic outburst, Madelline narrowed her eyes and stared intently down at her.
+As Katya desperately scrambled for words to appease her, Rem quietly caught her breath. At Katya’s frantic outburst, Madelline narrowed her eyes and stared intently down at her.
 
-Bracing herself to shield Kachua with her own body if something terribly dangerous flashed in those eyes, Rem waited for Madelline’s next move.
+Bracing herself to shield Katya with her own body if something terribly dangerous flashed in those eyes, Rem waited for Madelline’s next move.
 
 And then—
 
@@ -524,21 +524,21 @@ And then—
 
 “Eep.”
 
-Madelline rested a hand on the window frame and crushed it in her grip as she spoke, her voice flat. With a loud crunch, she effortlessly crushed the stone, making Kachua’s throat squeak in terror.
+Madelline rested a hand on the window frame and crushed it in her grip as she spoke, her voice flat. With a loud crunch, she effortlessly crushed the stone, making Katya’s throat squeak in terror.
 
-Even while considering Kachua’s behavior inexcusable, however, Madelline had apparently decided to let it slide this once. Apparently she had decided to let it slide, and yet—
+Even while considering Katya’s behavior inexcusable, however, Madelline had apparently decided to let it slide this once. Apparently she had decided to let it slide, and yet—
 
-“Please take back calling Kachua-san a weakling. For a weak person to speak up to you like this…”
+“Please take back calling Katya-san a weakling. For a weak person to speak up to you like this…”
 
 “S-stop it! Stop it, you idiot! Die! Idiot! Stop it already!”
 
-“Kachua-san! However…”
+“Katya-san! However…”
 
 “No ‘howevers,’ just stop! Die! Stop it!”
 
-As Rem planted her cane to face Madelline again, Kachua bumped right into her. It was such a feeble charge that even Rem could stop her easily, yet when Kachua reached out her arms with a desperate look on her face to cling to her, Rem couldn’t bring herself to shake her off.
+As Rem planted her cane to face Madelline again, Katya bumped right into her. It was such a feeble charge that even Rem could stop her easily, yet when Katya reached out her arms with a desperate look on her face to cling to her, Rem couldn’t bring herself to shake her off.
 
-Much as Rem wanted to make Madelline retract a remark that looked down on Kachua so cruelly, when Kachua herself was begging her this desperately to stop, she had no choice.
+Much as Rem wanted to make Madelline retract a remark that looked down on Katya so cruelly, when Katya herself was begging her this desperately to stop, she had no choice.
 
 As Rem gave up on pressing the protest, Madelline gave a snort and turned her back on the window.
 
@@ -552,7 +552,7 @@ As Rem gave up on pressing the protest, Madelline gave a snort and turned her ba
 
 “You…”
 
-Rem spoke without fear to Madelline as she turned to leave. Madelline looked displeased all over again, and Kachua cried “Die!” as she tugged at Rem’s sleeve.
+Rem spoke without fear to Madelline as she turned to leave. Madelline looked displeased all over again, and Katya cried “Die!” as she tugged at Rem’s sleeve.
 
 However, Rem couldn’t afford to die here, nor could she let Flop die.
 
@@ -566,13 +566,13 @@ Staying covered in blood like that was the height of filth and poor hygiene. Wha
 
 “I already said I got it, mind! What a nagging pain you are, mind!”
 
-Madelline bared her fangs and raised her voice, and the sheer force of her menace struck Rem like a gale and caught Kachua in it as well, stealing their breath away.
+Madelline bared her fangs and raised her voice, and the sheer force of her menace struck Rem like a gale and caught Katya in it as well, stealing their breath away.
 
 Even so, Madelline evidently understood that she shouldn’t brush Rem’s demand aside. Flop deserved a great deal of credit for having tamed her so well.
 
 Rem couldn’t help wondering if Flop might someday manage to win Madelline over to their side entirely at this rate.
 
-“Don’t give this dragon that insolent look, girl.—Whatever you plot, it’s pointless.”
+“Don’t give this dragon that insolent look, girl. —Whatever you plot, it’s pointless.”
 
 “I do not believe anyone can say for certain that it is pointless. Whatever one may try to do.”
 
@@ -588,7 +588,7 @@ And so, she spelled out the exact meaning of what she had just started to say.
 
 She spoke.
 
-“The time to settle things with the lot defying the Emperor is close at hand, mind. That’s why this dragon was called back here.—And your role only lasts until then, mind,” she said.
+“The time to settle things with the lot defying the Emperor is close at hand, mind. That’s why this dragon was called back here. —And your role only lasts until then, mind,” she said.
 
 ***
 
@@ -606,7 +606,7 @@ However—
 
 “————”
 
-Biting her nail as she kept glancing anxiously out the window after the departed Madelline, Kachua harbored the same fear as Rem.
+Biting her nail as she kept glancing anxiously out the window after the departed Madelline, Katya harbored the same fear as Rem.
 
 What worried them both was the decisive battle between the imperial army and the rebel army—when and where it would take place.
 
@@ -616,21 +616,21 @@ With rebels rising up in various parts of the Empire and battlefields scattered 
 
 “…Honestly, every last one of them is an idiot. You too, you too, you massive idiot!”
 
-“Kachua-san…”
+“Katya-san…”
 
 “S-she’s one of the Nine Divine Generals, a dragonkin who doesn’t listen to reason, isn’t she!? And you pull a stunt like that right to her face—go die! If you wanna do something that stupid, go die by yourself! Die, you idiot!”
 
-Replacing her dread over what lay ahead with immediate irritation, Kachua scolded Rem in a tearful voice.
+Replacing her dread over what lay ahead with immediate irritation, Katya scolded Rem in a tearful voice.
 
-Rem had braced herself for what might happen, in a way, but she’d put Kachua through far more than she should have. In fact, had Kachua not jumped in between them back there, even if Madelline hadn’t killed Rem, her fury might very well have left Rem injured.
+Rem had braced herself for what might happen, in a way, but she’d put Katya through far more than she should have. In fact, had Katya not jumped in between them back there, even if Madelline hadn’t killed Rem, her fury might very well have left Rem injured.
 
-“I am sorry, and thank you very much. However, hearing you spoken ill of like that, Kachua-san, I simply could not stay silent…”
+“I am sorry, and thank you very much. However, hearing you spoken ill of like that, Katya-san, I simply could not stay silent…”
 
 “S-see if I care! Me, I’m used to being talked to like that! And then you go and do something that stupid…”
 
 “It is foolish to get used to being spoken to like that. So no matter how many times it happens, I will argue back again, in the same situation and in the same way.”
 
-Rem took no pleasure in hearing Kachua put herself down. Even so, Kachua had her reasons for putting herself down, and she had given them careful thought. A blade turned by someone against another person, however, was something Rem could not stand by and watch.
+Rem took no pleasure in hearing Katya put herself down. Even so, Katya had her reasons for putting herself down, and she had given them careful thought. A blade turned by someone against another person, however, was something Rem could not stand by and watch.
 
 —Looking back at her own behavior, though, she had to admit how selfish that was of her.
 
@@ -638,7 +638,7 @@ Rem took no pleasure in hearing Kachua put herself down. Even so, Kachua had her
 
 Even knowing how selfish it was, she refused to let her voice die out.
 
-At Rem’s words, Kachua blinked her eyes several times, her mouth opening and closing wordlessly.
+At Rem’s words, Katya blinked her eyes several times, her mouth opening and closing wordlessly.
 
 Then, glaring sharply up at Rem with tear-filled eyes, she bit her nail.
 
@@ -648,7 +648,7 @@ Then, glaring sharply up at Rem with tear-filled eyes, she bit her nail.
 
 “Who ever heard of a one-sided rule like that!?”
 
-As Kachua’s throat hitched and she snapped that back, Rem gave a faint, wry smile.
+As Katya’s throat hitched and she snapped that back, Rem gave a faint, wry smile.
 
 Even as that exchange eased the tightness in her chest ever so slightly, Rem thought:
 

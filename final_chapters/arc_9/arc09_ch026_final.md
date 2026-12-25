@@ -218,7 +218,7 @@ The Wicked Elder, the one closest to her and as foul-natured as they come; the g
 
 In the first place, it was the way of this world that the flame of one’s life could snuff out at any moment. Which meant that simply surviving to old age in a world like this proved an elder had won the culling of life.
 
-“That’s why ya gotta watch out for old geezers and hags. Folks who think the elderly are weak and brittle end up under the sod before they ever grow old themselves. Course, comin’ from me, the exception of all exceptions—a shinobi who actually lived to old age—maybe that’s rich, eh?”
+*“That’s why ya gotta watch out for old geezers and hags. Folks who think the elderly are weak and brittle end up under the sod before they ever grow old themselves. Course, comin’ from me, the exception of all exceptions—a shinobi who actually lived to old age—maybe that’s rich, eh?”*
 
 Recalling the booming laugh of the village chief, who had survived an especially brutal path, made Yae’s cheek twitch.
 
@@ -354,7 +354,7 @@ Kicking off walls to climb in rebounding leaps—Yae could do that much herself.
 
 Naturally, leaping through without time to inspect the space meant risking being sliced to ribbons on the wires.
 
-Yet Wilhelm showed no fear of that. Why?—Because during his single fall through that space, he had mapped where the threads were strung, and was leaping upward through the gaps without touching a single one.
+Yet Wilhelm showed no fear of that. Why? —Because during his single fall through that space, he had mapped where the threads were strung, and was leaping upward through the gaps without touching a single one.
 
 It was a fearsome feat of battle, one that united abnormally superb combat instincts and powers of observation with the resolve to stake his life without hesitation on what his own eyes had verified.
 

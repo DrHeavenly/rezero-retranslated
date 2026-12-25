@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch028_jp.md",
   "source_sha256": "2244ff769a2e2c48c440390e3fae9ccd70757364d1df0d53984ffc20d63d466b",
   "final_path": "final_chapters/arc_8/arc08_ch028_final.md",
-  "output_sha256": "d0aa53101757f1c8d971ff48c4466c6207328e17d4b187876bae8f3cdb46c5e0",
+  "output_sha256": "b62ea1ed552fb760e858c66262d081890b2c293183f6381e87960a511040e003",
   "reference_sha256": "c42b31ab7b148d94b41519384f94c8c758f8c363a0a5f0a5f300d1476a257f18",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,34 @@
       "prior_receipt_sha256": "d73806211e3c37915796ff729700d7570b3a655614b1172d55b6df422e37270d",
       "prior_run": "translations/work/arc08-ch028-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d0aa53101757f1c8d971ff48c4466c6207328e17d4b187876bae8f3cdb46c5e0",
+      "output_sha256": "b62ea1ed552fb760e858c66262d081890b2c293183f6381e87960a511040e003",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        30,
+        37,
+        109,
+        113,
+        142,
+        152,
+        165,
+        269
+      ],
+      "findings": [
+        "Bal-nii / Miles-nii",
+        "Spica’s いああいあう is spelled one way",
+        "speech in 『』 is italic outside its quotation marks",
+        "“imperial capital” is lowercase in prose"
+      ],
+      "prior_receipt_sha256": "abca986ce227f4f94ba0de850ce4990b0c978e80ff4f803af978b025b8e8f20c"
+    }
+  ]
 }

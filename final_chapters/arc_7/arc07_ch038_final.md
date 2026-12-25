@@ -354,7 +354,7 @@ Al’s words rang zero bells for Subaru, yet the instant Olbart heard them, his 
 
 “Yup, still kicking, still kicking. Somehow the stars lined up and kept me breathing.”
 
-“And by some funny twist of fate, here you are turning up as His Excellency’s enemy, huh? Man, maybe I oughta have talked His Excellency up a little more back then so you’d have a better impression of him. My bad, my bad!”
+“And by some funny twist of fate, here you are turning up as His Excellency’s enemy, huh? Man, maybe I oughta have talked His Excellency up a little more back then so you’d have a better impression of him. My mistake, my mistake!”
 
 Olbart cackled loudly as Al traded banter with him like an old friend.
 

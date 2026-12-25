@@ -4,7 +4,7 @@
 
 Inside the dense, overgrown forest, the muddy earth and the grim, tense air around the men.
 
-The roar of a witchbeast rang out as if to split that air apart, and the men’s fighting spirit surged as battle began. And then the fierce murderous intent turned on Natsuki Subaru, the one who had brought it on—
+The roar of a Witchbeast rang out as if to split that air apart, and the men’s fighting spirit surged as battle began. And then the fierce murderous intent turned on Natsuki Subaru, the one who had brought it on—
 
 It was an act Subaru had chosen to do of his own free will, consciously and with eyes wide open.
 
@@ -12,7 +12,7 @@ Setting a pair of scales inside his own chest, he had weighed what was precious 
 
 He had acted with the full, deliberate intent of bringing harm down upon them.
 
-There was no telling what would happen when men unaccustomed to fighting witchbeasts were thrown against one.
+There was no telling what would happen when men unaccustomed to fighting Witchbeasts were thrown against one.
 
 Perhaps they had put the beast down in short order, or perhaps some of them had suffered grievous wounds.
 
@@ -94,7 +94,7 @@ And yet Subaru, failing to think even that far ahead, had strolled right through
 
 He put the word that had come into his head on his tongue again and tasted its bitterness.
 
-Back in his old world, the word *enemy* had existed only in manga and games. Even after he was summoned to another world, it had only ever meant threats like Witch Cultists and witchbeasts.
+Back in his old world, the word *enemy* had existed only in manga and games. Even after he was summoned to another world, it had only ever meant threats like Witch Cultists and Witchbeasts.
 
 It was the first time he’d called anyone else his *enemy*.
 
@@ -260,7 +260,7 @@ Was it anger in his stare, hatred, or something even more pitiful—a plea for h
 
 With no particular emotion on his face, Todd ran a finger along the edge of the axe that had wrecked both of Subaru’s arms.
 
-“Gotta sharpen this thing properly next time. Sloppy, sloppy.”
+“Gotta sharpen this thing properly next time. My mistake, my mistake.”
 
 He spoke matter-of-factly, already noting what he had to do better next time.
 
@@ -774,7 +774,7 @@ He was the very picture of a rough, brutal man, with a patch over his right eye�
 
 If Todd had made it out of the forest alive, it was no surprise that Jamal had survived right alongside him—
 
-“You had some nerve siccing a witchbeast on us back in the woods! I’m gonna hack you to pieces right here!”
+“You had some nerve siccing a Witchbeast on us back in the woods! I’m gonna hack you to pieces right here!”
 
 “…So this guy just holds a grudge against me. That’s a relief.”
 

@@ -58,7 +58,7 @@ Certainly, in terms of raw arm strength, Garfiel could probably manage the same 
 
 “Ah, no wonder the Reinhard Method never got put to regular use. Yeah, this definitely feels rough on the conscience.”
 
-“*I am glad you understand. I also hesitate to do this outside of emergencies.*”
+*“I am glad you understand. I also hesitate to do this outside of emergencies.”*
 
 “He just jumped right into the conversation like it was nothing…”
 
@@ -70,7 +70,7 @@ Be that as it may—
 
 “For now, the shock of the Reinhard Method has mostly settled down, but I still haven’t finished processing the other bombshell. Is it really true? —About that girl Filore showing up?”
 
-“*—Yes, it is the undeniable truth.*”
+*“—Yes, it is the undeniable truth.”*
 
 Even without seeing him, Subaru could tell Reinhard had nodded as he confirmed it, and he swallowed the shock of the news all over again with a heavy breath.
 
@@ -140,7 +140,7 @@ Into that atmosphere, Subaru braced himself to deliberately misread the room and
 
 “I’m not quite buying that.”
 
-“*—Not buying it, you say?*”
+*“—Not buying it, you say?”*
 
 “I’m kinda getting used to chatting with a voice inside my head, huh… Anyway, what everyone’s worried about is this, right? That this Filore person from the Church of the Divine Dragon might be the Lugunica royal who disappeared fifteen years ago. Like the insignia glowing is proof of royal blood or something.”
 
@@ -172,7 +172,7 @@ Unexpectedly finding himself in the minority—no, a faction of one—Subaru gre
 
 “Y-You mean hereditary succession?”
 
-“*I would prefer you chose your words more carefully, but that is the gist of it.*”
+*“I would prefer you chose your words more carefully, but that is the gist of it.”*
 
 Chided by Garfiel and Reinhard—the two heavy hitters—Subaru realized the gap between his own assumptions and those of people from this world, and let out an “Aah…”
 
@@ -196,7 +196,7 @@ Fair enough—he’d definitely embarrassed himself a bit over that gap in under
 
 “I stumbled a little, sure, but my question still isn’t settled. Fine, I get that if a royal’s confirmed, there’s no point in holding the Royal Selection. But in the end, there’s the same doubt about whether this Filore-chan-san is the real deal as there is with Felt, right? So then…”
 
-“*—We must determine which of them is the true royal.*”
+*“—We must determine which of them is the true royal.”*
 
 “————”
 
@@ -238,7 +238,7 @@ He couldn’t accept having the whole premise twisted out of shape just because 
 
 “Maybe Reinhard and I can stage a protest march demanding the Royal Selection continue…”
 
-“*—I see.*”
+*“—I see.”*
 
 “Not ‘I see’! Don’t go blurting out terrifying ideas! And you—what will you do if you recklessly wind up the Sword Saint and he actually goes through with it?!”
 
@@ -262,7 +262,7 @@ He was worried about Emilia, who had witnessed all this firsthand, and he wanted
 
 For the moment, though, what needed his attention right now was—
 
-“*—Subaru, we are arriving.*”
+*“—Subaru, we are arriving.”*
 
 “Seriously? Man, that’s insane. Sorry for asking for a detour.”
 

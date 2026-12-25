@@ -422,7 +422,7 @@ Unable to dodge the question as Katya looked up at her, Rem nodded.
 
 The previous night, Jamal had visited Katya to report that he had been chosen as Abel’s bodyguard to accompany him to the capital, and then laughed as he told her:
 
-“Don’t worry, Katya. I’ll make myself useful to His Excellency and go die in a blaze of glory! That way, even without that bastard Todd around, the reward money will keep you from ever struggling to get by!”
+*“Don’t worry, Katya. I’ll make myself useful to His Excellency and go die in a blaze of glory! That way, even without that bastard Todd around, the reward money will keep you from ever struggling to get by!”*
 
 “He did not seem to have any ill intent at all, did he.”
 

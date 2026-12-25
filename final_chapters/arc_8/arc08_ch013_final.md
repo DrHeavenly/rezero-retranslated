@@ -6,7 +6,7 @@ At the sound of a voice calling to her from one side, Rem quietly looked up.
 
 At the coupling between the cars of the linked dragon carriage, the one who had spoken to Rem as she leaned her back against the carriage wall was a silver-haired girl who had just opened the door to the neighboring car—Emilia.
 
-Her lovely features softened as the corners of her eyes drooped gently, and she had a young girl by the hand beside her. It was Beatrice, who had rushed in alongside Subaru amid the chaos of the Imperial Capital.
+Her lovely features softened as the corners of her eyes drooped gently, and she had a young girl by the hand beside her. It was Beatrice, who had rushed in alongside Subaru amid the chaos of the imperial capital.
 
 It was a heartwarming sight, yet Rem’s feelings as she looked at the two of them were tangled in the extreme.
 
@@ -14,7 +14,7 @@ Of course, part of it was that they were connected to Rem’s lost *memories*, o
 
 Unlike Ram, whom she knew instinctively was her older sister, or the others who had introduced themselves as her companions, these two were special. —As people deeply connected to Subaru.
 
-Amid the turmoil surrounding the Imperial Capital, both during the retreat and later during visits to the unconscious Subaru, these were the two whose bond with him had struck her as especially strong.
+Amid the turmoil surrounding the imperial capital, both during the retreat and later during visits to the unconscious Subaru, these were the two whose bond with him had struck her as especially strong.
 
 Rem herself did not know why that bothered her so much, yet—
 
@@ -226,13 +226,13 @@ At Abel’s cold response, Medium clapped her other hand against her raised palm
 
 “Well then, shall we go meet everyone? An-chan wanted to talk with Abel-chin too.”
 
-“I have no spare time to set aside for speaking with that fellow, yet Serina Dracroy’s wyvern ship should be returning soon as well. In any case, I wish to speak with our key figures.”
+“I have no spare time to set aside for speaking with that fellow, yet Serina Dracroy’s flying dragon ship should be returning soon as well. In any case, I wish to speak with our key figures.”
 
 “—Ah, please wait.”
 
 At Medium’s prompting, Abel gave a crisp nod.
 
-With Abel eager to move matters along briskly, it was obvious that an important discussion was about to take place regarding how to deal with what had happened in the Imperial Capital.
+With Abel eager to move matters along briskly, it was obvious that an important discussion was about to take place regarding how to deal with what had happened in the imperial capital.
 
 Naturally, Rem expected Subaru and Emilia to be there as key figures, yet before that, there was something Rem had to say.
 
@@ -248,7 +248,7 @@ That look made her understand that what he felt he had to do was the very same t
 
 And then—
 
-“—Rem, take me to see Kachua-san.”
+“—Rem, take me to see Katya-san.”
 
 ***
 
@@ -282,9 +282,9 @@ After that, with so much happening on Subaru’s end as well, Jamal’s fate had
 
 At that answer, Subaru heard the ice of his doubts crack, and he remembered.
 
-Come to think of it, Todd had mentioned that his fiancée was Jamal’s younger sister. Which meant that Jamal standing right here and Kachua were biological brother and sister.
+Come to think of it, Todd had mentioned that his fiancée was Jamal’s younger sister. Which meant that Jamal standing right here and Katya were biological brother and sister.
 
-That fragile-seeming Kachua, and this rowdy, rough-necked Jamal, brother and sister.
+That fragile-seeming Katya, and this rowdy, rough-necked Jamal, brother and sister.
 
 “The hair color and the curliness are kind of similar… maybe?”
 
@@ -298,11 +298,11 @@ Looking past Jamal’s side into the room, Subaru saw a passenger compartment la
 
 It was—
 
-“Kachua-san.”
+“Katya-san.”
 
 “You finally woke up, huh… Y-You slept way too much. Really, really…”
 
-Peering past her brother’s obstructive frame at Subaru, Kachua started to sit up on the bed. Jamal hurried over with a “Hey, hey,”
+Peering past her brother’s obstructive frame at Subaru, Katya started to sit up on the bed. Jamal hurried over with a “Hey, hey,”
 
 “Don’t push yourself! There’s no telling when you might drop dead, so take it easy when you move!”
 
@@ -320,13 +320,13 @@ Seeing Subaru lower his gaze slightly and hesitate at the doorway rather than st
 
 After apologizing to Emilia, the others, and Abel, Subaru had come to this room with Rem.
 
-As Kachua’s friend, Rem had every right to be present here. —Because Subaru wanted her to hear what he was about to say as well.
+As Katya’s friend, Rem had every right to be present here. —Because Subaru wanted her to hear what he was about to say as well.
 
 “Yeah, I’m fine.”
 
 Giving a nod, Subaru stepped into the room.
 
-Over by the bed, Kachua and Jamal were still bickering over something, but when Subaru entered with Rem in tow, Kachua fell silent.
+Over by the bed, Katya and Jamal were still bickering over something, but when Subaru entered with Rem in tow, Katya fell silent.
 
 Just like that, she lowered her blue eyes, framed by long lashes, and said,
 
@@ -346,7 +346,7 @@ And she was the one Subaru had to tell.
 
 Glancing toward Rem, Subaru saw that her expression beside him was stiff.
 
-She roughly knew what sort of conversation was coming, which was why she did not overreact to Kachua’s words the way she normally might have.
+She roughly knew what sort of conversation was coming, which was why she did not overreact to Katya’s words the way she normally might have.
 
 Even hoping Rem would overreact was a sign of his own weakness, of wanting to put off the real subject. Chiding himself, Subaru drew in a deep breath and let it out.
 
@@ -354,13 +354,13 @@ And then—
 
 “I’m sorry. I couldn’t bring Todd back with me.”
 
-So he told her about the decisive break between him and Todd there in the Imperial Capital.
+So he told her about the decisive break between him and Todd there in the imperial capital.
 
 “————”
 
 Clenching his small fists tightly, Subaru delivered the cruel fact along with the pain it carried.
 
-At the end of the battle in the Imperial Capital, after cooperating to break through the encirclement of zombies, Todd and Subaru had still been forced to clash.
+At the end of the battle in the imperial capital, after cooperating to break through the encirclement of zombies, Todd and Subaru had still been forced to clash.
 
 When Todd, who loathed and despised the very way Subaru was, came at him to finish him off, Subaru resolved not to kill him, stood his ground, and fought back.
 
@@ -372,9 +372,9 @@ Yet in the end—
 
 “Only, he acted as a decoy while fighting the zombies, and he’d taken wounds all over. So…”
 
-At Subaru’s report, a hoarse breath escaped Kachua. Layering his words over that breath, Subaru told Kachua what he had seen—though not quite in the exact way he had seen it.
+At Subaru’s report, a hoarse breath escaped Katya. Layering his words over that breath, Subaru told Katya what he had seen—though not quite in the exact way he had seen it.
 
-If he had wanted to, Subaru could have given Kachua hope.
+If he had wanted to, Subaru could have given Katya hope.
 
 In fact, when Subaru last saw Todd, that muddy torrent swallowed him up and he vanished. If no body had been found, Subaru could have offered the hope that he had survived.
 
@@ -392,7 +392,7 @@ But that wording lacked precision. To be precise, the last time Subaru saw Todd,
 
 At Subaru’s words, Jamal ground his teeth so hard the sound echoed through the room.
 
-For Jamal too, Todd had been a partner—and more than that, the future brother-in-law to whom he had decided to entrust his younger sister Kachua. Subaru’s report hurt him too.
+For Jamal too, Todd had been a partner—and more than that, the future brother-in-law to whom he had decided to entrust his younger sister Katya. Subaru’s report hurt him too.
 
 It was a deeply strange feeling, yet if it had been possible, Subaru himself would have wished for Todd’s survival.
 
@@ -420,33 +420,33 @@ He went on enduring that feeling of his skin being roasted, and a little time pa
 
 The words came in a faltering, cracked voice, and Subaru raised his head.
 
-Not just Subaru, but Rem and Jamal too stared at Kachua on the bed. Fiddling with her tied-up hair with her fingers, Kachua let her blue eyes dart from side to side.
+Not just Subaru, but Rem and Jamal too stared at Katya on the bed. Fiddling with her tied-up hair with her fingers, Katya let her blue eyes dart from side to side.
 
 “If, if, okay? If you’d seen Todd’s head get crushed, or his body split in two, or him burn to a crisp, if you’d seen something like that, right? If you’d seen it, I might think so too, maybe, but…”
 
-“Kachua-san…”
+“Katya-san…”
 
 “But look, that guy clings to life so, so shamelessly. Besides, when we parted, he said it too. That he’d come right back… definitely, to my side… He doesn’t… tell lies. That thing about my brother being dead! He just misspoke, that’s all!”
 
-“Kachua-san!”
+“Katya-san!”
 
-Raising her voice, Kachua began clawing at her own hair. Calling out to her sharply, Rem moved in close beside the bed and wrapped her arms around Kachua’s head.
+Raising her voice, Katya began clawing at her own hair. Calling out to her sharply, Rem moved in close beside the bed and wrapped her arms around Katya’s head.
 
-Cradling Kachua’s head against her chest, Rem stroked her back.
+Cradling Katya’s head against her chest, Rem stroked her back.
 
 “Let us breathe slowly, slowly. I am right here beside you…”
 
 “No, no… He wouldn’t, not that easily… Right? Right, Rem…”
 
-“Kachua-san…”
+“Katya-san…”
 
-Big tears spilled from Kachua’s eyes, one after another, soaking Rem’s clothes as she held Kachua tight. Paying it no mind, Rem kept stroking her sobbing friend’s back.
+Big tears spilled from Katya’s eyes, one after another, soaking Rem’s clothes as she held Katya tight. Paying it no mind, Rem kept stroking her sobbing friend’s back.
 
-At Kachua’s raw, unguarded reaction, Subaru felt as though his chest were being clawed apart.
+At Katya’s raw, unguarded reaction, Subaru felt as though his chest were being clawed apart.
 
 He had known this would happen.
 
-He had known that telling her about Todd would hurt Kachua like this. Theirs had been a truly, truly complicated relationship, yet Todd’s feelings for Kachua must have been genuine. And Todd really had cherished Kachua. That was why these tears were falling.
+He had known that telling her about Todd would hurt Katya like this. Theirs had been a truly, truly complicated relationship, yet Todd’s feelings for Katya must have been genuine. And Todd really had cherished Katya. That was why these tears were falling.
 
 That was why Subaru did not speak the even crueler truth.
 
@@ -458,23 +458,23 @@ At the time, Todd had been in his werewolf form, and he had stayed in that form 
 
 Subaru did not believe the truth held any value here.
 
-Todd had loved Kachua, and Kachua had loved him. That was what held value. There was no reason to cling to the truth at the cost of shattering that memory.
+Todd had loved Katya, and Katya had loved him. That was what held value. There was no reason to cling to the truth at the cost of shattering that memory.
 
-“Todd truly cared about you, Kachua-san. Right up until the very, very end.”
+“Todd truly cared about you, Katya-san. Right up until the very, very end.”
 
-That was the one motive Natsuki Subaru, who had been on the receiving end of Todd Fang’s naked murderous intent, could speak of to Kachua Aurelie without a shred of falsehood.
+That was the one motive Natsuki Subaru, who had been on the receiving end of Todd Fang’s naked murderous intent, could speak of to Katya Aurelie without a shred of falsehood.
 
 “—!”
 
-Subaru saw the sobbing Kachua wrap her arms around Rem, who was holding her, and dig her nails hard into Rem’s back. Painful though it looked, Rem accepted it in silence.
+Subaru saw the sobbing Katya wrap her arms around Rem, who was holding her, and dig her nails hard into Rem’s back. Painful though it looked, Rem accepted it in silence.
 
 In the room echoing with sobs, Rem glanced briefly toward Subaru and shook her head.
 
-In that gesture lay both her wish for him to leave Kachua to her and her gratitude to Subaru for coming here knowing full well it would end like this.
+In that gesture lay both her wish for him to leave Katya to her and her gratitude to Subaru for coming here knowing full well it would end like this.
 
 “—Sorry for sticking you with the rotten job, kid.”
 
-Leaving Rem and Kachua inside, Jamal spoke to Subaru as soon as they stepped out of the room.
+Leaving Rem and Katya inside, Jamal spoke to Subaru as soon as they stepped out of the room.
 
 When Subaru raised an eyebrow at Jamal’s unexpectedly decent words, Jamal wrinkled his nose sullenly with a “What.”
 
@@ -508,17 +508,17 @@ His tone made Subaru’s eyes widen. What filled Jamal’s voice as he went on w
 
 And that impression proved right. Jamal said,
 
-“I don’t buy that bastard being the type to die easy. What Kachua said holds water too. …Seeing as you didn’t actually see him die.”
+“I don’t buy that bastard being the type to die easy. What Katya said holds water too. …Seeing as you didn’t actually see him die.”
 
 “That’s… ow!”
 
-“Shut it, brat. Never mind me—that’s hope for Kachua.”
+“Shut it, brat. Never mind me—that’s hope for Katya.”
 
 Jamal’s finger flicked Subaru’s forehead just as he involuntarily started to object. Jerking his chin toward the door behind him, Jamal told the silenced Subaru as much.
 
 Whether the hope Jamal spoke of was a bright thing or a cruel one, Subaru could not distinguish. He only knew he had no right to butt in.
 
-The only people entitled to speak on those feelings were those invited and permitted to share in Kachua and Todd’s lives. —Subaru had no such right.
+The only people entitled to speak on those feelings were those invited and permitted to share in Katya and Todd’s lives. —Subaru had no such right.
 
 “Sheesh, the bastard kept saying he hated fighting, hated it, and he was still such a hothead. That’s how he ended up taking way bigger risks than I ever did.”
 
@@ -538,7 +538,7 @@ He winked at Subaru, closing his blue eye and leaving the yellow one open, and S
 
 Not flinching even at the sight of a shrunken Subaru was classic Roswaal, though Subaru decided not to comment on Roswaal’s outfit being different from his usual jester attire. Subaru was a little miffed, for one, and Roswaal’s shift in tone when he insisted on the alias made an explanation unnecessary.
 
-Having finished reporting Todd’s end to Kachua, Subaru had come to the center of the linked dragon carriage, where a larger passenger car had been prepared.
+Having finished reporting Todd’s end to Katya, Subaru had come to the center of the linked dragon carriage, where a larger passenger car had been prepared.
 
 The linked dragon carriage—as far as Subaru’s knowledge went, it was built much like an electric train or a regular train. It had the feel of a vehicle that could only have been built in the Vollachian Empire, where there was more flat land than in other countries.
 
@@ -564,7 +564,7 @@ Ram cast a suspicious glance at Subaru arriving alone and said,
 
 “Little Barusu, what happened to Rem? She should be with you.”
 
-“I definitely don’t need that prefix… Rem’s with Kachua-san right now. I don’t think she’ll be able to show up to this discussion for the time being.”
+“I definitely don’t need that prefix… Rem’s with Katya-san right now. I don’t think she’ll be able to show up to this discussion for the time being.”
 
 “—I see.”
 
@@ -594,7 +594,7 @@ He could believe that much from the atmosphere when the two of them had come tog
 
 “‘Are fighting’ is present progressive, right?”
 
-“Mm, yeah. I’m sure Subaru saw plenty of them in the Imperial Capital too, but…”
+“Mm, yeah. I’m sure Subaru saw plenty of them in the imperial capital too, but…”
 
 Having explained where the others were, Emilia hesitated a little over what to say next.
 
@@ -622,7 +622,7 @@ At the word he uttered, Subaru repeated under his breath, “Corpse soldiers…�
 
 “Indeed it is. One of those memories I have no wish to recall.”
 
-“As we discussed in the Imperial Capital, there seems to be no mistake that they are the product of the Sacrament of the Immortal King, I suppose. According to the records, the most recent time it was used was in the Kingdom’s civil war, in fact.”
+“As we discussed in the imperial capital, there seems to be no mistake that they are the product of the Sacrament of the Immortal King, I suppose. According to the records, the most recent time it was used was in the Kingdom’s civil war, in fact.”
 
 “So that’s why it’s a nasty memory.”
 
@@ -660,7 +660,7 @@ Just as the conversation on Subaru’s side reached a natural pause—
 
 “Word has also come from First General Olbart that he will conduct delaying tactics with his subordinate shinobi! However, because the enemy requires neither water nor rations, he says that cuts his options roughly in half!”
 
-“Instruct both Kafma Irulux and Olbart Dunkelken to continue their operations as they are. Serina Dracroy, what of the wyvern ship?”
+“Instruct both Kafma Irulux and Olbart Dunkelken to continue their operations as they are. Serina Dracroy, what of the flying dragon ship?”
 
 “It has not yet returned. I can only hope that its taking slightly longer than scheduled does not signify the fall of the fortress city.”
 
@@ -748,13 +748,13 @@ There were still people whose whereabouts had not been confirmed.
 
 Namely—
 
-“—Where’s Priscilla? She was supposed to be in Guaral, so didn’t she come to the Imperial Capital too? Plus, from what Tanza said, Yorna-san was—”
+“—Where’s Priscilla? She was supposed to be in Guaral, so didn’t she come to the imperial capital too? Plus, from what Tanza said, Yorna-san was—”
 
 She had to have been there, Subaru pressed, watching Abel’s face.
 
-By whatever turn of events, Priscilla and her merry band had made their way into the Vollachian Empire. Since Al had even accompanied them as far as Chaos Flame, the demon city, they had surely taken part in the battle for the Imperial Capital of Lupugana as well.
+By whatever turn of events, Priscilla and her merry band had made their way into the Vollachian Empire. Since Al had even accompanied them as far as Chaos Flame, the demon city, they had surely taken part in the battle for the imperial capital of Lupugana as well.
 
-As for Yorna, Subaru and the others had also caught word that she had thrown in with the rebels. Tanza had sensed Yorna’s presence in the Imperial Capital too.
+As for Yorna, Subaru and the others had also caught word that she had thrown in with the rebels. Tanza had sensed Yorna’s presence in the imperial capital too.
 
 Naturally, people like them ought to be aboard this linked dragon carriage as well.
 
@@ -768,7 +768,7 @@ Puzzled by that reaction, Subaru looked around and furrowed his brow upon realiz
 
 For some reason, no one would tell him a thing about what had become of Priscilla and the others.
 
-Had Priscilla and her group callously returned to the Kingdom before the battle for the Imperial Capital, Emilia and the others would have shown surprise at hearing Priscilla’s name.
+Had Priscilla and her group callously returned to the Kingdom before the battle for the imperial capital, Emilia and the others would have shown surprise at hearing Priscilla’s name.
 
 There was none of that. And the answer behind this ominous silence was—
 
@@ -788,6 +788,6 @@ To an impatient Subaru it felt endlessly long, until Emilia broke it and continu
 
 It was—
 
-“When we all fled here from the Imperial Capital, those two were nowhere to be found. —I want to believe they’re safe, though.”
+“When we all fled here from the imperial capital, those two were nowhere to be found. —I want to believe they’re safe, though.”
 
-—That was proof of the very real wounds inflicted on their side in the battle for the Imperial Capital.
+—That was proof of the very real wounds inflicted on their side in the battle for the imperial capital.

@@ -494,7 +494,7 @@ Walking with the Emperor’s gaze at his back, Subaru saw Emilia and the others 
 
 “————”
 
-Sparka had begun at Subaru’s own plea, and when he insisted that his reckoning with the nine hundred and thirty-one of them couldn’t end with six hundred and seventy-three blows still left, these were the people who had all refused to listen.
+Sparka had begun at Subaru’s own plea, and when he insisted that making things right with the nine hundred and thirty-one of them couldn’t end with six hundred and seventy-three blows still left, these were the people who had all refused to listen.
 
 All of them were gathered there, and when their eyes met Subaru’s—a man who hadn’t kept his word—
 

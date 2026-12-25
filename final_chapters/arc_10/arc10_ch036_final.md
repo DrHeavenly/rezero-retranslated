@@ -22,7 +22,7 @@ Turning the knight’s sword in her hand, she struck aside a slash lunging from 
 
 From there, they locked into a stationary exchange of blades—one clash, two, ten—steel colliding with steel, and with the impacts, countless sparks bloomed in midair like raging fire. Soundlessly.
 
-Silence, silence, silence piled upon itself.—Neither her breathing, nor the pounding of her heart, nor the stomp of her boots, nor the clash of blades, nor the licking of lips by her belligerent-looking foe made a single sound.
+Silence, silence, silence piled upon itself. —Neither her breathing, nor the pounding of her heart, nor the stomp of her boots, nor the clash of blades, nor the licking of lips by her belligerent-looking foe made a single sound.
 
 Such was the sudden, anomalous battle that had ambushed Crusch while she was moving through the castle alone.
 
@@ -30,7 +30,7 @@ Such was the sudden, anomalous battle that had ambushed Crusch while she was mov
 
 —That Crusch had been able to respond to the anomaly at all was owed solely to the blessing of the Dragon’s Eye.
 
-With its power released, this eye could distinguish even fine motes of dust drifting through the air; thanks to it, Crusch had been able to parry the *Soundless* ambush from behind on reflex. Only after parrying had she realized.—If this enemy was the culprit who had abducted Ferris, then his present plight could have been prevented.
+With its power released, this eye could distinguish even fine motes of dust drifting through the air; thanks to it, Crusch had been able to parry the *Soundless* ambush from behind on reflex. Only after parrying had she realized. —If this enemy was the culprit who had abducted Ferris, then his present plight could have been prevented.
 
 If Crusch had mastered this Dragon’s Eye, the current situation could have been avoided.
 
@@ -60,7 +60,7 @@ If there were simply no sound at all, she could rely on the sight of the Dragon�
 
 “Here—here, he—re, here—here—ya go!”
 
-Sound came, vanished, came, vanished, came, vanished, came.—Over and over.
+Sound came, vanished, came, vanished, came, vanished, came. —Over and over.
 
 There were clashes that made a sound, and destruction that made no sound, and misses that made a sound, and telling blows that made no sound; a portion of her awareness was constantly stolen away by sorting what to heed and what to discard, leaving her unable to pour a full hundred percent into the tip of her blade.
 
@@ -76,7 +76,7 @@ Neither her enemy nor, above all, Crusch herself could tell.
 
 In a burst of irritation, the man swung his half-shears wildly, hacking mercilessly into the surrounding floor and walls.
 
-His voice carried sound; his rampage carried none. The dissonance played by that fact tore at Crusch’s mind. It was far too disjointed, too unbearable.—Herself included.
+His voice carried sound; his rampage carried none. The dissonance played by that fact tore at Crusch’s mind. It was far too disjointed, too unbearable. —Herself included.
 
 “Ferris—”
 
@@ -96,7 +96,7 @@ Eyes bloodshot, the man raged furiously through the silence, hurling venomous re
 
 Turning aside that storm of bestial slashes with the aid of the Dragon Eye, showered in sword-flashes of a malice she had no hand in earning, Crusch chafed in bitter mortification.
 
-Hostility, malice, even killing intent—she would have welcomed any of them.—So long as they were actually directed at her.
+Hostility, malice, even killing intent—she would have welcomed any of them. —So long as they were actually directed at her.
 
 Because they were not even that, because she was not even worth that, she—
 
@@ -104,7 +104,7 @@ And Ferris—
 
 “————”
 
-It came at the very instant that torrent of emotion, its eruption, nearly bleached her mind blank.—An abrupt blue light brushed simultaneously over Crusch and the man as they locked blades in silence.
+It came at the very instant that torrent of emotion, its eruption, nearly bleached her mind blank. —An abrupt blue light brushed simultaneously over Crusch and the man as they locked blades in silence.
 
 “————” “Huh?”
 
@@ -122,13 +122,13 @@ The moment that familiar voice, so well known to her ears, reached her, a shiver
 
 First came relief, then an immediate sense of duty, and trailing behind them anxiety and fear—crushing down all of it at once, Crusch shoved the man before her back with every ounce of her strength. At the man, who had leaped back on instinct at her move, her sword flashed once—and Hundred-Man Slash was unleashed.
 
-As the inescapable gale of sword-wind swept the corridor, the man clicked his tongue—“Tch!”—swung his half-shears to slice through the ceiling, and escaped upward. He had dodged it.—Yet an opening had been born.
+As the inescapable gale of sword-wind swept the corridor, the man clicked his tongue—“Tch!”—swung his half-shears to slice through the ceiling, and escaped upward. He had dodged it. —Yet an opening had been born.
 
 “Ferris—!”
 
 Aiming her swung-through blade downward, she drove a furious flurry of strikes into the floor.
 
-The tip of her sword became wind, carving cuts into the white stone as if tracing a star.—Just then, the ceiling directly above was slashed open, and the man who had vanished from sight brought a skull-splitting vertical strike down on her. Soundlessly.
+The tip of her sword became wind, carving cuts into the white stone as if tracing a star. —Just then, the ceiling directly above was slashed open, and the man who had vanished from sight brought a skull-splitting vertical strike down on her. Soundlessly.
 
 As she caught that blow on her raised blade overhead, the man’s red eyes locked with the Dragon’s Eye.
 
@@ -148,11 +148,11 @@ Heavy traces of the Melancholy Devil’s rampage lingered even underground; scat
 
 —In that instant, no words other than red and black came to mind to describe the emotion swelling within her.
 
-In the explosive storm of feeling surging upward, every shred of rational thought and judgment was blown far away.—Seizing that lapse, the man twisted in midair and landed a clean kick squarely into her. Though she raised her knee in reflex to take it, her trajectory was wrenched sideways, hurling her toward the wall.
+In the explosive storm of feeling surging upward, every shred of rational thought and judgment was blown far away. —Seizing that lapse, the man twisted in midair and landed a clean kick squarely into her. Though she raised her knee in reflex to take it, her trajectory was wrenched sideways, hurling her toward the wall.
 
 Thrusting her feet out against the stone, she slid her soles down to absorb the impact and landed.
 
-When she looked straight ahead, the man with the half-shears stood on the far side of the circular space, and between them at the center of the room stood a woman in a black dress—and, for some reason, White Sheep, holding hands with her. The fallen Subaru lay to the left; Ferris, pinned to the wall, hung to the right.—Far too much of the situation was unreadable.
+When she looked straight ahead, the man with the half-shears stood on the far side of the circular space, and between them at the center of the room stood a woman in a black dress—and, for some reason, White Sheep, holding hands with her. The fallen Subaru lay to the left; Ferris, pinned to the wall, hung to the right. —Far too much of the situation was unreadable.
 
 He must have felt the same bewilderment as Crusch. The man slammed his half-shears hard against the floor.
 
@@ -180,13 +180,13 @@ At those words spun out in a low voice by White Sheep, Reborn caught his breath,
 
 Just as she had heard, the relationship between the Beloved Children and their mother had been nurtured in a twisted manner.
 
-She would admit she had thoughts about that mistaken way of weaving bonds.—Yet that left Crusch, whose thoughts were painted over by emotions of red and black, no room to make allowances for them.
+She would admit she had thoughts about that mistaken way of weaving bonds. —Yet that left Crusch, whose thoughts were painted over by emotions of red and black, no room to make allowances for them.
 
 She kicked off the floor. Her foes were straight ahead: Reborn in the back, Bellaris in front, and White Sheep—
 
 “Melty is one of us! I think she and Reborn make a lovely match, so I’m rooting for you two!”
 
-With her back turned to Crusch, Bellaris beamed at Reborn.—That was good; it was her honest feeling.
+With her back turned to Crusch, Bellaris beamed at Reborn. —That was good; it was her honest feeling.
 
 Shaking off the arm around her shoulder, White Sheep spun around to face Crusch. She extended a short cylindrical tool in her hand, gripping it as a single striking staff.
 
@@ -216,7 +216,7 @@ If her words were a lie, then the very position she had taken had to carry some 
 
 “—Still, I am surprised.”
 
-Though there had been no falsehood in her everyday words or deeds, her hesitant—even timid—bearing had made it seem as though she feared dealing with people.—Yet that judgment had been mistaken.
+Though there had been no falsehood in her everyday words or deeds, her hesitant—even timid—bearing had made it seem as though she feared dealing with people. —Yet that judgment had been mistaken.
 
 Melty was a brave person of strong nerve. Far more so than herself.
 
@@ -246,7 +246,7 @@ A fierce wave of self-loathing, a pitch-black emotion, erupted abruptly inside h
 
 She felt ready to drop her sword. Her knees felt ready to tremble. A sob threatened to spill out. What had come over her so suddenly? For some reason, all of a sudden, the inside of her head, the depths of her chest, the vital part of her heart, all felt as though they would… break.
 
-“Obstacles always go hand in hand with love, don’t they?—Being divided into enemies and allies only makes it burn hotter.”
+“Obstacles always go hand in hand with love, don’t they? —Being divided into enemies and allies only makes it burn hotter.”
 
 She heard a voice murmur those words.
 
@@ -334,11 +334,11 @@ Yet to her, weak and foolish as she was, Ferris raised his voice.
 
 Propped up by the voice pouring over her, she barely managed to hold off the brutal blade hammering down on her. Even as she resisted, a soundless cry caught in the back of her throat at Ferris’s plea.
 
-Let me fight too, Ferris had said.—His true meaning came through with crystal clarity.
+Let me fight too, Ferris had said. —His true meaning came through with crystal clarity.
 
 And at once, her heart screamed that doing such a thing was impossible.
 
-“It’s not impossible. It’s not impossible at all. You can do it.—If it’s you, Crusch-sama!”
+“It’s not impossible. It’s not impossible at all. You can do it. —If it’s you, Crusch-sama!”
 
 “————”
 
@@ -366,7 +366,7 @@ Not to break free. To force his voice out from his gut.
 
 “I knew! How long do you think I’ve been by your side?! I saw right through something like that from the very beginning!”
 
-That was a lie.—He had only realized it because of these past two months.
+That was a lie. —He had only realized it because of these past two months.
 
 At first, seeing her genuinely heartbroken over Felix’s decision had been so painful that he couldn’t think straight. Only after time passed, after he cooled down and spent two months working alongside her in the Six Tongues, had he been able to form that suspicion.
 
@@ -382,11 +382,11 @@ He couldn’t hear any reply from her. For that matter, for whatever reason, non
 
 Yet he could tell his own voice was getting through by the way Crusch’s face clouded darker with every word he spoke.
 
-He didn’t want to hurt her. He had never once thought of cornering her.—Still, if harsh treatment was what it took, he would accept even sticking a finger into a wound as part of the cure.
+He didn’t want to hurt her. He had never once thought of cornering her. —Still, if harsh treatment was what it took, he would accept even sticking a finger into a wound as part of the cure.
 
 Because if he didn’t, he couldn’t save the slipping life of the complete idiot who had gambled on believing in someone like Felix—a complete idiot beyond any medicine or magic.
 
-“‘I can’t, I can’t’—your head’s a total mess right now, isn’t it? You think it’s impossible for you, and everything in front of you looks pitch-black, right?—Still, let me correct you on one thing, Crusch Karsten.”
+“‘I can’t, I can’t’—your head’s a total mess right now, isn’t it? You think it’s impossible for you, and everything in front of you looks pitch-black, right? —Still, let me correct you on one thing, Crusch Karsten.”
 
 That was a turn of phrase Crusch had been fond of using when speaking with others.
 
@@ -398,7 +398,7 @@ Ah, what foolish sentimentality, what absurd fatalism.
 
 He hated it, hated it, truly hated it. He didn’t want to look at it. Didn’t want to admit it. Couldn’t accept it.
 
-This was doing the exact same thing as some complete idiot.—Believing in someone on his own, expecting things of them, and using that trust as a shield to strong-arm them—no different from that complete idiot at all.
+This was doing the exact same thing as some complete idiot. —Believing in someone on his own, expecting things of them, and using that trust as a shield to strong-arm them—no different from that complete idiot at all.
 
 Still, it couldn’t be helped. There was no choice. There was no other move left.
 
@@ -408,7 +408,7 @@ Because that very complete idiot had gone and stood on a cliff’s edge where ev
 
 At Felix’s plea, at his gaze, Crusch’s face contorted sharply.
 
-Her lips moved, shaping soundless words, trying to say it.—That she couldn’t.
+Her lips moved, shaping soundless words, trying to say it. —That she couldn’t.
 
 “—You can!”
 
@@ -416,7 +416,7 @@ He couldn’t hear it. Therefore it hadn’t been said. He forced that absurd lo
 
 Grief, anger, longing—he would take care of all of it together afterward. In the face of a life, everything else was trivial.
 
-She couldn’t? And the reason?—Because she wasn’t the Crusch Karsten of the past?
+She couldn’t? And the reason? —Because she wasn’t the Crusch Karsten of the past?
 
 “I’m not asking the you from back then! I’m asking the Crusch-sama standing right here, right now!”
 
@@ -424,7 +424,7 @@ She couldn’t? And the reason?—Because she wasn’t the Crusch Karsten of the
 
 “Let’s save it! You and me together! This kingdom that His Highness loved!!”
 
-At his voice, the two-colored eyes looked straight at Felix.—A fire kindled within them.
+At his voice, the two-colored eyes looked straight at Felix. —A fire kindled within them.
 
 The white blade was raised toward the heavens, and in the soundless world, swirling wind took form as an edge.
 
@@ -452,7 +452,7 @@ And yet—
 
 Through the silence that stripped away every footstep, blade-flash, and ambient noise, Reborn’s voice rang out.
 
-Sweeping aside the half-shears in his hand, she felt keenly that she had done something that left her no words to answer him with.—Would the Crusch Karsten of the past have done this?
+Sweeping aside the half-shears in his hand, she felt keenly that she had done something that left her no words to answer him with. —Would the Crusch Karsten of the past have done this?
 
 She did not know. And right now, there was no meaning in that question.
 
@@ -470,9 +470,9 @@ Beyond Reborn, whose steel clashed with hers, she could hear the two of them tra
 
 The boy barely scooped back from the brink of death and Blue, who had scooped up his life, were pressed close together in a pool of blood as though in an embrace.
 
-Subaru had one knee drawn up, and Ferris was pressed to him from behind as though hugging him.—Though it was obvious at a glance from their mutually reluctant faces that it was no embrace of affection.
+Subaru had one knee drawn up, and Ferris was pressed to him from behind as though hugging him. —Though it was obvious at a glance from their mutually reluctant faces that it was no embrace of affection.
 
-In truth, there had been no other way.—To activate Ferris’s healing magic, he needed to touch the other person’s body.
+In truth, there had been no other way. —To activate Ferris’s healing magic, he needed to touch the other person’s body.
 
 “If anything, what you just pulled is way more reckless than anything I did.”
 

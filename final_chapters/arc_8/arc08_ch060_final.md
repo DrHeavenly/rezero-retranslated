@@ -4,11 +4,11 @@ In the Crystal Palace of the imperial capital Lupugana, in the chamber that had 
 
 “Finally stopped moving, huh? Sheesh, making an old man do way too much depressing work here.”
 
-Giving a loose shrug and a sigh, Olbart looked down at what lay sprawled before his eyes: the grotesque thing that had sickened even the wicked old shinobi—the remains of a monstrous creature whose form had been hideously reshaped, so warped that it was now presumptuous to call it even a zombie.
+Giving a loose shrug and a sigh, Olbart looked down at what lay sprawled before his eyes: the grotesque thing that had sickened even the wicked old shinobi—the remains of a monstrous creature whose form had been hideously reshaped, so warped that it was now presumptuous to call it even a corpse soldier.
 
 Olbart regarded what he had done to that grotesque, unnatural thing as a mercy killing.
 
-A slain zombie revived with its memories intact. Moreover, reviving a zombie consumed the mana of the *stone mass* supporting the Empire’s land. —Hence the orders to keep zombie-killing to a minimum.
+A slain corpse soldier revived with its memories intact. Moreover, reviving a corpse soldier consumed the mana of the *stone mass* supporting the Empire’s land. —Hence the orders to keep the killing of corpse soldiers to a minimum.
 
 “Even so, it’s better off put down. Making me, of all people, think that is seriously messed up, ain’t it?”
 
@@ -22,7 +22,7 @@ As he muttered this, the exceptionally depraved lot he had disposed of in the pa
 
 The culprits who had produced a vast number of victims to create Arakiya, the perfected Spirit Eater, had cited a sense of mission, the future of the Empire, and the like as their motive.
 
-The carnage of this audience hall—tampering with the souls of zombies revived in vessels of earth, leaving behind things with mingled souls or mutated forms. Atrocities carried out not to win this war, but for an objective that wholly disregarded the victory or defeat right in front of them. In the making of these alien, unnatural things, he sensed the same inquiring drive as those fiends—a pursuit of results severed from emotion.
+The carnage of this audience hall—tampering with the souls of corpse soldiers revived in vessels of earth, leaving behind things with mingled souls or mutated forms. Atrocities carried out not to win this war, but for an objective that wholly disregarded the victory or defeat right in front of them. In the making of these alien, unnatural things, he sensed the same inquiring drive as those fiends—a pursuit of results severed from emotion.
 
 And Olbart could tell what that inquiry was aiming at, because he, too, was able to touch the edge of it.
 
@@ -68,17 +68,17 @@ The scheme of Vincent Vollachia and Natsuki Subaru had led Sphinx to believe tha
 
 As a result, at the end of a fierce game of life and death, the flames consumed Sphinx, who had lost the battle of deception.
 
-The blade of the Yang Sword that reached the Witch Sphinx delivered its scarlet flames straight to the soul of the bearer of the Great Disaster revived as a zombie—setting ablaze all at once the multiple Sphinxes confronting Vincent and the others, the Sphinx waiting in the Crystal Palace, the Sphinxes observing each battlefield of the imperial capital, and the countless Sphinxes who were to have launched their assault across the entire Empire.
+The blade of the Yang Sword that reached the Witch Sphinx delivered its scarlet flames straight to the soul of the bearer of the Great Disaster revived as a corpse soldier—setting ablaze all at once the multiple Sphinxes confronting Vincent and the others, the Sphinx waiting in the Crystal Palace, the Sphinxes observing each battlefield of the imperial capital, and the countless Sphinxes who were to have launched their assault across the entire Empire.
 
-“—Countermeasures are required.”
+“—Countermeasures required.”
 
-Even as the crimson fire burned her, the Sphinx who had been cut murmured this. Yet even using the zombie’s advantage of dulled pain, she could not keep her burning self intact for long.
+Even as the crimson fire burned her, the Sphinx who had been cut murmured this. Yet even using the corpse soldier’s advantage of dulled pain, she could not keep her burning self intact for long.
 
 Then should she abandon the bodies already burning and carry out the plan with a new Sphinx who had learned from this *death*? —No, that was impossible.
 
 The flames of the Yang Sword were burning Sphinx’s soul.
 
-Even if she created a new zombie Sphinx, so long as the soul at its root was burning, there was no avoiding her body of earth being formed already in flames.
+Even if she created a new corpse soldier Sphinx, so long as the soul at its root was burning, there was no avoiding her body of earth being formed already in flames.
 
 “————”
 
@@ -100,7 +100,7 @@ Because the man of ambition who had saved Sphinx back then was no longer here.
 
 Leip Barielle was dead. Therefore, no longer—
 
-“—Consideration is required.”
+“—Consideration required.”
 
 Suddenly, the Sphinx who should have simply burned on until she met her destruction moved.
 
@@ -108,7 +108,7 @@ With the flames of the Yang Sword still ablaze over her entire body, Sphinx pres
 
 And in a chain reaction, the Sphinxes on the battlefields, in the imperial capital, and across the entire Empire carried out the very same act.
 
-““—Consideration is required.””
+““—Consideration required.””
 
 It was not an act of desperation. Nor was she driven by a death wish.
 
@@ -120,7 +120,7 @@ Yet until it burned out, by continually creating versions of herself that were b
 
 Once, she had felt nothing at all toward *death*. Now, however, it was different.
 
-“““—Resistance is required.”””
+“““—Resistance required.”””
 
 Resisting, resisting, resisting, Sphinx scraped together every possibility and considered them all.
 
@@ -144,7 +144,7 @@ In any event, defeated in the battle of deception, the Witch was to be destroyed
 
 “What have you done?”
 
-“—The required consideration.”
+“—Consideration required.”
 
 The flames of the Yang Sword burn what they wish to burn, and the blade of the Yang Sword cuts what it wishes to cut.
 

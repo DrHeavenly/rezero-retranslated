@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch039_jp.md",
   "source_sha256": "ee943a695e77e0917ffece949881a52bc8a270dd413c91a094ca40e575a9b147",
   "final_path": "final_chapters/arc_9/arc09_ch039_final.md",
-  "output_sha256": "4b6eecfcfdb8339e2eeb1e5101cb750c9c74fd5b4cd5d48bf2050713554355d4",
+  "output_sha256": "ecf2aab94932d2d5785d317dd46a79ee9a24c9b1ad6161978fa7a074e91dbf2b",
   "reference_sha256": "37f51c0f1a097ef4ad66b8768b1018cf04836d68eb7c5f9a7d471d331dc4b3fd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,28 @@
       "prior_run": "translations/work/arc09-ch039-neon-tasks-cont-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4b6eecfcfdb8339e2eeb1e5101cb750c9c74fd5b4cd5d48bf2050713554355d4",
+      "output_sha256": "ecf2aab94932d2d5785d317dd46a79ee9a24c9b1ad6161978fa7a074e91dbf2b",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        1,
+        12,
+        41,
+        131
+      ],
+      "findings": [
+        "sentence that began as a fragment",
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "ef2c2de0e10861bfed6fb7a75e5f315b029830841cf8b1f53142777d4cf01ec8"
+    }
+  ]
 }

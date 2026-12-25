@@ -6,7 +6,7 @@
 
 “—If you’re a father yourself, keep your damn hands off the kids!!”
 
-More than the fist that punched straight into his face, those words struck him with devastating force.—Witnessing that scene, Old Man Rom imagined the pain Heinkel must have felt.
+More than the fist that punched straight into his face, those words struck him with devastating force. —Witnessing that scene, Old Man Rom imagined the pain Heinkel must have felt.
 
 Relying on his own durability for a counter-punching tactic, Heinkel had tried to strike back at Flam and Grassis, only to be cleanly thwarted at the last instant by Gaston—or, to be exact, by the orchestration of the young girl who had used *compression* to wedge Gaston in at that very spot.
 
@@ -18,13 +18,13 @@ Checking that the twin sisters who had slipped free of Heinkel’s grasp were un
 
 Narrowing her large, round eyes, Petra drew the cheeks of her lovely face taut and kept an earnest, vigilant gaze fixed on the two battlefields.
 
-The fight against Roy Alphard of Gluttony, and the fight against the swordsman who had betrayed the Kingdom—Heinkel, the Sword-Bearer. Originally, the ringleader Aldebaran and his attendant *shinobi*, as well as the Divine Dragon that had bowed to his banner, had been there too.
+The fight against Roy Alphard of Gluttony, and the fight against the swordsman who had betrayed the Kingdom—Heinkel, the Sword-Bearer. Originally, the ringleader Aldebaran and his attendant shinobi, as well as the Divine Dragon that had bowed to his banner, had been there too.
 
 They had discussed splitting that dangerous band apart to create a situation where they could defeat them piecemeal, and it was no exaggeration to say that Petra held the key to whether that strategy succeeded or failed.
 
 The plan had been built around the insights of Clind, who knew the Authority of Melancholy inside and out, and everyone had worked as one to make it succeed, yet the greatest contributor of all was Petra.
 
-Without her, this battle could not even have begun.—And that remained true even now.
+Without her, this battle could not even have begun. —And that remained true even now.
 
 “——!”
 
@@ -52,7 +52,7 @@ Even his groans of pain were swallowed by the sounds of impact as Heinkel took a
 
 With Gaston joining the sisters Flam and Grassis—adding raw brawn to the twins who ran circles around him with speed—what was unfolding was by now one-sided violence that could only be called a lynching or a punishment. Yet so long as their opponent refused to drop to his knees, Flam and the others could not afford to ease up.
 
-To shift either battlefield, someone had to cast a stone into the still water.—It was right after that thought crossed his mind.
+To shift either battlefield, someone had to cast a stone into the still water. —It was right after that thought crossed his mind.
 
 “—Grandpa Rom,” Petra called out, and Old Man Rom’s eyes met hers.
 
@@ -70,7 +70,7 @@ At the order he sent flying, Petra’s hand tightened on Old Man Rom’s shoulde
 
 Roy’s small frame was swept up in the wind, battered by the attacks of the Pig King and the two Witchbeasts, and sent flying. Knocked into the air in a spray of blood, Roy must without a doubt have taken a grievous wound.
 
-Just before the decisive blow landed, Roy had tried to unleash the Authority of Gluttony on Ram, only for it to misfire and leave him fatally open—that, too, had been huge.—It left Old Man Rom once again with nothing to do but marvel at Ram’s nerve in setting that trap and actually pulling it off, and at Petra’s ingenuity in proposing it.
+Just before the decisive blow landed, Roy had tried to unleash the Authority of Gluttony on Ram, only for it to misfire and leave him fatally open—that, too, had been huge. —It left Old Man Rom once again with nothing to do but marvel at Ram’s nerve in setting that trap and actually pulling it off, and at Petra’s ingenuity in proposing it.
 
 —Ram, newly renamed Ram Leyte.
 
@@ -120,7 +120,7 @@ Aldebaran had always been an inscrutable man; you could never quite tell what wa
 
 Heinkel knew that at Aldebaran’s core lay genuine affection for that fierce Sun Princess.
 
-Yet Aldebaran had still clung to a razor-thin scrap of decency—stopping just short of sacrificing anything and everything for her sake.—Now, Heinkel felt as though that had given way, and he had cast off his shackles.
+Yet Aldebaran had still clung to a razor-thin scrap of decency—stopping just short of sacrificing anything and everything for her sake. —Now, Heinkel felt as though that had given way, and he had cast off his shackles.
 
 “What… what are you planning to do?”
 
@@ -192,7 +192,7 @@ Had it not been for the tragedy fifteen years ago, she would have been a royal b
 
 Into Heinkel’s quiet sentiment, Aldebaran tossed a heartless remark.
 
-Yet it was true. That mysterious epidemic that had seemed to single out the royal family would surely not have spared Filore had she been in the castle.—Heinkel nearly realized what that implied, then squeezed his eyes shut and refused to look it in the face.
+Yet it was true. That mysterious epidemic that had seemed to single out the royal family would surely not have spared Filore had she been in the castle. —Heinkel nearly realized what that implied, then squeezed his eyes shut and refused to look it in the face.
 
 Heinkel was already stretched past his limit, body and soul. With the fulfillment of his dearest wish right before his eyes, his heart could not withstand one shocking revelation being piled on top of another.
 
@@ -224,11 +224,11 @@ So the Witch of Envy would withdraw, and Filore would ascend the throne. Just wh
 
 “Alter, this is the cleanest way to wrap it up. You got any complaints?”
 
-“…You kept it just barely within what I can live with and didn’t hurt the kid. I’d call that a bang-up solution, Origin. Only—”
+*“…You kept it just barely within what I can live with and didn’t hurt the kid. I’d call that a bang-up solution, Origin. Only—”*
 
 “Only?”
 
-“Did you really come up with this all on your own, Origin? Doesn’t quite feel like your style.”
+*“Did you really come up with this all on your own, Origin? Doesn’t quite feel like your style.”*
 
 “————”
 
@@ -252,7 +252,7 @@ So saying, Aldebaran—breezily, yet with an unmistakable streak of ruthlessness
 
 That businesslike—no, for better or worse, utterly unrestrained—attitude left Heinkel rattled.
 
-The shift in the relationship between Aldebaran and Yae, the Divine Dragon’s feelings toward Filore, the widening leash granted to Gluttony, the newly uncovered truth about Filore.—They had never been a tightly knit group to begin with, yet Heinkel could feel the cracks and misalignments steadily growing wider.
+The shift in the relationship between Aldebaran and Yae, the Divine Dragon’s feelings toward Filore, the widening leash granted to Gluttony, the newly uncovered truth about Filore. —They had never been a tightly knit group to begin with, yet Heinkel could feel the cracks and misalignments steadily growing wider.
 
 In the midst of it all, Heinkel resolved that he, at the very least, would keep his sanity.
 
@@ -298,7 +298,7 @@ Even as he dirtied his hands with the lowest of acts, the fact that he still hyp
 
 As long as he had not been certain she was Filore, he had been able to dismiss her royal hallmarks—the lovely blonde hair, the red eyes—as a mere chance resemblance. Now that he knew for certain she was Filore, Heinkel could no longer treat her the way he had before.
 
-If someone accused him of changing his tune depending on who stood before him, he would have to admit it was true.—Heinkel had been raised by his parents to devote his loyalty to the royal family of Lugunica.
+If someone accused him of changing his tune depending on who stood before him, he would have to admit it was true. —Heinkel had been raised by his parents to devote his loyalty to the royal family of Lugunica.
 
 “——!”
 
@@ -338,7 +338,7 @@ The mercilessness of the Authority of Gluttony had been amply attested not just 
 
 And so, the reason Felt could switch back from *Filore* to *Felt* here was simple and clear—Roy had never eaten Felt’s *memories* in the first place.
 
-“So, about what’s comin’ up next—looks like we’ve gotta eat Felt-chan’s *memories*, see?—Hey, Felt-chan, wanna team up with us?”
+“So, about what’s comin’ up next—looks like we’ve gotta eat Felt-chan’s *memories*, see? —Hey, Felt-chan, wanna team up with us?”
 
 Roy had made that proposition right after Aldebaran decided to *handle* Felt, who had caught on to something she shouldn’t have and become a nuisance liable to drive a wedge into their group.
 
@@ -366,7 +366,7 @@ Closing one eye, Felt decided Roy’s pitch was worth hearing out. At her respon
 
 Clapping his hands together in glee, Roy looked thrilled; Felt tried to probe his true intentions, then immediately gave up. If he was hiding his real motives, she didn’t think she could see through them anyway—and to Felt’s eyes, Roy couldn’t have seemed anything but dead serious.
 
-And in truth, from Felt’s position, it was an offer better than she could have wished for.—As things stood, she had no way to stop them from taking her *memories*.
+And in truth, from Felt’s position, it was an offer better than she could have wished for. —As things stood, she had no way to stop them from taking her *memories*.
 
 “Hold on, though—I heard you need my name to eat me. Your brother didn’t know it, and that’s how he ended up heavin’ his guts out.”
 
@@ -376,11 +376,11 @@ And in truth, from Felt’s position, it was an offer better than she could have
 
 “Ooh, or maybe you wanna test it? If Eclipse goes through with that name, we’ll be takin’ your *memories*, sure, but hey, you’d have your proof. What do ya say?”
 
-“Hah, cheap bait.—I’m in.”
+“Hah, cheap bait. —I’m in.”
 
 Felt snorted at Roy, who was peering into her face with his long tongue lolling out.
 
-Who in the world was she really?—To Felt, that kind of pointless back-and-forth just plain didn’t matter. She knew there were more than a few people who thought it did matter, sure, but it ran on the exact same logic as before: lose your *memories*, and you’ve as good as been killed.
+Who in the world was she really? —To Felt, that kind of pointless back-and-forth just plain didn’t matter. She knew there were more than a few people who thought it did matter, sure, but it ran on the exact same logic as before: lose your *memories*, and you’ve as good as been killed.
 
 Felt had already built up a whole life as the person called *Felt*. Sorry, but whatever her start had been, the life that wasn’t *Felt* had ended before it ever began.
 
@@ -392,7 +392,7 @@ She had no use for that. That was why she would even play along with the scheme 
 
 “Insurance? Don’t go sayin’ lame stuff like that. Bet it all on one shot.”
 
-“That gutsiness is super cool and all, but pride isn’t what matters to us.—Eat or be eaten. That’s all there is.”
+“That gutsiness is super cool and all, but pride isn’t what matters to us. —Eat or be eaten. That’s all there is.”
 
 With that, Roy snapped his teeth together as if celebrating the sealing of their secret pact.
 

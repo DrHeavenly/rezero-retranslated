@@ -272,7 +272,7 @@ Though poison probably would not be too welcome when it came to hunting game.
 
 Touching a finger to his lips, Subaru thought for a moment about that heavy bow.
 
-Specifically, the Hunter who had attacked Subaru and Rem inside the forest before they were taken captive at the imperial encampment. The master archer who had once protected Subaru and Rem from a witchbeast and once killed Subaru.
+Specifically, the Hunter who had attacked Subaru and Rem inside the forest before they were taken captive at the imperial encampment. The master archer who had once protected Subaru and Rem from a Witchbeast and once killed Subaru.
 
 That Hunter’s true identity remained a mystery even now.
 
@@ -284,9 +284,9 @@ Still, hearing what they had just said about how every Shudraq warrior handled a
 
 At that point in time, Subaru and Rem had been suspicious outsiders trespassing in their forest.
 
-Finding Subaru shouting at the top of his lungs as he searched for Rem, the Hunter might understandably have seen him as a suspicious threat and tried to eliminate him. And the same went for that clash involving the witchbeast afterward.
+Finding Subaru shouting at the top of his lungs as he searched for Rem, the Hunter might understandably have seen him as a suspicious threat and tried to eliminate him. And the same went for that clash involving the Witchbeast afterward.
 
-In the first place, the Hunter had protected Subaru and Rem from the witchbeast. —Maybe there was too little reason to flatly declare the Hunter an enemy.
+In the first place, the Hunter had protected Subaru and Rem from the Witchbeast. —Maybe there was too little reason to flatly declare the Hunter an enemy.
 
 “Holly-san, Kuna-san, you two get along very well, do you not.”
 
@@ -510,7 +510,7 @@ Inside lay—
 
 “Is this… a horn?”
 
-Resting in Subaru’s arms was a white mass large enough to fill them. Rem’s murmur at the sight told Subaru what it was as well. A horn—the horn of a witchbeast, at that.
+Resting in Subaru’s arms was a white mass large enough to fill them. Rem’s murmur at the sight told Subaru what it was as well. A horn—the horn of a Witchbeast, at that.
 
 He recognized it. He’d seen it twice, and it was during the Rite of Blood and Life that he’d gotten a clear look.
 
@@ -524,7 +524,7 @@ He recognized it. He’d seen it twice, and it was during the Rite of Blood and 
 
 Told it would fetch a high price, Subaru’s breath caught at the thoughtfulness behind their gift.
 
-In other words, Holly and Kuna were telling him to sell this witchbeast horn so he and the others would have the travel money to get back to the Kingdom of Lugunica.
+In other words, Holly and Kuna were telling him to sell this Witchbeast horn so he and the others would have the travel money to get back to the Kingdom of Lugunica.
 
 And for that sole purpose, they had hauled this heavy load the entire way without breathing a word of it.
 
@@ -598,7 +598,7 @@ Surprisingly enough, Louis too seemed reluctant to part with Holly and Kuna. She
 
 Turning their backs to the two women waving broadly behind them, Subaru’s group set off as a party of three.
 
-Tucked back inside its cloth wrapping, the witchbeast horn had been entrusted to Louis to carry on her back. It had been a hard choice for Subaru, but his hands were full. Perhaps Holly and Kuna’s words had gotten through, because Louis seemed determined to keep from dropping the bundle and followed him and Rem without any fuss.
+Tucked back inside its cloth wrapping, the Witchbeast horn had been entrusted to Louis to carry on her back. It had been a hard choice for Subaru, but his hands were full. Perhaps Holly and Kuna’s words had gotten through, because Louis seemed determined to keep from dropping the bundle and followed him and Rem without any fuss.
 
 “That child, too, is watching and taking in all sorts of things, you know.”
 

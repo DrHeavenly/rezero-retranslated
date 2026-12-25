@@ -16,7 +16,7 @@ Needless to say, falling behind other countries in any field was hardly somethin
 
 The Kararagi City-States had their technological prowess, the Holy Kingdom of Gusteko its spirit arts and curse arts, and the Kingdom of Lugunica its magic. Where the Vollachian Empire excelled was in its mastery of martial arts.
 
-“Sometimes it’s faster to just zip right up and smack them than to cast magic, right?”
+*“Sometimes it’s faster to just zip right up and smack them than to cast magic, right?”*
 
 That was hardly a fitting thing for a spirit arts user to say. The remark drew no blanket endorsement, but it more or less summed up how the Vollachian Empire viewed magic.
 
@@ -40,7 +40,7 @@ What was abnormal was none other than the blue-haired boy racing flat-out across
 
 Following the explanation moments ago, the boy’s sprint—effortlessly stepping clean past the realm of ordinary mortals—was unquestionably something that drew from the stream of the *Flow Method*. However, behind the boy’s youth and razor-sharp good looks, there was no trace of the effort it would have taken, day after day, to master such techniques.
 
-Such beings were rare in this world.—Beings who wielded the *Flow Method*, said to be the very pinnacle of martial arts, without even knowing it from the day they were born, leaving those bound by rules and reason far behind.
+Such beings were rare in this world. —Beings who wielded the *Flow Method*, said to be the very pinnacle of martial arts, without even knowing it from the day they were born, leaving those bound by rules and reason far behind.
 
 Racing down the hill in a single breath, seeking the honor of the first spear, the boy plunged into the battlefield.
 
@@ -82,7 +82,7 @@ Swinging his arm around in circles, he tilted his head, feeling that things real
 
 Immediately after shaking off that nagging feeling so nonchalantly, the figure of the laughing boy turned into a blur of haze.
 
-In that instant, the boy dodged a sword strike aimed down at the spot where he’d been standing, then slammed the sole of his *zori* hard into the side of the attacker’s face. Springing off the rebound of kicking that soldier, the boy dived straight into the band of men trailing behind him, striking each man once in a vital spot before breaking away.—No, as he broke away, he also slipped into the band beside them and cut down another five or so, knocking them out. Just in passing.
+In that instant, the boy dodged a sword strike aimed down at the spot where he’d been standing, then slammed the sole of his *zori* hard into the side of the attacker’s face. Springing off the rebound of kicking that soldier, the boy dived straight into the band of men trailing behind him, striking each man once in a vital spot before breaking away. —No, as he broke away, he also slipped into the band beside them and cut down another five or so, knocking them out. Just in passing.
 
 The deed he’d done in passing and the one he’d set out to do were both crimes committed by stealing the time of the soldiers around him.
 
@@ -156,7 +156,7 @@ Tilting his body, he dodged a blade. Stepping back as though dancing, he dodged 
 
 “Boss…?”
 
-“Yes.—The head honcho of our very own Pleiades Battalion.”
+“Yes. —The head honcho of our very own Pleiades Battalion.”
 
 Effortlessly dodging the killing intent and hostility swung at him, the boy grinned all the wider as he boasted. At the unfamiliar name he’d just uttered, the warriors were seized by an inscrutable terror.
 
@@ -172,7 +172,7 @@ Who on earth could blame the warrior who shrank back with an involuntary gasp of
 
 So when the boy’s smile grew wider still, he wasn’t making fun of the frightened warriors. His reason was much simpler.
 
-“Now then, here comes the first big scene, boss.—Make it flashy, okay?”
+“Now then, here comes the first big scene, boss. —Make it flashy, okay?”
 
 ***
 
@@ -214,7 +214,7 @@ The next problem that arises is the fact that the magnitude of Yang magic’s ef
 
 Even supposing a warrior who received Yang magic managed to adapt to their enhanced physical body, there is no guarantee that they can receive the exact same enhancement from the same mage tomorrow, nor any guarantee that the exact same level of effect will be displayed.
 
-Yang magic cannot be counted upon for a stable improvement in fighting strength and, worse still, carries the recognized defect of preventing warriors from satisfactorily displaying even their usual strength.—That is the reason Yang magic is shunned.
+Yang magic cannot be counted upon for a stable improvement in fighting strength and, worse still, carries the recognized defect of preventing warriors from satisfactorily displaying even their usual strength. —That is the reason Yang magic is shunned.
 
 Once, in the Vollachian Empire as well, there had been an Emperor who focused on the power of magic and sought to build the strongest fighting force. The thirty-first Emperor of the Vollachian Empire, Mulkia Vollachia, devised a plan to use Yang magic to turn strong soldiers into stronger soldiers still.
 
@@ -310,7 +310,7 @@ The imperial capital was caught in a fierce siege, yet the kind of savage assaul
 
 Unmistakably, that was the achievement of Olbart Dunkelken, who had reigned as the guardian of this fourth apex—a military result that displayed the true worth of the Wicked Elder.
 
-“In the first place, sweepin’ the enemy’s legs out from under ’em before they even reach here is the right answer, ain’t it? Whether it’s water or weapons, cuttin’ off what they can’t fight without is the textbook rule of war, y’know.”
+*“In the first place, sweepin’ the enemy’s legs out from under ’em before they even reach here is the right answer, ain’t it? Whether it’s water or weapons, cuttin’ off what they can’t fight without is the textbook rule of war, y’know.”*
 
 The Wicked Elder’s explanation of why the enemy’s offensive was so much weaker here than at the other apexes laid bare a cruelty that chilled officers and men alike at the thought of facing him on the other side.
 
@@ -318,7 +318,7 @@ However, once another apex was on the verge of being breached, even that Olbart 
 
 Consequently, the fourth apex now stood without a single member of the Nine Divine Generals, the Empire’s strongest fighting force.
 
-They had to have Olbart’s parting gift—the superhuman *shinobi* he had trained—deal with the flying dragon corps that had appeared in the western sky, from the same direction as the oncoming army.
+They had to have Olbart’s parting gift—the superhuman shinobi he had trained—deal with the flying dragon corps that had appeared in the western sky, from the same direction as the oncoming army.
 
 So long as they lacked ranged weapons of their own, the techniques possessed by the shinobi were their sole means of countering the flying dragon corps.
 
@@ -360,7 +360,7 @@ Crushing the rising thought between his back teeth, Gudda focused his mind on wh
 
 Exploiting that absurd rumor, the insurgents had prepared a whole crowd of Black-Haired Crown Princes and foolishly challenged this decisive battle at the imperial capital. Therefore, the Generals charged with the duty of defending the imperial capital—no, the officers and soldiers alike—had all resolved in their hearts as one:
 
-Whether the black-haired children were genuine or fake did not matter in the slightest.—There is only one Emperor worthy of our allegiance.
+Whether the black-haired children were genuine or fake did not matter in the slightest. —There is only one Emperor worthy of our allegiance.
 
 “—You dare rise against Emperor Vincent Vollachia, you rebel scuuum!!”
 
@@ -390,7 +390,7 @@ That muffled yet valiant voice, brimming with fierce pride and self-confidence, 
 
 Gudda let out a pained “Kah” as he looked. The blow had come from the man tattooed from head to toe, from the great hammer he swung with both hands.
 
-The man had trained his body, sure. Yet with that build and those amateurish movements, why had Gudda himself been sent flying?—No, the question of why went beyond what had happened to Gudda himself.
+The man had trained his body, sure. Yet with that build and those amateurish movements, why had Gudda himself been sent flying? —No, the question of why went beyond what had happened to Gudda himself.
 
 “““Ooooooohhh—!!”””
 
@@ -426,7 +426,7 @@ Yet what if, supposing, such a thing as this were possible?
 
 Suppose every member of a force numbering in the hundreds or thousands could be enhanced to exactly the same degree, and every one of them started with so little fighting ability or skill that the gap between their ordinary and newly strengthened selves never tripped them up.
 
-And suppose, crucially, there was no need to muster as many Yang magic users as soldiers.—If conditions that sounded like a dream or a miracle could be met, wouldn’t it be possible?
+And suppose, crucially, there was no need to muster as many Yang magic users as soldiers. —If conditions that sounded like a dream or a miracle could be met, wouldn’t it be possible?
 
 It was a pipe dream that Vincent Vollachia, were he to hear of it, would snort at and dismiss out of hand.
 

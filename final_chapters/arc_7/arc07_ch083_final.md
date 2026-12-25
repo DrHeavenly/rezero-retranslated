@@ -426,7 +426,7 @@ Just who on earth was wishing for this war engulfing the Vollachian Empire? What
 
 To that end, he’d spare nothing in either action or planning. If he had to name a concern, there was one.
 
-‘—. Is it connected? To the Gladiator Island.’
+*“—. Is it connected? To the Gladiator Island.”*
 
 Flashing across his mind was the question Arakiya had asked right before they arrived at this battlefield.
 

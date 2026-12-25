@@ -20,7 +20,7 @@ Put plainly, it was a sound judgment, a reasonable choice entirely free of eccen
 
 And at the end of that sound and reasonable choice, Heinkel encountered it.
 
-“—I am Mezoreia. In accordance with my beloved child’s voice, I shall become the wind from the sky.”
+*“—I am Mezoreia. In accordance with my beloved child’s voice, I shall become the wind from the sky.”*
 
 The imposing majesty of that white dragon, spreading its wings as if to guard the First Apex—.
 
@@ -356,7 +356,7 @@ A creature that takes a dragon’s tail blow without its life bursting apart mus
 
 Must not, exist.
 
-“All of you, disappear into nothing, mind—!!”
+*“All of you, disappear into nothing, mind—!!”*
 
 Riding on a breath driven by swelling, uncontrollable impulse, white ruin was unleashed from the maw of the Cloud Dragon—of Madelline Eschart, clad in her dragon husk—and rained down upon the human who was supposed to be a trivial threat.
 

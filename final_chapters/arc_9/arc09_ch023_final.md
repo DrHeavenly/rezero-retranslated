@@ -188,7 +188,7 @@ Fiddling with the metal clasp of his helmet, Aldebaran tossed the question over 
 
 “Boom… So it wouldn’t even turn out like the Duchess in Priestella.”
 
-“*Found out after getting into this body, but setting aside Natsuki Subaru—whose insides are a total mess from curses—it’s a miracle the Duchess is holding out the way she is. Guess being close to the royal family counts for something.*”
+*“Found out after getting into this body, but setting aside Natsuki Subaru—whose insides are a total mess from curses—it’s a miracle the Duchess is holding out the way she is. Guess being close to the royal family counts for something.”*
 
 “…And when you say ‘dilute,’ it probably ain’t just a matter of watering it down, either. By the way, I’ve got this stereotype that shinobi know medicine as well as poison—what about the Dragon’s Blood?”
 
@@ -198,7 +198,7 @@ She had put her own feelings front and center, but in practice, too, unless you 
 
 Couldn’t just casually mass-produce Last Elixirs, huh. Nothing in this world ever came easy.
 
-“*Least I can do is hit you with some healing magic. Here, have a drive-by heal.*”
+*“Least I can do is hit you with some healing magic. Here, have a drive-by heal.”*
 
 “We’re in the same party—that’s not a drive-by heal, it’s a proper heal.”
 
@@ -210,7 +210,7 @@ Well, if he took a grave injury he’d swallow poison rather than wait to heal a
 
 “By the way, Vol-sama, may I ask you something~?”
 
-“*…Oh! Vol-sama means me? Didn’t register at all. What’s up?*”
+*“…Oh! Vol-sama means me? Didn’t register at all. What’s up?”*
 
 “Have your feelings toward Felt-sama calmed down at all?”
 
@@ -218,7 +218,7 @@ Though Yae feigned a casual tone, the real intent behind her question was unmist
 
 And *Aldebaran*, sensing the exact same thing, reacted much the same way.
 
-“*If by ‘calmed down’ you mean faded, it’s the exact opposite. I’m overflowing with affection—it’s bad. Distance makes the heart grow fonder, man.*”
+*“If by ‘calmed down’ you mean faded, it’s the exact opposite. I’m overflowing with affection—it’s bad. Distance makes the heart grow fonder, man.”*
 
 “You’re not even far enough apart to call it distance, and I can’t exactly root for that affection.”
 
@@ -228,7 +228,7 @@ That intent seemed to get across to Yae as well, for she nodded with an “Is th
 
 “Felt-sama really is a nuisance, isn’t she~. Isn’t there some neat way to get rid of her?”
 
-“*Yae, I’m warning you…*”
+*“Yae, I’m warning you…”*
 
 “Oh~, don’t jump to conclusions. I already knew Vol-sama would react like that, so I’m not talking about anything violent—just floating an idea~. —Worst case, if Felt-sama tried to run away, then I’d be happy, Al-sama would be happy, and Vol-sama would be happy, everyone wins. Well, maybe not Vol-sama.”
 
@@ -252,11 +252,11 @@ Of course, judging by *Aldebaran*’s reaction, that suspicion about Felt that h
 
 “I mean, the dragon’s way too smitten, right down to the core, to laugh it off as a chance resemblance. Seriously though, how much of the original personality is liable to poke its head out?”
 
-“*There’s no shaking the fact that this is just a vessel—a dragon husk. You don’t gotta worry about the original personality popping out and saying hello. Think of it more like the lingering thoughts are a bit loud, and how loud they get comes in waves.*”
+*“There’s no shaking the fact that this is just a vessel—a dragon husk. You don’t gotta worry about the original personality popping out and saying hello. Think of it more like the lingering thoughts are a bit loud, and how loud they get comes in waves.”*
 
 “…Just out of curiosity, how much do those lingering thoughts remember?”
 
-“*Likes Farsale. Hates Reid. Everything else is kinda hazy.*”
+*“Likes Farsale. Hates Reid. Everything else is kinda hazy.”*
 
 “The First Sword Saint, huh. Don’t casually drop legends like that, you’ll freak me out.”
 
@@ -278,7 +278,7 @@ At Yae’s blatantly deliberate reply, Aldebaran let out a deep sigh and pushed 
 
 Given the way he was treating Yae, petty little jabs like this were just something he had to take on the chin.
 
-“*Oh, heading over to Farsale… I mean, little Miss Felt? Me too—*”
+*“Oh, heading over to Farsale… I mean, little Miss Felt? Me too—”*
 
 “Until you fix that slip of the tongue, staying away is better for your approval rating. Plus, I’d rather not let the scales tip any further in her direction.”
 
@@ -558,7 +558,7 @@ About the only time she had ever wielded her strength to protect rather than to 
 
 With a paltry bit of experience like that, the Witch of Envy was no opponent she had any business going up against.
 
-“Please~, Patrasche-chan… Unlike my witchbeast-chans, I don’t understand what you’re saying at all~… everyone’s in danger~…!”
+“Please~, Patrasche-chan… Unlike my Witchbeast-chans, I don’t understand what you’re saying at all~… everyone’s in danger~…!”
 
 “—!”
 
@@ -644,7 +644,7 @@ And so, savoring the illusion of a wind she wasn’t actually feeling, Petra mur
 
 “We’re the ones who have to do something about this. —Right, Subaru?”
 
-“*—Yeah, let’s do this. With everything we’ve got!!*”
+*“—Yeah, let’s do this. With everything we’ve got!!”*
 
 Feeling the voice and presence of the precious person she loved—whom she could not touch—so close beside her, her chest burning hot and fierce, Petra Leyte raced onward with all her might, with all her might.
 

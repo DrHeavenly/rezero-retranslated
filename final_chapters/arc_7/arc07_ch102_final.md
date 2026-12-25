@@ -16,7 +16,7 @@ However—
 
 Looking back on the brief span of the past month or two, Todd lamented his lot.
 
-His streak of bad luck had started when he was assigned to the detachment dispatched from the imperial capital to the eastern lands. No sooner had that torn him away from his fiancée Kachua than he made that worst possible find.
+His streak of bad luck had started when he was assigned to the detachment dispatched from the imperial capital to the eastern lands. No sooner had that torn him away from his fiancée Katya than he made that worst possible find.
 
 The man and woman who had been swept down the river near their encampment—setting the woman aside, it was fair to say the man was the trigger for every single piece of misfortune that had befallen Todd up to today.
 
@@ -34,13 +34,13 @@ However, once he realized that goal was out of reach, Todd immediately abandoned
 
 Sacrificing Jamal, who had been his umbrella against the rain, and going out of his way to rescue the captive Arakiya had been part of that. He had figured that if he won the favor of Arakiya, who possessed greater strength and authority, he could also escape the position he had been stuck in against his wishes—but that calculation had missed the mark badly.
 
-For the sake of avenging Jamal, which he had never even wanted, he had ended up leaving Kachua behind in the imperial capital and, while putting the empty-headed Arakiya, who didn’t have a self of her own, to use as needed, been tossed straight into the vortex of an empire-wide rebellion against the Emperor.
+For the sake of avenging Jamal, which he had never even wanted, he had ended up leaving Katya behind in the imperial capital and, while putting the empty-headed Arakiya, who didn’t have a self of her own, to use as needed, been tossed straight into the vortex of an empire-wide rebellion against the Emperor.
 
 Nothing, truly nothing, was going right.
 
 It felt as though every last bit of his frustration had started with that walking plague. So at the very least, he wanted this one modest scheme to go smoothly, and yet—
 
-“—Botched it, botched it. I meant to finish you all off at once with that last move.”
+“—My mistake, my mistake. I meant to finish you all off in one go with that, but…”
 
 Slipping deep into enemy lines, he had struck first by taking them by surprise.
 
@@ -130,7 +130,7 @@ He had reflected deeply on that point—yet it still had not been enough.
 
 The result of failing to fully compensate for that carelessness was the Imperial soldier holding an axe before his eyes.
 
-“—Botched it, botched it. I meant to finish you all off at once with that last move.”
+“—My mistake, my mistake. I meant to finish you all off in one go with that, but…”
 
 Gripping a long-handled axe, the Imperial soldier with a bandana wrapped around his head stared them down.
 

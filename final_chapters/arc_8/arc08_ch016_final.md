@@ -1,8 +1,8 @@
-# Chapter 16 — The Undead Disaster
+# Chapter 16 — The Corpse Disaster
 
 —Pale, bloodless skin, and golden pupils floating within black eyes.
 
-An army of the undead had appeared out of nowhere while the Imperial Army and the rebel army were locked in battle for the imperial capital of Lupugana. It had thrown cold water on both sides, quite literally.
+An army of corpse soldiers had appeared out of nowhere while the Imperial Army and the rebel army were locked in battle for the imperial capital of Lupugana. It had thrown cold water on both sides, quite literally.
 
 What had been a war between the living vying for supremacy over the Empire had, before anyone knew it, transformed into a struggle for survival between the living and the dead, growing ever more brutal by the moment.
 
@@ -20,9 +20,9 @@ As one who lived in the Empire, he had seen races with outlandish physical trait
 
 All living things end their lives as living things—that was the natural order.
 
-Yet these undead had none of that. Was that why they inspired such intense revulsion?
+Yet these corpse soldiers had none of that. Was that why they inspired such intense revulsion?
 
-After all, even the Empire, steeped in endless warfare, where life was said to be cheaper than in other nations, did not trample on life itself the way these undead did.
+After all, even the Empire, steeped in endless warfare, where life was said to be cheaper than in other nations, did not trample on life itself the way these corpse soldiers did.
 
 “Hold the line! Let His Excellency the Emperor and the citizens escape!”
 
@@ -30,11 +30,11 @@ After all, even the Empire, steeped in endless warfare, where life was said to b
 
 At the barked command of one of the Generals, the surrounding soldiers shouted back as if seized by fever.
 
-First came the undead army and the Cloud Dragon’s rampage. When the wall holding back the reservoir in the north of the imperial capital was destroyed, His Excellency the Emperor decided to abandon the imperial capital and order the entire army to withdraw.
+First came the corpse soldier army and the Cloud Dragon’s rampage. When the wall holding back the reservoir in the north of the imperial capital was destroyed, His Excellency the Emperor decided to abandon the imperial capital and order the entire army to withdraw.
 
 The Imperial Army had united as one, pouring every ounce of its strength into aiding the evacuation of the Emperor and the citizens of the imperial capital. Ironically, the arrival of this third faction had put an end to the fighting with the rebel army without settling it. Now, with no distinction between regulars and insurgents, friend and foe were divided solely between the living and the dead as the fierce battle raged on.
 
-The imperial soldier who had just cut down one of the undead was among those holding the line. He and the soldiers around him fought with everything they had to hold back as many of the undead as they could and take as many with them as possible when they died.
+The imperial soldier who had just cut down one of the corpse soldiers was among those holding the line. He and the soldiers around him fought with everything they had to hold back as many of the corpse soldiers as they could and take as many with them as possible when they died.
 
 “We’ve no idea what these bastards are. Still…”
 
@@ -48,13 +48,13 @@ Vincent had delivered results time and time again. Imperial soldiers based their
 
 Given how absolute his rule was, the soldiers fought with a purer resolve than those who had so casually plotted rebellion.
 
-Their resolve to fight the undead now shaking the Empire was just as pure.
+Their resolve to fight the corpse soldiers now shaking the Empire was just as pure.
 
 “—Tch! Everyone, take that one down!”
 
-The General’s renewed shout was aimed at the ferocious onslaught of an unusually massive undead.
+The General’s renewed shout was aimed at the ferocious onslaught of an unusually massive corpse soldier.
 
-A bald, hulking undead was swinging both arms wildly, sending imperial soldiers in its path flying like scraps of paper. If left to rampage unchecked, it would punch a hole straight through their line, and the defenses they had worked so hard to build could collapse from that breach.
+A bald, hulking corpse soldier was swinging both arms wildly, sending imperial soldiers in its path flying like scraps of paper. If left to rampage unchecked, it would punch a hole straight through their line, and the defenses they had worked so hard to build could collapse from that breach.
 
 To stop it, the soldiers heeded the General’s command and lunged at the giant all at once.
 
@@ -70,11 +70,11 @@ An instant before that point could skewer him, a figure sprang in front of the i
 
 Run straight through the chest, spitting bloody foam as he shouted, was the General.
 
-Shielded by the General, the imperial soldier caught his breath, darted out from behind his back at once, and swung his sword with every ounce of strength he possessed, smashing in the hulking undead’s skull.
+Shielded by the General, the imperial soldier caught his breath, darted out from behind his back at once, and swung his sword with every ounce of strength he possessed, smashing in the hulking corpse soldier’s skull.
 
 The impact snapped his blade halfway down, yet the giant did not counterattack—its entire body shattered into fragments.
 
-The General fell backward and hit the ground with a heavy thud. He had traded his life for the hulking undead’s.
+The General fell backward and hit the ground with a heavy thud. He had traded his life for the hulking corpse soldier’s.
 
 Pierced through the chest, the General was already dead. Honoring his courage, the imperial soldier borrowed the General’s sword from his lifeless hand to replace his own broken blade.
 
@@ -84,7 +84,7 @@ Then, as he started to turn his head to scan the battlefield for the next foe—
 
 Muttering under his breath, the imperial soldier tugged his helmet down with his fingers, his cheek twisting.
 
-The imperial soldier had only just cheated death when the next undead burst into view—wearing the exact same gear and bearing the exact same face as the General who had died shielding him moments ago.
+The imperial soldier had only just cheated death when the next corpse soldier burst into view—wearing the exact same gear and bearing the exact same face as the General who had died shielding him moments ago.
 
 The General’s corpse lay right beside him, and he was gripping that very General’s sword.
 
@@ -92,7 +92,7 @@ And yet there stood the very same General, right in front of him, with a deathly
 
 “Son of a bitch.”
 
-A battlefield where even comrades-in-arms died and rose as undead enemies in the very next instant.
+A battlefield where even comrades-in-arms died and rose as enemy corpse soldiers in the very next instant.
 
 In that waterlogged killing ground he felt like cursing, the imperial soldier raised his sword and kept fighting for as long as his life lasted.
 
@@ -152,7 +152,7 @@ At any rate—
 
 Emilia’s face relaxed into a smile as she welcomed Anastasia, too.
 
-They were already in the Vollachian Empire, and on top of a civil war, they now had the Undead Disaster on their hands. It truly was a blessing they hadn’t accidentally missed Anastasia’s group back in the imperial capital.
+They were already in the Vollachian Empire, and on top of a civil war, they now had the Corpse Disaster on their hands. It truly was a blessing they hadn’t accidentally missed Anastasia’s group back in the imperial capital.
 
 Then, once the joy of this unexpected reunion had settled down for a moment—
 
@@ -168,7 +168,7 @@ By his standards, he’d shown miraculous forbearance in reading the room and gi
 
 Subaru tilted his head in puzzlement, prompted by the presence of Halibel standing beside Anastasia and Julius. What sort of standing did the wolfman—bobbing the pipe between his teeth in response to Subaru’s gaze, and bearing the title of the strongest in the Kararagi City-States—imply for Anastasia’s group?
 
-“Allow me to take it from here. I can explain how we even came to be allowed straight aboard the wyvern ship.”
+“Allow me to take it from here. I can explain how we even came to be allowed straight aboard the flying dragon ship.”
 
 In answer to Subaru’s question, Julius brushed a finger over the scar beneath his left eye.
 
@@ -212,7 +212,7 @@ Watching Abel’s reaction, Subaru couldn’t help muttering, “Is this guy for
 
 “How does somebody accept a crazy story like that so easily…?”
 
-“We are in the midst of a crisis in which the undead have risen and the Emperor has been driven from the imperial capital. On the scale of such events, the shrinking of your body is scarcely any different. What matters is whether one considers the possibility.”
+“We are in the midst of a crisis in which corpse soldiers have risen and the Emperor has been driven from the imperial capital. On the scale of such events, the shrinking of your body is scarcely any different. What matters is whether one considers the possibility.”
 
 “I mean, I wouldn’t call me shrinking an everyday occurrence either, ya know.”
 
@@ -242,7 +242,7 @@ Serina’s amused smile twisted the scar on her face, and Julius silently nodded
 
 “Grandiose titles, and on top of that, yet another person from the Kingdom?”
 
-“I’m awful sorry if my titles took you by surprise, but truth is, those aren’t the only titles I hold right now. That’s the very reason I went out of my way to come flyin’ in on a wyvern ship, see?”
+“I’m awful sorry if my titles took you by surprise, but truth is, those aren’t the only titles I hold right now. That’s the very reason I went out of my way to come flyin’ in on a flying dragon ship, see?”
 
 Only moments ago, Abel had entered into a friendly alliance with Emilia as the supreme ruler of the Empire. As he began to frown at the involvement of yet another person from the Kingdom, Anastasia held up a hand to stop him.
 
@@ -344,13 +344,13 @@ Seeing their reaction, Halibel gave a wry smile and said, “Sorry, sorry.”
 
 “Right, right, that’s Kararagi dialect. I forgot you wouldn’t know it. Saying *hotoke-san* is how we refer to a dead body back in Kararagi. In other words…”
 
-“—So the City-States have also suffered attacks from the undead?”
+“—So the City-States have also suffered attacks from corpse soldiers?”
 
 “That’s the gist of it.”
 
 At Halibel’s matter-of-fact nod, the very same shock that had hit Subaru rippled anew through Emilia and the others.
 
-If the same thing had happened in Kararagi as with the undead army that had blindsided the battle for the imperial capital, then this was a massive crisis extending far beyond the Empire’s borders.
+If the same thing had happened in Kararagi as with the corpse soldier army that had blindsided the battle for the imperial capital, then this was a massive crisis extending far beyond the Empire’s borders.
 
 “W-wait, so does that mean this could be happening on a global scale?! What happened with that whole zombie commotion in Kararagi?”
 
@@ -362,7 +362,7 @@ If the same thing had happened in Kararagi as with the undead army that had blin
 
 Halibel bobbed the pipe between his teeth and sounded oddly pleased as he answered. Growing impatient with his laid-back response, Subaru leaned forward, calling out, “Halibel-san!”
 
-If the Undead Disaster was continuing to spread with every passing second—
+If the Corpse Disaster was continuing to spread with every passing second—
 
 “Then we don’t have a single moment to spare! This is no time to be here in the Empire…”
 
@@ -374,7 +374,7 @@ If the Undead Disaster was continuing to spread with every passing second—
 
 Without so much as making a show of checking his sleeves, Halibel soothed Subaru in a breezy tone. Feeling as though he had just been gently chided for leaning forward so eagerly, Subaru stuck out his lower lip.
 
-“According to Mr. Halibel’s investigation, tracing the harm done by the undead in question… or rather, by the zombies, suggests that the incidents were moving gradually toward the Empire. Accordingly, the City-State Alliance, in order to investigate the disturbance within its own borders and to alert your nation—”
+“According to Mr. Halibel’s investigation, tracing the harm done by the corpse soldiers in question… or rather, by the zombies, suggests that the incidents were moving gradually toward the Empire. Accordingly, the City-State Alliance, in order to investigate the disturbance within its own borders and to alert your nation—”
 
 “I hired Halibel here since he knows the ins and outs of the situation, and took on the role of envoy for the City-State Alliance. That’s how we got help crossin’ the border too, wasn’t it?”
 
@@ -382,9 +382,9 @@ With a neat little flourish, Anastasia summed up how she had come to take on the
 
 Perhaps she was trying to keep the mood from turning overly grim, yet unfortunately, no amount of tact could stop the subject matter from weighing heavily on them.
 
-Above all, the fact that the Undead Disaster had struck Kararagi first—
+Above all, the fact that the Corpse Disaster had struck Kararagi first—
 
-“Events transpired in the City-States ahead of the Empire. That being the case, one could argue this calamity of the undead was brought into the Empire from your nation, could one not?”
+“Events transpired in the City-States ahead of the Empire. That being the case, one could argue this calamity of corpse soldiers was brought into the Empire from your nation, could one not?”
 
 “That’s one way to look at it, sure, but we’ve got a different take.”
 
@@ -412,7 +412,7 @@ That was Abel’s brief reply to Anastasia and Julius’s deduction.
 
 Yet the Emperor, thinking several moves ahead behind his quiet dark eyes, prefaced his next words with “Incidentally,” and shifted his gaze toward Halibel.
 
-“Regarding the outbreak in the City-States that you claim to have quelled—what actually transpired? Regardless of the Empire’s current turmoil, I have heard no word of the City-States being destroyed by the undead.”
+“Regarding the outbreak in the City-States that you claim to have quelled—what actually transpired? Regardless of the Empire’s current turmoil, I have heard no word of the City-States being destroyed by corpse soldiers.”
 
 “Right. I stopped it before things got that far… Though honestly, I don’t think their goal was to wreck Kararagi. Just like Ana-bo said, it felt more like a warm-up.”
 
@@ -428,7 +428,7 @@ Nor was Subaru the only one stunned. All the sharp minds in the carriage looked 
 
 And no wonder. What Halibel had just described defied every expectation they had.
 
-“Y-you mean to say those undead can even masquerade as the living?! True, Her Excellency Lamia spoke just as she had in life…! Even so!”
+“Y-you mean to say those corpse soldiers can even masquerade as the living?! True, Her Excellency Lamia spoke just as she had in life…! Even so!”
 
 “That shatters the assumption that they simply attack any living person on sight. Even having clever ones among them is troublesome enough, but this changes how we must deal with them as foes altogether. Things are becoming far too interesting.”
 
@@ -494,7 +494,7 @@ Goz’s face flushed crimson, and even Serina’s thin smile vanished from her l
 
 Nodding at the reactions of the imperial leaders, Abel declared,
 
-“—Groovy Gamlet and his army have already fallen to the undead. Unless they link up with us henceforth, we must include that assumption in our plans.”
+“—Groovy Gamlet and his army have already fallen to the corpse soldiers. Unless they link up with us henceforth, we must include that assumption in our plans.”
 
 “—!”
 
@@ -504,7 +504,7 @@ That was no figure of speech—he had literally ground his molars to pieces. She
 
 Even for Subaru and his companions, who had never met the man, it landed as a quiet, heavy blow.
 
-“Your Excellency, if the undead can indeed masquerade as the living as you surmise…”
+“Your Excellency, if corpse soldiers can indeed masquerade as the living as you surmise…”
 
 “Reports from across the realm can no longer be trusted on their own. It would be extraordinarily difficult to commit to a battle to retake the imperial capital without first putting our intelligence on firmer ground.”
 
@@ -518,7 +518,7 @@ Confronted with that terrifying possibility, Subaru swallowed hard.
 
 At Anastasia’s words, spoken with a nod, Julius and Halibel each inclined their heads in agreement.
 
-In other words, the two of them had been handpicked as reliable individual combatants for launching the campaign against the undead.
+In other words, the two of them had been handpicked as reliable individual combatants for launching the campaign against the corpse soldiers.
 
 “What about Ricardo? And Mimi and the others?”
 
@@ -542,9 +542,9 @@ Waving a hand loosely in the air, Halibel raised the white flag to Anastasia.
 
 While the easy familiarity those two seemed to share piqued Subaru’s curiosity, it was trivial compared to the grave crisis staring them in the face.
 
-Yes, here they were, facing an unprecedented Undead Disaster they had to stop—
+Yes, here they were, facing an unprecedented Corpse Disaster they had to stop—
 
-“Allow me once more to convey the intentions of Kararagi’s City-State Alliance. In order to stem the devastation wrought by the undead… by these zombies—the City-States wish to extend every possible form of support to the Empire.”
+“Allow me once more to convey the intentions of Kararagi’s City-State Alliance. In order to stem the devastation wrought by the corpse soldiers… by these zombies—the City-States wish to extend every possible form of support to the Empire.”
 
 “—. We can answer your offer of aid once we have worked out the details. Do you have any idea how to put a stop to this?”
 
@@ -596,7 +596,7 @@ In that sense, Cecilus’s actions had been unforeseen by everyone, while simult
 
 However, for Cecilus himself—the man at the center of it all—that was hardly the case.
 
-With the sudden appearance of the undead army and the battle for the imperial capital upended, Cecilus had leaped into action to astound the third *enemy* trying to snatch victory through such boorish interference.
+With the sudden appearance of the corpse soldier army and the battle for the imperial capital upended, Cecilus had leaped into action to astound the third *enemy* trying to snatch victory through such boorish interference.
 
 Truly, it had been a performance he could proudly boast was worthy of dazzling the world.
 
@@ -604,7 +604,7 @@ And yet—
 
 “Still, this was completely unexpected.”
 
-Muttering those words, Cecilus watched the undead in the imperial capital as the torrent swallowed it. They had fled to high ground just as he had and were still fixated on the living. At the sight, he scratched his cheek with a finger.
+Muttering those words, Cecilus watched the corpse soldiers in the imperial capital as the torrent swallowed it. They had fled to high ground just as he had and were still fixated on the living. At the sight, he scratched his cheek with a finger.
 
 There was no doubt that those creatures were anomalies outside the natural order, resurrected by a spell unknown even to Cecilus.
 
@@ -614,6 +614,6 @@ Yet despite everything having unfolded right along the path his intuition had bl
 
 “—To think that even killing that caster wouldn’t put an end to things!”
 
-As Cecilus cried out, there at his feet lay the caster who had raised the undead and led them.
+As Cecilus cried out, there at his feet lay the caster who had raised the corpse soldiers and led them.
 
 Lovely pink hair, long ears, a little girl who looked about Cecilus’s age—she was the Witch who had faced Cecilus, the Blue Lightning, and was already dead.

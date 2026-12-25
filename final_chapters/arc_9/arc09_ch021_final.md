@@ -256,7 +256,7 @@ Judging that a rare stroke of luck, Old Man Rom moved to seal off one possibilit
 
 Even so—
 
-“Six here, spotted the helmet bastard! Moving in to—whoa?!”
+*“Six here, spotted the helmet bastard! Moving in to—whoa?!”*
 
 From the report of the mirror-bearer assigned number six and the abrupt silence that followed, Old Man Rom confirmed both that the helmet bastard had smashed the fourth Conversation Mirror and that the eye-in-the-sky theory was dead.
 

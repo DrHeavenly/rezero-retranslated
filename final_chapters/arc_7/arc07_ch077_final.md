@@ -574,7 +574,7 @@ Could there really be someone in the Empire who went by that same familiar name?
 
 In the end, the one who had deduced that the name spreading through the rumors was a message from Subaru himself was Otto.
 
-“That man seems to think cross-dressing is an all-purpose solution to everything, you see… The scary thing is, it does seem to be helping quite a bit, and that might only make him more convinced of it.”
+*“That man seems to think cross-dressing is an all-purpose solution to everything, you see… The scary thing is, it does seem to be helping quite a bit, and that might only make him more convinced of it.”*
 
 So Otto had remarked, wearing an expression halfway between exasperation and acceptance.
 

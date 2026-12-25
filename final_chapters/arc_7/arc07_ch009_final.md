@@ -2,7 +2,7 @@
 
 A threat slowly eating through his whole body, an agony as though the blood flowing through him had turned to magma, peeled away Natsuki Subaru’s existence layer by layer, seeking to lay bare his unadorned self.
 
-It was that same cruelty carried further, like peeling off a scab before the wound had healed and exposing the raw wound to cold air.—His soul touched a reality it could never shield itself against.
+It was that same cruelty carried further, like peeling off a scab before the wound had healed and exposing the raw wound to cold air. —His soul touched a reality it could never shield itself against.
 
 What would come next, pain or lamentation or sorrow?
 
@@ -114,13 +114,13 @@ But Subaru had betrayed that plea. He had died a miserable death before her eyes
 
 In an unknown land, the man who knew her—however much she hated him—had died. Merely imagining the anxiety and terror the amnesiac Rem must have suffered tore his heart apart.
 
-And at the same time, he thought.—He never, ever wanted to put her through that again.
+And at the same time, he thought. —He never, ever wanted to put her through that again.
 
 “We found you when we’d gone to fetch water, as it happens. Sorry, pal, but you’re our prisoner now.”
 
 As Subaru held that fierce resolve in his heart, a man crouched down in front of him.
 
-He knew the person with the gentle smile and kindly lowered eyes.—Todd.
+He knew the person with the gentle smile and kindly lowered eyes. —Todd.
 
 The sole person in this camp full of imperial soldiers who had treated Subaru and Rem with friendliness.
 
@@ -138,7 +138,7 @@ In the Sacred Vollachian Empire, the strong were honored and the weak oppressed.
 
 A great nation whose emblem was a wolf pierced by a sword, which taught that only the Sword Wolf had the right to live. Perhaps a mentality like Todd’s was not unusual in the Empire.
 
-With that way of thinking, it made sense that hearing there were witchbeasts had prompted them to carry out a plan to set the forest on fire.
+With that way of thinking, it made sense that hearing there were Witchbeasts had prompted them to carry out a plan to set the forest on fire.
 
 But Subaru, of course, would never be able to accept it, and probably no one from the Kingdom of Lugunica could either. At most, perhaps Roswaal, that lump of pure rationalism.
 
@@ -156,7 +156,7 @@ He had stolen that possibility and endangered the people in the forest—no, he 
 
 Natsuki Subaru had taken the lives of the forest’s inhabitants with his own careless words.
 
-Even if Return by Death meant he could no longer interfere with the events of that world line, he could not escape that fact.—Because Subaru would never forget it.
+Even if Return by Death meant he could no longer interfere with the events of that world line, he could not escape that fact. —Because Subaru would never forget it.
 
 “————”
 
@@ -164,7 +164,7 @@ Thus, Subaru resolved not to make the same mistake twice.
 
 *Death* was a weighty thing, whether his own or someone else’s, and he must never let it happen again. Seen that way, the chance to redo his first meeting with Todd and Jamal was a small mercy.
 
-His Return by Death restart point had changed. After Rem knocked him unconscious on the grassland and he escaped the fierce attacks of the forest hunter and the witchbeast, he had come back to just after the imperials had picked him up.
+His Return by Death restart point had changed. After Rem knocked him unconscious on the grassland and he escaped the fierce attacks of the forest hunter and the Witchbeast, he had come back to just after the imperials had picked him up.
 
 From here, he would build a friendly relationship with Todd, and with Jamal too if possible, and get them to negotiate with the People of Shudraq in the forest without a breakdown in relations.
 
@@ -282,7 +282,7 @@ By a strange coincidence, Jamal put Subaru’s own question to Todd.
 
 At that, Todd closed one eye, looked over at the writhing Subaru, and said—
 
-“When I took his blindfold off and he looked at me, he had the eyes of someone trying to manipulate me. Anxiety or nerves, I’d understand. Fear or tears would be fine.—But trying to manipulate me? That’s strange, isn’t it?”
+“When I took his blindfold off and he looked at me, he had the eyes of someone trying to manipulate me. Anxiety or nerves, I’d understand. Fear or tears would be fine. —But trying to manipulate me? That’s strange, isn’t it?”
 
 “Manipulate you, huh.”
 
@@ -292,7 +292,7 @@ Jamal looked thoughtful, while Todd set out his reasoning with perfect consisten
 
 He had stabbed Subaru because he had judged him dangerous. And as the best way to deal with a dangerous person, he had sought to incapacitate him.
 
-Because Todd had stabbed Subaru’s right shoulder.—He knew the fingers of Subaru’s left hand were broken and the hand was useless.
+Because Todd had stabbed Subaru’s right shoulder. —He knew the fingers of Subaru’s left hand were broken and the hand was useless.
 
 With his right shoulder stabbed and his left fingers broken, the use of both Subaru’s arms was severely impaired.
 
@@ -416,7 +416,7 @@ His whole body was covered in greasy sweat, and the tension of the conversation 
 
 Besides that, his body had yet to recover from the upheaval at the Pleiades Watchtower, the subsequent altercation with Rem in the forest, and the flight to the great river.
 
-He had to keep his wavering consciousness and fraying spirit together and continue this exchange of questions and answers, where a wrong answer meant death.—All to survive and rescue Rem.
+He had to keep his wavering consciousness and fraying spirit together and continue this exchange of questions and answers, where a wrong answer meant death. —All to survive and rescue Rem.
 
 To return to Emilia, Beatrice, and the others, and reunite Ram and Rem.
 
@@ -512,7 +512,7 @@ In the end, Todd persuaded Jamal just as Subaru had hoped.
 
 Admonishing him, Todd patted his shoulder with a “Trust me, trust me,” then—
 
-“No doubt he’s clinging to a life.—Whether it’s his own is another matter.”
+“No doubt he’s clinging to a life. —Whether it’s his own is another matter.”
 
 He said it as he watched Subaru give a servile bow of his head.
 
@@ -600,7 +600,7 @@ Regretting that he could neither back her up nor speak to her any further, Subar
 
 —Somehow, he had to get Rem out of the imperial camp and escape.
 
-Subaru no longer had any intention of building friendly relations with Todd and the others to get them to protect him and Rem.—They were dangerous, whether enemies or allies.
+Subaru no longer had any intention of building friendly relations with Todd and the others to get them to protect him and Rem. —They were dangerous, whether enemies or allies.
 
 He could not control them as allies, and the danger they posed as enemies went without saying.
 
@@ -620,7 +620,7 @@ Amid the imperial soldiers’ replies, Jamal shouted in open anger.
 
 —Afterward, the party entered the Buddheim Jungle with Subaru at its head.
 
-Their goal was to locate the settlement of the People of Shudraq who lived in the forest.—Except their navigator, Subaru, was bluffing and had no idea where that settlement was.
+Their goal was to locate the settlement of the People of Shudraq who lived in the forest. —Except their navigator, Subaru, was bluffing and had no idea where that settlement was.
 
 In fact, he had made this gamble without even being certain who the People of Shudraq were.
 
@@ -742,17 +742,17 @@ Immediately after their eyes met, the imperial soldier who had spotted it warned
 
 His response up to that point was perfect; there was nothing he could be faulted for. The same was true of his comrades, who immediately readied themselves for battle at his call.
 
-But the soldier drawing his sword and slashing at the witchbeast in the same instant.
+But the soldier drawing his sword and slashing at the Witchbeast in the same instant.
 
 —That could be called a clear case of jumping the gun.
 
 “Uoooooh!!”
 
-The imperial soldier drew his sword and charged through the forest, roaring as he leaped at an enormous serpent coiling its massive body—a snake witchbeast some ten meters long, covered in green scales.
+The imperial soldier drew his sword and charged through the forest, roaring as he leaped at an enormous serpent coiling its massive body—a snake Witchbeast some ten meters long, covered in green scales.
 
-Of the same kind as the witchbeast Subaru had encountered in the forest, it was a true bolt from the blue for the imperial soldiers, who had not known there were witchbeasts here.
+Of the same kind as the Witchbeast Subaru had encountered in the forest, it was a true bolt from the blue for the imperial soldiers, who had not known there were Witchbeasts here.
 
-But trying to deal with the threat of the witchbeast then and there was a mistake precisely because it was the right decision.—Because the witchbeast was not targeting the imperial soldiers.
+But trying to deal with the threat of the Witchbeast then and there was a mistake precisely because it was the right decision. —Because the Witchbeast was not targeting the imperial soldiers.
 
 Its target had been none other than Natsuki Subaru, shrouded in a great quantity of miasma.
 
@@ -760,23 +760,23 @@ Its target had been none other than Natsuki Subaru, shrouded in a great quantity
 
 Taking the sword strike on its scales, the great serpent roared and swept the imperial soldier away with its huge tail. Its red eyes gleamed savagely, and a tremendous roar slammed into the party.
 
-After a year as witchbeast bait, a pro like Subaru knew how this worked.
+After a year as Witchbeast bait, a pro like Subaru knew how this worked.
 
-For the most part, witchbeasts actively targeted the miasma-cloaked Subaru, but it was another matter when they were hurt themselves. That held true for both the White Whale and the great serpent.
+For the most part, Witchbeasts actively targeted the miasma-cloaked Subaru, but it was another matter when they were hurt themselves. That held true for both the White Whale and the great serpent.
 
 The White Whale had targeted Wilhelm as he carved it up, and the great serpent had turned its fangs on the hunter who shot it.
 
 That rule held here as well. The great serpent switched its target from Subaru to the imperial soldiers in matching equipment who were directing hostility toward it.
 
-“—Hk, a witchbeast?! Nobody told me!!”
+“—Hk, a Witchbeast?! Nobody told me!!”
 
-Confronted with the roaring serpent’s hostility, Jamal drew his twin swords, his voice trembling with anger. Surprisingly, his movements as he boldly leaped at the witchbeast were nimble, suggesting considerable skill.
+Confronted with the roaring serpent’s hostility, Jamal drew his twin swords, his voice trembling with anger. Surprisingly, his movements as he boldly leaped at the Witchbeast were nimble, suggesting considerable skill.
 
 But Subaru couldn’t cheer Jamal on in that unexpectedly spirited fight.
 
 He had spent hours walking through the forest with Todd and the others for this very purpose.
 
-They did not know about the witchbeasts, and the witchbeasts were drawn to Subaru’s miasma. Making use of his body odor and witchbeasts was nothing new, but Subaru was a perfectly respectable *Witchbeast-user* himself.
+They did not know about the Witchbeasts, and the Witchbeasts were drawn to Subaru’s miasma. Making use of his body odor and Witchbeasts was nothing new, but Subaru was a perfectly respectable *Witchbeast-user* himself.
 
 With all his achievements, he ought to fight Meili for the title once they reunited.
 
@@ -806,9 +806,9 @@ To avoid being trapped by that gaze, Subaru broke into a full sprint through the
 
 If he stopped, Todd would catch him. If Todd caught him, he would certainly kill him. That iron determination was in those eyes. A pitch-black will.
 
-He felt a kind of fear different from that of the Sin Archbishops, witchbeasts, or even Reid Astrea.
+He felt a kind of fear different from that of the Sin Archbishops, Witchbeasts, or even Reid Astrea.
 
-Those eyes were colored by relentless obsession.—By pitch-black murderous intent.
+Those eyes were colored by relentless obsession. —By pitch-black murderous intent.
 
 “Gah?!”
 
@@ -818,7 +818,7 @@ Subaru couldn’t turn to look, but what had struck him in the back near his sho
 
 With it still hanging from his shoulder, Subaru fled desperately, gasping for breath.
 
-Behind him, he could sense the battle between the witchbeast and the imperial soldiers continuing, but he was desperate to avoid other witchbeasts and keep Todd from pursuing him.
+Behind him, he could sense the battle between the Witchbeast and the imperial soldiers continuing, but he was desperate to avoid other Witchbeasts and keep Todd from pursuing him.
 
 Desperately, desperately, desperately, he ran and ran and kept on running.
 
@@ -892,7 +892,7 @@ He panicked, wondering whether he had failed to escape and Todd’s group had ca
 
 “You’re…”
 
-“I never thought I would behold your face again.—Natsuki Subaru.”
+“I never thought I would behold your face again. —Natsuki Subaru.”
 
 Calling the name of the wide-eyed, staring Subaru, the other man twisted the corner of his mouth into a grin.
 

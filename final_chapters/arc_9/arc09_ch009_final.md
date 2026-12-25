@@ -176,7 +176,7 @@ Yet what made Subaru’s chest ache most sharply right now was the girl who had 
 
 “————”
 
-Shaula.—The very first person Natsuki Subaru, bearer of Return by Death, had failed to save.
+Shaula. —The very first person Natsuki Subaru, bearer of Return by Death, had failed to save.
 
 Now Priscilla had been added to that count, forcing Subaru to understand in his soul what he should already have understood in his head: that Return by Death was not omnipotent.
 
@@ -400,7 +400,7 @@ In any event—
 
 “I’d love to take a breather now that we’ve made it to the tower… except I’ve got a guy here who’s probably too restless to sit still with what he came for right in front of him, so if we could get right to it—”
 
-“To Taygeta, where the library is? Of course, I have no reason to stop you. However, allow me to confirm just one thing.—Al-dono.”
+“To Taygeta, where the library is? Of course, I have no reason to stop you. However, allow me to confirm just one thing. —Al-dono.”
 
 Having barely finished their introductions and explanations, Subaru had looked up the spiral staircase leading from the tower’s entrance—the fifth floor—ready to move things along toward their goal on the third floor, when Ezzo cut in and called Al’s name.
 
@@ -448,7 +448,7 @@ Less pain than the feeling of blood rushing out all at once, leaving his body co
 
 And having spoken those words to Subaru and Ezzo, Al went on—
 
-“Priscilla’s dead.—She can’t tell me what to do anymore.”
+“Priscilla’s dead. —She can’t tell me what to do anymore.”
 
 “—. I see.”
 
@@ -494,6 +494,6 @@ Honestly, having just come back from an Empire where practically everyone you me
 
 At any rate—
 
-“Forgive me for keeping you waiting. I hate to steal the spotlight from Natsuki-dono and the rest of you who already know the way, yet as the one who, at present, probably frequents the library most often, allow me to guide you myself.—To the centerpiece of Great Library Pleiades: Taygeta, where the Tomes of the Dead are kept.”
+“Forgive me for keeping you waiting. I hate to steal the spotlight from Natsuki-dono and the rest of you who already know the way, yet as the one who, at present, probably frequents the library most often, allow me to guide you myself. —To the centerpiece of Great Library Pleiades: Taygeta, where the Tomes of the Dead are kept.”
 
 And so, the moment to fulfill the purpose that had brought them to the Pleiades Watchtower had finally arrived.

@@ -96,9 +96,9 @@ What saved Frederica from nearly being shot through was Mizelda pressing down on
 
 “Please excuse me for appearing in such a form. I am Frederica.”
 
-“I see, so it was you.—That is a beautiful beast form. It is so beautiful I would want to skin you and hang your pelt in the village, if it were not you.”
+“I see, so it was you. —That is a beautiful beast form. It is so beautiful I would want to skin you and hang your pelt in the village, if it were not you.”
 
-“I-I shall take that as a compliment, shall I? Ahem, there is something I must convey to you.—I have instructions from the main camp, from Abel-sama.”
+“I-I shall take that as a compliment, shall I? Ahem, there is something I must convey to you. —I have instructions from the main camp, from Abel-sama.”
 
 Mizelda had her arms folded, and her praise left Frederica at a loss, but Frederica moved on to the matter at hand.
 
@@ -174,7 +174,7 @@ The arrow that had struck beneath the flying dragon’s jaw had driven its tip a
 
 “Let us gauge the right moment and scale the wall ourselves. Once we are past the rampart, victory is ours.”
 
-“Now that is the Chieftain of Shudraq.—Frederica, what will you do?”
+“Now that is the Chieftain of Shudraq. —Frederica, what will you do?”
 
 Nodding in satisfaction at Taritta, whose face now showed firm resolve, Mizelda turned back around. Frederica had nearly been swept up in the mood between the sisters, but those words brought her back to herself.
 
@@ -182,7 +182,7 @@ Nodding in satisfaction at Taritta, whose face now showed firm resolve, Mizelda 
 
 “One small hole brings down the levee, hm.”
 
-“Yes.—A breach will open.”
+“Yes. —A breach will open.”
 
 That very thing was the policy of the Emilia camp, and what Frederica had to accomplish.
 
@@ -224,7 +224,7 @@ It was a brilliant stroke. The man who turned after delivering it was—
 
 “Jamal, is it? The sight of your face does nothing for me.”
 
-“Quit talking nonsense! Damn it, this is driving me crazy! If I can’t somehow fight my way into the imperial capital, I won’t know if Kachua’s safe… That bastard Todd better be protecting her properly.”
+“Quit talking nonsense! Damn it, this is driving me crazy! If I can’t somehow fight my way into the imperial capital, I won’t know if Katya’s safe… That bastard Todd better be protecting her properly.”
 
 Grumbling and spitting curses, Jamal tore at his dark-brown curly hair and barked.
 

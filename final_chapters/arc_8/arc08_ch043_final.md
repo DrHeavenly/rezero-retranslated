@@ -270,7 +270,7 @@ A flash of steel—the opening motion of the strike he was meant to unleash alon
 
 “Ooooooh—!!”
 
-As if to cut that pity in half, rather than drawing the pinned blade, he kept the hilt fixed in place, stripped the scabbard free instead, and spun halfway around to club her across the side of the face with the scabbard crafted from witchbeast bone.
+As if to cut that pity in half, rather than drawing the pinned blade, he kept the hilt fixed in place, stripped the scabbard free instead, and spun halfway around to club her across the side of the face with the scabbard crafted from Witchbeast bone.
 
 The momentum, the angle, the solid follow-through in his grip—all of it was more than enough to shatter a human skull.
 

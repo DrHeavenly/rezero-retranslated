@@ -16,7 +16,7 @@ It was Beatrice, still holding his hand, forced to confront the same opponent as
 
 His heart raced with the urgency to shout a warning to them right away—
 
-“—Kachua-san!”
+“—Katya-san!”
 
 Faster than Subaru could move his trembling lips, Rem cried out in a high voice.
 
@@ -38,7 +38,7 @@ Apparently having had the same thought as Subaru, Rem sharpened her voice and gl
 
 Todd had lost his trademark bandana and let his normally swept-up orange hair fall down, yet none of his cruelty or dangerous cunning would have vanished with it.
 
-Even in a situation like this, it was all too easy to imagine him using the woman—Kachua—as a shield to bend Subaru and the others to his will.
+Even in a situation like this, it was all too easy to imagine him using the woman—Katya—as a shield to bend Subaru and the others to his will.
 
 And of course, based on Subaru’s past clashes with Todd, the outcome waiting at the end of doing as he said was *death*.
 
@@ -68,13 +68,13 @@ Yes—wetting his drying lips with his tongue, Subaru prepared to take decisive 
 
 “W-wait a second! You’ve got it wrong! He didn’t capture me, Rem!”
 
-“Kachua-san?”
+“Katya-san?”
 
 “It’s a misunderstanding… yeah, a misunderstanding! Todd isn’t your enemy!”
 
-Raising her voice, Kachua turned the wheels of her wheelchair to roll forward. Before she could, Todd pressed a hand onto her slender shoulder, stopping her advance.
+Raising her voice, Katya turned the wheels of her wheelchair to roll forward. Before she could, Todd pressed a hand onto her slender shoulder, stopping her advance.
 
-Kachua pitched forward with the momentum, glaring up at Todd with tears in her eyes.
+Katya pitched forward with the momentum, glaring up at Todd with tears in her eyes.
 
 “H-hey, what are you doing?! That’s dangerous!”
 
@@ -86,17 +86,17 @@ Kachua pitched forward with the momentum, glaring up at Todd with tears in her e
 
 “Ugh…”
 
-Flushing bright red, Kachua—who had snapped at him in the heat of the moment—was silenced by those words.
+Flushing bright red, Katya—who had snapped at him in the heat of the moment—was silenced by those words.
 
 It was not out of embarrassment or awkwardness so much as the fact that his tone plainly conveyed genuine concern for her.
 
 A straightforward remark without a trace of deceit—to Subaru, it was almost impossible to believe.
 
-“Kachua-san, could that person possibly be…”
+“Katya-san, could that person possibly be…”
 
-Catching her breath softly, Rem asked Kachua in a hesitant, tentative voice. She did not spell out the question directly, yet the focus of what she wanted to ask was unmistakable.
+Catching her breath softly, Rem asked Katya in a hesitant, tentative voice. She did not spell out the question directly, yet the focus of what she wanted to ask was unmistakable.
 
-Perhaps betraying her bewilderment and unease, Rem’s hand rested limply on Louis’s shoulder at her side. At Rem’s question, Kachua nodded, still biting her lip.
+Perhaps betraying her bewilderment and unease, Rem’s hand rested limply on Louis’s shoulder at her side. At Rem’s question, Katya nodded, still biting her lip.
 
 “I told you about him plenty of times, didn’t I? …He’s my, well, you know.”
 
@@ -104,7 +104,7 @@ Perhaps betraying her bewilderment and unease, Rem’s hand rested limply on Lou
 
 “That’s it…!”
 
-Once Todd supplied the word she had hesitated to say, Kachua answered Rem’s question unmistakably.
+Once Todd supplied the word she had hesitated to say, Katya answered Rem’s question unmistakably.
 
 Hearing that, Rem’s eyes wavered, visibly shaken. Struck by the exact same shock as Rem, Subaru was badly rattled too.
 
@@ -122,9 +122,9 @@ The words slipped right out of him, so wildly mismatched did “Todd” and “b
 
 He doubted his muttered aside had reached her, yet Rem fixed a stern, suspicious gaze on Todd.
 
-“Are you truly Kachua-san’s fiancé?”
+“Are you truly Katya-san’s fiancé?”
 
-“Yeah, I am. Like I said earlier, small world, isn’t it? Never thought I’d find you and Kachua getting along so well, pal, both of you being kept at the Chancellor’s mansion.”
+“Yeah, I am. Like I said earlier, small world, isn’t it? Never thought I’d find you and Katya getting along so well, pal, both of you being kept at the Chancellor’s mansion.”
 
 “————”
 
@@ -154,7 +154,7 @@ Given his current appearance, Subaru could not afford to say anything careless i
 
 “What…”
 
-Glancing toward Kachua, Rem chose her words carefully while still stating the plain truth. Hearing it, Kachua’s eyes went wide as she turned to look at Todd right beside her.
+Glancing toward Katya, Rem chose her words carefully while still stating the plain truth. Hearing it, Katya’s eyes went wide as she turned to look at Todd right beside her.
 
 Her lips quivered as she looked at her fiancé’s profile and asked him.
 
@@ -198,7 +198,7 @@ Nor was she the only one. Tanza and Idra alike were entrusting their futures to 
 
 What he wanted, if at all possible, was to put distance between Todd and their group without losing another second—
 
-“…Kachua-san is Rem’s friend, right? I want as many of us as possible to make it out of here unhurt. We don’t have time to be at each other’s throats here, I think.”
+“…Katya-san is Rem’s friend, right? I want as many of us as possible to make it out of here unhurt. We don’t have time to be at each other’s throats here, I think.”
 
 “—. I do… understand, but…”
 
@@ -212,9 +212,9 @@ For the exact same reason you could not walk away from a bomb that might detonat
 
 “Hey, hey, don’t go comparing your fiancé to a zodda bug or something.”
 
-Sensing Subaru and Rem’s unease, Kachua clumsily tried to vouch for Todd. Giving a wry smile at Kachua’s defense, Todd ran a hand up through his hair.
+Sensing Subaru and Rem’s unease, Katya clumsily tried to vouch for Todd. Giving a wry smile at Katya’s defense, Todd ran a hand up through his hair.
 
-“Well, since you’re letting me tag along, I’ll have to pay back the favor. Looks like I’ve got to prove Kachua wrong too, seeing how lightly she treats me.”
+“Well, since you’re letting me tag along, I’ll have to pay back the favor. Looks like I’ve got to prove Katya wrong too, seeing how lightly she treats me.”
 
 Saying that with all the air of a dependable, good-natured young man, Todd stepped over to join their group. Subaru swallowed hard, still unable to shake the tension, and Todd paid his unease no mind.
 
@@ -222,15 +222,15 @@ Saying that with all the air of a dependable, good-natured young man, Todd stepp
 
 —In this situation, there were three reasons Subaru couldn’t turn Todd Fang away.
 
-The first was the existence of Todd’s fiancée, Kachua.
+The first was the existence of Todd’s fiancée, Katya.
 
 Having apparently built a friendship with Rem during their time at the mansion, she was a genuinely decent person beneath her sharp tongue, clearly harboring no ill will toward Subaru and the others. From the look of things, she did not seem to understand the core of Todd’s nature, and no matter what case Subaru and the others made now, it was a bad bet that she’d believe them over her own fiancé.
 
-In that case, were they supposed to leave Kachua behind simply because they couldn’t stand Todd?
+In that case, were they supposed to leave Katya behind simply because they couldn’t stand Todd?
 
-The wheelchair Subaru had built for Rem—this high-performance chair was every bit its equal, and the sight of Kachua resting her weight on it was so touching he couldn’t possibly leave her there.
+The wheelchair Subaru had built for Rem—this high-performance chair was every bit its equal, and the sight of Katya resting her weight on it was so touching he couldn’t possibly leave her there.
 
-As long as Kachua and Todd were a package deal, rejecting Todd simply wasn’t an option.
+As long as Katya and Todd were a package deal, rejecting Todd simply wasn’t an option.
 
 The second reason was that, after repeated uses of *Return by Death*, nothing Todd had done in the earlier loops had come to fruition in this one.
 
@@ -280,7 +280,7 @@ Cutting down the zombies one-sidedly was the right choice even for their own pea
 
 Completely unbothered by what Subaru and Beatrice were feeling, Todd went on.
 
-“Before I met up with Kachua at the mansion, I ran into that sickly-looking lot plenty of times. Doesn’t look like they’re on the regular army’s side or the rebels’—they’re completely beyond reasoning with.”
+“Before I met up with Katya at the mansion, I ran into that sickly-looking lot plenty of times. Doesn’t look like they’re on the regular army’s side or the rebels’—they’re completely beyond reasoning with.”
 
 “Is that so? Yet the ones husband-kun and his companions took down for us back at the mansion seemed to understand what was said to them.”
 
@@ -308,7 +308,7 @@ Even Subaru, who knew Todd’s true nature, found himself impressed by Todd offe
 
 Once it was agreed that he would join their party, Todd wasted no time sharing everything he had learned about the zombies, laying it all out without holding back.
 
-Naturally, he too had made his way through the imperial capital teeming with zombies, just as Subaru and his group had, and managed to meet up with Kachua. If Todd had pulled that off, he might well have effective tactics against the zombies and useful intel for escaping the city.
+Naturally, he too had made his way through the imperial capital teeming with zombies, just as Subaru and his group had, and managed to meet up with Katya. If Todd had pulled that off, he might well have effective tactics against the zombies and useful intel for escaping the city.
 
 That expectation was the third reason Subaru had accepted Todd into their ranks.
 
@@ -322,7 +322,7 @@ Either way, from the moment the zombies appeared until now, Subaru’s group and
 
 It went beyond zombies. With anything, with anyone, wherever he was, Todd never wavered from that approach. That was what fueled his uncanny ability to make decisions and act on them.
 
-“Kachua-san, are you all right?”
+“Katya-san, are you all right?”
 
 “Y-yeah, aside from shaking in my boots over those things, whatever they are. …What about you? How are you holding up?”
 
@@ -330,7 +330,7 @@ It went beyond zombies. With anything, with anyone, wherever he was, Todd never 
 
 “That’s a creepy kind of nerve you’ve got…”
 
-Trailing slowly behind Subaru’s vanguard combat team—who were pushing slightly ahead to clear the path—Rem and Kachua brought up the rear. Rem pushed Kachua’s wheelchair while Louis kept watch around them restlessly, guarding the two of them while they were vulnerable.
+Trailing slowly behind Subaru’s vanguard combat team—who were pushing slightly ahead to clear the path—Rem and Katya brought up the rear. Rem pushed Katya’s wheelchair while Louis kept watch around them restlessly, guarding the two of them while they were vulnerable.
 
 Because they were choosing routes that bypassed rough footing and groups of zombies, and matching pace with the fake crown prince’s party led by Idra on his windhorse, their overall speed could hardly be called fast.
 
@@ -378,7 +378,7 @@ Subaru tensed slightly; whether Todd noticed that wariness or not, he pointed th
 
 “What do you mean, ‘what’? You know?”
 
-“Leaving the Cloud Dragon aside, the wyvern rider coordinating with it looks like a corpse from here. So far, those corpses have attacked us the second they lay eyes on us. Which means…”
+“Leaving the Cloud Dragon aside, the flying dragon rider coordinating with it looks like a corpse from here. So far, those corpses have attacked us the second they lay eyes on us. Which means…”
 
 “The zombies are trying to kill living people.”
 
@@ -464,7 +464,7 @@ When Subaru’s cheeks stiffened at her reaction, Beatrice’s own cheeks flushe
 
 “It must be nice to leave Betty hanging after she took the trouble to worry about you, in fact. There Subaru goes again, getting chummy with good-looking men at the drop of a hat and neglecting Betty, I suppose.”
 
-“Talk about total slander! No, I’m definitely not neglecting you, okay? Besides, Flop-san and Cecy are the exceptions—Idra and Weitz have plenty of character, sure, but I wouldn’t call ’em pretty boys… Hiain’s got his charm, though.”
+“Talk about total slander! No, I’m definitely not neglecting you, okay? Besides, Flop-san and Ceci are the exceptions—Idra and Weitz have plenty of character, sure, but I wouldn’t call ’em pretty boys… Hiain’s got his charm, though.”
 
 “That’s quite enough excuses, in fact!”
 
@@ -500,21 +500,21 @@ And speaking of people he didn’t want to worry—
 
 “————”
 
-Pushed along in her wheelchair by Rem, Kachua asked the question timidly.
+Pushed along in her wheelchair by Rem, Katya asked the question timidly.
 
-Even compared to the fake crown prince’s group—who had been freed from confinement and were keeping up with the retreat under their own power—Kachua was keenly feeling the helplessness of not being able to move under her own power.
+Even compared to the fake crown prince’s group—who had been freed from confinement and were keeping up with the retreat under their own power—Katya was keenly feeling the helplessness of not being able to move under her own power.
 
 And because it was clear she harbored genuine, if prickly, affection for her fiancé Todd, she seemed terribly worried not just about herself, but about him as well.
 
-Hearing the honest concern in Kachua’s voice, Subaru turned back to look down the alley where Todd had gone.
+Hearing the honest concern in Katya’s voice, Subaru turned back to look down the alley where Todd had gone.
 
 “Yeah, he’s been helping us out. Good nose, sharp eyes. His calls are right on the money too. He’s been a real help.”
 
 “I-is that so. Well, as long as he’s helping…”
 
-Lowering her eyes, Kachua let out a breath of relief.
+Lowering her eyes, Katya let out a breath of relief.
 
-It galled him to admit it, yet what he had just said wasn’t empty lip service meant to soothe Kachua—it was an accurate assessment of Todd’s performance so far.
+It galled him to admit it, yet what he had just said wasn’t empty lip service meant to soothe Katya—it was an accurate assessment of Todd’s performance so far.
 
 In truth, Todd’s work as a soldier was unimpeachable; in a situation where they had to escape with a crowd slowing them down, his scouting and route selection were contributing massively to their survival.
 
@@ -522,7 +522,7 @@ He had no effective attack of his own against the zombies, yet he was remarkably
 
 “————”
 
-—No, watching Rem’s complicated expression during that exchange with Kachua, Subaru realized she was bearing the strain of having Todd there just as he was.
+—No, watching Rem’s complicated expression during that exchange with Katya, Subaru realized she was bearing the strain of having Todd there just as he was.
 
 “With things as they are…”
 
@@ -530,11 +530,11 @@ Could they really escape the imperial capital with this exact group, without a s
 
 As Subaru agonized over a question to which he didn’t even know what answer he wanted—
 
-“—Kachua, I told you to stay further back. Don’t catch up to us.”
+“—Katya, I told you to stay further back. Don’t catch up to us.”
 
-Returning from scouting ahead, Todd spotted Kachua with Subaru’s group and shot a sharp warning at his fiancée.
+Returning from scouting ahead, Todd spotted Katya with Subaru’s group and shot a sharp warning at his fiancée.
 
-At Todd’s words, relief that he had made it back safely flickered briefly across Kachua’s face, instantly gave way to bristling defiance at the scolding tone, and then shifted once more.
+At Todd’s words, relief that he had made it back safely flickered briefly across Katya’s face, instantly gave way to bristling defiance at the scolding tone, and then shifted once more.
 
 Faintly, a look of concern for Todd crept into her expression.
 

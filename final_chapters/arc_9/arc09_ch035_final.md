@@ -114,11 +114,11 @@ Right now, to comfort someone whose heart had been wounded by losing Priscilla s
 
 In the next instant, a sudden groan startled Rem, and she jumped back with a yelp.
 
-Looking over, she found that the sound had come from beyond the bars, in other words, from inside the mansion grounds.—There, gripping the bars with tiny hands, her eyes fixed wide in a stare, was a small girl.
+Looking over, she found that the sound had come from beyond the bars, in other words, from inside the mansion grounds. —There, gripping the bars with tiny hands, her eyes fixed wide in a stare, was a small girl.
 
 With lovely features and long pink hair, her slight frame—looking about eleven or twelve years old—wrapped in a black tunic, the girl stared at Rem with her round eyes stretched wide.
 
-Rem recognized that girl.—From the catastrophe in the Empire.
+Rem recognized that girl. —From the catastrophe in the Empire.
 
 “Y-you are… the *Witch* who caused the Great Disaster!”
 
@@ -320,7 +320,7 @@ In that moment, the faces of dear people like Spica and Katya crossed Rem’s mi
 
 Yet even so, Rem firmly believed them to be irreplaceable.
 
-What Sylphy said made complete sense.—And as her mind moved to accept that, Subaru’s face floated clearly into her thoughts, making Rem press her lips tight.
+What Sylphy said made complete sense. —And as her mind moved to accept that, Subaru’s face floated clearly into her thoughts, making Rem press her lips tight.
 
 “Rem-sama?”
 
@@ -328,7 +328,7 @@ What Sylphy said made complete sense.—And as her mind moved to accept that, Su
 
 “Ah, so you did. My apologies. I lacked consideration.”
 
-“No, it is nothing you need to apologize for.—It is simply my own issue.”
+“No, it is nothing you need to apologize for. —It is simply my own issue.”
 
 Hearing Rem’s reply, Ryuzu and Sylphy exchanged a glance. Rem felt guilty toward the two of them for being so sympathetic, yet she had no intention of speaking about her current turmoil.
 
@@ -340,7 +340,7 @@ Just as she had said, this was strictly Rem’s own worry, her own problem.
 
 Hearing her name called unexpectedly, Rem lifted her head toward the parlor doorway. Standing there was Ram, who had stepped away partway through being shown to the parlor, saying she had an errand to see to.
 
-At the sight of Ram joining them late, Rem’s eyes went round and she caught her breath.—Because Ram stood there in an unfamiliar maid’s uniform.
+At the sight of Ram joining them late, Rem’s eyes went round and she caught her breath. —Because Ram stood there in an unfamiliar maid’s uniform.
 
 “Nee-sama, that outfit is…”
 
@@ -596,7 +596,7 @@ Still, if someone were to say “So what?” there was nothing more to it than t
 
 Just like with the cross-dressing, he was only making it sound convincing, and it had to be some, well, nasty thing that merely reflected Subaru’s own tastes.
 
-Thinking so, Rem crouched down and touched the iron ball with her fingers.—That very instant.
+Thinking so, Rem crouched down and touched the iron ball with her fingers. —That very instant.
 
 “—Eh.”
 
@@ -676,7 +676,7 @@ At the voice of Ram, filled with regret precisely because her love was too great
 
 “—!”
 
-Her moist pale-pink eyes widening slightly, Ram stared at her in surprise.—Seeing that face, the face she had gazed upon more and longer than any other in her life, warmth surged through Rem’s chest.
+Her moist pale-pink eyes widening slightly, Ram stared at her in surprise. —Seeing that face, the face she had gazed upon more and longer than any other in her life, warmth surged through Rem’s chest.
 
 She was certain now. Certain of how fortunate she was, and how many precious things surrounded her.
 
@@ -694,7 +694,7 @@ She was certain now. Certain of how fortunate she was, and how many precious thi
 
 Looking straight into Ram’s face, Rem brushed a tear from her sister’s cheek with a fingertip and smiled. Then she reached out, drew her sister’s head close, and held her against her chest.
 
-Sitting flat on the floor, the two sisters huddled close, cherishing one another.—No, Ram had been doing that all along. It was Rem who hadn’t been able to.
+Sitting flat on the floor, the two sisters huddled close, cherishing one another. —No, Ram had been doing that all along. It was Rem who hadn’t been able to.
 
 “Nee-sama, I love you so much.”
 
@@ -712,7 +712,7 @@ Above all, the very first person who came to mind was a black-haired boy with me
 
 To convey her love, she had to stand up.
 
-What a happy reason she had for being kept alive.—That was what Rem thought.
+What a happy reason she had for being kept alive. —That was what Rem thought.
 
 ***
 
@@ -730,7 +730,7 @@ The incorporeal Imaginary Subaru stood frozen, looking at the same person as Pet
 
 His stunned, dazed voice reached no one but Petra, and sadly, the girl herself, drawing every eye in the room, couldn’t meet the gaze of his translucent form either. Nor did Petra have quite enough composure left to help the *Subaru* no one else could notice.
 
-Still, she could vouch for the truth of *Subaru*’s call.—Standing right there, beyond any shadow of a doubt, was the dear, precious girl named Rem.
+Still, she could vouch for the truth of *Subaru*’s call. —Standing right there, beyond any shadow of a doubt, was the dear, precious girl named Rem.
 
 “—Ah.”
 
@@ -742,7 +742,7 @@ Every vivid, brightly colored painting returned to view struck her like flying s
 
 —The time that Petra, as Petra, had spent in contact with her wasn’t all that long.
 
-A maid girl who often came down from Roswaal’s mansion to the village to shop. Someone she had barely any contact with and had never even exchanged words with—yet once Subaru started visiting the village, her face had grown expressive, and above all, she had saved Petra’s and the other children’s lives.—Seeing as it was Meili controlling the Witchbeasts who had put those lives in danger, that was quite the twist of fate too. Honestly, at every critical juncture, Meili and her older sister targeted the lives of Petra and those connected to her far too often.
+A maid girl who often came down from Roswaal’s mansion to the village to shop. Someone she had barely any contact with and had never even exchanged words with—yet once Subaru started visiting the village, her face had grown expressive, and above all, she had saved Petra’s and the other children’s lives. —Seeing as it was Meili controlling the Witchbeasts who had put those lives in danger, that was quite the twist of fate too. Honestly, at every critical juncture, Meili and her older sister targeted the lives of Petra and those connected to her far too often.
 
 In any case, Petra’s own connection to her was only that slight.
 
@@ -790,23 +790,23 @@ When the little Red Scorpion poking its head out of her hair clicked its pincers
 
 At Ram’s remark, delivered with her arms hugging her elbows, Meili made a sour face and stuck out her tongue.
 
-Harshly put, certainly, yet Ram’s point was also the truth. In fact, the reason Meili—once an enemy—had been accepted into the Emilia camp was undeniably because the damage her actions had inflicted on the camp had been kept to a minimum.—Ironically, Ram’s remark that there had been no victims besides Subaru was true even from the perspective of Return by Death.
+Harshly put, certainly, yet Ram’s point was also the truth. In fact, the reason Meili—once an enemy—had been accepted into the Emilia camp was undeniably because the damage her actions had inflicted on the camp had been kept to a minimum. —Ironically, Ram’s remark that there had been no victims besides Subaru was true even from the perspective of Return by Death.
 
 “As you can see, the moment they laid eyes on Rem, memories of her returned to all who had known her before. Restoration. Neither Ryuzu-sama nor I could contain our shock. As a result, our arrival was delayed. Confession.”
 
 “Clind’s reaction was too muted to be entertaining, though Ryuzu-sama losing her composure was dramatic enough to be quite a sight. That’s a privilege reserved for those who were there.”
 
-“I see, quite a sight, was it? Certainly, I did witness something rare. Understanding.”
+“I see, quite a sight, was it? Certainly, I did witness something rare. Understood.”
 
 “——. Hah.”
 
-The return of Rem’s *memories* among those around her.—No, judging by the rules of Gluttony’s Authority thus far, this event should be called the return of her *name*.
+The return of Rem’s *memories* among those around her. —No, judging by the rules of Gluttony’s Authority thus far, this event should be called the return of her *name*.
 
 When Clind touched on that fact and turned a meaningful gaze toward Ram, she looked away in obvious displeasure and snorted.
 
 Looking closely, the faint redness around Ram’s eyes might well have had something to do with Clind’s remark about witnessing something rare.
 
-Petra, however, didn’t mention it.—Not out of samurai mercy, but because she couldn’t.
+Petra, however, didn’t mention it. —Not out of samurai mercy, but because she couldn’t.
 
 “—Petra-san?”
 

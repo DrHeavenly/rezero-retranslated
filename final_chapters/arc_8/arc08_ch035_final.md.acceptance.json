@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch035_jp.md",
   "source_sha256": "e35759946bb5196b556e19609edb662b30735b67930a674ac9e93c9fb491c063",
   "final_path": "final_chapters/arc_8/arc08_ch035_final.md",
-  "output_sha256": "caf68d3b7668cf212ba866b8153e5ab621aa3df6e713e1ce22b1579cd4dd17b7",
+  "output_sha256": "495c62e28d831183a53989320b2c897567e015505aaf41733007a874c9308c03",
   "reference_sha256": "b0ea0a56ab5534905e22d03bbdaea4a17714fb72847a146603b33003c693774e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,5 +74,51 @@
       "prior_run": "translations/work/F-arc08_ch035",
       "checker_skipped": false
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "caf68d3b7668cf212ba866b8153e5ab621aa3df6e713e1ce22b1579cd4dd17b7",
+      "output_sha256": "495c62e28d831183a53989320b2c897567e015505aaf41733007a874c9308c03",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        2,
+        5,
+        20,
+        76,
+        110,
+        111,
+        124,
+        126,
+        127,
+        128,
+        132,
+        134,
+        137,
+        148,
+        149,
+        151,
+        157,
+        170,
+        173,
+        174,
+        175,
+        180,
+        181,
+        189,
+        202
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "カチュア is “Katya”",
+        "屍人 is “corpse soldier”, not “undead” or “zombie”",
+        "皇妃/正妃 is “consort”; Empress is 女帝"
+      ],
+      "prior_receipt_sha256": "70763bb49c945d0248b53c980ae8f7fec41b4feb10ccf9bb79b00ccf85f85573"
+    }
+  ]
 }

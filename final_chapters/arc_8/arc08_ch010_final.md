@@ -566,7 +566,7 @@ It was an overpowering sense of security toward Ram, whom she ought to have been
 
 For Rem, who had lost her memories, the only two people present at the moment her current self began were Subaru and Louis. It had begun with her pushing Subaru away for reasons of her own and keeping Louis at her side.
 
-Since then, she had come to know the people of Shudraq, Flop and Medium, Priscilla and Kachua, building various relationships in her own way.
+Since then, she had come to know the people of Shudraq, Flop and Medium, Priscilla and Katya, building various relationships in her own way.
 
 And yet Ram’s presence was overtaking all of them in a single bound, trying to stand at the very top.
 

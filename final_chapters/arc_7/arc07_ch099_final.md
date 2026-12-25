@@ -90,7 +90,7 @@ Unintentionally, Beatrice ended up voicing the exact same conclusion as anyone e
 
 Yet no one could blame her for it. Wanting to say so was only natural.
 
-From Subaru’s answer just now, Beatrice had understood right away.—Neither Subaru nor any of the people around him knew a single thing about *Magical Excitation*, nor did they understand it.
+From Subaru’s answer just now, Beatrice had understood right away. —Neither Subaru nor any of the people around him knew a single thing about *Magical Excitation*, nor did they understand it.
 
 Wielding nothing more than the incomprehensible logic that “if we shout at the top of our lungs and fight, we get super strong,” they were simply reproducing to perfection a theory that even the Witch had abandoned, and fighting with it.
 
@@ -184,7 +184,7 @@ Precisely for that reason—
 
 “You took up my invitation this time. The flying dragons dominating the sky of the battlefield… you can drive back those obeying the dragonkin Madelline Eschart and seize air superiority, can you not?”
 
-“Truth be told, your attractive proposal was not the sole reason I took you up on your invitation, though… fulfilling that is also an important role for me right now. I accept the task.—My flying dragon corps…”
+“Truth be told, your attractive proposal was not the sole reason I took you up on your invitation, though… fulfilling that is also an important role for me right now. I accept the task. —My flying dragon corps…”
 
 “————”
 
@@ -192,7 +192,7 @@ Precisely for that reason—
 
 Having taken on the role expected of her, Serina steered the conversation back toward the western battlefield. Her words drew his gaze back that way, and the dark eyes behind the oni mask narrowed.
 
-Just as Serina said, that contingent had come from entirely outside his calculations.—Truthfully, even if it tilted the battle situation in their favor, straying from the path he had assembled was not something he welcomed.
+Just as Serina said, that contingent had come from entirely outside his calculations. —Truthfully, even if it tilted the battle situation in their favor, straying from the path he had assembled was not something he welcomed.
 
 “That lot is the battalion that had been causing a stir west of the imperial capital. Word of them must have reached your ears as well, no?”
 
@@ -238,7 +238,7 @@ If that was the case, the overwhelming presence of the unexpected contingent att
 
 If that Black-Haired Crown Prince was someone possessing an ability worthy of the rumors—or at the very least, a fellow capable of playing that role to the hilt.
 
-“There is no need for our side to meddle in the western battlefield. However, the vital spot we must strike remains the third apex. I have no intention of easing the pressure.—High Countess Dracroy.”
+“There is no need for our side to meddle in the western battlefield. However, the vital spot we must strike remains the third apex. I have no intention of easing the pressure. —High Countess Dracroy.”
 
 Hearing her name, Serina nodded with an “I know.”
 
@@ -266,7 +266,7 @@ The Nine Divine Generals guarding each apex, and the elite of the insurgents cla
 
 Therefore—
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 “—Icicle Line!!”
 
@@ -318,7 +318,7 @@ Because she had chosen that way of fighting, Emilia had no choice but to fight a
 
 At the very least, this time around.
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 A voice boomed overhead, so deep that the low sky under its thick blanket of cloud might itself have spoken, and Emilia’s violet-blue eyes wavered.
 
@@ -354,7 +354,7 @@ Having parted the sky and descended onto the battlefield in answer to Madelline�
 
 “Mezoreia! Please, listen to what I have to say! I don’t want to fight Madelline, either…”
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 “Ngh, I knew it…”
 
@@ -364,7 +364,7 @@ Emilia met that gaze head-on, every nerve in her slender body charged with resol
 
 And that was—
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 “Just like Volcanica, you’re so old you’ve forgotten everything!”
 

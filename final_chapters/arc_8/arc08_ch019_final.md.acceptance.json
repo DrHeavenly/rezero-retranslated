@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch019_jp.md",
   "source_sha256": "39b28861695e4bc25a5aa243742459f0e64d734562f4027efd555411cc17728b",
   "final_path": "final_chapters/arc_8/arc08_ch019_final.md",
-  "output_sha256": "9eaed5cad61af7597fd5d9ff7953b2e230d15c0bb846ee1c8db01d15a9d99e07",
+  "output_sha256": "ab1566797b05ad8748733bc87fb438063ba9528fcd5e2ab80413f080925cb82a",
   "reference_sha256": "33cf598c2048788fa5cfe2b8bd29adc8abe2358149645d73c0b495eb633c29c2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,48 @@
       "prior_receipt_sha256": "0c505568d0ddf08229afeacf9267088de2f7a9da54749d354fd6bd73d3722072",
       "prior_run": "translations/work/arc08-ch019-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9eaed5cad61af7597fd5d9ff7953b2e230d15c0bb846ee1c8db01d15a9d99e07",
+      "output_sha256": "ab1566797b05ad8748733bc87fb438063ba9528fcd5e2ab80413f080925cb82a",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        4,
+        11,
+        17,
+        19,
+        40,
+        58,
+        77,
+        91,
+        97,
+        118,
+        124,
+        129,
+        166,
+        171,
+        195,
+        201,
+        249,
+        262,
+        269,
+        303,
+        338
+      ],
+      "findings": [
+        "sentence that began as a fragment",
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks",
+        "屍人 is “corpse soldier”, not “undead” or “zombie”",
+        "要・X is “X required.”"
+      ],
+      "prior_receipt_sha256": "c25499046d2126a3dde30b71c8981ebc5755cde7c43410c357898720a3c26f1c"
+    }
+  ]
 }

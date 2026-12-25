@@ -158,7 +158,7 @@ Therefore—
 
 “…That is true, but did you know I was coming?”
 
-“Spare me the drivel. I am not like you. I may guess what will happen a second from now, but I do not take it for certain.—Though blind faith might be the more apt term in your case.”
+“Spare me the drivel. I am not like you. I may guess what will happen a second from now, but I do not take it for certain. —Though blind faith might be the more apt term in your case.”
 
 “————”
 
@@ -180,7 +180,7 @@ Casting a sidelong glance at her as her wavy brown hair swayed atop her shoulder
 
 And then he declared,
 
-“I shall entrust a major role to you.—A role on this battlefield that none other than you can fulfill.”
+“I shall entrust a major role to you. —A role on this battlefield that none other than you can fulfill.”
 
 ***
 
@@ -336,7 +336,7 @@ Then she followed Cecilus’s example, taking up an ice spear, and said,
 
 “A favor? From me?”
 
-“Yes.—While I’m keeping that dragon busy, could I trouble you to move *that* out of the way?”
+“Yes. —While I’m keeping that dragon busy, could I trouble you to move *that* out of the way?”
 
 Having exchanged names with Emilia, Cecilus lowered his voice to make a request. What he pointed at as he said so was a patch of ground a short distance away from where Mezoreia had fallen.
 

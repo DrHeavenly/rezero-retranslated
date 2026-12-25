@@ -30,7 +30,7 @@ Garfiel was no exception, of course. He knew a Dragon could not be measured by t
 
 Yet at the Pleiades Watchtower and in the decisive battle for the imperial capital, Emilia had twice gotten the chance to clash with a Dragon—and both times had come back alive in splendid fashion.
 
-“Dragons? Well, both Volcanica and Mezoreia were reaaally strong. Their bodies are huge, and their breath is dangerous… I was just surprised the whole time!”
+*“Dragons? Well, both Volcanica and Mezoreia were reaaally strong. Their bodies are huge, and their breath is dangerous… I was just surprised the whole time!”*
 
 Those had been Emilia’s exact words when she told him about the threat of a Dragon.
 
@@ -72,7 +72,7 @@ Before the breath-battered house could be smashed to bits, a roaring Garfiel tor
 
 Spinning furiously through the air while raining chunks of street behind it, the house-cannonball—by sheer coincidence, the very same tactic Natsuki Subaru had pulled during the retreat from the imperial capital—hurtled toward Mezoreia, who let out an especially huge breath as the massive projectile closed in.
 
-“You’re in the waay, mind!”
+*“You’re in the waay, mind!”*
 
 It roared in a cute tone at odds with its colossal majesty, and the house was blown apart before it could reach the Cloud Dragon.
 
@@ -84,7 +84,7 @@ Seeing his first house-cannonball stopped, Garfiel grabbed one building after an
 
 It was a combination of Garfiel’s brute strength and the ground beneath the imperial capital having been loosened by repeated impacts, yet the unhinged barrage of massive projectiles made Mezoreia’s golden eyes go wide.
 
-“You’re an eeeyesooore, miiiind!!”
+*“You’re an eeeyesooore, miiiind!!”*
 
 Beating its wings, Mezoreia intercepted the incoming house-cannonballs head-on.
 
@@ -92,7 +92,7 @@ Its razor-clawed forelimbs tore wildly through the air, blasting away one house 
 
 And then—
 
-“—Just die already, mind.”
+*“—Just die already, mind.”*
 
 “——!”
 
@@ -226,7 +226,7 @@ A nosebleed poured from the Dragon’s smashed snout, and Garfiel, slammed into 
 
 “Da-ha-ha-ha! Gave a Dragon a nosebleed!”
 
-“Y-youuuu!!”
+*“Y-youuuu!!”*
 
 Mezoreia flew into a rage at the unthinkable humiliation, which only made Garfiel laugh all the harder.
 

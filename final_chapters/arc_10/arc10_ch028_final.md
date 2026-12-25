@@ -16,7 +16,7 @@ Yet, as everyone knew, even among them, the one known for strength that stood a 
 
 It was even said of Reinhard that, across all of past, present, and future, no greater life-form would likely ever be born; his existence could not be contained even within the framework of the strongest of the Four Great Nations.
 
-Yet precisely because of that, a certain fact went quietly overlooked.—Hidden behind the anomaly that was Reinhard, the renown of a warrior of sufficient caliber to rightly be named alongside the other three was sorely underestimated.
+Yet precisely because of that, a certain fact went quietly overlooked. —Hidden behind the anomaly that was Reinhard, the renown of a warrior of sufficient caliber to rightly be named alongside the other three was sorely underestimated.
 
 The figure left with no choice but to remain in the shadow of the glory of the strongest Sword Saint in history—that man was none other than—
 
@@ -68,13 +68,13 @@ Even now, he could still—
 
 “No sooner do you slither into the seat of Filore-sama’s knight than you infiltrate the royal castle targeting Felt-sama and Emilia-sama. —Who put you up to this, Sword-Bearer?”
 
-Sensing the unconcealable disgust and contempt beneath his tightly controlled voice, Heinkel let his cheek twist in self-derision.—Yes, even now, he could still make it look that way.
+Sensing the unconcealable disgust and contempt beneath his tightly controlled voice, Heinkel let his cheek twist in self-derision. —Yes, even now, he could still make it look that way.
 
 That all of it had been Heinkel’s own scheme, that Filore had merely been used by him, and that Felt too had simply been dragged out by force, harboring no treasonous intent toward the royal castle or the Church of the Divine Dragon.
 
 So that such an excuse would hold water, he had kept Filore out of the preparations for the plan these past two weeks.
 
-Of course, it had been an insurance policy he would have much preferred never to cash in. Yet cashing it in was now guaranteed.—He had run straight into Marcos.
+Of course, it had been an insurance policy he would have much preferred never to cash in. Yet cashing it in was now guaranteed. —He had run straight into Marcos.
 
 He had been caught by an opponent he could never defeat, not if he challenged him a hundred times, a thousand times, ten thousand times.
 
@@ -146,7 +146,7 @@ Searing pain shot through the tip of his nose, and blood dripped down. Just as t
 
 Kicked square in the face, Heinkel’s body rocketed straight upward and slammed into the ceiling.
 
-Before he could even finish embedding himself in the stone, a hand seized his leg and yanked him violently down into the floor.—No, wrenched him back out of the floor, swinging him upward into the ceiling, then downward into the floor. Ceiling, floor, ceiling, floor, up and down, he was swung about like a doll in a child’s game.
+Before he could even finish embedding himself in the stone, a hand seized his leg and yanked him violently down into the floor. —No, wrenched him back out of the floor, swinging him upward into the ceiling, then downward into the floor. Ceiling, floor, ceiling, floor, up and down, he was swung about like a doll in a child’s game.
 
 “S-stop…”
 
@@ -396,7 +396,7 @@ A honed neck thick as a log. Covering it were layers of rising stone shell, a th
 
 Sparks flew.
 
-The blade bounced back, the shock shooting right through Heinkel’s left arm.—Across the stone shell sheathing Marcos’s neck, only a single white line had been scored.
+The blade bounced back, the shock shooting right through Heinkel’s left arm. —Across the stone shell sheathing Marcos’s neck, only a single white line had been scored.
 
 “It is over.”
 
@@ -506,7 +506,7 @@ All thanks to Felt, who fell in beside Emilia with those curse-laced words.
 
 At the exact moment Filore had rushed in to shield Heinkel, Felt had exploited the gap in Marcos’s attention to dart for the door to Emilia’s room.
 
-And she had brought Emilia out and made her see the state of the battle firsthand.—Though what she thought of it, there was no telling.
+And she had brought Emilia out and made her see the state of the battle firsthand. —Though what she thought of it, there was no telling.
 
 “That’s enough, Marcos-san. Heinkel-san has a reaaally sturdy body, but if you do any more than this, he’s going to die. I absolutely can’t overlook that.”
 
@@ -590,7 +590,7 @@ Saying so, Filore crouched down right in front of Heinkel. Feeling her gaze up c
 
 While Heinkel remained mystified, Filore’s hand gently touched his face. From it, a soft, warm sensation slowly began to spread.
 
-It certainly felt different from healing magic.—If this was the sacrament of the Church of the Divine Dragon, then perhaps this, yielding results unlike those of magic, could reach what was out of reach.
+It certainly felt different from healing magic. —If this was the sacrament of the Church of the Divine Dragon, then perhaps this, yielding results unlike those of magic, could reach what was out of reach.
 
 Even in the middle of having his own body healed, Heinkel couldn’t help thinking that.
 

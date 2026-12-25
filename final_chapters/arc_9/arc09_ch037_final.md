@@ -160,7 +160,7 @@ Meanwhile, Ram wore an unmistakably skeptical look, and Meili tilted her head wh
 
 “I don’t really get what you’re saying at aaall,”
 
-letting slip the sort of comment Emilia might make.
+—letting slip the sort of comment Emilia might make.
 
 If Clind had been present, perhaps someone would have taken Old Man Rom’s report a little more calmly, but he had only just brought Rem and Ram here when they had asked him to go fetch Roswaal and the others, so there was no seeing his reaction.
 
@@ -182,11 +182,11 @@ How Al had managed to pull off that whole string of outrageous crimes—at last,
 
 It was possible. —If Al was a user of Return by Death, just like Subaru.
 
-“*Al’s from another world, same as me. So there was always a solid chance he’d awaken to a similar power. I mean, in isekai stories, that’s practically a classic trope, isn’t it? And yet I never even thought of it—I’m way too dense…!*”
+*“Al’s from another world, same as me. So there was always a solid chance he’d awaken to a similar power. I mean, in isekai stories, that’s practically a classic trope, isn’t it? And yet I never even thought of it—I’m way too dense…!”*
 
 “Then Al-san really is the same as Subaru?”
 
-“*Yeah, odds are high. No, wait—even if it’s a similar time-leap ability, Al’s might be a handier version. In stories like this, it’s also a classic trope that the powers aren’t identical, and enjoying those differences is one of the best parts of the isekai genre.*”
+*“Yeah, odds are high. No, wait—even if it’s a similar time-leap ability, Al’s might be a handier version. In stories like this, it’s also a classic trope that the powers aren’t identical, and enjoying those differences is one of the best parts of the isekai genre.”*
 
 “Your own life is on the line here, so who cares about tropes and the best parts! What matters is we’ve uncovered one of Al-san’s secrets, and now we have to figure out what to do about it, right?”
 
@@ -236,7 +236,7 @@ Before the holy gold coin could hit the floor, however, Emilia moved swiftly and
 
 The expression on Ram’s face as she accepted the holy gold coin was truly something to behold.
 
-“*Wait, Ram was trying to show it falling so she could say something like, ‘It fell because I didn’t know it would, but if I’d known, I could’ve kept from dropping it,’ right?*”
+*“Wait, Ram was trying to show it falling so she could say something like, ‘It fell because I didn’t know it would, but if I’d known, I could’ve kept from dropping it,’ right?”*
 
 “Probably. Still, this works out nicely—let’s leave explaining things to Emilia nee-sama and Rem nee-sama up to Ram nee-sama. This is no time for me to be getting my fill of chatting with the two of them.”
 
@@ -286,7 +286,7 @@ Even if, once everything was over, this brain of hers boiled over.
 
 “If what Grandpa Rom says is right, and Al-san’s Authority works the way I’m imagining…”
 
-“*Petra?*”
+*“Petra?”*
 
 Meili and *Subaru* both peered at Petra as she pressed a finger to her thin lips and lowered her eyes. Seeing the two of them—who couldn’t perceive one another—wear the exact same bewildered expression was so funny that Petra nearly laughed at the completely wrong moment as she spoke.
 

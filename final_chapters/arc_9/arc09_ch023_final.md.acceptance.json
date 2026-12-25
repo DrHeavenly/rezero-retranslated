@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch023_jp.md",
   "source_sha256": "ed18646f7a07f8f46e8211462cd43af4153917680159bd16069669933c4874f2",
   "final_path": "final_chapters/arc_9/arc09_ch023_final.md",
-  "output_sha256": "5e158ea033f99bfc2481073e04b65f87a624a886cbec77a6dd850e3412349247",
+  "output_sha256": "28a4da1034bc1dd29f9a9bbe0ccd580ccb7be8e407d453f771803db6643756b3",
   "reference_sha256": "788b5e09036bda9ddf32d1ffd82d66289af6519dc1d4a8a623ea7918ff979cca",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,34 @@
       "prior_run": "translations/work/arc09-ch023-neon-tasks-cont-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5e158ea033f99bfc2481073e04b65f87a624a886cbec77a6dd850e3412349247",
+      "output_sha256": "28a4da1034bc1dd29f9a9bbe0ccd580ccb7be8e407d453f771803db6643756b3",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        95,
+        100,
+        106,
+        110,
+        115,
+        127,
+        129,
+        140,
+        280,
+        323
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks",
+        "魔獣 is “Witchbeast”"
+      ],
+      "prior_receipt_sha256": "90060a266a72573b504fe97372025bcd9ff49b8564e098121e4d7e4e2968bc16"
+    }
+  ]
 }

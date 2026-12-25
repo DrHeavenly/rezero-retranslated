@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""One production interface: prepare, attest, check, accept, revoke, status.
+"""One production interface: prepare, attest, check, accept, repair, revoke, status.
 
 Workers write draft.md/reviewed.md in a run. Only accept places a canonical final.
 Final-pass runs (prepare-final) seed draft.md from an accepted or exception-published
 final, add a nuance checker over the reviewer's changed blocks, and accept check/final.md
 (or reviewed.md with accept --no-checker, which the receipt records).
+repair applies exact listed block edits to published finals and claims no new review.
 """
 from pathlib import Path
 import argparse
 import datetime
 import difflib
+import hashlib
 import json
 import os
 import re
@@ -487,6 +489,100 @@ def accept_final(run, data, source, replace, no_checker=False):
             'surface_warnings': result['surface_warnings'], 'backup': final_pass['backup_path']}
 
 
+# ---- Wording repairs: exact, listed block edits to finals that already carry provenance ----
+
+def repair(edits_path, run_id, apply=False):
+    """Apply an authorized list of exact block replacements to published finals.
+
+    Each edit names the final, block, finding IDs and full before/after text. Nothing else can change.
+    A receipt keeps its writer/reviewer evidence and gains a `repairs` entry, which claims no new review;
+    an exception-published final has its exact bytes and `last_repair` updated. Everything is validated
+    before anything is written, and the prior finals, receipts and edit list go to archive/superseded/<run>/."""
+    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*', run_id):
+        raise ValueError('Invalid run ID')
+    plan = json.loads(edits_path.read_text())
+    if not all(isinstance(plan.get(k), str) and plan[k].strip() for k in ['agent', 'authorization']):
+        raise ValueError('Record the actual repairer and the explicit authorization')
+    if not isinstance(plan.get('edits'), list) or not plan['edits']:
+        raise ValueError('Listed edits required')
+    backup = ROOT/'archive/superseded'/run_id
+    if backup.exists():
+        raise ValueError('Repair run already exists; use a new ID')
+    manifest_path = ROOT/'docs/publication-exceptions.json'
+    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {'entries': []}
+    entries = {e['final_path']: e for e in manifest['entries']}
+    grouped = {}
+    for e in plan['edits']:
+        if not isinstance(e.get('findings'), list) or not e['findings'] or not all(isinstance(x, str) and x.strip() for x in e['findings']):
+            raise ValueError('Every edit needs finding IDs')
+        blocks = grouped.setdefault(e['final'], {})
+        if e['block'] in blocks:
+            raise ValueError(f"{e['final']} block {e['block']}: list one edit per block")
+        blocks[e['block']] = e
+    ready, applied, edits_sha = [], now(), digest(edits_path)
+    for rel, blocks in sorted(grouped.items()):
+        final = (ROOT/rel).resolve()
+        if final.relative_to(ROOT.resolve()).as_posix() != rel or not final.is_file():
+            raise ValueError(f'{rel}: not an existing final')
+        receipt = None
+        if receipt_path(final).exists():
+            if not accepted(final, ROOT):
+                raise ValueError(f'{rel}: stale or revoked receipt; resolve it first')
+            receipt = json.loads(receipt_path(final).read_text())
+            source = ROOT/receipt['source_path']
+        else:
+            entry = entries.get(rel)
+            if not entry or entry['output_sha256'] != digest(final) or entry['source_sha256'] != digest(ROOT/entry['source_path']):
+                raise ValueError(f'{rel}: neither a valid receipt nor a matching publication exception')
+            source = ROOT/entry['source_path']
+        if canonical_final(source, ROOT) != final:
+            raise ValueError(f'{rel}: mismatched canonical identity')
+        text = final.read_text()
+        body = paragraphs(text)
+        if '\n\n'.join(body) != text.strip():
+            raise ValueError(f'{rel}: unexpected block separation')
+        for i, e in blocks.items():
+            if type(i) is not int or not 0 <= i < len(body) or body[i] != e['before']:
+                raise ValueError(f'{rel} block {i}: before text does not match the final')
+            if not e['after'].strip() or e['after'] == e['before'] or paragraphs(e['after']) != [e['after']]:
+                raise ValueError(f'{rel} block {i}: after text must be one changed block')
+            body[i] = e['after']
+        out = '\n\n'.join(body) + text[len(text.rstrip()):]
+        errors = mechanical(source.read_text(), out, final.name)['errors']
+        old = mechanical(source.read_text(), text, final.name)['errors']
+        if any(x not in old for x in errors):
+            raise ValueError(f'{rel}: repair fails mechanical checks: {[x for x in errors if x not in old]}')
+        baseline = digest(final)
+        output = hashlib.sha256(out.encode()).hexdigest()
+        record = {'run': run_id, 'applied_utc': applied, 'agent': plan['agent'], 'authorization': plan['authorization'],
+                  'scope': 'listed-block-repairs-without-new-review', 'baseline_sha256': baseline, 'output_sha256': output,
+                  'edits_sha256': edits_sha, 'blocks': sorted(blocks), 'findings': sorted({f for e in blocks.values() for f in e['findings']})}
+        ready.append((rel, final, text, out, receipt, record))
+    if not apply:
+        return {'dry_run': True, 'finals': len(ready), 'blocks': len(plan['edits'])}
+    backup.mkdir(parents=True)
+    shutil.copyfile(edits_path, backup/'edits.json')
+    diffs = []
+    for rel, final, text, out, receipt, record in ready:
+        shutil.copy2(final, backup/final.name)
+        if receipt:
+            shutil.copy2(receipt_path(final), backup/receipt_path(final).name)
+        diffs += difflib.unified_diff(text.splitlines(True), out.splitlines(True), fromfile=rel, tofile=rel, n=0)
+    (backup/'changes.diff').write_text(''.join(diffs))
+    for rel, final, text, out, receipt, record in ready:
+        atomic_bytes(final, out.encode())
+        if receipt:
+            record['prior_receipt_sha256'] = digest(receipt_path(final))
+            receipt['output_sha256'] = record['output_sha256']
+            receipt.setdefault('repairs', []).append(record)
+            atomic_json(receipt_path(final), receipt)
+        else:
+            entries[rel].update(output_sha256=record['output_sha256'], last_repair=record)
+            atomic_json(manifest_path, manifest)
+    return {'repaired_finals': len(ready), 'blocks': len(plan['edits']), 'receipts_kept': sum(bool(r[4]) for r in ready),
+            'exceptions_updated': sum(not r[4] for r in ready), 'backup': backup.relative_to(ROOT).as_posix()}
+
+
 def revoke(final,reason):
     data=json.loads(receipt_path(final).read_text())
     if canonical_final(ROOT/data['source_path'],ROOT)!=final.resolve():raise ValueError('Noncanonical final')
@@ -509,6 +605,7 @@ def main():
     x=subs.add_parser('check');x.add_argument('run',type=Path);x.add_argument('--normalize',action='store_true')
     x=subs.add_parser('attest');x.add_argument('run',type=Path);x.add_argument('role',choices=['writer','reviewer','checker']);x.add_argument('--agent',required=True);x.add_argument('--model',required=True);x.add_argument('--effort',default='unknown');x.add_argument('--unresolved',type=int,default=0);x.add_argument('--complete',action='store_true');x.add_argument('--segmented',action='store_true',help='Attest exact assembly with separate complete writer self-checks for every source segment')
     x=subs.add_parser('accept');x.add_argument('run',type=Path);x.add_argument('--replace',action='store_true');x.add_argument('--no-checker',action='store_true',help='Final pass only: accept reviewed.md without a nuance checker, and record that');x.add_argument('--saved-repair',action='store_true',help='Apply explicitly requested saved-file repairs with repair.json evidence; preserve unaccepted status')
+    x=subs.add_parser('repair',help='Apply an authorized list of exact block edits to published finals, keeping their provenance');x.add_argument('edits',type=Path);x.add_argument('--run',required=True);x.add_argument('--apply',action='store_true',help='Write the validated repairs; without it, only validate')
     x=subs.add_parser('revoke');x.add_argument('final',type=Path);x.add_argument('--reason',required=True)
     x=subs.add_parser('status');x.add_argument('arc',nargs='?')
     a=p.parse_args()
@@ -518,6 +615,7 @@ def main():
         elif a.command=='changes':out=build_changes(a.run.resolve())
         elif a.command=='attest':out=attest(a.run,a.role,a.agent,a.model,a.effort,a.unresolved,a.complete,a.segmented)
         elif a.command=='accept':out=accept(a.run,a.replace,a.saved_repair,a.no_checker)
+        elif a.command=='repair':out=repair(a.edits.resolve(),a.run,a.apply)
         elif a.command=='revoke':out=revoke(a.final.resolve(),a.reason)
         elif a.command=='status':out=status(a.arc)
         else:

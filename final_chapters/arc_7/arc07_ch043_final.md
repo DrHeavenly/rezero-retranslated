@@ -22,17 +22,17 @@ At the tone of Subaru’s voice, Olbart, his hands now free, furrowed his brows 
 
 No matter how you dressed it up, *tag* was nothing more than a children’s playground game.
 
-It was hard to imagine the word carrying any hidden double meaning. Though when it came to a game of tag played back in a *shinobi* village, there was every possibility that some unique house rules were baked into it.
+It was hard to imagine the word carrying any hidden double meaning. Though when it came to a game of tag played back in a shinobi village, there was every possibility that some unique house rules were baked into it.
 
 For instance—
 
 “Like ‘During the game of tag, killing each other is fair game!’ or something?”
 
-“Ka-ka-kakka! Course not, don’t be silly! If a bloodthirsty game like that caught on back home, our *shinobi* clan would get wiped out in the blink of an eye! And by my own two hands as chief, no less! Wouldn’t that be super bad news?”
+“Ka-ka-kakka! Course not, don’t be silly! If a bloodthirsty game like that caught on back home, our shinobi clan would get wiped out in the blink of an eye! And by my own two hands as chief, no less! Wouldn’t that be super bad news?”
 
 Olbart laughed off Subaru’s concern, yet judging from his attack and everything he had said and done so far, Subaru took him for the sort of man who wouldn’t hesitate to stain his hands with the blood of his own people if necessary.
 
-Frankly, even if Subaru learned that the *shinobi* village had already been wiped out, it would hardly come as a shock.
+Frankly, even if Subaru learned that the shinobi village had already been wiped out, it would hardly come as a shock.
 
 “—This game of tag you speak of: how does it work?”
 
@@ -126,7 +126,7 @@ That answer probably hadn’t put Al’s suspicions to rest. Even so, it did mak
 
 Subaru certainly was not naive enough to buy that speech as Olbart’s unvarnished heart of hearts, either.
 
-Yet they lacked both the time and the material to uncover what the veteran *shinobi* was thinking.
+Yet they lacked both the time and the material to uncover what the veteran shinobi was thinking.
 
 All the while, the deadline Yorna had set was ticking closer second by second.
 
@@ -228,7 +228,7 @@ Still keenly aware of what a handful the old monster was, Subaru exchanged a gla
 
 “And if I win, you folks can wait ten years to get back to normal! Well, if His Excellency and that fox girl change their minds, I’ll pry your secrets out of you my own way.”
 
-The old monster was hinting at interrogation techniques handed down in the *shinobi* village—methods akin to torture. Dread welled up in Subaru as he stared at Olbart, the old man reflected in his dark eyes.
+The old monster was hinting at interrogation techniques handed down in the shinobi village—methods akin to torture. Dread welled up in Subaru as he stared at Olbart, the old man reflected in his dark eyes.
 
 And before the old monster could head to his first hiding spot, Subaru pressed him for an answer.
 
@@ -408,7 +408,7 @@ As he spoke, Al pointed out the window—to the streets of the Demon City.
 
 Counted among the largest cities in the Vollachian Empire, Chaos Flame covered an area that Subaru reckoned might be roughly five times the size or more of the fortified city of Guaral.
 
-Tracking down the chieftain of the *shinobi* hiding somewhere inside a city that size was a tall order by any measure.
+Tracking down the chieftain of the shinobi hiding somewhere inside a city that size was a tall order by any measure.
 
 Especially with barely two hours on the clock, a search party of six people, and three rounds to clear.
 

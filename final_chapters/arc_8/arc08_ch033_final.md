@@ -312,7 +312,7 @@ As Flop nodded without surprise, Vincent recalled the final clash aboard the lin
 
 After Subaru had the girl he had taken to calling Spica do something, leaving the resurrection of Lamia—who had become a corpse soldier—incomplete, Vincent had driven his blade into her with his own hands.
 
-And the one who had carried off his sister as she was dying once again was Balleroy Temeglyph, the “Magic Marksman,” riding atop an undead flying dragon.
+And the one who had carried off his sister as she was dying once again was Balleroy Temeglyph, the “Magic-Bullet Marksman,” riding atop a dead flying dragon.
 
 Seeing Balleroy right before her eyes there, Medium had indeed spoken.
 

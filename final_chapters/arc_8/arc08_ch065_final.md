@@ -36,7 +36,7 @@ For the two to be mismatched is to exist in an unnatural state for a living thin
 
 Of course, whatever corrective force may act, instances of a vessel altering itself to match a soul are exceedingly rare.
 
-The arts of *shinobi* who alter their souls and reshape their vessels to fit them, or the curse of reincarnation wrought by sacrificing countless lives, are among those rare actual cases; yet the former demands a talent for techniques that align soul and vessel into the proper form, while the latter cannot take hold without a strong bond between the caster and a multitude of sacrifices.
+The arts of shinobi who alter their souls and reshape their vessels to fit them, or the curse of reincarnation wrought by sacrificing countless lives, are among those rare actual cases; yet the former demands a talent for techniques that align soul and vessel into the proper form, while the latter cannot take hold without a strong bond between the caster and a multitude of sacrifices.
 
 Neither was a condition Sphinx could satisfy—both were possibilities she had been forced to abandon for lack of feasibility in realizing her wish.
 
@@ -78,7 +78,7 @@ Yet even so, Sphinx was unmistakably a corpse.
 
 The successful reproduction of a soul in a state infinitely close to that of the living had exerted a profound effect upon her outward form. Achieving that in itself was nothing less than proof that Sphinx’s theory was correct.
 
-“And what is it you claim I am mistaken about? Explanation is required.”
+“And what is it you claim I am mistaken about? Explanation required.”
 
 “Do not describe what you wrought with bloodless words like ‘countless deliberations.’ On the very brink of your life burning out, you struggled to live, ugly and desperate.”
 
@@ -102,7 +102,7 @@ As though she were acknowledging the fact that Sphinx’s trial and error had bo
 
 That raised a faint splinter in Sphinx’s chest. —A sentimentality unbecoming of the Witch of Greed, one that ought not to exist.
 
-“——. I ought to avoid indulging your rhetoric. Self-defense is required.”
+“——. I ought to avoid indulging your rhetoric. Self-defense required.”
 
 “What is this? Not content with binding me in chains, you would shut your ears to my words as well? If so, there can be no meaning in your remaining here, nor in keeping me alive. And yet, for what reason do you continue this?”
 
@@ -136,7 +136,7 @@ Distorting space like a mirage as she prepared to launch some kind of attack, th
 
 The blade flew straight toward the Witch of Greed at a height Al’s leap could never reach—
 
-“It was unexpected that anyone would call me by that name. Explanation is required.”
+“It was unexpected that anyone would call me by that name. Explanation required.”
 
 Speaking with flat detachment, the Witch of Greed effortlessly evaded the broadsword with the barest sway.
 
@@ -190,7 +190,7 @@ Unlike flying shards, this was not something her wind could automatically parry.
 
 “Gah—”
 
-“I commend your attitude of compensating for insufficient strength with ingenuity, but strength is required.”
+“I commend your attitude of compensating for insufficient strength with ingenuity. However, strength required.”
 
 Moving with effortless fluidity, the Witch of Greed’s slender arm smoothly deflected the broadsword, and her long leg struck sharply into the astonished Al’s torso. As Al doubled over in midair despite himself, the Witch of Greed added a twist of her hips and kicked him straight down to the ground.
 
@@ -308,7 +308,7 @@ Even so, what remained unresolved was the question of the Witch’s appearance.
 
 “That look of yours… no good. I can’t think of a single possibility other than Teacher havin’ pulled some uncalled-for stunt…!”
 
-“As for what you know of my creator, I would like to ask once more—verification is required, but—”
+“As for what you know of my creator, I would like to ask once more—verification required, but—”
 
 “Too bad, you’ve got me right here!”
 
@@ -406,7 +406,7 @@ Its source was a hatred for Priscilla rivaling the centuries-long obsession with
 
 “You hate me to such a degree… no, you hold that one so dear, O Witch?”
 
-“This splinter deep within my chest has no name. Or do you know what this thing inside me is? An answer is required.”
+“This splinter deep within my chest has no name. Or do you know what this thing inside me is? Answer required.”
 
 “—Do not make me commit the boorishness of an outsider putting it into words.”
 
@@ -690,7 +690,7 @@ A pounding, excruciating headache slammed into his skull, and his vision blacked
 
 By the feel of it, his sight wasn’t coming back anytime soon. At least he had already finished binding the Witch—
 
-“—Correction is required.”
+“—Correction required.”
 
 “Huh?”
 
@@ -746,4 +746,4 @@ Catching sight in the sky of the tiny, tiny silhouettes that had created the gre
 
 Though he could hardly have heard the smiling Cecilus’s voice, the boy shouted.
 
-“Like hell I’ll let you! —Bring it on, Lord Fate!!”
+“Like hell I’ll let you! —Bring it on, Lady Fate!!”

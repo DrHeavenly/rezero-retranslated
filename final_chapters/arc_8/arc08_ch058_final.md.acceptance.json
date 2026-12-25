@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch058_jp.md",
   "source_sha256": "89b1698e3000a014577d572403144eaa480319ea617482f3e35498577d44eaf5",
   "final_path": "final_chapters/arc_8/arc08_ch058_final.md",
-  "output_sha256": "dea2646427aa6d2ba1d66534bbe7ae7d10affccc8a3e50b9aa1c542780145002",
+  "output_sha256": "8a957d96cc38a3f3e7cfc8fae3d7bcc59de89d3e7a367e0ae8579eda1d011c51",
   "reference_sha256": "80c44b6173f4f11fc3960efd32e715949fefef1d933ea715a030a38dc05619fe",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,52 @@
       "prior_run": "translations/work/arc08-ch058-neon-tasks-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "dea2646427aa6d2ba1d66534bbe7ae7d10affccc8a3e50b9aa1c542780145002",
+      "output_sha256": "8a957d96cc38a3f3e7cfc8fae3d7bcc59de89d3e7a367e0ae8579eda1d011c51",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        6,
+        9,
+        10,
+        16,
+        17,
+        18,
+        19,
+        20,
+        35,
+        47,
+        61,
+        86,
+        105,
+        106,
+        111,
+        116,
+        132,
+        152,
+        153,
+        156,
+        159,
+        167,
+        178,
+        212,
+        223,
+        224,
+        231,
+        236
+      ],
+      "findings": [
+        "Spica’s いああいあう is spelled one way",
+        "屍人 is “corpse soldier”, not “undead” or “zombie”"
+      ],
+      "prior_receipt_sha256": "cfd532ddcd9e77bf1b5e4aa8ef0ce369c198e9c97b3df34e32c476bf4800cb91"
+    }
+  ]
 }

@@ -288,7 +288,7 @@ Presumably Abel had thought that possibility unlikely too, since he made no part
 
 “That fellow is the chieftain of a clan known as the *shinobi*, who master specialized arts and techniques.”
 
-“*Shinobi*… Ninjas?”
+“Shinobi… Ninjas?”
 
 “——. What is that word?”
 
@@ -296,11 +296,11 @@ When Subaru blurted out the familiar term on reflex, Abel knitted his brows and 
 
 Hearing *shinobi*, you’d probably think of *ninja* on reflex. The words meant much the same thing. To Abel’s ears, though, *ninja* seemed to sound new, or rather, peculiar.
 
-Even so, hearing the word *shinobi* gave Subaru a faint sense that traces of knowledge from the world he knew had lingered here, just as when he’d first learned of the Kararagi dialect and *wafuu* architecture.
+Even so, hearing the word shinobi gave Subaru a faint sense that traces of knowledge from the world he knew had lingered here, just as when he’d first learned of the Kararagi dialect and *wafuu* architecture.
 
-“Do these *shinobi* use ninjutsu, slip through the pitch-black night to gather intelligence, and carry out assassinations and stuff?”
+“Do these shinobi use ninjutsu, slip through the pitch-black night to gather intelligence, and carry out assassinations and stuff?”
 
-“I know nothing of this ‘ninjutsu’ you speak of, but you are correct about the chief duties of the *shinobi*. …Yet that, too, ought to be knowledge not easily made public?”
+“I know nothing of this ‘ninjutsu’ you speak of, but you are correct about the chief duties of the shinobi. …Yet that, too, ought to be knowledge not easily made public?”
 
 “Back in my hometown, people who do a similar job are called ninjas. Right, Al?”
 
@@ -388,11 +388,11 @@ It was Abel, his arms folded, who put his finger on exactly what Subaru was thin
 
 Abel returned the unsteady gaze Subaru turned on him.
 
-“The epithet borne by that wretch Olbart is the Wicked Elder… True to that name, he uses the arts of the *shinobi* and every manner of wicked trick to carry out special assignments of every kind.”
+“The epithet borne by that wretch Olbart is the Wicked Elder… True to that name, he uses the arts of the shinobi and every manner of wicked trick to carry out special assignments of every kind.”
 
 “Special assignments, huh. Do they ever give him crazy orders like ‘Go turn the target into a baby’?”
 
-“As if there would be so absurd an order.—Though judging by this sorry sight, perhaps even that is within his reach.”
+“As if there would be so absurd an order. —Though judging by this sorry sight, perhaps even that is within his reach.”
 
 “————”
 

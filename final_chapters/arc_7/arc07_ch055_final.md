@@ -98,7 +98,7 @@ Clutching his head with his single right arm, terrified of the sight outside the
 
 Among the companions Abel had brought along, in a sense this boy was the one who had revealed the least of his depths, yet with him cowering in a way that hardly looked like an act, Abel hesitated to factor him into his plans.
 
-Not out of consideration for his feelings.—Purely from the judgment that he would be useless.
+Not out of consideration for his feelings. —Purely from the judgment that he would be useless.
 
 “In that case, the measures available to us cannot be many.”
 
@@ -164,7 +164,7 @@ Thanks to that, Taritta’s techniques worked on them, allowing her to continue 
 
 —Though if she had been allowed to let them die, things would have been much quicker.
 
-“—Do not kill too many of them.”
+*“—Do not kill too many of them.”*
 
 That single line had flashed through Taritta’s mind, forcing her into a fairly hard fight.
 
@@ -232,7 +232,7 @@ For an instant, the handsome man’s smile almost distracted her, but her warine
 
 —Though now was hardly the time to be thinking about him.
 
-“Nooo, no, you’ve got me there. True, I won’t claim it’s a familiar sight back in my hometown. It’s quite spectacular, just as I told you.—Say, Taritta-san.”
+“Nooo, no, you’ve got me there. True, I won’t claim it’s a familiar sight back in my hometown. It’s quite spectacular, just as I told you. —Say, Taritta-san.”
 
 “—Hk.”
 
@@ -272,7 +272,7 @@ Suddenly hearing the words spun by the gentle-looking man’s lips, Taritta’s 
 
 “————”
 
-Why had this man spoken those words?—No, how did he know them?
+Why had this man spoken those words? —No, how did he know them?
 
 Because the man who had spoken those words to Taritta before was already—
 
@@ -292,7 +292,7 @@ Then, placing a hand to his own chest and fixing both eyes on Taritta in a pierc
 
 At the word spoken in the plural—“our”—Taritta drew a sharp breath with an audible click in her throat.
 
-The loudness of that sound carried the illusion that the entire world had trembled.—No, Taritta’s sudden intake of breath had not made the world tremble.
+The loudness of that sound carried the illusion that the entire world had trembled. —No, Taritta’s sudden intake of breath had not made the world tremble.
 
 Yet as a matter of fact, the world *was* trembling.
 
@@ -436,7 +436,7 @@ Medium’s unwavering words swept away Taritta’s bewilderment.
 
 Even if her height had shrunk, the straightforward nature of her heart had neither shrunk nor bent. As though pulled along by the hand by it, Taritta quietly nodded,
 
-“I… understand.—Let us head there at once.”
+“I… understand. —Let us head there at once.”
 
 “Yeah! Thank you!”
 
@@ -478,7 +478,7 @@ That was a dark, dark blackness that one must never be swallowed by.
 
 A true darkness that could not be brightly lit, from which there was no means of salvation once taken in, which painted over every hope with despair and hid it from sight.
 
-She sensed it instinctively.—That was something that must never exist.
+She sensed it instinctively. —That was something that must never exist.
 
 “Uuh!”
 
@@ -752,7 +752,7 @@ That she didn’t go running off on her own even then was likely the result of t
 
 “Yorna Mishigure, you grasp the situation, do you not? That thing is a great calamity that cannot be left unchecked.”
 
-“I agree. A pitch-black darkness that reduces everything to nothingness on contact—as the mistress of the Demon City, I cannot leave it be. All the more so when that thing has drunk my castle dry.—Could it be that you knew something like that was going to happen?”
+“I agree. A pitch-black darkness that reduces everything to nothingness on contact—as the mistress of the Demon City, I cannot leave it be. All the more so when that thing has drunk my castle dry. —Could it be that you knew something like that was going to happen?”
 
 “I thought something would happen. What it would be was beyond the scope of my conjecture.”
 

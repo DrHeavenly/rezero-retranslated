@@ -110,11 +110,11 @@ The woman had murmured while biting her nail, and Rem asked her name as a way of
 
 Part of her figured she was more likely to be coldly brushed off.
 
-“—Kachua.”
+“—Katya.”
 
-Surprisingly easily, however, she—Kachua—gave her name.
+Surprisingly easily, however, she—Katya—gave her name.
 
-Whether she had some motive in mind or had simply answered on reflex while lost in thought, Rem couldn’t tell. Kachua kept biting her nail in thought and said,
+Whether she had some motive in mind or had simply answered on reflex while lost in thought, Rem couldn’t tell. Katya kept biting her nail in thought and said,
 
 “If you were abducted, does that mean you’re a hostage too?”
 
@@ -142,13 +142,13 @@ Though putting into words why she felt that way was still difficult for her.
 
 “…Hey, could you not just clam up on me?”
 
-“Ah, excuse me. I was lost in thought for a moment… What is your connection to Berstetz-san, Kachua-san?”
+“Ah, excuse me. I was lost in thought for a moment… What is your connection to Berstetz-san, Katya-san?”
 
-Kachua’s voice and sharp look drew Rem back. She apologized for her silence and asked a question of her own.
+Katya’s voice and sharp look drew Rem back. She apologized for her silence and asked a question of her own.
 
-Since she was inside this mansion, there was no doubt Kachua was connected to Berstetz in some way. However, what kind of connection they shared was hard to picture.
+Since she was inside this mansion, there was no doubt Katya was connected to Berstetz in some way. However, what kind of connection they shared was hard to picture.
 
-Had she been a powerhouse like Madelline, or looked every inch an imperial soldier, the connection would have been obvious, yet Kachua’s appearance made it hard to link her to anything of the sort.
+Had she been a powerhouse like Madelline, or looked every inch an imperial soldier, the connection would have been obvious, yet Katya’s appearance made it hard to link her to anything of the sort.
 
 If there was one possibility that came to mind—
 
@@ -158,7 +158,7 @@ If there was one possibility that came to mind—
 
 “Is that so? That was unexpected.”
 
-While Kachua tilted her head with an “Unexpected?”, Rem shook her head to gloss over what she had meant.
+While Katya tilted her head with an “Unexpected?”, Rem shook her head to gloss over what she had meant.
 
 When Berstetz had previously spoken with Rem face-to-face, he had explained to her the reason for his rebellion against the Emperor—that he distrusted an Emperor who would not produce an heir. For Berstetz, who helped hold the nation together, that failure to honor his obligations must have looked like a dereliction of duty.
 
@@ -168,37 +168,37 @@ Yet hearing that Berstetz, who had staged a rebellion for that very reason, had,
 
 Of course, she imagined Berstetz had his own reasons for it.
 
-“However, if you are neither of those, why are you at this mansion, Kachua-san?”
+“However, if you are neither of those, why are you at this mansion, Katya-san?”
 
 “…You’re a dense woman, aren’t you? I just asked whether you’re a hostage too, didn’t I?”
 
-“—. In that case, are you here as a hostage as well, Kachua-san?”
+“—. In that case, are you here as a hostage as well, Katya-san?”
 
-When Rem asked back, Kachua kept her sour expression and gave a reluctant nod.
+When Rem asked back, Katya kept her sour expression and gave a reluctant nod.
 
-Kachua too was being held hostage in the mansion as leverage over someone. —Feeling a flicker of surprise at that fact, Rem swept her gaze around the mansion.
+Katya too was being held hostage in the mansion as leverage over someone. —Feeling a flicker of surprise at that fact, Rem swept her gaze around the mansion.
 
 A sprawling estate in the imperial capital, steeped in grandeur.
 
-But besides Rem, Kachua, and the wounded Flop, many other secrets surely lay hidden within its walls.
+But besides Rem, Katya, and the wounded Flop, many other secrets surely lay hidden within its walls.
 
 Having faced Berstetz in person, Rem recognized that the old man was an exceptional figure with a keen intellect and that he was a formidable wall standing in the way of Abel’s bid to reclaim the throne.
 
 Yet the true terror of Berstetz, who shied away from neither indirect tactics nor outright schemes, might be something Rem’s imagination and guesses could never fully fathom.
 
-“With you taken hostage, Kachua-san, your family must be terribly worried, must they not.”
+“With you taken hostage, Katya-san, your family must be terribly worried, must they not.”
 
 “…Who knows about that. As far as that one’s concerned, someone like me might just be a replaceable tool. I-if I get in the way, they might just ditch me on the spot…”
 
-Averting her gaze, Kachua spat those words out in reply to Rem.
+Averting her gaze, Katya spat those words out in reply to Rem.
 
-Even setting aside her halting delivery, however, Rem could tell that those spiteful-sounding words weren’t how she truly felt. There was something familiar about Kachua’s attitude.
+Even setting aside her halting delivery, however, Rem could tell that those spiteful-sounding words weren’t how she truly felt. There was something familiar about Katya’s attitude.
 
 “————”
 
 Because it was a stubbornness of much the same shade as Rem’s own.
 
-Rem didn’t know what sort of person Kachua was badmouthing and trying to keep at arm’s length like that. Even so, what she had just said was meant less for Rem’s ears than to convince herself.
+Rem didn’t know what sort of person Katya was badmouthing and trying to keep at arm’s length like that. Even so, what she had just said was meant less for Rem’s ears than to convince herself.
 
 A lie told because she didn’t want to expect too much of that person or put too much trust in them.
 
@@ -206,7 +206,7 @@ A lie born precisely because she did not want to admit either that the other per
 
 Not a lie meant to deceive someone else, but a lie meant squarely to deceive *herself*.
 
-“Kachua-san, shall we talk a little longer?”
+“Katya-san, shall we talk a little longer?”
 
 “W-what… If you go doing whatever you like, the Lord Chancellor will…”
 
@@ -214,29 +214,29 @@ Not a lie meant to deceive someone else, but a lie meant squarely to deceive *he
 
 “Which is literally what you’re doing right now… Ah, hey, wait!”
 
-Her lips trembling, Kachua tried to brush Rem off. Quickly circling behind Kachua, Rem tucked her cane under one arm and gently gripped the handles of her wheelchair.
+Her lips trembling, Katya tried to brush Rem off. Quickly circling behind Katya, Rem tucked her cane under one arm and gently gripped the handles of her wheelchair.
 
-While pushing the wheelchair, Rem could also use Kachua herself for support. This way, she could walk without falling even without using her cane, making it a surprisingly convenient arrangement.
+While pushing the wheelchair, Rem could also use Katya herself for support. This way, she could walk without falling even without using her cane, making it a surprisingly convenient arrangement.
 
 “A-always doing whatever you like… I’m not about to, with the likes of you…”
 
-“Which way is your room, Kachua-san? My room is on the west side.”
+“Which way is your room, Katya-san? My room is on the west side.”
 
 “…Th-the opposite side, to the east.”
 
 “I understand. Then let us head there.”
 
-Hearing Kachua’s faint reply, Rem started walking, pushing the wheelchair ahead of her. Though there was a slight resistance right at first, Kachua’s fingers quickly let go of the wheel rims, and she let Rem do as she pleased.
+Hearing Katya’s faint reply, Rem started walking, pushing the wheelchair ahead of her. Though there was a slight resistance right at first, Katya’s fingers quickly let go of the wheel rims, and she let Rem do as she pleased.
 
 While Rem was well aware she was pushing things forward a little forcefully, she didn’t hesitate to press her advantage here.
 
-She had little in the way of calculating ulterior motives, such as thinking Kachua held some vital secret of this mansion, or that befriending her would reveal a way out of this dead end.
+She had little in the way of calculating ulterior motives, such as thinking Katya held some vital secret of this mansion, or that befriending her would reveal a way out of this dead end.
 
-Kachua’s presence probably would not help change their situation.
+Katya’s presence probably would not help change their situation.
 
-Because Rem dimly understood that Berstetz, who held Rem and Kachua hostage, had avoided starting a family to leave himself with no weakness anyone could exploit.
+Because Rem dimly understood that Berstetz, who held Rem and Katya hostage, had avoided starting a family to leave himself with no weakness anyone could exploit.
 
-Even so, there were several reasons Rem wanted to reach out to Kachua like this, but—
+Even so, there were several reasons Rem wanted to reach out to Katya like this, but—
 
 “—There are many things that I must learn.”
 
@@ -244,7 +244,7 @@ She held the conviction and resolve that she must not go on as she was, weak and
 
 And so Rem struggled to move forward. Even if she did not know how, she would do it in her own way.
 
-“—No one can escape from oneself. Never forget my words, and apply yourself diligently.”
+*“—No one can escape from oneself. Never forget my words, and apply yourself diligently.”*
 
 There were things she ought to do rather than simply denying her own powerless self.
 
@@ -544,7 +544,7 @@ He didn’t even need to search his memory. Before meeting Balleroy and the othe
 
 He was the exact same now as he had been back then. And if so, the way to find his answer was the exact same as back then, too.
 
-“You guys can choose whatever you want.”
+*“You guys can choose whatever you want.”*
 
 He remembered how a gruff voice had given him a push forward with those words.
 

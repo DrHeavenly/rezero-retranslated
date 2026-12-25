@@ -124,11 +124,11 @@ That was the part expected of her, and the role she had to fulfill, Rem told her
 
 With *time reversal*, an Authority beyond all standard, Al had broken through every obstacle that had stood in his path thus far—and what was needed to stop him was an irregular.
 
-“Certainly, that helmet bastard’s Authority is a fearsome thing. By and large, even in all my years, I’ve rarely run into a power so far outside the bounds of reason. —Still, no matter how strong a power is, the one who wields it is nothing but a human being.”
+*“Certainly, that helmet bastard’s Authority is a fearsome thing. By and large, even in all my years, I’ve rarely run into a power so far outside the bounds of reason. —Still, no matter how strong a power is, the one who wields it is nothing but a human being.”*
 
-“Pile countless unforeseen twists onto him, and keep forcing the helmet bastard to use his Authority. There’s a limit to how far back he can turn time. Stack them, stack them, and stack them till he’s buried.”
+*“Pile countless unforeseen twists onto him, and keep forcing the helmet bastard to use his Authority. There’s a limit to how far back he can turn time. Stack them, stack them, and stack them till he’s buried.”*
 
-“Once you’ve whittled away the last of his reserves, even that helmet bastard will make an irreparable slip. —That’s how you seize a chance at victory against him.”
+*“Once you’ve whittled away the last of his reserves, even that helmet bastard will make an irreparable slip. —That’s how you seize a chance at victory against him.”*
 
 Such had been the proposal of Old Man Rom, who had once driven Al to within a single step of defeat.
 
@@ -268,11 +268,11 @@ Stopping it was the part expected of her, and the role she had to fulfill, Yae t
 
 Inside Yae, her assessment of Al as a capricious, terrifying monster remained unchanged. —Yet what wore him down and weighed on him were irregulars piled one atop another.
 
-“Well sure, eh? Even I’ve gone up against folk way above my weight class plenty of times and nearly gotten myself killed, y’know? World’s full of monsters, makes you sick of it. —Still, at the end of the day I’m the one still breathin’, which goes to show there ain’t a soul you can’t kill.”
+*“Well sure, eh? Even I’ve gone up against folk way above my weight class plenty of times and nearly gotten myself killed, y’know? World’s full of monsters, makes you sick of it. —Still, at the end of the day I’m the one still breathin’, which goes to show there ain’t a soul you can’t kill.”*
 
-“When both sides are at full strength, there’s gaps you just can’t do nothin’ about. So what we do to close that gap bit by bit is those sneaky little tricks we’ve been polishin’ all this time.”
+*“When both sides are at full strength, there’s gaps you just can’t do nothin’ about. So what we do to close that gap bit by bit is those sneaky little tricks we’ve been polishin’ all this time.”*
 
-“Strip away your opponent’s full strength, and even a chance to slit a superior’s throat comes walkin’ right up to you. —That’s our blood-soaked way of gettin’ by in this world.”
+*“Strip away your opponent’s full strength, and even a chance to slit a superior’s throat comes walkin’ right up to you. —That’s our blood-soaked way of gettin’ by in this world.”*
 
 Such had been the counsel of the Wicked Elder, the village chief who had drilled the shinobi way of life and its arts into Yae.
 
@@ -424,11 +424,11 @@ It meant something completely unexpected, and piling those up was their weapon r
 
 When taken by surprise out of nowhere, Emilia herself could not immediately start her next move or thought. The same went for Al. Al must have thought through so many things in planning all this, yet he could not read all the way inside Emilia’s and Rem’s heads. That was what *irregular* was for.
 
-“When you’re in a pinch, Lia, you always try to muscle through everything with sheer force, right? And when that doesn’t work, that’s when you finally start wondering what to do… Still, stopping in your tracks isn’t like you, and I don’t think it suits you either.”
+*“When you’re in a pinch, Lia, you always try to muscle through everything with sheer force, right? And when that doesn’t work, that’s when you finally start wondering what to do… Still, stopping in your tracks isn’t like you, and I don’t think it suits you either.”*
 
-“My adorable daughter has the power to blast any problem right out of the way. So don’t just try once—keep piling it on and give it your all, okay?”
+*“My adorable daughter has the power to blast any problem right out of the way. So don’t just try once—keep piling it on and give it your all, okay?”*
 
-“Don’t worry. Whatever you need in that moment, your body will naturally tell you. After all, you’re my pride and joy, and you inherited the strongest genes there are.”
+*“Don’t worry. Whatever you need in that moment, your body will naturally tell you. After all, you’re my pride and joy, and you inherited the strongest genes there are.”*
 
 Words Puck had once spoken to her surfaced gently in Emilia’s mind.
 

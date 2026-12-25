@@ -32,17 +32,17 @@ Though the scenery rushed past and the wheels chewed over uneven roads, he felt 
 
 And speaking of unnatural things he couldn’t get used to—
 
-“Man, those walking corpses were bad enough, but… wyverns can turn into *zombies* too, huh.”
+“Man, those walking corpses were bad enough, but… flying dragons can turn into *zombies* too, huh.”
 
 Slipping his fingers through the opening of his *waso* to lazily scratch his belly, Halibel grumbled.
 
-Reflected in the narrow eyes gazing up into the night sky was a flock of wyverns turned into corpses—*corpse wyverns*, with painful-looking cracks across their imposing bulk and outstretched wings.
+Reflected in the narrow eyes gazing up into the night sky was a flock of flying dragons turned into corpses—*corpse flying dragons*, with painful-looking cracks across their imposing bulk and outstretched wings.
 
 A flock as thick as a black cloud blotting out the stars was slowly closing in on the linked dragon carriage.
 
 “—There’s one nasty piece of work mixed in there, isn’t there.”
 
-Lurking among the flock of corpse wyverns was a presence even Halibel would call troublesome.
+Lurking among the flock of corpse flying dragons was a presence even Halibel would call troublesome.
 
 The ground dragons pulling the carriages sensed that hideous enemy’s presence, and unrest began to ripple through them.
 
@@ -88,9 +88,9 @@ Having taken that single dose of physical punishment, he’d been taking to hear
 
 That was when a sudden roar shattered the night sky, sending Subaru and the others rushing to plaster themselves against the window.
 
-“Is that a black wyvern… No, it’s way too huge to even compare to a wyvern!”
+“Is that a black flying dragon… No, it’s way too huge to even compare to a flying dragon!”
 
-“At that size, it is no wyvern, in fact. Without a doubt, it is dragon-class, I suppose. And what’s more…”
+“At that size, it is no flying dragon, in fact. Without a doubt, it is dragon-class, I suppose. And what’s more…”
 
 “—That dragon has three necks!”
 
@@ -528,13 +528,13 @@ Yet even with several taken out in a single stroke, there was no sign of the ene
 
 His scarred, bearded, stern face contorted in fury, Goz Ralphon roared like a lion.
 
-Across Goz’s field of vision, the flock of corpse wyverns blotting out the sky was dropping corpse soldiers clutched in their talons onto the linked dragon carriage one after another.
+Across Goz’s field of vision, the flock of corpse flying dragons blotting out the sky was dropping corpse soldiers clutched in their talons onto the linked dragon carriage one after another.
 
 This reckless method of aerial transport was the vile mechanism by which enemy troops were boarding the speeding carriages.
 
 —Not every enemy soldier dropped from above managed to latch onto the linked dragon carriage.
 
-In fact, nearly half of them missed their mark, plummeting straight to the earth after being hurled down by the corpse wyverns and shattering their resurrected bodies into dust on impact.
+In fact, nearly half of them missed their mark, plummeting straight to the earth after being hurled down by the corpse flying dragons and shattering their resurrected bodies into dust on impact.
 
 Yet what would have been sheer suicide for living troops became an efficient way to deploy the dead without worrying about losses.
 
@@ -542,7 +542,7 @@ And the force making it possible was—
 
 “—Lady Lamia’s Pruning Unit, is it!”
 
-Having rushed to the lead carriage to defend the ground dragons occupying the most vital position, Goz glared up at the sky at the worst possible pairing of undead wyverns and corpse soldiers.
+Having rushed to the lead carriage to defend the ground dragons occupying the most vital position, Goz glared up at the sky at the worst possible pairing of dead flying dragons and corpse soldiers.
 
 The Pruning Unit was a corps of fanatics that carried out a great purge still recounted across the Vollachian Empire.
 

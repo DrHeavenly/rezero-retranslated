@@ -14,7 +14,7 @@ And what’s more—
 
 Covering his mouth with his small palm, Subaru tried desperately to remember what had happened.
 
-The game of *hide-and-seek* with Olbart had begun, and Subaru and the others had managed to get past the old monster’s spite once, finding the *shinobi* hiding in the first room—*behind the eyelids*.
+The game of *hide-and-seek* with Olbart had begun, and Subaru and the others had managed to get past the old monster’s spite once, finding the shinobi hiding in the first room—*behind the eyelids*.
 
 Riding that momentum, Subaru and the others had stepped outside the inn to hunt for the old man’s next hiding spot. There, the world had suddenly gone dark.
 
@@ -436,7 +436,7 @@ Olbart’s first hiding spot was—
 
 Flinging the room’s window wide open, Olbart leaped out of the inn.
 
-Al scrambled after the agile old monster, but by the time he reached the window, the seasoned *shinobi* had long since vanished into the bustle of the streets.
+Al scrambled after the agile old monster, but by the time he reached the window, the seasoned shinobi had long since vanished into the bustle of the streets.
 
 When it came to sheer getaway speed, the old geezer was in a league of his own. All they could do was grudgingly call it a splendid feat.
 

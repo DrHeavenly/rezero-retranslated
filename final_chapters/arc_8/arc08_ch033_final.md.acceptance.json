@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch033_jp.md",
   "source_sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617",
   "final_path": "final_chapters/arc_8/arc08_ch033_final.md",
-  "output_sha256": "c6cd57ac6a097aed7a62504e23c36ec75b953b5829ec17e67e90492c7b29478e",
+  "output_sha256": "9655586a30261bca3924f64d86467180006f21819b3f95b130c6a87aa35b44ec",
   "reference_sha256": "475f6e24858cd0644f6a3d39eed60de26568f9ed7e569400fb3cc095bfd9900e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,25 @@
       "prior_receipt_sha256": "e11386743c9162d14516cf459075594be23bb74ad6f7d6d994dc5f029894c05c",
       "prior_run": "translations/work/arc08-ch033-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c6cd57ac6a097aed7a62504e23c36ec75b953b5829ec17e67e90492c7b29478e",
+      "output_sha256": "9655586a30261bca3924f64d86467180006f21819b3f95b130c6a87aa35b44ec",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        157
+      ],
+      "findings": [
+        "屍人 is “corpse soldier”, not “undead” or “zombie”",
+        "魔弾の射手 is “Magic-Bullet Marksman”"
+      ],
+      "prior_receipt_sha256": "11cc8a62980e8e0a0e2368b44b1d20c654aac5165d150503d0232f2bae7a43f7"
+    }
+  ]
 }

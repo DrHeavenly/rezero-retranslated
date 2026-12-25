@@ -32,7 +32,7 @@ The beam of white light had been aimed at Subaru’s and the others’ heads. Be
 
 Subaru had been shoved aside and shielded in a split second. Heedless of his reaction, Sphinx, the very culprit responsible, showed no concern over the failed strike.
 
-At the quiet, downright cold words of the zombies’ ringleader, Subaru ground his back teeth.
+At the quiet, downright cold words of the corpse soldiers’ ringleader, Subaru ground his back teeth.
 
 Collapsed as he was, Jamal could hardly keep fighting—worse, if he wasn’t treated right away, his life was in danger.
 
@@ -54,7 +54,7 @@ And yet——,
 
 “I believed you to be the foreign element disrupting my plans, yet was I mistaken?”
 
-Subaru could tear his eyes off Jamal, but not his mind—and Sphinx tilted her head as she said that to him. Peered into by the zombie’s golden eyes, Subaru’s thoughts grew all the more rattled.
+Subaru could tear his eyes off Jamal, but not his mind—and Sphinx tilted her head as she said that to him. Peered into by the corpse soldier’s golden eyes, Subaru’s thoughts grew all the more rattled.
 
 “——Tch, match my timing, I suppose, Spica!”
 
@@ -100,7 +100,7 @@ Snorting at Beatrice’s spirited retort, Abel stood up as well and looked down 
 
 “What is the matter? Your partner has plenty of spirit, yet you——”
 
-Are you not getting up?—Abel had likely meant to utter some taunt along those lines.
+Are you not getting up? —Abel had likely meant to utter some taunt along those lines.
 
 Yet he cut himself off, as though he had at once sensed something amiss, knitting his finely shaped brows.
 
@@ -116,7 +116,7 @@ In that first instant, they probably couldn’t comprehend what had happened.
 
 Thus, in place of Beatrice and the others whose understanding could not keep up with what lay before their eyes, the first to realize what had befallen Subaru was, ironically, their enemy Sphinx.
 
-Sphinx’s pale zombie face had lost much of its power to express emotion, yet bewilderment and doubt still surfaced unmistakably in her eyes as she spoke.
+Sphinx’s pale corpse face had lost much of its power to express emotion, yet bewilderment and doubt still surfaced unmistakably in her eyes as she spoke.
 
 “…Why have you taken poison? Explanation required.”
 
@@ -262,7 +262,7 @@ Naturally, his worries and anxieties over the safety of the other members were e
 
 “I believed you to be the foreign element disrupting my plans, yet was I mistaken?”
 
-At the question from Sphinx, who tilted her head, Subaru looked at the zombie before him.
+At the question from Sphinx, who tilted her head, Subaru looked at the corpse soldier before him.
 
 The building blocks that had been stacked up inside his head until now collapsed with a clatter.
 
@@ -400,7 +400,7 @@ Sweeping her gaze around to assess the situation, Sphinx turned her eyes to Suba
 
 If her attention shifted off Beatrice and Jamal and onto Subaru, that was a win.
 
-“Maybe you think you’ve conquered *death* just ’cause you’re a zombie, but that’s a load of garbage and dead wrong. Nobody gets to live forever. No exceptions.”
+“Maybe you think you’ve conquered *death* just ’cause you’re a corpse soldier, but that’s a load of garbage and dead wrong. Nobody gets to live forever. No exceptions.”
 
 “…That carries persuasive weight. As a matter of fact, you have overwritten my Sacrament of the Immortal King and interfered with the souls of the dead. There is little reason to suppose I alone would be an exception. However.”
 
@@ -416,9 +416,9 @@ It was because, as she gave that answer, Sphinx’s lips loosened ever so slight
 
 “…Ryuzu-san wasn’t the most expressive person either, though.”
 
-In part because she had been revived as a zombie, Sphinx had given the impression of being even more devoid of emotional expression than Ryuzu—and that smile sent a bone-deep chill down Subaru’s spine.
+In part because she had been revived as a corpse soldier, Sphinx had given the impression of being even more devoid of emotional expression than Ryuzu—and that smile sent a bone-deep chill down Subaru’s spine.
 
-That chill felt as though it came from a far larger, more fundamental reason than mere revulsion at a lovely-looking figure having been turned into a zombie.
+That chill felt as though it came from a far larger, more fundamental reason than mere revulsion at a lovely-looking figure having been turned into a corpse soldier.
 
 And that became all the clearer with Sphinx’s very next words.
 
@@ -692,7 +692,7 @@ Shooting back at the thoroughly pragmatic Abel, Subaru caught his balance before
 
 “————”
 
-“I can kill you, zombie. Even revival magic isn’t all-powerful. Think I’m lying?”
+“I can kill you, corpse soldier. Even revival magic isn’t all-powerful. Think I’m lying?”
 
 “…That carries persuasive weight. As a matter of fact, you have overwritten my Sacrament of the Immortal King and interfered with the souls of the dead. There is little reason to suppose I alone would be an exception. However.”
 
@@ -726,7 +726,7 @@ The instant he did that, Sphinx moved her brows in what was, for the first time,
 
 Spica closed in on the Witch with supple agility reminiscent of a hunting cat, but the arm she swung packed less the scratch of a housecat than the swipe of a tiger, a lion, or a bear.
 
-A blow that would put even a zombie warrior out of commission in one clean hit—Spica drove it mercilessly at Sphinx’s slender frame——,
+A blow that would put even a corpse warrior out of commission in one clean hit—Spica drove it mercilessly at Sphinx’s slender frame——,
 
 “I am surprised. Your singularity appears to lie in something other than interfering with souls.”
 
@@ -810,7 +810,7 @@ However——,
 
 “Ah, uh…—”
 
-Spilling a pained groan, Spica dropped to one knee as a beam of white light pierced her left thigh. ——Loosed from the golden right eye of the zombie Sphinx, whose hands were both occupied.
+Spilling a pained groan, Spica dropped to one knee as a beam of white light pierced her left thigh. ——Loosed from the golden right eye of the corpse soldier Sphinx, whose hands were both occupied.
 
 “That casting magic requires the aid of fingers or tools is a misconception common to those ignorant of magic.”
 
@@ -844,7 +844,7 @@ Tilting her face at the last instant, Sphinx murmured in a faintly cracked voice
 
 The violet arrow Subaru had fired struck and pierced Sphinx’s right eye. From the spot the violet arrow hit, crystallization began, eating into Sphinx’s pale skin.
 
-Yin magic had always acted like a zombie-slayer to begin with, and its effect was immediate.
+Yin magic had always acted like a corpse-slayer to begin with, and its effect was immediate.
 
 “Thought I was just some sharp-looking brat, didn’tcha? Misconception everybody falls for.”
 
@@ -942,7 +942,7 @@ Sphinx herself understood that wasn’t a call to her.
 
 That was a cue for Spica, merely laying the track for her Authority of Star-Eating. Leaning on Subaru’s shoulder, Spica reached her hand out toward Sphinx.
 
-To interfere with the zombie Witch’s soul and bring this Great Disaster to an end——,
+To interfere with the corpse Witch’s soul and bring this Great Disaster to an end——,
 
 “——Jiwald.”
 
@@ -1060,9 +1060,9 @@ That wasn’t thanks to some extraordinary swordsmanship blossoming in Abel at t
 
 “Without it, appearing before you like this would have been difficult as well.”
 
-The Sphinxes strung their words together, and their trick of having multiple identical zombies appear at once was an abuse of the Sacrament of the Immortal King, used by Abel’s sister—Lamia Godwin, who had attacked the linked dragon carriages.
+The Sphinxes strung their words together, and their trick of having multiple identical corpse soldiers appear at once was an abuse of the Sacrament of the Immortal King, used by Abel’s sister—Lamia Godwin, who had attacked the linked dragon carriages.
 
-Honestly, if Spica’s Star-Eating were at full strength, multiplying zombies was nothing more than multiplying targets. Knowing that, Sphinx had separated and restrained Subaru and Spica.
+Honestly, if Spica’s Star-Eating were at full strength, multiplying corpse soldiers was nothing more than multiplying targets. Knowing that, Sphinx had separated and restrained Subaru and Spica.
 
 And the reason the Sphinxes were keeping Abel alone alive was——,
 
@@ -1160,7 +1160,7 @@ At that, Sphinx finally let out a small sigh.
 
 “If possible, I had wished to bring you along alive.”
 
-“Do not jest. If you must accomplish it at all costs, turn me into a zombie and drag me along.”
+“Do not jest. If you must accomplish it at all costs, turn me into a corpse soldier and drag me along.”
 
 “That would be difficult; such is the conclusion drawn from the material considered thus far.”
 
@@ -1250,7 +1250,7 @@ And as if bearing witness to it, what bathed the eyes of everyone present in daz
 
 “Fool. ——When did I ever once utter that I had relinquished the Yang Sword?”
 
-Kept sheathed through every hardship that had blocked their path, solely to pull in the chance of victory in this one instant, the crimson treasured sword was drawn from its empty scabbard.
+Kept sheathed through every hardship that had blocked their path, solely to pull in the chance of victory in this one instant, the crimson treasured sword was drawn from the scabbard of the sky.
 
 And then——,
 

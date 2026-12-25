@@ -324,7 +324,7 @@ Emilia still did not know the name of that other emotion, distinct from anger, t
 
 Charging straight in and driving a full-power blow into Al’s solar plexus without hearing him out—all of this was following the instructions of Otto, who had sent Emilia here.
 
-“Hold back the urge to hear his side of the story or his reasons. There’ll still be time for all of that after we’ve kept him from turning over his cards.”
+*“Hold back the urge to hear his side of the story or his reasons. There’ll still be time for all of that after we’ve kept him from turning over his cards.”*
 
 Otto, who had given Emilia an encouraging push as she dashed out, had used his Divine Protection of Soul Language to its absolute limit to track Al and his companion down, leaving his already fair face as pale as a sick man’s.
 
@@ -364,7 +364,7 @@ Al caught Emilia’s unfair strike with his left arm—an arm made of stone conj
 
 The reason was that frost had begun spreading from the spot where the ice hammer struck, nearly reaching Al’s own body.
 
-“Setting aside matters of emotion, we need to take that man alive in order to rescue Natsuki-san and the others. In that respect, Emilia-sama’s fighting style is a good match. That said—”
+*“Setting aside matters of emotion, we need to take that man alive in order to rescue Natsuki-san and the others. In that respect, Emilia-sama’s fighting style is a good match. That said—”*
 
 “—I promised not to do anything reckless like Subaru!”
 

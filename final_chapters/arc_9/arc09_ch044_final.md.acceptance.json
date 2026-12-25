@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch044_jp.md",
   "source_sha256": "8a82b6a0cee2af3a80e9a46544db52e3495af517c0229c031876752728fcc0db",
   "final_path": "final_chapters/arc_9/arc09_ch044_final.md",
-  "output_sha256": "2ba6f65ccdb584cc0d812507df64e176cfe6cf7c6ca35383762dd979930b2b0f",
+  "output_sha256": "2757e1555d13ef0f92fde4cfbfaff6636ab716152624c4b1036a2ccd0590f60f",
   "reference_sha256": "6051357d0ea028dadd1aded60cf6727c4030f15fbc3e4f53649a00ad7832ee3c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,41 @@
       "prior_run": "translations/work/arc09-ch044-neon-tasks-cont-20261121",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2ba6f65ccdb584cc0d812507df64e176cfe6cf7c6ca35383762dd979930b2b0f",
+      "output_sha256": "2757e1555d13ef0f92fde4cfbfaff6636ab716152624c4b1036a2ccd0590f60f",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        4,
+        10,
+        13,
+        27,
+        36,
+        61,
+        97,
+        113,
+        115,
+        127,
+        150,
+        170,
+        184,
+        189,
+        191,
+        197
+      ],
+      "findings": [
+        "shinobi is roman except where the Japanese brackets it",
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "74de66badf46ae3acd6e9a89375bcb75a6728b92de46b4f6d46ea5a9eec8554b"
+    }
+  ]
 }

@@ -54,7 +54,7 @@ What killed Natsuki Subaru more than even a shapeless malice like fate—
 
 ***
 
-“*Come on, I don’t think you need to beat yourself up that much over it.*”
+*“Come on, I don’t think you need to beat yourself up that much over it.”*
 
 “…Even if you put it like that, Subaru, I can’t make peace with it one bit.”
 
@@ -88,11 +88,11 @@ She was an old hand at picturing all sorts of scenarios from illustrated romance
 
 If she thought of all that as rehearsal, then the Imaginary Subaru right in front of her was simply more tangible than that, more lifelike, and lacking nothing in realism.
 
-“*Doesn’t that already go way past the bounds of imagination—like, past the level where self-control can do anything about it?*”
+*“Doesn’t that already go way past the bounds of imagination—like, past the level where self-control can do anything about it?”*
 
 “It’s fine, it’s just a matter of mindset. More importantly, stop peeking into my head.”
 
-“*Don’t be ridiculous! You say not to peek, but your head is literally where I live?!*”
+*“Don’t be ridiculous! You say not to peek, but your head is literally where I live?!”*
 
 “————”
 
@@ -142,11 +142,11 @@ Every bit of it was words Petra knew and vocabulary she didn’t—brand-new old
 
 If she didn’t sort through them very, very carefully, she would end up slipping her arms into men’s clothes and carrying Guiltywhip around before she knew it.
 
-“*Wait, my main weapon is a whip? Isn’t that a little too edgy? And it sounds like I’m weirdly clingy with Beatrice, too—I can’t keep up with this generation gap…*”
+*“Wait, my main weapon is a whip? Isn’t that a little too edgy? And it sounds like I’m weirdly clingy with Beatrice, too—I can’t keep up with this generation gap…”*
 
 “By the way, we all taught the Master a lesson together, Garf-san regrets his *chūnibyō* phase too, Otto-san hasn’t been sleeping, and Emilia nee-sama is doing wonderfully and trying her very best.”
 
-“*I see, so Roswaal was the mastermind behind everything… huh? Why was that guy forgiven?*”
+*“I see, so Roswaal was the mastermind behind everything… huh? Why was that guy forgiven?”*
 
 “Go talk that one out with Emilia nee-sama yourself…”
 
@@ -154,7 +154,7 @@ For the record, Petra still hadn’t forgiven Roswaal to this day, so while she 
 
 And yet, right now, there was someone she could forgive even less than Roswaal—
 
-“*—Petra.*”
+*“—Petra.”*
 
 “…No matter what you say, I can’t.”
 
@@ -184,11 +184,11 @@ His solitary, desperate struggle was keeping the Witch of Envy’s rampage pinne
 
 Just how long could this balance hold? Neither Petra nor anyone else could possibly know. If there was anything she did know, it was only one thing—
 
-“*If Reinhard goes down, everything’s over.*”
+*“If Reinhard goes down, everything’s over.”*
 
 “Yeah. If Reinhard…-san is gone, the Witch will catch up to me. There’s no telling how much damage she’ll cause before then.”
 
-“*Doesn’t seem like the polite type to step aside and let other people pass, either.*”
+*“Doesn’t seem like the polite type to step aside and let other people pass, either.”*
 
 At *Subaru*’s joke, an image floated into Petra’s head of a kindly Witch of Envy giving up her seat to an elderly person on a crowded train, though she really wasn’t in the mood to laugh right now.
 
@@ -196,7 +196,7 @@ In truth, if they were thinking about keeping the damage to a minimum, then rega
 
 Yet the instant Petra even thought such a thing—
 
-“*—Absolutely not. Not even if it kills me.*”
+*“—Absolutely not. Not even if it kills me.”*
 
 “————”
 
@@ -210,11 +210,11 @@ Because Natsuki Subaru really was someone who would protect what was precious to
 
 “—Yeah, I know. I don’t want to die either. …Al-san has something prepared to stop the Witch, right?”
 
-“*Yeah. He’s not an idiot, either. There’s no telling how much of the world would get wrecked. He’s definitely got something lined up to call it off before it gets that far.*”
+*“Yeah. He’s not an idiot, either. There’s no telling how much of the world would get wrecked. He’s definitely got something lined up to call it off before it gets that far.”*
 
 “Yeah, definitely.”
 
-“*Absolutely.*”
+*“Absolutely.”*
 
 Petra nodded back at *Subaru*, who clenched his fist and declared it with force.
 
@@ -242,7 +242,7 @@ Was she overthinking things to believe that was a single remaining sliver of a s
 
 “…Maybe I’m not overthinking it, though maybe it doesn’t sound like me.”
 
-“*Gulp.*”
+*“Gulp.”*
 
 Beside Petra, who murmured with a finger to her lips, *Subaru* gave an exaggerated flinch of his shoulders. Glancing over, she saw *Subaru* give a clumsy, forced smile and wave at her, and Petra narrowed her eyes.
 
@@ -278,7 +278,7 @@ Despite how she came across, Meili had a surprisingly strong sense of responsibi
 
 “Well~, she’s still unconscious~. Still, we’ll want to rely on Flam-chan’s Divine Protection, so she made the right call~”
 
-“*This kid… the sheer weirdness of Meili being here is wild, too…*”
+*“This kid… the sheer weirdness of Meili being here is wild, too…”*
 
 Meili’s listless reply overlapped with *Subaru*’s shuddering commentary at her presence. Setting his reaction aside, Petra turned her thoughts to Flam, who had just come up, and to her Divine Protection.
 
@@ -294,7 +294,7 @@ Though the method Flam had chosen to achieve that had gone far beyond Petra’s 
 
 “I don’t think she’d want to hear that from you, Meili-chan.”
 
-“*Talk about the pot calling the kettle black.*”
+*“Talk about the pot calling the kettle black.”*
 
 Petra’s and *Subaru*’s retorts overlapped, and Meili pouted her lips in dissatisfaction.
 
@@ -318,7 +318,7 @@ Answering Meili’s call, Petra gripped the reins tight and leaned forward.
 
 Patrasche, who had checked back on them for only a split second, had already returned her focus ahead, plunging into the final spurt of her nonstop run.
 
-“*I love you, Patrasche.*”
+*“I love you, Patrasche.”*
 
 The incorporeal Imaginary Subaru offered words of gratitude and love that could never reach Patrasche.
 

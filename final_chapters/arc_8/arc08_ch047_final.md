@@ -4,7 +4,7 @@
 
 It extolled as something splendid the notion that the people of the Empire must be mighty, oppressed those who were not strong in the way it demanded, and flatly declared that even if they lost their lives, their weakness was to blame.
 
-The weak have no right to be citizens of the Empire.—In that case, she was the one who wanted no part of it.
+The weak have no right to be citizens of the Empire. —In that case, she was the one who wanted no part of it.
 
 No one could choose the place where they were born.
 
@@ -84,7 +84,7 @@ The reason Tanza had not been split in two, the silver-haired half-elf who had s
 
 The very next instant, a high-pitched sound like cracking glass enveloped the area, and translucent ice surged upward from the ground, sealing the corpses away one after another in prisons of ice.
 
-On instinct, the corpses leaped to evade, dropped low to dodge, or tried to slash the advancing frost away with their blades.—Yet few drew the right answer.
+On instinct, the corpses leaped to evade, dropped low to dodge, or tried to slash the advancing frost away with their blades. —Yet few drew the right answer.
 
 Those who leaped were caught in midair, those who crouched were pinned to the ground, and those who drew their blades were engulfed naked steel and all, made part of a blooming flower of ice and quite literally frozen solid on the spot.
 
@@ -144,7 +144,7 @@ Correcting herself, Emilia formed twin blades of ice in her hands, and the callo
 
 Calling out “Emilia-sama!” at her back, Tanza moved to lend her aid, only for—
 
-“It’s fine, go talk to Yorna-san first.—Subaru asked me to do this.”
+“It’s fine, go talk to Yorna-san first. —Subaru asked me to do this.”
 
 “————”
 
@@ -228,7 +228,7 @@ Yorna—the woman of loving compassion who had accepted all things—had rejecte
 
 “…If you divide us into the living and the dead, then Yorna-sama, your own circumstances are—”
 
-“The same, you say?—You and I?”
+“The same, you say? —You and I?”
 
 Though struck with shock, Tanza tried to protest, and Yorna’s hand shot out toward her. Yet it was not to touch Tanza’s cheek, but to seize her by the collar.
 
@@ -296,7 +296,7 @@ Emaciated and clad in tattered rags, on nights when the two sisters shared a sin
 
 No one showed them kindness; everyone treated both Tanza and Zoe coldly. Whenever Tanza railed against such a world, her gentle sister would always scold her with those words.
 
-Her sister scolded Tanza not out of irritation, but out of a parent’s care.—Even though her sister herself was still at an age to want to be doted on by her own parents, far too young to become a parent herself.
+Her sister scolded Tanza not out of irritation, but out of a parent’s care. —Even though her sister herself was still at an age to want to be doted on by her own parents, far too young to become a parent herself.
 
 The superstition surrounding Deerkin horns refused to die out, and the sisters could never remain in one place.
 
@@ -304,7 +304,7 @@ Running, running, endlessly running—just when they had grown exhausted from ru
 
 It was said to be a paradise for the ostracized, where great numbers of demi-humans gathered and lived together.
 
-The mistress who ruled it was said to be a wonderful woman—strong, overflowing with compassion, who would never allow the weak to be oppressed.—What nonsense, Tanza had thought in her childish heart.
+The mistress who ruled it was said to be a wonderful woman—strong, overflowing with compassion, who would never allow the weak to be oppressed. —What nonsense, Tanza had thought in her childish heart.
 
 No such person could possibly exist. How could anyone so convenient exist in this world?
 
@@ -464,7 +464,7 @@ Cradling the wrist that had been gripped so hard, Yorna stared in disbelief at T
 
 Almost as if she had truly believed she could deceive her own heart completely.
 
-“You are not nearly so dexterous as all that, Yorna-sama.—Whether putting up your hair or putting on your kimono, do you not always rely on me, on my sister, and on everyone who loves you?”
+“You are not nearly so dexterous as all that, Yorna-sama. —Whether putting up your hair or putting on your kimono, do you not always rely on me, on my sister, and on everyone who loves you?”
 
 Saying so, Tanza rose onto her tiptoes right where she stood, reached out, and touched Yorna’s cheek.
 

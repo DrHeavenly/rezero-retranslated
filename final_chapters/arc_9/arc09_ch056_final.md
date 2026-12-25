@@ -80,13 +80,13 @@ They looked as though they had fallen all at once. Yet from closely watching how
 
 There was no room to wedge herself into those meager seconds, and that attempt ended in futility.
 
-“It isn’t futile. Finding out this method doesn’t work isn’t futile.”
+*“It isn’t futile. Finding out this method doesn’t work isn’t futile.”*
 
 A voice reached her eardrums as she harbored that parched thought—no, not her eardrums. This voice wasn’t the kind that actually vibrated the air to reach her, so it wasn’t her eardrums that had trembled.
 
 If it wasn’t her eardrums trembling, then what on earth was?
 
-“Your heart, obviously.”
+*“Your heart, obviously.”*
 
 Her heart. —Yes, that’s right. That was it. She could hear it because her heart was trembling.
 
@@ -96,7 +96,7 @@ And his name—
 
 “—Subaru.”
 
-“Yeah, I’m right here, Petra.”
+*“Yeah, I’m right here, Petra.”*
 
 Hearing his lips call her Petra made her breathe a sigh of relief.
 
@@ -254,7 +254,7 @@ Of course she was shaken, but far less than anyone might have expected.
 
 Because—
 
-“Petra! We’re looping a short stretch of time! It’s Al’s next move!”
+*“Petra! We’re looping a short stretch of time! It’s Al’s next move!”*
 
 The one who had shouted on Petra’s behalf was Imaginary Subaru—the only one who shared the loop Petra had been caught in and understood the repeating flow of time.
 
@@ -282,11 +282,11 @@ It was the very tactic Petra and the Aldebusters had used against Al, now turned
 
 She didn’t think Al had necessarily been aiming for that retaliation, but either way, had she been dragged into this situation without any mental preparation, Petra too might have met the same fate as Old Man Rom.
 
-“No, it’s not just Old Man Rom. From the look of things, it’s Ram and the others too.”
+*“No, it’s not just Old Man Rom. From the look of things, it’s Ram and the others too.”*
 
 “…Right. Al-san used his Authority the same way on everyone charging at him… But at the moment the loop starts, everyone’s conscious too, aren’t they?”
 
-“Yeah. …Even though the situation’s repeating, could real-time events outside the loop be bleeding into it? Like whoever gets taken down drops out? If so—”
+*“Yeah. …Even though the situation’s repeating, could real-time events outside the loop be bleeding into it? Like whoever gets taken down drops out? If so—”*
 
 “—I’m the only one left.”
 
@@ -300,7 +300,7 @@ If, by the time it was Petra’s turn in this loop, the fate of her Aldebusters 
 
 “…Use *compression* on the time they’re knocked out, and wake them up right away?”
 
-“Exactly! Never tried it before, but wouldn’t it be awesome if we could pull it off?”
+*“Exactly! Never tried it before, but wouldn’t it be awesome if we could pull it off?”*
 
 At the idea *Subaru* proposed with a snap of his fingers, Petra’s breath caught faintly.
 
@@ -312,7 +312,7 @@ Put simply, if she applied *compression* to one of Petra’s days, a day’s wor
 
 “—Yeah, I think it’s super amazing. Maybe we can do it.”
 
-“Right? So first, burn it into your head. The very first thing you do once you break out of the loop is get everyone who fell back on their feet. Otherwise we’ll get overwhelmed in one push.”
+*“Right? So first, burn it into your head. The very first thing you do once you break out of the loop is get everyone who fell back on their feet. Otherwise we’ll get overwhelmed in one push.”*
 
 She nodded back at *Subaru*, who was looking ahead to what came after the loop broke.
 
@@ -328,7 +328,7 @@ Even after falling into a state where his mind was shredded and he could no long
 
 “————”
 
-“Petra, let’s test it out. Beako once rigged a hallway on me so it looped over and over. If this runs on the same rules, there’s a condition to end the loop.”
+*“Petra, let’s test it out. Beako once rigged a hallway on me so it looped over and over. If this runs on the same rules, there’s a condition to end the loop.”*
 
 As Petra swallowed hard, *Subaru* pointed out their next course of action. Smiling and nodding with an “Mm,” Petra turned her gaze forward once more.
 
@@ -340,11 +340,11 @@ Even during that brief exchange between Petra and *Subaru*, the sight of their A
 
 Honestly, she respected how Subaru—as she had seen in the Tome of the Dead—had taken each and every loop seriously and carefully stacked every experience inside himself, and she thought it was cool, too; still, doing the same thing in a loop shorter than a single minute seemed tough.
 
-“Even I think it’s asking too much to suffer properly every single time everyone goes down in a mess like this. Still, let’s make sure we remember it all.”
+*“Even I think it’s asking too much to suffer properly every single time everyone goes down in a mess like this. Still, let’s make sure we remember it all.”*
 
 “The number of times we repeat?”
 
-“That too, and the way you felt each time—getting mad, getting frustrated, getting sad. All of those feelings of yours, Petra.”
+*“That too, and the way you felt each time—getting mad, getting frustrated, getting sad. All of those feelings of yours, Petra.”*
 
 “—Yeah. You’re right.”
 
@@ -436,7 +436,7 @@ Petra was always alone, endlessly redoing the same world over and over. Nobody u
 
 “—Ah, Subaru! Subaru?! Where are you?! Where did you go?!”
 
-“Petra!”
+*“Petra!”*
 
 The instant she remembered him as if struck by lightning, his figure burst into view right in front of Petra. Seeing him, recognizing that he really was Subaru, Petra let out a breath.
 
@@ -450,7 +450,7 @@ She passed right through him. Without breaking her fall, she slammed into the em
 
 “Then don’t hold your hands out to me!!”
 
-“Petra…”
+*“Petra…”*
 
 “Back then… you should’ve just left me alone back then and let me die! In the village, you should’ve done nothing and let the Witchbeasts kill me…!”
 
@@ -458,7 +458,7 @@ She knew. If Natsuki Subaru hadn’t done anything, Petra would have been dead l
 
 She should have been dead, yet she was alive. She had gone on living. And because she had lived, she was suffering like this, hurting like this, and still couldn’t make it end.
 
-“I’m sorry, Petra… I’m sorry! Wait, please! Don’t talk like that…”
+*“I’m sorry, Petra… I’m sorry! Wait, please! Don’t talk like that…”*
 
 “Wh-wha—?! What is that? I’m going through something this awful, and you’re scolding me?! After all this, over and over and over, hurting the whole time, crying the whole time… y-you’re scold—scolding me? You’re scolding me?! Ha, aha, ahaha, stop it!!”
 
@@ -474,7 +474,7 @@ As she spoke, she formed a finger gun and pressed her index finger to her own te
 
 Seeing that, *Subaru*’s eyes went wide in shock, and he reached out toward Petra. He couldn’t touch her anyway—look, his hand passed right through empty air.
 
-“Wait, Petra! Don’t do anything rash! I get it, I get it, but hold off on that! What if making you do that is what he’s aiming for—”
+*“Wait, Petra! Don’t do anything rash! I get it, I get it, but hold off on that! What if making you do that is what he’s aiming for—”*
 
 “Then marry me!!”
 
@@ -488,7 +488,7 @@ She was just furious at everything. Not a single thing went her way. She was fur
 
 “What is that, how stupid.”
 
-“Pet—”
+*“Pet—”*
 
 Oh, no, wait? I didn’t mean Subaru, okay? The one who’s stupid is me.
 
@@ -656,27 +656,27 @@ besides, trying hard doesn’t help anyway. trying hard won’t make me a king. 
 
 since it can’t be helped, let’s just stop already.
 
-“—No, it’s not something that can’t be helped.”
+*“—No, it’s not something that can’t be helped.”*
 
 Why?
 
-“Giving up isn’t easy, right? …Actually, it is easy.”
+*“Giving up isn’t easy, right? …Actually, it is easy.”*
 
 Why? How come?
 
-“Having your heart break, or dying yourself—that’s just a scratch.”
+*“Having your heart break, or dying yourself—that’s just a scratch.”*
 
 Why? How come? How can you still say something like that?
 
-“Because—”
+*“Because—”*
 
 Why? How come? How can you still say something like that? What comes next?
 
-“Because—”
+*“Because—”*
 
 Why? How come? How can you still say something like that? What comes next? What comes next—?
 
-“—We’ve still got plenty of fight left in us. Piece of cake.”
+*“—We’ve still got plenty of fight left in us. Piece of cake.”*
 
 ——.
 
@@ -822,7 +822,7 @@ Arriving at that certainty, the Witch of Melancholy laced her fingers through th
 
 “How uncool. —Subaru would still be acting tough, saying a broken heart’s just a scratch.”
 
-“You’re way too cool, Petra.”
+*“You’re way too cool, Petra.”*
 
 Weakly, yet proudly, she heard the one she loved tell her so.
 
@@ -1060,7 +1060,7 @@ If Ferris had cast the same level of healing magic on himself as he had on Aldeb
 
 In other words, Aldebaran was completely out of—
 
-“—No one can beat the you I created.”
+*“—No one can beat the you I created.”*
 
 “————”
 

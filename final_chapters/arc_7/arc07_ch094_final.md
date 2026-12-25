@@ -38,9 +38,9 @@ In fact, among the residents who had migrated from the Demon City together with 
 
 The reason the children had not ended up doing the same lay with their guardians.
 
-“Were this a mere skirmish, that would be one thing. On a stage this grand, it would be the greater pity to keep him away. The edge of the battlefield will suffice, for wherever he may be, my brilliance is not something that can be overlooked.”
+*“Were this a mere skirmish, that would be one thing. On a stage this grand, it would be the greater pity to keep him away. The edge of the battlefield will suffice, for wherever he may be, my brilliance is not something that can be overlooked.”*
 
-“Utakata too is one of us Shudraq. A coward who turns their back on a battlefield, on a hunting ground, is unworthy of the People of Shudraq. Naturally, we bring her to the battlefield.”
+*“Utakata too is one of us Shudraq. A coward who turns their back on a battlefield, on a hunting ground, is unworthy of the People of Shudraq. Naturally, we bring her to the battlefield.”*
 
 Those had been the remarks of Schult’s and Utakata’s respective guardians, and because Schult and Utakata themselves had been brimming with motivation, they were opinions that could not be turned down.
 
@@ -64,13 +64,13 @@ Of course they couldn’t. She was a Sin Archbishop. No matter what the people w
 
 Therefore, unlike the other children, leaving Louis behind had never been an option.
 
-“As things stand, the bomb whose movements are hardest to predict is her. Beatrice-chan, I do not wish to place too much of a burden on you, but please keep a sharp eye on her. Since we cannot speak of this to Emilia-sama or Garfiel, let us at least keep our heads.”
+*“As things stand, the bomb whose movements are hardest to predict is her. Beatrice-chan, I do not wish to place too much of a burden on you, but please keep a sharp eye on her. Since we cannot speak of this to Emilia-sama or Garfiel, let us at least keep our heads.”*
 
 That had been Otto’s remark before they intervened in the great upheaval in earnest.
 
 Otto might have been trying to keep Beatrice from feeling down over the helplessness of having no role when all she could do was stand by and conserve her strength. Yet it was also an unsettling remark from someone who could not see where he himself stood.
 
-That he believed himself to be calm while wearing a look like that on his face was unsettling.—Since Petra and Frederica had harbored the exact same concern, she figured the two of them had probably done something about him, though.
+That he believed himself to be calm while wearing a look like that on his face was unsettling. —Since Petra and Frederica had harbored the exact same concern, she figured the two of them had probably done something about him, though.
 
 In any case—
 
@@ -124,7 +124,7 @@ At the sight of Beatrice glaring at Louis, Utakata pulled the corners of both he
 
 Yes, she found Louis detestable.
 
-Not only Louis, but the Sin Archbishops of *Gluttony*.—Everything and anything that made Subaru and the others suffer.
+Not only Louis, but the Sin Archbishops of *Gluttony*. —Everything and anything that made Subaru and the others suffer.
 
 “It is a bitter regret, in fact.”
 
@@ -136,7 +136,7 @@ What if Beatrice had opened her heart sooner and shown a willingness to cooperat
 
 That was why she had resolved never to let Subaru suffer like that a second time, and resolved to stay by his side forever—and yet here she was.
 
-As if being separated from Subaru were not enough, she had to conserve her strength and could not even lend Emilia and the others as much of it as she would have liked.—Her very reason for existing was in tatters.
+As if being separated from Subaru were not enough, she had to conserve her strength and could not even lend Emilia and the others as much of it as she would have liked. —Her very reason for existing was in tatters.
 
 “B-Beatrice-chan, speaking like that makes Louis-sama…”
 
@@ -268,7 +268,7 @@ Answering in a voice full of firm resolve, he then added, “Then again,” and 
 
 “…Ask for what, in fact.”
 
-“Is it not obvious?—For the blessing of a fair maiden.”
+“Is it not obvious? —For the blessing of a fair maiden.”
 
 As he spoke, Zikr drew the sword at his waist and held it out to Beatrice.
 
@@ -318,13 +318,13 @@ Louis slipped free of Beatrice’s hand and threw her arms around Zikr’s waist
 
 Even to Beatrice’s eyes, Louis’s action was an expression of positive emotion toward Zikr. The reason Beatrice hadn’t reacted in time to stop her was that there had been no unsettling sign about her.
 
-“Zikr Osman, sallying forth.—Please, stay well.”
+“Zikr Osman, sallying forth. —Please, stay well.”
 
 “May martial fortune be with you! Sir!”
 
 Undoing Louis’s embrace, Zikr stepped out of the tent with a bright, clear expression on his face. Schult gave him a broad wave as he walked away, and Utakata narrowed her eyes as she saw him off as well.
 
-Watching that small back recede into the distance, Beatrice understood that Zikr was heading onto the battlefield with firm resolve, with the resolve of a man prepared to die.—Indeed, it reminded her of four hundred years ago.
+Watching that small back recede into the distance, Beatrice understood that Zikr was heading onto the battlefield with firm resolve, with the resolve of a man prepared to die. —Indeed, it reminded her of four hundred years ago.
 
 War had been an event in distant places.
 
@@ -332,7 +332,7 @@ However, visitors had frequently come to her mother’s manor, and every last on
 
 Yet no matter what advice one received from the wise, the one who had to make it a reality was oneself.
 
-Seeing a future in her mother’s advice, many had turned their backs on the manor and headed out toward their own futures.—Zikr’s back felt just the same to her as theirs had back then.
+Seeing a future in her mother’s advice, many had turned their backs on the manor and headed out toward their own futures. —Zikr’s back felt just the same to her as theirs had back then.
 
 “You.”
 
@@ -402,7 +402,7 @@ Caught out of a defensive stance, Madelline took Emilia’s blow squarely on the
 
 “Huh?”
 
-The instant she gripped it tight, the haft of the ice warhammer shattered.—No, not just the haft; the entire thing broke apart.
+The instant she gripped it tight, the haft of the ice warhammer shattered. —No, not just the haft; the entire thing broke apart.
 
 The ice warhammer that had struck Madelline’s head was what had failed to withstand the hardness of its target. At the very instant Emilia’s eyes widened at that, the tips of Madelline’s claws shot up from below.
 
@@ -466,7 +466,7 @@ When she declared it in a loud voice, it really looked as though it had.
 
 Using the reprieve the ice Subarus had bought for her, Emilia donned big, thick-soled ice boots on both feet, planted both hands on the ground while she was still flying, and lined up both feet with the winged blade.
 
-Emilia knew it.—That her legs were just a little bit stronger than her arms.
+Emilia knew it. —That her legs were just a little bit stronger than her arms.
 
 “Hiyah, yaaah—!!”
 
@@ -638,7 +638,7 @@ Such hopes and wishes that Emilia harbored—
 
 “…Whose name is that?”
 
-“The name of the man who was supposed to become this dragon’s… husband.—That’s this dragon’s reason for fighting… all of it, mind.”
+“The name of the man who was supposed to become this dragon’s… husband. —That’s this dragon’s reason for fighting… all of it, mind.”
 
 —were betrayed by Madelline, who fought for the sake of something already lost.
 
@@ -682,6 +682,6 @@ Yet she could not rejoice that the same thing had not happened, either.
 
 Because—
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 With both white wings beating and clouds wrapped around its vast body, the colossal figure—the Cloud Dragon Mezoreia, summoned by Madelline Eschart—swooped down into the sky above the imperial capital.

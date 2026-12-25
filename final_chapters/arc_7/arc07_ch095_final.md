@@ -80,7 +80,7 @@ In their discerning eyes, Garfiel’s way of fighting had apparently shone with 
 
 While their consideration itself made his chest grow hot—
 
-“Sorry, but I’ve got somewhere I gotta go. This ain’t *Whipflock Comes Home*.—It’s that one.”
+“Sorry, but I’ve got somewhere I gotta go. This ain’t *Whipflock Comes Home*. —It’s that one.”
 
 Jerking his chin, Garfiel pointed toward the white Dragon reigning in the distant sky.
 
@@ -198,7 +198,7 @@ Shrugging his slender shoulders, the old man showed his white teeth in a broad g
 
 His demeanor showed not the slightest concern for the threat he had just leveled at the insurgents moments ago. Yet everyone present was made to understand by sheer instinct that that threat was neither a bluff nor anything of the sort.
 
-Garfiel, too, understood.—Just who the old man before his eyes was.
+Garfiel, too, understood. —Just who the old man before his eyes was.
 
 “Olbart Dunkelken… the Wicked Elder, huh.”
 
@@ -322,7 +322,7 @@ His motion to hurl the body into the ground stalled, and Garfiel’s lips trembl
 
 In that split second—
 
-“Listen, fella, why d’you think there are fifty or more Second Generals and only a measly nine First Generals?—It’s ’cause we’re strong as hell, y’know.”
+“Listen, fella, why d’you think there are fifty or more Second Generals and only a measly nine First Generals? —It’s ’cause we’re strong as hell, y’know.”
 
 The voice and the impact blasted straight through Garfiel’s head as if piercing it from both left and right.
 
@@ -352,7 +352,7 @@ Indeed, when that treasured sword fulfilled its true purpose, its radiance grew 
 
 From below to above, from the earth to the sky, the tip of the Yang Sword was swept up to intercept the tremendous conflagration plummeting straight down upon them.
 
-In a split second, the mighty flames filling their vision vanished into thin air.—They were not cleaved apart. Quite literally, they vanished as though they had never existed at all.
+In a split second, the mighty flames filling their vision vanished into thin air. —They were not cleaved apart. Quite literally, they vanished as though they had never existed at all.
 
 “The Yang Sword burns what I wish to burn, and cuts what I wish to cut.”
 
@@ -436,7 +436,7 @@ Thereupon, straight ahead of the advancing Priscilla, the slowly trembling earth
 
 Yorna’s *Soul Marriage Art* acted upon inorganic matter as well.
 
-Its power, however, was proportional to the strength of her attachment and the time she had spent with what she wanted to affect. For that reason, she had harbored anxiety.—Just how much could she love the earth where she had spent time with the man she loved?
+Its power, however, was proportional to the strength of her attachment and the time she had spent with what she wanted to affect. For that reason, she had harbored anxiety. —Just how much could she love the earth where she had spent time with the man she loved?
 
 Yet the result was right before their eyes.
 
@@ -478,7 +478,7 @@ Yorna kicked skyward with her long leg, striking with the thick sole of a shoe s
 
 In time with Yorna’s kick, Priscilla too swung the raised Yang Sword straight down. From above and below, Arakiya was caught between the blows of two generations, mother and daughter.
 
-In perfect sync, they delivered two strikes so fine they could have congratulated themselves. The strikes met.—Yes, they met.
+In perfect sync, they delivered two strikes so fine they could have congratulated themselves. The strikes met. —Yes, they met.
 
 “—Hk!?”
 
@@ -574,7 +574,7 @@ Yorna followed it with her gaze. Beyond the tip of the Yang Sword, Arakiya rose 
 
 The Spirit Eater was said to take on the nature of the spirits she devoured and harbor their power within her body—a rare ability whose true workings remained unknown. Yet the ways its powers could be extended were astonishing.
 
-Even now, by what principle had her physical body turned into light?—Thinking that far, Yorna realized it.
+Even now, by what principle had her physical body turned into light? —Thinking that far, Yorna realized it.
 
 The Yang Sword was a treasured sword that cut what one wished to cut and could reach all things in creation, yet—
 
@@ -674,7 +674,7 @@ When he chased too deeply after the *voices* he could hear, he nearly lost sight
 
 Needless to say, the *voice* with which Otto was conversing with Petra as a matter of course was the correct answer, yet if he lost sight of that correct answer, Otto would likely lose human language itself.
 
-If he stopped recognizing the *voice* closest to him, Otto would have to keep his channels open forever to talk to anyone.—And if that happened, it was easy to foresee a future in which he eventually mistook even the mere sound of the wind or the rustling of clothes for *voices* and lost his sanity.
+If he stopped recognizing the *voice* closest to him, Otto would have to keep his channels open forever to talk to anyone. —And if that happened, it was easy to foresee a future in which he eventually mistook even the mere sound of the wind or the rustling of clothes for *voices* and lost his sanity.
 
 “If that happened, I suppose I too would join the ranks of those who lost their lives because of their own Divine Protection, just like so many past holders of this same Divine Protection…”
 
@@ -720,7 +720,7 @@ However—
 
 “With E-Emilia-nee-sama, malice just doesn’t exist!”
 
-“I know that. Besides, even if Emilia-sama hadn’t gone and done that, the response from the second apex was quite poor from the very start.—Likely because living creatures are terrified of the dragonkin.”
+“I know that. Besides, even if Emilia-sama hadn’t gone and done that, the response from the second apex was quite poor from the very start. —Likely because living creatures are terrified of the dragonkin.”
 
 Petra had put it just right. Saying malice did not exist in Emilia went further than saying she had none.
 
@@ -916,7 +916,7 @@ Catching his footing and looking behind him, he saw Medium gripping a machete fa
 
 And then—
 
-“—Messed up, messed up. I meant to finish you all off in one go with that, but…”
+“—My mistake, my mistake. I meant to finish you all off in one go with that, but…”
 
 The man facing Medium grumbled those words—a white Dragon had appeared on the battlefield, and in that extraordinary situation he was the only one besides Otto who had deliberately ignored its presence.
 

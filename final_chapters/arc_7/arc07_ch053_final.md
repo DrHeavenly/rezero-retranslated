@@ -172,7 +172,7 @@ Immediately after, hearing a spine-chilling voice, Subaru reflexively raised his
 
 Within Subaru’s wide-open field of vision, shuriken thrown by a grinning Olbart were surging toward Subaru and Louis along irregular trajectories.
 
-Gleaming dull and sharp, every single one of the *shinobi*’s hidden weapons was aimed squarely at their vital points.
+Gleaming dull and sharp, every single one of the shinobi’s hidden weapons was aimed squarely at their vital points.
 
 “Hih.”
 
@@ -202,7 +202,7 @@ Tracing a wide spiral across the entire roof with Olbart at the center, the ring
 
 And then—
 
-“Show me a *shinobi*’s technique for escaping a place with no gaps at all, won’t you?”
+“Show me a shinobi’s technique for escaping a place with no gaps at all, won’t you?”
 
 Before she even finished speaking, Yorna’s outstretched hand clenched tight.
 
@@ -228,7 +228,7 @@ As the wreckage of tiles crumbled with a loud clatter, peeking his face out from
 
 Waving his hand lightly, the eccentric old man said “Yo” with a grin of pure malice,
 
-“That’s a *shinobi*’s technique for slipping out of a spot with no gaps. Satisfied?”
+“That’s a shinobi’s technique for slipping out of a spot with no gaps. Satisfied?”
 
 “—. Even old and rotten, you are still one of the Nine Divine Generals, are you?”
 
@@ -452,7 +452,7 @@ Before she could act on her decision about the flying arm, a blast of wind erupt
 
 Literally, a tremendous gale erupted from it, slicing Yorna’s kimono apart.
 
-“Basic *shinobi* stuff. Get ’em hesitating between right and left, and you go up.”
+“Basic shinobi stuff. Get ’em hesitating between right and left, and you go up.”
 
 “What an insolent… Elder you are…!”
 
@@ -472,7 +472,7 @@ The blast from right beside her engulfed Yorna and sent her flying. At the sight
 
 Both the hole he had fallen through and the arm he had cut off and thrown away—he rigged traps into everything and used them all.
 
-Ever since he’d equated *shinobi* with ninja, Subaru had thought he would be an outrageously troublesome opponent. He had thought so, yet he had never imagined he would be *this* *wicked*.
+Ever since he’d equated shinobi with ninja, Subaru had thought he would be an outrageously troublesome opponent. He had thought so, yet he had never imagined he would be *this* *wicked*.
 
 Subaru shuddered in terror, and almost in the same instant Olbart turned around.
 
@@ -888,7 +888,7 @@ And squeezing Louis’s hand tighter and tighter—in an instant, the world chan
 
 As the target he had meant to kill with his shuriken vanished, Olbart let out a cry of astonishment.
 
-A move that broke the rules, beyond Olbart’s understanding, that the cautious *shinobi* had no way of seeing coming. Only the very first use of this teleportation, which he adapted to from the second time onward, was the sole way to outwit Olbart.
+A move that broke the rules, beyond Olbart’s understanding, that the cautious shinobi had no way of seeing coming. Only the very first use of this teleportation, which he adapted to from the second time onward, was the sole way to outwit Olbart.
 
 And Subaru, who had made the jump with Louis’s teleportation—
 
@@ -984,7 +984,7 @@ As Yorna spoke quietly, her gaze dropped another notch toward Olbart.
 
 It was nothing complicated. Olbart had simply plopped down cross-legged right where he stood. With Subaru still clinging to his back, Olbart bared his teeth in a grin,
 
-“Ka-ka-kakka! Anyone can see I lost, right? If I went so far as to say winning and losing don’t matter, I wouldn’t be a *shinobi* anymore—just a brute beast.”
+“Ka-ka-kakka! Anyone can see I lost, right? If I went so far as to say winning and losing don’t matter, I wouldn’t be a shinobi anymore—just a brute beast.”
 
 After saying that, Olbart slapped his knee with his hand and looked up at the sky with an “I lose, I lose!”
 

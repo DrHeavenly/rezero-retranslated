@@ -544,11 +544,11 @@ Standing there was—
 
 “Whoa, whoa, whoa—you take one look at me and the very first thing out of your mouth is ‘a mask’? Isn’t that a bit too literal, too plain, too straight-off-the-eyeballs? Give it a little more flair! Pick your words with passion, with ardor, like you’re trying to woo the woman of your dreams, I say! Kuhahahahaha!”
 
-Laughing uproariously with his whole frame shaking was a man—and beyond the fact that he was tall, nothing else could be told about him. Because he was draped head to toe in black attire, with a jester-like mask covering his face.
+Laughing uproariously with his whole frame shaking was a man—and beyond the fact that he was tall, nothing else could be told about him. Because he was draped head to toe in black attire, with a clown-like mask covering his face.
 
-Floating pale in the gloom, the white jester mask threw his abnormality into stark relief.
+Floating pale in the gloom, the white clown mask threw his abnormality into stark relief.
 
-His speech, his manner, the vicious gleam of the eyes staring through the mask—a mere five seconds of contact was enough to understand immediately. —This jester-mask guy was bad news.
+His speech, his manner, the vicious gleam of the eyes staring through the mask—a mere five seconds of contact was enough to understand immediately. —This clown-mask guy was bad news.
 
 And as if to prove it—
 

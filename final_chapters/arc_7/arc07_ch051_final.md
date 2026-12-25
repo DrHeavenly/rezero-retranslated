@@ -28,7 +28,7 @@ Wrapped inside that bundle were round, black objects about the size of golf ball
 
 “What are those…?”
 
-“They’re called ration pills—portable food for us *shinobi*. Just one of these’ll keep your belly full for a whole day, and keep both your head and body running smooth too. Though the taste is the absolute worst.”
+“They’re called ration pills—portable food for us shinobi. Just one of these’ll keep your belly full for a whole day, and keep both your head and body running smooth too. Though the taste is the absolute worst.”
 
 Pinching a ration pill from atop the bundle between his fingers, Olbart gave it a shake to show it off.
 
@@ -36,9 +36,9 @@ By the looks of it, it was emergency food with zero regard for flavor. It might 
 
 Rolling it across his palm, Olbart said,
 
-“Since I’ve been working as a *shinobi* since I was young, naturally, I’ve been stuck with these things since I was young too. And every time I ate one on a job, I used to think to myself: just like the important old geezers back in the village, I wanna hurry up and retire so I can live a life where I don’t gotta eat stuff like this.”
+“Since I’ve been working as a shinobi since I was young, naturally, I’ve been stuck with these things since I was young too. And every time I ate one on a job, I used to think to myself: just like the important old geezers back in the village, I wanna hurry up and retire so I can live a life where I don’t gotta eat stuff like this.”
 
-“…Then why don’t you just do that? You said you’re the head of the *shinobi* village, Olbart-san, so aren’t you important?”
+“…Then why don’t you just do that? You said you’re the head of the shinobi village, Olbart-san, so aren’t you important?”
 
 “Yeah, that’s right. I outrank those old geezers who used to boss me around, and I’m stronger than ’em now too… but for some reason I’m still eating these things even now.”
 
@@ -244,7 +244,7 @@ Still sitting on the roof, Olbart deftly kept one eye focused on Yorna while tur
 
 “H-how are you doing that…?”
 
-“Ka-ka-kakka! Body control is the most basic of basics for a *shinobi*. Right hand and left hand, right foot and left foot—if you can’t do different things with each of ‘em, you can’t cut it as a *shinobi*. So?”
+“Ka-ka-kakka! Body control is the most basic of basics for a shinobi. Right hand and left hand, right foot and left foot—if you can’t do different things with each of ‘em, you can’t cut it as a shinobi. So?”
 
 “Eh?”
 
@@ -394,7 +394,7 @@ Of course, it was strange enough in the first place that it had managed to serve
 
 “What an interesting trick you pull. I’d sure love to write that one down in a book of techniques for posterity.”
 
-“Regrettably, it is a secret art that cannot be imitated by a *shinobi* incapable of loving anyone.”
+“Regrettably, it is a secret art that cannot be imitated by a shinobi incapable of loving anyone.”
 
 The instant Olbart broke through the smoke, Yorna’s figure appeared right beside him.
 
@@ -494,7 +494,7 @@ What she manipulated was neither fire, nor ice, nor wind, nor earth, but the par
 
 “Gaaah, you really are a pain in the neck, girl. So this is that, huh? The magic trick Cecilus and Araki were talking about. How the heck are you pulling it off?”
 
-“I believe I told you already. A secret art impossible for a *shinobi* incapable of loving others… Though I may not look it, I am a woman who treats things with great care, you see.”
+“I believe I told you already. A secret art impossible for a shinobi incapable of loving others… Though I may not look it, I am a woman who treats things with great care, you see.”
 
 Smiling, Yorna held the *kiseru* between her lips and brought her newly freed hands together in two sharp claps.
 

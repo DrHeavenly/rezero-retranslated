@@ -2,9 +2,9 @@
 
 With a sword in one hand and a bundle tucked under his other arm, he slowly pushed open the door in front of him.
 
-He made no move to kick the door down or hack it off its hinges. He had to avoid making unnecessary noise that might provoke any zombies lurking inside—or draw attention from the surrounding streets.
+He made no move to kick the door down or hack it off its hinges. He had to avoid making unnecessary noise that might provoke any corpse soldiers lurking inside—or draw attention from the surrounding streets.
 
-If it were merely rank-and-file Imperial soldiers turned into zombies, that would be one thing, but he had no desire to end up clashing with a skilled zombie—especially while carrying cargo he couldn’t afford to drop.
+If it were merely rank-and-file Imperial soldiers turned into corpse soldiers, that would be one thing, but he had no desire to end up clashing with a skilled corpse soldier—especially while carrying cargo he couldn’t afford to drop.
 
 “————”
 
@@ -16,7 +16,7 @@ Sure enough, when he checked the back room, two corpses lay collapsed one atop t
 
 Inside a private house facing the main avenue lay the bodies of an elderly woman and a man.
 
-The culprit had to be the zombie he had cut down right in front of the house moments ago. The only reason the blade in its hand had been slick with blood was that it had just finished making these corpses.
+The culprit had to be the corpse soldier he had cut down right in front of the house moments ago. The only reason the blade in its hand had been slick with blood was that it had just finished making these corpses.
 
 The victims were probably mother and son. Unfortunately, their final expressions were hardly peaceful enough for him to compare their features. The old woman lay in bed, and beside the man, who had collapsed as though to cover her, lay a broken sword.
 
@@ -44,7 +44,7 @@ Yes, he was asking himself a question whose answer was obvious. In the end, he w
 
 Suddenly, an absurdly loud voice rang out from outside the building, and he snapped his head toward the window.
 
-The flushed face of the man off on his own errand rose behind his eyelids, and at the sheer recklessness of bellowing at the top of his lungs in this city crawling with zombies, he felt his drunkenness drain right out of him.
+The flushed face of the man off on his own errand rose behind his eyelids, and at the sheer recklessness of bellowing at the top of his lungs in this city crawling with corpse soldiers, he felt his drunkenness drain right out of him.
 
 Drink after drink, he had tried to drown things out in intoxication, yet the crushing weight of reality still hammered at his skull as he clicked his tongue, walked over to the window, and peered outside.
 
@@ -66,7 +66,7 @@ As his hungover head throbbed with a fresh ache that had nothing to do with alco
 
 The two idiots kept making a scene out on the main avenue without a care for who might see them.
 
-If he left them there to be swallowed up by a surging horde of zombies, they would only have themselves to blame, yet Heinkel had no intention of getting dragged into the mess—so he hurriedly called them inside.
+If he left them there to be swallowed up by a surging horde of corpse soldiers, they would only have themselves to blame, yet Heinkel had no intention of getting dragged into the mess—so he hurriedly called them inside.
 
 And when he brought the pair into the house, an unexpected bonus came trailing in with them.
 
@@ -250,7 +250,7 @@ Al’s voice jumped at the unexpected reveal, and Heinkel was hit with much the 
 
 On the way here, Rowan had told him only that the man was an important personage, leaving Heinkel to haul him around like hand luggage without another scrap of information.
 
-Depending on how things had gone, he might well have carelessly used that piece of hand luggage as a shield against a zombie’s attack.
+Depending on how things had gone, he might well have carelessly used that piece of hand luggage as a shield against a corpse soldier’s attack.
 
 “Which means, even if one of ’em is shrunken, we’ve got two First Generals standing right here together. I’d love to say that’s an unexpected ray of hope, except…”
 

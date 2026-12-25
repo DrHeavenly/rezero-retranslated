@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T22:43:10.642732+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch054_jp.md",
+  "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+  "final_path": "final_chapters/arc_9/arc09_ch054_final.md",
+  "output_sha256": "168afb8c21db1101165075f36859e5c37fca534292e10b5be59ed6515ab96e06",
+  "reference_sha256": "30e2ea182b371fae4486c8d239594e00473965d86b438df6783d0007a50aa826",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch054",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "3f95eec88854223d2e9783ffccf94a3b56d72034b4a9e4c4c9900d6c1460ebb5",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_112f10850c272477",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T07:14:17.163176+00:00",
+      "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+      "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
+      "output_sha256": "112be2ce82e14ffe01e59e63aea9eba8e968443e33ef8b5d322b94baf506a875",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-a1049c73",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T22:43:05.943901+00:00",
+      "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+      "reference_sha256": "30e2ea182b371fae4486c8d239594e00473965d86b438df6783d0007a50aa826",
+      "draft_sha256": "dfe0e4cf4d19a2c797e15c8a854b85458c2b487d12851504dcd1b54b6e38311e",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "168afb8c21db1101165075f36859e5c37fca534292e10b5be59ed6515ab96e06",
+      "report_sha256": "784df8c0ba5e05c7effc98126b629e54f8bbe5d5c7790d7066875aebc170b85a",
+      "changes_reported": 113,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "dfe0e4cf4d19a2c797e15c8a854b85458c2b487d12851504dcd1b54b6e38311e",
+      "prior_receipt_sha256": "7a3258f4d806771f6540728c0fffb78d1ec90e7e09a487b71fe5ee45a77fe513",
+      "prior_run": "translations/work/arc09-ch054-neon-tasks-resume-20261123",
+      "checker_skipped": true
+    }
+  }
+}

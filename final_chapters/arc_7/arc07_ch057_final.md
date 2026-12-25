@@ -24,13 +24,13 @@ There is no reason for me to be trapped here, floating with my head and limbs cu
 
 Then there is no reason I have to be here in the first place, is there?
 
-“—I love you.”
+*“—I love you.”*
 
 Every time that thought crosses my mind, I hear a faint voice that stops my thoughts short.
 
 A voice that is hard to hear, whether because it is hoarse or simply far away. But it is an urgent voice, one that makes me instinctively want to listen closely, to turn my head toward it and hear what it says.
 
-“—I love you. I love you. I love you.”
+*“—I love you. I love you. I love you.”*
 
 Every time I hear it, the thoughts I was having are reset, brought back to zero.
 
@@ -38,7 +38,7 @@ I cannot even tell which would be right, calling it a nuisance or saying it cann
 
 But as it happens over and over, a new problem begins to take shape: is there something I can do about how far away that voice is?
 
-“—I love you. I love you. I love you. I love you. I love you.”
+*“—I love you. I love you. I love you. I love you. I love you.”*
 
 As though to interrupt even that thought, the faint, pleading voice calls out more and more often.
 
@@ -154,7 +154,7 @@ But faced with Al’s astonished stare, Olbart merely shrugged, unperturbed. “
 
 Olbart’s philosophy was something bloody and unshakable, a blend of Vollachia’s brutal iron-and-blood code and the lifetime he had survived as a shinobi.
 
-It was something Al, an outsider, could never change, whatever he said.—No, most likely there was no one but Olbart himself who had any say in the way Olbart thought.
+It was something Al, an outsider, could never change, whatever he said. —No, most likely there was no one but Olbart himself who had any say in the way Olbart thought.
 
 He must never let another person control his life, never let them twist it.
 
@@ -162,7 +162,7 @@ That was precisely why the man named Olbart Dunkelken reigned supreme as the str
 
 His title of First General, his position as head of the shinobi, and his sense of duty to protect the emperor carried no weight with him.
 
-He was not free. He was lawless.—One of the greatest *outlaws* in the world. That was what he truly was.
+He was not free. He was lawless. —One of the greatest *outlaws* in the world. That was what he truly was.
 
 That way of thinking could not be shifted. Could not be shaken. By anyone.
 
@@ -196,7 +196,7 @@ Perhaps Olbart discerned Al’s desperate expression—hidden by his face coveri
 
 Al squeezed his eyes shut, taking in what Olbart had told him.
 
-He had known it, but Natsuki Subaru was beneath that black shadow.—No, Natsuki Subaru was at the center of it all.
+He had known it, but Natsuki Subaru was beneath that black shadow. —No, Natsuki Subaru was at the center of it all.
 
 Then, then Al had to lift his head, even if it meant cracking his back teeth.
 
@@ -206,7 +206,7 @@ If Natsuki Subaru was there, Aldebaran had to go there.
 
 “Yeah, I did. That’s what I think.”
 
-“Well, I don’t agree. Old man, the way you live isn’t wise. It’s underhanded.—I don’t wanna be an underhanded adult.”
+“Well, I don’t agree. Old man, the way you live isn’t wise. It’s underhanded. —I don’t wanna be an underhanded adult.”
 
 There was a loud thump.
 
@@ -268,7 +268,7 @@ And then—
 
 “How do you plan to take on somethin’ you couldn’t beat even if you tried ten thousand times?”
 
-“Shut up, you old bastard.—I’ll go die a million times if I have to.”
+“Shut up, you old bastard. —I’ll go die a million times if I have to.”
 
 ***
 
@@ -314,7 +314,7 @@ Then Abel called past Medium once again. “Taritta.” Taritta’s shoulders ju
 
 “Th-the gist…?”
 
-“The foretelling of the Empire’s destruction, of course. You knew of it.—That is why you tried to take my life in the Buddheim Jungle, I presume.”
+“The foretelling of the Empire’s destruction, of course. You knew of it. —That is why you tried to take my life in the Buddheim Jungle, I presume.”
 
 “——!”
 
@@ -322,7 +322,7 @@ As Abel folded his arms and stated it without emotion, Taritta’s cheeks stiffe
 
 The shock of being called a *Stargazer* had almost obscured it, but the fact Abel had pointed out just before that was something she could not possibly have missed, either.
 
-He had said it, unmistakably.—He had called Taritta the hunter in the jungle.
+He had said it, unmistakably. —He had called Taritta the hunter in the jungle.
 
 He had asked whether she regretted failing to finish him off.
 
@@ -426,7 +426,7 @@ The moment she saw it bearing down on them, all extraneous thoughts vanished fro
 
 The accusations of a moment ago were swept aside. Taritta moved as her instincts demanded, scooping up Medium in front of her, slinging Abel over her shoulder, and leaping straight back.
 
-With that leap, she tried to get beyond the huge black arm’s reach.—But it was not enough.
+With that leap, she tried to get beyond the huge black arm’s reach. —But it was not enough.
 
 They would be caught by the descending fingertips, helplessly taken from this world, every last bit of them.
 
@@ -466,7 +466,7 @@ Released from her arms, Medium and Abel also alighted on the ground. The three l
 
 As Medium looked frantically around, Abel answered with a jerk of his chin.
 
-In the direction he indicated, the kimono-clad woman who had delivered that powerful blow was leaping about, pursued by the raging shadow.—So that was Yorna Mishigure.
+In the direction he indicated, the kimono-clad woman who had delivered that powerful blow was leaping about, pursued by the raging shadow. —So that was Yorna Mishigure.
 
 The power of a transcendent, worthy of a place among the Nine Divine Generals.
 
@@ -558,7 +558,7 @@ Every night, that nightmare urged her not to forget, making Taritta envision the
 
 Even at those words, all Taritta could do was let her gaze wander.
 
-Abel had said the *Stargazers* were connected to one another, but Taritta was an exception.—No, even calling her an exception was wrong. The very premise was different.
+Abel had said the *Stargazers* were connected to one another, but Taritta was an exception. —No, even calling her an exception was wrong. The very premise was different.
 
 So the idea that Taritta might know of another *Stargazer*…
 
@@ -596,4 +596,4 @@ Murmuring those words, Abel let a faint sound rise in his throat and exhaled bri
 
 To Taritta, who could not see his expression, it sounded as though he had laughed.
 
-“Then there is no reason to stumble along the way.—You shall be removed from the board, interloper.”
+“Then there is no reason to stumble along the way. —You shall be removed from the board, interloper.”

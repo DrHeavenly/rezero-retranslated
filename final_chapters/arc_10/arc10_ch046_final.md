@@ -246,7 +246,7 @@ If so, then the men of House Astrea were—
 
 Heinkel spoke of his own feat as though he genuinely despised it.
 
-It wasn’t false modesty; his manner showed he truly believed it. Yet Subaru knew that Clarissa the Breaker was a formidable enemy who had repeatedly given Six Tongues trouble. He was skeptical of Heinkel’s self-assessment.
+It wasn’t false modesty; his manner showed he truly believed it. Yet Subaru knew that Clarissa the Breaker was a formidable enemy who had repeatedly given the Six Tongues trouble. He was skeptical of Heinkel’s self-assessment.
 
 At this rate, Heinkel would probably credit Garfiel with the whole fight against the Cloud Dragon back in Vollachia too—
 

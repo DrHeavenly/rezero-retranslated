@@ -24,7 +24,7 @@ From the perspective of a man who had fulfilled the role of a General as a Secon
 
 He had likely never once imagined finding himself in a position where he had to take that imperial capital by assault and strike down the figure on the throne who, after a fashion, called himself Emperor.
 
-“However, the situation will not wait for your whining to subside.—No, that is not limited to you alone. No matter who one may be, time alone passes equally.”
+“However, the situation will not wait for your whining to subside. —No, that is not limited to you alone. No matter who one may be, time alone passes equally.”
 
 “Lord Abel…”
 
@@ -60,7 +60,7 @@ That depended, however, on the water opening their eyes instead of closing them 
 
 “There will be no participation from First General Goz or First General Groovy. That is your assessment, is it not?”
 
-“Goz Ralphon will take no part, whether he is alive or dead, and Groovy Gamlet’s participation depends on whether he has been recalled from the west, though the latter is difficult to move. Neither side has engineered the uncertainty around what is happening in the west.—Though it reeks.”
+“Goz Ralphon will take no part, whether he is alive or dead, and Groovy Gamlet’s participation depends on whether he has been recalled from the west, though the latter is difficult to move. Neither side has engineered the uncertainty around what is happening in the west. —Though it reeks.”
 
 In the opening move of the coup d’état, Goz had resisted in order to let Abel escape as he was driven from the imperial capital; his whereabouts since had remained completely unknown, and the probability that he had died was high.
 
@@ -434,9 +434,9 @@ There was no way this clever girl had missed the slight trembling of that tightl
 
 Amid the first war she had ever laid eyes upon, a battlefield in which people precious to her were caught up, and where the safety of the companions they had sent off hung in the balance, Petra too shared the same wish to do something herself.
 
-He would honor that wish.—Play the cards you can play while you can play them. Like a merchant.
+He would honor that wish. —Play the cards you can play while you can play them. Like a merchant.
 
-“Petra-chan, please lend me a hand.—I will take control of this battlefield’s channel.”
+“Petra-chan, please lend me a hand. —I will take control of this battlefield’s channel.”
 
 “*We* will take control!”
 

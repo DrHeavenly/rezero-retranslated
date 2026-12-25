@@ -34,13 +34,13 @@ In the southern reaches of the Vollachian Empire, in the innermost depths of the
 
 No one knew just who on earth had first begun thinking of taking those unidentified creatures into themselves.
 
-In the view of the learned, it was likely an heretical art discovered by abnormal individuals seeking principles beyond the ordinary—such as curse-casters or *shinobi*—in order to obtain power unattainable through commonplace techniques.
+In the view of the learned, it was likely an heretical art discovered by abnormal individuals seeking principles beyond the ordinary—such as curse-casters or shinobi—in order to obtain power unattainable through commonplace techniques.
 
 In any case, to those people, the insect-cage folk were merely a byproduct.
 
 Those who placed inscrutable *insects* into their bodies and desired symbiosis with postnatally acquired power were the ancestors of the insect-cage folk, and that madness had been passed down in an unbroken pulse to the present day.
 
-Let us return to the subject.—The custom was to wait until the age of twelve for the ritual in which a member of the insect-cage folk placed an *insect* into themselves for the first time.
+Let us return to the subject. —The custom was to wait until the age of twelve for the ritual in which a member of the insect-cage folk placed an *insect* into themselves for the first time.
 
 Until that age, they tempered mind and body to become a vessel suitable for receiving an *insect*, and upon facing the actual ritual, they were accepted as the *insect*’s host and duly reached the moment of hatching.
 
@@ -194,7 +194,7 @@ Precisely for that reason, in battle, unleashing one’s greatest firepower, one
 
 Of course, Kafma was no exception to that rule, treating his enemies to his maximum firepower and combat skills right from the start.
 
-It ought to have been the same for Garfiel.—And because it ought to have been, this defied all reason.
+It ought to have been the same for Garfiel. —And because it ought to have been, this defied all reason.
 
 Even given the circumstance of his beast transformation, for his power and speed to rise right in the middle of fighting—
 
@@ -328,7 +328,7 @@ That he was a monster everywhere, that in the end it was an inescapable destiny�
 
 However—
 
-“—Come on up, Third General Kafma! Let us give all our strength together in service of His Excellency! Come now, you needn’t think so hard about it. Like you, we are a whole pack of monsters ourselves!”
+*“—Come on up, Third General Kafma! Let us give all our strength together in service of His Excellency! Come now, you needn’t think so hard about it. Like you, we are a whole pack of monsters ourselves!”*
 
 The words of the large man who had laughed so heroically in a booming voice had been a blessing from heaven to Kafma.
 
@@ -434,7 +434,7 @@ Mustering the remaining strength of every *insect* inside his body, Kafma pinned
 
 With briars poured in through his mouth, the golden-furred great tiger had swollen to the verge of bursting. Just before he could explode, the pressure from the briars rapidly fell away.
 
-Why?—Because an escape route had opened for the briars inside him.
+Why? —Because an escape route had opened for the briars inside him.
 
 Garfiel’s sharp claws tore his own abdomen open sideways, and from that gaping wound, the briars spilled out.
 
@@ -490,7 +490,7 @@ After giving his split mouth a quick patch-up, Garfiel stared down fixedly at hi
 
 A sudden fierce battle and, honestly, taking enough of a beating that it wouldn’t have been strange if he had died—yet the countless wounds across his entire body had closed up, and the throbbing pain was only a lingering echo.
 
-He also felt that even in beast form, he had managed to stay fairly calm and keep fighting. Thanks to that, his recovery from his wounds had been fast.—Was that really all it was?
+He also felt that even in beast form, he had managed to stay fairly calm and keep fighting. Thanks to that, his recovery from his wounds had been fast. —Was that really all it was?
 
 “…Am I gettin’ stronger?”
 

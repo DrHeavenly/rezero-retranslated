@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch026_jp.md",
   "source_sha256": "85df5763b6ddf8d5297317ef2f352572207bda092256d71bdd05a61e69a280db",
   "final_path": "final_chapters/arc_8/arc08_ch026_final.md",
-  "output_sha256": "9dd69d606b8d9196a9693fc39ad9dff0aa0e20178f2df691cbcaefbe6768f690",
+  "output_sha256": "68b1fc2b65a38e350eb718c054c8e73d4fb8697846571b5f6ed5c8f95b5e4b64",
   "reference_sha256": "077ab81464ea99e3691ad18939a4567aa4cf3035fa9e1c168b7bdb2910e39b8a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,32 @@
       "prior_receipt_sha256": "cbb95a4d234555e9412a85623f2565b6362e616c21bddfbe5e8a96410b82b3e2",
       "prior_run": "translations/work/arc08-ch026-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9dd69d606b8d9196a9693fc39ad9dff0aa0e20178f2df691cbcaefbe6768f690",
+      "output_sha256": "68b1fc2b65a38e350eb718c054c8e73d4fb8697846571b5f6ed5c8f95b5e4b64",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        17,
+        19,
+        22,
+        45,
+        46,
+        265,
+        268,
+        272
+      ],
+      "findings": [
+        "屍人 is “corpse soldier”, not “undead” or “zombie”",
+        "飛竜 is “flying dragon”, not “wyvern”"
+      ],
+      "prior_receipt_sha256": "3e0bc27a859ac135100f7d8526ebee75b0ff1e2a3f68db0624fed35ab7aa1f0e"
+    }
+  ]
 }

@@ -258,7 +258,7 @@ If it truly mattered to him, he ought to be able to reach for it by any means ne
 
 Maybe it was all just the dregs of a deluded obsession, and Heinkel himself was nothing but an empty—
 
-“*—Sooo cute! Heinkel-san!*”
+*“—Sooo cute! Heinkel-san!”*
 
 In that instant, the clear voice chiming in a corner of his mind shook Heinkel’s very soul.
 

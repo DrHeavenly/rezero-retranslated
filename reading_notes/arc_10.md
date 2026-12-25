@@ -586,7 +586,7 @@ the 王弟's daughter who vanished fifteen years ago. The raw stopped at 「そ�
     watches the light and the girl making it and says the arc's opening thesis:
     **「――これから忙しくなるぞ。なにせ、一年半も出遅れてるんだから、な」** l.671
 - **cast** — Subaru, Emilia, Beatrice, Rem, Filoere, Tiga, three unnamed children; Crusch, Reinhard,
-  Sakura, Kachua named offstage. **First naming anywhere: ルシアン l.505 (corpus hapax).** Voices:
+  Sakura, Katya named offstage. **First naming anywhere: ルシアン l.505 (corpus hapax).** Voices:
   **フィルオーレ** — わたくし, 「教典にもこうあるわ」 as the invariant lead-in, and the plain-form →
   ですます self-correction confirmed a third time (l.85). Her exclamations are all monosyllables:
   「うっ」「おうっ」「ぐっ」「げげ」「あいた」. **ティーガ** — 俺, unhurried, wins every exchange, and

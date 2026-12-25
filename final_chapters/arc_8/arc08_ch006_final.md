@@ -98,11 +98,11 @@ Whether there really hadn’t been any way to make things work.
 
 “If you kill me here, how are you gonna deal with the zombies…”
 
-“You just don’t know when to give up. Long as I get out of the imperial capital, I’ll manage one way or another. Thanks to working with you pals, I got Kachua as far as the city walls. After that, I’m better off without you, pal.”
+“You just don’t know when to give up. Long as I get out of the imperial capital, I’ll manage one way or another. Thanks to working with you pals, I got Katya as far as the city walls. After that, I’m better off without you, pal.”
 
-“Why?! I have zero intention of hurting Kachua-san! I had zero intention of fighting you either! So why?!”
+“Why?! I have zero intention of hurting Katya-san! I had zero intention of fighting you either! So why?!”
 
-“—But you think you get to choose whether to save Kachua or not, don’t you, pal?”
+“—But you think you get to choose whether to save Katya or not, don’t you, pal?”
 
 “Huh…?”
 
@@ -112,7 +112,7 @@ Feeling as though ice water had been dumped over him by Todd’s accusation, Sub
 
 He didn’t know what that was supposed to mean.
 
-It didn’t even square with what Subaru was saying in the first place. Choice or no choice, Subaru had no intention of harming Kachua, so a false accusation like that was completely off base.
+It didn’t even square with what Subaru was saying in the first place. Choice or no choice, Subaru had no intention of harming Katya, so a false accusation like that was completely off base.
 
 Even so, Subaru’s thoughts were dammed up short.
 
@@ -340,7 +340,7 @@ White-hot pain from the knife lodged in his leg tore through his body at breakne
 
 Nothing ever went the way Subaru wanted. Whenever Subaru felt a plus, Todd did something on the minus side. Whenever Subaru felt positive, Todd went and caused a problem on the negative side.
 
-First he saves Kachua, lends a hand rescuing Rem and the others, and teams up to take down a powerhouse zombie, and the next thing Subaru knows, Todd’s trying to kill him and tearing into him for the way he thinks, and on top of everything else, he’s a werewolf.
+First he saves Katya, lends a hand rescuing Rem and the others, and teams up to take down a powerhouse zombie, and the next thing Subaru knows, Todd’s trying to kill him and tearing into him for the way he thinks, and on top of everything else, he’s a werewolf.
 
 “Why the hell!”
 
@@ -492,7 +492,7 @@ Slender white fingers darted out with a strength unimaginable from their appeara
 
 “Hah!”
 
-she leaped with that sharp shout, kicking off the wall of a nearby building to vault even higher. Landing atop the building’s roof, Emilia held Subaru in her arms while he stammered “Huh? Huh? Huh?”, completely thrown by it, before comprehension finally caught up.
+With that sharp shout, she leaped, kicking off the wall of a nearby building to vault even higher. Landing atop the building’s roof, Emilia held Subaru in her arms while he stammered “Huh? Huh? Huh?”, completely thrown by it, before comprehension finally caught up.
 
 He could see why for himself. Below the building where Emilia had landed with him, a muddy torrent was ripping down the street with terrifying force, sweeping everything away and swallowing it all.
 
@@ -544,7 +544,7 @@ Neither an exhausted Subaru nor Emilia, who had started to step away, could stop
 
 Instead, a girl with pale-blue eyes ablaze with anger threw herself into the fray.
 
-“touch him—!!”
+“Don’t touch him—!!”
 
 Unleashed alongside that roar was an axe swung with every ounce of her strength.
 

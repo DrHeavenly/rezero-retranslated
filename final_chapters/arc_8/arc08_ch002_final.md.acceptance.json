@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch002_jp.md",
   "source_sha256": "97908f8f76f8d20cb35e72c4dc4996f8dcd77ca9770b1e57fb2b860f38e76e98",
   "final_path": "final_chapters/arc_8/arc08_ch002_final.md",
-  "output_sha256": "8cfa812fdb9e0ab4e634f411044f9eea85a4bfb79e7a907ef9d6893fb71bfc6b",
+  "output_sha256": "5fe88712391f6833fca18e75a0193d9ca7aa101af3e36ffb742317d63ad3d5dc",
   "reference_sha256": "4ca24a4eb28d2c8c35e936944caaadaa5b288150d4e420306989519ba3bd209d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,35 @@
       "prior_receipt_sha256": "e3aaeb1926ba3351ea9e9b9ca83168fcac47f51d155bc969d5b64a4eac37a54f",
       "prior_run": "translations/work/arc08-ch002-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8cfa812fdb9e0ab4e634f411044f9eea85a4bfb79e7a907ef9d6893fb71bfc6b",
+      "output_sha256": "5fe88712391f6833fca18e75a0193d9ca7aa101af3e36ffb742317d63ad3d5dc",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        18,
+        154,
+        226,
+        227,
+        229,
+        232,
+        242,
+        246,
+        248,
+        250,
+        255
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "カチュア is “Katya”"
+      ],
+      "prior_receipt_sha256": "506767b5ca2fcc72b0427080ed23ec02544c79688ce8701ef6c3b1439089d9de"
+    }
+  ]
 }

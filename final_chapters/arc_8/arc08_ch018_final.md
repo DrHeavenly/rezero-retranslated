@@ -20,7 +20,7 @@ It had betrayed the intentions of the Witch who devised the formula and utilized
 
 At the sight of the *enemy* floating overhead in the night sky, Roswaal caught his breath.
 
-Encountering a foe who had no business existing dealt no small shock to his psyche.—No, he might as well drop the brave front and admit it.
+Encountering a foe who had no business existing dealt no small shock to his psyche. —No, he might as well drop the brave front and admit it.
 
 It was a punishing, full-force blow that threatened to crack Roswaal’s very heart.
 
@@ -36,9 +36,9 @@ And yet—
 
 As she firmly extended her arm in midair, Sphinx murmured in a quiet voice.
 
-Her golden eyes and sickly, bloodless pale skin were unmistakably those of a zombie, yet she possessed a far more solid sense of self than any zombie Roswaal and the others had encountered thus far.
+Her golden eyes and sickly, bloodless pale skin were unmistakably those of a corpse soldier, yet she possessed a far more solid sense of self than any corpse soldier Roswaal and the others had encountered thus far.
 
-Finding out what accounted for the differences between zombies in who remembered their lives and who had a sense of self was another reason Roswaal and his companions had come here, but—it was a blunder.
+Finding out what accounted for the differences between corpse soldiers in who remembered their lives and who had a sense of self was another reason Roswaal and his companions had come here, but—it was a blunder.
 
 And a blunder some forty years in the making, at that.
 
@@ -62,25 +62,25 @@ If each had spoken to the person they expected to grow most emotional, it was be
 
 Digging into what Beatrice and Garfiel made of this could wait until later.
 
-“Not only does it speak, the air around it is different. That is a special zombie, yes?”
+“Not only does it speak, the air around it is different. That is a special corpse soldier, yes?”
 
 Unlike Roswaal and the others, Mizelda had no reason to freeze, and she narrowed her eyes.
 
 Tucking his chin in acknowledgment of her words, Roswaal spoke before Beatrice or Garfiel could say anything to Sphinx.
 
-“I hardly think it possible, yet are you telling me you survived as a zombie ever since the immediate aftermath of the Demi-Human War?”
+“I hardly think it possible, yet are you telling me you survived as a corpse soldier ever since the immediate aftermath of the Demi-Human War?”
 
-“That phrasing strikes me as somewhat incongruous. If *zombie* is the appropriate term, would *survived* not be inappropriate?”
+“That phrasing strikes me as somewhat incongruous. If *corpse soldier* is the appropriate term, would *survived* not be inappropriate?”
 
-“I see. So you have no intention of answering the question.—As good as ever at getting under people’s skin.”
+“I see. So you have no intention of answering the question. —As good as ever at getting under people’s skin.”
 
 “I was merely pointing out that the form of your question was inappropriate.”
 
 Her reply sounded as though she found the accusation unwarranted, yet Sphinx’s expression did not shift as she spoke.
 
-Originally a monster devoid of anything resembling emotion, she had grown colder still at heart now that she was a zombie. The very coldness of a corpse, one might say.
+Originally a monster devoid of anything resembling emotion, she had grown colder still at heart now that she was a corpse soldier. The very coldness of a corpse, one might say.
 
-Even so, the very fact that she possessed a zombie’s body filled Roswaal with an unbearable sense of wrongness.
+Even so, the very fact that she possessed a corpse soldier’s body filled Roswaal with an unbearable sense of wrongness.
 
 The replica formula created by Echidna, the Witch of Greed, used precisely the same mechanism as artificial spirits, whose bodies are made of mana.
 
@@ -188,7 +188,7 @@ Even her cooperating with Roswaal, toward whom she held plenty of complicated fe
 
 The two they were speaking of—Beatrice and Roswaal—had left the linked dragon carriage to join up with the unit conducting delaying tactics against the enemy force, taking on a certain investigation.
 
-Namely, determining the exact nature of the zombies.
+Namely, determining the exact nature of the corpse soldiers.
 
 “Checking with eyes that actually know magic whether the zombies are really being revived by that Sacrament of the Immortal King thing people keep mentioning… huh.”
 
@@ -292,7 +292,7 @@ At Julius’s remark, Emilia nodded, saying, “That’s right.”
 
 Given the height difference between them, she set her hands on Subaru’s shoulders from behind.
 
-“The old man who made Subaru all small seems to be on Abel’s side. He’s outside fighting the zombies right now, so once he gets back we’ll have to ask him—please turn Subaru back to normal. And once he does…”
+“The old man who made Subaru all small seems to be on Abel’s side. He’s outside fighting the *zombies* right now, so once he gets back we’ll have to ask him—please turn Subaru back to normal. And once he does…”
 
 “Uh~ actually, there’s something I gotta tell you guys about that.”
 
@@ -326,7 +326,7 @@ Nodding at the consideration, Subaru continued.
 
 “Mm, that seems to be true. There’s a girl named Tanza-chan, and she and Subaru’s other friends are all reaaally strong. They’re all fighting as hard as they can for us.”
 
-“And I’m lying to every single one of those friends.—Lying that I’m the Emperor’s son.”
+“And I’m lying to every single one of those friends. —Lying that I’m the Emperor’s son.”
 
 Even after Emilia’s confirmation, Julius’s eyes widened at what came next. Emilia, too, pressed a hand over her mouth as a soft “Ah” slipped out.
 
@@ -410,11 +410,11 @@ The moment Rem appeared, what had happened seconds ago popped clean out of Subar
 
 Having passed out alongside Emilia, Beatrice, and the rest after the commotion in the imperial capital, Subaru hadn’t had the time to sit down and talk with Rem properly yet.
 
-Right after clashing with Abel and passing along what needed to be told to Kachua, Subaru had left her in Rem’s care and gone straight into the strategy meeting.
+Right after clashing with Abel and passing along what needed to be told to Katya, Subaru had left her in Rem’s care and gone straight into the strategy meeting.
 
 Now that those talks had reached a pause, they were finally getting a real reunion.
 
-“How about Kachua-san? Has she calmed down?”
+“How about Katya-san? Has she calmed down?”
 
 “—. Given the circumstances, it will not be that simple. However, she wore herself out crying and fell asleep, so her older brother is at her side watching over her now.”
 

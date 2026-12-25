@@ -306,7 +306,7 @@ Having taken in the refugees evacuated from the imperial capital along with the 
 
 However—
 
-“—I, too, am beginning to understand the sensation known as hesitation. So long as there is a risk that you will be unable to demonstrate your true performance, it cannot be called appropriate. Reassignment is required.”
+*“—I, too, am beginning to understand the sensation known as hesitation. So long as there is a risk that you will be unable to demonstrate your true performance, it cannot be called appropriate. Reassignment required.”*
 
 The caster who had raised Balleroy—the *Witch* who called herself Sphinx—had said that and decided to keep Balleroy stationed in the imperial capital. Rather than consideration for Balleroy, it had felt more like a desire to confirm a sensation that had sprouted within her for the first time, a taste she did not know.
 

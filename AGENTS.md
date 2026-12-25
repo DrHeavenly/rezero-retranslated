@@ -6,7 +6,7 @@ This repository translates immutable Japanese in `raws_jp/` and serves accepted 
 
 The coordinator manages identities, dispatch, shared choices and mechanical status; workers read chapter prose. Dispatch the writer and the reviewer as separate fresh sessions on the default models in `docs/translation/README.md`, for a single source too. Whole chapters are normal; segment only for an actual context/output limit. Preserve A/B variants, multipart identity and extras; extras require an explicit request.
 
-Only `tools/translation.py accept` places finals and receipts in `final_chapters/` or `final_if_routes/`. Never modify raws, hand-edit acceptance records or reuse experiment/archive prose as a production draft. Reconcile reference proposals before accepting a wave.
+Only `tools/translation.py` `accept` (or `repair`, for requested wording fixes to published finals) places finals and receipts in `final_chapters/` or `final_if_routes/`. Never modify raws, hand-edit acceptance records or reuse experiment/archive prose as a production draft. Reconcile reference proposals before accepting a wave.
 
 Historical translations and records are in `archive/`; they never publish. Evaluation stays in `evals/`. Optional dialogue maps run only on explicit request after prose editing. Reading notes are spoiler-bearing targeted context, never user-facing.
 

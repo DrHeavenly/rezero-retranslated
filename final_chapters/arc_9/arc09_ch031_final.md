@@ -22,7 +22,7 @@ Plan B—the tactic of dropping that mountain of rock—was a despicable ploy Al
 
 Given the circumstances that had forced him to rely on it, Aldebaran ought not to have been standing around at his leisure; he should have tucked tail and bolted without looking back, ignoring the pandemonium and fleeing the Royal Capital.
 
-Yet Aldebaran could not do that.—He had a responsibility to see it through.
+Yet Aldebaran could not do that. —He had a responsibility to see it through.
 
 “—Just as I’d expect.”
 
@@ -202,19 +202,19 @@ They were the ones who had dragged him in to use him. Asking if he was all right
 
 “What about that gramps? If he was struck down, and what’s on the old man is splatter…”
 
-“*—For the record, I patched him up with the bare minimum. Couldn’t stick around long, so I mean the literal bare minimum.*”
+*“—For the record, I patched him up with the bare minimum. Couldn’t stick around long, so I mean the literal bare minimum.”*
 
 “Whoa?!”
 
 Shoulders jumping at the sudden voice, Aldebaran looked this way and that. Yet *Aldebaran*, who ought to be the speaker, was nowhere to be seen. This was the Divine Dragon’s dragon husk they were talking about. It was hardly a size he could overlook, and yet—or so he was just thinking.
 
-“*My bad, my bad. Turning off optical camouflage for a sec.*”
+*“My bad, my bad. Turning off optical camouflage for a sec.”*
 
 No sooner were the words spoken than, in the space where there should have been nothing—there appeared the dragon’s massive frame, his jaw resting atop the stone wall Felt leaned against, slumped limply against it. At that entrance, like hazy air gradually taking on color, Aldebaran widened his eyes with an “Ooh.”
 
 “Optical camouflage means you turned invisible by refracting light? You can pull that off?”
 
-“*Obviously I can’t adjust it in real time while moving, all right? Still, as long as I’m holding still, it literally wipes out a big chunk of the downside of this massive body, doesn’t it?*”
+*“Obviously I can’t adjust it in real time while moving, all right? Still, as long as I’m holding still, it literally wipes out a big chunk of the downside of this massive body, doesn’t it?”*
 
 “Yeah. An invisible *Dragon* sounds pretty busted—I like it.”
 
@@ -224,7 +224,7 @@ In fact, because even *Aldebaran* had struggled to pull it off, Aldebaran had ha
 
 “If you’ve gotten to where you can do that… sounds like it was one hell of a fight.”
 
-“*Every bit as rough as yours. Honestly, I had a weak moment there, thinking I might’ve kinda lost if not for the old man’s backstab.*”
+*“Every bit as rough as yours. Honestly, I had a weak moment there, thinking I might’ve kinda lost if not for the old man’s backstab.”*
 
 “A backstab, huh…”
 
@@ -290,7 +290,7 @@ The owner of his same ego dipped his great jaw, promising not to take his eyes o
 
 “Origin?”
 
-“*Calling each other ‘the other me’ is starting to get confusing by now, right? So I figured Origin, like the founder. How about Direct-Line for me?*”
+*“Calling each other ‘the other me’ is starting to get confusing by now, right? So I figured Origin, like the founder. How about Direct-Line for me?”*
 
 “Founder and Direct-Line… sounds like Iekei ramen.”
 
@@ -410,7 +410,7 @@ Only, in the distance, he thought he heard the buzzing of insects’ wings.
 
 —Otto Suwen was furious.
 
-He resolved that he must, without fail, do away with that wicked, tyrannical king.—Otto was so furious that even the nonsense Subaru had once called the customary stock phrase for when you’re angry flashed across his mind.
+He resolved that he must, without fail, do away with that wicked, tyrannical king. —Otto was so furious that even the nonsense Subaru had once called the customary stock phrase for when you’re angry flashed across his mind.
 
 Neither the trigger nor the target of that fury required explanation any longer.
 
@@ -450,7 +450,7 @@ And if they wished to be enemies, then Otto would simply be their enemy in turn,
 
 Organizing the damage report of what had transpired, Otto clenched his fist.
 
-Because he needed his head clear to grasp the situation and track developments, he could not indulge in outrage. Deep in his chest sat nothing but bitter mortification.—At his own pathetic, disgraceful display.
+Because he needed his head clear to grasp the situation and track developments, he could not indulge in outrage. Deep in his chest sat nothing but bitter mortification. —At his own pathetic, disgraceful display.
 
 When the initial weight of events crashing into motion had struck him like a blow to the head, Otto had disgracefully bemoaned his own powerlessness and, of all things, been comforted by Emilia. It was completely backwards. That should never have happened. Otto was the one whose job it was to ease Emilia’s anxiety.
 
@@ -458,13 +458,13 @@ Yet in reality, Otto had been consoled by Emilia while half in tears, made to li
 
 He had joked to Emilia that Subaru would kill him, yet in truth Otto felt like strangling himself.
 
-Dead men, however, never got a second chance to redeem themselves. So instead of doing anything as foolish as putting his hands around his own throat, Otto drove his mind with everything he had. Fortunately, his near-tears had cleared his head a little.—Thunder still rumbled inside his skull, of course, yet even flashes of lightning helped one peer into the depths of darkness.
+Dead men, however, never got a second chance to redeem themselves. So instead of doing anything as foolish as putting his hands around his own throat, Otto drove his mind with everything he had. Fortunately, his near-tears had cleared his head a little. —Thunder still rumbled inside his skull, of course, yet even flashes of lightning helped one peer into the depths of darkness.
 
 Come to think of it, long ago when it was just him and Frufoo, hurrying through a thunderstorm, lightning had struck their wagon bed and burned their entire cargo to ash.
 
 When Otto had lamented that colossal misfortune, his beloved dragon had said, “*Shouldn’t we be glad neither I nor the Young Master got hurt, eh?*”—and that opinion was right.
 
-If you were going to push through a storm of relentless lightning, you had to be prepared to take a bolt.—Whether you avoided having your life burned away when it struck came down to your luck.
+If you were going to push through a storm of relentless lightning, you had to be prepared to take a bolt. —Whether you avoided having your life burned away when it struck came down to your luck.
 
 Stripping away as many factors as possible that luck could overturn, and forcing his opponent to march through that thunderstorm.
 
@@ -484,7 +484,7 @@ Naturally, if Emilia or Wilhelm and the others managed to win outright, that wou
 
 —Otto Suwen possessed neither Reinhard van Astrea’s way of fighting nor Valga Cromwell’s strategic brilliance. Nor did he think so highly of himself as to imagine he had the talent to rival them.
 
-Otto did not expect himself to be someone capable of going beyond his limits.—At most, what he could do was exert one hundred percent of the ability he actually had.
+Otto did not expect himself to be someone capable of going beyond his limits. —At most, what he could do was exert one hundred percent of the ability he actually had.
 
 And with that hundred percent, what Otto Suwen could do was—
 
@@ -508,11 +508,11 @@ Otto would use his position as Internal Affairs Officer to secure that reward fo
 
 That was the message Felt, dragged along as a hostage by Aldebaran’s gang, had left behind trusting it would reach them—recovered from the ruined Barielle villa. Slipping past watchful eyes to entrust it to the zodda bugs showed real nerve on Felt’s part.
 
-Bearing nothing more than the name of a place in the Kararagi City-States, it was most likely Aldebaran’s next target or destination. If they meant to head there, then by all means, let them move to their hearts’ content.—Only, Otto would not take his eyes off them.
+Bearing nothing more than the name of a place in the Kararagi City-States, it was most likely Aldebaran’s next target or destination. If they meant to head there, then by all means, let them move to their hearts’ content. —Only, Otto would not take his eyes off them.
 
 Wherever they went, however they hid, in exchange for ringing ears and streaming blood, Otto would keep watch over Aldebaran and his gang’s every single move.
 
-“Please do not think you will be able to sleep anymore.—The entire world is now your enemy.”
+“Please do not think you will be able to sleep anymore. —The entire world is now your enemy.”
 
 He had no power to claim victory. All he could do was keep whittling away at the enemy’s strength.
 

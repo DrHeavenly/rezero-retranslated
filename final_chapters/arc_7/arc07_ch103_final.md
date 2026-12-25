@@ -72,7 +72,7 @@ From what she had heard, the *black-haired Crown Prince* had been propped up as 
 
 If she could make contact with them, there might be some hope of finding a way out of her predicament.
 
-“I have to secure my own safety, and Flop-san’s and Kachua-san’s as well.”
+“I have to secure my own safety, and Flop-san’s and Katya-san’s as well.”
 
 For that purpose, Rem believed she needed comrades who could work together with her.
 

@@ -2,7 +2,7 @@
 
 —Bursts of violet lightning danced wildly across the sky of the battlefield as Clind leaped in every direction, darting freely through the air.
 
-“——Hkk!!”
+*“——Hkk!!”*
 
 Chasing the flashes of those lightning blasts, dragon claws raked through the sky like a storm, tearing apart empty space with every swipe and unleashing vacuum waves that closed off the Dragonkin’s avenues of escape.
 
@@ -176,7 +176,7 @@ Even as he voiced his philosophy, Ezzo never slackened his support for the battl
 
 This was a rocky wasteland with no shortage of boulders to lift. Even as Clind consumed the water spheres as footholds faster than the eye could follow, they multiplied far faster still, with a momentum that threatened to fill the sky.
 
-“Tch, figured someone was getting cute, and it’s Mr. Professor?!”
+*“Tch, figured someone was getting cute, and it’s Mr. Professor?!”*
 
 Spotting Ezzo as the source of the footholds being used against him, the Divine Dragon bellowed roughly. Dragon claws smashed a hundred water spheres in a single sweep, and a breath attack was loosed straight toward the mages on the ground—
 
@@ -184,7 +184,7 @@ Spotting Ezzo as the source of the footholds being used against him, the Divine 
 
 Clind leaped, and both his feet slammed into the Dragon’s jaw from directly below. The breath it had failed to release detonated inside the Dragon’s maw, and fangs could be seen flying out from the impact.
 
-“Y-you… hk!”
+*“Y-you… hk!”*
 
 Reeling back from its own backfired blast, the Divine Dragon caused the air around it to warp and twist; unstable yet undeniably massive magic light swelled as the Dragon attempted to unleash a mimicry of great magic.
 
@@ -346,7 +346,7 @@ From far beyond the bleached sky, plummeting straight toward the earth under imm
 
 An especially fierce bolt of violet lightning erupted, a chain of thunderbursts propelling the Dragonkin upward into the sky from which the star was falling.
 
-“————Hkk!!”
+*“————Hkk!!”*
 
 The Divine Dragon’s breath surged forth as an incandescent torrent that scorched the heavens, yet it turned on neither the Dragonkin above nor the mages below, flying instead toward a distant land.
 
@@ -370,7 +370,7 @@ The light stretching skyward pierced the cloudless heavens, illuminating the far
 
 —It was an absolute miracle that neither the First Mage nor even the Witch of Greed had ever achieved since the system of magic began.
 
-“——Ah.”
+*“——Ah.”*
 
 Echoing far too faintly in a world stripped of sound, that utterance was a woefully modest tribute compared to the event that had just unfolded.
 
@@ -398,7 +398,7 @@ An all-out strike joined with the pinnacle of an unprecedented magical miracle, 
 
 Run through by that decisive blow, the Divine Dragon spread its wings in midair and slowly looked down at the ground. Spotting the tiny figures there, truly clinging to life by a thread, the Dragon’s claws swiped at empty air near its own head—as though reaching by force of habit for the clasp of a helmet it thought it was wearing.
 
-“Tch, pathetic. …After stacking every boost I had and still ending up like this, I can’t even blame it… on… the stars.”
+*“Tch, pathetic. …After stacking every boost I had and still ending up like this, I can’t even blame it… on… the stars.”*
 
 With that bitter, hopelessly mundane curse—utterly devoid of any majesty befitting the Divine Dragon—the absolute existence that had ruled the skies yielded to gravity and fell toward the earth.
 

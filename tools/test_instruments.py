@@ -183,6 +183,35 @@ class ProductionTests(unittest.TestCase):
         self.assertEqual(len(updated),1);self.assertEqual(updated[0]['output_sha256'],ac.digest(final))
         self.assertEqual(updated[0]['last_repair']['baseline_sha256'],evidence['baseline_sha256'])
         self.assertTrue(out['existing_publication_exception_updated']);self.assertFalse(ac.accepted(final,self.root))
+    def repair_plan(self,final,**change):
+        edit={'final':final.relative_to(self.root).as_posix(),'block':1,'findings':['name'],'before':'Subaru.','after':'Natsuki Subaru.'}
+        plan={'agent':'repairer','authorization':'Owner requests repairs','edits':[{**edit,**change}]}
+        path=self.root/'edits.json';path.write_text(json.dumps(plan));return path
+    def test_repair_keeps_receipt_evidence_and_claims_no_review(self):
+        _,final=self.publish();before=json.loads(ac.receipt_path(final).read_text());plan=self.repair_plan(final)
+        self.assertTrue(tr.repair(plan,'R1')['dry_run']);self.assertEqual(final.read_text(),EN)
+        out=tr.repair(plan,'R1',True);after=json.loads(ac.receipt_path(final).read_text())
+        self.assertEqual(final.read_text(),EN.replace('Subaru.','Natsuki Subaru.'));self.assertTrue(ac.accepted(final,self.root))
+        self.assertEqual(after['evidence'],before['evidence']);self.assertEqual(after['accepted_utc'],before['accepted_utc'])
+        self.assertEqual(after['repairs'][0]['scope'],'listed-block-repairs-without-new-review');self.assertEqual(after['repairs'][0]['blocks'],[1])
+        self.assertEqual((self.root/out['backup']/final.name).read_text(),EN);self.assertTrue((self.root/out['backup']/'edits.json').exists())
+        with self.assertRaises(ValueError):tr.repair(plan,'R1',True)
+    def test_repair_rejects_bad_edits_without_writing(self):
+        _,final=self.publish()
+        for change in [{'before':'Emilia.'},{'after':'Subaru.'},{'after':'A.\n\nB.'},{'after':'"Subaru."'},{'findings':[]},{'block':3,'before':'“——”','after':'“—”'},{'block':9}]:
+            with self.assertRaises(ValueError):tr.repair(self.repair_plan(final,**change),'R1',True)
+            self.assertEqual(final.read_text(),EN)
+        self.assertFalse((self.root/'archive/superseded/R1').exists())
+        final.write_text(EN.replace('***\n\n','***\n\n\n'))
+        with self.assertRaises(ValueError):tr.repair(self.repair_plan(final),'R1',True)
+    def test_repair_needs_provenance_and_updates_exact_exception(self):
+        final=ac.canonical_final(self.raw,self.root);final.parent.mkdir(parents=True);final.write_text(EN);plan=self.repair_plan(final)
+        with self.assertRaises(ValueError):tr.repair(plan,'R1',True)
+        manifest=self.root/'docs/publication-exceptions.json'
+        entry={'source_path':self.raw.relative_to(self.root).as_posix(),'final_path':final.relative_to(self.root).as_posix(),'source_sha256':ac.digest(self.raw),'output_sha256':ac.digest(final)}
+        manifest.write_text(json.dumps({'schema':1,'entries':[entry]}));tr.repair(plan,'R1',True)
+        updated=json.loads(manifest.read_text())['entries'][0]
+        self.assertEqual(updated['output_sha256'],ac.digest(final));self.assertEqual(updated['last_repair']['run'],'R1');self.assertFalse(ac.receipt_path(final).exists())
     def test_accept_repo_relative_run(self):
         run=self.make_run();self.complete(run);previous=Path.cwd()
         try:

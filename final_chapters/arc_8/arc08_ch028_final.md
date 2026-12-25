@@ -58,7 +58,7 @@ Those precedents—the deeds of the great sinners who bore the names of stars—
 
 A newborn girl who devoured stars: Spica of *Star-Eating*.
 
-“—Iah-aah-iah-uh.”
+“—Ih-ah-ah-ih-ah-uh.”
 
 As she called the *Name* of a thing whose *Memories* had been sealed inside an insect and which had been revived in a vessel made of earth, the *Star-Eating* of the girl given the name of the Pearl Star activated in her outstretched hand, in the fingertips that touched it.
 
@@ -72,7 +72,7 @@ So that those souls would never again become anyone’s prey, she devoured that 
 
 —*Star-Eating*, which devoured the deeds of the Sin Archbishops crowned with the names of stars, became real.
 
-“—Oh-ih-oh-uh-aah-eh-ih-ah.”
+“—Oh-ih-oh-uh-ah-ah-eh-ih-ah.”
 
 ***
 
@@ -216,7 +216,7 @@ Multiple cries of astonishment went up at that unexpected figure.
 
 Yet among them, the voice holding the deepest shock—and at the same time the deepest grief—was:
 
-“Big Bro Bal?”
+“Bal-nii?”
 
 It was a murmur from Medium, her blue eyes wide and round, and the corpse soldier it called to did not answer.
 
@@ -224,7 +224,7 @@ He merely pulled on the reins of the corpse flying dragon he rode and shot strai
 
 With every span the linked dragon carriage covered and every beat of the corpse flying dragon’s flight, the distance between them widened.
 
-“Big Bro Bal! Big Bro Bal—!!”
+“Bal-nii! Bal-nii—!!”
 
 Reaching out frantically, Medium tried to chase after the silhouette already vanishing from sight.
 
@@ -282,7 +282,7 @@ That lady might simply have found an old man leaping at her a nuisance and shove
 
 And when it came to never knowing what they were thinking, that was true of every member of the Vollachian Imperial Family.
 
-‘—So you actually can make such a bitter face.’
+*“—So you actually can make such a bitter face.”*
 
 “—Ngh.”
 
@@ -302,7 +302,7 @@ The old man—Imperial Chancellor Berstetz Fondalfon—bit down on the shame of 
 
 —Reputed to be one of the most beautiful castles in the world, the Crystal Palace had changed its nature drastically.
 
-Corpse soldiers strode through its halls, the scars of the recent upheaval centered on the Imperial Capital had not healed in the slightest, and only death and destruction remained there, devoid of their counterparts: life and rebirth.
+Corpse soldiers strode through its halls, the scars of the recent upheaval centered on the imperial capital had not healed in the slightest, and only death and destruction remained there, devoid of their counterparts: life and rebirth.
 
 Thus the Crystal Palace had lost its true beauty and turned into a realm of torment overrun by horrors.
 
@@ -328,7 +328,7 @@ Both of her raised arms were bound by special chains, and her posture, forced up
 
 For no matter where she was made to stand or what chains held her, none of it could ever serve as a reason to bend herself.
 
-Imprisoned in the underground dungeon of the Crystal Palace in the Imperial Capital of Lupugana, Priscilla eyed the figure who had come all the way down here to see her—Lamia Godwin, turned into a corpse soldier—with suspicion.
+Imprisoned in the underground dungeon of the Crystal Palace in the imperial capital of Lupugana, Priscilla eyed the figure who had come all the way down here to see her—Lamia Godwin, turned into a corpse soldier—with suspicion.
 
 Frozen at the age at which she had died nine years ago, she had still possessed the alluring presence that had earned her the title *Poison Princess*, even with the skin and eyes peculiar to corpse soldiers.
 
@@ -536,7 +536,7 @@ Light on his feet, the child swapped legs atop the broadsword and pierced straig
 
 In stark contrast to the swordplay he had just pulled off, the child declared this in an airy, breezy voice.
 
-Beyond those words, Viva’s head, its torso shattered, dissolved into dust with a look of astonishment still on its face and was swallowed by the wind of the Imperial Capital.
+Beyond those words, Viva’s head, its torso shattered, dissolved into dust with a look of astonishment still on its face and was swallowed by the wind of the imperial capital.
 
 Still sprawled on the ground, able to do nothing but stare blankly at that stunt, he watched the child spin neatly around while keeping one foot raised.
 

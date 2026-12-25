@@ -86,7 +86,7 @@ Even that would have been infuriating, no doubt, yet she could have understood i
 
 Absurd. Unacceptable. Such a thing lay utterly beyond the bounds of imagination.
 
-“—Human!”
+*“—Human!”*
 
 She had been slammed back-first into the rampart, and what entered her inverted field of vision was a blood-drenched boy beckoning to her atop the shattered cobblestones.
 
@@ -118,7 +118,7 @@ She could not lose. Even against an opponent who could take the full blast of th
 
 This dragon husk of the Cloud Dragon was the bridal gown Madelline had wanted for Balleroy.
 
-“The special one sure isn’t you, mind…!”
+*“The special one sure isn’t you, mind…!”*
 
 Its long white whiskers quivering, the Cloud Dragon loosed a shriek from its throat. Yet even before that Dragon roar meant to overawe the world, the half-dead Garfiel did not waver.
 
@@ -134,7 +134,7 @@ Clashing his fists together before his chest, Garfiel struck his silver gauntlet
 
 Facing this creature who ought to have been fragile, yet showed not a shred of weakness, Madelline felt anger, and something else besides. She rejected that other feeling, that thing a Dragon must never harbor toward a human.
 
-“—Disappear, miiind!!”
+*“—Disappear, miiind!!”*
 
 In that instant, answering Madelline’s outburst, the Cloud Dragon’s roar shook the imperial capital once more.
 
@@ -166,7 +166,7 @@ Impossible. Yet Garfiel shouted the words out. He shouted them out, and still he
 
 Step after step, taking impossible steps—
 
-“——Hkk!!”
+*“——Hkk!!”*
 
 Witnessing that advance, Madelline’s breathing fell into disarray.
 
@@ -192,7 +192,7 @@ Swallowing with a loud gulp, the red-haired human stared at the cityscape that h
 
 “He’s out of his mind… He actually stopped a breath like that, one that could’ve wiped out even the castle…!”
 
-“————ah”
+*“————ah”*
 
 The redhead spoke in terror at what he had just seen. His words betrayed a fear even of Garfiel, who had stood against a Dragon’s might and weathered it, but Madelline heard them differently.
 
@@ -202,7 +202,7 @@ The redhead was right. Had Garfiel not stopped it, that roar would have blown th
 
 And straight along its line of fire stood the Crystal Palace—where Madelline’s own body, and Balleroy and Kariyon, were supposed to be.
 
-“N-no, that’s wrong, mind…”
+*“N-no, that’s wrong, mind…”*
 
 Madelline shook her head slowly, feebly from side to side, denying what she had done with a gesture utterly unbecoming of a Dragon.
 
@@ -210,11 +210,11 @@ Blood had rushed to her head, her thoughts had bleached white, and in her franti
 
 And to think she had been saved from it by a small, weak, fragile, slender human.
 
-“No, no, no no no no no no no no no noooo…!”
+*“No, no, no no no no no no no no no noooo…!”*
 
 “Huh? What the hell are ya…?”
 
-“This dragon—! For Balleroy! Everything, all of it, all of it’s for Balleroy, mind!!”
+*“This dragon—! For Balleroy! Everything, all of it, all of it’s for Balleroy, mind!!”*
 
 Garfiel gave Madelline a puzzled frown as she clutched her head and piled denial upon denial. As if to drown out Garfiel’s voice—the voice she least wanted to hear—Madelline screamed.
 
@@ -226,19 +226,19 @@ A gale erupted, whipping hard at the hair of Garfiel as he instinctively crouche
 
 Waiting there were the thick black clouds blanketing the whole of the imperial capital, Lupugana.
 
-“The special one sure isn’t you, mind…!”
+*“The special one sure isn’t you, mind…!”*
 
 Those were the clouds that had gathered from every corner of the Empire in answer to the Cloud Dragon Mezoreia’s call—they were a white impulse to destroy, with the mana Mezoreia could not keep stored within itself sealed inside.
 
 She pulled them all together at once. —It was far beyond anything Madelline could truly control. Even so, she could still drop it onto the earth as a single colossal mass of power.
 
-“The special one sure isn’t this dragon, mind…!”
+*“The special one sure isn’t this dragon, mind…!”*
 
 She could drop the clouds upon the earth, erase Garfiel and the red-haired human, and wipe out everyone who knew what Madelline had done.
 
 By doing that, Madelline could—
 
-“Balleroy’s the only one who needs to be special, mind…!!”
+*“Balleroy’s the only one who needs to be special, mind…!!”*
 
 A weeping Dragon’s voice rained down from high in the heavens, and the tiny human below looked up at the sky.
 
@@ -264,7 +264,7 @@ Enveloped in white clouds, in a place high in the sky where not even the blue of
 
 It was—
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 Her birth parent, the Cloud Dragon Mezoreia, had turned into a dragon husk upon giving birth to a dragonkin, greeting Madelline’s arrival in a state that made communication difficult.
 
@@ -284,7 +284,7 @@ In a world not of thick fog but of thick cloud, finding Madelline—the dragonki
 
 Beside him, his flying dragon Kariyon, though overawed by the Cloud Dragon’s majesty and the presence of the dragonkin child, still stood as if to shield his partner Balleroy.
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 That Cloud Dragon—who said the same thing over and over and gave her only clouds of condensed mana to eat—had not rejected these sudden visitors, probably because they harbored no hostility.
 
@@ -378,7 +378,7 @@ It was not that Balleroy had never once tried to take Madelline—who, inside th
 
 He simply could not. Even if the Cloud Dragon dwelling in its dim haze overlooked Balleroy and Kariyon entering its nest, it would not permit them to take Madelline away.
 
-“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
+*“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”*
 
 Mezoreia accepted Balleroy and Kariyon, who meant no harm, but the instant they tried to take Madelline outside, it obeyed its instinct and bared its fangs.
 
@@ -760,7 +760,7 @@ That mighty thing was warped and sinister, yet in that one respect, as a thing m
 
 The shape of the end, formed by the Cloud Dragon as it spread its white wings in the heavens and held out both hands, was unleashed from the hands of a Dragon sobbing like a small child, belying its massive frame.
 
-“—Disappear, mind.”
+*“—Disappear, mind.”*
 
 Whether that tearful utterance was aimed at someone on the earth where ruin would fall, or at the earth itself, which would likely be blasted away under a force it could not withstand, or neither—self-punishment hurled at herself—none could tell.
 

@@ -110,7 +110,7 @@ Remaining squarely seated on the roof, he scratched the inside of his ear with h
 
 Olbart opened his mouth wide and roared with laughter, and Subaru stumbled over his words.
 
-In fact, what Olbart said was right. If they raised an objection to Olbart’s abuse of the rules here, and as a result it turned into a no-holds-barred situation ignoring the rules altogether, there would probably be no way anywhere to overcome the *shinobi* Olbart.
+In fact, what Olbart said was right. If they raised an objection to Olbart’s abuse of the rules here, and as a result it turned into a no-holds-barred situation ignoring the rules altogether, there would probably be no way anywhere to overcome the shinobi Olbart.
 
 Olbart had numerous hidden techniques up his sleeve, and didn’t hesitate to drag bystanders into the crossfire. Since coming to the Empire, Subaru had learned the hard way, and all too well, that this was the hardest kind of opponent to deal with.
 

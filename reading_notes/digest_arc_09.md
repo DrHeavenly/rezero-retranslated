@@ -5,7 +5,7 @@
 - Priscilla's 「また妾の勝ちじゃ」 is asked three times and never explained (ch057 l.173–187/335; ch059 l.63). The 終幕 identifies the 修道女's *name*, pointedly not whether the woman is who that name claims (終幕 l.585).
 - 『先生』 is used separately for Roswaal and Al, never joined (ch050 l.27; ch052 l.245); whom Echidna looks through Al at (ch054 l.49); 「愛は、何故減るのだろうか」 (ch053 l.389); Flugel's 遺志 and 「彼ら」 (ch052 l.467); Al's 第一/第二目標 and 二次被害; why he can only call himself Aldebaran (ch055 l.321); why 菜月姓＋星名 is the summoning pattern (ch058 l.85); left arm 「あの時代に置き去り」 (ch058 l.583).
 - Who taught Al 誓約の呪印 and who else used an Archbishop Authority (ch039 l.323/363); why Fujiro named Yae (ch051 l.91/175/275); spared shinobi saying 「失敗失敗」 (ch051 l.165); Heinkel surviving 黒蛇 (ch046 l.613); why 『蝕』 failed on Ram (ch041 l.91); 『神龍』's 「半身であるもう一人の自分」 and vent shot (ch056 l.1073–1085); two prayer-vow speakers; what Clind lost and identities of 勇者/聖女; Ryuzu/Spinx shared face (ch035 l.159).
-- Never join 幕間 axe-killer to Kachua's bandana man (ext01 l.113–121). Controlled nameless runs: ch003 『星詠み』 (l.407–491); ch005 boy/ch006 POV→Spica (ch006 l.77); ch016–020 voices→killer (ch020 l.41); Al's maker 『魔女』→ch053 l.395; ch028 only 『剣鬼』/『神龍』; 終幕 修道女.
+- Never join 幕間 axe-killer to Katya's bandana man (ext01 l.113–121). Controlled nameless runs: ch003 『星詠み』 (l.407–491); ch005 boy/ch006 POV→Spica (ch006 l.77); ch016–020 voices→killer (ch020 l.41); Al's maker 『魔女』→ch053 l.395; ch028 only 『剣鬼』/『神龍』; 終幕 修道女.
 
 ## Landed reveals / first-supply cites
 

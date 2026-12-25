@@ -72,7 +72,7 @@ The face, precisely, of someone who had something on his mind where Vincent was 
 
 “Hahaha, come now, you’re far too forgetful, sister of mine. Your Excellency the Emperor-kun is the Emperor of the Empire. Which means he’s also connected to the Nine Divine Generals—”
 
-“—You mean Big Bro Bal?”
+“—You mean Bal-nii?”
 
 Medium’s eyes were wide with surprise when the brightness suddenly drained from her face.
 
@@ -104,11 +104,11 @@ Launching a rebellion against the Emperor and meeting a miserable death upon its
 
 “—No.”
 
-Or rather, having risen again as a zombie, Balleroy Temeglyph might go down in history as one of those who brought the Empire to ruin instead of as a rebel.
+Or rather, having risen again as a corpse soldier, Balleroy Temeglyph might go down in history as one of those who brought the Empire to ruin instead of as a rebel.
 
 Vincent did not share that thought with Flop and Medium.
 
-He could easily foresee that bringing up Balleroy’s return as a zombie right now would only push the topic Vincent actually wanted further out of reach.
+He could easily foresee that bringing up Balleroy’s return as a corpse soldier right now would only push the topic Vincent actually wanted further out of reach.
 
 In any case—
 
@@ -126,7 +126,7 @@ Medium looked as though she had no idea what he meant, though Vincent said nothi
 
 “For all that, your sister shows no sign of results.”
 
-“I liked gettin’ some exercise with Big Bro Bal and the others better, that’s why…”
+“I liked gettin’ some exercise with Bal-nii and the others better, that’s why…”
 
 Pouting her lips, Medium recovered a little of her usual spirit.
 
@@ -140,7 +140,7 @@ Because most children were not expected to serve as either laborers or fighting 
 
 Aside from members of one’s own household, nearly every attempt to educate children from an early age and broadly cultivate talent was dismissed as armchair theory in this nation.
 
-Flop and Medium were a brother and sister fortunate enough to be granted that rare opportunity.—No, Balleroy, whose talent had been recognized, was surely another.
+Flop and Medium were a brother and sister fortunate enough to be granted that rare opportunity. —No, Balleroy, whose talent had been recognized, was surely another.
 
 “Of course, it wasn’t all fun and games, and Countess Dracroy wasn’t just gentle with us either. At the time, Countess Dracroy had only recently usurped the domain from her own father, so she had her hands full as well.”
 
@@ -292,7 +292,7 @@ At Flop’s words, Medium let out a cry that was almost a scream.
 
 Opening her round eyes wide, she shook her head fiercely back and forth.
 
-“That’s weird, it makes no sense! Big Bro Bal, I mean… Abel-chin, say somethin’ too! Tell an-chan it doesn’t make sense…”
+“That’s weird, it makes no sense! Bal-nii, I mean… Abel-chin, say somethin’ too! Tell an-chan it doesn’t make sense…”
 
 “If there were a need to correct him, I would. There is none, so I do not. That is all.”
 
@@ -342,13 +342,13 @@ Wearing an expression of surprise—one that mingled two distinct kinds of aston
 
 “What?”
 
-“…I was surprised by your answer, and by hearing Big Bro Miles’s name come out of your mouth.”
+“…I was surprised by your answer, and by hearing Miles-nii’s name come out of your mouth.”
 
 “————”
 
 Vincent narrowed his eyes at Flop, whose voice carried genuine surprise.
 
-Setting aside the answer Flop had elicited to test him, there was nothing remarkable about hearing Miles’s name. He knew of Superior Private Miles, who had been deeply connected to Balleroy.—No, it was not only Miles.
+Setting aside the answer Flop had elicited to test him, there was nothing remarkable about hearing Miles’s name. He knew of Superior Private Miles, who had been deeply connected to Balleroy. —No, it was not only Miles.
 
 “It is only natural to know the names, faces, and stations of those who serve me. Under whose command do you imagine soldiers and officers give their all?”
 
@@ -394,7 +394,7 @@ Medium’s eyes went wide at Flop’s words.
 
 The *family oath* she herself had mentioned earlier—Vincent had no way of knowing how binding it really was, yet if it carried weight enough that they would not refuse even an invitation to rebel against the Emperor, then Flop’s reasoning held together.
 
-“Balleroy never intended for his rebellion to truly succeed. On the other hand, he did have the goal of avenging Big Bro Miles. The contradiction between those two means Balleroy didn’t hold Your Excellency the Emperor-kun responsible for Big Bro Miles’s death.”
+“Balleroy never intended for his rebellion to truly succeed. On the other hand, he did have the goal of avenging Miles-nii. The contradiction between those two means Balleroy didn’t hold Your Excellency the Emperor-kun responsible for Miles-nii’s death.”
 
 “————”
 
@@ -404,7 +404,7 @@ Having already taken up more than enough time with his sheer audacity, Flop stil
 
 When Vincent offered no reply, Flop apparently took it as wind in his sails and asked,
 
-“Did Balleroy achieve his dearest wish—avenging Big Bro Miles?”
+“Did Balleroy achieve his dearest wish—avenging Miles-nii?”
 
 “—. No.”
 
@@ -506,7 +506,7 @@ Medium raised her voice in encouragement for Flop, who psyched himself up under 
 
 Facing that farce, Vincent watched as Flop cleared his throat lightly a couple of times.
 
-“The first message.—As for Cecilus Segmunt, having copied Olbart Dunkelken’s technique, I shrank him and tossed him onto the Gladiator Island. In all likelihood, he will crawl out on his own, though should he be late in coming out, know that he is there.”
+“The first message. —As for Cecilus Segmunt, having copied Olbart Dunkelken’s technique, I shrank him and tossed him onto the Gladiator Island. In all likelihood, he will crawl out on his own, though should he be late in coming out, know that he is there.”
 
 “————”
 
@@ -526,7 +526,7 @@ Put simply, Cecilus had been an obstacle to the plan, so Chisha had shrunk him a
 
 “No objections. Continue.”
 
-“All right, the second one.—I left the *Divine Domain* in the fortress city. Depending on whether or not it is there, the nature of the Great Disaster that lures the Empire to ruin shall be known.”
+“All right, the second one. —I left the *Divine Domain* in the fortress city. Depending on whether or not it is there, the nature of the Great Disaster that lures the Empire to ruin shall be known.”
 
 “————”
 
@@ -538,7 +538,7 @@ The reason lay in the sudden change that came over Vincent’s expression upon h
 
 Clenching his teeth hard, Vincent pressed a hand over his mouth and fell silent. His eyes never closed at the same time. So he squeezed only his right eye shut, tightly, tightly.
 
-He had set his sights on the Fortress City of Garkla because he believed Chisha would surely have left some countermeasure there.—Yet he had been wrong.
+He had set his sights on the Fortress City of Garkla because he believed Chisha would surely have left some countermeasure there. —Yet he had been wrong.
 
 What Chisha Gold had left behind in the fortress city was not a countermeasure. It was an *answer*.
 

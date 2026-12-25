@@ -12,9 +12,9 @@ When the host, the viscount himself, raised his goblet to toast the peace and pr
 
 Every last one of them echoed Disken Moreau’s words with approval, never once doubting that he was their ally.
 
-That was only natural.—Including their very invitation tonight, ample rewards had been prepared for these guests, letting them savor to the full the sweet profits of contributing to Viscount Moreau’s domain.
+That was only natural. —Including their very invitation tonight, ample rewards had been prepared for these guests, letting them savor to the full the sweet profits of contributing to Viscount Moreau’s domain.
 
-When there was so much to gain, human beings naturally overlooked a minor oddity or two.—They harbored neither malice nor guilt. Unwitting collaborators—that was the ideal.
+When there was so much to gain, human beings naturally overlooked a minor oddity or two. —They harbored neither malice nor guilt. Unwitting collaborators—that was the ideal.
 
 Viscount Disken Moreau had recently made sweeping changes to the way he governed.
 
@@ -44,13 +44,13 @@ It was hearsay only because he himself did not know the full details of the plan
 
 In all likelihood, the moment when the *poison* took effect in earnest was drawing near.
 
-For the sake of that coming hour, he had a duty to clear away every obstacle.—Which was precisely why the veteran retainers and servants who had doubted whether what lay inside him was genuine, though he was identical in every outward respect, all had to disappear together.
+For the sake of that coming hour, he had a duty to clear away every obstacle. —Which was precisely why the veteran retainers and servants who had doubted whether what lay inside him was genuine, though he was identical in every outward respect, all had to disappear together.
 
 Invitations had been sent to them as well.
 
 These, however, were not invitations to the glittering banquet unfolding before him; they instructed the recipients to enter the annex through the rear service entrance, under the pretext of an explanation and talks toward reconciliation.
 
-All of them had already arrived and been escorted down to the manor’s cellar. And by the time the orchestra finished its final piece, they would quietly depart the estate.—As corpses.
+All of them had already arrived and been escorted down to the manor’s cellar. And by the time the orchestra finished its final piece, they would quietly depart the estate. —As corpses.
 
 The bodies were to be loaded onto a dragon carriage, and the scene staged to look as though bandits had attacked them along the highway.
 
@@ -110,7 +110,7 @@ Matching her husband’s slightly lowered tone, the wife broached the true subje
 
 So the couple had evidently talked through between them, and thoroughly, how to steer the conversation. In that case, dancing around the point with roundabout pleasantries would only waste both sides’ time.
 
-They would move to another room, talk business, and have the Schwarzes shoulder a share of “Viscount Moreau’s” duty to spread the *poison* as well.—His worries were vanishing, and his hand was growing stronger. What a fine day indeed.
+They would move to another room, talk business, and have the Schwarzes shoulder a share of “Viscount Moreau’s” duty to spread the *poison* as well. —His worries were vanishing, and his hand was growing stronger. What a fine day indeed.
 
 “—Thank you for sparing us your time, Viscount.”
 
@@ -128,7 +128,7 @@ Glancing at the wife as her husband moved to take the lead, he saw her resting h
 
 Very well, then—“Viscount Moreau” assured them he would furnish whatever they needed to win the Schwarzes’ interest and understanding.
 
-“The balance sheets of your ventures are certainly vital, and of course we would like to examine the records. Yet what my wife and I weigh even more heavily is whether the partner we deal with is worthy of trust.—We hear that recently, Viscount, you have distanced yourself from many long-serving retainers and promoted new talent in their place.”
+“The balance sheets of your ventures are certainly vital, and of course we would like to examine the records. Yet what my wife and I weigh even more heavily is whether the partner we deal with is worthy of trust. —We hear that recently, Viscount, you have distanced yourself from many long-serving retainers and promoted new talent in their place.”
 
 At the mention of that topic, irritation toward those useless retainers welled up inside “Viscount Moreau.”
 
@@ -162,7 +162,7 @@ Perhaps it was a departure from their rehearsed script, for the husband knitted 
 
 Meeting the questioning gaze of her eyepatch-wearing husband, however, the wife simply pressed her folded fan beneath her chin and reflected “Viscount Moreau” in her dark eyes.
 
-“The appa tree in the garden bore fruit again this year.—What does that mean?”
+“The appa tree in the garden bore fruit again this year. —What does that mean?”
 
 It was a question from an entirely different angle, wholly unlike their exchange thus far.
 
@@ -210,7 +210,7 @@ Instead, the wind blades meant to be loosed from the magic staff abruptly lost a
 
 Natsumi Schwarz, standing behind the Dragon’s Eye—her voluminous skirt had flipped wide open, and out from beneath it stepped a young girl in a dress.
 
-Had she truly been hiding under that skirt the entire time? Bewilderment seized his mind.—And that proved the decisive blow.
+Had she truly been hiding under that skirt the entire time? Bewilderment seized his mind. —And that proved the decisive blow.
 
 “Unfortunately, it seems you picked the wrong opponents.”
 
@@ -280,7 +280,7 @@ Of course, Subaru and his companions were used to his attitude and could shrug i
 
 Told that both sides were just going by their own logic, Subaru could not press Black Hound too hard—not when he delivered results.
 
-In truth, without his cooperation, they could never have kept casualties from the utterly heinous *replacement doll* affair at Viscount Disken Moreau’s manor down to zero.—No, even now, perhaps they could not truly say it was zero.
+In truth, without his cooperation, they could never have kept casualties from the utterly heinous *replacement doll* affair at Viscount Disken Moreau’s manor down to zero. —No, even now, perhaps they could not truly say it was zero.
 
 “Regrettably, there was no sign of anything like that anywhere in the manor, in fact. We’ll have to assume the real one is being held somewhere else after all, I suppose.”
 
@@ -318,15 +318,15 @@ Their suspicions had been proven true, and the real lord whose seat the impostor
 
 Subaru, however, called out, “Wait,”
 
-“It is still too soon to give up. I tested the impostor myself.—About the story of the appas between Viscount Moreau and someone who used to work at this manor.”
+“It is still too soon to give up. I tested the impostor myself. —About the story of the appas between Viscount Moreau and someone who used to work at this manor.”
 
 “You mean the story with my predecessor as steward? But that is…”
 
 “He is a collaborator of ours. And it was four days ago that he wrote a letter mentioning that matter… and to that, the impostor gave a flawless answer. Isn’t that right, Jade Beauty?”
 
-“It is. There was no lie in his words. They were not his own memories, yet the story itself was unquestionably true.—I see. So that is why you added an unplanned question.”
+“It is. There was no lie in his words. They were not his own memories, yet the story itself was unquestionably true. —I see. So that is why you added an unplanned question.”
 
-“Yes.—Do you see? The impostor knew a memory he could only have learned by asking the real Viscount Moreau. Which means—”
+“Yes. —Do you see? The impostor knew a memory he could only have learned by asking the real Viscount Moreau. Which means—”
 
 “—The master is still alive?”
 
@@ -362,7 +362,7 @@ As Crusch pressed on, the confusion and resistance that had first shown on the r
 
 It was proof of the innate charisma she possessed, the gift of one born to be heard and to lead—
 
-“From here on, your task is to keep up the appearance of a domain no different from what it has been until today. Lest the enemy realize the impostor has been removed, govern by council and put out word that the viscount has fallen ill.—Guard his seat, the place he will return to, for the day your lord comes home.”
+“From here on, your task is to keep up the appearance of a domain no different from what it has been until today. Lest the enemy realize the impostor has been removed, govern by council and put out word that the viscount has fallen ill. —Guard his seat, the place he will return to, for the day your lord comes home.”
 
 Thinking of the weight carried by those words coming from Crusch, Subaru glanced at her profile.
 
@@ -428,11 +428,11 @@ And it wasn’t only Viscount Moreau’s domain that depended on that bridge’s
 
 “Two months already…”
 
-As if carving regret and impatience into himself, Subaru thought back on the time that had passed.—That much time had already slipped by since he and the others were driven from the Royal Capital and threw in their lot with Six Tongues.
+As if carving regret and impatience into himself, Subaru thought back on the time that had passed. —That much time had already slipped by since he and the others were driven from the Royal Capital and threw in their lot with the Six Tongues.
 
 All the while, moving from place to place across the Kingdom, their battle continued against the Beloved Children, who had burrowed deep into the Kingdom of Lugunica with nothing less than the overthrow of the state as their aim.
 
-What had shocked them was that the Beloved Children’s swapping of influential figures wasn’t limited to the upper echelons of the Royal Capital, but reached into every corner of the Kingdom.—Cases like Viscount Moreau’s tonight: Subaru and the others had resolved five of them over these two months, making this the sixth.
+What had shocked them was that the Beloved Children’s swapping of influential figures wasn’t limited to the upper echelons of the Royal Capital, but reached into every corner of the Kingdom. —Cases like Viscount Moreau’s tonight: Subaru and the others had resolved five of them over these two months, making this the sixth.
 
 “The damage from the *replacement dolls* across the Kingdom is serious. I know crushing them one by one matters. I know that, but…”
 
@@ -444,7 +444,7 @@ What had shocked them was that the Beloved Children’s swapping of influential 
 
 Beatrice had placed her small hands over Subaru’s clenched fist to steady his heart, when a figure emerging from the building cut into their exchange.
 
-Standing in the doorway of the hunting lodge deep in the forest away from Moreau Manor—secured by Six Tongues as a temporary rendezvous point—was the organization’s director himself, Russell Fellow.
+Standing in the doorway of the hunting lodge deep in the forest away from Moreau Manor—secured by the Six Tongues as a temporary rendezvous point—was the organization’s director himself, Russell Fellow.
 
 “Russell-san? You came out here personally to greet us, Director?”
 
@@ -456,11 +456,11 @@ Standing in the doorway of the hunting lodge deep in the forest away from Moreau
 
 At Russell’s reply, cautious to a fault, Subaru scratched his cheek with a finger.
 
-Having seen how their enemies moved, Subaru could hardly offer optimistic platitudes like *you’re overthinking it* or *do we really need to go that far?* The truth was that Russell’s thoroughness was what kept Six Tongues—and by extension, the Kingdom—alive.
+Having seen how their enemies moved, Subaru could hardly offer optimistic platitudes like *you’re overthinking it* or *do we really need to go that far?* The truth was that Russell’s thoroughness was what kept the Six Tongues—and by extension, the Kingdom—alive.
 
 “Still, my Gray Star and Beako’s Librarian are one thing, but isn’t Long Tongue for Lachins a little phoned-in? At least my suggestion went through for Crusch-san’s Jade Beauty.”
 
-“The requirement is to be clear yet obscure. Everyone, inside, please. I have matters to discuss regarding our next steps.—Oh, and Gray Star.”
+“The requirement is to be clear yet obscure. Everyone, inside, please. I have matters to discuss regarding our next steps. —Oh, and Gray Star.”
 
 “Yeah?”
 
@@ -482,7 +482,7 @@ More than anyone, she was the one Subaru’s unilateral gamble had dragged into 
 
 “Jade Beauty, are you saying you endorse his actions?”
 
-“If one prioritizes pure rationality, Gray Star’s unilateral act can hardly be praised. From the standpoint of a duchess, too, it could be called the wrong decision.—However.”
+“If one prioritizes pure rationality, Gray Star’s unilateral act can hardly be praised. From the standpoint of a duchess, too, it could be called the wrong decision. —However.”
 
 “However?”
 
@@ -526,7 +526,7 @@ Today’s gamble was the prime example—and Lachins had been good enough to say
 
 “————”
 
-“Gray Star-kun really knows how to get spoiled, huh.—I’m so jealous I can hardly stand it.”
+“Gray Star-kun really knows how to get spoiled, huh. —I’m so jealous I can hardly stand it.”
 
 Hit with those words in an adorable voice and a glare whose sharpness was anything but adorable, Subaru was left speechless.
 
@@ -552,7 +552,7 @@ Either way—
 
 Thinking of the friends he longed for while kept apart from them, Subaru scooped Beatrice up, hugged her light little frame tight, and spun around and around.
 
-As he spun, he prayed to the twinkling stars overhead.—For their safety, and for their reunion.
+As he spun, he prayed to the twinkling stars overhead. —For their safety, and for their reunion.
 
 “Gray Star! Librarian! I told you to come inside! Do not make me repeat myself!”
 

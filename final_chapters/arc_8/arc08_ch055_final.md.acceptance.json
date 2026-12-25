@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch055_jp.md",
   "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
   "final_path": "final_chapters/arc_8/arc08_ch055_final.md",
-  "output_sha256": "cb483e3eb658db42708f6731b3c2c7832c2bc8724f08d60fcf140b4f1a1e0fa7",
+  "output_sha256": "2e96303b70d56292d34a9033aec19542b6698b9052af34d4d3755bce8479be55",
   "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,5 +74,38 @@
       "prior_run": "translations/work/F-arc08_ch055",
       "checker_skipped": false
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "cb483e3eb658db42708f6731b3c2c7832c2bc8724f08d60fcf140b4f1a1e0fa7",
+      "output_sha256": "2e96303b70d56292d34a9033aec19542b6698b9052af34d4d3755bce8479be55",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        44,
+        60,
+        68,
+        84,
+        97,
+        102,
+        106,
+        108,
+        114,
+        117,
+        120,
+        133,
+        143,
+        190,
+        381
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "ed0924d8dd31e3fbc121a4b486be4fcaf5c4e5f54786e836905b230750db122f"
+    }
+  ]
 }

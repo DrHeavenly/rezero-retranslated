@@ -278,7 +278,7 @@ If he counted on an extension from the start, setting a deadline would lose all 
 
 Even if she knew they might end up giving in at the very end.
 
-“For these three days, I’ll help you out right alongside Subaru and the others, Al-san.—Here, it’s ready.”
+“For these three days, I’ll help you out right alongside Subaru and the others, Al-san. —Here, it’s ready.”
 
 “Tough crowd. Whoa there.”
 
@@ -352,7 +352,7 @@ Instead—
 
 “Oh, splendid! Then would you care to share what possibility occurred to you?”
 
-“By premise, you mean the part where you can only read books of people you know, right? That’s why you can’t go readin’ the books of folks who died way back when.—But if you know those folks who died way back when, you can.”
+“By premise, you mean the part where you can only read books of people you know, right? That’s why you can’t go readin’ the books of folks who died way back when. —But if you know those folks who died way back when, you can.”
 
 “Yeah, sure, except the whole point is you can’t do that, right?”
 
@@ -406,7 +406,7 @@ A single name brushed across his mind, and Subaru shut his eyes to shake off the
 
 He’d said he had no interest in four hundred years ago, yet there was one name that lingered with him. Still, the person with that name wasn’t dead—she was sealed away, or so they said.
 
-Therefore, her book didn’t exist in this archive, and even if it did, he had no idea whether Subaru could read it.—To be exact, he had no way to verify it, and the truth was he didn’t want to.
+Therefore, her book didn’t exist in this archive, and even if it did, he had no idea whether Subaru could read it. —To be exact, he had no way to verify it, and the truth was he didn’t want to.
 
 “Still, even knowing the method, twelve books sounds like suicide. How do you even pull that off?”
 
@@ -450,11 +450,11 @@ Even so, being confronted with it all over again dropped a heavy lump into the p
 
 Wait, Subaru told himself, putting on the brakes.
 
-Having Subaru’s Tome of the Dead sitting here was still one thing. Turning his eyes away and leaving it alone might be dangerous.—Al, who had been summoned to this world from Subaru’s original world just like him, was right here.
+Having Subaru’s Tome of the Dead sitting here was still one thing. Turning his eyes away and leaving it alone might be dangerous. —Al, who had been summoned to this world from Subaru’s original world just like him, was right here.
 
 The title on the book of Natsuki Subaru was written in kanji, which meant Al might be able to read it. And if Al found the book of Natsuki Subaru and carelessly opened it, wouldn’t that trigger something incredibly messy?
 
-Al finding out how outrageous things had been for Subaru so far, starting life in another world from zero, was still one thing.—The problem was that if it overlapped with the penalty for someone learning about Return by Death, there was no telling what might go wrong.
+Al finding out how outrageous things had been for Subaru so far, starting life in another world from zero, was still one thing. —The problem was that if it overlapped with the penalty for someone learning about Return by Death, there was no telling what might go wrong.
 
 “————”
 
@@ -532,7 +532,7 @@ And then—
 
 “Well, in light of your affection for Betty, you are forgiven, I suppose. Be grateful for such magnanimity, in fact.”
 
-“Thanks, thanks, many thanks, I always love you.—Now, uh…”
+“Thanks, thanks, many thanks, I always love you. —Now, uh…”
 
 Patting Beatrice’s head as she neatly tucked her tears away, Subaru turned back toward Al. Having watched their lovey-dovey routine, Al fingered the seam of his helmet and opened with an “Oh, you two done?”
 
@@ -556,7 +556,7 @@ Even so, Subaru felt it was also proof that Al couldn’t bring himself to be th
 
 “—Betty being with Subaru is only natural, I suppose. Furthermore, Betty is not so merciful as to give the same warning over and over, in fact. Mend your ways on your own, I suppose.”
 
-“Got it, got it.—She’s a kind one, that kid of yours.”
+“Got it, got it. —She’s a kind one, that kid of yours.”
 
 “Yeah, she is. Packing kindness and adorableness to the brim inside this fluffy, cotton-candy-light body—that’s Beako.”
 
@@ -608,7 +608,7 @@ If he didn’t convey it right, this too would sound terribly insensitive, Subar
 
 Depending on how you took it, it sounded like he was trying to persuade Al to find closure over Priscilla’s death. That wasn’t what Subaru meant. Not whether Priscilla was alive or dead, but feeling that he had faced Priscilla’s death itself fully—that was closure.
 
-Mourning her, thinking of her, and drawing a line somewhere.—That was what he needed.
+Mourning her, thinking of her, and drawing a line somewhere. —That was what he needed.
 
 And for that—
 
@@ -652,9 +652,9 @@ A high, sharp clack rang out on the floor of the Taygeta archive, and he pinned 
 
 Crouching on the spot, he picked up the black sphere he had pinned beneath his toe.
 
-Cold and hard to the touch like a glass marble, yet nowhere near that fragile. It wouldn’t do if it were.—For this was a prison capable of holding even the Witch.
+Cold and hard to the touch like a glass marble, yet nowhere near that fragile. It wouldn’t do if it were. —For this was a prison capable of holding even the Witch.
 
-“I know, bro… no, Natsuki Subaru.—I’m not gonna kill you.”
+“I know, bro… no, Natsuki Subaru. —I’m not gonna kill you.”
 
 Apparently there had been someone who’d gone at it recklessly, come what may, in a frantic bid to kill Natsuki Subaru, but they didn’t get it. Doing that would accomplish nothing at all.
 
@@ -664,7 +664,7 @@ You must never fight Natsuki Subaru on his own battlefield.
 
 In other words—
 
-“I’m starting, Teacher.—So that I can be me.”
+“I’m starting, Teacher. —So that I can be me.”
 
 Priscilla Barielle was no longer anywhere.
 

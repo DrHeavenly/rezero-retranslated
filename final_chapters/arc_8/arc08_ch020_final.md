@@ -210,7 +210,7 @@ Had it been gratitude from Emilia, whose voice was rising in response to Goz’s
 
 Subaru threw both hands up in celebration at Anastasia’s dependability as he cried on her shoulder, prompting Abel to pull a sour face and heave a sigh. Then, steering the conversation back on track with a “Now then,” he spoke.
 
-“This corpse-man… this Sphinx, you say, stands at the center of the current *Great Disaster*?”
+“This corpse-man… this Sphinx, you say, stands at the center of the current Great Disaster?”
 
 “At the very least, the spell formula capable of raising thiiiis many zombies must have been constructed by her. Modifying and refining existing spell formulas is just the sort of thing that botched excuse for a *Witch* would do.”
 
@@ -298,7 +298,7 @@ Leaving the pair’s usual bickering aside, Beatrice continued.
 
 “But couldn’t it just be that some of those *zom-bies* are stronger than others? Like how I’m stronger than Subaru, so maybe it’s a difference like that.”
 
-“That was not it, I suppose. With two zombies about as far apart in strength as Subaru and Anastasia, we saw a difference of one arrow versus ten or so, in fact.”
+“That was not it, I suppose. With two corpse soldiers about as far apart in strength as Subaru and Anastasia, we saw a difference of one arrow versus ten or so, in fact.”
 
 “Comparin’ Natsuki-kun to me is a little cruel to him, don’t you think?”
 
@@ -426,7 +426,7 @@ Snorting, Abel raised a hand to block Serina’s gaze. Then, clearing the linger
 
 Namely—
 
-“—In confronting this *Great Disaster*, there is someone with information we ought to discuss for its potential use to us. Before we reach the fortress city, we had best hear what that individual has to say as well.”
+“—In confronting this Great Disaster, there is someone with information we ought to discuss for its potential use to us. Before we reach the fortress city, we had best hear what that individual has to say as well.”
 
 ***
 
@@ -442,7 +442,7 @@ After all, his entire body was wrapped round and round in heavy chains and lashe
 
 “A necessary precaution. For better or worse, losing this man would be a significant loss to our side. Let me make this clear: undo his restraints, and he will march straight to his death without hesitation.”
 
-“Going off to die—perish the thooought! Myself, I have merely been striving all this time to stop this *Great Disaster*… It is simply that I would gladly lay down my life to do so, you see.”
+“Going off to die—perish the thooought! Myself, I have merely been striving all this time to stop this Great Disaster… It is simply that I would gladly lay down my life to do so, you see.”
 
 “Oookay then…”
 
@@ -498,7 +498,7 @@ That obsessive devotion to the stars stirred an unpleasant sense of déjà vu in
 
 Seeing Abel ready to listen, Ubilluk stopped straining against his chains and smiled serenely.
 
-“Rest assured, Your Excellency. No matter how mighty the *Great Disaster* may be, the stars are on Your Excellency’s siiide.”
+“Rest assured, Your Excellency. No matter how mighty the Great Disaster may be, the stars are on Your Excellency’s siiide.”
 
 “Those callous stars that make no distinction as to which Vincent Vollachia survives? Do not make me laugh. —Speak. What is your message?”
 
@@ -508,11 +508,11 @@ Crossing his arms, Abel put the question to him, and Ubilluk answered concisely.
 
 At that reply, Subaru murmured “Two” under his breath, while Abel silently prompted him to continue.
 
-Subaru was deeply uneasy about relying on him, but this was a *Stargazer* who had reportedly predicted the arrival of the *Great Disaster* itself. And now he had intel to offer the shaken Empire.
+Subaru was deeply uneasy about relying on him, but this was a *Stargazer* who had reportedly predicted the arrival of the Great Disaster itself. And now he had intel to offer the shaken Empire.
 
 Namely—
 
-“They are two lights to turn back the fury of the *Great Disaster*. The first was brought along by the Kingdom’s *Stargazer*… by the boy who is nothing of the sort. She is the girl we cannot communicate with.”
+“They are two lights to turn back the fury of the Great Disaster. The first was brought along by the Kingdom’s *Stargazer*… by the boy who is nothing of the sort. She is the girl we cannot communicate with.”
 
 “…What?”
 
@@ -528,7 +528,7 @@ With the very same lips that had just revealed one half of what he’d called th
 
 And that light was—
 
-“—The one who knows the most about curses in this Empire is one of the Nine Peaks, a beast-human.”
+“—The one who knows the most about curses in this Empire is one of the Nine Peaks, a beastman.”
 
 ***
 

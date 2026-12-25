@@ -88,7 +88,7 @@ However, beside the admiring Emilia and Medium, Abel appeared to harbor a comple
 
 “What are you trying to do by going out of your way to recite an utterly self-evident truth? Do you think there is room to listen to a mere child? When time is so precious?”
 
-“I am sorry, I was being roundabout. I only wanted to ask this.—If he is His Excellency the Emperor’s prized right-hand man, then the Chancellor’s residence is in the imperial capital, isn’t it?”
+“I am sorry, I was being roundabout. I only wanted to ask this. —If he is His Excellency the Emperor’s prized right-hand man, then the Chancellor’s residence is in the imperial capital, isn’t it?”
 
 “————”
 
@@ -276,7 +276,7 @@ Then, turning eyes from which all playfulness had vanished toward Abel, he spoke
 
 “Given how matters began and that the Flying Dragon General was driven back, it is to be expected. There is also the fact that Yorna Mishigure brought the residents of the Demon City here and made this place her base.”
 
-“Yes, I suppose so.—It is splendid handiwork.”
+“Yes, I suppose so. —It is splendid handiwork.”
 
 To Otto as he nodded, Abel replied matter-of-factly.
 
@@ -372,7 +372,7 @@ Yet Abel himself merely shrugged his shoulders at Petra’s anger.
 
 “—Hk!”
 
-“Or will you proclaim this instead? That I went out of my way to shrink Natsuki Subaru and make him vanish, spread a rumor to throw the entire Empire into confusion, and in passing had a girl of the oni clan capable of using healing arts kidnapped by one of the Nine Divine Generals. You would claim I orchestrated all of it.—I must be a busy man indeed.”
+“Or will you proclaim this instead? That I went out of my way to shrink Natsuki Subaru and make him vanish, spread a rumor to throw the entire Empire into confusion, and in passing had a girl of the oni clan capable of using healing arts kidnapped by one of the Nine Divine Generals. You would claim I orchestrated all of it. —I must be a busy man indeed.”
 
 Petra’s expression stiffened at his seemingly mocking tone.
 
@@ -468,7 +468,7 @@ Even if Emilia and the others had not been here, he would still have told the li
 
 “—Hk, that might be true, but why the hell would this guy want Cap’n—”
 
-“Isn’t that obvious?—Because Subaru is reaaally reliable!”
+“Isn’t that obvious? —Because Subaru is reaaally reliable!”
 
 What part was for what, what was meant to accomplish what—untangling all those motives by herself was difficult for Emilia. Yet the answer to the question Garfiel had voiced was clear.
 
@@ -490,7 +490,7 @@ Being able to properly draw that line within herself was Emilia’s current goal
 
 Having spoken thus, Emilia looked steadily at Abel, waiting for an answer from him.
 
-As the black eyes behind the oni mask met her violet-blue gaze head-on, Emilia suddenly noticed something.—Abel never blinked both of his eyes at the same time.
+As the black eyes behind the oni mask met her violet-blue gaze head-on, Emilia suddenly noticed something. —Abel never blinked both of his eyes at the same time.
 
 He always had one eye or the other open. Did his eyes not get dry?
 
@@ -558,7 +558,7 @@ If there was one thing that could be said, it was this.
 
 “Then that High Countess and Dudley… Roswaal are headed to the imperial capital too?”
 
-“So it appears.—All the more reason to stay on our guard.”
+“So it appears. —All the more reason to stay on our guard.”
 
 Having acted separately from Emilia and the others to visit an acquaintance in the Vollachian Empire, Roswaal too seemed to be caught between the progress he had made and the problems he faced there.
 
@@ -600,7 +600,7 @@ Therefore—
 
 Even if the same number of lives were lost, the death of someone you knew felt different from the death of a stranger.
 
-Life was very precious, and not something that could be compared against anything else. So if a life could be compared to anything, it could surely only be to another life.—That too was surely a very self-righteous way of thinking.
+Life was very precious, and not something that could be compared against anything else. So if a life could be compared to anything, it could surely only be to another life. —That too was surely a very self-righteous way of thinking.
 
 Yet she had long since steeled herself to see her own selfish ideas through.
 
@@ -632,7 +632,7 @@ And then—
 
 “…Because that is my role. So, for you to change your mind just on my account—”
 
-“Yes, I know.—Because what we need is everything we’ve got. And everything we’ve got includes you, Otto-kun, so I’m going to have you keep giving it your best until we’re back with Subaru and Rem. Even if you collapse, I’ll carry you on my back whether you like it or not. So…”
+“Yes, I know. —Because what we need is everything we’ve got. And everything we’ve got includes you, Otto-kun, so I’m going to have you keep giving it your best until we’re back with Subaru and Rem. Even if you collapse, I’ll carry you on my back whether you like it or not. So…”
 
 “————”
 

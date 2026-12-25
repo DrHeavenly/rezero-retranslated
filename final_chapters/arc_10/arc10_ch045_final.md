@@ -194,7 +194,7 @@ Sandwiched between Emilia, eyes sparkling with hope, and Beatrice acting as Suba
 
 “Still, given the circumstances—and since Emilia is my very best friend and Felt is practically my little sister—couldn’t we just make an exception for everyone here?”
 
-“Is that really fine, as the Saint…—I suppose.”
+“Is that really fine, as the Saint… —I suppose.”
 
 By prefacing it with “I’m not really supposed to talk about this,” she apparently kept up appearances as the Saint while letting the Church of the Divine Dragon’s closely guarded secret right out the door. In fact, like a child who’d been dying to spill it, Filore leaned forward eagerly with an “And so, and so!”
 
@@ -212,7 +212,7 @@ Still, even with Ferris’s confirmation, the difference from healing magic rema
 
 “Except that wouldn’t explain Jade Beauty’s eye, would it. In the first place, if healing magic could’ve fixed it, Blue Snake would’ve handled it already.”
 
-“Well, fair point…—I suppose.”
+“Well, fair point… —I suppose.”
 
 “Yes, that’s right. And that was also a miscalculation on my part. Please allow me to say I’m sorry, Duchess Karsten.”
 
@@ -318,7 +318,7 @@ Spurred by Filore’s candid admission that she’d hit her limit, the meeting d
 
 Now that he considered it calmly, Subaru’s group had been on the move almost nonstop for a full day ever since boarding Castle Kugelschreiber, so they were close to their own physical limits too.
 
-“I did get a hole punched in my back and lost a fair bit of blood, too…—I suppose. Now then, let’s assign rooms starting with the ones that looked decent when we glanced around, in fact.”
+“I did get a hole punched in my back and lost a fair bit of blood, too… —I suppose. Now then, let’s assign rooms starting with the ones that looked decent when we glanced around, in fact.”
 
 Admiring Beatrice’s reliability as she pivoted straight from acting as Subaru’s proxy to acting as castle mistress, Subaru shifted his gaze slightly away from the center of the room.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch045_jp.md",
   "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
   "final_path": "final_chapters/arc_8/arc08_ch045_final.md",
-  "output_sha256": "b6680b125ea77862bb31e27ec293c53867b6f6d929fb7d4f3b538cb015d103c3",
+  "output_sha256": "026b36f1d56fbc39f364c4c68c34a29c326e1328ad3f159c5e9c1c72c7b01208",
   "reference_sha256": "c5ca7898804e6f50752d7cc34b790d5a774f0ed1805ba8824d58bba6c8defde2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,25 @@
       "prior_run": "translations/work/arc08-ch045-chat-20261114",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b6680b125ea77862bb31e27ec293c53867b6f6d929fb7d4f3b538cb015d103c3",
+      "output_sha256": "026b36f1d56fbc39f364c4c68c34a29c326e1328ad3f159c5e9c1c72c7b01208",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        27,
+        53
+      ],
+      "findings": [
+        "Spica’s いああいあう is spelled one way"
+      ],
+      "prior_receipt_sha256": "267a6fa88f074547ee742d25ea1bd12cc3957a6e8144a3bd6049240534d62ca3"
+    }
+  ]
 }

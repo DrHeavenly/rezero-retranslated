@@ -132,19 +132,19 @@ Turning back to face Serina anew, she asked,
 
 “What do you intend to do, Serina-sama? If we are not to disregard my brother’s intuition, we must also prepare for what Abel-sama spoke of…”
 
-“It is a dilemma. Though naturally, we have no time to hesitate.—Look.”
+“It is a dilemma. Though naturally, we have no time to hesitate. —Look.”
 
 When Serina jerked her chin once more, Frederica went “Eh?” as her gaze was directed back out toward the battlefield. Reflected in Frederica’s emerald eyes was an anomaly on the battlefield visible even from afar—the rampaging colossal humanoid city wall, one of the Nine Divine Generals, turning his back and plunging straight into the interior of the imperial capital.
 
 “Is that… heading toward the Crystal Palace?”
 
-“More and more, it is unfolding just as that man said.—Though I still do not grasp the true meaning of your brother’s remark about Vollachia itself becoming our enemy.”
+“More and more, it is unfolding just as that man said. —Though I still do not grasp the true meaning of your brother’s remark about Vollachia itself becoming our enemy.”
 
 Wearing a look that suggested she had an inkling of what had prompted the outrageous act of Moguro Hagane, the Steel-Folk, Serina frowned.
 
 And then—
 
-“Relay this to everyone.—The instant an anomaly occurs at the Crystal Palace, suspend all combat operations. Prepare for an ambiguous muddle that renders this battle, the blood we have shed, and the lives that drained away completely meaningless.”
+“Relay this to everyone. —The instant an anomaly occurs at the Crystal Palace, suspend all combat operations. Prepare for an ambiguous muddle that renders this battle, the blood we have shed, and the lives that drained away completely meaningless.”
 
 ***
 
@@ -268,7 +268,7 @@ Unable to see the bottom of Al’s abilities, the Imperial soldier looked genuin
 
 Al looked like he was about to die at any second, and yet he did not die.
 
-He was responding to the Imperial soldier’s attacks, his movements so precarious that he only just managed to avoid fatal wounds, if nothing else.—Fatal wounds, if nothing else, he avoided without fail.
+He was responding to the Imperial soldier’s attacks, his movements so precarious that he only just managed to avoid fatal wounds, if nothing else. —Fatal wounds, if nothing else, he avoided without fail.
 
 Yet he did not look as though he were hiding his true strength either, which made the whole thing feel terribly disjointed.
 
@@ -342,7 +342,7 @@ Petra then laid her free hand over their joined hands—
 
 “—Thank you, Petra-chan.”
 
-Immediately after speaking those words of gratitude, Otto twisted his body on the spot, collapsing backward onto the bare earth.—In that split second, a horizontal sweep of an axe whistling through the air missed him by a hair’s breadth.
+Immediately after speaking those words of gratitude, Otto twisted his body on the spot, collapsing backward onto the bare earth. —In that split second, a horizontal sweep of an axe whistling through the air missed him by a hair’s breadth.
 
 “————”
 
@@ -400,7 +400,7 @@ Keeping his heat-seared, blood-sealed right eye shut, the Imperial soldier vanis
 
 “Ugh, that doesn’t sit right with me! That makes it feel like we were the only ones fighting for our lives!”
 
-“I get how you feel, missy. Still, he’s the one who turned tail and ran without even a parting taunt. Our win, our win.—It’s our wiiiin!!”
+“I get how you feel, missy. Still, he’s the one who turned tail and ran without even a parting taunt. Our win, our win. —It’s our wiiiin!!”
 
 “Our wiiiin!!”
 
@@ -538,7 +538,7 @@ Checking that the soldiers knocked flat by Goz were still alive and administerin
 
 And then—
 
-“Kachua-san, it is I, Rem. Please come out.”
+“Katya-san, it is I, Rem. Please come out.”
 
 “…I seriously don’t wanna come out, though. Wh-what the heck was all that loud yelling just now?”
 
@@ -546,7 +546,7 @@ And then—
 
 “What we’re gonna do…”
 
-Only Kachua’s voice came through the door. Rem stood outside her room and pressed her to make a decision.
+Only Katya’s voice came through the door. Rem stood outside her room and pressed her to make a decision.
 
 At present, because Goz’s valor had—for better or worse—swept the mansion’s soldiers clean away, the immediate urgency requiring them to flee the mansion in a hurry had faded.
 
@@ -570,7 +570,7 @@ Therefore—
 
 “—I understand. At the very least, please open the door. Once I can see that you are safe…”
 
-Faced with a bewildered yet stubbornly unyielding Kachua, Rem backed down.
+Faced with a bewildered yet stubbornly unyielding Katya, Rem backed down.
 
 At Rem’s final request, after a brief silence came the sound of wheelchair wheels turning, followed by the lock on the door clicking open. As the door to the room opened:
 
@@ -580,9 +580,9 @@ At Rem’s final request, after a brief silence came the sound of wheelchair whe
 
 “I am sorry. I lied when I said I only wanted to see that you were safe.”
 
-Stepping briskly into the room, Rem spotted Kachua beside the door, quickly circled behind her, took hold of the wheelchair’s handles, and pushed her straight out into the corridor.
+Stepping briskly into the room, Rem spotted Katya beside the door, quickly circled behind her, took hold of the wheelchair’s handles, and pushed her straight out into the corridor.
 
-Though the flustered Kachua tried to resist, her arms were too weak to brake the wheels, leaving her unable to counter Rem’s forceful push as she was wheeled right out of the room.
+Though the flustered Katya tried to resist, her arms were too weak to brake the wheels, leaving her unable to counter Rem’s forceful push as she was wheeled right out of the room.
 
 “Wait a second! There’s someone I have to wait for right here… hk!”
 
@@ -590,11 +590,11 @@ Though the flustered Kachua tried to resist, her arms were too weak to brake the
 
 “Safe? Somewhere in this imperial capital safer than right here—”
 
-*—doesn’t exist,* Kachua had probably meant to say.
+*—doesn’t exist,* Katya had probably meant to say.
 
-Mid-sentence, however, as Kachua twisted her neck left and right trying to glare back at Rem behind her, her eyes suddenly flew wide as she stared up at the sky.
+Mid-sentence, however, as Katya twisted her neck left and right trying to glare back at Rem behind her, her eyes suddenly flew wide as she stared up at the sky.
 
-Drawn by Kachua’s reaction, Rem looked up in that direction as well, just as a huge, huge shadow fell over the pair as they made their way along the mansion’s covered breezeway.
+Drawn by Katya’s reaction, Rem looked up in that direction as well, just as a huge, huge shadow fell over the pair as they made their way along the mansion’s covered breezeway.
 
 —An unimaginably colossal, humanoid city wall was stepping right over the mansion in a single stride heading deep into the imperial capital.
 
@@ -602,31 +602,31 @@ Drawn by Kachua’s reaction, Rem looked up in that direction as well, just as a
 
 More shocking than Goz’s rampage or any of the attacks by the rebels trying to storm the imperial capital was that gargantuan foot passing so close as the giant charged through the city and trampled it underfoot.
 
-Feeling the wheels of the wheelchair lift slightly off the floorboards from the earth-shaking tremor and impact, Rem and Kachua looked timidly at each other’s faces.
+Feeling the wheels of the wheelchair lift slightly off the floorboards from the earth-shaking tremor and impact, Rem and Katya looked timidly at each other’s faces.
 
 “Y-yes, it looks like this place really isn’t safe after all…”
 
 “Yes. Let us hurry.”
 
-Even Rem figured that colossal stride just now was an extreme exception amid all this chaos, yet pointing that out only to sour Kachua’s mood again would be foolish.
+Even Rem figured that colossal stride just now was an extreme exception amid all this chaos, yet pointing that out only to sour Katya’s mood again would be foolish.
 
-With Kachua now going along quietly, Rem pushed her wheelchair to their next stop:
+With Katya now going along quietly, Rem pushed her wheelchair to their next stop:
 
 “Your companion is still resting from his injuries, right? What’re you gonna do about him?”
 
 “By rights, he really ought not to be moved. However, we cannot afford to say that right now…”
 
-Answering Kachua’s question, Rem arrived with her at their target room.
+Answering Katya’s question, Rem arrived with her at their target room.
 
 Inside was Flop O’Connell, who had been brought to the mansion alongside Rem and kept under house arrest while his grave injuries had yet to fully heal.
 
-Just as she had told Kachua, if possible she would have preferred to let him rest quietly in bed, yet—
+Just as she had told Katya, if possible she would have preferred to let him rest quietly in bed, yet—
 
 “Flop-san, it is I. May I come in?”
 
 “Hm, the missus, is it?! I’ll open up right now.”
 
-The instant she knocked on the door came a reply, followed immediately by the door swinging open. When Rem and Kachua widened their eyes at a reaction speed that meant he must have been standing right beside the door, sure enough, Flop—who had evidently been lying in wait by the doorframe—was gripping a hand mirror tightly in his hand.
+The instant she knocked on the door came a reply, followed immediately by the door swinging open. When Rem and Katya widened their eyes at a reaction speed that meant he must have been standing right beside the door, sure enough, Flop—who had evidently been lying in wait by the doorframe—was gripping a hand mirror tightly in his hand.
 
 “Um, Flop-san, what is that mirror for?”
 
@@ -642,11 +642,11 @@ Even so, using a hand mirror as a countermeasure was quite a stretch.
 
 “Let us see, shall we? I would like to stop the idle chatter and discuss what is necessary.”
 
-To the flat-eyed Kachua, Flop replied in his usual breezy cadence. While seeing him act like his usual self was genuinely reassuring, in a pressing situation like this she needed to set his banter aside.
+To the flat-eyed Katya, Flop replied in his usual breezy cadence. While seeing him act like his usual self was genuinely reassuring, in a pressing situation like this she needed to set his banter aside.
 
 In any event—
 
-“This is Kachua-san. Someone with whom I became acquainted in this mansion.”
+“This is Katya-san. Someone with whom I became acquainted in this mansion.”
 
 “I am Flop O’Connell! You must be the friend of the missus whom she told me all about.”
 
@@ -656,7 +656,7 @@ In any event—
 
 “I’m probably really bad at dealing with people like you…”
 
-Just as Rem had anticipated, Flop had the exact sort of personality Kachua was worst at handling. Then again, since Flop was the type not to mind even when Kachua said so bluntly to his face, if it ended with Kachua merely making a sour face, that could be called the best possible outcome.
+Just as Rem had anticipated, Flop had the exact sort of personality Katya was worst at handling. Then again, since Flop was the type not to mind even when Katya said so bluntly to his face, if it ended with Katya merely making a sour face, that could be called the best possible outcome.
 
 “Flop-san, regarding the current situation in the imperial capital…”
 
@@ -676,9 +676,9 @@ Still, if he had heard directly from one of the Nine Divine Generals, Flop might
 
 “S-something even worse than *that*?! Y-you’ve gotta be kidding me… hk.”
 
-Hearing the concern Rem voiced in answer to Flop, Kachua turned pale and trembled.
+Hearing the concern Rem voiced in answer to Flop, Katya turned pale and trembled.
 
-This was no bluff meant to frighten Kachua into obeying, but an unconfirmed yet genuinely dangerous possibility. At the same time, because it amounted to nothing more specific than “something might happen,” it fell short of hard proof to force a move.
+This was no bluff meant to frighten Katya into obeying, but an unconfirmed yet genuinely dangerous possibility. At the same time, because it amounted to nothing more specific than “something might happen,” it fell short of hard proof to force a move.
 
 “Even so, you believe we ought to leave this place, missus.”
 
@@ -686,7 +686,7 @@ This was no bluff meant to frighten Kachua into obeying, but an unconfirmed yet 
 
 Asked that by Flop, Rem nodded without hesitation.
 
-Although they had been under house arrest, life in the mansion had not been all that restrictive. They were forbidden to go out, but they had a fair amount of freedom to visit each other’s rooms, and she had been entrusted with treating the injured Flop. She had met Kachua here too, and she had found little room in her heart to harbor great anger or hatred even toward Berstetz, who was supposed to be their enemy.
+Although they had been under house arrest, life in the mansion had not been all that restrictive. They were forbidden to go out, but they had a fair amount of freedom to visit each other’s rooms, and she had been entrusted with treating the injured Flop. She had met Katya here too, and she had found little room in her heart to harbor great anger or hatred even toward Berstetz, who was supposed to be their enemy.
 
 All the more so because, regarding the reason for Berstetz’s rebellion, Rem privately harbored the suspicion that Abel—Vincent—was the one at fault.
 
@@ -696,7 +696,7 @@ If she remained a prisoner here any longer, she would continue causing anxiety t
 
 The feeling that remaining there would be ungrateful and dishonest of her, and that she ought to leave as soon as she could—that was her reason.
 
-“All right, understood! I have no objections either. I will come with you and Miss Kachua, missus.”
+“All right, understood! I have no objections either. I will come with you and Miss Katya, missus.”
 
 “Are you sure?”
 
@@ -714,7 +714,7 @@ Closing one eye in a wink, Flop gave an answer that left Rem taken aback.
 
 Although it did not sound like anyone Rem knew of, having Flop agree to come along with them was something to be grateful for.
 
-“After all, forcibly pushing Kachua-san’s wheelchair while also carrying Flop-san over my shoulder would be no easy feat…”
+“After all, forcibly pushing Katya-san’s wheelchair while also carrying Flop-san over my shoulder would be no easy feat…”
 
 “You always ask people what they wanna do, when you’ve got zero intention of letting them say no, don’t you?!”
 
@@ -722,13 +722,13 @@ Although it did not sound like anyone Rem knew of, having Flop agree to come alo
 
 If they would be in danger unless she took them out by force, then she had no choice but to take them out by force. Even Rem did not presume to save people beyond the reach of her own strength, yet for those within her reach, she had no choice.
 
-She would do so even if it meant overriding their wishes.—She knew full well how that would look.
+She would do so even if it meant overriding their wishes. —She knew full well how that would look.
 
 “————”
 
 For a split second, Rem felt she was doing the very same thing as that hand once extended to her, and the thought left her with a swirl of mixed feelings.
 
-Shaking off that sensation at once, she nodded toward Kachua and Flop with a “Well then.”
+Shaking off that sensation at once, she nodded toward Katya and Flop with a “Well then.”
 
 “Let us exercise caution as we leave the mansion. Should we encounter anyone, please be careful. Even those storming into the imperial capital from outside are likely strangers to us.”
 
@@ -736,7 +736,7 @@ Shaking off that sensation at once, she nodded toward Kachua and Flop with a “
 
 “Hahaha, thank you for worrying about me! Fortunately, the missus has been casting healing magic on me with such devotion! The gouged-out flesh has filled back in, and I believe my blood has replenished nicely too. My stamina is still a bit lacking, though, so if we need to run, I would appreciate a heads-up beforehand.”
 
-“I shall keep that in mind. My own legs are not at full strength either, and Kachua-san is in a wheelchair.”
+“I shall keep that in mind. My own legs are not at full strength either, and Katya-san is in a wheelchair.”
 
 Once again, she felt firsthand that the three of them gathered here each carried physical limitations of their own. Even so, because not a single one of them could be left behind, joining their strength together was paramount.
 
@@ -754,7 +754,7 @@ Most of them had apparently been used as figureheads to manufacture a pretext fo
 
 “Truthfully, because they cannot be called either our enemies or our allies, I would prefer to ignore them.”
 
-At present, setting Kachua aside, Rem’s and Flop’s positions were exceedingly complicated and delicate.
+At present, setting Katya aside, Rem’s and Flop’s positions were exceedingly complicated and delicate.
 
 They had no cause or convictions they felt strongly about, but one thing had led to another and they had ended up joining the rebel army led by Abel. Yet now they had been separated from that group, and they had never even met the captive Crown Princes.
 
@@ -778,21 +778,21 @@ That was precisely why she had administered basic first aid even to the guards G
 
 “No, no, it is not weird at all. That is right, is it not?”
 
-Unable to watch Rem agonize over the choice, Kachua had offered a compromise.
+Unable to watch Rem agonize over the choice, Katya had offered a compromise.
 
-Having only been able to think in binary terms of either freeing them directly or abandoning them, Rem felt genuinely saved by Kachua’s suggestion.
+Having only been able to think in binary terms of either freeing them directly or abandoning them, Rem felt genuinely saved by Katya’s suggestion.
 
 Just as she said, they could simply find the key to the annex and leave it somewhere that would take the captives a little effort to reach on their own. That would preserve both their own safety and their peace of mind.
 
 “It seems we have a plan, then.”
 
-At the resolution of Rem and Kachua’s discussion, Flop nodded in satisfaction.
+At the resolution of Rem and Katya’s discussion, Flop nodded in satisfaction.
 
 Having spent the interval braiding a section of his long blond hair, he gently laid a hand on the door. And as he pushed it open:
 
 “Well then, to start by tracking down the whereabouts of the annex key… Let us wait a moment.”
 
-Just as he started to step past the threshold, Flop took back his words and pulled the door shut again. At that sudden move, Rem and Kachua widened their eyes.
+Just as he started to step past the threshold, Flop took back his words and pulled the door shut again. At that sudden move, Rem and Katya widened their eyes.
 
 Pressing a finger to his lips to signal “Quiet,” Flop cracked the closed door open a sliver and peered outside. From beside Flop, Rem peered out as well.
 
@@ -800,9 +800,9 @@ Pressing a finger to his lips to signal “Quiet,” Flop cracked the closed doo
 
 “W-wait, what is it? That reaction isn’t giving me a good feeling at all… hk.”
 
-Rem saw beyond the door why Flop had shut it and caught her breath. Sensing Rem’s reaction, Kachua spoke in a frightened, trembling voice.
+Rem saw beyond the door why Flop had shut it and caught her breath. Sensing Rem’s reaction, Katya spoke in a frightened, trembling voice.
 
-Yet Rem could not immediately find the words to ease Kachua’s anxiety.
+Yet Rem could not immediately find the words to ease Katya’s anxiety.
 
 Because to both Rem and Flop alike, what lay outside was a sight beyond all imagination.
 
@@ -820,7 +820,7 @@ Complexions devoid of any sign of life, and cracks running across their exposed 
 
 “…At a quick glance, all of them were dressed as Imperial soldiers.”
 
-Shutting the door without a sound, Flop murmured in a hushed voice as Rem and Kachua held their breath.
+Shutting the door without a sound, Flop murmured in a hushed voice as Rem and Katya held their breath.
 
 Truthfully, because the sheer abnormality of the sight had been so overwhelming that she had lacked the composure to take in fine details, Rem could not irresponsibly affirm Flop’s observation.
 
@@ -834,7 +834,7 @@ However—
 
 Rem had no choice but to agree with Flop’s assessment.
 
-Unlike the two who had looked outside, Kachua had not laid eyes on the intruders in question, so it had not quite clicked for her yet—though if she did look outside, she was guaranteed to panic.
+Unlike the two who had looked outside, Katya had not laid eyes on the intruders in question, so it had not quite clicked for her yet—though if she did look outside, she was guaranteed to panic.
 
 Seeing beings who seemed subject to different laws of nature, Rem was struck by a sudden thought.
 
@@ -852,7 +852,7 @@ And Rem’s instincts as someone who could use healing magic told her something 
 
 “Don’t ask me ‘What do you think?’—how should I know?!”
 
-At Flop’s dead-serious expression, Kachua blinked frantically in distress.
+At Flop’s dead-serious expression, Katya blinked frantically in distress.
 
 Yet the very forcefulness of her denial was proof that she too sensed from Rem’s and Flop’s demeanor that something extraordinary was underway.
 
@@ -872,7 +872,7 @@ Though she had not verified it directly with her own eyes:
 
 Flop’s words, spoken with a grim, set expression, told the story of the guards’ irreversible fate.
 
-That pale-faced, mysterious force had just finished off the fallen guards. With zero room for negotiation, at that.—It was hard to imagine Rem and the others would be treated as an exception.
+That pale-faced, mysterious force had just finished off the fallen guards. With zero room for negotiation, at that. —It was hard to imagine Rem and the others would be treated as an exception.
 
 “If only I…”
 
@@ -882,11 +882,11 @@ Had she moved those defenseless, fallen men somewhere safe, they could have esca
 
 “—Hk, is now really the time to be brooding over that?!”
 
-“K-Kachua-san…”
+“K-Katya-san…”
 
 “If you get all depressed right now, all three of us are just gonna die! I-I don’t want that, I hate that…!”
 
-As Rem started to hang her head in regret, Kachua’s two hands caught her cheeks and forced her to look up. With teary eyes, Kachua snapped at her reproachfully, trying to bite away Rem’s moment of weakness.
+As Rem started to hang her head in regret, Katya’s two hands caught her cheeks and forced her to look up. With teary eyes, Katya snapped at her reproachfully, trying to bite away Rem’s moment of weakness.
 
 At her fierceness and her blunt, honest words, Rem caught her breath.
 
@@ -898,7 +898,7 @@ Then, nodding quietly, she said,
 
 “Yes. If we share a common enemy, there is a chance we can join hands.”
 
-Flop immediately seconded her change of plans. Receiving Rem and Flop’s agreement, Kachua nodded her head up and down vigorously as well.
+Flop immediately seconded her change of plans. Receiving Rem and Flop’s agreement, Katya nodded her head up and down vigorously as well.
 
 “Now that that’s settled, hurry up, hurry up and get to it! As for the lock on the annex, just do your best and smash it open yourself. Y-you can do that, right?”
 
@@ -910,7 +910,7 @@ Walking around the mansion searching for the key was no longer feasible.
 
 “We need to reach the annex before their attention turns that way, though the problem is…”
 
-“Kachua-san’s wheelchair…”
+“Katya-san’s wheelchair…”
 
 Their gazes converged upon the wheelchair.
 
@@ -920,9 +920,9 @@ In a situation where they had to move without being detected, it could hardly ha
 
 “I-I…”
 
-Running into that exact same hurdle, Kachua’s eyes swam helplessly left and right, up and down.
+Running into that exact same hurdle, Katya’s eyes swam helplessly left and right, up and down.
 
-So long as her legs were impaired, however, Kachua and her wheelchair were inseparable. Fully aware of that herself, Kachua agonized for a moment before speaking up.
+So long as her legs were impaired, however, Katya and her wheelchair were inseparable. Fully aware of that herself, Katya agonized for a moment before speaking up.
 
 “Leave me here and go open the annex. I-I’ll wait here by myself…”
 
@@ -932,13 +932,13 @@ So long as her legs were impaired, however, Kachua and her wheelchair were insep
 
 Her high-pitched, rapid-fire speech was proof of just how frantic her heart was inside.
 
-Even so, both Rem and Flop understood all too painfully well that Kachua had mustered every last scrap of courage she possessed to say those words.
+Even so, both Rem and Flop understood all too painfully well that Katya had mustered every last scrap of courage she possessed to say those words.
 
 And that they must not brush aside those feelings, or that trust.
 
-“Flop-san, as for Kachua-san…”
+“Flop-san, as for Katya-san…”
 
-“No, we ought to honor Miss Kachua’s brave spirit, missus. Our odds of success will be much higher if you and I tackle this together as a pair. Worst comes to worst, one of us can serve as a decoy for the other.”
+“No, we ought to honor Miss Katya’s brave spirit, missus. Our odds of success will be much higher if you and I tackle this together as a pair. Worst comes to worst, one of us can serve as a decoy for the other.”
 
 “————”
 
@@ -952,9 +952,9 @@ So Rem nodded, even as she weighed the possibility that the worst might crush he
 
 “—Yes.”
 
-Squeezing Kachua’s hand, Rem exchanged a firm promise with her.
+Squeezing Katya’s hand, Rem exchanged a firm promise with her.
 
-Rem took the weight of Kachua’s awkwardly expressed concern to heart, determined not to forget it. Exchanging a nod with Flop, Rem stepped out of the room.
+Rem took the weight of Katya’s awkwardly expressed concern to heart, determined not to forget it. Exchanging a nod with Flop, Rem stepped out of the room.
 
 “————”
 
@@ -1042,7 +1042,7 @@ However—
 
 “Ah, then you’re mistaken. Every last one of the Empire’s people will have to die.”
 
-“I see.—So there really is zero room for negotiation after all!”
+“I see. —So there really is zero room for negotiation after all!”
 
 Drowning out the bleak reply of the *enemy*, Flop declared that at the top of his lungs. It was a crystal-clear signal meant to melt away the brief hesitation that had arisen in Rem’s heart and spur her into motion.
 
@@ -1148,7 +1148,7 @@ The boy had made a dashing entrance, but Rem, at least, had no idea who he was.
 
 ***
 
-—As violent *bang, bang* blows hammered against the door, Kachua tasted a terror that froze her to the bone.
+—As violent *bang, bang* blows hammered against the door, Katya tasted a terror that froze her to the bone.
 
 “No, no, no, don’t come in, don’t come in, don’t come in… hk.”
 
@@ -1170,7 +1170,7 @@ She had not actually laid eyes on the figure standing outside the door.
 
 However, according to Rem and Flop, the third faction prowling outside—neither Imperial soldiers nor rebels—looked just like dead people.
 
-Hearing the words *dead people*, the very first person who came to Kachua’s mind right now was her own brother, Jamal Aurelie. The unthinkable death of a brother whom she had believed wouldn’t die even if you killed him.
+Hearing the words *dead people*, the very first person who came to Katya’s mind right now was her own brother, Jamal Aurelie. The unthinkable death of a brother whom she had believed wouldn’t die even if you killed him.
 
 Even if he had become a Hollow, she could not deny having wished she could see him at least one more time.
 
@@ -1184,9 +1184,9 @@ Only her imperfect, hopeless self, unworthy of being loved by anyone.
 
 Expecting anything, harboring hope, or wishing to be saved had been a mistake from the very start. Because she had entertained such presumptuous thoughts, had she not dragged Rem and Flop into this along with her?
 
-Was this not the result of dragging Rem and Flop into Kachua’s own bad luck and incompetence?
+Was this not the result of dragging Rem and Flop into Katya’s own bad luck and incompetence?
 
-That spiral of utter despair was cut short by the splintering groan of the door finally beginning to give way, freezing Kachua’s throat solid.
+That spiral of utter despair was cut short by the splintering groan of the door finally beginning to give way, freezing Katya’s throat solid.
 
 Facing a hopeless situation, she cursed her own body for barely even being able to muster a proper scream.
 
@@ -1196,7 +1196,7 @@ However—
 
 Right at the instant she thought the door was about to be smashed open:
 
-On the other side of the door, the movements of the *enemy* trying to force its way inside stopped dead.—No, to be precise, something forced it to stop breaking down the door.
+On the other side of the door, the movements of the *enemy* trying to force its way inside stopped dead. —No, to be precise, something forced it to stop breaking down the door.
 
 Because the entire body of the *enemy* had been engulfed in crimson flames and set ablaze.
 
@@ -1204,17 +1204,17 @@ And then—
 
 “That was the last lesser spirit I had bullied into obeying me, too.”
 
-From the far side of the door, Kachua heard another voice, one quite distinct from the burning *enemy*’s.
+From the far side of the door, Katya heard another voice, one quite distinct from the burning *enemy*’s.
 
-At the sound of that voice, with its hint of a curse, Kachua’s head snapped up as if sprung by a coil. She spun the wheels of her wheelchair and went straight up to the door of her own accord.
+At the sound of that voice, with its hint of a curse, Katya’s head snapped up as if sprung by a coil. She spun the wheels of her wheelchair and went straight up to the door of her own accord.
 
 With trembling hands, she undid the lock on the door she had been so terrified of seeing opened moments ago, and pulled it wide.
 
 Beyond the flung-open door, kicking aside the charred remains of the incinerated *enemy*, stood a single man.
 
-“Kept you waiting, Kachua.—We’re getting out of here.”
+“Kept you waiting, Katya. —We’re getting out of here.”
 
-His familiar bandana was gone, and his normally spiked hair hung loose. Dried blood caked his forehead and cheek, but he had made it to her all the same, and Kachua’s eyes went wide.
+His familiar bandana was gone, and his normally spiked hair hung loose. Dried blood caked his forehead and cheek, but he had made it to her all the same, and Katya’s eyes went wide.
 
 Spinning her wheels straight toward that man:
 
@@ -1250,6 +1250,6 @@ Dying and having others die, killing and killing again, piled up layer upon laye
 
 If every drop of blood shed across that Vollachia served as the cornerstone of the plan, then all that remained:
 
-“All that remains is to carry the plan through to the very end.—Requires careful consideration.”
+“All that remains is to carry the plan through to the very end. —Careful consideration required.”
 
 With those words, the bearer of the Great Disaster, which stood as the symbol of ruin, quietly, quietly pronounced a benediction upon themself.

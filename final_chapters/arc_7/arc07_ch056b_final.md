@@ -312,11 +312,11 @@ The victims were rushing to this mansion as both shelter and treatment clinic. T
 
 Rem had thought Priscilla would be furious to see it like this, but—
 
-“I commandeered this mansion in the first place so our precious healer would have a well-defended place where she could be found. I have also ordered Zikr and the others to send the wounded here.”
+*“I commandeered this mansion in the first place so our precious healer would have a well-defended place where she could be found. I have also ordered Zikr and the others to send the wounded here.”*
 
-“I-is that what you were doing…!?”
+*“I-is that what you were doing…!?”*
 
-“What, did you actually believe I seized the mansion for its bath? To be precise, I sought both the bath and the mansion’s ample space.”
+*“What, did you actually believe I seized the mansion for its bath? To be precise, I sought both the bath and the mansion’s ample space.”*
 
 Let it be added that this exchange had taken place.
 
@@ -834,7 +834,7 @@ Namely—
 
 “—Hk, making a fool of this dragon, mind!?”
 
-“Fool. Why would I make an exception for anyone?—I stand above. All others stand below.”
+“Fool. Why would I make an exception for anyone? —I stand above. All others stand below.”
 
 The instant she answered with a smile, Madelline’s anger passed its breaking point.
 

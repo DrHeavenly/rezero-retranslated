@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch006_jp.md",
   "source_sha256": "7807cf85aef919564db2f9adb192116d5b435c064dcc96d513cfef41b0396122",
   "final_path": "final_chapters/arc_8/arc08_ch006_final.md",
-  "output_sha256": "0080d8396233358e9a8d3383b55d48651225d437566f42ab26188a015a8972ce",
+  "output_sha256": "f5ccaba6cfef4a4b60b8242018ba884bfef2753a60aa2a67f2cab12dbec5e292",
   "reference_sha256": "65b5235078e44e677e7fa07a25e4a98f2af901972f62d07568c9a6afa934ffc9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,31 @@
       "prior_receipt_sha256": "3505a26654c40b5d06ecac843302ee7abc4eee9894f2b52c78358d8883e2df2e",
       "prior_run": "translations/work/arc08-ch006-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0080d8396233358e9a8d3383b55d48651225d437566f42ab26188a015a8972ce",
+      "output_sha256": "f5ccaba6cfef4a4b60b8242018ba884bfef2753a60aa2a67f2cab12dbec5e292",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        50,
+        51,
+        52,
+        57,
+        171,
+        247,
+        273
+      ],
+      "findings": [
+        "sentence that began as a fragment",
+        "カチュア is “Katya”"
+      ],
+      "prior_receipt_sha256": "0c8f35ea2aa359e028fa7ec4c66ba6e0e8a5c245b772a4186f6cbcbaaa1ec9be"
+    }
+  ]
 }

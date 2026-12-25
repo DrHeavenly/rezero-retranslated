@@ -318,7 +318,7 @@ Her expression rarely changed, but beneath it she was warmer than most people.
 
 Having deepened her bond with Subaru considerably since their time on the Gladiator Island, it made complete sense that she would bristle with anger on his behalf when he was insulted.
 
-It helped Tanza speak that sharply, too, that Todd’s fiancée Kachua wasn’t there.
+It helped Tanza speak that sharply, too, that Todd’s fiancée Katya wasn’t there.
 
 “Do you believe you are always right about everything? If so…”
 
@@ -736,7 +736,7 @@ Worried about both Louis and Tanza, he needed to hurry back and regroup with Bea
 
 And right then—
 
-“—After doing this much, even Kachua won’t be able to complain, right?”
+“—After doing this much, even Katya won’t be able to complain, right?”
 
 “Huh?”
 
@@ -744,11 +744,11 @@ And right then—
 
 Shrugging his shoulders as he delivered that line with a bloodless face, Todd left Subaru blinking in blank surprise for a second before letting out a soft, deflated breath.
 
-Battered as he was, his thoughts were still on Kachua. Perhaps he was also trying to ease Subaru’s tension. In any case.
+Battered as he was, his thoughts were still on Katya. Perhaps he was also trying to ease Subaru’s tension. In any case.
 
-“You really do care a whole lot about Kachua-san, huh.”
+“You really do care a whole lot about Katya-san, huh.”
 
-“Of course I do. She’s my fiancée. Kachua’s my very life.”
+“Of course I do. She’s my fiancée. Katya’s my very life.”
 
 Todd stated it without a trace of embarrassment.
 
@@ -794,11 +794,11 @@ Right before Subaru’s eyes as he turned, the blade of the axe that had swung d
 
 —Held fast by the grip of the Unseen Hand, invisible to anyone but Subaru.
 
-“Tch. Messed up, messed up.”
+“Tch. My mistake, my mistake.”
 
 Clicking his tongue softly, Todd let go of the axe and sprang backward. Not a trace of blood loss or injury slowed his agile leap, and Subaru gritted his teeth.
 
-Even that had been an act. The pain from his wounds, asking Subaru to save him, even the way he’d talked about what Kachua meant to him and put Subaru at ease.
+Even that had been an act. The pain from his wounds, asking Subaru to save him, even the way he’d talked about what Katya meant to him and put Subaru at ease.
 
 “Why…!”
 

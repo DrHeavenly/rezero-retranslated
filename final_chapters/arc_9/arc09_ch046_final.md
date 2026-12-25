@@ -24,7 +24,7 @@ Using the Authority of Melancholy, Petra subjected the contents of that strategy
 
 And layered atop it was the *compression* of the entire process by which each of them racked their brains until they hit on their own best idea.
 
-“*If you can compress travel distance and time like Clind-san did, then you can compress thinking time and discussion time too… That’s the shift in perspective that always comes with conceptual abilities!*”
+*“If you can compress travel distance and time like Clind-san did, then you can compress thinking time and discussion time too… That’s the shift in perspective that always comes with conceptual abilities!”*
 
 “Clind nii-sama used it the exact same way for sooo long, his head got way too stiff, huh.”
 
@@ -56,7 +56,7 @@ Petra herself had no idea what would have become of her if she had lacked a way 
 
 And yet—
 
-“*Petra! Tom and Dick need backup!*”
+*“Petra! Tom and Dick need backup!”*
 
 “Harry-san’s taking a break right now, huh! Leave it to me!”
 
@@ -66,11 +66,11 @@ The two switched which incoming attack each handled: Gaston caught the blood scy
 
 At that, *Subaru* gave a thumbs-up, and Petra returned one of her own.
 
-“*Nice one, Petra! Keep it up! You’re super cool!*”
+*“Nice one, Petra! Keep it up! You’re super cool!”*
 
 Even if he was only a phantom, that triumphant grin from the boy she loved fired up her heart.
 
-This was it. Because she had this, Petra could surpass her limits while remaining Petra.—Unlike the many predecessors enthralled by Witch Factors, Petra was not alone.
+This was it. Because she had this, Petra could surpass her limits while remaining Petra. —Unlike the many predecessors enthralled by Witch Factors, Petra was not alone.
 
 That was what kept Petra from falling into corruption as the Witch of Melancholy.
 
@@ -94,7 +94,7 @@ If getting you—whose heart is stolen by people who are always sparkling and sh
 
 I was pulled in by gravity and fell a long, long time ago.
 
-I’ve got no use for some Witch Factor.—All of me is made of love and longing.
+I’ve got no use for some Witch Factor. —All of me is made of love and longing.
 
 “So I’m A-okay.”
 
@@ -138,7 +138,7 @@ She was a young, immature girl, yet for the sake of her burning love she would n
 
 Told that reclaiming the precious thing stolen from her required burning something other than her life as firewood, she would offer it up as fuel without a second’s hesitation.
 
-And indeed, that was exactly what she was doing.—Still, no stockpile was infinite.
+And indeed, that was exactly what she was doing. —Still, no stockpile was infinite.
 
 “Now it’s just a question of who runs dry first.”
 
@@ -162,7 +162,7 @@ A change had been born in the feasting he had carried on until then.
 
 And its cause was—
 
-“*C’mon, give it a try. Let’s see if you can chew through me—live or die, yeah? Come on, you.*”
+*“C’mon, give it a try. Let’s see if you can chew through me—live or die, yeah? Come on, you.”*
 
 Inside that tower soaring over the sea of sand, being driven mad by the owner of an overwhelming soul that had nearly burst the vessel called Roy Alphard had played a large part.
 
@@ -170,9 +170,9 @@ Inside that tower soaring over the sea of sand, being driven mad by the owner of
 
 Touching the soul of the man called the first Sword Saint had wrought a massive transformation in Roy.
 
-Calling himself the Bizarre Eater and throwing himself into his feasting everywhere he went, Roy had been troubled.—That perhaps the hunger lodged inside the being called himself could never be satisfied.
+Calling himself the Bizarre Eater and throwing himself into his feasting everywhere he went, Roy had been troubled. —That perhaps the hunger lodged inside the being called himself could never be satisfied.
 
-“*Not like that makes you anything special, you know? Me and every other bastard out there—every, single, one of us is begging for a love that never fills us up. Tell you what, I’ll help you find that nameless thing you’re after. In exchange, what I want is… you damn well know, don’t you?*”
+*“Not like that makes you anything special, you know? Me and every other bastard out there—every, single, one of us is begging for a love that never fills us up. Tell you what, I’ll help you find that nameless thing you’re after. In exchange, what I want is… you damn well know, don’t you?”*
 
 Saying so with a sultry, sadistic cackle, the monster had declared she would become Roy’s mother.
 
@@ -182,15 +182,15 @@ Yet no matter how much he devoured, even when he took that love-stained hand, he
 
 Lye sought a way to fill his hunger by finding worth in each individual meal, and Louis had apparently held a concrete vision of what she wanted to satisfy hers.
 
-Only Roy. Only Roy had lacked it.—And now, at last, he had found it.
+Only Roy. Only Roy had lacked it. —And now, at last, he had found it.
 
-“*Ain’t nothin’ weird about it, you. Eat or be eaten—that’s what livin’ is, ain’t it.*”
+*“Ain’t nothin’ weird about it, you. Eat or be eaten—that’s what livin’ is, ain’t it.”*
 
 Ah, yes indeed. Exactly right.
 
 What he wanted was the feeling of being alive. A reason to laugh from the bottom of his heart and declare that he was alive.
 
-“*Pouring every bit of myself into getting what I want—isn’t that just common sense?*”
+*“Pouring every bit of myself into getting what I want—isn’t that just common sense?”*
 
 Ah, yes indeed. Exactly right.
 
@@ -270,23 +270,23 @@ In that instant, what erupted across the battlefield was a fraction of the count
 
 Through his experience at the Pleiades Watchtower, the Bizarre Eater had reformed his attitude toward his feasting.
 
-Gratitude for every ingredient, respect for every encounter.—There were no bad ingredients in this world. He had simply been an idiot-tongued fool unable to discern their flavor.
+Gratitude for every ingredient, respect for every encounter. —There were no bad ingredients in this world. He had simply been an idiot-tongued fool unable to discern their flavor.
 
 Take a poisonous fish, for instance. Properly prepare its venom-laced innards, and one could savor a delicacy far finer than swallowing the poison whole.
 
 The same held true for Gluttony’s prey. From head to tail, there was no ingredient in this world so useless that not a single piece was worth savoring.
 
-Every ingredient had a usable cut.—So he used it.
+Every ingredient had a usable cut. —So he used it.
 
 “—*Memories of pain*.”
 
 Anyone who had lived a proper life surely carried one or two memories of agony too unbearable to endure.
 
-Extracting countless such *memories of pain* from the *stomach of the soul* where he had hoarded them, Roy blended them together and dumped them straight across the battlefield before him.—It was invisible. Thus there was no dodging it. A blasphemous act of forcing a concept onto his opponents.
+Extracting countless such *memories of pain* from the *stomach of the soul* where he had hoarded them, Roy blended them together and dumped them straight across the battlefield before him. —It was invisible. Thus there was no dodging it. A blasphemous act of forcing a concept onto his opponents.
 
 Of course, hurling *memories of pain* at someone did not act upon them directly. They were literally *memories* his prey had never experienced, leaving no room for them to feel that pain firsthand.
 
-Then what happened?—It simply triggered a chain reaction, forcing them to recall similar *memories* of their own.
+Then what happened? —It simply triggered a chain reaction, forcing them to recall similar *memories* of their own.
 
 “—a”
 
@@ -308,7 +308,7 @@ Nor was it just one of them. Every single person there began to scream.
 
 The *memories of pain* Roy had dumped en masse forced everyone within the concept’s reach to have their bodies remember comparable pains they had once suffered, as though happening right this instant.
 
-Could one endure a pain simply because one had endured it once in the past?—The answer was no. A pain unbearable in the past was just as unbearable in the present or the future.
+Could one endure a pain simply because one had endured it once in the past? —The answer was no. A pain unbearable in the past was just as unbearable in the present or the future.
 
 “Gah—”
 
@@ -316,7 +316,7 @@ Voiceless cries tore one after another from Felt, Ram, Old Man Rom, Meili, Flam,
 
 Not a single one could bear it. And above all, the one who raised the highest scream of all was—
 
-“*—Petra!!*”
+*“—Petra!!”*
 
 Throwing her chin back in a spasm, forced to taste even the multitude of agonies that had brought Natsuki Subaru to *death*—none other than Petra Leyte.
 
@@ -326,7 +326,7 @@ Throwing her chin back in a spasm, forced to taste even the multitude of agonies
 
 ***
 
-“*—Petra!!*”
+*“—Petra!!”*
 
 Hearing Imaginary Subaru’s desperate shout, and gathering that he, a phantom she herself was seeing, had been spared the taste of this pain, Petra felt relieved—no, she did not.
 
@@ -342,7 +342,7 @@ Her slashed-open belly hurts. Her crushed eye hurts. Her pierced chest hurts. He
 
 “—u”
 
-“*Petra! Petra! Don’t! Don’t go, Petra!!*”
+*“Petra! Petra! Don’t! Don’t go, Petra!!”*
 
 Pain takes over her head. She was supposed to have filled the inside of her body, the inside of her head, the inside of her heart, every bit of it with ■■■, yet pain paints over everything.
 
@@ -362,11 +362,11 @@ That every bit of the pain she has tasted connects to the memories of ■■■ 
 
 “————”
 
-It hurt. I let Emilia die. It hurt. I let Felt die. It hurt. I let Old Man Rom die. It hurt. I let Rem die. It hurt. I let everyone in Earlham Village die. It hurt. I let Ram die. It hurt. I let Frederica die. It hurt. I let Petra die. It hurt. I let Beatrice die. It hurt. I let Otto die. It hurt. I let Roswaal die. It hurt. I let Ryuzu die. It hurt. I let Garfiel die. It hurt. It hurt. It hurt.—It was so frustrating.
+It hurt. I let Emilia die. It hurt. I let Felt die. It hurt. I let Old Man Rom die. It hurt. I let Rem die. It hurt. I let everyone in Earlham Village die. It hurt. I let Ram die. It hurt. I let Frederica die. It hurt. I let Petra die. It hurt. I let Beatrice die. It hurt. I let Otto die. It hurt. I let Roswaal die. It hurt. I let Ryuzu die. It hurt. I let Garfiel die. It hurt. It hurt. It hurt. —It was so frustrating.
 
 “It’s so frustrating.”
 
-It hurts. It hurts, it hurts. It hurts, it hurts, it hurts. It hurts, it hurts, it hurts, it hurts.—So what?
+It hurts. It hurts, it hurts. It hurts, it hurts, it hurts. It hurts, it hurts, it hurts, it hurts. —So what?
 
 “I don’t want to lose.”
 
@@ -380,7 +380,7 @@ So—
 
 ■■■ ■■■—■■tra ■■yte—Pe■ra L■yte—Petra Leyte is a fast learner, brimming with talent, a bundle of potential with great prospects, and her future is bright.
 
-That person, and all those people, believe that about Petra.—Then fine, that’s what I’ll do.
+That person, and all those people, believe that about Petra. —Then fine, that’s what I’ll do.
 
 “I can do it.”
 
@@ -410,7 +410,7 @@ Apply *compression* to that time—where a second felt like ten, an hour like ha
 
 “Everyone, grit your teeth, okay?”
 
-“*Gh—it’ll only last a second, but it’s gonna hurt a hundred times worse—!!*”
+*“Gh—it’ll only last a second, but it’s gonna hurt a hundred times worse—!!”*
 
 She did not say it might be ten thousand times worse.
 
@@ -474,7 +474,7 @@ In a single instant, Felt tasted a hellish agony—as if all the skin had been f
 
 It was the first time pain had ever made her feel as though her guts had flipped inside out. One corner of her head had gone numb, and she even had the illusion that the blood inside her was flowing backward.
 
-She had no idea what had happened.—No, she did. Petra had done something.
+She had no idea what had happened. —No, she did. Petra had done something.
 
 “Some tough little shrimp…”
 
@@ -488,13 +488,13 @@ That genius had pulled off something beyond imagination and smashed whatever the
 
 Twisting her cheek into a grimace, Felt looked at the small figure at the edge of her vision—Camberley.
 
-Unlike Gaston, who had been in the fight from the start, and Lachins, who had joined midway, Camberley had waited for the decisive moment to make his grand entrance.—Only to get blasted right that instant by that insanely painful whatever-it-was. Bad luck didn’t even begin to cover it.
+Unlike Gaston, who had been in the fight from the start, and Lachins, who had joined midway, Camberley had waited for the decisive moment to make his grand entrance. —Only to get blasted right that instant by that insanely painful whatever-it-was. Bad luck didn’t even begin to cover it.
 
 And yet—
 
 “—Zero luck, but you’re the best.”
 
-From Camberley, tears leaking from the corners of his eyes, Felt snatched up what he held in his hands.—The Star Staff, which could be their camp’s trump card.
+From Camberley, tears leaking from the corners of his eyes, Felt snatched up what he held in his hands. —The Star Staff, which could be their camp’s trump card.
 
 She was going to fire it. Scraping together every ounce of strength in her body, pouring every last bit she had into it.
 
@@ -516,7 +516,7 @@ A shriek and roar thundered out so fiercely one could no longer tell which side 
 
 Torrents of light and darkness raged across the battlefield, and a sky-splitting impact seared Roy from head to toe with astonishment.
 
-What had happened? How had they done it?—All of it went unquestioned.
+What had happened? How had they done it? —All of it went unquestioned.
 
 “Petra-chaaan!”
 
@@ -584,7 +584,7 @@ Faster than his voice, the earth beneath his feet betrayed Roy, launching him in
 
 Not magic. He had felt no wavelength of mana.
 
-Then the Witch of Melancholy again?—No, even she did not have eyes in the back of her head.
+Then the Witch of Melancholy again? —No, even she did not have eyes in the back of her head.
 
 What had occurred was an upheaval of the ground. And what had sprung up, without omen, without signal, was…
 
@@ -684,11 +684,11 @@ The girl who should not have been compatible with the Witch Factor was, without 
 
 Because—
 
-“Anyone can use the Witch Factor of Melancholy as long as they pay the compensation, and anyone can pay in your place as long as the compensation balances out.—So everyone in the Capital is paying it together.”
+“Anyone can use the Witch Factor of Melancholy as long as they pay the compensation, and anyone can pay in your place as long as the compensation balances out. —So everyone in the Capital is paying it together.”
 
 “————”
 
-“Okay, I’ll say it one more time.—Serves you right.”
+“Okay, I’ll say it one more time. —Serves you right.”
 
 One coin’s width left.
 
@@ -698,7 +698,7 @@ If this was not the Witch of Melancholy, then what on earth was?
 
 “—Aaah, thanks for the meeeal!”
 
-Zero coins left.—Gorgeous Tiger’s blow detonated.
+Zero coins left. —Gorgeous Tiger’s blow detonated.
 
 “————”
 

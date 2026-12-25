@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch004_jp.md",
   "source_sha256": "c1f02072c66e863455d0c36d4d4b2d27151f9e342fddf99a23d8d11bfc505b72",
   "final_path": "final_chapters/arc_8/arc08_ch004_final.md",
-  "output_sha256": "f10f53c8eb2f8f01c4bcf1280f0a8e5fc295a72336dc855ad6dc8735536141f8",
+  "output_sha256": "672e8bf275a712f950b60da2699dc43b383456bf1faf54c0cf430a3569d7cf3a",
   "reference_sha256": "30b98e3e9a84296cb1f909567c5ba0074d51c41f66ab4c5adebc7355529cbe9c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,33 @@
       "prior_receipt_sha256": "af8dc3c58985e8ad18ef29394e86774e60736db1194605d4953d6ea0004896a1",
       "prior_run": "translations/work/arc08-ch004-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f10f53c8eb2f8f01c4bcf1280f0a8e5fc295a72336dc855ad6dc8735536141f8",
+      "output_sha256": "672e8bf275a712f950b60da2699dc43b383456bf1faf54c0cf430a3569d7cf3a",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        2,
+        8,
+        23,
+        30,
+        52,
+        53,
+        58,
+        65,
+        96
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "カチュア is “Katya”"
+      ],
+      "prior_receipt_sha256": "8ace09d10ecfaa2fb8980054c077ee64717d63e4d08a482fd1966ceee489695d"
+    }
+  ]
 }

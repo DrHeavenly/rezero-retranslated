@@ -110,7 +110,7 @@ But—
 
 “P-Priska-sama…”
 
-“Priska is dead.—Even after the passage of years and rising to high station, have you changed not a whit?”
+“Priska is dead. —Even after the passage of years and rising to high station, have you changed not a whit?”
 
 “—Hk.”
 
@@ -206,7 +206,7 @@ The variety of Arakiya’s supernatural powers was a threat with no apparent lim
 
 As Abel spun helplessly in midair, unable to steady himself, Arakiya aimed the wooden branch at him. There was no telling how much power it held.
 
-Whether she would thrust it at him, unleash magic from it, or produce some altogether different supernatural effect was unknown.—Unknown, but Abel would be smashed to pieces.
+Whether she would thrust it at him, unleash magic from it, or produce some altogether different supernatural effect was unknown. —Unknown, but Abel would be smashed to pieces.
 
 That single certainty made the pupils of Subaru’s black eyes contract with urgency and tension.
 
@@ -454,7 +454,7 @@ Having surveyed the battlefield, Priscilla closed the distance in a single bound
 
 Arakiya sensed someone closing in from behind and started to move at once to intercept them. She meant to fling Mizelda, who still had hold of her arm, and slam the tall woman into the enemy behind her.
 
-But she couldn’t.—The instant she realized who it was, she couldn’t bring herself to.
+But she couldn’t. —The instant she realized who it was, she couldn’t bring herself to.
 
 “Prin—”
 
@@ -462,7 +462,7 @@ Through it all Arakiya had been unable to sever her attachment to Priscilla, and
 
 Blood spurted out and burned in the flame as Arakiya’s body lurched violently.
 
-“I told you, Arakiya.—You were to steel yourself before you saw me again.”
+“I told you, Arakiya. —You were to steel yourself before you saw me again.”
 
 They had made a promise in the past, and no outsider had any right to pry into what it truly meant.
 

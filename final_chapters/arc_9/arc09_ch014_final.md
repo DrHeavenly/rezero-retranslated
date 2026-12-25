@@ -26,11 +26,11 @@ Even so, Reinhard van Astrea’s seat as the strongest never wavered—and teari
 
 “Even I gotta admit, the spot I’m in here is way too bad.”
 
-“Too late to whine about a lousy hand now, ain’t it? Just play your joker right—and that’s me.”
+*“Too late to whine about a lousy hand now, ain’t it? Just play your joker right—and that’s me.”*
 
 “…How’s the Sword Saint look to the Dragon version of me?”
 
-“Same opinion as the human me… well, not quite. Maybe ’cause this body can actually feel how strong the guy is, I think I’m even more freaked out than human me is.”
+*“Same opinion as the human me… well, not quite. Maybe ’cause this body can actually feel how strong the guy is, I think I’m even more freaked out than human me is.”*
 
 Behind him, the one narrowing his golden eyes as he stared past Aldebaran at Reinhard, and speaking in a way that lacked the dignity befitting a transcendent life-form, was Divine Dragon Volcanica—no, Divine Dragon Aldebaran, the emptied dragon husk with Aldebaran’s *Memories* installed inside it.
 
@@ -62,7 +62,7 @@ That was Reinhard’s virtue, and at the very same time the cause of an unbridge
 
 —The one thing he had fully made up his mind to do was trample that respect of his opponent’s viciously into the dirt.
 
-“—Bwahaaah!!”
+*“—Bwahaaah!!”*
 
 An answer akin to sticking out his tongue at an outstretched hand. The instant Reinhard’s eyes widened at it, an ungainly roar erupted alongside a surge of white light blasting straight at the motionless Sword Saint.
 
@@ -76,7 +76,7 @@ He didn’t think it would kill him. Yet if he didn’t go in intending to kill,
 
 As proof of that—
 
-“—Ngh, get back, me!!”
+*“—Ngh, get back, me!!”*
 
 “Whoa, whoa, whoaaa?!”
 
@@ -88,11 +88,11 @@ Then, spitting out the sand that had worked its way through the gaps in his helm
 
 Reinhard, who ought to have taken the Dragon’s breath head-on, had leaped unscathed at *Aldebaran*, and a grand *kaiju* showdown with the size ratio all wrong was under way.
 
-“Not even a burn?! Never mind how not cute that is—how does that even work?!”
+*“Not even a burn?! Never mind how not cute that is—how does that even work?!”*
 
 “I borrowed the power of the Dragon Sword. This blade will not perish even should the day come when the world itself does. That is how it is made. With it, I deflected the attack.”
 
-“By that answer, it’s still you that’s crazy, not the sword! And that doesn’t explain why you’re not burned, either!”
+*“By that answer, it’s still you that’s crazy, not the sword! And that doesn’t explain why you’re not burned, either!”*
 
 “That would be the effect of the Divine Protection of Sunburn.”
 
@@ -130,21 +130,21 @@ Having hit upon the right answer and proven his insight, Reinhard continued.
 
 “You are weaker now than you were then. Why is that?”
 
-“…*Snap*.”
+*“…Snap.”*
 
 “——?”
 
-“No, no no, no no no, you’ve got every right to say it. Just like you said, mister, I can’t pilot this body all that well yet. So if you’re thinking, *hey, isn’t he kinda weak?*, there’s not a single thing weird about that. Only—”
+*“No, no no, no no no, you’ve got every right to say it. Just like you said, mister, I can’t pilot this body all that well yet. So if you’re thinking,* hey, isn’t he kinda weak?, *there’s not a single thing weird about that. Only—”*
 
 At Reinhard’s guileless doubt, *Aldebaran* cut himself off. Then, across a Dragon’s profile far too unlike a human’s, he nonetheless broke into an unmistakable grin.
 
-“Now you’ve made me wanna show you a thing or two.”
+*“Now you’ve made me wanna show you a thing or two.”*
 
 The instant the declaration left him, *Aldebaran* spread both wings, kicking up a gale as he took flight.
 
 The distance between them vanished in an instant as he swung down both tree-trunk arms, aiming to crush his foe flat. Ignoring the poor footing—in fact, genuinely ignoring it via the Divine Protection of Sand-Play—Reinhard dived straight inside his guard to evade the telegraphed blow and drove home a counter.
 
-“Guh—!”
+*“Guh—!”*
 
 His long legs split between heaven and earth, Reinhard landed a kick squarely in the Dragon’s equivalent of a solar plexus, launching that colossal bulk straight upward.
 
@@ -156,7 +156,7 @@ Appearing to stand atop *Aldebaran*’s back in midair, Reinhard raised an empty
 
 It looked as though that single slash might cleave even the Divine Dragon’s husk—
 
-“I told you I’d show you a thing or two, didn’t I… Stick with me a little longer.”
+*“I told you I’d show you a thing or two, didn’t I… Stick with me a little longer.”*
 
 A breath before the hand-blade fell, *Aldebaran*—who had seemed completely at his mercy—muttered those words. Hearing the scheme laced into the Dragon’s strained voice, Reinhard knitted his brows ever so slightly.
 
@@ -210,7 +210,7 @@ Both were nothing more than side effects of the Witch’s true aim.
 
 The real reason the Witch had crammed Aldebaran full of magical knowledge was—
 
-“—Al Shario.”
+*“—Al Shario.”*
 
 The incantation of the Dragon hurled into the sky dragged a star down toward the nocturnal sea of sand.
 
@@ -238,7 +238,7 @@ Still, while that might be grounds for a moment’s ease, it was never a reason 
 
 And so—
 
-“Oh, ooooh—!!”
+*“Oh, ooooh—!!”*
 
 Before Reinhard could show any response to the starlight, *Aldebaran* roared, half-spinning in midair to twist toward Reinhard at his back, and slammed a wing-strike into him.
 
@@ -260,7 +260,7 @@ Yet the explosion that should have occurred never came; instead, Reinhard walked
 
 “Wh—”
 
-“—at?!”
+*“—at?!”*
 
 With the heavenly fall that should have forced a binary choice between destruction and evasion sidestepped, the twin cries of shock from Aldebaran and *Aldebaran* echoed across the sea of sand.
 
@@ -268,7 +268,7 @@ To those twin shocks, Reinhard—having walked along the star’s flank all the 
 
 “It is the Divine Protection of Ball-Balancing.”
 
-“Ball… balancing…”
+*“Ball… balancing…”*
 
 “So it counts as… a fireball?”
 
@@ -276,7 +276,7 @@ At that reveal, they went speechless at seeing a beam of destruction treated as 
 
 If the name Divine Protection of Ball-Balancing was to be believed, a circus performer balancing on a ball didn’t just stand atop it—they steered it at will—
 
-“Son of a bitch.”
+*“Son of a bitch.”*
 
 Reinhard’s foot looked as though it lightly tapped the star’s surface.
 
@@ -510,7 +510,7 @@ In short, the one Aldebaran was showing the Tome of the Dead to wasn’t Reinhar
 
 It was the other *Aldebaran*, standing by right behind him.
 
-“—Sync complete.”
+*“—Sync complete.”*
 
 Catching his intent, *Aldebaran* dropped his gaze onto the not-yet-fully-dry Tome of the Dead and had the book’s contents pounded straight into his brain, updating his *Memories*.
 
@@ -556,7 +556,7 @@ Yet right into that opening—
 
 “Plan D23!!”
 
-“—Al Goa.”
+*“—Al Goa.”*
 
 The instant Aldebaran shouted, without a word of confirmation, the Dragon burned the world to cinders in an explosion of flame.
 
@@ -616,7 +616,7 @@ Killing *technique* with a phenomenon Divine Protections couldn’t answer, kill
 
 Without letting up—
 
-“Plan L29—!!”
+*“Plan L29—!!”*
 
 Agreeing in unison that this was the chance to press the advantage, Aldebaran and *Aldebaran* spoke as one.
 
@@ -656,7 +656,7 @@ The railgun hadn’t hit. It had only grazed him. Yet if an attack was the kind 
 
 Reinhard bled profusely from his right shoulder—the first unmistakable damage shown across more than a hundred and thirty thousand battles—and right into it—
 
-“Do it!!”
+*“Do it!!”*
 
 A second Magia Railgun fired, driving a scale straight into Reinhard’s center.
 
@@ -672,7 +672,7 @@ His blood-gushing right arm hanging limp at his side, clutching the Dragon Sword
 
 Unable to bear the impact, his footing had been torn away, yet he had avoided a fatal wound—no, wrong. He hadn’t been torn away; he had leaped backward in sync with the railgun to disperse its lethal force.
 
-“—Al Clamm!”
+*“—Al Clamm!”*
 
 The instant he saw the exact same thing Aldebaran had, *Aldebaran*’s incantation rang out, spawning a black orb of hyper-gravity magic right behind Reinhard.
 
@@ -700,7 +700,7 @@ At this rate—
 
 The very next instant, planting his toes on the sand torn apart by the railgun and the singularity, Reinhard, both blood-soaked arms hanging limp, flicked the fallen Dragon Sword up with his foot—and kicked it flying.
 
-“—Guh.”
+*“—Guh.”*
 
 Light stabbed into the dead center of *Aldebaran*’s throat, and the Dragon crashed violently down.
 

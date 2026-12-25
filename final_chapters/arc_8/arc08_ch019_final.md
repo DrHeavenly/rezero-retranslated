@@ -6,7 +6,7 @@ With an impatient strike from Roswaal, the battle began whether anyone liked it 
 
 In sharp contrast to that cold remark, a scorching hellfire erupted as though to burn the very sky to ashes.
 
-Ferocious flames spread across the night sky in a single sweep, and every warrior still locked in a life-or-death struggle with the zombies must have had their eyes drawn to the blazing heavens.
+Ferocious flames spread across the night sky in a single sweep, and every warrior still locked in a life-or-death struggle with the corpse soldiers must have had their eyes drawn to the blazing heavens.
 
 When the sole objective was to incinerate a single enemy, this was going too far.
 
@@ -20,7 +20,7 @@ By throwing the first punch, Roswaal went every bit as far overboard as those tw
 
 However—
 
-“Assessment of threat level: requires revision.”
+“Assessment of threat level: revision required.”
 
 Twisting midair, the enemy who had slipped clear of the burning night sky—Sphinx—was unscathed.
 
@@ -32,11 +32,11 @@ That would have been all if Roswaal had been the only one here.
 
 Sphinx flew freely through the air, her pink hair streaming, and along her flight path violet-blue glints rose into view, the pinnacle of magic that froze a target’s time and shattered it.
 
-It was a proven finishing blow, already verified to exert maximum effect against zombies.
+It was a proven finishing blow, already verified to exert maximum effect against corpse soldiers.
 
 “It is really no good that no one besides Subaru and Betty has learned Yin Magic, in fact.”
 
-Even against an army of zombies, there would be nothing to fear if a whole lineup of Yin Magic users stood shoulder to shoulder.
+Even against an army of corpse soldiers, there would be nothing to fear if a whole lineup of Yin Magic users stood shoulder to shoulder.
 
 Of course, even across Beatrice’s long lifespan, she had never once seen ten or more Yin Magic users gathered in a single place, so she knew perfectly well it was an impossible demand.
 
@@ -78,7 +78,7 @@ Thus, fired up and unwilling to lose, Beatrice gave Sphinx no escape from her ha
 
 And then—
 
-“Assessment of threat level: once again, requires revision—”
+“Assessment of threat level: once again, revision required—”
 
 “—You’re a hundred years too damn late to rethink it!”
 
@@ -114,7 +114,7 @@ Brushed off like that, Roswaal simply gave another shrug.
 
 Whereupon—
 
-“…Once again, assessment of threat level: requires revision.”
+“…Once again, assessment of threat level: revision required.”
 
 On the ground where the dust cloud was beginning to settle, Sphinx slowly stirred and murmured those words.
 
@@ -152,7 +152,7 @@ With that ruthless declaration, Mizelda drew the dagger back out and stabbed aga
 
 After gouging through her back and chest three times in rapid succession, she seized Sphinx’s hair, forced her head back, and mercilessly slit her throat with the dagger held in a reverse grip.
 
-It was a zombie’s body. No blood flowed, yet there was no room to doubt that every single wound was fatal.
+It was a corpse soldier’s body. No blood flowed, yet there was no room to doubt that every single wound was fatal.
 
 Sphinx’s body collapsed to its knees on the spot and toppled forward onto her face.
 
@@ -180,7 +180,7 @@ That Mizelda’s strike was fatal was evident not only from where the wounds had
 
 Already, most of her lower body had turned to dust; parts of the girl’s face, cracked from the beginning, were beginning to flake away, making it only a matter of time before the whole of her shattered apart.
 
-Still, Sphinx’s zombie vitality had not yet run out.
+Still, the vitality of Sphinx’s corpse body had not yet run out.
 
 She no longer had the strength to counterattack or struggle, yet enough remained for her to shift her golden eyes and look back up at Roswaal gazing down at her.
 
@@ -192,7 +192,7 @@ What Roswaal felt was probably different from Beatrice’s sadness, but Mizelda�
 
 At any rate, the culprit behind all the suffering Beatrice and the other two had endured—
 
-“…Careful deliberation: should have been undertaken.”
+“…Careful consideration was required.”
 
 Amid the crumbling of her entire body, showing not a trace of pain on her face, Sphinx could be heard muttering those words under her breath.
 
@@ -234,7 +234,7 @@ What that meant, Natsuki Subaru intuited immediately.
 
 As proof—
 
-‘—I love you.’
+*“—I love you.”*
 
 Because he heard her whisper those words, determined never to let him go again now that she’d found him.
 
@@ -246,7 +246,7 @@ The instant he heard that voice—equal parts exasperation, weariness, and a fai
 
 He checked his footing and surroundings, grasping the exact moment from the faces present.
 
-The corridor of the linked dragon carriages, right where Rem had joined him while he was speaking with Emilia and Julius. Following the flow of their conversation, Subaru’s last remark had been out of concern for Rem’s state: “Maybe there’s a chance Priscilla put some unnecessary ideas in your head back in Guaral or somewhere…” Up ahead in the carriages, Abel, Otto, and the others were working through the finer details of assessing their fighting strength, while far behind the speeding carriages, Beatrice, whom he’d sent back with Roswaal, was doing her part to find a countermeasure against the zombies by looking at the problem from a magical angle. Where Beatrice and Roswaal were headed, Garfiel and the People of Shudraq were fighting hard, and everyone in the Pleiades Battalion had to be there too; his heart clamored with something like a prayer that no one would get badly hurt and the trust that, knowing them, they’d pull through.
+The corridor of the linked dragon carriages, right where Rem had joined him while he was speaking with Emilia and Julius. Following the flow of their conversation, Subaru’s last remark had been out of concern for Rem’s state: “Maybe there’s a chance Priscilla put some unnecessary ideas in your head back in Guaral or somewhere…” Up ahead in the carriages, Abel, Otto, and the others were working through the finer details of assessing their fighting strength, while far behind the speeding carriages, Beatrice, whom he’d sent back with Roswaal, was doing her part to find a countermeasure against the corpse soldiers by looking at the problem from a magical angle. Where Beatrice and Roswaal were headed, Garfiel and the People of Shudraq were fighting hard, and everyone in the Pleiades Battalion had to be there too; his heart clamored with something like a prayer that no one would get badly hurt and the trust that, knowing them, they’d pull through.
 
 —In a single flash, Subaru’s switched-on mind took all of that in.
 
@@ -256,7 +256,7 @@ In a startled voice, Emilia called his name. To her eyes, Subaru’s gaze must h
 
 Once before, Tanza had pointed out that very thing after seeing Subaru in the same state.
 
-‘Schwarz-sama’s eyes were rolling around wildly, and, um, it was eerie.’
+*“Schwarz-sama’s eyes were rolling around wildly, and, um, it was eerie.”*
 
 That had been Tanza’s comment when she chose her words as carefully as she could, though there was only so much she could do to soften her description of Subaru’s strange behavior as he tried to get his bearings right after Return by Death.
 
@@ -330,7 +330,7 @@ Julius dropped Subaru onto the softened earth below, wrapped himself in the remn
 
 The ferocious intensity of Julius’s charge made even the fake Ryuzu recognize him as a threat.
 
-Just then Subaru caught the vivid golden glow of the fake Ryuzu’s eyes, bright even in the dark, and it clicked: she was one of the zombies, with that pale, bluish skin he hadn’t been able to make out at a distance.
+Just then Subaru caught the vivid golden glow of the fake Ryuzu’s eyes, bright even in the dark, and it clicked: she was one of the corpse soldiers, with that pale, bluish skin he hadn’t been able to make out at a distance.
 
 At once, the fake Ryuzu aimed her hand at Julius, about to unleash an ominous white light upon him—
 
@@ -340,7 +340,7 @@ Distinct from the light kindled at the fake Ryuzu’s fingertips, a pale white r
 
 The instant it became clear that two quasi-spirits were simultaneously invoking Yang and Yin Magic, Julius’s knight’s sword flashed, and all strength drained from the fake Ryuzu’s light-bearing arm.
 
-“Explanation: required.”
+“Explanation required.”
 
 “I severed the tendons in your shoulder. No doubt they will knit back together shortly, however…”
 
@@ -388,7 +388,7 @@ Regardless—
 
 He didn’t even want to think about Beatrice or Ryuzu dying, yet given that their physical makeup differed from ordinary living beings, whether zombification was even possible for them was open to doubt.
 
-In fact, seeing a zombie wearing Ryuzu’s exact face right here, unless she were some miraculous lookalike, her origins had to be the same as Ryuzu’s.
+In fact, seeing a corpse soldier wearing Ryuzu’s exact face right here, unless she were some miraculous lookalike, her origins had to be the same as Ryuzu’s.
 
 On that assumption, Subaru turned over thoughts he probably didn’t need to pursue as he and Emilia made their way warily toward the fake Ryuzu Julius had captured.
 
@@ -400,7 +400,7 @@ On that assumption, Subaru turned over thoughts he probably didn’t need to pur
 
 Entrusted with keeping watch, Emilia fired herself up—only to falter over what to say to the fake Ryuzu.
 
-Whether warning a zombie that they wouldn’t hurt her if she didn’t resist meant anything at all was doubtful. Even so, they could not afford a single lapse in vigilance.
+Whether warning a corpse soldier that they wouldn’t hurt her if she didn’t resist meant anything at all was doubtful. Even so, they could not afford a single lapse in vigilance.
 
 This tiny figure had just wiped out Subaru and the others, linked dragon carriages and all, in a single breath.
 
@@ -496,7 +496,7 @@ That wouldn’t save the self he was coddling, nor any of the people around him 
 
 He’d have none of that. He’d have absolutely none of that.
 
-At that moment, the fake Ryuzu had dropped the name “Valga Cromwell.” It still didn’t ring a bell for Subaru, though Emilia and Julius had looked like they knew it. Should he ask them for the details?—No, later. Knowing who this Valga person was wouldn’t make the destructive power of that white light vanish into thin air. That attack was standing right in front of them as a real, monstrous threat. They had to block it. Could they stop it from being fired in the first place? Given the situation, it was impossible for the fake Ryuzu and that attack to be unrelated, yet was she the kind of zombie willing to negotiate? If she was a zombie capable of conversation, slamming the door on negotiation could be dangerous. No, someone who could be reasoned with wouldn’t go straight for the kill without hearing them out. Whether she was open to talking or not, before they could sit down at the negotiating table, they needed to be able to set a table up at all—
+At that moment, the fake Ryuzu had dropped the name “Valga Cromwell.” It still didn’t ring a bell for Subaru, though Emilia and Julius had looked like they knew it. Should he ask them for the details? —No, later. Knowing who this Valga person was wouldn’t make the destructive power of that white light vanish into thin air. That attack was standing right in front of them as a real, monstrous threat. They had to block it. Could they stop it from being fired in the first place? Given the situation, it was impossible for the fake Ryuzu and that attack to be unrelated, yet was she the kind of corpse soldier willing to negotiate? If she was a corpse soldier capable of conversation, slamming the door on negotiation could be dangerous. No, someone who could be reasoned with wouldn’t go straight for the kill without hearing them out. Whether she was open to talking or not, before they could sit down at the negotiating table, they needed to be able to set a table up at all—
 
 “—? Um…”
 
@@ -522,7 +522,7 @@ Without hesitation, Julius’s blade severed the carriage wall, and as the cut s
 
 ***
 
-A long leg flashed, the kick slamming the fake Ryuzu down to earth. The ground changed beneath her and caught her zombie body, and once again a futon of earth held her fast from head to toe.
+A long leg flashed, the kick slamming the fake Ryuzu down to earth. The ground changed beneath her and caught her corpse body, and once again a futon of earth held her fast from head to toe.
 
 “I advise against resistance. Should you fail to heed this warning, I will treat you as an *enemy*, without distinction between the living and the dead.”
 
@@ -536,7 +536,7 @@ Watching Julius pin the enemy down through pure, unadulterated skill, Subaru cle
 
 Julius had neutralized his opponent in a split-second exchange. This time Emilia had jumped off the linked dragon carriages with them, and at the sight of the fake Ryuzu at his feet, she knitted her shapely brows.
 
-Subaru didn’t know the fake Ryuzu’s true identity either. Beyond the fact that she was a zombie, and that she possessed both malice toward Subaru’s group and the means to act on it, he knew nothing.
+Subaru didn’t know the fake Ryuzu’s true identity either. Beyond the fact that she was a corpse soldier, and that she possessed both malice toward Subaru’s group and the means to act on it, he knew nothing.
 
 “She’s a dead ringer, sure, but she’s neither Ryuzu-san nor Pico or any of the others. More importantly, put me down and get on guard! Get ready, Emilia!”
 
@@ -604,7 +604,7 @@ In all likelihood, that had been the truth every single time.
 
 That white light had been aimed at the fake Ryuzu herself. Her very presence served as a targeting beacon for the beam, and the collateral blast of its impact had engulfed Subaru’s group and the linked dragon carriages.
 
-Charging straight into enemy lines to act as a live targeting marker for an overwhelmingly destructive bombardment.—No, since she was already dead, a dead targeting marker. Either way, whoever had dreamed this up was completely out of his mind.
+Charging straight into enemy lines to act as a live targeting marker for an overwhelmingly destructive bombardment. —No, since she was already dead, a dead targeting marker. Either way, whoever had dreamed this up was completely out of his mind.
 
 “Whoever this Valga Cromwell guy is, what a damn idiot—!!”
 
@@ -674,4 +674,4 @@ Then, rummaging around inside his robe with one hand while tilting his head with
 
 “Ah, I don’t have any candy on me after all.”
 
-he said, giving a little wave with his empty hand, leaving a drained Subaru to drop straight onto his backside.
+—he said, giving a little wave with his empty hand, leaving a drained Subaru to drop straight onto his backside.

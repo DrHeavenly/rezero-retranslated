@@ -72,7 +72,7 @@ Split right down its center, the breath streamed away behind him as though to av
 
 Leaving it behind, Clind’s advancing body vaulted high into the air, closing in on the Dragon in the sky.
 
-“Tch, cheeky bastard!”
+*“Tch, cheeky bastard!”*
 
 Roaring, the Dragon twisted his body and swung his thick, mighty tail. Whipping around as it bludgeoned the wind to death, the tail sweep caught Clind, with nowhere to run, head-on—and a clap of thunder rang out.
 
@@ -86,7 +86,7 @@ And terrifyingly, that violet lightning was—
 
 Across a clear sky stripped of clouds, countless flashes of lightning flickered in utter defiance of the weather.
 
-“Oooooooooooh—!!”
+*“Oooooooooooh—!!”*
 
 Bellowing in fury, the Dragon beat his wings and wheeled through the air. Around him, accelerating with every crack of violet lightning, Clind darted freely in every direction.
 
@@ -96,7 +96,7 @@ Just as before, the bursts of violet lightning beneath his soles kept Clind alof
 
 Dodging the sweeping dragon claws by a hair’s breadth, he drove lightning-wreathed strikes into the face of a foe who dwarfed him in both size and reach, and there, at the point of impact, the lightning detonated at its full intensity. A two-stage assault of blow and thunderbolt—not once or twice, but stacked ten and twenty times over in the blink of an eye.
 
-“Damn it—!”
+*“Damn it—!”*
 
 Stripped of air superiority by the layered blasts of violet lightning, the Dragon spat a curse and climbed even higher.
 
@@ -138,7 +138,7 @@ The violent detonation they had set off carried enough force to wipe an entire s
 
 Even with a Dragonkin’s assistance, it was destructive power no lone mage ought to be permitted to wield—hammered home without holding back, and even the Dragon—
 
-“—Ah, damn, that cooled my head off.”
+*“—Ah, damn, that cooled my head off.”*
 
 Dragon wings sliced through the white steam, and at the center of the sky that had been ground zero, the Divine Dragon grumbled. —Yes, grumbled. Had he taken any wound, great or small, that grumble would have been a curse.
 
@@ -318,7 +318,7 @@ Straight into that hell, racing through the air alongside lightning, Clind hurle
 
 The end of the world, a battlefield sky turned to hell—surviving even in a space of certain death and wielding one’s power as though to prove one’s very existence was the mark of the mighty who had lived through the era of the Witches.
 
-“—Welcome!!”
+*“—Welcome!!”*
 
 Gathering up the sky with its chaotic, motley patterns of color, the Divine Dragon, proven to be still going strong, roared loud and clear.
 
@@ -334,7 +334,7 @@ In a single flash of roaring thunder, an explosion of violet lightning that made
 
 “Fighting with no regard for appearances. One could hardly take you for a Dragon. Ingenuity.”
 
-“We’re both way past the stage of picking a pretty way to win. My personal villain trend lately is a guy who’s genuinely strong and still doesn’t hesitate to pull dirty tricks!”
+*“We’re both way past the stage of picking a pretty way to win. My personal villain trend lately is a guy who’s genuinely strong and still doesn’t hesitate to pull dirty tricks!”*
 
 Smashing one colossal arm, then two, then three, Clind nodded at that answer: quite so.
 
@@ -344,7 +344,7 @@ To make up for what was lacking, the usurper had not tried to coax out the drago
 
 And the scope of those petty tricks had reached a decidedly uncharming level, cornering Clind.
 
-“—Ahgm.”
+*“—Ahgm.”*
 
 Unleashing a storm of twelve giant arms, dragon claws, and tail sweeps, the Divine Dragon built a roaring vortex of light deep in his throat.
 
@@ -354,7 +354,7 @@ It was a torrent of flame and water kneaded together simultaneously and compress
 
 Giant stone arms stretching out to hem him in stopped him cold. Enclosing palms of rock clenched around him, and though he tried to blow them apart with a flurry of lightning detonations—
 
-“—Get blown away!”
+*“—Get blown away!”*
 
 —An instant later, accompanied by an ear-splitting roar, a detonation erupted as though the entire battlefield had been struck by a colossal blow.
 
@@ -372,7 +372,7 @@ The voice came from behind Clind: Roswaal, who had chanted grand magic from beyo
 
 Having risen into the sky with flight magic to join the aerial battle between Clind and the Divine Dragon, Roswaal had canceled out that monstrous detonation through the astonishing feat of activating four elements simultaneously.
 
-“Whoa, hey, are you serious…?”
+*“Whoa, hey, are you serious…?”*
 
 Small wonder the Divine Dragon let out a voice of astonishment at that fact.
 
@@ -394,7 +394,7 @@ From the mere aftermath of the detonation he had canceled, Roswaal’s body had 
 
 Roswaal could master every sort of magic—every sort save healing magic alone. Whether he could keep fighting with wounds like these was far too—
 
-“No hard feelings, Origin’s waiting on me!”
+*“No hard feelings, Origin’s waiting on me!”*
 
 “Ghh—!”
 
@@ -410,7 +410,7 @@ Turning the impact of his lightning blast into rotational force, he took the Div
 
 Shielding his head with his arm at the last instant spared him a fatal blow, yet the sheer force sent them hurtling straight toward the ground. Even slamming into the earth as they were, inertia alone looked ready to dig their graves—
 
-“—Here’s the clincher.”
+*“—Here’s the clincher.”*
 
 Looking down at the falling pair, the Divine Dragon spoke and drew a deep breath.
 

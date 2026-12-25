@@ -312,13 +312,13 @@ Subaru couldn’t help a wry smile at how faithfully White Sheep played out the 
 
 Usually White Sheep felt like the caretaker between them, but right now the roles looked flipped.
 
-“You two were together even before joining Six Tongues… and you were Beloved Children, right?”
+“You two were together even before joining the Six Tongues… and you were Beloved Children, right?”
 
 “…I was. Black Hound too, probably.”
 
 “Probably? It’s vague?”
 
-At White Sheep’s uncertain reply, Subaru knitted his brows. He had assumed White Sheep and Black Hound had ended up in Six Tongues from the exact same circumstances.
+At White Sheep’s uncertain reply, Subaru knitted his brows. He had assumed White Sheep and Black Hound had ended up in the Six Tongues from the exact same circumstances.
 
 “Whoa there, lie or truth, truth or lie! This hypocrite-faced woman is actually, truthfully a nasty little liar who looooves tricking you guys!”
 

@@ -82,7 +82,7 @@ Berstetz pressed him as to whether he intended to claim to be friend or foe. Hea
 
 “—And for that sake, you claim the confrontation beyond these doors is necessary.”
 
-“Yes, that is right, that is right. Myself, I am doing every last bit of it for that sake.—Every beat of this heart, every breath that fills and empties my lungs, the blood coursing up and down, all of it.”
+“Yes, that is right, that is right. Myself, I am doing every last bit of it for that sake. —Every beat of this heart, every breath that fills and empties my lungs, the blood coursing up and down, all of it.”
 
 “————”
 
@@ -168,7 +168,7 @@ And then—
 
 “What you seek has not yet been obtained, then.”
 
-Murmuring those words, he closed both eyes.—Defying a habit he had kept from birth.
+Murmuring those words, he closed both eyes. —Defying a habit he had kept from birth.
 
 Abel never closed both eyes at the same time. Unless he kept one eye open at all times, he would be woefully unprepared as the Emperor of a land where a single blink could cost him his life.
 
@@ -352,7 +352,7 @@ And that change was—
 
 Vulgar abuse was hurled at the back of Moguro Hagane, who had grown to monstrous proportions.
 
-Yes, at his back.—At Moguro Hagane for turning his back on Ram, the Shudraq, and the host of warriors facing him on the battlefield, and taking one enormous step toward the imperial capital.
+Yes, at his back. —At Moguro Hagane for turning his back on Ram, the Shudraq, and the host of warriors facing him on the battlefield, and taking one enormous step toward the imperial capital.
 
 “No good! She won’t wake up at all!”
 
@@ -488,7 +488,7 @@ Scooping them up in a flash, Cecilus turned back toward Mezoreia, who would sure
 
 A gap had opened up, and it would take the blink of an eye to close it. In that instant, while Cecilus’s attacks had no chance of reaching it, Mezoreia had its opening to win.
 
-Naturally, Mezoreia would pour all of its strength into this exact moment.—Or so it should have.
+Naturally, Mezoreia would pour all of its strength into this exact moment. —Or so it should have.
 
 “Huh?”
 

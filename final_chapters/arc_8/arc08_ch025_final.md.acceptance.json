@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch025_jp.md",
   "source_sha256": "8259de3b2d832fe0f695c9d17963ccd6c4e8751db310a257e57be3c14ab993d9",
   "final_path": "final_chapters/arc_8/arc08_ch025_final.md",
-  "output_sha256": "bf1a51e16a5fd237bf000a2569b4139ca7ab54279373696696e18abe9aad32bd",
+  "output_sha256": "3a3dc2a1621c56b0a71da41ab3d6d275856339ea373fa8d609e63f9d3f54615e",
   "reference_sha256": "824fe3a572387b19a9460a9f4b96ae2b2f8ed342d26d7da1cae42d96dac6f2c3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,38 @@
       "prior_receipt_sha256": "eaf49b50f3782751367dbdce77f687501310d037a7bf73abb53a544519f8460d",
       "prior_run": "translations/work/arc08-ch025-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bf1a51e16a5fd237bf000a2569b4139ca7ab54279373696696e18abe9aad32bd",
+      "output_sha256": "3a3dc2a1621c56b0a71da41ab3d6d275856339ea373fa8d609e63f9d3f54615e",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        37,
+        53,
+        55,
+        64,
+        71,
+        147,
+        172,
+        175,
+        198,
+        203,
+        254,
+        264,
+        270
+      ],
+      "findings": [
+        "Bal-nii / Miles-nii",
+        "space before a dash that opens a sentence",
+        "屍人 is “corpse soldier”, not “undead” or “zombie”"
+      ],
+      "prior_receipt_sha256": "7636e1483601b41c31bda3162b7ad631be99e66532e4de3df5090fc37a2dc137"
+    }
+  ]
 }

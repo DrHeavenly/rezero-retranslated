@@ -234,7 +234,7 @@ With Heinkel left behind, guilt and all, Yae swung her arms as she said this fro
 
 At the base of the five even slenderer fingers on each of her slender hands sat unadorned rings, and from them extended razor-thin steel threads nearly invisible even if you strained your eyes.
 
-Among the *shinobi*, known for their extraordinary skill, she was the only one to have properly mastered the steel-thread arts—wielding them to the fullest, Yae hooked her threads onto tree after tree ahead of them, carrying their arcing momentum straight into a Tarzan-like swing to eat up distance.
+Among the shinobi, known for their extraordinary skill, she was the only one to have properly mastered the steel-thread arts—wielding them to the fullest, Yae hooked her threads onto tree after tree ahead of them, carrying their arcing momentum straight into a Tarzan-like swing to eat up distance.
 
 However—
 

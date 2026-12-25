@@ -40,7 +40,7 @@ He was restless, anxious even. Still, it was worth the wait.
 
 “—Yes. There is no mistaking it.”
 
-At Subaru’s sigh, heavy with a flood of emotion, Wilhelm nodded with equal feeling.—No, calling it equal was presumptuous beyond belief.
+At Subaru’s sigh, heavy with a flood of emotion, Wilhelm nodded with equal feeling. —No, calling it equal was presumptuous beyond belief.
 
 Wilhelm’s relief had to be many times, dozens of times greater than Subaru’s. The recovery of the liege to whom he had sworn his loyalty meant that much.
 
@@ -86,7 +86,7 @@ At the brief stiffening of Wilhelm’s cheek, Subaru knitted his brows in puzzle
 
 It wasn’t quite a case of misfortunes never coming singly, but, those being the circumstances, Emilia nodded at Wilhelm’s suggestion, and Subaru agreed as well.
 
-They planned to stay in the Royal Capital for a while longer anyway. Even if they missed him today, there’d be another chance to offer Ferris some kind words. For now, it was best to respect his wishes.—It was just as Subaru and the others settled on that and let out a breath.
+They planned to stay in the Royal Capital for a while longer anyway. Even if they missed him today, there’d be another chance to offer Ferris some kind words. For now, it was best to respect his wishes. —It was just as Subaru and the others settled on that and let out a breath.
 
 “—My apologies for keeping you waiting so long.”
 
@@ -310,7 +310,7 @@ He half expected to be called out for the outrageous breach of etiquette, come t
 
 Truth be told, Subaru’s hand was back to normal flesh-colored skin now, sure, but the way it had gotten that way was pretty violent—not something he could have anyone else copy.
 
-To put it bluntly, it had been burned, blown off, and grown back.—His leg was still in the same state at the moment, and he had zero desire to test whether burning and blowing it off would make it grow back too.
+To put it bluntly, it had been burned, blown off, and grown back. —His leg was still in the same state at the moment, and he had zero desire to test whether burning and blowing it off would make it grow back too.
 
 “—fair.”
 
@@ -514,7 +514,7 @@ Staring down at his right hand, Subaru glared at his lifeline. What flashed acro
 
 When she’d seen Subaru’s hand freed from those black markings, and heard it hadn’t been done through the sacrament of the Church of the Divine Dragon—
 
-“—Not fair.”
+*“—Not fair.”*
 
 She had murmured that in a voice so faint it nearly vanished.
 
@@ -556,7 +556,7 @@ If this was the Royal Cemetery, and that was the resting place of the dead accor
 
 The royal family—the very trigger that had set the Royal Selection in motion, carrying the storied bloodline of the long-enduring Kingdom of Lugunica down to the present day, only to meet an all-too-abrupt end after bearing such a great role.
 
-Standing before the mausoleum where they were interred, Subaru belatedly understood.—The solemn atmosphere hanging over this place made it, in a sense, a miniature of the Royal Capital itself. If the royal castle was the symbol of authority for the living, this mausoleum was the same for the dead—
+Standing before the mausoleum where they were interred, Subaru belatedly understood. —The solemn atmosphere hanging over this place made it, in a sense, a miniature of the Royal Capital itself. If the royal castle was the symbol of authority for the living, this mausoleum was the same for the dead—
 
 “…Guess you can’t just casually stroll in to visit the kings’ graves, huh?”
 

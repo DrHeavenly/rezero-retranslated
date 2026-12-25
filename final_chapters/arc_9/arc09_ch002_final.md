@@ -14,7 +14,7 @@ Fortunately, Garfiel’s body was sturdy, and thanks to his Divine Protection of
 
 Be that as it may—
 
-“Once you’ve made up your mind to do something, nothing anyone says will stop you, will it? In that case, you might as well put the Empire as deep in your debt as you can. It’s a seller’s market for gratitude.”
+*“Once you’ve made up your mind to do something, nothing anyone says will stop you, will it? In that case, you might as well put the Empire as deep in your debt as you can. It’s a seller’s market for gratitude.”*
 
 Yes—amid everyone else opposing Garfiel’s idea, having the woman he loved, and her alone, come right out and take his side had made him happy. Even her deliberately cynical way of putting it was so like her that he loved it.
 
@@ -226,7 +226,7 @@ Prompted by Otto, Berstetz kept the color of his eyes hidden behind lids narrowe
 
 As Berstetz broke off, Otto, too, could guess what was passing through his mind in that silence. It was most likely the single greatest reason Berstetz’s head still sat on his shoulders—the declaration issued after the war by the Empire’s strongest, the Blue Lightning.
 
-“Before some bit-part player goes and does something crazy let me declare that sparing Berstetz-san is what His Excellency decided so everyone please follow along. If anyone goes against that I’ll have to act like His Excellency’s sword for the first time in a while. Besides it’s just a hunch you know but I get the feeling even His Excellency not killing Berstetz-san was part of Chisha’s scheme. Honestly wouldn’t things be rough from here on without Berstetz-san? Since Chisha isn’t around anymore.”
+*“Before some bit-part player goes and does something crazy let me declare that sparing Berstetz-san is what His Excellency decided so everyone please follow along. If anyone goes against that I’ll have to act like His Excellency’s sword for the first time in a while. Besides it’s just a hunch you know but I get the feeling even His Excellency not killing Berstetz-san was part of Chisha’s scheme. Honestly wouldn’t things be rough from here on without Berstetz-san? Since Chisha isn’t around anymore.”*
 
 It was far too long-winded for a single breath to properly be called a declaration, yet it had played a huge part in staying the hands of those who knew what Berstetz had done.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch021_jp.md",
   "source_sha256": "593b750ef75ac1135ad8be469d7b578b27f72f8fa2b6b7adea6dcaa7eb4f8af1",
   "final_path": "final_chapters/arc_10/arc10_ch021_final.md",
-  "output_sha256": "4e83235d149d493ace1e6f71eada93603c342c91493412b1a660c23103d859ac",
+  "output_sha256": "3dcdfec22bab3abdace5e584690f272d16afd7ccc3cfa04f87283128cb3c7283",
   "reference_sha256": "728494fe2c19a3a5f5bc938693e7a9ce0c150a359a7713b2a3ca57ea19f8504f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,31 @@
       "prior_run": "translations/work/arc10-ch021-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4e83235d149d493ace1e6f71eada93603c342c91493412b1a660c23103d859ac",
+      "output_sha256": "3dcdfec22bab3abdace5e584690f272d16afd7ccc3cfa04f87283128cb3c7283",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        123,
+        125,
+        131,
+        132,
+        154,
+        156,
+        170,
+        269
+      ],
+      "findings": [
+        "organization takes the article: “the Six Tongues”"
+      ],
+      "prior_receipt_sha256": "6b5da15ec62f8a94e5b35ef6a02535f518de1062256c06c8292db81d79ab535a"
+    }
+  ]
 }

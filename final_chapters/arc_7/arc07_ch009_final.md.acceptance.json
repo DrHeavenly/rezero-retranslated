@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch009_jp.md",
   "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
   "final_path": "final_chapters/arc_7/arc07_ch009_final.md",
-  "output_sha256": "38c971a1ab14af29b00309903ab31e7ba525abecfa6a19478b31b66af04c124a",
+  "output_sha256": "78d475e380074edd237de0acc464bb24b05a9d01baf43328b3c4c9f1e9a763cd",
   "reference_sha256": "2c4e1bfbad50a4386d4fed0d08ffe4df6689af6449c5a260bf6228020b1dfc3f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,49 @@
       "prior_receipt_sha256": "38e02f14f5b85eec1d901dc98db4dbd48ee79ab909ee4174a12e5da62abeda45",
       "prior_run": "translations/work/Q20261112-arc07_ch009-fresh"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "38c971a1ab14af29b00309903ab31e7ba525abecfa6a19478b31b66af04c124a",
+      "output_sha256": "78d475e380074edd237de0acc464bb24b05a9d01baf43328b3c4c9f1e9a763cd",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        2,
+        58,
+        61,
+        70,
+        79,
+        83,
+        142,
+        147,
+        209,
+        257,
+        301,
+        311,
+        372,
+        375,
+        376,
+        377,
+        381,
+        382,
+        385,
+        386,
+        389,
+        404,
+        405,
+        410,
+        447
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "魔獣 is “Witchbeast”"
+      ],
+      "prior_receipt_sha256": "740a747c184a4ce45dd10b464ede1f73e46bd090530ad565ed0bec2af5ad9c22"
+    }
+  ]
 }

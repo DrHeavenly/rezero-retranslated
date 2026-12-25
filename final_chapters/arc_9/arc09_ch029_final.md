@@ -168,7 +168,7 @@ As Heinkel’s cheek twitched at a grip strength unfathomable in a man bleeding 
 
 At that plea, a dark heat kindled in Heinkel’s heart just as it had begun to cower.
 
-Did he mean to lecture him not to dream? To tell him that waking Louanna was a pipe dream, or to ask whether, even if he did wake her, he thought Louanna would be glad?—Even without being told such things, he knew well enough that there was no way Louanna would be glad.
+Did he mean to lecture him not to dream? To tell him that waking Louanna was a pipe dream, or to ask whether, even if he did wake her, he thought Louanna would be glad? —Even without being told such things, he knew well enough that there was no way Louanna would be glad.
 
 Not a single thing Heinkel had done up to this day would ever be approved of by Louanna.
 

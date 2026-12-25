@@ -16,7 +16,7 @@ Iris and the King of Thorns did not spend their days peacefully nurturing their 
 
 In an age of upheaval, within an empire crisscrossed by betrayal and wailing grief, the two lived on the razor’s edge, throwing themselves day and night into battle to win the future they wished for, and shared a burning love.
 
-And in this way, Iris and the King of Thorns actually turned the entire Vollachian Empire upside down and at last seized the Empire itself.—Needless to say, the tragedy that followed requires no retelling.
+And in this way, Iris and the King of Thorns actually turned the entire Vollachian Empire upside down and at last seized the Empire itself. —Needless to say, the tragedy that followed requires no retelling.
 
 Yet before that tragedy struck, the two truly accomplished it.
 
@@ -76,7 +76,7 @@ The Yang Sword Vollachia in his right hand, the Fiend Sword Murasame in his left
 
 The foe wielding the worst pair of blades Groovy’s imagination could conjure had not even given his name, yet since he held the Yang Sword without being burned, he was its rightful, qualified owner.
 
-Add to that his green hair, his crown of thorns, and the fact that the dead were rising again as zombies—as the worst possibility surfaced for the identity of this worst of dual-wielders, Groovy’s curses knew no end.
+Add to that his green hair, his crown of thorns, and the fact that the dead were rising again as corpse soldiers—as the worst possibility surfaced for the identity of this worst of dual-wielders, Groovy’s curses knew no end.
 
 And so—
 
@@ -86,9 +86,9 @@ And so—
 
 Groovy squeezed out the name of the opponent who had opened the distance between them, bearing blades of instant death in both hands.
 
-Before him, standing atop the burning wreckage of a building, the zombie gave a solemn nod at Groovy’s call.
+Before him, standing atop the burning wreckage of a building, the corpse soldier gave a solemn nod at Groovy’s call.
 
-At the zombie’s—Eugard’s—answer, Groovy snorted rudely,
+At the corpse soldier’s—Eugard’s—answer, Groovy snorted rudely,
 
 “I might not look it, but I’m one of the better-read ones among the shitty First Generals. And if I can add one more damn thing while I’m at it, I’m one of the Nine Divine Generals.”
 
@@ -152,7 +152,7 @@ To avoid catching fire, he had released the handaxe the very instant it met the 
 
 It was a cursed tool originally crafted to kill foes clad in thick armor and steel helms right through their gear. With its blade hyper-vibrating so finely it could not be seen, even a fleeting moment of contact transmitted the vibration through flesh and blood, pulverizing bone and viscera.
 
-Such damage was lethal to a living creature; how effective it would be against a zombie, he didn’t know, but—
+Such damage was lethal to a living creature; how effective it would be against a corpse soldier, he didn’t know, but—
 
 “Intriguing. Yet if you have no follow-up—”
 
@@ -216,7 +216,7 @@ Knitting his brow slightly, Eugard fell back while vaporizing the bloody mist wi
 
 That blood was laced with the poison Groovy had taken into himself, yet even if his foe were drenched in it, the damage would be negligible. The aim was not to eat away at him with poison.
 
-It was to get Groovy’s blood on him.—And with the sleeve Eugard could not quite pull clear, that had succeeded.
+It was to get Groovy’s blood on him. —And with the sleeve Eugard could not quite pull clear, that had succeeded.
 
 “That’s a damn death trap for ya.”
 
@@ -328,11 +328,11 @@ The wolfman broke off there, and before his eyes, Eugard’s lost right arm rege
 
 Just as the wolfman said, the instant the storm of Blood Axes had been about to erupt upon him, Eugard had severed his own right arm along with the bloodstained sleeve to evade it.
 
-It wasn’t that Groovy had failed to consider such a means of evasion, yet losing an arm would still dull one’s movements accordingly. Even bearing in mind that he was a zombie, that should still have held true.
+It wasn’t that Groovy had failed to consider such a means of evasion, yet losing an arm would still dull one’s movements accordingly. Even bearing in mind that he was a corpse soldier, that should still have held true.
 
 Despite that, Eugard had moved no differently before and after severing his arm.
 
-That had been beyond Groovy’s calculations, leading to the fatal opening that would have cost him his life had the wolfman not stepped in.—Yet what did that mean?
+That had been beyond Groovy’s calculations, leading to the fatal opening that would have cost him his life had the wolfman not stepped in. —Yet what did that mean?
 
 “Hey, shid.”
 
@@ -346,7 +346,7 @@ Nodding at the call, the wolfman put a golden kiseru pipe between his lips and l
 
 Then, trailing a wisp of smoke, he lowered his voice slightly and went on.
 
-“Man, what a nasty piece of work this caster is.—There’s no love in it, is there?”
+“Man, what a nasty piece of work this caster is. —There’s no love in it, is there?”
 
 Looking at the very same sight as the wolfman who spoke those words, Groovy felt the exact same way.
 

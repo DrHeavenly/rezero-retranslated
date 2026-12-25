@@ -20,7 +20,7 @@ A storm of *voices*, indiscriminate and chaotic, pouring down without end.
 
 Just as a defenseless babe beaten by the rain would, I too nearly drowned in the *voices*. Maybe I should just let myself drown like this—
 
-“*—Young Master! Young Master, are you all right! I’m going to save you right now!*”
+*“—Young Master! Young Master, are you all right! I’m going to save you right now!”*
 
 —. ——. A loud *voice* reached me.
 
@@ -28,7 +28,7 @@ Amid the myriad, countless *voices*, a *voice* I felt was unmistakably directed 
 
 And so—
 
-“*—Otto-nii, grit your teeth.*”
+*“—Otto-nii, grit your teeth.”*
 
 I heard that *voice*, a sensation of weightlessness washed over me, a tremendously violent sound—a sound other than a *voice*—rattled my eardrums, and when my tightly shut eyes regained the means to take in light, I was finally able to come face to face with the *voices* directed at me and with the owners of those *voices*.
 

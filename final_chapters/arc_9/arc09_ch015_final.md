@@ -516,7 +516,7 @@ Again, and again, time after time, and time after time, without end, never endin
 
 —It was an inconclusive battle between that which never ends and that which never perishes.
 
-“*…Got put to sleep. How’d it go?*”
+*“…Got put to sleep. How’d it go?”*
 
 The scheme had worked; he had succeeded in pitting Reinhard against the Witch of Envy.
 
@@ -526,11 +526,11 @@ Perhaps stirred by those shockwaves, the unconscious *Aldebaran* woke up.
 
 Sprawled flat on his back on the sand in a display wholly unbecoming the strongest of dragons, *Aldebaran* narrowed his golden eyes against the shockwaves rolling in from afar.
 
-“*Looks like you pulled it off, huh?*”
+*“Looks like you pulled it off, huh?”*
 
 “Yeah. A half-asleep, incomplete Witch of Envy, and a Sword Saint not at his best thanks to the miasma and two busted arms… Crossing a hundred and thirty thousand snapping tightropes was worth it. You good to go?”
 
-“*Aside from my throat feeling scratchy and even this dragon husk of a mana tank losing a huge chunk of mana. Flying out of the sand sea’s no problem.*”
+*“Aside from my throat feeling scratchy and even this dragon husk of a mana tank losing a huge chunk of mana. Flying out of the sand sea’s no problem.”*
 
 “Good enough. We can sync up later on what happened while you were out. While we’ve got the chance—”
 
@@ -538,7 +538,7 @@ The instant he moved to stand up and go, something came hurtling from far in the
 
 Deflected, what rolled across the sand was nothing more than a small pebble. —Likely hurled at Aldebaran by Reinhard even as he held back the Witch of Envy’s demonic hand.
 
-“*More are coming, one right after another! This might not stop till we’re completely out of sight!*”
+*“More are coming, one right after another! This might not stop till we’re completely out of sight!”*
 
 Shielded within the spread wings of *Aldebaran* against the continuing barrage of tiny stones, Aldebaran found himself genuinely impressed by Reinhard’s sense of duty.
 
@@ -558,7 +558,7 @@ Though in truth, that martyr was the one who would be left behind alone in the w
 
 “…And what would that accomplish? If Reinhard’s gone, there’s nobody left to keep the lid on hell. I need him to play the lid.”
 
-“*Just saying.*”
+*“Just saying.”*
 
 “I can’t afford to have him die.”
 

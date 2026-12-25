@@ -74,7 +74,7 @@ Seeing Bellaris like that, a change came over White Sheep’s cold expression. A
 
 “——Ah.”
 
-“I infiltrated them to grasp the full picture of the Six Tongues and strip the enemy bare. But at this rate, it looked like Beloved Children were going to clash with each other, so I revealed myself.—Please take this as a little offering. He was a surprisingly tough customer, you know. Under normal circumstances.”
+“I infiltrated them to grasp the full picture of the Six Tongues and strip the enemy bare. But at this rate, it looked like Beloved Children were going to clash with each other, so I revealed myself. —Please take this as a little offering. He was a surprisingly tough customer, you know. Under normal circumstances.”
 
 Saying “this,” she kicked Subaru’s body with the tip of her shoe where he lay face-down in a pool of blood. At White Sheep’s callous attitude, the rigid Bellaris let out a slow, deep breath.
 
@@ -100,17 +100,17 @@ Why had he once again walked away from the one he belonged beside most, just to 
 
 Natsuki Subaru’s actions—his very existence—were Felix Argyle’s sin incarnate.
 
-If Felix was robbed because of his own weakness and could only turn to those around him to make up for that fate, then forcing Subaru to fill that gap was entirely Felix’s sin.—And what was more, Felix’s sins were always paid for not by himself, but by someone else.
+If Felix was robbed because of his own weakness and could only turn to those around him to make up for that fate, then forcing Subaru to fill that gap was entirely Felix’s sin. —And what was more, Felix’s sins were always paid for not by himself, but by someone else.
 
 “Give me a break…”
 
 Once, Felix’s birth had broken the Argyle family—because the beast ears that surfaced as a throwback to demi-human blood made his father suspect his mother of infidelity.
 
-Once, Felix’s arrogance had made him let slip his chance to repay his mentor.—That mentor to whom he owed so much, who had affirmed this power, had that judgment questioned and was killed by someone driven to extremes.
+Once, Felix’s arrogance had made him let slip his chance to repay his mentor. —That mentor to whom he owed so much, who had affirmed this power, had that judgment questioned and was killed by someone driven to extremes.
 
-Once, Felix’s negligence had failed to save the dear friend he loved and revered from the bottom of his heart.—Feted as Blue, he had possessed skill that fell short of that fame and let his liege’s beloved slip through his fingers.
+Once, Felix’s negligence had failed to save the dear friend he loved and revered from the bottom of his heart. —Feted as Blue, he had possessed skill that fell short of that fame and let his liege’s beloved slip through his fingers.
 
-Once, Felix’s atonement had failed twice over to reach the liege more precious to him than his own life.—And even now, his own inadequacy was about to bring about a third betrayal of his liege.
+Once, Felix’s atonement had failed twice over to reach the liege more precious to him than his own life. —And even now, his own inadequacy was about to bring about a third betrayal of his liege.
 
 “I won’t have that…I won’t have it…!”
 
@@ -124,7 +124,7 @@ Because he was like that, just like every time before, not a single person—
 
 “——Ah.”
 
-Once again, he would be punished. By ruining the life of someone other than himself.—It was right as he cursed the fate coiled around Felix’s life and clenched his teeth.
+Once again, he would be punished. By ruining the life of someone other than himself. —It was right as he cursed the fate coiled around Felix’s life and clenched his teeth.
 
 “————”
 
@@ -144,13 +144,13 @@ The terribly foolish gamble on someone else’s strength that weak, fragile, pow
 
 The words that spilled out next were different from the aimless rage of a moment ago. It was a thick, curse-like crystallization of the fury inside Felix, aimed straight at the target who deserved it.
 
-Even at this point, Natsuki Subaru believed in Felix Argyle.—This entire thing was an utterly idiotic little play, staged on the sole basis of that hope.
+Even at this point, Natsuki Subaru believed in Felix Argyle. —This entire thing was an utterly idiotic little play, staged on the sole basis of that hope.
 
 ***
 
 —This goes back to before Subaru and White Sheep headed underground.
 
-“I’ll choose too.—So that I can face that person without shame.”
+“I’ll choose too. —So that I can face that person without shame.”
 
 Taking in White Sheep’s resolve, Subaru set their course for the underground.
 
@@ -176,7 +176,7 @@ And the other was—
 
 “You mean like information they want to get out of him, or using him as a hostage…?”
 
-“That’s the most likely angle. Still, based on my pitiful experience points, one super nasty reason comes to mind.—The theory that Capella wants to adopt Ferris too.”
+“That’s the most likely angle. Still, based on my pitiful experience points, one super nasty reason comes to mind. —The theory that Capella wants to adopt Ferris too.”
 
 When he’d been told that the Beloved Children were a collection of specialized, one-trick talents, Subaru had felt that Ferris would fit right into that mold. Of course, trying to analyze Capella’s warped idea of love was a fool’s errand, so it was strictly guesswork based on the current situation.
 
@@ -188,7 +188,7 @@ When he’d been told that the Beloved Children were a collection of specialized
 
 White Sheep stared in shock at Subaru’s self-reflection, though he skipped the detailed explanation as mere noise.
 
-Needless to say, he was talking about Meili, though he’d like to argue there was a decisive difference between his parenting philosophy and Capella’s.—There were other things he wanted to talk to Meili about regarding this whole business too, but that could wait for later.
+Needless to say, he was talking about Meili, though he’d like to argue there was a decisive difference between his parenting philosophy and Capella’s. —There were other things he wanted to talk to Meili about regarding this whole business too, but that could wait for later.
 
 “Either way, if that possibility’s right, funny enough, we might not have to worry about Ferris getting killed. Even so, I’m still pushing for linking up with Ferris.”
 
@@ -280,7 +280,7 @@ And to White Sheep, who looked bewildered by his grim expression, he said it.
 
 His mouth, rattling off the outline of the plan in a rush, snapped shut at that cry.
 
-Having raised her voice, White Sheep pressed the hand she’d held over her mouth to her own chest, feeling her pulse beneath her palm as she turned eyes glistening with tears toward Subaru.—He really had pushed things too far.
+Having raised her voice, White Sheep pressed the hand she’d held over her mouth to her own chest, feeling her pulse beneath her palm as she turned eyes glistening with tears toward Subaru. —He really had pushed things too far.
 
 He’d known from the start that White Sheep was a gentle soul who hated conflict. Even if it was for a plan, telling her to stab Subaru was far too cruel—
 
@@ -344,7 +344,7 @@ In truth, that was probably how she felt inside. Drawing out the affection of ot
 
 And then, right here, Subaru proposing a plan where he’d hurt himself had detonated all that pent-up guilt. Perhaps the influence of *Breach*, making emotions impossible to hold back, played no small part in it too.
 
-In that case, *Breach* was probably affecting Subaru too.—Otherwise, there was no way Subaru would ever say something like this to White Sheep.
+In that case, *Breach* was probably affecting Subaru too. —Otherwise, there was no way Subaru would ever say something like this to White Sheep.
 
 “White Sheep-chan.”
 
@@ -366,7 +366,7 @@ He had to clear up White Sheep’s misunderstanding.
 
 “Th-then who…?”
 
-Subaru felt genuinely sorry for putting White Sheep through needless worry. He’d done her wrong.—To begin with, Subaru and White Sheep were operating under different premises of risk.
+Subaru felt genuinely sorry for putting White Sheep through needless worry. He’d done her wrong. —To begin with, Subaru and White Sheep were operating under different premises of risk.
 
 White Sheep saw this plan as carrying the risk that Subaru might die.
 
@@ -384,7 +384,7 @@ Conversely, so long as things went down in front of Ferris, he’d put his pride
 
 Just in case anything ever happened to Beatrice, he’d rewritten the very principles of healing magic in a mere two months so he could save even a spirit. Subaru respected that gentle strength of his.
 
-The same gamble on someone else’s strength he made whenever he counted on Reinhard and Julius, he was now making on Ferris.—That was the core of *The Natsuki Subaru Staged Murder Case*.
+The same gamble on someone else’s strength he made whenever he counted on Reinhard and Julius, he was now making on Ferris. —That was the core of *The Natsuki Subaru Staged Murder Case*.
 
 “Also, I just said I wasn’t charmed, right? Still, I do think we’ve gotten along pretty well. Not just ’cause of your power, though—it’s ’cause you checked in on me when things were rough, always jumped up to make tea during breaks, and ’cause I’m an easy mark.”
 
@@ -444,7 +444,7 @@ With a raspy mutter, the Authority of Greed—Cor Leonis—was driven hard once 
 
 He didn’t need to speak the name to use it, yet right now he wanted to keep his brain working even a little. If he let his guard down, his consciousness would black out the next instant and he’d die. Even the agony of overusing it was welcome right now as a sign of change.
 
-Within that shift, Subaru sensed his allies scattered across Castle Kugelschreiber. Every single one of them was fuel keeping Subaru tethered here, yet the real aim of activating Cor Leonis wasn’t pinpointing his allies’ locations.—It was the restoration of the Little King.
+Within that shift, Subaru sensed his allies scattered across Castle Kugelschreiber. Every single one of them was fuel keeping Subaru tethered here, yet the real aim of activating Cor Leonis wasn’t pinpointing his allies’ locations. —It was the restoration of the Little King.
 
 And the moment that was accomplished, *two people’s worth* of emotional *Breach* crashed down on Subaru.
 
@@ -508,7 +508,7 @@ No matter how dramatic the effect, he doubted he’d ever be able to welcome the
 
 “Tornel! Undo *detour* for her! It’s too pitiful if two people who want to meet can’t see each other!”
 
-Unable to hide the tremor in her voice, Bellaris shouted so loudly it echoed through the underground.—Triggered by that, with a single *click*, a blue light spread through the underground.
+Unable to hide the tremor in her voice, Bellaris shouted so loudly it echoed through the underground. —Triggered by that, with a single *click*, a blue light spread through the underground.
 
 It brushed over Subaru, over Melty and Bellaris, over Ferris on the wall, and expanded outward—likely across the entire castle.
 
@@ -534,4 +534,4 @@ There was no way he could leave someone crying like that. That was why he’d ke
 
 “————”
 
-—In place of an answer, at the corner of his vision, countless slits ran across the ceiling, and from beyond the sliced-open white canopy, a shadow leaped down into the underground.—Soundlessly.
+—In place of an answer, at the corner of his vision, countless slits ran across the ceiling, and from beyond the sliced-open white canopy, a shadow leaped down into the underground. —Soundlessly.

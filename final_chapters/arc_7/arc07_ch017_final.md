@@ -102,13 +102,13 @@ The most obvious motive would be playing the good Samaritan to lure Subaru into 
 
 After all, they had first met the O’Connell siblings outside the gates in the inspection queue.
 
-If the siblings had wanted to pull it off without being found out, they could simply have talked Subaru’s group into following them somewhere outside the gates, before they ever entered Guaral with its city guards. And even if they were after the cash from selling the witchbeast horn, the only reason the buyer hadn’t taken Subaru for a ride was that Flop himself had spoken up for him. —Using Subaru as a middleman made zero sense.
+If the siblings had wanted to pull it off without being found out, they could simply have talked Subaru’s group into following them somewhere outside the gates, before they ever entered Guaral with its city guards. And even if they were after the cash from selling the Witchbeast horn, the only reason the buyer hadn’t taken Subaru for a ride was that Flop himself had spoken up for him. —Using Subaru as a middleman made zero sense.
 
 Deceiving Subaru’s group outside the walls, taking the horn for themselves, and cashing it in inside the city on their own would have been far simpler.
 
 No rational motive held water.
 
-Plenty of people had killed Subaru up to now, and every single one of them had acted on some rational motive of their own. Unless he was dealing with witchbeasts with whom language did not register, that ought to be an absolute rule.
+Plenty of people had killed Subaru up to now, and every single one of them had acted on some rational motive of their own. Unless he was dealing with Witchbeasts with whom language did not register, that ought to be an absolute rule.
 
 And so—
 
@@ -696,7 +696,7 @@ Hearing that, Rowan stared steadily back at Subaru through half-lidded eyes.
 
 “Husband-kun, that’s…”
 
-Widening his eyes, Flop moved to stop Subaru. Subaru held Flop back instead and slammed a pouch down on the table—the pouch containing every last coin they’d received from selling the witchbeast horn.
+Widening his eyes, Flop moved to stop Subaru. Subaru held Flop back instead and slammed a pouch down on the table—the pouch containing every last coin they’d received from selling the Witchbeast horn.
 
 He hadn’t set some of the money aside with Rem as a precaution.
 

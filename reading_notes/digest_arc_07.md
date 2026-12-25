@@ -42,8 +42,8 @@
 - ch110 = deliberate mid-action hard cut: renders must NOT close the last line (see `_segments/arc_07_s17.md`; Ep 616 = Mimagau IF, Ep 617 = arc08_ch001, no gap).
 - Vincent unmasked, self-declared (ch109 l.793); Chisha's body in Vincent's face unretrieved, will not revert (ch108 l.43).
 - Subaru still a child, alias ナツキ・シュバルツ, publicly 黒髪の皇太子, commanding the island thousands; only Tanza knows the claim is false. Beatrice drained; Louis unforgiven, without language.
-- Rem faces him: 「――誰ですか？」 (ch110 l.1145) — Arc 6's ending beat reprinted. Can walk (ch103 l.41), accepted her name (ch059Ｂ l.653), with Flop/Kachua in Berstetz's mansion.
-- Live: throne room in the dead's hands; reservoir flooding; red/white-sky fights unrevisited; Otto retreating through fire; bandana soldier (unnamed ch095/ch110) leaving with Kachua; Emilia's camp under aliases.
+- Rem faces him: 「――誰ですか？」 (ch110 l.1145) — Arc 6's ending beat reprinted. Can walk (ch103 l.41), accepted her name (ch059Ｂ l.653), with Flop/Katya in Berstetz's mansion.
+- Live: throne room in the dead's hands; reservoir flooding; red/white-sky fights unrevisited; Otto retreating through fire; bandana soldier (unnamed ch095/ch110) leaving with Katya; Emilia's camp under aliases.
 
 ## Running devices (corpus-wide)
 - Break glyph △▼△▼△▼△; ×　×　× enters ch071/074 inside a continuous scene.
