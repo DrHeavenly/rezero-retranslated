@@ -1,0 +1,82 @@
+[
+ {
+  "p": 51,
+  "type": "actor",
+  "quote": "Having heard everything they had to say, Felt turned her gaze to Emilia.",
+  "problem": "It was Felt who told them everything without holding back; the English makes her the listener.",
+  "fix": "After telling them everything without putting on airs, Felt turned her gaze to Emilia. Still unable to unclench her fists, Emilia caught her breath at the heat in Felt’s eyes.",
+  "confidence": "high"
+ },
+ {
+  "p": 58,
+  "type": "actor",
+  "quote": "why Felt had stopped her",
+  "problem": "Otto, not Felt, stopped Emilia, as the preceding paragraph and line show.",
+  "fix": "Unable to understand why Otto had stopped her, Emilia was perplexed. After all, Subaru and the others were in terrible trouble at the tower right now—they had to rush over at once.",
+  "confidence": "high"
+ },
+ {
+  "p": 67,
+  "type": "actor",
+  "quote": "Felt hugged Emilia at the end, and though Emilia pulled a funny face at that, she saw her off",
+  "problem": "The roles are reversed: Emilia hugged Felt, and Felt made the funny face.",
+  "fix": "Their reunion had been brief, and nothing they talked about had been happy at all. Even so, Emilia hugged Felt at the end, and though Felt pulled a funny face at that, Emilia saw her off from the royal castle.",
+  "confidence": "high"
+ },
+ {
+  "p": 73,
+  "type": "meaning",
+  "quote": "and had even managed to save Priscilla",
+  "problem": "The negation is lost: the Japanese says that despite everything he was unable to save Priscilla.",
+  "fix": "Even in the Empire, he had kept on working so hard for Rem and Spica, fought alongside Abel, shrunk and grown back again, and still he hadn’t been able to save Priscilla.",
+  "confidence": "high"
+ },
+ {
+  "p": 96,
+  "type": "meaning",
+  "quote": "then how many people we send in for their fighting strength is what will decide it",
+  "problem": "The meaning is inverted: with Reinhard on the front line, sending any number of people for their fighting strength is pointless.",
+  "fix": "“If Reinhard-san is taking the front line, then there’s no point in sending in anyone else for their fighting strength, no matter how many. Felt-sama must know that too. And yet the reason she returned to her domain is—”",
+  "confidence": "high"
+ },
+ {
+  "p": 107,
+  "type": "omission",
+  "quote": "Emilia couldn’t help feeling a sharp pang",
+  "problem": "The clause その考えの深さに感心する傍ら (while admiring the depth of their thinking) is missing.",
+  "fix": "Thanks to his careful, thorough explanation, Emilia’s understanding caught up with Otto and Felt. Even as she admired how deeply they had thought things through, Emilia couldn’t help feeling a sharp pang at the way Otto had switched to calling Al *that man*.",
+  "confidence": "high"
+ },
+ {
+  "p": 127,
+  "type": "awkward",
+  "quote": "to hear more than that the voice of Otto that blamed himself with a face that seemed to cry",
+  "problem": "The sentence is a word-for-word calque with broken English syntax.",
+  "fix": "She didn’t want to hear any more of Otto’s voice blaming himself, not with him looking as if he were about to cry.",
+  "confidence": "high"
+ },
+ {
+  "p": 143,
+  "type": "meaning",
+  "quote": "Emilia gladly let go of him",
+  "problem": "渋々と means reluctantly, the opposite of gladly.",
+  "fix": "With Otto squirming and flailing, Emilia reluctantly let go of him. As she watched him intently to see if he really had cheered up, Otto sighed while wiping the sweat from his forehead with a handkerchief.",
+  "confidence": "high"
+ },
+ {
+  "p": 209,
+  "type": "actor",
+  "quote": "Before a wide-eyed Al, Emilia spun off the recoil",
+  "problem": "The roles are reversed: Emilia is the wide-eyed one, and Al spins away and lands.",
+  "fix": "Before a wide-eyed Emilia, Al spun off the recoil of their clashing ice and stone twin blades, put distance between them, and landed back on the snowy ground.",
+  "confidence": "high"
+ },
+ {
+  "p": 219,
+  "type": "meaning",
+  "quote": "having him reflect there, still frozen",
+  "problem": "起きたまま means while awake; “still frozen” contradicts both the Japanese and the preceding sentence.",
+  "fix": "It was terribly dangerous that the seal had come undone on Roy, who had been frozen in place by magic, but while he was frozen along with time itself, there was no making him reflect even if she wanted to. At the very least, preparing a place he could never escape from and having him reflect there, awake, was Emilia’s compromise.",
+  "confidence": "high"
+ }
+]

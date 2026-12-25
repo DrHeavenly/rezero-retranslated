@@ -1,0 +1,106 @@
+[
+ {
+  "p": 34,
+  "type": "meaning",
+  "quote": "there was something familiar to Subaru about Abel’s face—as there might well be for a Subaru who stood",
+  "problem": "The source says Subaru does not recognize the face at all (全く見覚えがない), despite his position; the English reverses this and contradicts the next lines.",
+  "fix": "Even so, Abel’s face was entirely unfamiliar to Subaru—even to a Subaru who stood as First Knight to Royal Selection candidate Emilia and had at least a passing involvement in the national affairs of the neighboring kingdom.",
+  "confidence": "high"
+ },
+ {
+  "p": 73,
+  "type": "omission",
+  "quote": "What has come to pass cannot be undone. The dead speak naught",
+  "problem": "The sentence 奴らが蘇ることもない (they will not come back to life), which Subaru picks up in the next lines, is missing.",
+  "fix": "“It is so. What has come to pass cannot be undone. Nor will those men come back to life. The dead speak naught, nor can they work any change upon the living.”",
+  "confidence": "high"
+ },
+ {
+  "p": 81,
+  "type": "meaning",
+  "quote": "go back to when the encampment was being wiped out",
+  "problem": "全滅前 means before the encampment was wiped out, not during it; the next line depends on there being time to warn the soldiers.",
+  "fix": "If he used *Return by Death*, there was a chance Subaru could go back to before the encampment was wiped out.",
+  "confidence": "high"
+ },
+ {
+  "p": 101,
+  "type": "actor",
+  "quote": "You never said a single word about that…",
+  "problem": "お前のことなんか一言も means the soldiers never said a word about Abel; the English makes Abel the one who said nothing.",
+  "fix": "“In the first place, you still haven’t answered my question! The imperial soldiers’ target was the People of Shudraq! They never said a single word about you…”",
+  "confidence": "high"
+ },
+ {
+  "p": 153,
+  "type": "addition",
+  "quote": "at least not until he had gotten Rem home",
+  "problem": "Nothing in the Japanese supports this clause; it wrongly implies he might intervene later, where the source says he had no such thought whatsoever.",
+  "fix": "In a foreign land where he had no one to lean on, a bloody civil war that would shake the entire nation to its core was about to erupt. Subaru had zero desire to meddle in that conflict or try to alter the course of its history.",
+  "confidence": "high"
+ },
+ {
+  "p": 230,
+  "type": "actor",
+  "quote": "he found himself giving Rem a deeply dubious look",
+  "problem": "レムにかなり怪訝な目をされてしまった means Rem gave Subaru the dubious look; the direction is reversed.",
+  "fix": "His reply came out so stiff and awkward that it earned him a deeply dubious look from Rem.",
+  "confidence": "high"
+ },
+ {
+  "p": 237,
+  "type": "actor",
+  "quote": "I’m carrying most of it for you anyway, Rem",
+  "problem": "ほとんどレムが持ってくれる means Rem is carrying most of the luggage; Rem’s reply (“But you are going to be carrying me along with it”) only works that way.",
+  "fix": "“Yeah, I’m all set on my end. We barely have any luggage to begin with, and you’re carrying most of it for me anyway, Rem.”",
+  "confidence": "high"
+ },
+ {
+  "p": 242,
+  "type": "awkward",
+  "quote": "would take no telling how long",
+  "problem": "“Would take no telling how long” is garbled syntax that trips the reader.",
+  "fix": "If they matched Rem’s walking pace across that whole distance, there was no telling how long it would take. For that reason, Subaru had put this frame together with the help of the Shudraq.",
+  "confidence": "medium"
+ },
+ {
+  "p": 247,
+  "type": "other",
+  "quote": "everyone in Shudraq",
+  "problem": "Shudraq is the name of the tribe, not a place, so “in Shudraq” misuses it.",
+  "fix": "“There’s no way in hell I could dump a live bomb on all the Shudraq and walk away, after all…”",
+  "confidence": "medium"
+ },
+ {
+  "p": 271,
+  "type": "awkward",
+  "quote": "Contrastive to the cheerful Holly, Kuna had an impression of few words, and the two of them were the protection role of Subaru’s group.",
+  "problem": "The sentence is word-for-word translationese: “Contrastive to”, “had an impression of few words” and “were the protection role” are not natural English.",
+  "fix": "Standing beside Holly was the slender Kuna, her hair dyed green. In contrast to the cheerful Holly, Kuna struck him as a woman of few words, and the two of them would be looking after Subaru’s group.",
+  "confidence": "high"
+ },
+ {
+  "p": 276,
+  "type": "awkward",
+  "quote": "whereas he had seen Holly effortlessly lift an enormous boulder with his own two eyes",
+  "problem": "The misplaced phrase reads as though the boulder was lifted with his eyes, and “whereas” joins the clauses clumsily.",
+  "fix": "He did not know what Kuna could do, but he had seen with his own two eyes how effortlessly Holly could lift an enormous boulder. As escorts for the road ahead, they were more than reliable enough.",
+  "confidence": "medium"
+ },
+ {
+  "p": 292,
+  "type": "actor",
+  "quote": "the storm-tossed road awaiting him and Rem",
+  "problem": "彼女たちに待ち受ける refers to the Shudraq women, to whom he has just said “take care of yourselves”, not to Subaru and Rem.",
+  "fix": "Thinking of the storm-tossed road awaiting these women from here on out, “take care of yourselves” sounded hopelessly empty and meaningless.",
+  "confidence": "high"
+ },
+ {
+  "p": 293,
+  "type": "omission",
+  "quote": "Yet he could say nothing more than that.",
+  "problem": "The second sentence, それ以上の何も望めない (he could wish for nothing more than that), is missing.",
+  "fix": "Yet he could say nothing more than that. He could wish for nothing more than that.",
+  "confidence": "high"
+ }
+]

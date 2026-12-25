@@ -322,7 +322,7 @@ Abel’s words betrayed no feeling. They sounded like advice, but Yorna could no
 
 But his words struck home, and Yorna drew the *kiseru* pipe from her sash, forcibly straightened its bent tip with her fingers, lit it, and sent purple smoke trailing into the air.
 
-Below her eyes, moving through the ruined city, Yorna’s beloved children were gathering up the fragments that had supported their lives, preparing for what lay ahead.
+Below her, moving through the ruined city, Yorna’s beloved children were gathering up the fragments that had supported their lives, preparing for what lay ahead.
 
 Whether she could put a roof over their heads tomorrow and kindle a light for their days to come was up to Yorna.
 
@@ -332,7 +332,7 @@ And the content of that promise to be fulfilled—
 
 “—What child should ever die before her parent, Tanza?”
 
-Yes, her beloved child had chosen her own fate. At the thought, the purple smoke mingled with the wind and was gone in a moment.
+Yes, at the choice of the beloved child who had decided her own fate, the purple smoke mingled with the wind and was gone in a moment.
 
 ***
 
@@ -422,7 +422,7 @@ With no hesitation, Abel gazed out at the people striving to live on in the deva
 
 Right then—
 
-“—Even if that’s your view, Abel-chan, will the folks around you quietly go along with it? Even for that fox-eared big sis, wouldn’t she have a hard time bringing herself to side with us?”
+“—Even if that’s your view, Abel-chan, will the folks around you quietly go along with it? Take that fox-eared big sis. Wouldn’t she have a hard time bringing herself to side with us?”
 
 Voicing that entirely reasonable opinion, Al joined Abel and Taritta.
 
@@ -446,7 +446,7 @@ Even so, the reason Abel did not doubt Yorna’s will in the slightest was:
 
 “Because you’re ready to take advantage of Miss Yorna’s weak spot… In the end, unless she walks the same road as us, she can’t protect the displaced residents of her city, huh.”
 
-“Something like that…! Did you talk to her like that again, Abel-chin!?”
+“That’s just…! Did you talk to her like that again, Abel-chin!?”
 
 “Is there any other option? The only alternative is clinging to meaningless pride and dying in a ditch.”
 
@@ -502,7 +502,7 @@ While Taritta too had a poor impression of the eccentric old man, it was also a 
 
 Suddenly crossing Taritta’s mind were Mariuli’s dying words: *the traveler with black hair and black eyes*.
 
-When she had first spotted Subaru in the forest and targeted his life, she had had no doubts. Afterward, upon learning of the existence of Abel held captive in the settlement and his true identity, she had believed without a doubt that she had mistaken her target, and yet—
+When she had first spotted Subaru in the forest and tried to take his life, she had had no doubts. Afterward, upon learning of the existence of Abel held captive in the settlement and his true identity, she had believed without a doubt that she had mistaken her target, and yet—
 
 “What if…”
 
@@ -570,7 +570,7 @@ Touching the chin of the helmet he wore, Al questioned Abel’s thoughts. Even s
 
 Naturally, Abel would not think that Subaru had survived inside the Great Disaster—
 
-“—Given that that thing was not the Great Disaster, he likely still has a role left to fulfill. And if he possesses the ability for it, considering him dead would be premature.”
+“—Given that that fellow was not the Great Disaster, he likely still has a role left to fulfill. And if he possesses the ability for it, considering him dead would be premature.”
 
 “Eh…”
 
@@ -604,7 +604,7 @@ Right there—
 
 Crouching on the lip of the crater with her head hanging low was the figure of a small girl—Louis.
 
-Her white clothes thoroughly soiled with mud, Louis was weakly scratching at the dirt with her bare hands. While her hands were dirty with earth, it also caught the eye that they were stained red with blood from her cracked fingernails.
+Her white clothes thoroughly soiled with mud, Louis was weakly scratching at the dirt with her bare hands. Her hands were dirty with earth, but they were also noticeably stained red with blood from her cracked fingernails.
 
 “Louis-chan…!”
 
@@ -758,7 +758,7 @@ In an instant, someone grabbed the hand that had slipped from the shore and was 
 
 His wrist gripped tightly by slender fingers, his sinking body was drawn toward the shore. His face surfaced from the water, and gasping for breath, with what little consciousness he had left, he looked at the person holding him.
 
-Wondering who on earth had grabbed his arm, however—
+He wondered who on earth had grabbed his arm, but—
 
 “Aah, let’s not do that. You’re on the verge of blacking out, aren’t you? That would be a bit anticlimactic. Since we have the chance, I’d much rather start things off more dramatically.”
 

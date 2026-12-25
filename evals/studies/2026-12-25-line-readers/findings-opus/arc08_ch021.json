@@ -1,0 +1,106 @@
+[
+ {
+  "p": 6,
+  "type": "actor",
+  "quote": "The flushed-faced man, slapping his own thighs and laughing in high spirits, snapped at Groovy.",
+  "problem": "Reversed: グルービーが噛みつく makes Groovy the one snapping at the laughing, flushed-faced man.",
+  "fix": "Groovy snapped at the flushed-faced man, who was slapping his own thighs and laughing in high spirits.",
+  "confidence": "high"
+ },
+ {
+  "p": 69,
+  "type": "meaning",
+  "quote": "find somewhere quieter than the company of these drunks",
+  "problem": "酔っ払い共よりはマシな誰かを見つけて means finding someone better than these drunks, not somewhere quieter.",
+  "fix": "Slaughter these two middle-aged men, break through the encirclement with every ounce of strength he had left, find someone more useful than these drunks, and buy himself time to put water and food in his stomach.",
+  "confidence": "high"
+ },
+ {
+  "p": 91,
+  "type": "awkward",
+  "quote": "The slash of the pulled-out sword made the clay dolls’ necks and torsos into two pieces, and changed them into earth.",
+  "problem": "Word-for-word, unidiomatic English that a reader stumbles on ('pulled-out sword', 'made … into two pieces').",
+  "fix": "The drawn blade slashed clean through the clay dolls’ necks and torsos, reducing them to clods of earth.",
+  "confidence": "high"
+ },
+ {
+  "p": 97,
+  "type": "awkward",
+  "quote": "sank to the dark depths of the water",
+  "problem": "The literal 'the water' refers to nothing in the scene, and 'Yes, the unavoidable limits … swallowed him up' reads as translated phrasing.",
+  "fix": "And with that, the inescapable limits of his stamina swallowed him, and his consciousness sank into dark, watery depths.",
+  "confidence": "medium"
+ },
+ {
+  "p": 104,
+  "type": "meaning",
+  "quote": "Rowan paid no mind to the slight tightening in his left leg",
+  "problem": "Reversed: 左足を気にしつつ、しかし means he was mindful of the leg, but still saw no need for gloom.",
+  "fix": "Stamping the ground firmly with a *thud-thud*, Rowan was mindful of the slight tightening in his left leg, yet he smiled to himself in satisfaction at the thought that there was no need to be gloomy.",
+  "confidence": "high"
+ },
+ {
+  "p": 116,
+  "type": "actor",
+  "quote": "Wiping his mouth—smeared with vomited liquor—with his sleeve, Rowan slapped the swaying Heinkel on the back.",
+  "problem": "It was Heinkel who vomited; the wiping clause modifies ふらつくハインケル, not Rowan.",
+  "fix": "Rowan slapped Heinkel on the back as the man swayed on his feet, wiping his vomit-smeared mouth with his sleeve. Then, hoisting Groovy’s body more securely onto his shoulder, Rowan turned around.",
+  "confidence": "high"
+ },
+ {
+  "p": 125,
+  "type": "meaning",
+  "quote": "could hardly, however you looked at it, be called avoiding the worst possible future through foreknowledge",
+  "problem": "Reversed: 見ようによっては…と言えなくもない means that, seen a certain way, it could be called that.",
+  "fix": "For that matter, even the results brought about by Subaru’s own Return by Death could, depending on how you looked at it, be called avoiding the worst possible future through foreknowledge.",
+  "confidence": "high"
+ },
+ {
+  "p": 157,
+  "type": "meaning",
+  "quote": "Something that set Louis apart from Groovy",
+  "problem": "Reversed: 二人に共通する何か is something the two have in common.",
+  "fix": "Something that Louis and Groovy had in common had to be effective for defeating the *enemy*.",
+  "confidence": "high"
+ },
+ {
+  "p": 162,
+  "type": "meaning",
+  "quote": "few across the entire Empire surpass him",
+  "problem": "勝るものは帝国を見渡してもいない says no one in the Empire surpasses him, not few.",
+  "fix": "“There is no doubt his strength is genuine. Even among beastmen, he boasts exceptionally keen sensory organs; in sense of smell especially, none across the entire Empire surpass him. However, given the conditions this wretch of a Stargazer gave, it is not his prowess as a warrior that warrants attention.”",
+  "confidence": "high"
+ },
+ {
+  "p": 164,
+  "type": "meaning",
+  "quote": "had yet to produce results",
+  "problem": "Reversed: 成果を挙げてきたばかりだ means they had only just produced results, as the next paragraph describes.",
+  "fix": "Where magic was concerned, Beatrice and Roswaal had only just come back with results.",
+  "confidence": "high"
+ },
+ {
+  "p": 177,
+  "type": "meaning",
+  "quote": "the insights Groovy, as an expert, had already provided",
+  "problem": "くれたはずの知見 is counterfactual: insights the absent Groovy would have given them, not ones he had already provided.",
+  "fix": "Regardless, just as Abel said, they needed to gather everyone with any knowledge of curses and work their way toward the insights that Groovy, as an expert, would have given them.",
+  "confidence": "high"
+ },
+ {
+  "p": 203,
+  "type": "actor",
+  "quote": "the Stargazer had apparently judged that Subaru needed to hear what Abel had to say",
+  "problem": "Reversed: アベル的にも『星詠み』の話は聞かせるべきだ means Abel judged that Subaru should hear the Stargazer.",
+  "fix": "Subaru had already met Ubilluk before, and Abel too had apparently judged that Subaru needed to hear what the Stargazer had to say.",
+  "confidence": "high"
+ },
+ {
+  "p": 209,
+  "type": "omission",
+  "quote": "Subaru felt tempted to let himself take comfort in their familiar, warm kindness.",
+  "problem": "Drops その思いやりが帝国人とは違うなとぼんやり感じながら.",
+  "fix": "Vaguely thinking how different their consideration was from the people of the Empire, Subaru felt tempted to let himself take comfort in their familiar, warm kindness.",
+  "confidence": "high"
+ }
+]

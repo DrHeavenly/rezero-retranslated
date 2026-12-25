@@ -1,0 +1,162 @@
+[
+ {
+  "p": 3,
+  "type": "awkward",
+  "quote": "continued existing in the opposite extreme from himself",
+  "problem": "The phrasing is translationese and 'himself' reads as the chosen being rather than Aldebaran (自分).",
+  "fix": "A chosen being to whose birth the world gave blessing, who from the very beginning had stood at the opposite pole from Aldebaran.",
+  "confidence": "medium"
+ },
+ {
+  "p": 10,
+  "type": "awkward",
+  "quote": "Halibel, the Admirer, was more technical",
+  "problem": "'More technical' does not say that a fighter is more skilled in technique (技巧派).",
+  "fix": "Cecilus Segmunt, the Blue Lightning, was faster; Halibel, the Admirer, was the better technician; Veig Adgard, the Mad Prince, was further from death; the Great Spirits who ranked among the Four surpassed him in total mana; the Witch Cult’s Sin Archbishops possessed more absurd Authorities; the Witches of Sin had claimed more lives; any ordinary good person was better at lying; and any ordinary villain was far more tenacious.",
+  "confidence": "low"
+ },
+ {
+  "p": 27,
+  "type": "meaning",
+  "quote": "what bridged the deep gulf between him and others",
+  "problem": "The Japanese says the virtue is also the cause of the unbridgeable gulf between him and others, the opposite of bridging it.",
+  "fix": "That was Reinhard’s virtue, and at the very same time the cause of the unbridgeable gulf between him and others. Aldebaran had no intention of spelling out which of the two he took it as, but—",
+  "confidence": "high"
+ },
+ {
+  "p": 112,
+  "type": "meaning",
+  "quote": "Looking up at the Dragon’s back against the sky",
+  "problem": "Reinhard is on the Dragon's back looking up at the sky (『龍』の背の上で空を仰ぎ), not looking up at the Dragon's back.",
+  "fix": "Atop the Dragon’s back, Reinhard gazed up at the sky, and even he widened his eyes.",
+  "confidence": "high"
+ },
+ {
+  "p": 125,
+  "type": "meaning",
+  "quote": "Reinhard cut his way through the starlight",
+  "problem": "衝突する means Reinhard collides with the starlight; he does not cut through it, which contradicts the following paragraphs.",
+  "fix": "With no footing and nowhere to flee, Reinhard collided with the starlight in the defenseless open sky.",
+  "confidence": "high"
+ },
+ {
+  "p": 145,
+  "type": "awkward",
+  "quote": "had its process forcibly twisted, converging only on the result of",
+  "problem": "The sentence is translationese that a reader has to decode.",
+  "fix": "By rights, they should have witnessed this spectacle by slamming Reinhard into the star, but the process had been forcibly warped, leaving only the end result: the night sky set ablaze—no, it still wasn’t over.",
+  "confidence": "medium"
+ },
+ {
+  "p": 174,
+  "type": "meaning",
+  "quote": "Don’t hold out on me, hero.",
+  "problem": "もったいぶるな means to stop putting on airs or making a show of it, not to stop withholding something.",
+  "fix": "“Quit putting on airs, hero. I’m gonna win anyway—your stars were bad.”",
+  "confidence": "low"
+ },
+ {
+  "p": 185,
+  "type": "meaning",
+  "quote": "What he feared wasn’t having his mind hurt so much as having his body hurt.",
+  "problem": "The comparison is inverted: he fears damage to his mind more than damage to his body.",
+  "fix": "For Aldebaran, getting physically beaten up sucked, sure, but it wasn’t the worst thing. What he feared was not so much having his body hurt as having his mind hurt.",
+  "confidence": "high"
+ },
+ {
+  "p": 195,
+  "type": "awkward",
+  "quote": "for the capture of any enemy, what becomes necessary is the disassembly of elements",
+  "problem": "The sentence is stiff word-for-word translation.",
+  "fix": "It wasn’t just Reinhard: beating any enemy required breaking them down into their elements.",
+  "confidence": "high"
+ },
+ {
+  "p": 196,
+  "type": "awkward",
+  "quote": "there were reasons behind being the strongest",
+  "problem": "The phrase is ungrammatical-sounding with no subject for 'being the strongest'.",
+  "fix": "Dismantle the elements that made a thing what it was, and you naturally closed in on its core. Reinhard, too, wasn’t merely the strongest—there were reasons why he was the strongest.",
+  "confidence": "low"
+ },
+ {
+  "p": 203,
+  "type": "addition",
+  "quote": "who had never wanted it yet took upon himself",
+  "problem": "The Japanese says nothing about Reinhard never having wanted the role; this is invented.",
+  "fix": "Mind—finally, the mentality of Reinhard, who took upon himself the role of the Sword Saint.",
+  "confidence": "high"
+ },
+ {
+  "p": 217,
+  "type": "awkward",
+  "quote": "Even if he still muscled his way straight through",
+  "problem": "'Even if he still' has nothing to refer back to, and the fact that Aldebaran hit him with the spell (浴びせ) is lost.",
+  "fix": "Even if Reinhard could be hit with Al Clamm, caught in a field of hyper-gravity heavy enough to crush *Aldebaran* under his own weight, and still muscle his way straight through it, his physical prowess was at its weakest right here in the Augria Sand Dunes.",
+  "confidence": "low"
+ },
+ {
+  "p": 239,
+  "type": "awkward",
+  "quote": "forgetting the routine of clinging to the ridge on the Dragon’s back, his whole body was wrapped in weightlessness",
+  "problem": "The participle dangles, making his body the thing that forgot the routine.",
+  "fix": "In that instant, he forgot the routine of clinging to the ridge on the Dragon’s back; no sooner had weightlessness enveloped his whole body than, swallowed by the wind, he lost all sense of up, down, left, and right as he was whipped around.",
+  "confidence": "medium"
+ },
+ {
+  "p": 263,
+  "type": "awkward",
+  "quote": "I decided that, and then, I, started this.",
+  "problem": "'And then' wrongly makes the decision and the start sequential and the line reads as garbled (そう決めて、オレは、これを、始めたんだ).",
+  "fix": "It would absolutely never waver—having decided that, I, began, this.",
+  "confidence": "low"
+ },
+ {
+  "p": 269,
+  "type": "awkward",
+  "quote": "closed in straight ahead",
+  "problem": "'Closed in straight ahead' is not idiomatic English for 真っ直ぐに、迫る.",
+  "fix": "The distance between them vanished in an instant; despite being in the worst possible condition in a sea of sand choked with Miasma, ignoring every bit of poor footing with the Divine Protection of Sand-Play, empowered by the night through the Divine Protection of the Night Sky, the Sword Saint—bearing the undrawable Dragonblade at his waist—bore straight down on him.",
+  "confidence": "medium"
+ },
+ {
+  "p": 271,
+  "type": "awkward",
+  "quote": "Flooded with the *Memories* of over a hundred thousand battles, a roar",
+  "problem": "The participle makes the roar the thing flooded with Memories instead of *Aldebaran*.",
+  "fix": "Now that the *Memories* of over a hundred thousand battles had been poured into *Aldebaran*, his roar, stripped of all clumsiness, turned into a white light of destruction that met the charging Reinhard head-on.",
+  "confidence": "medium"
+ },
+ {
+  "p": 276,
+  "type": "meaning",
+  "quote": "The moment the legendary blade touched the air",
+  "problem": "空気に触れることなく means the blade never touched the air (stayed sheathed); the English says the opposite.",
+  "fix": "What did it was Dragonblade Reid, swung all the way from bottom to top while still resting in its sheath. Without the legendary blade ever touching the air, Reinhard severed the Dragon’s breath through the indestructible strength of the sheath and his own sheer sword-might.",
+  "confidence": "high"
+ },
+ {
+  "p": 306,
+  "type": "actor",
+  "quote": "could he finally be cornered",
+  "problem": "'He' reads as Aldebaran (the subject of 'his will'), but it is Reinhard who is finally cornered.",
+  "fix": "Only by bending both magic and science to his will—producing a phenomenon unknown to the Sword Saint Reinhard, and even to Od Laguna, which favored him—could Aldebaran finally drive Reinhard into a corner.",
+  "confidence": "medium"
+ },
+ {
+  "p": 332,
+  "type": "meaning",
+  "quote": "only Reinhard could withstand it",
+  "problem": "The Japanese says that even Reinhard could not withstand a square hit (ラインハルトだろうと耐え切れない); the English says the opposite.",
+  "fix": "With that power and that speed, if he took it squarely, not even Reinhard could withstand it.",
+  "confidence": "high"
+ },
+ {
+  "p": 358,
+  "type": "actor",
+  "quote": "and still, he lost",
+  "problem": "After 'driven him', 'he lost' reads as Reinhard losing, and 負ける means Aldebaran is about to lose.",
+  "fix": "He had driven Reinhard this far, done all this, and still, he was going to lose.",
+  "confidence": "high"
+ }
+]

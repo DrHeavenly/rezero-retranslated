@@ -1,0 +1,82 @@
+[
+ {
+  "p": 51,
+  "type": "actor",
+  "quote": "Having heard everything they had to say",
+  "problem": "It is Felt who told the story without holding anything back, not Felt who heard it.",
+  "fix": "After laying out what she knew without any coyness, Felt turned her gaze to Emilia. Still unable to unclench her fists, Emilia caught her breath at the heat in Felt’s eyes.",
+  "confidence": "high"
+ },
+ {
+  "p": 58,
+  "type": "actor",
+  "quote": "why Felt had stopped her",
+  "problem": "The one who held Emilia back was Otto (paragraph 57), and the Japanese names no one.",
+  "fix": "Unable to understand why she had been stopped, Emilia was perplexed. After all, Subaru and the others were in terrible trouble at the tower right now—they had to rush over at once.",
+  "confidence": "high"
+ },
+ {
+  "p": 67,
+  "type": "actor",
+  "quote": "though Emilia pulled a funny face at that",
+  "problem": "The one who made an odd face at the hug is Felt (彼女), not Emilia.",
+  "fix": "Their reunion had been brief, and nothing they talked about had been happy at all. Even so, Emilia hugged Felt at the end, and then saw her, pulling a funny face at the hug, off from the royal castle.",
+  "confidence": "high"
+ },
+ {
+  "p": 73,
+  "type": "meaning",
+  "quote": "had even managed to save Priscilla",
+  "problem": "The Japanese says that despite all his efforts he could not save Priscilla.",
+  "fix": "Even in the Empire, he had kept on working so hard for Rem and Spica, fought alongside Abel, shrunk and grown back again, and even so, he hadn’t been able to save Priscilla.",
+  "confidence": "high"
+ },
+ {
+  "p": 96,
+  "type": "meaning",
+  "quote": "then how many people we send in for their fighting strength is what will decide it",
+  "problem": "Otto says that sending in any number of people for their fighting strength would be meaningless, the opposite of the English.",
+  "fix": "“If Reinhard-san is taking the front line, then going by fighting strength, there’s no point in sending in any number of people. Felt-sama must know that too. And yet the reason she returned to her domain is—”",
+  "confidence": "high"
+ },
+ {
+  "p": 127,
+  "type": "awkward",
+  "quote": "She did not want to hear more than that the voice of Otto that blamed himself with a face that seemed to cry.",
+  "problem": "The sentence is garbled and translation-like.",
+  "fix": "She didn’t want to hear any more of Otto blaming himself in that voice, with that face on the verge of tears.",
+  "confidence": "high"
+ },
+ {
+  "p": 143,
+  "type": "meaning",
+  "quote": "Emilia gladly let go of him",
+  "problem": "渋々と means reluctantly, not gladly.",
+  "fix": "With Otto squirming and flailing, Emilia reluctantly let go of him. As she watched him intently to see if he really had cheered up, Otto sighed while wiping the sweat from his forehead with a handkerchief.",
+  "confidence": "high"
+ },
+ {
+  "p": 157,
+  "type": "awkward",
+  "quote": "When you were surely hurt and about to hang your head, she wanted to be right there by your side.",
+  "problem": "The sentence addresses Subaru as “you” while narrating Emilia as “she” with no marking, so a reader stumbles.",
+  "fix": "When he was surely hurting and about to hang his head, she wanted to be right there by his side.",
+  "confidence": "low"
+ },
+ {
+  "p": 209,
+  "type": "actor",
+  "quote": "Before a wide-eyed Al, Emilia spun off the recoil",
+  "problem": "It is Al who spins away and lands, in front of a wide-eyed Emilia; the roles are reversed.",
+  "fix": "Before Emilia’s widened eyes, Al spun off the recoil of their clashing ice and stone twin blades, put distance between himself and her, and landed back on the snowy ground.",
+  "confidence": "high"
+ },
+ {
+  "p": 219,
+  "type": "meaning",
+  "quote": "having him reflect there, still frozen",
+  "problem": "起きたまま means he is to reflect while awake, not while still frozen.",
+  "fix": "It was terribly dangerous that the seal had come undone on Roy, who had been frozen in place by magic, but while he was frozen along with time itself, there was no making him reflect even if she wanted to. At the very least, preparing a place he could never escape from and having him reflect there, wide awake, was Emilia’s compromise.",
+  "confidence": "high"
+ }
+]

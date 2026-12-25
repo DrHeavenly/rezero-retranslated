@@ -1,0 +1,90 @@
+[
+ {
+  "p": 34,
+  "type": "meaning",
+  "quote": "there was something familiar to Subaru about Abel’s face—as there might well be",
+  "problem": "The Japanese says Subaru does not recognize the face at all, even though he is First Knight and somewhat involved in the neighboring country's affairs; the English says the opposite.",
+  "fix": "Even so, Abel’s face was completely unfamiliar to Subaru—even though he stood as First Knight to Royal Selection candidate Emilia and had at least a passing involvement in the national affairs of the neighboring kingdom.",
+  "confidence": "high"
+ },
+ {
+  "p": 46,
+  "type": "awkward",
+  "quote": "launching a surprise attack on an encampment of their fellow countrymen and slaughtering the soldiers to the last man was—",
+  "problem": "The sentence breaks off at “was—”, whereas the Japanese is parallel to [45]: nor would they hesitate to do this either.",
+  "fix": "And for that sake, they would not hesitate to launch a surprise attack on an encampment of their fellow countrymen and slaughter the soldiers to the last man, either—",
+  "confidence": "medium"
+ },
+ {
+  "p": 81,
+  "type": "meaning",
+  "quote": "go back to when the encampment was being wiped out",
+  "problem": "陣地の全滅前 means before the encampment was wiped out, not during the slaughter.",
+  "fix": "If he used *Return by Death*, there was a chance Subaru could go back to before the encampment was wiped out.",
+  "confidence": "high"
+ },
+ {
+  "p": 101,
+  "type": "actor",
+  "quote": "You never said a single word about that…",
+  "problem": "お前のことなんか一言も refers to the soldiers never saying a word about Abel, not Abel failing to mention something.",
+  "fix": "“In the first place, you still haven’t answered my question! The imperial soldiers’ target was the People of Shudraq! They never said one word about you…”",
+  "confidence": "high"
+ },
+ {
+  "p": 153,
+  "type": "addition",
+  "quote": ", at least not until he had gotten Rem home",
+  "problem": "The Japanese says he had no intention whatsoever of intervening; the time limit is not in the source.",
+  "fix": "In a foreign land where he had no one to lean on, a bloody civil war that would shake the entire nation to its core was about to erupt. Subaru had zero desire to meddle in that conflict or try to alter the course of its history.",
+  "confidence": "high"
+ },
+ {
+  "p": 230,
+  "type": "actor",
+  "quote": "he found himself giving Rem a deeply dubious look",
+  "problem": "レムにかなり怪訝な目をされた means Rem gave him the dubious look.",
+  "fix": "His reply came out so stiff and awkward that Rem gave him a deeply dubious look.",
+  "confidence": "high"
+ },
+ {
+  "p": 237,
+  "type": "actor",
+  "quote": "I’m carrying most of it for you anyway, Rem",
+  "problem": "ほとんどレムが持ってくれる means Rem is carrying most of the luggage.",
+  "fix": "“Yeah, I’m all set on my end. We barely have any luggage to begin with, and you’re carrying most of it for me anyway, Rem.”",
+  "confidence": "high"
+ },
+ {
+  "p": 271,
+  "type": "awkward",
+  "quote": "Contrastive to the cheerful Holly, Kuna had an impression of few words, and the two of them were the protection role of Subaru’s group.",
+  "problem": "The sentence is broken, translation-like English.",
+  "fix": "Standing beside Holly was the slender Kuna, her hair dyed green. In contrast to the cheerful Holly, Kuna struck him as a woman of few words, and these two were to be the escorts for Subaru’s group.",
+  "confidence": "high"
+ },
+ {
+  "p": 272,
+  "type": "awkward",
+  "quote": "Along the road to the nearest town—Guaral—they were set to guard Subaru, Rem, and Louis against any dangers along the way.",
+  "problem": "“Along the road” and “along the way” duplicate each other in one sentence.",
+  "fix": "On the way to the nearest town—Guaral—they were set to guard Subaru, Rem, and Louis against any dangers.",
+  "confidence": "high"
+ },
+ {
+  "p": 292,
+  "type": "actor",
+  "quote": "awaiting him and Rem from here on out",
+  "problem": "彼女たちに待ち受ける refers to the road awaiting the Shudraq women, not Subaru and Rem.",
+  "fix": "Thinking of the storm-tossed road awaiting these women from here on out, “take care of yourselves” sounded hopelessly empty and meaningless.",
+  "confidence": "high"
+ },
+ {
+  "p": 293,
+  "type": "omission",
+  "quote": "Yet he could say nothing more than that.",
+  "problem": "The second sentence, それ以上の何も望めない (he could wish for nothing more), is missing.",
+  "fix": "Yet he could say nothing more than that. He could wish for nothing more than that.",
+  "confidence": "high"
+ }
+]

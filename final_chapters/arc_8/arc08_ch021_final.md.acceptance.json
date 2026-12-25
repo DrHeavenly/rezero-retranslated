@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch021_jp.md",
   "source_sha256": "99392d48b7b6f5ff758a1bf631a17a602ccca1cb7259e203792b7d5a78e3b9c7",
   "final_path": "final_chapters/arc_8/arc08_ch021_final.md",
-  "output_sha256": "3b154bad8d67a41132f3bc6aafc8c4bf65930535d038b0c08a69c3f31bb736d0",
+  "output_sha256": "e8a506bbf83194fb05b4a01ae1521e3eed48a52f43505e781ec0931e39e03b24",
   "reference_sha256": "59c3f76f14956709df6874a7b6e232c570d274d2cdef9a9905fcfb243db62cd3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,25 @@
         "『呪具師』 is “Curse Tool Master”"
       ],
       "prior_receipt_sha256": "255c7bdb161c6fffac3c0fe02653557fcd9e7f4ebebb26557458d5ae41004af3"
+    },
+    {
+      "run": "R-20261225-reader-test",
+      "applied_utc": "2026-12-25T19:50:13.172467+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: six-chapter reader test; confirmed findings applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3b154bad8d67a41132f3bc6aafc8c4bf65930535d038b0c08a69c3f31bb736d0",
+      "output_sha256": "e8a506bbf83194fb05b4a01ae1521e3eed48a52f43505e781ec0931e39e03b24",
+      "edits_sha256": "394c5c053723aa49012857c14a613fbef0ec6e58faeda9cacb589b8d73b186a8",
+      "blocks": [
+        97,
+        116
+      ],
+      "findings": [
+        "clumsy sentence",
+        "the sick man is Heinkel, not Rowan"
+      ],
+      "prior_receipt_sha256": "b196b9631e4c7a6cd15d10093dfd58db2f8a3358ea8ea6fd68a618deb881fe0f"
     }
   ]
 }

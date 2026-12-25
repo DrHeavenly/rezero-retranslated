@@ -90,7 +90,7 @@ The quintessential *Long live the Empire* way of life.
 
 For that sake, they would not hesitate to burn an entire jungle to the ground to wipe out a tribe.
 
-And for that sake, launching a surprise attack on an encampment of their fellow countrymen and slaughtering the soldiers to the last man was—
+And for that sake, they would not hesitate to launch a surprise attack on an encampment of their fellow countrymen and slaughter the soldiers to the last man, either—
 
 “—Wait a second, that doesn’t make sense.”
 
@@ -482,7 +482,7 @@ Fashioned by lashing thick branches and tough vines together, it was what you ca
 
 With a cane, Rem could walk haltingly on her own two feet, yet getting from here to the nearest town would be a journey of several days.
 
-Matching their pace to Rem’s walking speed across that whole distance would take no telling how long. For that reason, Subaru had put this frame together with the help of the Shudraq.
+If they matched Rem’s walking pace across that whole distance, there was no telling how long it would take. For that reason, Subaru had put this frame together with the help of the Shudraq.
 
 “It’s got a pretty strong handmade vibe to it, but it should be sturdy enough. I already load-tested it properly with Taritta-san, who’s heavier than you, Rem.”
 
@@ -492,7 +492,7 @@ Earning Rem’s displeasure yet again, Subaru gave a wry smile and scratched his
 
 Then Subaru shifted his gaze behind Rem—toward their other traveling companion, Louis. Naturally, if Subaru was taking Rem with him, Louis came along as part of the package.
 
-“There’s no way in hell I could dump a live bomb on everyone in Shudraq and walk away, after all…”
+“There’s no way in hell I could dump a live bomb on everyone in the tribe and walk away, after all…”
 
 Even setting that aside, taking his eyes off a Sin Archbishop was out of the question.
 
@@ -542,7 +542,7 @@ After that encouragement from Mizelda, a woman waving her arm broadly—Holly, t
 
 Standing beside Holly was the slender Kuna, her hair dyed green. Paired with the cheerful Holly was the taciturn-looking Kuna; the two of them had been assigned as bodyguards for Subaru’s group.
 
-Along the road to the nearest town—Guaral—they were set to guard Subaru, Rem, and Louis against any dangers along the way.
+On the way to the nearest town—Guaral—they were set to guard Subaru, Rem, and Louis against any dangers.
 
 “Having an escort felt like way more than we deserved, but…”
 
@@ -550,7 +550,7 @@ This was a foreign land, and Subaru had already died multiple times in the span 
 
 Special though those circumstances had been, you could never be too careful. Subaru had too little fighting strength for overconfidence to even come into it, and expecting Rem or Louis to fight was out of the question.
 
-He did not know what Kuna could do yet, whereas he had seen Holly effortlessly lift an enormous boulder with his own two eyes. As escorts for the road ahead, they were more than reliable enough.
+He did not know what Kuna could do, but he had seen with his own two eyes how effortlessly Holly could lift an enormous boulder. As escorts for the road ahead, they were more than reliable enough.
 
 And then—
 

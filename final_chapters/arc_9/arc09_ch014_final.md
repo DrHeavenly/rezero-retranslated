@@ -104,7 +104,7 @@ Which meant their exchange needed neither wind-up nor recovery, continuing witho
 
 “Dammit, gah…!”
 
-Boom, boom—an unbelievable chain of explosive clashes rang out in rapid succession, each shockwave blowing the sand of the sea of sand away and threatening to tear the prone Aldebaran right off the ground.
+Boom, boom—an unbelievable chain of explosive clashes rang out in rapid succession, each shockwave scouring away the surface of the sea of sand and threatening to tear the prone Aldebaran right off the ground.
 
 A clash between the strongest living creatures on earth offered no safe zone even to a spectator dozens of meters away. Still, Aldebaran couldn’t choose to abandon the battlefield just to save his own skin—there was a limit to how far he could update his matrix.
 
@@ -182,7 +182,7 @@ Naturally, dropping a star on a chosen target required exquisite magical control
 
 Its destructive power effortlessly surpassed even the ruinous breath of the Dragon—a being granted the right to break the world with a mere roar—and it could fairly be called the very pinnacle of destruction.
 
-“Magic is a miraculous discipline holding the potential to turn any imagination into reality, you know? If someone wished to surpass the Dragon’s breath, then it was only inevitable that magic powerful enough to scoff at it would be born… In time, magic even stronger than dropping stars will surely be born as well. Humans really are *greedy*, and don’t you think that’s wonderful?”
+“Magic is a miraculous discipline holding the potential to turn anything imaginable into reality, you know? If someone wished to surpass the Dragon’s breath, then it was only inevitable that magic powerful enough to scoff at it would be born… In time, magic even stronger than dropping stars will surely be born as well. Humans really are *greedy*, and don’t you think that’s wonderful?”
 
 So the beautiful white-haired Witch had told Aldebaran with a smug look on her face.
 
@@ -214,7 +214,7 @@ The real reason the Witch had crammed Aldebaran full of magical knowledge was—
 
 The incantation of the Dragon hurled into the sky dragged a star down toward the nocturnal sea of sand.
 
-Divine Dragon Volcanica, possessing tremendous power yet hollowed out when its soul was severed—*Aldebaran*, whose *Memories* now inhabited that dragon husk, was the being who had finally satisfied the requirements to make the treasure the Witch had given him, so long left to go to waste, shine.
+Divine Dragon Volcanica, possessing tremendous power yet hollowed out when its soul was severed—with his *Memories* now inhabiting that dragon husk, *Aldebaran* was the being who had finally satisfied the requirements to let the treasure the Witch had given him shine, after it had gone to waste for so long.
 
 In other words, *this* was the reason the Witch had filled Aldebaran with knowledge.
 
@@ -288,7 +288,7 @@ Seeing it come, the Dragon spat a curse and met it head-on with an all-out blast
 
 For a split second, white and red light dazzled the heavens so brightly it felt as though night itself had ended.
 
-The spectacle he ought to have witnessed by slamming Reinhard into the star had its process forcibly twisted, converging only on the result of scorching the night sky—no, it still wasn’t over.
+By rights, this was the spectacle he should have witnessed by slamming Reinhard into the star, but the process had been forcibly twisted, leaving only the end result: the night sky set ablaze. —No, it still wasn’t over.
 
 The shattered star broke into countless glimmers, blanketing the sea of sand in a carpet-bombing of light.
 
@@ -476,7 +476,7 @@ Yet that too was evaded with the Divine Protection of Sand-Play and the Divine P
 
 The previous failure had gotten to him, and for one split second he forgot the conditioning he’d seared into his soul.
 
-In that instant, forgetting the routine of clinging to the ridge on the Dragon’s back, his whole body was wrapped in weightlessness; swallowed by the wind, he lost all sense of up, down, left, and right as he was whipped around.
+In that instant, he forgot the routine of clinging to the ridge on the Dragon’s back, and his whole body was wrapped in weightlessness; swallowed by the wind, he lost all sense of up, down, left, and right as he was whipped around.
 
 Far off, only the roaring howl of the Dragon—unable to catch the falling Aldebaran—reached his ears.
 
@@ -540,7 +540,7 @@ The distance between them vanished in an instant; despite being in the worst pos
 
 “—!!”
 
-Flooded with the *Memories* of over a hundred thousand battles, a roar stripped of all clumsiness turned into a white light of destruction, meeting the charging Reinhard head-on.
+With the *Memories* of over a hundred thousand battles poured into *Aldebaran*, his roar, stripped of all clumsiness, turned into a white light of destruction, meeting the charging Reinhard head-on.
 
 The Dragon’s breath—not magic or anything of the sort, merely an overwhelmingly violent torrent of mana, primitive and pure in purpose, destroying whatever it touched.
 
@@ -610,7 +610,7 @@ Aiming for that, he had created an anoxic zone—and right there, he would nail 
 
 Neither mere magic nor armchair science could bring Reinhard down.
 
-Only by bending both magic and science to his will—producing a phenomenon unknown to the Sword Saint Reinhard, and even to Od Laguna, which favored him—could he finally be cornered.
+Only by bending both magic and science to his will—producing a phenomenon unknown to the Sword Saint Reinhard, and even to Od Laguna, which favored him—could Aldebaran finally corner Reinhard.
 
 Killing *technique* with a phenomenon Divine Protections couldn’t answer, killing *body* with a battlefield choked in Miasma—he had sealed off two of the elements needed to conquer Reinhard.
 
@@ -714,7 +714,7 @@ Looking down at Aldebaran sprawled on the dirt, the blood-drenched Reinhard decl
 
 Both arms hanging limp at his sides, the Sword Saint stood beside the Dragonblade planted at his feet, checking *Aldebaran*—collapsed with his eyes rolled back—before turning his gaze to Aldebaran.
 
-Having driven him this far, having done all this, and still, he lost.
+He had driven Reinhard this far, done all this, and still, he was going to lose.
 
 Just like back then, when he had aimed beyond a *nayuta*, failed to reach it, and betrayed so many expectations.
 

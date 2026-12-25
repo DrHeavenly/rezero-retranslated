@@ -66,9 +66,9 @@ Meanwhile, Tiga faced Crusch with his crescent-shaped curved blade in hand. Pull
 
 “You ought to realize this situation invites misunderstanding in all sorts of ways, Duchess.”
 
-“Misunderstand?”
+“Misunderstanding?”
 
-“Right, misunderstand. After all, this is a scene where a whole lot of people have lost their lives, including a pillar of the Kingdom. Anyone seeing you standing here with a sword in your hand is going to think the same thing. —That maybe Duchess Crusch Karsten is the one who killed everyone in this mansion.”
+“Right, misunderstanding. After all, this is a scene where a whole lot of people have lost their lives, including a pillar of the Kingdom. Anyone seeing you standing here with a sword in your hand is going to think the same thing. —That maybe Duchess Crusch Karsten is the one who killed everyone in this mansion.”
 
 Though he never abandoned his characteristic way of speaking, it was a straight, blunt question. And it was the very truth Subaru himself wanted to confirm above all else.
 
@@ -250,7 +250,7 @@ Pathetic. Pitiful. He was the partner of the Great Spirit Beatrice, yet he could
 
 “Please…”
 
-Even knowing his own helplessness, Subaru could not choose it. He could not leap to the sort of cut-and-dried thinking that said if they couldn’t run, they’d fight Crusch.
+Even knowing his own helplessness, Subaru could not make that choice. He could not leap to the sort of cut-and-dried thinking that said if they couldn’t run, they’d fight Crusch.
 
 There had been times before when his relationship with someone he met changed drastically afterward.
 
@@ -446,7 +446,7 @@ Holding his curved blade at the ready in a half-turned stance, Tiga stayed posit
 
 As he spoke, Tiga’s eyes tracked Crusch’s every single movement without a flicker of carelessness.
 
-Perhaps from his perspective, he had simply played along with Subaru hoping it might open a single crack in Crusch’s guard. Even so, what Tiga had conveyed undeniably broke Subaru’s intent down into something far easier to sink in.
+Perhaps from his perspective, he had simply played along with Subaru hoping it might open a single crack in Crusch’s guard. Even so, what Tiga had conveyed undeniably broke Subaru’s intent down into something that could sink in far more easily.
 
 There was no way Tiga knew what had passed between Subaru and Crusch.
 

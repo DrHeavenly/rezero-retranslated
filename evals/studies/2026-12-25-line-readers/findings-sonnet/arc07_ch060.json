@@ -1,0 +1,82 @@
+[
+ {
+  "p": 36,
+  "type": "meaning",
+  "quote": "and Yorna had rebuked her for it",
+  "problem": "彼女はそれを咎めなかった is negative: Yorna did not rebuke her (and [37] continues 'Far from rebuking her').",
+  "fix": "At her second audience with Yorna, having had her gentle sister stolen away by loathsome creatures, Tanza had lashed out at Yorna in reckless despair, and Yorna had not rebuked her for it.",
+  "confidence": "high"
+ },
+ {
+  "p": 81,
+  "type": "addition",
+  "quote": "as his guard",
+  "problem": "やんごとなき御方の護衛 gives no gender, so 'his' adds information about the withheld personage.",
+  "fix": "“On this occasion, I came along as guard to a personage of the highest station. First, I must prioritize reuniting with that personage. At present, everything else is a triviality.”",
+  "confidence": "low"
+ },
+ {
+  "p": 167,
+  "type": "awkward",
+  "quote": "At the thought, the purple smoke mingled with the wind",
+  "problem": "Nobody has a thought here and 'At the thought' attaches to the smoke; the Japanese says the smoke faded in response to the beloved child's choice.",
+  "fix": "Yes, to the choice of the beloved child who had decided her own fate, the purple smoke mingled with the wind and was gone in a moment.",
+  "confidence": "medium"
+ },
+ {
+  "p": 174,
+  "type": "meaning",
+  "quote": "her left leg",
+  "problem": "矢で射抜いた右足 is the right leg.",
+  "fix": "Just as Abel said, there was nothing amiss in Yorna’s standing posture atop the high ground. From behind, she looked spent, her kimono and hair disheveled, but the arrow wound did not seem to be hampering her right leg.",
+  "confidence": "high"
+ },
+ {
+  "p": 185,
+  "type": "meaning",
+  "quote": "Had the stars spoken to Mariuli from the very beginning rather than to Taritta",
+  "problem": "星がマリウリではなく、最初からタリッタに means the stars speaking to Taritta instead of Mariuli; the English reverses the two.",
+  "fix": "Had the stars spoken to Taritta from the very beginning rather than to Mariuli, Taritta might have lived for the stars. Yet it had not turned out that way.",
+  "confidence": "high"
+ },
+ {
+  "p": 212,
+  "type": "awkward",
+  "quote": "Even for that fox-eared big sis, wouldn’t she have",
+  "problem": "'Even for that big sis, wouldn’t she' is ungrammatical (にしても means 'as for').",
+  "fix": "“—Even if that’s your view, Abel-chan, will the folks around you quietly go along with it? Take that fox-eared big sis—ain’t it gonna be hard for her to bring herself to side with us?”",
+  "confidence": "high"
+ },
+ {
+  "p": 233,
+  "type": "meaning",
+  "quote": "my heart aches at hating Miss Medium",
+  "problem": "ミディアム嬢ちゃんに嫌われる心の痛み is the pain of being hated by Medium, not of hating her.",
+  "fix": "“Much as it pains my heart to have Miss Medium hate me, that’s how it is. As for what’s left…”",
+  "confidence": "high"
+ },
+ {
+  "p": 251,
+  "type": "meaning",
+  "quote": "Mariuli’s favorite words",
+  "problem": "遺言 means dying words, not favorite words.",
+  "fix": "Suddenly crossing Taritta’s mind were Mariuli’s dying words: *the traveler with black hair and black eyes*.",
+  "confidence": "high"
+ },
+ {
+  "p": 321,
+  "type": "awkward",
+  "quote": "made her face bright red, opened her mouth, and did a fierce protest",
+  "problem": "'Made her face bright red' and 'did a fierce protest' are translation-like and ungrammatical.",
+  "fix": "At Abel’s cold way of saying things, Louis turned bright red, opened her mouth, and protested fiercely.",
+  "confidence": "high"
+ },
+ {
+  "p": 374,
+  "type": "awkward",
+  "quote": "the feeling of tension was interrupted and the willpower of accomplishing it by all means was cut",
+  "problem": "The sentence is literal, unreadable English ('willpower of accomplishing... was cut', 'fall into the plight').",
+  "fix": "If his tension broke and he lost the will to see this through no matter what, he would be doomed to go through dream and reality over and over again before he drew this stroke of luck once more.",
+  "confidence": "high"
+ }
+]

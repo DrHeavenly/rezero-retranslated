@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch013_jp.md",
   "source_sha256": "3c2d25ca850db8bf4cdf62937d68238e9144c706a168b5344a4ad39fdfb5c0c1",
   "final_path": "final_chapters/arc_10/arc10_ch013_final.md",
-  "output_sha256": "00151b375738d687d3cc15ed005a4593fd326dbab2382653ea56bd011222f19b",
+  "output_sha256": "5e790d93c87afda05d37acd8ffc0445cb55e38b1991bab7e1b118873e849e9e7",
   "reference_sha256": "261be35326ac9354f01f32f1a5c5c4d47472797b7f60b6cec32ee47b4993919c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -91,6 +91,27 @@
         "space before a dash that opens a sentence"
       ],
       "prior_receipt_sha256": "6dd5645affb734acf94ab99b38e70b710880483e90925a0d9e88a826f34c44e8"
+    },
+    {
+      "run": "R-20261225-reader-test",
+      "applied_utc": "2026-12-25T19:50:13.172467+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: six-chapter reader test; confirmed findings applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "00151b375738d687d3cc15ed005a4593fd326dbab2382653ea56bd011222f19b",
+      "output_sha256": "5e790d93c87afda05d37acd8ffc0445cb55e38b1991bab7e1b118873e849e9e7",
+      "edits_sha256": "394c5c053723aa49012857c14a613fbef0ec6e58faeda9cacb589b8d73b186a8",
+      "blocks": [
+        34,
+        35,
+        126,
+        224
+      ],
+      "findings": [
+        "clumsy sentence",
+        "誤解 is a noun echo"
+      ],
+      "prior_receipt_sha256": "d56413bfe55da4e75c991f25d14bc3dec2a6dd33c1f007dbfa916eb9f65c38d7"
     }
   ]
 }

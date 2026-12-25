@@ -330,21 +330,26 @@
       "source_path": "raws_jp/arc_7/arc07_ch014_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch014_final.md",
       "source_sha256": "f3fe8b6da342abd560edf49bff40836f979c8d82e5f31ae1965707e48c8dc2ab",
-      "output_sha256": "0df05959ea8c4258c478899178f8d7bdc90e04cdd909eab567eb30039117c500",
+      "output_sha256": "c599933e05c62d06813bba54aedee86efaec98b5ab7a33cce0c3b9c65ff34195",
       "last_repair": {
-        "run": "R-20261225-wording",
-        "applied_utc": "2026-12-25T18:49:30.631796+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+        "run": "R-20261225-reader-test",
+        "applied_utc": "2026-12-25T19:50:13.172467+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: six-chapter reader test; confirmed findings applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "60e1adb9991be23cecbcbc5ede19d70e358e998b7dd9f51f2d978d06cc2cc47a",
-        "output_sha256": "0df05959ea8c4258c478899178f8d7bdc90e04cdd909eab567eb30039117c500",
-        "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+        "baseline_sha256": "0df05959ea8c4258c478899178f8d7bdc90e04cdd909eab567eb30039117c500",
+        "output_sha256": "c599933e05c62d06813bba54aedee86efaec98b5ab7a33cce0c3b9c65ff34195",
+        "edits_sha256": "394c5c053723aa49012857c14a613fbef0ec6e58faeda9cacb589b8d73b186a8",
         "blocks": [
-          131
+          46,
+          242,
+          247,
+          272,
+          276
         ],
         "findings": [
-          "魔獣 is “Witchbeast”"
+          "Shudraq is a people, not a place",
+          "clumsy sentence"
         ]
       },
       "last_final_pass": {
@@ -1734,21 +1739,30 @@
       "source_path": "raws_jp/arc_7/arc07_ch060_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch060_final.md",
       "source_sha256": "1ca013c7dbfee1f4a08d0d62d3fb6d9d0eded2113df87167767e285b8a314707",
-      "output_sha256": "06418ddcfcb1a33a27d76cd11e893949d39d758068c7fdf10c7affe6780177d8",
+      "output_sha256": "93ddbd0a042146d8dddd544ef38c728747b090dbd1d9cb0473104557aefa4e69",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-reader-test",
+        "applied_utc": "2026-12-25T19:50:13.172467+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: six-chapter reader test; confirmed findings applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "3825893086fd7a7209a6940eb04ae27664077df5595f0335a082db6a4a0bcb03",
-        "output_sha256": "06418ddcfcb1a33a27d76cd11e893949d39d758068c7fdf10c7affe6780177d8",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "06418ddcfcb1a33a27d76cd11e893949d39d758068c7fdf10c7affe6780177d8",
+        "output_sha256": "93ddbd0a042146d8dddd544ef38c728747b090dbd1d9cb0473104557aefa4e69",
+        "edits_sha256": "394c5c053723aa49012857c14a613fbef0ec6e58faeda9cacb589b8d73b186a8",
         "blocks": [
-          194
+          162,
+          167,
+          212,
+          224,
+          252,
+          286,
+          303,
+          380
         ],
         "findings": [
-          "review fix"
+          "clumsy sentence",
+          "the smoke answers the choice, not a thought",
+          "あれ is Subaru, as in the lines around it"
         ]
       },
       "last_final_pass": {

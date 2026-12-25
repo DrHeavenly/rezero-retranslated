@@ -192,7 +192,7 @@ Taking that brazen question as his answer, Groovy let out a long breath. And the
 
 “Shit.”
 
-Yes, the unavoidable limits of his stamina swallowed him up, and his consciousness sank to the dark depths of the water.
+Yes, the unavoidable limits of his stamina swallowed him up, and his consciousness sank into dark, watery depths.
 
 “Good grief, he’s gone and dozed off with the finer details still to settle. Good sir furball certainly has some nerve.”
 
@@ -230,7 +230,7 @@ Taking in Rowan and the slung-over Groovy in his upside-down field of vision, He
 
 “Were we starving for food, perhaps, though for the moment I have no such intention. Now then.”
 
-Wiping his mouth—smeared with vomited liquor—with his sleeve, Rowan slapped the swaying Heinkel on the back. Then, hoisting Groovy’s body more securely onto his shoulder, Rowan turned around.
+Rowan slapped the back of Heinkel, who was swaying on his feet and wiping his vomit-smeared mouth with his sleeve. Then, hoisting Groovy’s body more securely onto his shoulder, Rowan turned around.
 
 All at once, the earthen clods came surging into the tavern. Facing them, Rowan loosened his blade in its scabbard with one hand and laughed.
 

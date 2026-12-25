@@ -1,0 +1,122 @@
+[
+ {
+  "p": 3,
+  "type": "awkward",
+  "quote": "who from the beginning continued existing in the opposite extreme from himself",
+  "problem": "Translation-like and ungrammatical ('from the beginning continued existing in the opposite extreme').",
+  "fix": "A chosen being whose birth the world itself had blessed, and who from the very beginning had stood at the opposite extreme from himself.",
+  "confidence": "high"
+ },
+ {
+  "p": 27,
+  "type": "meaning",
+  "quote": "what bridged the deep gulf between him and others",
+  "problem": "埋め難い他者との溝の原因 says the trait is the cause of an unbridgeable gulf; the English says it bridges the gulf.",
+  "fix": "That was Reinhard’s virtue, and at the very same time the cause of the unbridgeable gulf between him and others. Aldebaran had no intention of spelling out which way he took it, but—",
+  "confidence": "high"
+ },
+ {
+  "p": 53,
+  "type": "awkward",
+  "quote": "blowing the sand of the sea of sand away",
+  "problem": "The repeated 'sand of the sea of sand' trips the reader.",
+  "fix": "Boom, boom—an unbelievable chain of explosive clashes rang out in rapid succession, each shockwave scouring away the surface of the sea of sand and threatening to tear the prone Aldebaran right off the ground.",
+  "confidence": "low"
+ },
+ {
+  "p": 92,
+  "type": "awkward",
+  "quote": "turn any imagination into reality",
+  "problem": "'Any imagination' is not idiomatic for あらゆる想像.",
+  "fix": "“Magic is a miraculous discipline holding the potential to turn anything imaginable into reality, you know? If someone wished to surpass the Dragon’s breath, then it was only inevitable that magic powerful enough to scoff at it would be born… In time, magic even stronger than dropping stars will surely be born as well. Humans really are *greedy*, and don’t you think that’s wonderful?”",
+  "confidence": "low"
+ },
+ {
+  "p": 108,
+  "type": "awkward",
+  "quote": "to make the treasure the Witch had given him, so long left to go to waste, shine",
+  "problem": "The verb 'shine' is stranded far from 'make', and the sentence restarts mid-way, so it has to be reread.",
+  "fix": "Divine Dragon Volcanica, possessing tremendous power yet hollowed out when its soul was severed—with his *Memories* now inhabiting that dragon husk, *Aldebaran* was the being who had finally satisfied the requirements to let the treasure the Witch had given him shine, after it had gone to waste for so long.",
+  "confidence": "medium"
+ },
+ {
+  "p": 112,
+  "type": "meaning",
+  "quote": "Looking up at the Dragon’s back against the sky",
+  "problem": "『龍』の背の上で空を仰ぎ: Reinhard is on the Dragon's back looking up at the sky, not looking up at the Dragon's back.",
+  "fix": "Looking up at the sky from atop the Dragon’s back, even Reinhard widened his eyes.",
+  "confidence": "high"
+ },
+ {
+  "p": 123,
+  "type": "other",
+  "quote": "“—!!”",
+  "problem": "The 『』 line is the Dragon's roar, which this chapter sets in italics; here the italics are missing.",
+  "fix": "*“—!!”*",
+  "confidence": "low"
+ },
+ {
+  "p": 125,
+  "type": "meaning",
+  "quote": "Reinhard cut his way through the starlight in the open sky",
+  "problem": "衝突する means he collides with the starlight, defenseless; he does not cut through it, and the next paragraphs depend on the collision.",
+  "fix": "With no footing and nowhere to flee, Reinhard collided with the starlight, defenseless in the open sky.",
+  "confidence": "high"
+ },
+ {
+  "p": 185,
+  "type": "meaning",
+  "quote": "What he feared wasn’t having his mind hurt so much as having his body hurt",
+  "problem": "The comparison is reversed: he fears damage to his mind more than damage to his body.",
+  "fix": "For Aldebaran, getting physically beaten up sucked, sure, but it wasn’t the worst thing. What he feared wasn’t having his body hurt so much as having his mind hurt.",
+  "confidence": "high"
+ },
+ {
+  "p": 195,
+  "type": "awkward",
+  "quote": "Not limited to Reinhard, for the capture of any enemy, what becomes necessary is the disassembly of elements.",
+  "problem": "Word-for-word translationese with a dangling opener, a stray present tense, and 'capture' for 攻略, which is 'conquer' elsewhere in the passage.",
+  "fix": "It wasn’t just Reinhard; conquering any enemy required breaking them down into their elements.",
+  "confidence": "high"
+ },
+ {
+  "p": 203,
+  "type": "addition",
+  "quote": "who had never wanted it yet took upon himself",
+  "problem": "Nothing in the Japanese says he never wanted the role; it says only that he takes it upon himself (任じる).",
+  "fix": "Mind—finally, the mentality of Reinhard, who took upon himself the role of the Sword Saint.",
+  "confidence": "high"
+ },
+ {
+  "p": 270,
+  "type": "other",
+  "quote": "“—!!”",
+  "problem": "The 『』 line is the Dragon's roar, which this chapter sets in italics; here the italics are missing.",
+  "fix": "*“—!!”*",
+  "confidence": "low"
+ },
+ {
+  "p": 276,
+  "type": "meaning",
+  "quote": "The moment the legendary blade touched the air, Reinhard severed",
+  "problem": "いまだ空気に触れることなく says the blade still had not touched the air; the English says it did, contradicting the sheathed sword.",
+  "fix": "What did it was Dragonblade Reid, swung all the way from bottom to top while still resting in its sheath. With the legendary blade yet to touch the air, Reinhard had severed the Dragon’s breath through the indestructible strength of the sheath and his own sheer sword-might.",
+  "confidence": "high"
+ },
+ {
+  "p": 296,
+  "type": "other",
+  "quote": "“—!!”",
+  "problem": "The 『』 line is the Dragon's roar, which this chapter sets in italics; here the italics are missing.",
+  "fix": "*“—!!”*",
+  "confidence": "low"
+ },
+ {
+  "p": 332,
+  "type": "meaning",
+  "quote": "only Reinhard could withstand it",
+  "problem": "ラインハルトだろうと耐え切れない means not even Reinhard could withstand it; the English says the opposite.",
+  "fix": "With that power and that speed, if he took it squarely, not even Reinhard could withstand it.",
+  "confidence": "high"
+ }
+]
