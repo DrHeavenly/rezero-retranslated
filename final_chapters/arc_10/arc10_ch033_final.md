@@ -26,19 +26,19 @@ Into his ever-spinning consciousness, his ever-spinning everything, his ever-spi
 
 Deep within the ever-spinning world, the ever-spinning all things, the ever-spinning boundlessness, he understood that it was a desperate call, a frantic shaking, and a lovely face brimming with tears.
 
-And that within his ever-spinning vision, where everything spun on and on, it had somehow introduced a distortion into the endless rotational motion.
+And that within his ever-spinning vision, where everything spun on and on, it had, before he knew it, kindly introduced a distortion into the ever-spinning, endless rotational motion.
 
 “Get a hold of yourself, I suppose! Subaru!”
 
-His cheeks were slapped—*smack, smack*—his shoulders were shaken, and everything that had been happening was wiped fresh.
+His cheeks were slapped—*smack, smack*—his shoulders were shaken, and everything that had been happening was made anew.
 
-For so long, so very long, parched and starving, he had only kept spinning. At last that was interrupted, and Urabus Ikustan—Tsukiba Rusuna? Subaki Natsuru? Nasuki Butaru? Bakitsu Rusuna—Barusu had come swooping back.
+For so long, so very long, parched and starving, all he had done was keep spinning. At last that was interrupted, and Rubasu Kitsuna—Tsukiba Rusuna? Sutsuba Rukina? Rutsusu Kinaba? Bakitsu Rusuna—Barusu had come swooping back.
 
 Magnificent! From the ever-spinning expanse! He had come swooping back!
 
 “G-Gray Star-san! Please calm down! Don’t bite your tongue!”
 
-“What’s what, who’s who! Why’d he suddenly out of nowhere go crazy? Kuhahaha, is this some kinda joke?”
+“What’s wrong, what’s goin’ on! Why’d he suddenly, out of nowhere, go crazy? Kuhahaha, is this some kinda joke?”
 
 “How could this be a joke! Black Hound, lend a hand as well! Hold his arms down!”
 
@@ -50,7 +50,7 @@ Uhahaha! Looking around, he could see all the people around him, clustered in a 
 
 “Betty is completely fine, in fact! This much doesn’t hurt at all, I suppose! This is proof that Subaru is asking Betty for help, in fact…!”
 
-“Which part of that face looks like it’s asking for help? He looks thrilled! Though he’s drenched in puke! Flooded from top and bottom—couldn’t get any grosser if he tried!”
+“Which part of that face looks like it’s askin’ for help? He looks thrilled! Though he’s drenched in puke! Flooded from top and bottom—couldn’t get any grosser if he tried!”
 
 “Black Hound, be quiet already! All of a sudden, why is this…!”
 
@@ -60,7 +60,7 @@ From right to left, left to right, the baton pass of words kept making the round
 
 Woo—hoooooo!!
 
-Nailed it! A grand comeback spun around and around and back around again! Barusu’s gorgeous turning of heaven and earth upside down, the lowly toppling the mighty, Civilization and Enlightenment, the Abolition of the Han System, the Perpetual Private Ownership of Reclaimed Land Act! Now Barusu had triggered a paradigm shift, and a Copernican Passionate was a beheading-at-the-prison-gate standing ovation!
+Nailed it! A grand comeback spun around and around and back around again! Barusu’s gorgeous turning of heaven and earth upside down, the lowly toppling the mighty, Civilization and Enlightenment, the Abolition of the Han System, the Perpetual Private Ownership of Reclaimed Land Act! Now Barusu had triggered a paradigm shift, and a Copernican Passionate was a beheading-and-gibbeting standing ovation!
 
 “—Aaaaaah.”
 
@@ -74,7 +74,7 @@ A voice that abruptly circled around to the far side of his consciousness.
 
 A voice that had slipped like a spy behind the roundabout feelings of his well-spun heart was passing Barusu over, trying to circulate notice of someone else around Barusu.
 
-That was lonely. He couldn’t lose the spin-off. Come on, everybody, chant it together.
+That was lonely. He couldn’t let himself be out-spun. Come on, everybody, chant it together.
 
 SAY, Barusu! Barusu! Barusu! Baru—
 
@@ -98,7 +98,7 @@ Yet those around him did not seem able to devote all their attention to Barusu�
 
 “What… No, there is one thing we must confirm first here.”
 
-Rumors didn’t fly around so much as fly back and forth, and one of the people passing them around kept holding Barusu’s body down with one arm while drawing an elegant knight’s sword without a flourish and leveling it at the person right beside her.
+Rumors didn’t fly around so much as fly back and forth, and one of the people passing them around kept holding Barusu’s body down with one arm while drawing an elegant knight’s sword without so much as a twirl and leveling it at the person right beside her.
 
 Then, facing the gasping crowd around her, she asked without beating around the bush.
 
@@ -112,13 +112,13 @@ Then, facing the gasping crowd around her, she asked without beating around the 
 
 “Both are clear—neither is lying. In that case, Ferris is in danger.”
 
-Pulling her drawn sword back from the circle, the woman—Scruch! Scruch rose to her feet on the spot. The weight pressing down on his body lessened. At once, the girls—Tricebea and Sheepwhite—changed color.
+Pulling her drawn sword back from the circle, the woman—Scruch! Scruch rose to her feet on the spot. The weight pressing down on his body lessened. At once, the girls—Tricebea and Sheepwhite—turned pale.
 
-“Jade Beauty-san!? Where are you… Gray Star-san is still—”
+“Jade Beauty-san!? Where are you going… Gray Star-san is still—”
 
 “Just like Natsuki Subaru, Ferris is in danger. That one’s power is an indispensable asset to us. If someone has abducted him—”
 
-“That one, this one—one, two, ten! You’re missin’ a whole bunch of thoughts there, missy.”
+“Now that, now this—one, two, ten! You’re missin’ a whole bunch of thoughts there, missy.”
 
 “What?”
 
@@ -140,13 +140,13 @@ Scruch’s perilous edge climbed another notch, circling round and spreading to 
 
 “Do not cry, White Sheep. There is no falsehood in your tears, yet I have stated my condition for lowering my blade. All that remains—”
 
-“Remains? What remains? Gonna let your sword do the talkin’ if I don’t obey? Now that’s real classy! You’d’ve been a tyrant if you’d become king! Sure thing you’re losin’ the election—the folks can sleep easyyy!”
+“Remains? What remains? Gonna let your sword do the talkin’ if I don’t obey? Now that, now this is real classy! You’d’ve been a tyrant if you’d become king! Sure thing you’re losin’ the election—the folks can sleep easyyy!”
 
 “—I warned you.”
 
-In an instant, across the supine Barusu’s vision, a flash of steel and light spun and danced.
+In that instant, across the supine Barusu’s vision, a flash of steel and light spun and danced.
 
-A shockwave burst out, and little Tricebea right beside him threw herself over him with a cry of “Subaru!” Through the gap beneath her body, he saw Houndblack leaping nimbly back and Scruch closing in after him.
+An explosive crash rang out, and little Tricebea right beside him threw herself over him with a cry of “Subaru!” Through the gap beneath her body, he saw Houndblack leaping nimbly back and Scruch closing in after him.
 
 Swiftly swapping to a spare mask fastened to his robe, Houndblack lit green flames in both hands, trying to intercept Scruch as she circled in.
 
@@ -156,7 +156,7 @@ Too roundabout, though. —No, too slow.
 
 “That is the first time I have heard words from your mouth without clowning.”
 
-Houndblack’s roar echoed around the corridor, and a blow accompanied by a spray of blood slammed his body into the wall. Slumping back-first down the wall, Houndblack’s head lolled limp.
+Houndblack’s roar echoed around the corridor, and a blow accompanied by a spray of blood slammed his body into the wall. Houndblack slumped back-first down the wall, and his head lolled limp.
 
 “Kyaaah! Black Hound! Black Hound!”
 
@@ -164,7 +164,7 @@ Houndblack’s roar echoed around the corridor, and a blow accompanied by a spra
 
 Telling that to the screaming Sheepwhite, Scruch looked over at Barusu and Tricebea nearby, the Dragon’s Eye gleaming where her eyepatch had been removed.
 
-“I will search for Ferris. Rendezvous with Russell Fellow.”
+“I will search for Ferris. The rest of you, rendezvous with Russell Fellow.”
 
 Leaving those direct, un-roundabout words behind, she pivoted swiftly and kicked off the floor.
 
@@ -182,9 +182,9 @@ At once, a pale light of healing circulated, and treatment for the sword-struck 
 
 “—Aaaaaah.”
 
-Still lying on his back, watching it out of the corner of his eye, Barusu’s thoughts revolved.
+As he went on lying there, watching it out of the corner of his eye, Barusu’s thoughts revolved.
 
-Everyone around was frantic; everyone around was fired up. For everyone around like that, he felt it was his turn in the rotation—that there was something Barusu could do, something he had to do.
+Everyone around was frantic; everyone around was hot under the collar. For everyone around like that, he felt it was his turn in the rotation—that there was something Barusu could do, something he had to do.
 
 “—Aaaaaah.”
 
@@ -194,11 +194,11 @@ Why had he stood up? That was the question. Thoughts spun, ideas spun, and began
 
 “Righ’, ’at’s ih.”
 
-Breaking free of Full-Throttle Happiness Armageddon, working a tongue that wouldn’t roll straight, understanding came around.
+As he broke free of Full-Throttle Happiness Armageddon, working a tongue that wouldn’t roll straight, understanding came around.
 
-It was Scruch. Ahead of where Scruch had run, down the corridor—that was no good. That way, she mustn’t go that way. Coming full circle, that was the way Barusu had just spun off into.
+It was Scruch. The direction Scruch had run, deep down the corridor—that was no good. That way, she mustn’t go that way. Coming full circle, that was the way Barusu had spun off into earlier.
 
-The way where Barusu had ended up spinning round and round and round without end.
+The way where Barusu had ended up spinning round and round and round, on and on and on, without end.
 
 So she mustn’t turn down that way.
 
@@ -206,7 +206,7 @@ So she mustn’t turn down that way.
 
 The tongue he tried to spin to make her turn right back around caught, trembled, convulsed, and wouldn’t turn out a sound.
 
-His uvula seized up, and every muscle around his tongue felt swollen tight to bursting. Words couldn’t carry round the thought he wanted to convey. Bracing a hand on the wall, he chased the vanishing back.
+His uvula seized up, and every muscle around his tongue felt swollen tight to bursting. Words couldn’t carry round the thought he wanted to convey. Bracing a hand on the wall, he chased the back that had vanished.
 
 Turning the corner—no, rounding the bend—he reached a hand toward the retreating back ahead.
 
@@ -230,9 +230,9 @@ Not the slap against his cheek, not the clack of his teeth snapping together, no
 
 There was an impact.
 
-Put into sound, it would be a *thunk*, followed by a *gush*, and the rising scream would be *gaaaah*. In fact, Barusu took the *thunk*, gushed blood, and shrieked *gaaaah*.
+Put into sound, it would be a *thunk*, followed by a *gush*, and the rising scream would be *gaaaah*. In fact, Barusu took it with a *thunk*, bled with a *gush*, and shrieked with a *gaaaah*.
 
-Only none of it made a sound—like an old silent film cranking round and round with a clatter, Barusu simply writhed silently on the spot.
+Only, none of it made a sound—like an old silent film cranking round and round with a clatter, Barusu simply writhed silently on the spot.
 
 “————”
 
@@ -250,13 +250,13 @@ His voice did not reach his friends back where he’d come from. Because it made
 
 Right there, without a sound, directly beside Barusu splashing in a pool of blood, the same wide blade that had pierced his back drove into the weathered outer wall.
 
-The blade twisted violently. A crack running through the wall spread in a single breath, and shattered stonework tumbled out of the castle in a trail of dust. In silence.
+The blade was twisted violently. A crack running through the wall spread in a single breath, and shattered stonework tumbled out of the castle in a trail of dust. In silence.
 
 Beyond it lay a black expanse where no god had ever created heaven and earth. His body trembled. Yet that, too, made no sound. Neither *stop* nor *no* reached anyone’s ears.
 
 “————”
 
-Heard by no one, he was kicked straight out beyond that wall. In silence.
+Still heard by no one, he was kicked out beyond that wall. In silence.
 
 “————”
 
@@ -278,9 +278,9 @@ In silence.
 
 Yet this time, it didn’t look like it would take days. —From the hole through his back and belly, blood poured out in silence, and even as agony scorched his brain, his consciousness was drifting away.
 
-With that fraying consciousness, he understood. The exact same thing had happened once before.
+With that fraying consciousness, he understood. The same thing as this had happened the time before, too.
 
-Before Subaru fell for days, the exact same thing had happened to everyone.
+Before Subaru fell for days, too, the same thing had happened to everyone.
 
 “————”
 
@@ -340,7 +340,7 @@ In other words, a Return by Death to just moments before the event that had brou
 
 “Never any damn time…”
 
-He knew he was asking for luxury, but it wasn’t like he’d asked for this power in the first place. Surely he wouldn’t be struck down by karma just for wishing it’d be lavishly convenient for him.
+He knew he was asking for too much, but it wasn’t like he’d gotten this power because he wanted it in the first place. In that case, surely he wouldn’t be struck by divine punishment just for wishing it’d be utterly, lavishly convenient for him.
 
 Either way, all he could do was throw his spirit, his stamina, and every ounce of his strength into this new crisis.
 
@@ -354,11 +354,11 @@ Right. That was right. Earlier, while Subaru had been out of his mind, they’d 
 
 “Where’s Ferris!? Where’d Ferris go!?”
 
-“Where indeed… wait, well knock me over and color me shocked! Meow-meow-meow, where’d little Blue Snake-kun-chan go?”
+“Whaddaya mean, where… wait, well knock me over and color me shocked! Meow-meow-meow, where’d little Blue Snake-kun-chan go?”
 
 At Subaru’s frantic shout, everyone finally noticed Ferris’s absence.
 
-Ferris had been walking at the rear of the group. Yet he’d been in the conversation right up until a moment ago—or so it should have been. Nobody had been missing, he thought.
+Ferris had been walking at the rear of the group. Yet he’d been in the conversation right up until a moment ago—or so it should have been. He didn’t think anyone had been missing, but…
 
 “What… No, there is one thing we must confirm first here. —Gray Star, what was that scream of yours just now? What on earth happened?”
 
@@ -374,7 +374,7 @@ However—
 
 “Urgh…! It’s hard to explain! It’s not unrelated, it’s just, like, an allergic reaction when something bad happens!”
 
-“Allergy…”
+“Al-ler-gee…”
 
 “It’s true, Crusch, I suppose! Subaru wouldn’t lie about something like this, in fact! He knows better than anyone this is no time for that, I suppose!”
 
@@ -400,7 +400,7 @@ His relief lasted only a heartbeat before Crusch shifted her aim, turning this t
 
 Hearing White Sheep’s and Black Hound’s answers, Crusch murmured in a low voice.
 
-Yes—of course. Ferris, walking at the very back, had been abducted by an enemy without Subaru and the others even noticing. Normally that would be impossible. Yet Subaru had experienced firsthand the phenomenon that made that impossibility possible.
+Yes—of course. It meant that Ferris, walking at the very back, had been abducted by an enemy without Subaru and the others noticing. Normally that would be impossible. Yet Subaru had experienced with his own body the phenomenon that made that impossibility possible.
 
 “That silence…”
 
@@ -426,7 +426,7 @@ Yet Black Hound turned his unchanging masked face toward him with a “Moron!”
 
 “What?”
 
-Turning briskly away, Crusch looked down at Black Hound’s hand catching her shoulder. Beneath her gaze, he tilted his head dramatically with a “You just don’t get it, do ya.”
+About to turn briskly away, Crusch looked at Black Hound’s hand holding her back by the shoulder. Beneath her gaze, he tilted his head dramatically with a “You just don’t get it, do ya.”
 
 “Right here, right now, if we’re gonna tell that lot to drop dead and croak, we need your power. Strictly speakin’, your eye—more strictly, your Divine Protection—and that’s the priority we can’t afford to lose.”
 
@@ -436,9 +436,9 @@ Turning briskly away, Crusch looked down at Black Hound’s hand catching her sh
 
 “————”
 
-Swapping his mask for a weeping face, Black Hound pressed Crusch hard.
+Swapping his mask for a weeping face, Black Hound appealed forcefully to Crusch.
 
-As a member of Six Tongues, his logic was sound. To see through the Authority of Lust plaguing the Kingdom, her Divine Protection of Wind Indication was indispensable.
+For a member of Six Tongues, his logic was sound. To see through the Authority of Lust plaguing the Kingdom, her Divine Protection of Wind Indication was indispensable.
 
 Yet that was purely Six Tongues’ logic.
 
@@ -458,15 +458,15 @@ She would not abandon Ferris. It went without saying, yet that declaration made 
 
 The next instant, green flames erupted from beneath Crusch’s advancing foot.
 
-*Whoosh*—the stench of scorching air and a wave of heat singed Subaru’s bangs, making him recoil. Still, Subaru only caught the splash. The real target of those flames was Crusch.
+*Whoosh*—the stench of scorching air and a wave of heat singed Subaru’s bangs, making him recoil. But Subaru had only caught the aftermath, so he was fine. The real target of those flames was Crusch.
 
 “Black Hound!? W-Why are you attacking Jade Beauty-san!”
 
-“I told you the reason and the why already! How soft-headed can you get? You think that slimy bastard’s gonna forgive us if we let that woman slip away? I’m not dyin’ by a curse seal, thanks!”
+“I told you the reason and the why already! How naive can you get? You think that slimy bastard’s gonna forgive us if we let that woman slip away? I’m not dyin’ by a curse seal, thanks!”
 
 “That’s… still, doing it like this—”
 
-Tearful White Sheep tried to protest that she couldn’t accept it, while Black Hound scratched his head over his hood.
+Tearful White Sheep tried to protest that she couldn’t accept it, while Black Hound scratched his head through his hood.
 
 It was the very next moment.
 
@@ -476,7 +476,7 @@ The rising green flames were sliced apart, and beyond them gleamed a single stre
 
 A miraculous feat born of Crusch’s Dragon’s Eye and supreme skill—magic-cutting.
 
-“Tch, worst compatibility all the way through and through! Bet our tastes in food and hobbies don’t match either!”
+“Tch, we’re a rotten match, through and through, all the way down! Bet our tastes in food and hobbies don’t match either!”
 
 “We are not housemates. If you know you are at a disadvantage, why not stand down?”
 
@@ -490,19 +490,19 @@ Catching her as she shrieked “Kyaah!”, Subaru looked up to find battle alrea
 
 “Subaru! This is bad, in fact! They’ve started fighting, I suppose!”
 
-“I know! That damn bastard Black Hound… Crusch-san’s a hundred percent in the right here… and yet, damn it, damn it, son of a bitch!”
+“I know! What the hell is he playing at, that bastard Black Hound… Crusch-san’s a hundred percent in the right here… and yet, damn it, damn it, son of a bitch!”
 
 “…Subaru?”
 
-Supporting White Sheep in his arms, Subaru let his fury at Black Hound for sparking the fight boil over, spitting curses from the corner of his mouth.
+Supporting White Sheep in his arms, Subaru let his fury at Black Hound for sparking the fight boil over, spitting his words like curses from the corner of his mouth.
 
 Black Hound took things too far. Subaru got Six Tongues’ logic. He got their reason for obeying. Even so, there was no excuse for pulling a stunt like that on an ally. It pissed him off. Black Hound deserved to hurt for it.
 
-“Ngh, *sniff*… why, like this, something’s wrong here…”
+“Ngh, *sniff*… why, why this… this isn’t right…”
 
 Leaning her back against Subaru’s trembling, furious arm, White Sheep covered her face with her hands and let out a sob.
 
-How pitiful was she? Ignored when she pleaded, shoved away, left with nothing to do but cry—how pathetic and cruel. Did Black Hound hold some grudge against her?
+How pitiful she was. Ignored when she pleaded, pushed away, left with nothing to do but sob—the poor thing. Did Black Hound hold some grudge against her?
 
 And so—
 
@@ -520,7 +520,7 @@ Slamming straight into the wall, knocked out cold—the exact same sequence he�
 
 Collapsing to her knees in Subaru’s arms, White Sheep reached tearfully toward the fallen Black Hound. Glancing briefly sideways at her, Crusch—eyepatch off—looked toward Subaru and the others.
 
-“I will search for Ferris. Rendezvous with Russell Fellow.”
+“I will search for Ferris. The rest of you, rendezvous with Russell Fellow.”
 
 “W-Wait, Crusch-san! We’ll look for Ferris too! He’s our friend! I’m worried about him! So—”
 
@@ -532,9 +532,9 @@ For a split second, his attention was pulled that way. In that opening, Crusch b
 
 “I leave things there to you. I am counting on you.”
 
-Saying only that, Crusch vanished down the corridor.
+Having said her piece, Crusch vanished down the corridor.
 
-He wanted to chase her back, yet White Sheep was still clinging to his arm. On top of that, they couldn’t just leave Black Hound lying there either.
+He wanted to chase after her retreating back, yet White Sheep was still clinging to his arm. On top of that, they couldn’t just leave Black Hound lying there either.
 
 “He brought it on himself, sure, but Beako! Heal him!”
 
@@ -556,11 +556,11 @@ Truly, what a wonderful partner. His pride and joy. The absolute best. Compared 
 
 “Idiot, this isn’t the time to mope. Think, think, think. There’s an enemy here right now. It’s bad. Ferris is in danger. Can’t leave Crusch-san alone either. Black Hound made extra trouble for us, ugh, damn it!”
 
-“*Eek!*”
+“Eek!”
 
 “Gah! Sorry, sorry, sorry! No, it’s not your fault, White Sheep-chan—”
 
-Seeing White Sheep flinch and look at him with round eyes brimming with tears made him feel awful.
+Seeing White Sheep flinch and look at him with round eyes brimming with tears made him feel guilty.
 
 With so much to think about and not a single piece getting solved, his panic and irritation mounted; deciding to start with what was right in front of him, Subaru went to ask Beatrice about Black Hound’s condition—
 
@@ -568,7 +568,7 @@ Right above Beatrice and Black Hound, the sliced corridor ceiling began to fall.
 
 “Invisible Providence!!”
 
-In that instant, faster than hands, feet, or thought, he worked his soul, and a third unseen hand shot straight out.
+In that instant, faster than hands, feet, or thought, he worked his soul, and a third, demonic hand shot straight out.
 
 It scooped up both Black Hound and Beatrice, who was casting healing magic on him, all at once, flinging them clear just barely ahead of the silently collapsing ceiling.
 
@@ -588,19 +588,19 @@ Just so they wouldn’t be swallowed by the silent ruin, he ran, and ran, and ke
 
 “—Gray Star-san! Please stop!”
 
-Overpowered by her sudden urgent plea and the forceful tug on his arm, Subaru pitched forward. Nearly tumbling headlong, he caught himself on his hands and spun around behind him.
+Overpowered by her sudden urgent plea and the forceful tug on his arm, Subaru pitched forward. Nearly tumbling headlong, he caught himself on his hands and hastily spun around to look behind him.
 
 Yet the collapse didn’t reach this far. —No, it seemed to have stopped well before here. Some distance back, the passage lay buried in rubble, while Subaru and White Sheep stood unharmed.
 
 “Wait, what about Beako!? And Black Hound too…”
 
-“—With the rubble in the way, I can’t tell anymore. Still, I saw Librarian-san’s light of magic, so surely…”
+“—They’re beyond the rubble now, so I can’t tell anymore. Still, I saw Librarian-san’s light of magic, so surely…”
 
 “Beako’s… yeah, right. I can faintly feel the link.”
 
 Closing his eyes against the surging impulse, he checked White Sheep’s point. The path connecting contractor and spirit guaranteed his bond with Beatrice, even across the distance.
 
-That was proof she was safe. Though only safe *for now*.
+That was proof she was safe. Though only safe for now.
 
 “Damn it, we knew there was an enemy here—how’d we let ourselves get played so easily…”
 
@@ -610,15 +610,15 @@ That was proof she was safe. Though only safe *for now*.
 
 As he spoke, blatantly unnatural details surfaced one after another in his mind.
 
-Crusch drawing her sword, Black Hound jumping straight to force—both had been far too quick on the draw. Even more, Subaru panicking and snapping at everything, and White Sheep bawling her eyes out unable to do a thing—every last one of them had been off their rocker.
+Crusch drawing her sword, Black Hound jumping straight to force—both had been far too quick on the draw. To say nothing of Subaru, who’d done nothing but panic and get irritated, or White Sheep, bawling her eyes out and unable to do a thing—every last one of them had been out of their minds.
 
-Indeed, wiping her tears right in front of him now, all of White Sheep’s earlier frailty was gone.
+Indeed, as White Sheep wiped her tears right in front of him now, her frailty of moments before was gone.
 
 “No way… was that an enemy attack too…?”
 
 “I believe so. They made us turn on each other. Split us up cleanly…”
 
-“Losing all sound, and that… what was it? Forcing our emotions… No, it was different from Sirius’s thing. Getting angry, crying—it was all different for each of us…”
+“Losing all sound, and that… what was it? Having emotions forced on us… No, it was different from Sirius’s thing. Getting angry, crying—it was all different for each of us…”
 
 Looking back on what had happened to them, he formed a hypothesis on what had been done.
 
@@ -626,11 +626,11 @@ For an instant, the Authority of the Sin Archbishop of Wrath flashed through his
 
 This, however, was slightly different. Each person’s reaction had been distinct—
 
-“—Our restraint stopped working?”
+“—Our self-restraint… had stopped working?”
 
-“That’s it! That’s the closest match! Losing all sound, and having the lid holding our emotions in check ripped off… Is there anything in common there?”
+“That’s it! That’s the closest match! Losing all sound, and having the lid holding our emotions in check come off… Is there anything in common there?”
 
-“No. —Gray Star-san, please listen. This may be very, very bad.”
+“No. —Gray Star-san, please listen. This may be very bad.”
 
 “I already think it’s pretty damn bad right now, so what is it? Tell me.”
 
