@@ -90,7 +90,7 @@ Gazing from afar at their unexpected, hard-fought struggle, Abel touched his own
 
 “—It follows that the part I must play is close at hand, too.”
 
-Behind Abel as he let those words slip out, the soldier who had received the order fired a magic-stone flare into the sky.
+Behind Abel as he let those words slip out, the soldier who had received the order fired a magic-stone cannon into the sky.
 
 It signaled a new stage in the battle and was a gift in return for the imperial capital’s play of its trump card, the Magic Crystal Cannon—proof that the rebel army had played its own trump card as well.
 

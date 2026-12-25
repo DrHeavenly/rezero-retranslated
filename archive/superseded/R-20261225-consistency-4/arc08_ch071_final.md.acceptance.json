@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T20:08:03.851639+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch071_jp.md",
+  "source_sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3",
+  "final_path": "final_chapters/arc_8/arc08_ch071_final.md",
+  "output_sha256": "66bb21caf7ea22926277f054ae05775b1474b7f31ede6bc87db41f4a3bcc6de8",
+  "reference_sha256": "86e31ef528484cfc84617a6d6b8247e8bdcb291ae16c7f8014a44707bd635e4f",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch071",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "a64deb6815a30eccda320ebdaf151684a7e53c72bdb6018e3317648d13744578",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch071-writer-20261121T170212398Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T17:10:44.014813+00:00",
+      "source_sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3",
+      "reference_sha256": "f7d0da83436be96b9ea1cd280722cd2e1390196affa5d7341f03d872485bf53d",
+      "output_sha256": "ddb6db958db746a663772ff2153ee1820382eac2770dd2204f0dfcd8ffaaaeee",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-1cbd0998",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T20:08:00.185352+00:00",
+      "source_sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3",
+      "reference_sha256": "86e31ef528484cfc84617a6d6b8247e8bdcb291ae16c7f8014a44707bd635e4f",
+      "draft_sha256": "0b65474859026eeaa35028d4c5d52db9ce02a91dc1e68043a3e2052d3fb9893b",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "f60e389ea9a6f759cfd0f8884e1e944cd93e971a55308dd4291b3523a4f9325b",
+      "report_sha256": "1c452e19097baa55cc658ab1dd8f0d7b21bf58fe768979527e1c002f927ad10c",
+      "changes_reported": 85,
+      "unresolved_listed": 1
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "0b65474859026eeaa35028d4c5d52db9ce02a91dc1e68043a3e2052d3fb9893b",
+      "prior_receipt_sha256": "b1d3d950055a9672d040f1a536d228103d07bae93d67273ff513039b5df2b548",
+      "prior_run": "translations/work/arc08-ch071-neon-tasks-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f60e389ea9a6f759cfd0f8884e1e944cd93e971a55308dd4291b3523a4f9325b",
+      "output_sha256": "dbe66fc481f3a6559f360e715e35c0c2e02db779439f37a5056fade2e3ffe093",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        147
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "b06db8744c64a2e6f94c5492beb578eb6c5edc4ec8b6fa3aa9e43a64307f6281"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "dbe66fc481f3a6559f360e715e35c0c2e02db779439f37a5056fade2e3ffe093",
+      "output_sha256": "599cd0973fa83e559c260297f9c4a591004ad5d57350697f9c0ba26fb92b2afe",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        21
+      ],
+      "findings": [
+        "『死に逃げ』 is “death-escape”"
+      ],
+      "prior_receipt_sha256": "28a1a7596b4fbb75eb9071c61d699bfd42efb5b78b85c319fa7fd4899b3bef4f"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "599cd0973fa83e559c260297f9c4a591004ad5d57350697f9c0ba26fb92b2afe",
+      "output_sha256": "66bb21caf7ea22926277f054ae05775b1474b7f31ede6bc87db41f4a3bcc6de8",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        101,
+        107,
+        287,
+        301
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "172779842e7af1e8e3c8ce2a0dbf2a888fc535439462c1f9450a01a155d2da0e"
+    }
+  ]
+}

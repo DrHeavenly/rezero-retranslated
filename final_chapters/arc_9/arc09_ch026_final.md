@@ -1,6 +1,6 @@
 # Chapter 26 — The Sword Devil vs. Crimson Sakura
 
-A fierce sword-aura filled the room to the brim, raising goosebumps on her skin—no joke.
+A fierce sword aura filled the room to the brim, raising goosebumps on her skin—no joke.
 
 Her mind was trained to stay unshaken through most crises, yet even amid a string of the unexpected and the unforeseen, a turn like this stood out as an anomaly among anomalies.
 
@@ -26,7 +26,7 @@ Namely—
 
 Pressing a finger beneath her eye in mock tears, Yae watched the man’s every move.
 
-Beneath her crimson gaze, the old swordsman—Wilhelm—stood poised without the faintest tremor, a keen sword-aura coursing through the twin blades in his hands as he fixed his eyes on her.
+Beneath her crimson gaze, the old swordsman—Wilhelm—stood poised without the faintest tremor, a keen sword aura coursing through the twin blades in his hands as he fixed his eyes on her.
 
 From the quiet light in those blue eyes, Yae understood at once: her brazen attempt to trample on his heart and throw him off balance had misfired, leaving her doing nothing more than playing the part of a spiteful woman.
 
@@ -76,7 +76,7 @@ The more battle-hardened the warrior, the more cautiously they approached a figh
 
 Unable to read the meaning of the words that slipped from Wilhelm’s lips, Yae knitted her brows.
 
-To her question, Wilhelm gave no spoken reply—yet an answer did come. His eyes narrowed a fraction, and the razor-sharp sword-aura he gave off slashed through Yae’s whole body.
+To her question, Wilhelm gave no spoken reply—yet an answer did come. His eyes narrowed a fraction, and the razor-sharp sword aura he gave off slashed through Yae’s whole body.
 
 “—!”
 
@@ -306,7 +306,7 @@ Yet—
 
 “—What naaasty eyes.”
 
-The gaze housing that terrifyingly clear sword-aura had not clouded its fighting spirit by a single shade.
+The gaze housing that terrifyingly clear sword aura had not clouded its fighting spirit by a single shade.
 
 “————”
 

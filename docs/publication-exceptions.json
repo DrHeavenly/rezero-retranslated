@@ -1433,21 +1433,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch054b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch054b_final.md",
       "source_sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3",
-      "output_sha256": "3d1d0abc741b845778ae9347d255584294e5bf6fdd13fe57c2747d1bdf745cde",
+      "output_sha256": "094d52e1644fe68a987c04cd051f038704d323e4a7694e3b6ba454e453c6be5d",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "168c5e7cdadae8eaf7c5bdd7f907c47ad37e27ed0eb7477edef25bb04b0c95ed",
-        "output_sha256": "3d1d0abc741b845778ae9347d255584294e5bf6fdd13fe57c2747d1bdf745cde",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "3d1d0abc741b845778ae9347d255584294e5bf6fdd13fe57c2747d1bdf745cde",
+        "output_sha256": "094d52e1644fe68a987c04cd051f038704d323e4a7694e3b6ba454e453c6be5d",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          264
+          112
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "剣気 is sword aura"
         ]
       },
       "last_final_pass": {
@@ -1460,21 +1460,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch055_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch055_final.md",
       "source_sha256": "9dc5f953b9275fc852ace871523e47bb504fb37aaa5b5eec9faa2045605e27cc",
-      "output_sha256": "d3ae397e20caa113f39d8a82a149caaf827985f6ce6de0afd5e03168f5b41728",
+      "output_sha256": "2986412963454671d0c5b8076995ee8bc298fb0cc85698dff502354c8f532d7b",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "a88bcc07876709a6fd8b163d9dc2f4b7be945dac27789c3433e4539c6159b821",
-        "output_sha256": "d3ae397e20caa113f39d8a82a149caaf827985f6ce6de0afd5e03168f5b41728",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "d3ae397e20caa113f39d8a82a149caaf827985f6ce6de0afd5e03168f5b41728",
+        "output_sha256": "2986412963454671d0c5b8076995ee8bc298fb0cc85698dff502354c8f532d7b",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          382
+          218
         ],
         "findings": [
-          "帝国 is the Vollachian Empire"
+          "clumsy sentence"
         ]
       },
       "last_final_pass": {
@@ -1487,21 +1487,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch055b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch055b_final.md",
       "source_sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126",
-      "output_sha256": "e1d078ddedee2dab93cdc67b27a88d8ffcb4d68a24b950f400f8cfa5c9873a63",
+      "output_sha256": "c6d86e54d2566383664bc3878af265bfb4279a5e437b703b71e10d7b21e22a4a",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "eef4d152e1ea16e1b2b8a1b5579061111b136173fd961bc1584c03551e4e5595",
-        "output_sha256": "e1d078ddedee2dab93cdc67b27a88d8ffcb4d68a24b950f400f8cfa5c9873a63",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "e1d078ddedee2dab93cdc67b27a88d8ffcb4d68a24b950f400f8cfa5c9873a63",
+        "output_sha256": "c6d86e54d2566383664bc3878af265bfb4279a5e437b703b71e10d7b21e22a4a",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          280
+          170
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "clumsy sentence"
         ]
       },
       "last_final_pass": {
@@ -1592,23 +1592,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch057b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch057b_final.md",
       "source_sha256": "2ec2f43f4c28df9f8764d80f742e85218fdf37b5c72f621d7f8c630d572bfc2e",
-      "output_sha256": "efeae42cc87ceec243478b46982e47926afa4e9bb34a13487a7e8315d178a10e",
+      "output_sha256": "8f9057774644d1a0ef4c848029b5c39db7c3f4a8c1bd63fe0dc5b8a75e192123",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "c50927f767f733c8af2c263b830b79befa95668563fc062c1eab0fdb084ba3a6",
-        "output_sha256": "efeae42cc87ceec243478b46982e47926afa4e9bb34a13487a7e8315d178a10e",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "efeae42cc87ceec243478b46982e47926afa4e9bb34a13487a7e8315d178a10e",
+        "output_sha256": "8f9057774644d1a0ef4c848029b5c39db7c3f4a8c1bd63fe0dc5b8a75e192123",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          128,
-          140,
-          157
+          316
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "clumsy sentence"
         ]
       },
       "last_final_pass": {
@@ -2623,27 +2621,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch089_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch089_final.md",
       "source_sha256": "865fa84de37abc18399341df27f985804485b5e8e76e28b460c7ffaa8c94860b",
-      "output_sha256": "5ae9e0dcd6e1a10a4875afea0367f4e170849df1817f1edefa5017360674380e",
+      "output_sha256": "35cf3fdeee5cb16cc2f1a87edf7685dd02ffb84271cc497fa77e4f30166e42fb",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "082d5ced19377146269c7e90d4ec50fe7761826cc4be908502d8dc9e52bf9183",
-        "output_sha256": "5ae9e0dcd6e1a10a4875afea0367f4e170849df1817f1edefa5017360674380e",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "5ae9e0dcd6e1a10a4875afea0367f4e170849df1817f1edefa5017360674380e",
+        "output_sha256": "35cf3fdeee5cb16cc2f1a87edf7685dd02ffb84271cc497fa77e4f30166e42fb",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          4,
-          18,
-          250
+          203
         ],
         "findings": [
-          "one-off term fix",
-          "review fix",
-          "多腕族 is “multi-armed folk”",
-          "水門都市 is “Water Gate City”",
-          "獣人 is “beastman/beastmen”"
+          "頂点 (star wall) is apex"
         ]
       },
       "last_final_pass": {
@@ -2782,35 +2774,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch094_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch094_final.md",
       "source_sha256": "bf924b39ad7379e51350c85c58d53ad4e1a5f855e71d0ec6c4c9c8ae8733e77e",
-      "output_sha256": "f9e9b1780391eb150281351d3b18dc3275b59b732ef1e09cdb175e864074869a",
+      "output_sha256": "5a9db04c821c798ea4203b02ca75da6913cbc29404e5e58178da74f7d927574e",
       "last_repair": {
-        "run": "R-20261225-wording",
-        "applied_utc": "2026-12-25T18:49:30.631796+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "5fc2b5dba80ee9a6a5eaa4ad55f5738c116190e2f79e89a05940fb5a2936dcc9",
-        "output_sha256": "f9e9b1780391eb150281351d3b18dc3275b59b732ef1e09cdb175e864074869a",
-        "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+        "baseline_sha256": "f9e9b1780391eb150281351d3b18dc3275b59b732ef1e09cdb175e864074869a",
+        "output_sha256": "5a9db04c821c798ea4203b02ca75da6913cbc29404e5e58178da74f7d927574e",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          20,
-          21,
-          33,
-          36,
-          63,
-          69,
-          135,
-          160,
-          163,
-          167,
-          202,
-          234,
-          320,
-          342
+          90
         ],
         "findings": [
-          "space before a dash that opens a sentence",
-          "speech in 『』 is italic outside its quotation marks"
+          "頂点が開けば: mistranslated"
         ]
       },
       "last_final_pass": {
@@ -2887,25 +2865,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch097_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch097_final.md",
       "source_sha256": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7",
-      "output_sha256": "d68d24ecfb02c07215fc8db284ca6aab2a9ded350ebd030ffa68d8b0263b2d49",
+      "output_sha256": "2385be17c1469db798f0234848ba609427aeb0b05244f8a9902ea1cc8f95b8c2",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "e063338ce966282274f83ed84eeac0f832329685369b1a6226777f992263266c",
-        "output_sha256": "d68d24ecfb02c07215fc8db284ca6aab2a9ded350ebd030ffa68d8b0263b2d49",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "d68d24ecfb02c07215fc8db284ca6aab2a9ded350ebd030ffa68d8b0263b2d49",
+        "output_sha256": "2385be17c1469db798f0234848ba609427aeb0b05244f8a9902ea1cc8f95b8c2",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          8,
-          56,
-          160
+          46
         ],
         "findings": [
-          "one-off term fix",
-          "偽皇帝 is “fake Emperor”",
-          "鹿人 is “deerkin”"
+          "魔石砲 is magic-stone cannon"
         ]
       },
       "last_final_pass": {
@@ -3077,26 +3051,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch103_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch103_final.md",
       "source_sha256": "0ddc57b71e0e442d5493795e197fbb5784c04af617ddb7b436b617e479189a2f",
-      "output_sha256": "c2e6728cef167e442aa01e6fd65b3d9a61e620f7b66f64de3cf2e49a992db42b",
+      "output_sha256": "17699fcbe766a96a4fbce538555fc4b8c86a0696746a0307dfabfe2a07ae190a",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "c18b4862fc6bd940a6fd99223316ae225000c3a39f07bc054948b941e7d1c8d5",
-        "output_sha256": "c2e6728cef167e442aa01e6fd65b3d9a61e620f7b66f64de3cf2e49a992db42b",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "c2e6728cef167e442aa01e6fd65b3d9a61e620f7b66f64de3cf2e49a992db42b",
+        "output_sha256": "17699fcbe766a96a4fbce538555fc4b8c86a0696746a0307dfabfe2a07ae190a",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          86,
-          92,
-          93,
-          127,
-          142
+          45
         ],
         "findings": [
-          "帝国 is the Vollachian Empire",
-          "飛竜乗り is “flying dragon rider”"
+          "頂点 (star wall) is apex"
         ]
       },
       "last_final_pass": {
@@ -3301,42 +3270,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch109_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch109_final.md",
       "source_sha256": "103e844b5583444d2b669df0a1821f9a3fa2398ca6f50eb88df229e2917a7139",
-      "output_sha256": "69ffc512deaa374a7b9f168b617bb450dfe2ae8fa8c928dc740d0999ea258379",
+      "output_sha256": "779e6a2cfc294210648bc90a26ef2feaf9e528dc73b5aa15e4a4e844267f49c9",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-consistency-4",
+        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: check the rest of the common terms",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "6d1a37c6c63aededfd523a3326eeaf052097e4ec6c283980dc1dd5917d3ff7e9",
-        "output_sha256": "69ffc512deaa374a7b9f168b617bb450dfe2ae8fa8c928dc740d0999ea258379",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "69ffc512deaa374a7b9f168b617bb450dfe2ae8fa8c928dc740d0999ea258379",
+        "output_sha256": "779e6a2cfc294210648bc90a26ef2feaf9e528dc73b5aa15e4a4e844267f49c9",
+        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
         "blocks": [
-          10,
-          12,
-          26,
-          52,
-          127,
-          146,
-          155,
-          164,
-          165,
-          171,
-          194,
-          263,
-          264,
-          265,
-          267,
-          329,
-          360,
-          380
+          369
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "『ミーティア』 is “Metia”",
-          "帝国 is the Vollachian Empire",
-          "手裏剣 is “shuriken”",
-          "飛竜乗り is “flying dragon rider”"
+          "頂点 (star wall) is apex"
         ]
       },
       "last_final_pass": {

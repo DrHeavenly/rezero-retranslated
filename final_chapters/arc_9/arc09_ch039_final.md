@@ -408,7 +408,7 @@ A lovely young girl’s voice struck Aldebaran’s ears like an ambush.
 
 She was, quite literally, a foreign element who had materialized in the blink of an eye, and her unannounced appearance left not even enough time for his instincts to sound the alarm that this was bad.
 
-He should never have looked at that blue-haired girl, her appearance and attire changed from what they had been in the Empire of Vollachia. —He realized that only the instant after his eyes took her in, the skirt of her maid uniform swirling.
+He should never have looked at that blue-haired girl, her appearance and attire changed from what they had been in the Vollachian Empire. —He realized that only the instant after his eyes took her in, the skirt of her maid uniform swirling.
 
 In a flash, that maid girl’s name, her existence, and her way of being swiftly assailed his brain.
 

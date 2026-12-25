@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch039_jp.md",
   "source_sha256": "ee943a695e77e0917ffece949881a52bc8a270dd413c91a094ca40e575a9b147",
   "final_path": "final_chapters/arc_9/arc09_ch039_final.md",
-  "output_sha256": "7d122bbf3b114f034ee42b98464b9c5fda4272100932ab25125b35f630d13719",
+  "output_sha256": "83a23a355f5be7b6bd5bab4142d3176af82285995881c8203f7a1986b78ab244",
   "reference_sha256": "37f51c0f1a097ef4ad66b8768b1018cf04836d68eb7c5f9a7d471d331dc4b3fd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -113,6 +113,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "f1c32a3234c024175bfd22f4bf6d2cfa4b2e20c8b100c1b62d178237891c3fc1"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7d122bbf3b114f034ee42b98464b9c5fda4272100932ab25125b35f630d13719",
+      "output_sha256": "83a23a355f5be7b6bd5bab4142d3176af82285995881c8203f7a1986b78ab244",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        205
+      ],
+      "findings": [
+        "ヴォラキア帝国 is Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "632cfcb6ab24c21f3b6f16ddc637a7aa21ddd68964e40c0eff04b9ea55b8fada"
     }
   ]
 }

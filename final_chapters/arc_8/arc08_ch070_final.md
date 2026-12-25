@@ -100,7 +100,7 @@ Now that Cecilus was full-sized again too, alongside Halibel, that feeling only 
 
 Into that slackening in Subaru’s chest, a voice slammed in like a punch to the side of the face.
 
-Looking down, he saw the area that had once been the Second Bastion, now with nothing left of its original shape, and there, where the ground had become like boiling, bubbling magma, stood rooted a familiar man in a helmet—Al.
+Looking down, he saw the area that had once been the Second Apex, now with nothing left of its original shape, and there, where the ground had become like boiling, bubbling magma, stood rooted a familiar man in a helmet—Al.
 
 Al, one of those who had gone missing in the imperial capital, strained his voice desperately from the ground below.
 
@@ -340,7 +340,7 @@ Now that Moguro Hagane’s existence had vanished, dominion over the magic cryst
 
 What rested there was a mass of colorless mana that had accumulated immense power over long years—and to the Witch, whose mana was on the verge of running dry, it was a mouthwatering offering.
 
-Positioned at the points of an inverted five-pointed star that did not overlap the five bastions of the star-shaped fortress symbolizing the imperial capital Lupugana, the five Sphinxes deployed a massive magic circle.
+Positioned at the points of an inverted five-pointed star that did not overlap the five apexes of the star-shaped fortress symbolizing the imperial capital Lupugana, the five Sphinxes deployed a massive magic circle.
 
 It was meant to interfere with the magic crystals of the Crystal Palace, now stripped of Moguro Hagane’s control, and usurp every last drop of that immense mana.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch019_jp.md",
   "source_sha256": "02153972fa63b7e3eafb400b8956671b4d088ce44aa1b9915349bf90da9d19fa",
   "final_path": "final_chapters/arc_9/arc09_ch019_final.md",
-  "output_sha256": "3c6acfc5b7bb3892bc7a4ed3d0ad30511793fd59944040f9c3741eb8d610d307",
+  "output_sha256": "bed19c888aa3143ee486ed690444824a2e159c87acb91fdd2231d908bcd040ca",
   "reference_sha256": "3af9940b7858c38a3617488d811be7691e838fb13c3153529e976a6e323f3bb7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,6 +73,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "75957f6aec04af80a99e922b7fc129e1c9797271368aac56d485748b2ff7c442"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3c6acfc5b7bb3892bc7a4ed3d0ad30511793fd59944040f9c3741eb8d610d307",
+      "output_sha256": "bed19c888aa3143ee486ed690444824a2e159c87acb91fdd2231d908bcd040ca",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        311
+      ],
+      "findings": [
+        "clumsy sentence"
+      ],
+      "prior_receipt_sha256": "e084ad5475d9528b10ff3d718b5a4fc906323a2a9322878f623af9d5f135f6eb"
     }
   ]
 }

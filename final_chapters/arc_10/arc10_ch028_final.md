@@ -34,7 +34,7 @@ As if to demonstrate the gulf in stature between Marcos, Captain of the Royal Gu
 
 A low voice that made the pit of the stomach tremble echoed down the corridor.
 
-A frame that reached two meters, thick muscles fit to support that towering bulk, his honed body clad in full silver plate—even in quiet stillness, the sword-aura and domineering presence he could not conceal made him loom larger still, so that he was even said to be more giantlike than a giant.
+A frame that reached two meters, thick muscles fit to support that towering bulk, his honed body clad in full silver plate—even in quiet stillness, the sword aura and domineering presence he could not conceal made him loom larger still, so that he was even said to be more giantlike than a giant.
 
 Marcos Gildark—Captain of the Kingdom of Lugunica’s Royal Guard, and a formidable warrior known by the epithet Crag.
 

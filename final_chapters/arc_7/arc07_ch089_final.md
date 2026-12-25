@@ -404,7 +404,7 @@ Overflowing briars raged wildly inside Garfiel’s body, and they were close to 
 
 His back was driven into the rampart. Garfiel lifted him and dropped him again. Lifted, dropped. Lifted, dropped. Lifted and lifted and lifted and lifted, dropped and dropped and dropped and dropped, and stomped underfoot.
 
-Cracks ran through the rampart in which his entire body was buried, and the tip of one of the star’s points split in two. His vision was dyed bright red, and blood overflowed in place of breath.
+Cracks ran through the rampart in which his entire body was buried, and the tip of the star’s apex split in two. His vision was dyed bright red, and blood overflowed in place of breath.
 
 Even so, the briars did not lose their strength, continuing to flow into Garfiel’s body.
 

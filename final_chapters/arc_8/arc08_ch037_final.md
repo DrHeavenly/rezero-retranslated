@@ -348,7 +348,7 @@ Snorting sharply, Groovy voiced his rough agreement with Al. Receiving that answ
 
 “I get that you and your old man have a unique father-and-son dynamic. I don’t know how you can laugh together like buddies after all that history, but parent talk makes me wanna choke too, so I won’t dig into it. Just one thing in exchange—”
 
-“You don’t need to pick your words so nervously, Al-san—there’s nothing to worry about! Your judgment actually saved me more than once during our fight against that archer earlier. Therefore! For the time being, I see no reason to break ranks and go off on my own.”
+“You don’t need to pick your words so nervously, Al-san—there’s nothing to worry about! Your judgment actually saved me more than once during our fight against that marksman earlier. Therefore! For the time being, I see no reason to break ranks and go off on my own.”
 
 “That’s a relief. While you’re at it, lay off trying to kill me on a whim too. However many lives I had, it wouldn’t be enough.”
 

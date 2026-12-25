@@ -252,7 +252,7 @@ Outwardly, he looked no different from Subaru, yet decisively different blood ra
 
 A demi-human. And not just any—
 
-“—You’re a demi-beast?”
+“—You’re a half-beast?”
 
 “Close. That answer alone is still wrong.”
 
@@ -284,7 +284,7 @@ Ironically, the national crest flown by the very Empire that relentlessly hunted
 
 Nothing in the Empire deserves greater reverence than the Sword Wolf, and nothing deserves greater contempt than a wolf that fled for fear of being run through with a sword.
 
-For that reason, wolfmen and wolf demi-beasts carrying wolfman blood—*werewolves*—both continue to bear the curse of never being forgiven in this world.
+For that reason, wolfmen and wolf half-beasts carrying wolfman blood—*werewolves*—both continue to bear the curse of never being forgiven in this world.
 
 ***
 
@@ -304,7 +304,7 @@ He knew none of the backstory at all.
 
 Even without knowing a thing, Subaru’s soul understood—just how fundamentally alien a being called a *werewolf* was in this world.
 
-“That reaction’s a little different from what I expected. You look surprised that I’m a demi-beast, sure, but not surprised that I’m a werewolf.”
+“That reaction’s a little different from what I expected. You look surprised that I’m a half-beast, sure, but not surprised that I’m a werewolf.”
 
 Watching Subaru remain silent, Todd knitted his brows with the look of someone whose expectations had been thrown off.
 

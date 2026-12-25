@@ -54,19 +54,19 @@ For now, that was enough. If there was a problem, it was that—
 
 “At this level of a fight, there’s no damn room for me to step in!”
 
-Right before Al’s eyes as he roared those words, one of the objectives they had to accomplish in the imperial capital—capturing one of the five points of the star-shaped city wall—was completed.
+Right before Al’s eyes as he roared those words, one of the objectives they had to accomplish in the imperial capital—capturing one of the five apexes of the star-shaped city wall—was completed.
 
 The ironclad wall that had boasted overwhelming defensive power had been blown away without a trace; if that did not count as mission accomplished, what did?
 
-That said, at the Second Point, where the high, high wall and the surrounding buildings had been wiped clean, an obstacle far greater than the vanished ramparts stood in their way as the next hurdle.
+That said, at the Second Apex, where the high, high wall and the surrounding buildings had been wiped clean, an obstacle far greater than the vanished ramparts stood in their way as the next hurdle.
 
 —A lone girl, dyeing the overcast sky crimson as she entrusted her body to the air by some unknown law.
 
 With short silver hair, red eyes, and much of her brown skin bared, the girl nonetheless projected an aura that rattled the onlookers’ primal sense of danger too violently for anyone to stand enchanted by her beauty.
 
-Leaving the master of thorns to Groovy and making use of the werewolf pelt, Al and Cecilus had reached the Second Point without a hitch—no, they had tried to reach it.
+Leaving the master of thorns to Groovy and making use of the werewolf pelt, Al and Cecilus had reached the Second Apex without a hitch—no, they had tried to reach it.
 
-Strictly speaking, the Second Point had ceased to exist, and Al had been caught up in that annihilation, suffering damage he could not even perceive, over and over, before finally grasping both the situation and how to push forward.
+Strictly speaking, the Second Apex had ceased to exist, and Al had been caught up in that annihilation, suffering damage he could not even perceive, over and over, before finally grasping both the situation and how to push forward.
 
 Even so, if told to do the exact same thing again, he did not even want to imagine how many rounds of overtime it would take to reach this outcome.
 
@@ -126,7 +126,7 @@ Hearing that, Cecilus did not even look back, letting only a tremor of his shoul
 
 The instant he finished speaking, using a chunk of melted rubble as a foothold, Cecilus launched himself at lightning speed.
 
-All around them, the barricades erected to defend the Second Point had liquefied into a living hell, as though magma had been poured across the district. One careless step into that magma meant something far worse than damage over time—whatever went in charred instantly into a wound too gruesome to look at twice. Source: himself.
+All around them, the barricades erected to defend the Second Apex had liquefied into a living hell, as though magma had been poured across the district. One careless step into that magma meant something far worse than damage over time—whatever went in charred instantly into a wound too gruesome to look at twice. Source: himself.
 
 Yet diving headlong into that garden of magma, Cecilus hopped across the scant footholds available, aiming straight for Arakiya suspended in the sky.
 

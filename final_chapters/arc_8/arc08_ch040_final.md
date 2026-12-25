@@ -14,7 +14,7 @@ Even that hope was merely a signpost of escape conveniently laid out by someone 
 
 “Dammit…”
 
-Left to handle alone both of the points he was supposed to have split with Rowan—the south and the southeast, two of the five apexes of the ramparts that formed the linchpin of the imperial capital’s defense—Heinkel headed south, resolved to capture the First Apex, home to the city gate ordinarily used for going in and out of the city.
+Left to handle alone both of the apexes he was supposed to have split with Rowan—the south and the southeast, two of the five on the ramparts that formed the linchpin of the imperial capital’s defense—Heinkel headed south, resolved to capture the First Apex, home to the city gate ordinarily used for going in and out of the city.
 
 Put plainly, it was a sound judgment, a reasonable choice entirely free of eccentricity.
 

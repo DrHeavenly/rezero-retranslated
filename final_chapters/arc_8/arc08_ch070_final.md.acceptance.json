@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch070_jp.md",
   "source_sha256": "6b6b76889470d908efba48d061dc31195fabdcab69cdc19fb250c5f0c2c1b2a1",
   "final_path": "final_chapters/arc_8/arc08_ch070_final.md",
-  "output_sha256": "750f74fc7ea4952697bf9e4cf4eb650196bab1d4e783e13983dd8ac078bd404f",
+  "output_sha256": "c57d10b4b6317e6cb3f2fa9a441b3d02be0e1c9afc00b30e698888956135db54",
   "reference_sha256": "ff60849f36014c5f97d8c6caf30d0355a7a56dc00928d321d48b640524e788ce",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,24 @@
         "『ミーティア』 is “Metia”"
       ],
       "prior_receipt_sha256": "cb656dc42328d61a831070d6ae190fa2f10f3fe8e78b75d43db6e3c4924e7a64"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "750f74fc7ea4952697bf9e4cf4eb650196bab1d4e783e13983dd8ac078bd404f",
+      "output_sha256": "c57d10b4b6317e6cb3f2fa9a441b3d02be0e1c9afc00b30e698888956135db54",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        51,
+        171
+      ],
+      "findings": [
+        "頂点 (star wall) is apex"
+      ],
+      "prior_receipt_sha256": "257d7846caa78b92e065bbc1879c252fe1b4b1b17fbae4d2c3d4d14f23d56db0"
     }
   ]
 }

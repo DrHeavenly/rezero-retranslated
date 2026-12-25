@@ -212,7 +212,7 @@ Clearly, having his Divine Protection of Soul Language outmatched was weighing o
 
 “Emilia-sama, Felt-sama, the Duchess… That means the only ones left are Anastasia-sama and the Church’s new candidate, Filore-sama, huh?”
 
-“I wonder about that. If the Sage Council and the members of the Semicircle Table are willing to stoop to anything, there are any number of ways they could smear Anastasia-sama as well. Since Anastasia-sama hails from Kararagi, they could claim she’s making arrangements for the city-states to invade the Kingdom… or perhaps that she conspired with Emilia-sama in the Empire of Vollachia to murder Priscilla-sama—”
+“I wonder about that. If the Sage Council and the members of the Semicircle Table are willing to stoop to anything, there are any number of ways they could smear Anastasia-sama as well. Since Anastasia-sama hails from Kararagi, they could claim she’s making arrangements for the city-states to invade the Kingdom… or perhaps that she conspired with Emilia-sama in the Vollachian Empire to murder Priscilla-sama—”
 
 “—Please do not be ridiculous!”
 

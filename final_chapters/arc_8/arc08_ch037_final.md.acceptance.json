@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch037_jp.md",
   "source_sha256": "caaf83743e2e923a44eac8a2c5d971fdf69e5001da817ce5c53f77bf31f53e42",
   "final_path": "final_chapters/arc_8/arc08_ch037_final.md",
-  "output_sha256": "385f95f85f3470456b78106d8d650425fea57b170ec302f780854f7a84f33378",
+  "output_sha256": "e31362283d9afdcee3d1250028e710522c56247dbc44290191bf6e0d70f87b81",
   "reference_sha256": "0ca641075d8a3998e38e23d5709e0ef3a107ad858a3e220801f15b2af3b94aaa",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -97,6 +97,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "7f84ad308e21520ab759720ca237606feaaeab31379172ab9cdbf998292a79d9"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "385f95f85f3470456b78106d8d650425fea57b170ec302f780854f7a84f33378",
+      "output_sha256": "e31362283d9afdcee3d1250028e710522c56247dbc44290191bf6e0d70f87b81",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        175
+      ],
+      "findings": [
+        "射手 here is a sniper with magic bullets"
+      ],
+      "prior_receipt_sha256": "c02c16dcfa4e0e58d2f2984ff6180f78a6f1a273781c4c6cf963ac223ff722e6"
     }
   ]
 }

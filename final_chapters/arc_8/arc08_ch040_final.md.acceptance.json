@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch040_jp.md",
   "source_sha256": "082d3a822a7509daf872e1c853bf952a4c99436d63260bc713e91f3455c7b657",
   "final_path": "final_chapters/arc_8/arc08_ch040_final.md",
-  "output_sha256": "91fdacf8a11fb8468242e6bf5997f697f053ee4794cec25391d425316d35bbb8",
+  "output_sha256": "eaa74b7cb33a0fd5b0c33a7c2408fd535a5cedf18a111855d1472ff017aa504a",
   "reference_sha256": "a4ba771e48b998a17a89b95af2ec0e4bfa657bfd3f6ee092a5442c7432987d8e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -113,6 +113,23 @@
         "オド・ラグナ is “Od Laguna”"
       ],
       "prior_receipt_sha256": "47bcc6725f90a691d8fe47120ce2592b4be57c982ccb7899479f6a0dcc06b76a"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "91fdacf8a11fb8468242e6bf5997f697f053ee4794cec25391d425316d35bbb8",
+      "output_sha256": "eaa74b7cb33a0fd5b0c33a7c2408fd535a5cedf18a111855d1472ff017aa504a",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        8
+      ],
+      "findings": [
+        "頂点 (star wall) is apex"
+      ],
+      "prior_receipt_sha256": "1715f9458858679f77fa868dbe70d24c88ef863a53c2d8a8b5b16477b1fb790e"
     }
   ]
 }

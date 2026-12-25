@@ -180,7 +180,7 @@ By the Vollachian Empire’s iron-and-blood code—by the very form of the Rite 
 
 —In the imperial capital, Lupugana, the fierce battle deciding the fate of the world raged on.
 
-The clashes of transcendents at each of the bastions reached their conclusions one after another; both the side of the living and the side of the dead gave everything they had to the utmost, some falling, others pressing forward.
+The clashes of transcendents at each of the apexes reached their conclusions one after another; both the side of the living and the side of the dead gave everything they had to the utmost, some falling, others pressing forward.
 
 As though mocking every last one of those struggles, two calamities had tried to wipe the board clean—the starlight plummeting from the heavens was severed by a swordsman who never let go of his dream, and the fire of ruin woven from the lives of countless spirits was halted by a boy who defied fate and the comrades who supported him.
 
@@ -340,7 +340,7 @@ Yet when they actually blocked it, the Magic Crystal Cannon had been aimed at th
 
 “I mean, our Garfiel’s definitely a little bro I’d be proud to show off anywhere, sure, but…”
 
-At the First Bastion at the southernmost tip of the imperial capital, Mezoreia the Cloud Dragon had been stationed to guard the widest expanse, and Garfiel had been entrusted with defeating it solo.
+At the First Apex at the southernmost tip of the imperial capital, Mezoreia the Cloud Dragon had been stationed to guard the widest expanse, and Garfiel had been entrusted with defeating it solo.
 
 Honestly, it was a huge role, way past an unreasonable ask and more like an unreasonable, impossible, reckless ask, but it wasn’t a job they could hand to anyone except Garfiel. Considering how crucial it was, the possibility that the enemy had targeted Garfiel wasn’t out of the question.
 
@@ -396,7 +396,7 @@ Exactly one second later, the wicked dragon’s breath scoured the sky, yet Suba
 
 The one smiling wryly at the reactions of Subaru and Beatrice, tucked under his left and right arms respectively, was Roswaal.
 
-Just like Garfiel and Halibel, he had been entrusted with capturing one of the imperial capital’s bastions; soaring freely through the sky with his magic, he toyed with and harried Three-Headed Valgren.
+Just like Garfiel and Halibel, he had been entrusted with capturing one of the imperial capital’s apexes; soaring freely through the sky with his magic, he toyed with and harried Three-Headed Valgren.
 
 While carrying on that literal aerial battle, Roswaal glanced at Subaru and Beatrice.
 

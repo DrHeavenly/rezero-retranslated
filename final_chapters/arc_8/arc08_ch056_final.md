@@ -152,7 +152,7 @@ And that habit kept count. —This made try number one hundred and ninety-one.
 
 Al muttered, feeling the heat trapped inside his helmet and the streaming sweat soaking its interior.
 
-With the melted Second Point as the stage, the out-of-place bit player’s desperate struggle dragged on. The heat wave enveloping the entire area made the air shimmer and warp, turning the space unmistakably into another dimension.
+With the melted Second Apex as the stage, the out-of-place bit player’s desperate struggle dragged on. The heat wave enveloping the entire area made the air shimmer and warp, turning the space unmistakably into another dimension.
 
 Human life could not adapt to a world being remade into hell by the second.
 
@@ -226,7 +226,7 @@ And the answer, a backlash almost too easy to understand, was the state of thing
 
 —At first, it had been Cecilus who held the upper hand in the fight against Arakiya.
 
-To hold down Arakiya—now a hazard capable of blowing away the Second Point and wiping out the entire imperial capital along with it—Cecilus had deliberately hurled barbed hostility at her, continuously prodding her instinctive sense of danger to set the stage.
+To hold down Arakiya—now a hazard capable of blowing away the Second Apex and wiping out the entire imperial capital along with it—Cecilus had deliberately hurled barbed hostility at her, continuously prodding her instinctive sense of danger to set the stage.
 
 To put it plainly, this was a battle of transcendents not one or two rungs above him as warriors, but ten rungs clear.
 

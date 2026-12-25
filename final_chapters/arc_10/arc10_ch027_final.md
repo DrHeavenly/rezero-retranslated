@@ -616,4 +616,4 @@ And that very reason was—
 
 “Do you understand what you are doing? —Heinkel.”
 
-—none other than the man cloaked in a heavy, formidable aura of the sword, the Captain of the Royal Guard, Marcos Gildark.
+—none other than the man cloaked in a heavy, formidable sword aura, the Captain of the Royal Guard, Marcos Gildark.

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch006_jp.md",
   "source_sha256": "7807cf85aef919564db2f9adb192116d5b435c064dcc96d513cfef41b0396122",
   "final_path": "final_chapters/arc_8/arc08_ch006_final.md",
-  "output_sha256": "84c53ae8c7b4f39e1e467bba04bbcaa17890f9dbabb32bcb80417fc02ca32a72",
+  "output_sha256": "01b677dccb1edd32985847dc383dfeaf705f815e3e24c9b31c84a323354c7a15",
   "reference_sha256": "65b5235078e44e677e7fa07a25e4a98f2af901972f62d07568c9a6afa934ffc9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -120,6 +120,25 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "e5dcc8444491bcc44fb31bbc9e828c5e1acc099f4cc96af9c0ddf9d07832e25a"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "84c53ae8c7b4f39e1e467bba04bbcaa17890f9dbabb32bcb80417fc02ca32a72",
+      "output_sha256": "01b677dccb1edd32985847dc383dfeaf705f815e3e24c9b31c84a323354c7a15",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        127,
+        143,
+        153
+      ],
+      "findings": [
+        "半獣 is half-beast"
+      ],
+      "prior_receipt_sha256": "d5bf3c70c11c78bd46763cff8a8a486b085e6e58d3493a109e304cb9911ab381"
     }
   ]
 }

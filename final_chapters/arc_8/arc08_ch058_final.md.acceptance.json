@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch058_jp.md",
   "source_sha256": "89b1698e3000a014577d572403144eaa480319ea617482f3e35498577d44eaf5",
   "final_path": "final_chapters/arc_8/arc08_ch058_final.md",
-  "output_sha256": "d15cd7f92b283a4245cdb40d9107b62797f9d9b1755394ba70a3278feecb328e",
+  "output_sha256": "648d47c9b63329cc65872b63520e2ad7c5f80c72b045de604193d378419a00c1",
   "reference_sha256": "80c44b6173f4f11fc3960efd32e715949fefef1d933ea715a030a38dc05619fe",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -121,6 +121,23 @@
         "オーレリー is “Aurelie”"
       ],
       "prior_receipt_sha256": "cd20753730a8b9b6a75a9db481b220f804d2e1fbecaa02a6ea31efa6b66c9eca"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d15cd7f92b283a4245cdb40d9107b62797f9d9b1755394ba70a3278feecb328e",
+      "output_sha256": "648d47c9b63329cc65872b63520e2ad7c5f80c72b045de604193d378419a00c1",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        193
+      ],
+      "findings": [
+        "頂点 (star wall) is apex"
+      ],
+      "prior_receipt_sha256": "0ac2849721b90b3d0f8e2ddc7dac6d558cc272fd46dfd5bbf93cf90cdd7d0d21"
     }
   ]
 }

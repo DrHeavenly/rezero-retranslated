@@ -112,7 +112,7 @@ Nodding, Heinkel pointed down the street—no, far beyond that, toward the stout
 
 They were the star-shaped walls that had served to shield the citizens from the rebel army during the decisive battle for the imperial capital, and—
 
-“One of the five points we have to bring down.”
+“One of the five apexes we have to bring down.”
 
 In a heavy, strained voice, Heinkel named their operational objective.
 
@@ -246,7 +246,7 @@ For a brief moment, the urge to slash into that conscientious back reared its he
 
 Killing that yielded nothing only dulled one’s steel.
 
-Heinkel would likely head straight for his assigned point and throw himself into the sabotage effort.
+Heinkel would likely head straight for his assigned apex and throw himself into the sabotage effort.
 
 Whether the man had factored in the possibility that he would freeze up if there happened to be a skilled fighter there was unclear, though if he had been counting on Rowan for backup, well, sorry about that.
 

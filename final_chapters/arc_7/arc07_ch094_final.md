@@ -178,7 +178,7 @@ At the appearance of the man who was supposed to be in command alongside Abel at
 
 At the words of Zikr with his intelligent round eyes, Schult tilted his head with wide, round eyes of his own. Nodding with a “Yes” at that reaction, Zikr gestured with his hand toward the battlefield behind him.
 
-“Currently, we are committing some of our forces to breaking through the ramparts, yet once a breach opens at the top, we will be storming into the Crystal Palace of the imperial capital. When that happens, the commanders must also step out onto the front lines.”
+“Currently, we are committing some of our forces to breaking through the ramparts, yet once one of the apexes is opened, we will be storming into the Crystal Palace of the imperial capital. When that happens, the commanders must also step out onto the front lines.”
 
 “Abel hardly looks capable of fighting, in fact. Concentrating on issuing instructions from the rear would be much safer, I suppose.”
 

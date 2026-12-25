@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch039_jp.md",
   "source_sha256": "e6e44eff9d0c3d22746f4c23f06cd8affde85b43c1c5fcc1216248e9e9e485c2",
   "final_path": "final_chapters/arc_8/arc08_ch039_final.md",
-  "output_sha256": "423b14eb75357b68d3be6fc202c13f431554dd2bc91a5cc5a0ba36f117f974ba",
+  "output_sha256": "52699c16268db51d2a30150d4278ca9ee28e3c545e7d57ed7b0ad895a509a64a",
   "reference_sha256": "14ec59dcfe9c7a5341fb2c58ae61e884b55257c55a8b1ba6fc2c7a3834105799",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -77,6 +77,32 @@
         "狼人 / 土鼠人 are “wolfman/wolfmen” and “moleman/molemen”"
       ],
       "prior_receipt_sha256": "567ea0b7456d6d648d7a7afabaa0900641450829d32a829eea81159745533676"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "423b14eb75357b68d3be6fc202c13f431554dd2bc91a5cc5a0ba36f117f974ba",
+      "output_sha256": "52699c16268db51d2a30150d4278ca9ee28e3c545e7d57ed7b0ad895a509a64a",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        14,
+        94,
+        97,
+        98,
+        110,
+        114,
+        115,
+        157,
+        166,
+        179
+      ],
+      "findings": [
+        "頂点 (star wall) is apex"
+      ],
+      "prior_receipt_sha256": "2e82511a30cc3f2627f558316ac6ea6478afa2b77ff01f84f22ce36cfbec8788"
     }
   ]
 }

@@ -246,7 +246,7 @@ Rowan would surely be judged the lowest, worst of fathers, and Cecilus would not
 
 Using his nearly spent life as fuel, Rowan unleashed the finest sword strike of both his life and his death combined.
 
-That honed strike carried a sword-aura sharp enough to make even Cecilus envision death. —Yet Dream Sword Masayume would not permit the nightmare ending born of that single-minded devotion.
+That honed strike carried a sword aura sharp enough to make even Cecilus envision death. —Yet Dream Sword Masayume would not permit the nightmare ending born of that single-minded devotion.
 
 Fiend Sword Murasame was a magic sword that severed the very concept of a core in all things.
 

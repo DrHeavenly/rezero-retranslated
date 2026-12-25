@@ -238,7 +238,7 @@ He wanted to find some words to dampen Cecilus’s interest if he could, yet by 
 
 The strain was heavy, but he needed to advance the stage.
 
-“—Territory release, followed by redeployment, thought experiment restart.”
+“—Territory release, followed by re-expansion, thought experiment restart.”
 
 Before Cecilus could make any unnecessary moves, Al redefined the matrix he had once set.
 
@@ -328,7 +328,7 @@ If the buildings came down on them, there was no escaping being crushed to death
 
 “We’re charging straight ahead!”
 
-Right after Al got his Territory reset in time, Cecilus kicked off the ground with Al still tucked under his arm, smashed through a window of the toppling building straight ahead, and plunged inside.
+Right after Al got his territory reset in time, Cecilus kicked off the ground with Al still tucked under his arm, smashed through a window of the toppling building straight ahead, and plunged inside.
 
 Listening to the brisk chain reaction of windowpanes shattering as the walls buckled under the slant, Cecilus kicked off the floor of the toppling building, smashed straight through the ceiling, and forcibly carved a direct route from the lower floors to the upper ones as he sprinted upward.
 
@@ -442,7 +442,7 @@ From here, the rest—
 
 “—I’m not letting my guard down.”
 
-Muttering that, Al made himself ready to redeploy his Territory once more.
+Muttering that, Al made himself ready to redeploy his territory once more.
 
 Each time, he felt a sensation of loss like something tearing inside his head, yet it was just as Cecilus had said. A one-in-ten-thousand shot meant an opportunity that came around only once in ten thousand times.
 

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:41:59.450102+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch027_jp.md",
+  "source_sha256": "0b3c74a8601b230fcb8f45a47fb658cf51992c80f8b2c0f43a1e8405dcb99898",
+  "final_path": "final_chapters/arc_10/arc10_ch027_final.md",
+  "output_sha256": "198f5c274506f120b9a6c4247b9211dcfd082afad6ea2380b57c64a47f29643c",
+  "reference_sha256": "b3efff3f27ff9a7726488cb0a3b1b72eb176ceb179ed2ab9c239434ee8c7e97c",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch027",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "a8d1507b568332a7bca8efd22a4f468dcf9acbb9b2b175354344e54b657d133f",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_b7db96b254bc9993",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-24T00:55:35.826118+00:00",
+      "source_sha256": "0b3c74a8601b230fcb8f45a47fb658cf51992c80f8b2c0f43a1e8405dcb99898",
+      "reference_sha256": "1a98f99b2fb5dab2d2bb388fb7d2b12da475e6bb7235032575999d2f9124ad81",
+      "output_sha256": "4a86184ab0b3dae43aea483b6f3940acfafb68d4da84135b5659d02407d9c935",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-9ecd6642",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:41:55.434110+00:00",
+      "source_sha256": "0b3c74a8601b230fcb8f45a47fb658cf51992c80f8b2c0f43a1e8405dcb99898",
+      "reference_sha256": "b3efff3f27ff9a7726488cb0a3b1b72eb176ceb179ed2ab9c239434ee8c7e97c",
+      "draft_sha256": "961b062e2b54937c11fce2410c0819c69b6a8f2c286f9445b70ec820e130c7a2",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "70e25762da4e8834534238cfc31988e9cf14850baf234d181774123b8540d3d6",
+      "report_sha256": "4f67762702fe3939cac2fc3e24c867d091cb861d3210f8b483ae403de2eed91c",
+      "changes_reported": 77,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "961b062e2b54937c11fce2410c0819c69b6a8f2c286f9445b70ec820e130c7a2",
+      "prior_receipt_sha256": "bf92aa7998f3951a81d2326e3fb9d60e6ad169cf812190a547b7abe0f31374b4",
+      "prior_run": "translations/work/arc10-ch027-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "70e25762da4e8834534238cfc31988e9cf14850baf234d181774123b8540d3d6",
+      "output_sha256": "973f9b408df9ff43e0693bdb788d5e3404b3ea72fdbbf7a9f634b55730658570",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        98
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "3a0526aecaa8a28608d3c8ceb2164c6aeefe3c254e50c075f6819927806d9291"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "973f9b408df9ff43e0693bdb788d5e3404b3ea72fdbbf7a9f634b55730658570",
+      "output_sha256": "198f5c274506f120b9a6c4247b9211dcfd082afad6ea2380b57c64a47f29643c",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        1
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "93bc2ea084223caf2dffc66b9463815d0b2a15ead313ff9e43f4c0c5c60e0c61"
+    }
+  ]
+}

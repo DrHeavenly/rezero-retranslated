@@ -384,7 +384,7 @@ In Subaru’s line of sight, breaking through the cloud-covered sky, an iceberg 
 
 Farther off in the sky, swirling clouds had become an ominous weapon, while in another direction, thunder from the ground roared noisily, and he could even see streets collapsing, sliced apart by crystal-clear sword strikes.
 
-It was proof that, at each of the points, everyone was keeping to the conditions Subaru had laid down and waging fierce battles of their own.
+It was proof that, at each of the apexes, everyone was keeping to the conditions Subaru had laid down and waging fierce battles of their own.
 
 “That Roswaal is putting on quite the flashy show, I suppose. He is getting far too carried away, in fact.”
 

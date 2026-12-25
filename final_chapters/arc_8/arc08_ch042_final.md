@@ -358,7 +358,7 @@ What that breezy delivery recounted was his own blunder, wholly at odds with the
 
 Yet not a trace of hesitation could be felt in either his voice or his expression. That was because his blunder did not bother him in the slightest, his remorse was scarcely genuine—and because he had concluded his intuition had been half right and half wrong.
 
-Leaving the flashy decoy work to his allies, he had dashed through the corpse-ridden imperial capital to reach the summit of the city wall, a spot designated as “Second,” where what he sought was supposed to be waiting.
+Leaving the flashy decoy work to his allies, he had dashed through the corpse-ridden imperial capital to reach an apex of the city wall, the one designated as the second, where what he sought was supposed to be waiting.
 
 Of course, he had settled on that spot by pure intuition, and calling it certainty would surely earn him a scolding from many quarters.
 
@@ -400,6 +400,6 @@ Before he could reel it in, wondering what it might be, there was movement overh
 
 Light flashed, and an immense force came plummeting down from above to annihilate Cecilus and Al. Facing it, Cecilus licked his lips, while Al beside him tossed aside the leather cloak—
 
-“Ah, dammit! —Re-deploy Territory!!”
+“Ah, dammit! —Territory re-expansion!!”
 
 That desperate roar was swallowed whole by the impact, and the greatest clash in the Corpse Capital began.

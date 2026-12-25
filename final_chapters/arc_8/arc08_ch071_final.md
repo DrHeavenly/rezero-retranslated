@@ -404,7 +404,7 @@ Therefore—
 
 ***
 
-Within the imperial capital, enclosed by a star-shaped fortress with five vertices, lay a five-pointed star magic circle, set exactly inverted against those five vertices of the fortress—and the Sphinxes tasked with activating it accepted its effect even while puzzled by the incomplete formula’s activation.
+Within the imperial capital, enclosed by a star-shaped fortress with five apexes, lay a five-pointed star magic circle, set exactly inverted against those five apexes of the fortress—and the Sphinxes tasked with activating it accepted its effect even while puzzled by the incomplete formula’s activation.
 
 The target of the magic circle’s effect is the now-defenseless magic crystal of the Crystal Palace.
 

@@ -1,4 +1,4 @@
-# Chapter 86 — The Five Vertices
+# Chapter 86 — The Five Apexes
 
 —Izmail the Great Eye was a champion of the one-eyed folk, and the hope of his people.
 
@@ -320,7 +320,7 @@ Still—
 
 As Todd muttered that, Arakiya flew overhead, her whole body wreathed in swirling wind.
 
-She intended to attack the forces who had been meant to strike in time with the one-eyed folk’s charge, but had missed their opportunity. In addition, at the other four vertices of the star-shaped wall surrounding the city, away from the one Todd and the others were responsible for, the appointed defenders had begun their attacks.
+She intended to attack the forces who had been meant to strike in time with the one-eyed folk’s charge, but had missed their opportunity. In addition, at the other four apexes of the star-shaped wall surrounding the city, away from the one Todd and the others were responsible for, the appointed defenders had begun their attacks.
 
 —Purple thorns ran wild, sweeping away a great army of centaurs, half human and half horse, as they tried to advance.
 
@@ -334,7 +334,7 @@ She intended to attack the forces who had been meant to strike in time with the 
 
 —One with nature itself, she burned the one-eyed folk to ashes in crimson flames as easily as breathing.
 
-Monsters, each the equal of the next, stood at the vertices of the star-shaped walls protecting Lupugana, the imperial capital. Five monsters at five vertices. What chance did rebels driven by nothing but momentum and a desire for glory have of overcoming them?
+Monsters, each the equal of the next, stood at the apexes of the star-shaped walls protecting Lupugana, the imperial capital. Five monsters at five apexes. What chance did rebels driven by nothing but momentum and a desire for glory have of overcoming them?
 
 “At least, if someone told me to try it, I’d absolutely refuse. That said…”
 
@@ -370,7 +370,7 @@ These were the defensive walls protecting the imperial capital. Inscribed with t
 
 However—
 
-“It was your misfortune to choose the vertex I protect.”
+“It was your misfortune to choose the apex I protect.”
 
 Declaring that, Kafma spread his thorn-spewing arms to either side. The thorns swept sideways across the battlefield with the motion, finishing off the centaur warriors who had fallen.
 

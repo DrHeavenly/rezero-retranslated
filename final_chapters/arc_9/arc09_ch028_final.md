@@ -126,7 +126,7 @@ And then—
 
 “————”
 
-Sword-aura that welled up rather than ran dry and draconic pressure that crushed all before it collided once more, and every last living thing in the Royal Capital Lugunica, organic and inorganic alike, quaked with fear.
+Sword aura that welled up rather than ran dry and draconic pressure that crushed all before it collided once more, and every last living thing in the Royal Capital Lugunica, organic and inorganic alike, quaked with fear.
 
 ***
 
@@ -284,7 +284,7 @@ The Sword Devil kept evading them through technique that spent every ounce of hi
 
 Yet who could picture the Sword Devil—drenched in blood, streaked pale with soot, his back scorched as he swung his blades—utterly spent in body and spirit and falling to the Divine Dragon’s claws?
 
-The Sword Devil’s fierce, demonic visage, a sword-aura so dense that merely standing in it made one feel a blade pressed to one’s life, and swordsmanship straining to catch up to the prime in which he had once bested the Sword Saint—all of it denied ordinary reality and filled any onlooker with an absurd hope and expectation that the impossible would come to pass.
+The Sword Devil’s fierce, demonic visage, a sword aura so dense that merely standing in it made one feel a blade pressed to one’s life, and swordsmanship straining to catch up to the prime in which he had once bested the Sword Saint—all of it denied ordinary reality and filled any onlooker with an absurd hope and expectation that the impossible would come to pass.
 
 —The Sword Saint was the sword of the Kingdom of Lugunica, the bearer of its hope.
 

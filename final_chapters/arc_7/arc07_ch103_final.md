@@ -88,7 +88,7 @@ A disturbance suddenly erupted in the distant sky, making Rem give a violent sta
 
 At the edge of her vision, Rem saw the sky overlooking the battle on either side of the imperial capital’s walls change into an uncanny sight, and she caught her breath.
 
-It was quite far away, leaving Rem with no way of knowing the details, yet at this exact moment, the Cloud Dragon Mezoreia had descended upon one of the points of the star-shaped walls defending the imperial capital, the Spirit Eater Arakiya had burned away the clouds with flame, and the city wall that was Moguro Hagane himself had risen to its feet.
+It was quite far away, leaving Rem with no way of knowing the details, yet at this exact moment, the Cloud Dragon Mezoreia had descended upon one of the apexes of the star-shaped walls defending the imperial capital, the Spirit Eater Arakiya had burned away the clouds with flame, and the city wall that was Moguro Hagane himself had risen to its feet.
 
 Even without knowing the full reality, Rem sensed those crises by instinct and stiffened. And in that instant, the strength drained from the foot she had planted on the roof.
 

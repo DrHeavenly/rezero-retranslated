@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T06:23:58.676834+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch036_jp.md",
+  "source_sha256": "5379230c7cd30accfbf70419852b31c8bdd1b3929d31a401ec5e748ce97f93fb",
+  "final_path": "final_chapters/arc_8/arc08_ch036_final.md",
+  "output_sha256": "94783199121a1bb1fe41b61126747f492960accc96f37196ba89f20fbf60c9a6",
+  "reference_sha256": "e1bf6ec8f2c42ad1cb816c3684465b5bb604dffb74932ea6440236bfb592a9d6",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F2-arc08_ch036",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "1055173a1ac05589174ddbb26108d7f23a9b47064b80994e80d0e12a748478b0",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch036-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-16T00:57:05.546533+00:00",
+      "source_sha256": "5379230c7cd30accfbf70419852b31c8bdd1b3929d31a401ec5e748ce97f93fb",
+      "reference_sha256": "94211502136d7abac66d4b9b2485e950fb13e0e98e229f98a826c9256551858b",
+      "output_sha256": "94dcaaea562fcf24f576e1a5cacb7e729fbb71fb970f70489a56da33dc4c2236",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-c4018581",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-23T06:19:22.463433+00:00",
+      "source_sha256": "5379230c7cd30accfbf70419852b31c8bdd1b3929d31a401ec5e748ce97f93fb",
+      "reference_sha256": "e1bf6ec8f2c42ad1cb816c3684465b5bb604dffb74932ea6440236bfb592a9d6",
+      "draft_sha256": "c8e6560794b3a184e7ba8be67b6bb1161ec06f7942ccd540104463f935038381",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "00389a6ee22e54bbf8848546db6fae435f4a06c52aa9a16ba9864e0eabb01484",
+      "report_sha256": "90e823e3e23e5182bcb7d82a31905d58fb966be5cf22ecbd00b654173775349c",
+      "changes_reported": 98,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-62615a78",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-23T06:23:53.752098+00:00",
+      "source_sha256": "5379230c7cd30accfbf70419852b31c8bdd1b3929d31a401ec5e748ce97f93fb",
+      "reference_sha256": "e1bf6ec8f2c42ad1cb816c3684465b5bb604dffb74932ea6440236bfb592a9d6",
+      "draft_sha256": "c8e6560794b3a184e7ba8be67b6bb1161ec06f7942ccd540104463f935038381",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "00389a6ee22e54bbf8848546db6fae435f4a06c52aa9a16ba9864e0eabb01484",
+      "output_sha256": "ca6caf8bc604d3dfdf0c34e1a563ccc82239c0926c1a0a96bf32086d37fc484f",
+      "report_sha256": "cc874684fc5e1d63a246311b7c016cf666834d72868187f381efbdb2d27656c9",
+      "changed_blocks": 90,
+      "decisions": {
+        "keep": 59,
+        "amend": 30,
+        "revert": 1
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "c8e6560794b3a184e7ba8be67b6bb1161ec06f7942ccd540104463f935038381",
+      "prior_receipt_sha256": "eb72d16831b1145a21402a7bf91a603b0e4e05c5f5f458664d714efcd79ab0a4",
+      "prior_run": "translations/work/F-arc08_ch036",
+      "checker_skipped": false
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ca6caf8bc604d3dfdf0c34e1a563ccc82239c0926c1a0a96bf32086d37fc484f",
+      "output_sha256": "94783199121a1bb1fe41b61126747f492960accc96f37196ba89f20fbf60c9a6",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        226
+      ],
+      "findings": [
+        "『雲切』 is “Cloud-Cleave”"
+      ],
+      "prior_receipt_sha256": "0fbf76984fb61621a026f5683341000d9b62737a7dea0c1e1afcb4592de5deb4"
+    }
+  ]
+}

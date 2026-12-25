@@ -736,7 +736,7 @@ Which meant—
 
 “For a pint-sized squirt, your feet are way too fast, pal. Getting left in the dust like this makes me seriously feel like my body’s gettin’ old, y’know.”
 
-Immediately after the thought crossed Abel’s mind, a diminutive shinobi—Olbart Dunkelken—appeared on the scene as well. He was supposed to hold one of the corners of the city wall in defense of the imperial capital, but he had abandoned his post to return all the way to the Crystal Palace.
+Immediately after the thought crossed Abel’s mind, a diminutive shinobi—Olbart Dunkelken—appeared on the scene as well. He was supposed to hold one of the apexes of the city wall in defense of the imperial capital, but he had abandoned his post to return all the way to the Crystal Palace.
 
 As for why Olbart, chief of the shinobi, had done such a thing:
 

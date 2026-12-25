@@ -338,7 +338,7 @@ The former chieftain of the Shudraq, who had apparently lost one of her legs dur
 
 Because the sound of the staff tapping rang out with every step she took, that same sound echoed when she spun around like that.
 
-The moment Mizelda’s beautiful profile tightened, her gaze piercing, Heinkel and Zikr immediately knew something was wrong and looked the same way.
+The moment the piercing-eyed Mizelda’s beautiful profile tightened, Heinkel and Zikr immediately knew something was wrong and looked the same way.
 
 And seeing the flock of black dots surging in from the distant sky, Zikr murmured:
 

@@ -26,7 +26,7 @@ What must be told here is the fact that Cecilus Segmunt, born into this world as
 
 With the hems of his *hakama* fluttering in the howling wind, Cecilus shaded his brow with one hand and gazed out at the distant scenery.
 
-Al had proposed an operation to bring down the five vertices of the star-shaped ramparts surrounding the imperial capital.
+Al had proposed an operation to bring down the five apexes of the star-shaped ramparts surrounding the imperial capital.
 
 They would punch holes in the corpse soldiers’ ironclad defenses to let reinforcements in from outside. As far as Cecilus was concerned, more actors worthy of the stage and more spectators to witness his exploits were most welcome.
 
@@ -186,15 +186,15 @@ Be that as it may—
 
 “I’m way past gettin’ hung up on how hopelessly you do your own thing. More importantly, did you spot anything from up here?”
 
-“Let’s see. —Just as expected, the third and fourth points—and the fifth as well—look heavily guarded. Considering the direction the boss and the others likely retreated, I’d say that’s a natural precaution.”
+“Let’s see. —Just as expected, the third and fourth apexes—and the fifth as well—look heavily guarded. Considering the direction the boss and the others likely retreated, I’d say that’s a natural precaution.”
 
 “Those three spots, huh…”
 
 Touching the metal fittings of his helmet with his sole right hand, Al mulled over Cecilus’s report.
 
-The numbers Cecilus had named were the designations for the vertices of the star-shaped walls ringing the imperial capital.
+The numbers Cecilus had named were the designations for the apexes of the star-shaped walls ringing the imperial capital.
 
-With the glittering castle set at the northern tip, the city’s entrance—the southernmost vertex—was called the first, the southeast the second, the southwest the third, followed by the northeast as the fourth and the northwest as the fifth.
+With the glittering castle set at the northern tip, the city’s entrance—the southernmost apex—was called the first, the southeast the second, the southwest the third, followed by the northeast as the fourth and the northwest as the fifth.
 
 The three points lying to the north or west were defended solidly enough to be called impregnable; put another way, that meant the remaining two looked like prime targets, yet—
 
@@ -218,7 +218,7 @@ Consequently, he had no objection whatsoever to Groovy’s claim.
 
 “…What’s that supposed to mean?”
 
-“Why, the first and second points look easy to take, making them tempting traps… and you sent Father and his friend off to tackle those two on their own. That makes you a schemer if ever there was one.”
+“Why, the first and second apexes look easy to take, making them tempting traps… and you sent Father and his friend off to tackle those two on their own. That makes you a schemer if ever there was one.”
 
 “————”
 
@@ -226,9 +226,9 @@ Bringing up the two who weren’t present—Rowan and Heinkel, currently acting 
 
 Confronted with Cecilus’s smile, Al quietly held his breath and fell silent.
 
-At present, Cecilus and company had divided their five members into teams of three and two, each now in the midst of the operation to capture the five vertices.
+At present, Cecilus and company had divided their five members into teams of three and two, each now in the midst of the operation to capture the five apexes.
 
-And it was Al who had instructed Rowan and Heinkel to assault the south and southeast—the first and second vertices—leaving his intentions plain as day.
+And it was Al who had instructed Rowan and Heinkel to assault the south and southeast—the first and second apexes—leaving his intentions plain as day.
 
 “If two fighters are neither close enough to miss nor vital enough to regret losing, you use them as sacrificial pawns to draw the enemy’s eyes. You may be modest about it, Al-san, but you really are a schemer!”
 
@@ -312,7 +312,7 @@ It was not a question of good or bad. It was a matter of how one lived and how o
 
 “So, damn bucket-head, where you plannin’ to hit ’em from?”
 
-“——. I want to avoid the third point’s sector, where that sniper from earlier is. So either the fourth or fifth on the north side… If we’re goin’ by whichever might be even slightly thinner, it’s the fourth in the northeast.”
+“——. I want to avoid the third apex’s sector, where that sniper from earlier is. So either the fourth or fifth on the north side… If we’re goin’ by whichever might be even slightly thinner, it’s the fourth in the northeast.”
 
 “Ehhh! But I want a rematch!”
 
@@ -330,7 +330,7 @@ When Cecilus asked, “What is it?” at the sight, Groovy lowered his raised ar
 
 “Shaddup! We’re damn short on time. Move it!”
 
-Jerking his chin, Groovy turned toward the fourth vertex in question. As Cecilus started after him with a breezy “Yes, yes,” Al—who had come up with the plan—spoke up: “Are you sure?”
+Jerking his chin, Groovy turned toward the fourth apex in question. As Cecilus started after him with a breezy “Yes, yes,” Al—who had come up with the plan—spoke up: “Are you sure?”
 
 “I answered ’cause you asked, but you guys… no, you in particular know the imperial capital way better than I do.”
 
@@ -356,7 +356,7 @@ As Al slowly shook his head and muttered with a resigned sigh, Cecilus raised hi
 
 ***
 
-The trek to the fourth vertex went so smoothly it was almost anticlimactic.
+The trek to the fourth apex went so smoothly it was almost anticlimactic.
 
 It was not as though they saw no corpse soldiers searching for survivors along the way. Yet while any foe blocking their path would have had to be eliminated on the spot, those who didn’t were nothing more than passing extras.
 

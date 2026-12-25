@@ -306,7 +306,7 @@ Fierce, blazing fury burned in those opened eyes.
 
 “Who in the world wishes for their own son to be a *hero*?! Let alone the Sword Saint? That title doesn’t make you a hero or anything of the sort. It’s a curse. It’s the mark of a curse!!”
 
-His blue eyes clouded with violent emotion, Heinkel roared and swung his arm. What struck them head-on wasn’t sword-aura, but an extreme of emotion far more primal than that—a parent’s wrath.
+His blue eyes clouded with violent emotion, Heinkel roared and swung his arm. What struck them head-on wasn’t sword aura, but an extreme of emotion far more primal than that—a parent’s wrath.
 
 It was the raw, primitive fury of a father, something that came before any swordsman or knight, erupting right there in front of them.
 

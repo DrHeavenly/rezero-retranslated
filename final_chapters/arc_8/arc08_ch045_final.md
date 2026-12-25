@@ -2,7 +2,7 @@
 
 —Thus once again, time turns back to the same hour as the battlefield where dragon and tiger clash.
 
-Having charged in through the First Vertex of the star-shaped fortress at the South Gate of the imperial capital of Lupugana, Garfiel is locked in a fierce clash with the ruler of the skies, Mezoreia, the Cloud Dragon.
+Having charged in through the First Apex of the star-shaped fortress at the South Gate of the imperial capital of Lupugana, Garfiel is locked in a fierce clash with the ruler of the skies, Mezoreia, the Cloud Dragon.
 
 In the distance, the sky choked with unnaturally thick clouds is either proof that the Cloud Dragon is running wild, or else preparation to unleash its peak performance.
 
@@ -212,11 +212,11 @@ Starting with Mezoreia, the Cloud Dragon—who blanketed the skies above the imp
 
 Which was precisely why—
 
-“—A two-tiered diversion via simultaneous assaults on every vertex.”
+“—A two-tiered diversion via simultaneous assaults on every apex.”
 
 At the words Subaru spoke, Abel, Beatrice, and the others tightened their expressions.
 
-At present, Subaru and his group were in the northwest of the imperial capital—near the Fifth Vertex. The massive breach in the star-shaped rampart there had reportedly been Garfiel’s handiwork during the earlier battle for the imperial capital.
+At present, Subaru and his group were in the northwest of the imperial capital—near the Fifth Apex. The massive breach in the star-shaped rampart there had reportedly been Garfiel’s handiwork during the earlier battle for the imperial capital.
 
 There was no telling how much more dependable Garfiel could grow in such a short span of time, and the ones who had infiltrated through the oversized landmark he’d carved out were Subaru & Beatrice with Spica, paired with the mismatched master-and-retainer duo of Abel and Jamal—a lineup that looked sorely lacking in raw combat power on paper, yet it was the optimal deployment.
 
@@ -346,7 +346,7 @@ Not many days after the earlier battle for the imperial capital, Lupugana, the i
 
 Though the hands moving the pieces on the board had changed, the war for the Empire remained fundamentally unchanged: a decisive battle aimed at taking the head of the ruler of the Crystal Palace, the beautiful castle towering at the innermost heart of the imperial capital.
 
-That held true not only for the victory conditions, but for how the battle itself had to be fought—namely, that the struggle over the five vertices of the star-shaped fortress encircling the imperial capital would decide victory or defeat.
+That held true not only for the victory conditions, but for how the battle itself had to be fought—namely, that the struggle over the five apexes of the star-shaped fortress encircling the imperial capital would decide victory or defeat.
 
 Hence—
 
@@ -372,4 +372,4 @@ And then—
 
 Before a curse far more abominable than its own existence, the abominable beast of black kimono and black fur opened the golden eyes hidden beneath its narrow lids.
 
-The decisive battle for the imperial capital, the assault on the Five Vertices—the fight to bring down a star—had truly begun.
+The decisive battle for the imperial capital, the assault on the Five Apexes—the fight to bring down a star—had truly begun.

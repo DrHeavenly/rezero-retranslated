@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T20:06:38.949614+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch070_jp.md",
+  "source_sha256": "6b6b76889470d908efba48d061dc31195fabdcab69cdc19fb250c5f0c2c1b2a1",
+  "final_path": "final_chapters/arc_8/arc08_ch070_final.md",
+  "output_sha256": "750f74fc7ea4952697bf9e4cf4eb650196bab1d4e783e13983dd8ac078bd404f",
+  "reference_sha256": "ff60849f36014c5f97d8c6caf30d0355a7a56dc00928d321d48b640524e788ce",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch070",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "98aea6fdfdca822b8bd74e136fb2e9e9de1e98f31a3764064935230e90024205",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch070-writer-20261121T170152703Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T17:06:59.818987+00:00",
+      "source_sha256": "6b6b76889470d908efba48d061dc31195fabdcab69cdc19fb250c5f0c2c1b2a1",
+      "reference_sha256": "eeb50a07848236d48f1cc2e3924ca553b5ed54a93acf1d04fc7d52cb53963f48",
+      "output_sha256": "717f9b2f8e143235ae5494e93f7727c83ed83f611656f3598dcf08869992f484",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-7542b766",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T20:06:29.054168+00:00",
+      "source_sha256": "6b6b76889470d908efba48d061dc31195fabdcab69cdc19fb250c5f0c2c1b2a1",
+      "reference_sha256": "ff60849f36014c5f97d8c6caf30d0355a7a56dc00928d321d48b640524e788ce",
+      "draft_sha256": "538e60ccf6f27475cd96a5c36cd5f603fbe5a464556c770583f606f4d6ef1bb9",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "a71fbc085159096c34dfc75d3678bfee626fa9243fb16454a80327b302927082",
+      "report_sha256": "5421633521013e150dbfc2b63e527e62d3a77978f5eea90ad4deb9cb42e3c9db",
+      "changes_reported": 95,
+      "unresolved_listed": 1
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "538e60ccf6f27475cd96a5c36cd5f603fbe5a464556c770583f606f4d6ef1bb9",
+      "prior_receipt_sha256": "ff8d82271a7d21dfb2a49045708ee8503916f604369dc6edd6eac1572f7d0d83",
+      "prior_run": "translations/work/arc08-ch070-neon-tasks-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a71fbc085159096c34dfc75d3678bfee626fa9243fb16454a80327b302927082",
+      "output_sha256": "750f74fc7ea4952697bf9e4cf4eb650196bab1d4e783e13983dd8ac078bd404f",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        167
+      ],
+      "findings": [
+        "『ミーティア』 is “Metia”"
+      ],
+      "prior_receipt_sha256": "cb656dc42328d61a831070d6ae190fa2f10f3fe8e78b75d43db6e3c4924e7a64"
+    }
+  ]
+}

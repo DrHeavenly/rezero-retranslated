@@ -630,7 +630,7 @@ Surely she had been put through something truly dreadful. He sympathized with he
 
 Kuna and Holly, who were in charge of guarding the mansion, were likely taking time to recover from the earlier impact as well. Their figures were nowhere in sight, so he could not count on them to handle this.
 
-Schult with his burning eyes, Utakata holding back her fighting spirit to help tend to the wounded, and Heinkel still unconscious and unawakened—he could not rely on them, either.
+Schult with his burning eyes, Utakata holding back her fighting spirit to help tend to the wounded, and Heinkel still out cold—he could not rely on them, either.
 
 If he closed his eyes, he would see his younger sister behind his eyelids, beaming fit to burst.
 

@@ -250,7 +250,7 @@ While he did that, there was far too much that might be lost.
 
 —An update to the Return by Death point.
 
-What that meant was that in the final battle at the imperial capital, which had already begun, he could no longer reshuffle the Save from Ruin Squad members he had assigned to each bastion.
+What that meant was that in the final battle at the imperial capital, which had already begun, he could no longer reshuffle the Save from Ruin Squad members he had assigned to each apex.
 
 “————”
 

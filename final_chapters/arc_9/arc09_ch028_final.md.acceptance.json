@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch028_jp.md",
   "source_sha256": "59709e06e9fd9aaea06d5be04572cece8f903baf7580ae1a74976fab16b57454",
   "final_path": "final_chapters/arc_9/arc09_ch028_final.md",
-  "output_sha256": "4a53c5432e12b7dd986c2e820f439ca706ea655f9f3bd3235f351412319b5c4e",
+  "output_sha256": "e93e6b685086034320e005c562afdad17e15331079200e0ed6a08de8a3f01fa2",
   "reference_sha256": "e7a341ed52cca64cb74f39e04f96709e37060ed1671e7636efda337004f9e1c1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -117,6 +117,24 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "4fff74028008eca91ebafdebe592187f3858848cf1781369746d9910e6fec605"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4a53c5432e12b7dd986c2e820f439ca706ea655f9f3bd3235f351412319b5c4e",
+      "output_sha256": "e93e6b685086034320e005c562afdad17e15331079200e0ed6a08de8a3f01fa2",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        64,
+        143
+      ],
+      "findings": [
+        "剣気 is sword aura"
+      ],
+      "prior_receipt_sha256": "64a781e35d4c5e594254ab9e7e8119a6b2dce2c28182cc9bd8385c865655899a"
     }
   ]
 }

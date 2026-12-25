@@ -52,7 +52,7 @@ She believed Clind wasn’t a bad person, and she knew the precedent of Spica, w
 
 “————”
 
-“The previous holder… the one who was compatible with the Witch Factor of Melancholy went by the name of the Melancholy Devil. Self-styled… no, so styled by another. He was not one to care what he was called; it was simply that his wife called him that, deeming it fitting. Endearment.”
+“The previous holder… the one who was compatible with the Witch Factor of Melancholy went by the name of the Melancholy Devil. Self-styled… no, so styled by another. He was not one to care what he was called; it was simply that his wife called him that, deeming it fitting. A pet name.”
 
 “Devil…”
 

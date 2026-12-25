@@ -434,7 +434,7 @@ And on top of that, to be told that Abel was summoning her right now—
 
 Medium’s unwavering words swept away Taritta’s bewilderment.
 
-Even if her height had shrunk, the straightforward nature of her heart had neither shrunk nor bent. As though pulled along by the hand by it, Taritta quietly nodded,
+Even if her height had shrunk, the straightforward nature of her heart had neither shrunk nor bent. As though it had taken her by the hand, Taritta quietly nodded,
 
 “I… understand. —Let us head there at once.”
 

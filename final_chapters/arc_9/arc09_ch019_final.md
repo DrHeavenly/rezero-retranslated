@@ -620,7 +620,7 @@ In a one-on-one, Aldebaran could find a path to victory even against Reinhard.
 
 Yet the more opponents there were, the more astronomical the number of retries it took to find that winning line.
 
-That was why having Yae—who excelled at fighting groups in Aldebaran’s stead—was such a blessing.
+That was why having Yae, who excelled at fighting groups, there to do it in Aldebaran’s stead was such a blessing.
 
 And Yae’s technique was a blessing in another way, too.
 

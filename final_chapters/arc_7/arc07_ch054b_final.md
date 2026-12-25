@@ -222,7 +222,7 @@ She did have to add that this was based solely on what Rem herself had seen.
 
 Yet when the mansion was requisitioned, Heinkel had faced a swordsman standing in for its owner. He had given the man no chance to act, taking his sword and winning the duel without taking his life.
 
-Even a whole band of ordinary Imperial soldiers would likely be no match for that clear sword-spirit and superior swordsmanship.
+Even a whole band of ordinary Imperial soldiers would likely be no match for that clear sword aura and superior swordsmanship.
 
 Despite that, Heinkel’s display of fear seemed like the height of overreaction.
 
