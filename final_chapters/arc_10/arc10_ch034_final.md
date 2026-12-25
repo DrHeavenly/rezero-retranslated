@@ -2,7 +2,7 @@
 
 —Truth be told, what they knew about the Beloved Children was frustratingly little.
 
-They were a group under the direct command of the Sin Archbishop of Lust, Capella Emerada Lugunica. Its members apparently had no sense of belonging to the Witch Cult itself, seeing themselves strictly as Capella’s subordinates. Their standing was also distinct from the operatives carrying out the *replacement doll* incidents currently happening across the Kingdom of Lugunica; only a select handful among Capella’s underlings were counted as Beloved Children.
+They were a group under the direct command of the Sin Archbishop of Lust, Capella Emerada Lugunica. Its members apparently had no sense of belonging to the Witch Cult itself, seeing themselves strictly as Capella’s subordinates. Their standing was also distinct from that of the perpetrators behind the *replacement doll* incidents currently happening across the Kingdom of Lugunica; supposedly, only a select handful among Capella’s underlings were counted as Beloved Children.
 
 And the requirement to be chosen as one of that select group of Beloved Children was—
 
@@ -18,13 +18,13 @@ And the requirement to be chosen as one of that select group of Beloved Children
 
 Even the answer to that question was smeared thick with Capella’s ugliness, turning Subaru’s stomach.
 
-Still, Subaru had already figured on his own that the odds of that were low. After all, when he tried to think of people who held multiple extraordinary abilities, only Reinhard and the Sin Archbishops of Gluttony came to mind. Both were way outside the norm—practically the twin extremes of good and evil—so it was hard to imagine people like that just wandering around all over the place.
+Still, Subaru had already figured on his own that the odds of that were low. After all, when he tried to think of people who held multiple extraordinary abilities, about the only ones who came to mind were Reinhard and the Sin Archbishops of Gluttony. Both were way outside the norm—practically the twin extremes of good and evil—so it was harder to imagine people like that cropping up here and there.
 
 One ability per person—just like Divine Protections and Authorities, he would assume that much for now.
 
-“Course, that starts choking me with the question of what the heck I am, then, but never mind that. White Sheep-chan, any idea which Beloved Children are here?”
+“Course, if that’s how it works, the question of what the heck that makes me starts tightening around my own neck, but never mind that. White Sheep-chan, any idea which Beloved Children are here?”
 
-“I’m sorry. Actually, even among the Beloved Children, we barely know each other… Even I only know one older woman who told me herself that she has a body that’s really hard to kill.”
+“I’m sorry. Actually, even among the Beloved Children, we barely know each other… The only one I really know myself is an older woman who used to say that her body was really hard to kill.”
 
 “Hard to kill… Well, I guess that counts as an ability, too. Still, doesn’t give us much of a hint right now… Wait a second!
 
@@ -40,11 +40,11 @@ She did not think fondly of her own ability. Naturally enough. That power was th
 
 “No, sorry, if you don’t want to say, you don’t have to. —We’ve still got cards left to play.”
 
-Shaking his head at her hoarse voice, Subaru glanced behind them at the corridor that had collapsed soundlessly. Beatrice was supposed to be on the other side of that rubble, and they had been separated from the rest of them, but—
+Shaking his head at her hoarse voice, Subaru glanced behind them at the corridor that had collapsed soundlessly. Beatrice was supposed to be on the other side of that rubble, and they had been cut off from her and the others, but—
 
 “Deep breath… and focus! —Cor Leonis!”
 
-Letting out the breath he had drawn in, Subaru focused his mind in his chest and activated the Authority of Greed—Cor Leonis, which pinpointed his allies’ locations and let him sense their presence. Ideally he’d be able to sense Emilia and the others far away, too, but with Subaru’s current skill that was asking too much.
+Letting out the breath he had drawn in, Subaru focused his mind on his chest and activated the Authority of Greed—Cor Leonis, which pinpointed his allies’ locations and let him sense their presence. Ideally he’d be able to sense Emilia and the others far away, too, but with Subaru’s current skill that was asking too much.
 
 So for now, he’d settle for just the positions of his allies inside Castle Kugelschreiber—
 
@@ -56,7 +56,7 @@ Checking on each person one by one, stacking relief upon relief—he found it.
 
 “—Ferris.”
 
-Cut off from Subaru and from every other ally, pushed away all by himself to a solitary spot, Subaru unmistakably sensed Ferris’s presence. A weak, faint light, though it was.
+Subaru unmistakably sensed Ferris’s presence, in a spot cut off from the two of them and from every other ally, where he had been moved away all by himself. It was a weak, faint light, though.
 
 “He’s there—I found him! It’s Ferris! He’s… he’s alive!”
 
@@ -70,7 +70,7 @@ By the time his Return by Death restart point kicked in, Ferris had already been
 
 That possibility was always hanging over him. And Subaru could not bear it.
 
-“No, that’s not it. That’s not how it is… Where Ferris is… downstairs? Dammit, I should’ve had Beako draw me a map of the castle! Anyway, we’ve gotta go save him right—”
+“But that didn’t happen. It didn’t happen… Where Ferris is… down below? Dammit, I should’ve had Beako draw me a map of the castle! Anyway, we’ve gotta go save him right—”
 
 “Please calm down, Gray Star-san! We can’t do it with just the two of us!”
 
@@ -96,11 +96,11 @@ Keeping his focus steady so Cor Leonis wouldn’t falter, Subaru took the lead a
 
 He was still worried sick about Ferris, but right now he had no choice but to believe this was the best call. Link up with Beatrice and Black Hound as fast as possible, patch Black Hound up, and head straight to rescue Ferris. If they could pick up Crusch and Russell’s pair along the way and all go together, even better.
 
-Of course, bunching up into a big group risked leaving them unable to resist that phenomenon you could only call an emotional *breach*, so it was debatable whether that was truly best—
+Of course, bunching up into a big group risked leaving them unable to resist that phenomenon you might call an emotional *Breach*, so it was debatable whether that was truly best—
 
 “——?”
 
-Running along while turning those thoughts over, Subaru furrowed his brow at a sudden pang of unease.
+Running along while turning those thoughts over, Subaru furrowed his brow at a sudden sense that something was off.
 
 Inside the unfamiliar castle, skirting broken walls and corridors with collapsed floors, Subaru was supposed to be taking the shortest possible route straight toward the light he felt from Beatrice and Black Hound. Naturally, they were moving cautiously, knowing that running into an enemy along the way would be the worst-case scenario.
 
@@ -110,49 +110,49 @@ And yet—
 
 “…Don’t tell me. No, actually, do tell me. I want to face reality too.”
 
-At White Sheep’s hesitant words, Subaru gave her that bitter instruction.
+As White Sheep hesitantly broached the subject, Subaru made that request with a sour look.
 
 Hearing it, White Sheep glanced around, her body stiffening slightly—
 
 “—We passed through here once already. We’re going around in circles.”
 
-“Right?! I was pretty sure we were, too. That broken pillar—we definitely saw it before.”
+“Right?! I thought we obviously were, too. That broken pillar—we definitely saw it before.”
 
-Turning left at the T-junction dead end brought them to a hallway crushed by a shattered pillar. Plenty of sights in the castle looked alike, but this was unmistakably the exact same one. —Because the distance between them and Beatrice, toward whom he was supposedly charging straight ahead, hadn’t shrunk by an inch.
+Turning left at the T-junction at the end of the corridor brought them to a hallway crushed by a shattered pillar. Plenty of sights in the castle looked alike, but this was unmistakably the exact same one. —Because the distance between them and Beatrice, toward whom he was supposedly charging straight ahead, hadn’t shrunk by an inch.
 
 “Don’t tell me it’s not just *Soundless* wiping out sound and *Breach* cranking up our emotions—they’ve got someone turning you into a *Lost Child*, too?! Are all the Beloved Children here or what…?!”
 
 It was a spur-of-the-moment outburst, yet considering the Sin Archbishops had once gathered all together in Priestella, he couldn’t exactly laugh it off as a joke. Still, if that really were the case, their allied lineup this time was way too flimsy by comparison. At the very least, he wanted to trade Lachins for Reinhard.
 
-“I’ll swap myself out for Garfiel too, and let’s drag Julius and Roswaal in while we’re at it. Heck, call Cessy in as a ringer to flip the whole table…”
+“I’ll swap myself out for Garfiel too, and let’s drag Julius and Roswaal in while we’re at it. Heck, call Ceci in as a ringer to flip the whole table…”
 
 “I-I don’t think all the Beloved Children are here… probably, though if they mean to settle everything right here, I can’t say for sure. And, well, considering there was a hidden door leading to the laboratory, there’s a non-zero chance it’s some trick built into the castle itself making us lose our way…”
 
-“If that’s true, then Beako prioritizing storytime over castle security is way too much of a fielder’s choice. Besides, two things are bugging me. Both of ’em about Crusch-san.”
+“If that’s true, then Beako picking reminiscing over telling us about castle security was way too much of a fielder’s choice. Besides, two things are bugging me. Both of ’em about Crusch-san.”
 
 Subaru held up two fingers, and White Sheep blinked, asking, “Jade Beauty-san?”
 
-The first thing a maze-like corridor reminded Subaru of was the prank Beatrice had once pulled on him back at Roswaal Manor, trapping him in an endlessly looping hallway. That had been a kind of illusion—and Crusch’s Dragon’s Eye should have been able to see right through something like that at a glance.
+The first thing a maze-like corridor reminded Subaru of was the prank Beatrice had once pulled on him back at Roswaal Manor, trapping him in an endlessly looping hallway. That had been a kind of illusion—and Crusch’s Dragon’s Eye should, in all likelihood, have been able to see right through something like that at a glance.
 
 On top of that, after clashing with Black Hound in the discord brought on by *Breach* and cutting him down, Crusch had run off along their original path to search for Ferris. —That didn’t make sense either.
 
-“If she was looking for Ferris, she should’ve doubled back. The reason he got snatched under *Soundless* is ’cause he was walking at the very back… In fact, I’m pretty sure Ferris is down below, back that way.”
+“If she was looking for Ferris, she should’ve doubled back. The reason he got snatched under *Soundless* is ’cause he was walking at the very back… In fact, Ferris is down below, back that way… I think.”
 
 It was a little tricky to pin down the exact relative positions, but Cor Leonis was telling him Ferris’s current location was underground, closer to the castle entrance than where Subaru and White Sheep were now, deeper inside.
 
 Even with her blood boiling from *Breach*, Crusch should have realized that much.
 
-“Yet she ran forward. Crusch-san didn’t even feel anything was off. And if the same kind of thing is happening to us right now…”
+“But she ran forward. Crusch-san didn’t even feel anything was off. And if the same kind of thing is happening to us right now…”
 
 They thought they were heading straight for their destination, yet they couldn’t get any closer to it. —They were being thrown off. Their sense of distance, their sense of direction. Running along the track right next to the one they thought they were on.
 
-Because of that, Subaru and White Sheep—no, likely none of their allies—would ever reach where they were trying to go.
+Because of that, Subaru and White Sheep—no, in all likelihood, not one of their allies would reach their destination.
 
 “…Hey, hey, this is low-key really bad.”
 
-He had only inferred the enemies’ abilities from what had happened, and individually none of them sounded like overwhelming threats—yet depending on when and how they were combined, could anyone really optimize being this infuriating?
+He had inferred the enemy’s abilities from what had happened, and taken one by one, none of them seemed like much of a threat—yet could harassment really be taken this far, just through the situations they were used in and the way they were combined?
 
-Leave it to Capella’s kids: when it came to doing things people hated most, they had an all-star roster.
+Leave it to Capella’s kids: when it came to doing things people hated, they had an all-star roster.
 
 “Ah, you’re a former one, White Sheep-chan, so you’re different, totally different. Jury’s still out on Black Hound, though…”
 
@@ -160,7 +160,7 @@ Leave it to Capella’s kids: when it came to doing things people hated most, th
 
 “Huh?”
 
-“If we just keep blindly trying to link up with the others, we’ll never make it. Somewhere along the line, we have to make a move of our own… Gray Star-san!”
+“If we just keep blindly trying to link up with the others, we’ll never make it. Somewhere along the line, we have to play whatever cards we’ve got, too… Gray Star-san!”
 
 White Sheep, who had been deep in thought with a hand to her mouth, snapped her head up. “Yes!” Subaru blurted, startled by her sudden energy, as she gestured with both hands to take in the whole castle.
 
@@ -194,21 +194,21 @@ He had moved only a single step—yet unlike his botched step a moment ago, this
 
 “Wh-what was different? Wait, is it some kind of visual illusion that gets in through your eyes…?”
 
-“More likely, your power just pushed past *Lost Child*’s output, Gray Star-san. The hierarchy of strength between Divine Protections, magic eyes, and abilities is really strict, so…”
+“Your power’s output probably just rose above *Lost Child*’s, Gray Star-san. The hierarchy of strength between Divine Protections, magic eyes, and abilities is really strict, so…”
 
 “Abilities… Right, ’cause Cor Leonis is an Authority.”
 
-If one power beat another in sheer hierarchy, an Authority could overwrite the effect of the opponent’s ability.
+As long as it came out on top in the hierarchy between powers, an Authority could overwrite the effect of the opponent’s.
 
 By closing his eyes and pouring a hundred percent of his focus into Cor Leonis, he could break through the obstacle of *Lost Child* keeping them from reaching their destination—
 
-“Huge breakthrough, White Sheep-chan! We can do this! All right, this time for real, follow me!”
+“That’s a huge win, White Sheep-chan! We can do this! All right, this time for real, follow me!”
 
 “Ah, please wait! It looks like it works, yes, but—”
 
 “Nah, we’ve already lost way too much time! Let’s make up for it right now—bghrrk!”
 
-Following the breakthrough he had finally found, Subaru kept his eyes shut and charged boldly after Beatrice’s light—only to slam headfirst into a solid wall and sprawl dramatically across the corridor.
+Following the breakthrough he had finally found, Subaru kept his eyes shut and charged boldly after Beatrice’s light—only to slam head-on into a solid wall and sprawl dramatically across the corridor.
 
 He had smashed his forehead and nose at full tilt, and failed to break his fall on the way down.
 
@@ -248,7 +248,7 @@ Without realizing it, Subaru pressed a hand to his own stomach, remembering the 
 
 In that instant, two thoughts struck sparks inside Subaru’s head.
 
-The upright thought that if Crusch was fighting an enemy, they ought to rush to her side.
+The perfectly decent thought that if Crusch was fighting an enemy, they ought to rush to her side.
 
 And the humiliating thought that if her opponent was *Soundless*, Subaru and White Sheep’s presence would only be dead weight.
 
@@ -262,35 +262,35 @@ And there was one more reason pushing his thoughts in that direction—
 
 “—From here, Ferris is close.”
 
-Yes, that was it. Guided by Cor Leonis’s signal, both Crusch and Ferris were within a realistic distance for Subaru to reach with his eyes closed.
+Yes, that was it. Both Crusch and Ferris were within a distance they could realistically cover with Subaru leading the way, eyes closed, by Cor Leonis’s signal.
 
-Crusch was locked in combat with an enemy; Ferris had either been captured by the enemy or left wounded and unable to move. Either way, both were in very different kinds of trouble.
+Crusch was locked in combat with an enemy; Ferris had either been captured by the enemy or left wounded and unable to move. In any case, the two were in different kinds of trouble.
 
-Still, if there was one decisive factor to weigh, it was that *Soundless* was not beside Ferris right now.
+Still, if there was anything to weigh, it was that *Soundless* was not beside Ferris right now.
 
 While *Soundless* had their hands full with Crusch—
 
-“Besides, if we have Ferris, everyone’s margin of safety shoots way up. If we can link up with Black Hound after that, he’ll be back in fighting shape in no time. So…”
+“Besides, if we have Ferris, everyone’s margin of safety shoots way up. If we can link up with Black Hound after that, he should be back in the fight in no time. So…”
 
 “So you’re saying we should go rescue Blue Snake-san.”
 
-Taking in Subaru’s rapid-fire reasoning, White Sheep pressed the lips of her lovely face tight and pondered.
+Faced with the arguments Subaru had armed himself with, White Sheep pressed the lips of her lovely face tight and pondered.
 
-He understood her hesitation. No matter how you sliced it, Subaru and White Sheep were non-combatants; even if they took the gamble and rescued Ferris, that would just make three non-combatants, nowhere near a real boost in firepower. Even without *Soundless*, the enemy still had at least *Breach* and *Lost Child* left. In the end, they still hadn’t found any real countermeasure against those.
+He understood her concerns. No matter how you sliced it, Subaru and White Sheep were non-combatants; even if they took the gamble and rescued Ferris, that would just make three non-combatants, nowhere near a real boost in firepower. Even without *Soundless*, the enemy still had at least *Breach* and *Lost Child* left. In the end, they still hadn’t found any real countermeasure against those.
 
-If they wanted to play it safe, they should spend the time to link up with Beatrice and Black Hound instead.
+If they wanted to play it safe, they should aim to link up with Beatrice and Black Hound instead, even if it took time.
 
-“—Still, if you pick a road with zero risk, you don’t get a single thing you want, either.”
+“—But on a road where you don’t take a single risk, you don’t get a single thing you want, either.”
 
 “Gray Star-san…”
 
-“Honestly, I know I’m asking something pretty rough of you. And I know you’ve got your own goal, White Sheep-chan—something you joined the Six Tongues to see through. Something you probably can’t afford to fail at, right? Even so… even so!”
+“Honestly, I know I’m asking something pretty rough of you. And I know you’ve got your own goal, White Sheep-chan—something you’ve got to see through, even if it meant joining the Six Tongues. Something you probably can’t afford to fail at, right? Even so… even so!”
 
 If you froze up out of fear of failing, you wouldn’t be able to take a step forward even at the moment that mattered most.
 
 Subaru had learned that through countless failures, and each time he had been crushed by soul-tearing regret and bitterness.
 
-Precisely because he was Natsuki Subaru, he could say it. —When it counts, that moment always comes.
+And precisely because he was that Subaru, he could say it. —That the time when it counts will always come.
 
 “Let’s show ’em our grit right here. So we can look our precious friends in the eye.”
 
@@ -302,15 +302,15 @@ He only knew that if he didn’t choose it here, he would regret it enough to di
 
 And to those words of Subaru’s, White Sheep nodded back with a look of resolve—
 
-“I’ll choose it, too. —So that I can look that person in the eye.”
+“I’ll make my choice, too. —So that I can look that person in the eye.”
 
 ***
 
-—Always, always and always, always, always, always, he thought.
+—Always, always always, always always always, he thought.
 
 Why was he so utterly useless? Why was he so pathetic? Why was he such a failure?
 
-Only that voice tormenting him with *why* never went away. —Even that was little more than self-indulgence.
+Only that voice tormenting him with *why* never went away. —Even that was little more than self-gratification.
 
 “Honestly, I just make myself sick…”
 
@@ -320,7 +320,7 @@ Because that was Felix Argyle’s specialty—so wretched it made him want to cu
 
 “—Hey, you know, I’m always, always thinking about something—will you listen?”
 
-Suddenly, as he was cursing himself, a shrill voice rang out right in front of him. Glancing up, he saw a long-haired woman wearing a black hat and a black dress standing there.
+Suddenly, as he was cursing himself, a shrill voice rang out right in front of him. Glancing over, he saw a long-haired woman wearing a black hat and a black dress standing there.
 
 Pressing both hands together in front of her face, she gazed at Felix with dreamy eyes.
 
@@ -358,17 +358,17 @@ This was a vein of ore that would yield nothing decent no matter how deep he dug
 
 “Something… Oh, you mean your arms? If that’s what you mean, it wasn’t me—Reborn did that. He really is such a brute. For someone like Reborn, I think an easygoing, steady older partner—or the opposite, a high-maintenance younger one—would suit him best! What do you think?!”
 
-“I’m not talking about my arms. I mean whatever you’re trying to do to my head.”
+“I’m not talking about my arms. I mean the way you’re trying to mess with my head.”
 
 “Oh, that? Hee-hee, don’t get the wrong idea. I’m not doing it only to you. I’m doing it to everyone in this castle… Ah! Wait—did you want special treatment just for yourself? Because if you did, that means you like me, right? I like you too!”
 
-As the woman professed her love with dreamy eyes, Felix gave up all hope of having a normal conversation.
+Faced with a woman who shouted her love with dreamy eyes, Felix gave up all hope of having a normal conversation.
 
-Even aside from that, no fool would show their hand to the enemy. In truth, Felix could feel an outside interference acting on his body—and his own body continuously healing it away.
+Even aside from that, nobody was fool enough to show their hand to an enemy. What was certain was that Felix could feel someone else’s interference acting on his body—and his own body continuously healing it away.
 
-The special spell woven through Felix’s flesh kept a continuous healing magic active, constantly maintaining his body in its optimal state. Even when an abnormality struck without his noticing, it responded to changes in his body and Od, restoring him.
+The special spell woven through Felix’s flesh kept a magic continuously active that maintained his body in its optimal state at all times. With it, even when something went wrong without his noticing, he could counter the abnormality through the changes in his body and Od, and recover.
 
-Right now, too, it was endlessly healing away whatever bizarre power the woman was using on him.
+Right now, too, his body was endlessly healing away whatever bizarre power the woman was using on him.
 
 Still, this power had a flaw of its own. —The sheer frailty of Felix’s own body.
 
@@ -378,7 +378,7 @@ Ignoring the squirming woman, he looked around. They were clearly still inside C
 
 And down here underground, Felix was held captive. —With both arms raised above his head, literally skewered and pinned to the wall.
 
-“Hate to admit it, but it’s a hundred-out-of-a-hundred way to neutralize me…”
+“Hate to admit it, but as ways to take me down go, it’s a perfect score…”
 
 As noted, Felix’s body constantly healed itself back to peak condition, yet with blades driven straight through his flesh, there was no way to close the wounds without first doing something about the blades themselves.
 
@@ -398,7 +398,7 @@ Worse still, what Bellaris called hope was undeniably Felix’s despair.
 
 “…A knight taken hostage—the absolute worst.”
 
-Even if he lacked a knight’s martial strength and his title was only for show, someone whose duty was to protect ending up waiting to be rescued was nothing short of a nightmare. All the more so when it ended up holding back the very person he least wanted to hold back.
+Even if he lacked a knight’s martial strength and his title was only for show, for someone whose place was to protect others to be left waiting for somebody to save them was nothing short of a nightmare. All the more so if it ended up holding back the very person he absolutely did not want to hold back.
 
 And what Felix found hardest of all to bear was—
 
@@ -410,13 +410,13 @@ Whether the newcomer knew that or not, he let out a small, breathy “Hah” of 
 
 “Man, I’m relieved you seem way livelier than you look, Ferris.”
 
-Whether deliberately, out of spite, or simply swept up in high spirits, a boy with wild, gleaming eyes had practically danced onto the landing, his footsteps ringing far too loud.
+Whether by choice, on purpose, or perhaps just swept up in high spirits, a boy with wild, gleaming eyes had practically danced onto the landing, his footsteps ringing far too loud.
 
 From the underground entrance, the boy—Natsuki Subaru—fixed his gaze on Felix pinned to the far wall of the wide room, then glared at Bellaris standing beneath his suspended feet.
 
 Then, keeping that fierce look in his eyes, he pointed sharply straight at her.
 
-“Hyah-hah! Finally found you, Beloved Children! I’ve been dying to get a look at your ugly mugs!”
+“Hyah-hah! We finally meet, Beloved Children! I’ve been dying for the day I’d get a look at your damn mugs!”
 
 “————”
 
@@ -428,11 +428,11 @@ If whatever was happening to Subaru right now came from the same cause his own b
 
 She was scattering it. —Into the air, a *poison* that drove people mad.
 
-Living up to the name of a venomous woman in the literal sense, Bellaris hugged her own body as if trembling in awe at Subaru’s bravado.
+Living up to the name of a venomous woman in the literal sense, Bellaris hugged her own body as if quaking in fear at Subaru’s challenge.
 
 “I knew it! Just as I thought! Natsuki really is in love with Felix! Otherwise there’s no way he could’ve gotten past Tornel’s *detour* to make it all the way here! Just as I thought, just as I hoped, just as I wished, just as I dreamed-dreamed-dreamed-dreamed-dreamed, how precious—!!”
 
-Pattering her feet rapidly on the spot, Bellaris writhed in ecstasy beyond all reason.
+Pattering her feet rapidly on the spot, Bellaris writhed in ecstasy beyond all limits.
 
 Seeing her for the first time, Subaru didn’t even try to hide how creeped out he was as he readied his whip. He looked prepared to go a round with Bellaris, and yet—
 
@@ -442,24 +442,24 @@ Seeing her for the first time, Subaru didn’t even try to hide how creeped out 
 
 “A whip! What are you planning to use that for?! Is that love too?! Can I watch from the side? Or can I join in too?! Is it love? If it’s love, I don’t mind joining in!”
 
-“And courage! When your back’s against the wall, that’s what comes through! Plus, I’ve got an ace up my sleeve—”
+“And courage! When your back’s against the wall, that’s what comes through! Plus, as for an ace up my sleeve—”
 
-*Right here*, he must have meant to say.
+*I’ve got one*, he must have meant to say.
 
 Watching Subaru and Bellaris raising a racket together in this nightmarish scene, Felix was half-doubting whether any of this was even real.
 
-That was why—he couldn’t keep up with what happened in the very next instant.
+That was why. —Why his mind couldn’t keep up with what happened in the very next instant.
 
 “—By ‘ace up your sleeve,’ do you mean me? If so, I’m sorry.”
 
-In a whisper of motion, a figure appeared behind the shouting Subaru and threw her arms around him. —No. It only looked like an embrace; the reality was different. She had thrown her whole body into him.
+In a whisper of motion, a figure appeared behind the shouting Subaru and embraced him. —No. It only looked like an embrace; the reality was different. The figure had slammed into him bodily.
 
-Why? Because that way it wouldn’t slip. Because that way it would sink deep. —So that the sharp knife held low at her waist with both hands could gouge cleanly into the vital spot in Subaru’s side.
+Why? Because that way it wouldn’t miss. Because that way it would sink deep. —Because that way the sharp knife held low at the waist with both hands could neatly gouge the vital spot in Subaru’s side.
 
 “White… Sheep…-chan…?”
 
 Looking at the knife buried in his own flank and the person clutching its hilt, Subaru called her name—the only name he had for her. Because neither Subaru nor Felix knew her real name.
 
-With a wet “ghk,” blood overflowed from his mouth, and Subaru dropped to his knees on the spot. Looking down at the kneeling Subaru with eyes colder than he had ever seen, she—White Sheep—spoke.
+With a wet “ghk,” blood overflowed from his mouth, and Subaru dropped to his knees on the spot. Looking down at the kneeling Subaru with cold eyes unlike any she had ever shown, she—White Sheep—spoke.
 
 “—I made my choice. So that I, too, can make my wish come true.”

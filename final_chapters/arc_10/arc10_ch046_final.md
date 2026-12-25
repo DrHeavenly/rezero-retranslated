@@ -4,7 +4,7 @@ Whether Felt’s threat that he had nowhere to run had actually worked was hard 
 
 Speaking of surprises, that wasn’t the only one—
 
-“—I was wondering how this area got so tidied up, and it was actually you?”
+“—I was wondering if this area had always been this tidy. Don’t tell me that was you?”
 
 As he spoke, Subaru looked out over the stair landing that connected to the corridor lined with guest rooms.
 
@@ -14,7 +14,7 @@ The reason for that had to be the wooden crate against the wall, filled with tos
 
 “I wondered what you’d been doing, and you were secretly cleaning up the castle?”
 
-“…You got a complaint? Fellow told me we’re using this place as a base. Word is the enemy waltzed right in and left it in this state, so it’s not like we ought to leave it trashed, is it?”
+“…You got a complaint? Fellow told me we’re using this place as a base. Word is the enemy waltzed right in and left it in this state, but that’s no reason to leave it trashed, is it?”
 
 “Well, I guess you’re right about that, but…”
 
@@ -24,7 +24,7 @@ Answering in that sharp tone, Heinkel tossed a chunk of stone he’d picked up i
 
 He claimed he was doing as he pleased, yet what he pleased to do was clean the castle, leaving Subaru at a loss for how to react. Behind Subaru, Felt—sitting on a step of the stairs leading upward—snorted, “Hah,” and said,
 
-“If the old man wants to do it, just let him. An old guy bein’ a neat freak’s kinda funny when you don’t expect it, though over at my place the one who cleans the most is Gaston anyway.”
+“If the old man wants to do it, just let him. Him bein’ a neat freak’s funnier than you’d think, but even over at my place, the one who cleans the most is Gaston.”
 
 “That’s a surprise too, yeah, but it’s not the surprise that’s throwing me off. Wait—is it? Honestly, I’m starting to lose track of what’s even bugging me…”
 
@@ -34,19 +34,19 @@ He claimed he was doing as he pleased, yet what he pleased to do was clean the c
 
 “————”
 
-“For what it’s worth, I’m still in the position of Miss Filore’s knight. Whether I’m cut out for it or not.”
+“For what it’s worth, I do hold the position of Miss Filore’s knight. Whether I’m cut out for it or not.”
 
 Though he let a beat of hesitation pass, Heinkel stated his position clearly.
 
 At first, Subaru hadn’t been able to believe his ears at the master-retainer relationship between Filore and Heinkel, yet seeing them in person left the impression that they were managing surprisingly well. Since Filore acted roughly the same way toward everyone, the real surprise was how Heinkel handled it.
 
-Seeing him scold Filore for her thoughtless remarks and behavior didn’t even look knightly so much as like a proper, decent adult. —A world away from the impression he’d made when they first met.
+When he scolded Filore for her thoughtless remarks and behavior, he looked less like a knight than like, of all things, a proper, decent adult. —A world away from the impression he’d made when they first met.
 
 As Subaru was thinking along those lines, Heinkel—still not stopping his cleanup—glanced over at him.
 
 “—Natsuki-dono.”
 
-“…Hm? M—wh—ah! Me?! Uh, wha—what?”
+“…Hm? Oh, uh, ah! Me?! Uh, wh—what is it?”
 
 “…I heard that bastard Aldebaran lost to you.”
 
@@ -78,7 +78,7 @@ Whether she knew what was going through Subaru’s head or not, Felt spoke up ne
 
 “Hey, Felt, you don’t have to bring that up out of nowhere…”
 
-“—At the time, I’d lost my head and wasn’t thinking straight. I apologize for the discourtesy. I was in the wrong, Natsuki-dono. To you too, Miss Felt.”
+“—At the time, I was at the end of my rope and not in my right mind. I apologize for the discourtesy. I was in the wrong, Natsuki-dono. To you too, Miss Felt.”
 
 “————”
 
@@ -86,7 +86,7 @@ Trying to chide Felt for poking at that sore spot from their first meeting, Suba
 
 It was a simple apology—as simple as an apology could get. You could call it a pose of remorse or reform if you wanted, yet there was something almost clean about reversing course so blatantly.
 
-“‘Miss Felt,’ huh. Honestly, the bad blood between us and you isn’t shallow enough that bowing your head washes the whole thing away… Is that thanks to Filore too?”
+“‘Miss Felt,’ huh. Honestly, the rift between us and you isn’t so shallow that bowin’ your head washes the whole thing away… Is that thanks to Filore too?”
 
 “—I won’t deny it. Miss Filore is my last lifeline.”
 
@@ -136,13 +136,13 @@ At Subaru’s rebuke, Felt widened her eyes slightly in surprise.
 
 “————”
 
-When Subaru glanced over, Heinkel was maintaining a bitter silence. Still, the fact that he offered no correction meant nothing Felt had just said was untrue.
+When Subaru glanced over, Heinkel was maintaining a bitter silence. Still, the fact that he offered no correction presumably meant nothing Felt had just said was untrue.
 
 —For a long time, the woman who was Heinkel’s wife and Reinhard’s mother had remained asleep.
 
 Learning that fact made the exchange between the two of them just a moment ago make sense to Subaru as well. —Both Dragon’s Blood and a sacrament were things meant to heal abnormalities of some kind.
 
-“…Then the reason he was with Priscilla too was…”
+“…Then when he was with Priscilla, that was also…”
 
 “Probably after Dragon’s Blood, yeah. That princess didn’t seem the type to care much about hangin’ on to things.”
 
@@ -152,7 +152,7 @@ Priscilla must have promised Heinkel Dragon’s Blood and brought him into her c
 
 “I’ve got the gist of it now. Only, the biggest mystery—why *I’m* here—still isn’t solved. Just so we’re clear, like I said before, I’m no deterrent. Even as a meat shield I’m pretty thin.”
 
-“Don’t sweat it. You just stop one blow, and my legs’ll carry me clear away. Let’s see, wasn’t it supposed to be obvious that the youngest one runs away… or somethin’?”
+“Don’t sweat it. You just stop one blow, and my legs’ll carry me clear away. Let’s see, wasn’t it only natural for me to be the one runnin’ away, since I’m the youngest… or somethin’?”
 
 “I feel like I might’ve said something like that, or maybe I didn’t…!”
 
@@ -170,9 +170,9 @@ Seeing Subaru like that, Felt shrugged, saying, “Just kiddin’, just kiddin�
 
 Start following the what-ifs backward, and you could wind up at a chilling conclusion like that.
 
-Regardless, while penciling a grinning Felt onto the guest list, Subaru realized she hadn’t brought him along to this talk without thinking either.
+Regardless, while giving a grinning Felt a guaranteed spot on the guest list, Subaru realized she hadn’t brought him along to this talk without thinking either.
 
-For the record, attending as one of Reinhard’s friends—under that criterion, Ferris would qualify too, and Subaru had a feeling Julius, who wasn’t here right now, would lodge a fierce protest.
+Nominally, he was here in the slot for Reinhard’s friends—by that criterion, Ferris would qualify too, and Subaru had a feeling Julius, who wasn’t here right now, would lodge a fierce protest.
 
 “—What do you plan to do with that knowledge?”
 
@@ -182,13 +182,13 @@ At a tone so parched it sounded almost cracked, Subaru drew in a small breath. T
 
 “————”
 
-Staring hard at Subaru and Felt, Heinkel’s eyes were dark and unfathomable.
+Heinkel’s eyes, staring hard at Subaru and Felt, were dark and unfathomable.
 
-To save a wife who would not wake, more than ten years—roughly ten times or more the days and months Subaru had worn his heart down vowing to awaken Rem, who had become the Sleeping Princess.
+To save a wife who would not wake, more than ten years—that was roughly ten times or more the days Subaru had spent wearing his heart down, having vowed to awaken Rem, who had become the Sleeping Princess.
 
 Faced with eyelids that never opened and a condition that never changed, vows faded and prayers frayed away. Those were bitter, agonizing hours, as though the moonlight itself were scorching his soul.
 
-And Heinkel had endured that far, far longer than Subaru—
+And Heinkel had endured that far, far longer than Subaru, on and on—
 
 “—Stop it.”
 
@@ -222,7 +222,7 @@ It was far too suffocating a way to live; there was no other way to put it.
 
 Thinking that far, it suddenly struck him. —Heinkel was Wilhelm’s son. The son of the Sword Devil, who had spent fourteen years hunting down his wife’s killer and slain the White Whale with his own hands.
 
-Across two generations of father and son, throwing their lives away for the sake of someone precious—
+Across two generations, father and son, they had cast aside their own lives for the sake of what was precious to them—
 
 “—Wait, is it not just two generations?”
 
@@ -280,7 +280,7 @@ If Heinkel’s past attitude and actions actually had a consistent thread, and i
 
 “…Wait, are you trying to make Reinhard quit being the Sword Saint?”
 
-“No ‘wait’ about it, what else could it be? Well, that guy knows it too, and even if it’s too late for him to back out now, the old man’s plan isn’t workin’ anyway.”
+“No ‘wait’ about it, what else could it be? Well, that guy knows it too, and even if it’s too late for the old man to back down now, his plan isn’t workin’.”
 
 “Guh… hk.”
 
@@ -304,11 +304,11 @@ Fierce, blazing fury burned in those opened eyes.
 
 “————”
 
-“Who in the world wishes for their own son to be a *hero*?! Let alone the Sword Saint? That title isn’t heroic or anything of the sort. It’s a curse. It’s the mark of a curse!!”
+“Who in the world wishes for their own son to be a *hero*?! Let alone the Sword Saint? That title doesn’t make you a hero or anything of the sort. It’s a curse. It’s the mark of a curse!!”
 
 His blue eyes clouded with violent emotion, Heinkel roared and swung his arm. What struck them head-on wasn’t sword-aura, but an extreme of emotion far more primal than that—a parent’s wrath.
 
-Before he was a swordsman or a knight, there stood the raw, primitive fury of a father, erupting right before them.
+It was the raw, primitive fury of a father, something that came before any swordsman or knight, erupting right there in front of them.
 
 And just as that father said, Subaru didn’t know. There was no way he could.
 
@@ -318,11 +318,11 @@ From the day they’d met, Reinhard had already been the Sword Saint. The same w
 
 “—Hk.”
 
-“The White Whale subjugation! The previous Sword Saint… Mother died because she went to that fight. Right in the middle of the battle, the Divine Protection of the Sword Saint passed from Mother to Reinhard! Because of that, Mother had no choice but to die on the battlefield not as the Sword Saint, just as an ordinary woman… and even her remains…!”
+“The White Whale subjugation! The previous Sword Saint… Mother died because she went to that fight. Right in the middle of the battle, the Divine Protection of the Sword Saint passed from Mother to Reinhard! Because of that, Mother had no choice but to die on the battlefield not as the Sword Saint, but as just an ordinary woman… and even her remains…!”
 
-Pressing a trembling hand to his mouth, Heinkel’s eyes went bloodshot.
+Heinkel pressed a violently trembling hand to his mouth, his eyes bloodshot.
 
-The history of the Sword Saint pouring from his lips—the death of the previous Sword Saint and Wilhelm’s wife, Theresia van Astrea, and her second death later after being resurrected as a corpse soldier—was something Subaru had already heard the outline of.
+The fateful history of the Sword Saint pouring from his lips—the death of the previous Sword Saint and Wilhelm’s wife, Theresia van Astrea, and her second death later after being resurrected as a corpse soldier—was something Subaru had already heard the outline of.
 
 He’d even heard from none other than Wilhelm himself the details Heinkel had just told of how the Divine Protection of the Sword Saint had been inherited, and cursed the gods for how cruel a fate that was.
 
@@ -382,7 +382,7 @@ To enjoy alone everything they should have stood side by side to watch together.
 
 “—What happened?”
 
-“…I agreed to a request. A request from Ford-sama, the king’s younger brother. It happened from time to time. At night, he’d go drinking with a friend in the Capital… a commoner, yet a friend of his all the same. On nights like that, so it wouldn’t cause a stir, I’d quietly reduce the castle guard and change the patrol routes.”
+“…I agreed to a request. A request from Ford-sama, the king’s younger brother. It happened from time to time. At night, he’d go drinking with a friend in the Royal Capital… a commoner, yet a friend of his all the same. On nights like that, so it wouldn’t cause a stir, I’d quietly reduce the castle guard and change the patrol routes.”
 
 It was surprising royal trivia, though Subaru had heard at the mausoleum too that the Lugunican royal family had been close to and beloved by the common folk. He’d seen their ornate gravestones with his own eyes.
 
@@ -402,9 +402,9 @@ Because if he had managed to take the Dragon’s Blood and use it to wake the sl
 
 Sure enough, Subaru’s doubt was confirmed by Heinkel wearing a self-mocking smile.
 
-“I pulled it off that far, and then I bungled it. I got the blood all the way to Louanna’s bedroom—all that was left was to give it to her…”
+“I pulled it off that far, and then I bungled it. I got the blood all the way to Louanna’s bedroom—all that was left was to give it to her, and yet…”
 
-“…All that was left?”
+“…And yet?”
 
 “—I screwed up. The blood ended up spilling over me instead. There was no undoing it. Before I could even wipe it off, it slipped straight inside me… and I felt the worst pain of my life. Like the blood was crawling through every inch of my body, burning me whole from the inside out.”
 
@@ -414,9 +414,9 @@ After all, Subaru himself had had his body eaten away by Dragon’s Blood and ta
 
 “Bungled it, screwed up… huh.”
 
-Grasping at straws to lay hands on a national treasure, executing every step flawlessly right up to getting it, and then ruining everything with one mistake at the final moment. It was presumptuous for anyone else to even try imagining how much self-loathing that had bred.
+Grasping at straws to lay hands on a national treasure, executing every step flawlessly right up to getting it, and then ruining everything with one mistake at the final moment. It was presumptuous for anyone else to even try imagining how much disappointment in himself that had bred.
 
-“—I wish to name Heinkel Astrea-sama, a scion of the Sword Saint’s line who overcame the Dragon’s Blood he took upon himself and became an undying knight, as my knight.”
+“—I wish to name Heinkel Astrea-sama, a scion of the Sword Saint’s line who overcame the Dragon’s Blood that drenched his body and became an undying knight, as my knight.”
 
 Those had been Filore’s words when she declared she was naming Heinkel her knight, yet however she’d come by that information, the truth wasn’t nearly as glorious as the way she put it.
 
@@ -424,7 +424,7 @@ If anything, standing at the very summit of regret and self-condemnation was how
 
 “…So that’s why you didn’t die after Stoneface beat the hell out of you.”
 
-Felt’s sudden realization must have been about the injuries Heinkel had when they met back up. Looking for a similar case—another story from the Empire—there was also the matter of how he’d held out against the Cloud Dragon.
+Felt’s sudden realization must have been about what had caused the injuries Heinkel had when they met back up. Looking for a similar case—another story from the Empire—there was also the matter of how he’d held out against the Cloud Dragon.
 
 Both times he’d been battered by top-tier forces, yet Heinkel had survived.
 
@@ -462,7 +462,7 @@ A subjugation campaign that Wilhelm, then Captain of the Royal Guard, hadn’t b
 
 “I couldn’t tell a soul about the blood. So all I could do was endure until that agony faded. Shut myself up in my room without letting anyone inside… I barely remember anything from that stretch except that it felt like a nightmare. Though I’ve been having that nightmare ever since.”
 
-A nightmare, and a reality he could never escape—that was how Heinkel described it.
+A nightmare—that was what Heinkel called the reality he could never escape.
 
 Beginning from his attempt to steal the Dragon’s Blood to wake a sleeping Louanna, misfortune had knocked over House Astrea like a row of dominoes, swallowing Heinkel, Wilhelm, Theresia, and even Reinhard.
 
@@ -472,7 +472,7 @@ When the dust settled, all that remained were an ordinary man saddled with an un
 
 “————”
 
-It was a breakdown of fate so ruinous that malice behind it would almost have been a mercy.
+It was a breakdown of fate so ruinous that it would almost have been a mercy had someone contrived it.
 
 Confronted with the cruel twist of fate surrounding House Astrea, even Subaru couldn’t find words right away. Did Heinkel need consolation, encouragement, or something else?
 
@@ -536,7 +536,7 @@ Of course, it wasn’t as if he couldn’t understand why Heinkel wanted to call
 
 Hit with a line that packed quite a punch, Subaru felt his cheek twitch.
 
-Certainly, the name value of the Sword Saint title had to be enormous—so much so that it was easy to see why people said nobody in the kingdom didn’t know it.
+Certainly, the name value of the Sword Saint title had to be enormous—so much so that it was easy to see why people said there wasn’t a soul in the kingdom who didn’t know it.
 
 Yet whether Reinhard was the Sword Saint or not had nothing to do with being friends.
 
@@ -546,9 +546,9 @@ Yet whether Reinhard was the Sword Saint or not had nothing to do with being fri
 
 Handed the floor by Subaru, Felt let out a wry chuckle before picking up where he left off.
 
-Then she added, “However—”
+Then she added, “But—”
 
-“He can quit bein’ the Sword Saint all he wants, I’m not lettin’ him quit bein’ my knight. It’s not like I plan on puttin’ anyone else in as First Knight at this point. Bet right now he’s mopin’ somewhere, thinkin’ I got hit with a curse seal ’cause he wasn’t strong enough. I’m gonna smack him silly.”
+“He can quit bein’ the Sword Saint, but I’m not lettin’ him quit bein’ my knight. It’s not like I plan on puttin’ anyone else in as First Knight at this point. Bet right now he’s mopin’ somewhere, thinkin’ I got hit with a curse seal ’cause he wasn’t strong enough. I’m gonna smack him silly.”
 
 “If you do that, you’ll be the one flipping head-over-heels like Emilia-tan did, though…”
 
@@ -614,7 +614,7 @@ And if it meant setting up a chance for them to have that talk, Subaru wouldn’
 
 “So, what are you gonna do, old man?”
 
-Resting her hands on her hips and tilting her head, Felt asked Heinkel. Lacking a clear object, the question left an uncomprehending Heinkel blinking back, “Wh—what?”
+Resting her hands on her hips and tilting her head, Felt asked Heinkel. The question didn’t say what it was about, and Heinkel, still no less confused, asked back, “A—about what?”
 
 At that, Felt shrugged as if to say *good grief*.
 
@@ -626,7 +626,7 @@ At that, Felt shrugged as if to say *good grief*.
 
 By now, the very foundations of the kingdom hosting the Royal Selection were shaking, so Emilia and the others’ outrageous stunt would likely be overlooked—though worries like that could wait until later.
 
-Behind Heinkel accepting his appointment as Filore’s knight, there had naturally been his wish to wake Louanna.
+Behind Heinkel accepting his appointment as Filore’s knight, there must naturally have been his wish to wake Louanna.
 
 If that wish could be granted without relying on Filore, then would Heinkel—
 
@@ -642,11 +642,11 @@ And then—
 
 “————”
 
-“Besides, you know how Miss Filore is. If she gets it in her head to do something, she’ll march right up in front of Marcos himself. …Nobody could handle that job unless they’re fine taking a punch in her place.”
+“Besides, you know how Miss Filore is. If she gets it in her head, she’ll try to stand in even Marcos’s way. …Nobody could handle that job unless they’re fine taking a punch in her place.”
 
 “…Wait, was that actually a joke just now?”
 
-The sturdy body he’d gained against his will by taking Dragon’s Blood into himself. Putting that front and center in his declaration as a knight—perhaps it meant something had finally clicked inside Heinkel too.
+The sturdy body he’d gained against his will by being drenched in Dragon’s Blood. Putting that front and center in his declaration as a knight—perhaps it meant something had finally clicked inside Heinkel too.
 
 —As if gazing into the distance, Heinkel narrowed his eyes as he thought of Filore.
 
@@ -656,13 +656,13 @@ Then there was nothing strange about a master-retainer bond undergoing a dramati
 
 “I don’t tell anyone about my lovers’ quarrel with Emilia-tan back in the Sanctuary, either.”
 
-“With how bad you and Big Sis Emilia probably are at fightin’, I bet it dragged on forever.”
+“With how bad you and Big Sis Emilia probably are at fightin’, I bet your fights drag on forever.”
 
 “Damn, you’ve got a sharp eye. Is that the makings of a king?”
 
 In fact, he had a track record of nearly turning the villagers of Earlham, the residents of the Sanctuary, and Otto besides into rabbit food because of that fight, so Felt’s insight was truly something.
 
-“…By the way, if word got out about me stealing Dragon’s Blood like I told you, I’d be arrested on the spot, and Miss Filore would be knocked out of the Selection without lifting a finger.”
+“…By the way, if word got out about me stealing Dragon’s Blood like I told you, I’d be arrested on the spot, and you could knock Miss Filore out of the Selection without lifting a finger.”
 
 “No way I’d do that after this conversation! What we just talked about stays locked away in my head. Oh, wait—just one thing I wanna ask. How much does Reinhard know?”
 
@@ -672,11 +672,11 @@ In fact, he had a track record of nearly turning the villagers of Earlham, the r
 
 “…Say whatever you want, I’ll never accept the existence of the Divine Protection of the Sword Saint.”
 
-When two sides couldn’t see eye to eye on that, you couldn’t exactly call it mere stubbornness.
+When two sides couldn’t see eye to eye on that, you probably couldn’t put it down to the other side’s stubbornness.
 
-Still, Heinkel had said it was the Divine Protection of the Sword Saint he couldn’t abide—not Reinhard himself. For Subaru at least, that felt like a huge step forward in understanding him.
+Still, Heinkel had said it was the Divine Protection of the Sword Saint he wouldn’t accept—not Reinhard himself. For Subaru at least, that felt like a huge step forward in understanding him.
 
-Because it meant he didn’t have to carelessly keep hating someone.
+Because it meant he didn’t have to go on thoughtlessly hating someone.
 
 “————”
 
@@ -692,9 +692,9 @@ Called out to from up the stairs, Subaru and Felt turned around.
 
 Looking up, they saw Crusch walking down toward them with one hand raised lightly, her long green hair swaying. Reaching the landing, she gave the three of them a small bow.
 
-“Forgive me. Were you in the middle of a conversation?”
+“I’m sorry. Were you in the middle of a conversation?”
 
-“No, we just wrapped up—your timing couldn’t be better. Looking at you, did you come searching for us to call us over?”
+“No, we just wrapped up—your timing couldn’t be better. From the look of it, you came to find us and call us over?”
 
 “Yes. Well, actually, Silver Fox told me to bring only Subaru-sama, though…”
 
@@ -716,7 +716,7 @@ With how accurate that Subaru-emulation of hers was, she’d surely put herself 
 
 Left in charge by Felt with a casual wave of her hand, Heinkel looked as though he hesitated for a split second over how to respond.
 
-Thinking calmly about it, the results of Heinkel’s actions were the whole root of the confusion surrounding Felt and Filore and the suspicion over the kidnapped princess—so having Felt entrust Filore to him had to leave Heinkel with pretty complicated feelings.
+Thinking calmly about it, the results of Heinkel’s actions were the cause of the confusion surrounding Felt and Filore, each suspected of being the kidnapped princess—so having Felt entrust Filore to him had to leave Heinkel with pretty complicated feelings.
 
 “With Felt, she’s probably doing it on purpose, huh.”
 
@@ -734,13 +734,13 @@ Then, once Heinkel was out of sight—
 
 If Crusch, who knew none of the circumstances, saw it that way through her Divine Protection of Wind Indication, then maybe that talk really had lifted a little weight off Heinkel’s shoulders.
 
-It could have turned into an unexpected stray-bullet disaster, yet in the end, Subaru figured he ought to consider being dragged along by Felt the right call.
+It could easily have ended with him as unexpected collateral damage, yet in the end, Subaru figured he ought to consider being dragged along by Felt the right call.
 
 “—Relieved, huh.”
 
 Meanwhile, beside Subaru as he thought that, Felt looked strangely thoughtful.
 
-Perhaps, as far as Felt was concerned, she’d meant to thoroughly corner Heinkel to make up for everything Reinhard had been put through, so she felt unsatisfied.
+Perhaps, as far as Felt was concerned, she’d meant to thoroughly corner Heinkel to make up for all the abuse that had been hurled at Reinhard, so she felt unsatisfied.
 
 Almost immediately, however, Felt seemed to switch gears, leaning in to peer at Crusch’s face as she said, “So—”
 
@@ -748,7 +748,7 @@ Almost immediately, however, Felt seemed to switch gears, leaning in to peer at 
 
 “—Yes.”
 
-At that question, Crusch’s expression tightened, a crisp, earnest resolve settling into her gaze. Sensing that shift in the air, tension unconsciously ran through Subaru’s and Felt’s shoulders as well.
+At that question, Crusch’s expression tightened, a crisp, earnest resolve settling into her gaze. With that shift in the air, tension unconsciously ran through Subaru’s and Felt’s shoulders as well.
 
 Meeting their eyes with her single amber eye, Crusch spoke.
 

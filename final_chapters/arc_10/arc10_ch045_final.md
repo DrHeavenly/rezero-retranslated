@@ -20,7 +20,7 @@ Subaru pulled a bitter face at the confirmed fact, while Felt herself merely cli
 
 On the other hand, Filore—despite sharing their predicament—couldn’t accept that her own circumstances were different.
 
-Her red eyes wavered at Ferris’s answer as she patted the arm of Heinkel beside her and kicked at his shins, earning a halfhearted protest from the man himself.
+Her red eyes wavered at Ferris’s answer as she swatted the arm of Heinkel beside her and kicked at his shins, earning a halfhearted protest from the man himself.
 
 The sheer unexpectedness of that exchange rivaled the shock Subaru had felt when he first heard the two of them were master and knight. From the look of things, Heinkel was being led around by the nose by Filore’s free-spirited ways.
 
@@ -44,7 +44,7 @@ Nodding at Subaru and Beatrice’s conclusion, Russell prompted Marcos. At that 
 
 Russell raised a single finger as he answered Felt, and a ripple of unease spread across the terrace.
 
-Even Subaru could easily imagine how bad remote curse-seal carving was. In fact, starting with Emilia collapsing the moment she touched Subaru, a curse seal imposed a prohibition backed by a heavy penalty. Precisely because of that potency, carving one normally required clearing steep prerequisites.
+Even Subaru could imagine how bad remote curse-seal carving was. In fact, as Emilia collapsing on contact with Subaru showed, a curse seal imposed a prohibition backed by a heavy penalty. And in proportion to that potency, carving one required clearing prerequisites to match.
 
 And yet, for someone to ignore all that and slap curse seals on people however they pleased—
 
@@ -60,27 +60,27 @@ Amid the group growing grave over such lawlessness, Melty declared it in a tone 
 
 “I don’t know specifically who, not down to the individual. Still, the Beloved Children are a gathering of people with abnormal abilities who can pull off things like that, so surely…”
 
-“Um, might I ask a question? Duchess Karsten brought it up a moment ago too, but could I ask what the Beloved Children actually are? For the time being, it sounded like she was asking about someone unsavory, so I answered with the vibe of ‘no, I’m nothing like that,’ only…”
+“Um, might I ask a question? Duchess Karsten brought it up a moment ago too, but could I ask what the Beloved Children actually are? It sounded like I was being asked about someone unsavory, so for the time being I just answered with an air of ‘no, I’m nothing like that,’ but…”
 
 “It’s an important point, but you’re being far too blunt, Miss Filore…”
 
 Apparently possessing at least a sense of embarrassment—or an awareness of things that were awkward to bring up—Filore broached the subject timidly, only for Heinkel to cover his forehead with a hand and cut in.
 
-Naturally enough, having just reunited, there was a massive information gap between Subaru’s group, who had been working with the Six Tongues, and the escapees who had spent two months in the Royal Capital. Even to discuss and investigate the curse seals, bridging that gap in knowledge had to come first—just as Subaru thought so.
+Naturally enough, since they had only just joined up, there was a massive information gap between Subaru’s group, who had been working with the Six Tongues, and the escapees who had spent two months in the Royal Capital. Even to discuss and theorize about the curse seals, bridging that gap in knowledge had to come first—that was what Subaru was thinking when it happened.
 
-“—Thank goodness. Everyone’s right here.”
+“—Thank goodness. So this is where everyone was.”
 
-All of a sudden, the door linking the terrace to the castle’s interior opened, and a celestial beauty peeked out. Her violet-blue eyes blinked rapidly, the corners of her eyes softening in relief—an angel. No, Emilia, who was supposed to be asleep.
+All of a sudden, the door linking the terrace to the castle’s interior opened, and a celestial beauty peeked out. Violet-blue eyes blinking, their corners softened in relief—an angel. No, Emilia, who was supposed to be asleep.
 
 Having woken up in an unfamiliar place and slipped out of the room with her trademark decisiveness, she must have followed the presence of their conversation all the way to the terrace.
 
-Ferris had said she’d need two or three hours to wake up, yet what astonishing recovery.
+Ferris had said she’d need two or three hours to wake up, but her powers of recovery were astonishing.
 
 “Emi—”
 
 About to call out her name, Subaru hastily clapped a hand over his own mouth. Swallowing his voice with a stifled gasp, he barely restrained the urge to rush over.
 
-He couldn’t let his own rashness make Emilia suffer like she just had—
+He couldn’t let his own rashness make Emilia suffer again like she just had—
 
 “When I woke up, I was in a place I didn’t know. Nobody was there, so I was reaaally worried… Oh, Subaru! So it really wasn’t a dream! I’m relieved to see—ow-ow-ow-ow-ow!”
 
@@ -102,7 +102,7 @@ Leaving Emilia to Filore, Ferris, and Ram, who rushed to her side first, Subaru�
 
 Behind the biggest man here, Subaru ought to stay completely out of Emilia’s line of sight.
 
-“Seriously, though… We weren’t even touching, we were three meters apart.”
+“Seriously, though… Forget touching, we were a good three meters apart.”
 
 “From the look of that, even holding a conversation between Emilia and Subaru is going to be tough, in fact. …Betty might genuinely have no choice but to serve as a carrier Great Spirit, I suppose.”
 
@@ -110,13 +110,13 @@ Keeping their voices down so no harm could possibly reach Emilia, Subaru and Bea
 
 Still, seeing the sheer enforcement power of the curse seal’s prohibition all over again left him speechless at its malice. They’d finally been reunited, and they couldn’t even look each other in the face and talk—could any torture be crueler than this?
 
-“…A curse seal? And that’s why my chest hurts so tightly whenever I try to talk to Subaru?”
+“…A curse seal? And that’s why my chest squeezes so tight it hurts whenever I try to talk to Subaru?”
 
-Beyond the frustrated Subaru, there came the sound of Emilia—still carrying the lingering ache in her breath—listening to what had happened to her and slowly rising to her feet.
+Beyond Marcos, the frustrated Subaru could sense Emilia—the pain still lingering in her breath—hearing what had happened to her and slowly rising to her feet.
 
 She stepped forward until she stood facing them across several meters, with Marcos between them.
 
-“…Subaru, you don’t have to answer, since it’ll make you worry. Is your body all right?”
+“…Subaru, you don’t have to answer, since I’d only make you worry. Is your body all right?”
 
 “————”
 
@@ -142,7 +142,7 @@ Of course, he had no intention whatsoever of testing anything like that on Emili
 
 “For the sake of emergencies, probing the exact threshold where the curse seal activates might be a viable approach.”
 
-“Stop that, Russell. Before the Beloved Children ever enter the picture, you will make enemies of everyone here. If it is me, I do not mind standing as a wall between the two of them anytime.”
+“Stop that, Russell. Before the Beloved Children ever enter the picture, you will make enemies of everyone here. For my part, I am willing to stand as a wall between the two of them at any time.”
 
 “I shall take that advice to heart. After all, I would prefer to rely on you for other roles.”
 
@@ -164,11 +164,11 @@ With that, she gave the final stamp of approval to satisfy the ever-suspicious R
 
 ***
 
-—The discussion moved from the terrace to the control room housing the Sky-Control Orb.
+—The discussion continued, moving from the terrace to the control room housing the Sky-Control Orb.
 
 There, they shared the existence of the Beloved Children, whom the Six Tongues had been fighting in the shadows, along with how they had acquired Castle Kugelschreiber. Meanwhile, the escapees from the castle recounted how the Royal Castle was being controlled and the state of affairs inside the Royal Capital, until—
 
-“—The Sin Archbishop of Lust, huh. Makes sense once you hear it, I guess, but as usual, the Witch Cult never does a damn thing worth a lick of good…”
+“—The Sin Archbishop of Lust, huh. Makes sense once you hear it, I guess, but as usual, those Witch Cult bastards seriously never do a damn thing worth a lick of good…”
 
 The sigh Felt let out once the story wrapped up spoke the flat honest consensus of everyone present.
 
@@ -176,9 +176,9 @@ Emilia and Felt in particular—who knew the nightmare of Priestella firsthand�
 
 “…Um, could I have a moment?”
 
-While everyone sat with that sour taste in their mouths, Filore suddenly raised a hand. Drawing every gaze to herself, she clenched that raised hand into a tight fist.
+While that conclusion left a sour taste in everyone’s mouth, Filore suddenly raised a hand. Drawing every gaze to herself, she clenched that raised hand into a tight fist.
 
-“That Sin Archbishop is an utterly unforgivable villain, and I think she’s a complete scoundrel too, believe me—but setting that aside, may I talk about Emilia’s and Felt’s curse seals? About those seals… couldn’t my sacrament do the trick?”
+“That Sin Archbishop is an utterly unforgivable villain, and believe me, I’m thinking ‘curse her!’ too—but setting that aside, may I talk about Emilia’s and Felt’s curse seals? About those seals… couldn’t my sacrament do the trick?”
 
 “Huh? Filore, can you do something about them?!”
 
@@ -198,7 +198,7 @@ Sandwiched between Emilia, eyes sparkling with hope, and Beatrice acting as Suba
 
 By prefacing it with “I’m not really supposed to talk about this,” she apparently kept up appearances as the Saint while letting the Church of the Divine Dragon’s closely guarded secret right out the door. In fact, like a child who’d been dying to spill it, Filore leaned forward eagerly with an “And so, and so!”
 
-“About the sacrament—it’s neither magic nor Spirit Arts. It’s a miraculous power brought about by faith in the Church of the Divine Dragon, and its effect is to restore the body of someone who is injured or afflicted by illness to the state in which that person is healthiest… something like that.”
+“About the sacrament—it’s neither magic nor Spirit Arts. It’s a miraculous power brought about by faith in the Church of the Divine Dragon, and its effect is to adjust the body of someone who is injured or afflicted by illness into the state in which that person is healthiest… something like that.”
 
 “Their healthiest state? How’s that different from healing magic—in fact?”
 
@@ -206,7 +206,7 @@ By prefacing it with “I’m not really supposed to talk about this,” she app
 
 “…From what I’ve seen, it’s different, and I think it’s true that it isn’t magic either.”
 
-Lacking confidence on her own information alone, Filore nodded with a triumphant “Right?!” at Ferris’s reply, recovering her momentum if nothing else.
+Not quite confident on the strength of her own information alone, Filore nodded with a triumphant “Right?!” at Ferris’s reply, recovering her momentum if nothing else.
 
 Still, even with Ferris’s confirmation, the difference from healing magic remained hard to grasp. Wasn’t “their healthiest state” basically just restoring someone’s HP to max?
 
@@ -214,13 +214,13 @@ Still, even with Ferris’s confirmation, the difference from healing magic rema
 
 “Well, fair point…—I suppose.”
 
-“Yes, that’s right. And that was my miscalculation, too. Please allow me to say I’m sorry, Duchess Karsten.”
+“Yes, that’s right. And that was also a miscalculation on my part. Please allow me to say I’m sorry, Duchess Karsten.”
 
 “An apology to me? From you, Filore-sama?”
 
 Crusch looked startled at being singled out, and Filore fixed her gaze on Crusch’s eyepatch-covered left eye.
 
-“The Dragon’s Eye dwelling in your left eye is surely the result of the sacrament trying to arrange your body—which was being eroded by the Dragon’s Blood—into its best possible state. It reshaped the Dragon’s Blood that was doing harm into a form that wouldn’t do harm, and so…”
+“The Dragon’s Eye dwelling in your left eye is, I think, surely the result of the sacrament trying to adjust your body—which was being eroded by the Dragon’s Blood—into its best possible state. It adjusted the Dragon’s Blood that was doing harm into a form that wouldn’t do harm, and so…”
 
 “My left eye became the Dragon’s Eye…”
 
@@ -246,7 +246,7 @@ Her red eyes misting faintly, Filore dabbed at the corner of one eye with a fing
 
 “Then… Crusch, thank you. Once again, I’m so glad you’re safe.”
 
-Pulled straight into a tight hug from the front, Crusch looked momentarily taken aback. Almost at once, however, her expression softened, and she gently stroked the back of Filore clinging to her.
+Pulled straight into a tight hug from the front, Crusch looked momentarily taken aback. Almost at once, however, her expression softened, and she gently stroked Filore’s back as Filore held her.
 
 Considering the turmoil her camp had gone through over Filore’s intervention, Crusch’s refusal to pin the blame outward was almost too noble. So much so that Ferris, who’d been wearing a difficult expression at her answer, shot a fierce glare right back at Subaru when he stole a glance at Ferris’s profile.
 
@@ -262,13 +262,13 @@ Helped along by Melty’s running commentary, Filore cried out in exasperation.
 
 It had already been explained that Melty and Black Hound were former Beloved Children who had originally been affiliated with the Church of the Divine Dragon, yet that couldn’t erase the awkwardness of having a total stranger know one’s personal history. Subaru understood that feeling all too well.
 
-Though in his case, it had nothing to do with amnesia—it was probably the sensation most people got whenever they dealt with a Return by Death–using Subaru.
+Though when it came to this, it might not be a matter of whether someone had experienced amnesia—it might be the sensation most people got whenever they dealt with a Return by Death–using Subaru.
 
 “…So, what’s the actual verdict? Argyle, Fellow, the Great Spirit over there—what do the folks who know this stuff think?”
 
-Having listened up to that point, it was surprisingly Heinkel who pressed for specifics. —No, he was Filore’s knight now, so it wasn’t really surprising at all. Wanting to know in detail whether his lady’s power could be of use in this situation was only natural.
+Once they had talked that far, it was, surprisingly, Heinkel who pressed for specifics. —No, he was Filore’s knight now, so it wasn’t really surprising at all. Wanting to discuss in detail whether his lady’s power could be of use in this situation was only natural.
 
-Prompted by him, Beatrice, Ferris, and Russell exchanged glances—
+And in fact, prompted by him, Beatrice, Ferris, and Russell exchanged glances—
 
 “—It is not a plan I can readily endorse.”
 
@@ -284,13 +284,13 @@ Faced with the three of them weighing in from their respective areas of expertis
 
 Truth be told, judging from what they’d heard of the sacrament’s effects so far, whether it could serve as a silver bullet against a curse seal seemed pretty dicey. Hearing that it had treated Heinkel’s wounds made it sound similar to healing magic, yet the change wrought on Crusch’s body was something altogether different.
 
-It had remade the harmful Dragon’s Blood in her body into something that wasn’t harmful. —If overcoming and evolving it like that was what the sacrament had brought about in Crusch, then…
+It had remade the harmful Dragon’s Blood in her body into something that wasn’t harmful. —If what the sacrament had brought about in Crusch’s body was something that ought to be called overcoming and evolution, then…
 
 “That means there’s even a chance that to render the curse seal harmless, Emilia could end up with some nonsensical body like a full-body curse-seal person—I suppose.”
 
 “A-A full-body curse-seal person…?! Emilia, I’m so sorry, I…”
 
-“No, don’t apologize. It’s not your fault, Filore. …Even though it’s reaaally too bad we can’t do something about the curse seal right away.”
+“No, don’t apologize. It’s not your fault, Filore. …It is reaaally too bad, though, that we can’t do something about the curse seal right away.”
 
 “————”
 
@@ -308,15 +308,15 @@ Sensing that pause, Filore raised her hand with a “Sorry to keep interrupting,
 
 “It pains me terribly to say this right on the heels of all that, only… I’m about—just about—at the end of my stamina, or rather, dizzy as dizzy can be…”
 
-“No wonder. Not only Filore-sama, but Emilia-sama and Felt-sama as well must have had no peace of mind for the three days since leaving the castle. —Russell, the rooms.”
+“No wonder. Not only Filore-sama, but Emilia-sama and Felt-sama as well must have had no peace of mind for the three days since leaving the castle. —Russell, what about rooms?”
 
-“At present, we have scarcely even taken inventory of the place. As things stand, I would defer to the judgment of Librarian, who holds the position closest to the castle’s mistress.”
+“At present, we have not even managed to take proper possession of the place. As things stand, I would defer to the judgment of Librarian, who holds the position closest to the castle’s mistress.”
 
 “…If it’s just to rest, the room Crusch-sama and Emilia-sama took turns using should be good. That one’s been properly cleaned.”
 
 Spurred by Filore’s candid admission that she’d hit her limit, the meeting drew to a temporary close.
 
-Come to think of it, Subaru’s group had been on the move almost nonstop for a full day ever since boarding Castle Kugelschreiber, so they were close to their own physical limits too.
+Now that he considered it calmly, Subaru’s group had been on the move almost nonstop for a full day ever since boarding Castle Kugelschreiber, so they were close to their own physical limits too.
 
 “I did get a hole punched in my back and lost a fair bit of blood, too…—I suppose. Now then, let’s assign rooms starting with the ones that looked decent when we glanced around, in fact.”
 
@@ -324,7 +324,7 @@ Admiring Beatrice’s reliability as she pivoted straight from acting as Subaru�
 
 Right beside him stood Marcos’s thick, towering frame—and beyond it was Emilia.
 
-Even with the distance kept for safety and the painstaking positioning to stay out of each other’s sight, he could still feel her presence, and it chafed at the bottom of his heart.
+Even with the distance kept for safety and the painstaking positioning to stay out of each other’s sight, he could still feel her presence, and it frustrated him from the bottom of his heart.
 
 Still—
 
@@ -336,7 +336,7 @@ Still—
 
 “————”
 
-He was too terrified to answer those words—not even a nod or a hand signal. Even so, the realization that she believed in him warmed his chest through and through, and Subaru swore silently in his heart.
+He was too terrified to respond to those words, not just with an answer, of course, but even with a nod or a hand signal. Even so, the realization that she believed in him warmed his chest through and through, and Subaru swore silently in his heart.
 
 No matter what, no matter what—I’m going to save you.
 
@@ -346,21 +346,21 @@ No matter what, no matter what—I’m going to save you.
 
 “Not at all. Nothing pleases me more than this bulk of mine being of use.”
 
-And he also thought that for someone who’d barely ever talked to him—and who was part of a best-buddies triangle with Roswaal and Russell—Marcos was an extraordinarily decent guy.
+He also thought that Marcos, whom he’d never talked to all that much, was an extraordinarily decent guy for someone in a best-buddies triangle with Roswaal and Russell.
 
 ***
 
 “—For now, Betty will stay by Emilia’s side, I suppose. If anything happens, call for Betty right away… truly right away, without the slightest hesitation, at the top of your lungs, in fact.”
 
-With that, Beatrice disappeared into the guest room with the resting group to stay beside an uneasy Emilia.
+With that, Beatrice disappeared into the guest room with the resting group to stay beside Emilia, who was uneasy over the curse seal.
 
 Not only was he cut off from refilling his Emiliase, he’d been put on hold for Beatromin too, which left him restless—yet right now, keeping Emilia safe was top priority, so he’d just have to swallow his tears and bear it.
 
-Fortunately, Ram and Filore cared deeply about Emilia as well, so they’d just have to make up for the missing Subarulin. Speaking of the resting group, another thing that had left an impression was the way Melty treated Filore.
+Fortunately, Ram and Filore cared deeply about Emilia as well, so there was nothing for it but to have them make up for her Subarulin deficiency. Speaking of the resting group, another thing that had left an impression was the way Melty treated Filore.
 
 “Filore, you didn’t cause everyone any trouble, did you? You’ve always been the type to move before you think, so I was worried!”
 
-“I appreciate your concern, truly, but are you my older sister?! My older sister, I wonder?! Wait, I’m Felt’s older sister! Does that make me the middle sister?!”
+“I appreciate your concern, truly, but are you my older sister?! Is that it, my older sister?! But I’m Felt’s older sister! Does that make me the middle sister?!”
 
 “There you go again, blurting things out on pure impulse… Honestly, you haven’t changed a bit.”
 
@@ -376,9 +376,9 @@ Though there wasn’t much left to aim that hatred at anymore.
 
 “Lye died at the Pleiades Watchtower, Roy died in the Royal Capital, and still none of what they ate came back… I really don’t wanna lean on Spica, though.”
 
-Spica, who had stayed behind in the Vollachian Empire to help clear out the corpse soldiers left behind by the Great Disaster. Having already affirmed her using the Authority of Gluttony when she had no other choice, it was probably a bit late for Subaru to say he didn’t want to expect that of Spica now.
+Spica, who had stayed behind in the Vollachian Empire to help clear out the corpse soldiers left behind by the Great Disaster. Since Subaru had already affirmed her using the Authority of Gluttony when she had no other choice, he would probably be told it was a bit late to say he wasn’t counting on Spica for that.
 
-Still, if at all possible, once those unavoidable circumstances were gone, he wanted Spica to seal away the Authority and find a new way to live. —Feeling that way, bringing a brand-new unavoidable circumstance to her doorstep was a prospect that filled Subaru with no end of hesitation.
+Still, if at all possible, once those unavoidable circumstances were gone, he wanted Spica to seal away the Authority and find a new way to live. —Since he felt that way, bringing the next unavoidable circumstance to her doorstep was a prospect that filled Subaru with no end of hesitation.
 
 “Course, if there’s really no other way, I’ll have to ask… and with even Roy dead, the odds of that are shooting up fast…”
 
@@ -402,15 +402,15 @@ Naturally, he’d assumed Felt was resting with Emilia and the others.
 
 “…Bathroom? The layout’s kinda confusing, huh. Need a guide?”
 
-“No matter how long I’ve known you, Big Bro, I ain’t just gonna say ‘Sure, lead the way.’ Besides, I ain’t lookin’ for a bathroom. Different business. Different business.”
+“Close as we are, Big Bro, I still ain’t gonna just casually say ‘Sure, lead the way.’ Besides, I ain’t lookin’ for a bathroom. Different business. Different business.”
 
 “Different business? You’ve gotta be exhausted too.”
 
 “Ain’t denyin’ it, but everything’s got priorities, don’t it.”
 
-Giving her slender shoulders a small shrug, Felt answered with brazen composure. Feeling a real big-shot presence in that unchanging steadiness of hers, Subaru felt an oddly out-of-place surge of pride.
+Giving her slender shoulders a small shrug, Felt answered with brazen composure. Seeing a real big-shot presence in that unchanging steadiness of hers, Subaru felt a surge of gladness, out of place though it was.
 
-Sensing it, Felt tilted her head suspiciously with a “Huh?”
+Sensing it, Felt tilted her head quizzically with a “Huh?”
 
 “What’s with that face? Grinnin’ out of nowhere—you’re creepin’ me out.”
 
@@ -422,7 +422,7 @@ Sensing it, Felt tilted her head suspiciously with a “Huh?”
 
 Smiling wryly at the ferocity of a kitten baring its teeth, Subaru steered the topic back. At his question, Felt let her red eyes drift aside just a fraction.
 
-“Uh—well, guess Big Bro’s fine. Good timin’, too. Come with me.”
+“Uh—well, guess it’s fine if it’s you, Big Bro. Good timin’, too. Come with me.”
 
 “—? That’s rare. Just so you know, dragging me along is literally only good for a meat shield.”
 
@@ -470,19 +470,19 @@ Still, how much teasing did she think Subaru had endured over that disreputable 
 
 “Wait a sec? Am I actually winning here? Or have I just gone numb to the pain of my wounded pride…?”
 
-“Don’t suddenly snap back to reality, it’s creepy. …Oh right, I wanted to ask this too. How’s Big Sis Crusch doin’? She was fightin’ with Cat-Ears, wasn’t she?”
+“Don’t suddenly snap back to reality, it’s scary. …Oh right, I wanted to ask this too. How’s Big Sis Crusch doin’? She was fightin’ with Cat-Ears, wasn’t she?”
 
-“Things over there are in a lull, I guess. Still, it’s in a much better place than it was for a while. Now that Emilia-tan and you have joined up with us, I’m counting on you guys to look out for Ferris. I’ll try talking to Crusch-san myself somehow.”
+“Things over there are holding steady for now, I guess. Still, it’s in a much better place than it was for a while. Now that Emilia-tan and you have joined up with us, I’m counting on you guys to look out for Ferris. I’ll try talking to Crusch-san myself somehow.”
 
 “…Normally, ain’t that backwards? You’re the one talkin’ to Big Sis Crusch?”
 
 “Well, Ferris is usually in a bad mood whenever I try talking to him.”
 
-Clearly, Operation Melty’s Betrayal had rubbed his nerves raw in a big way. Telling the full story would probably make enemies beyond just Ferris, so Subaru was keeping his mouth zipped around Emilia and the others too. He hadn’t even told Beatrice, and he intended to take it to his grave.
+Sure enough, Operation Melty’s Betrayal seemed to have rubbed his nerves raw in a big way. Telling the full story would probably make enemies beyond just Ferris, so Subaru was keeping his mouth zipped around Emilia and the others too. He hadn’t even told Beatrice, and he intended to take it to his grave.
 
 In any case—
 
-“Pretty sure the reason Cat-Ears is in a bad mood is that exact way of thinkin’ of yours, Big Bro…”
+“Got a feelin’ the reason Cat-Ears is in a bad mood is that exact way of thinkin’ of yours, Big Bro…”
 
 “Meaning what, exactly?”
 
@@ -542,10 +542,10 @@ Further down the corridor, stepping out from around the corner, was a man with r
 
 “You two…”
 
-Felt jutted her chin sarcastically, and the man who scowled at the gesture was the one person in this entire castle whom even Subaru struggled to figure out how to approach—Heinkel.
+Felt jutted her chin sarcastically, and the man who scowled at the gesture was, above anyone else in this castle, the person Subaru too was unsure how to deal with and couldn’t help being awkward around—Heinkel.
 
 At Heinkel’s bitter expression, Felt flashed her snaggletooth in a grin with a “Heh.”
 
 “A flyin’ castle’s just about ideal, ain’t it. Nowhere left to run. —Come have a word with us for a minute, old man.”
 
-Smoothly roping Subaru into her scheme as an accomplice, she invited the man she’d been looking for to a ferocious little chat.
+Smoothly roping Subaru into her scheme as an accomplice, she ferociously invited the man she’d been looking for to have a chat.

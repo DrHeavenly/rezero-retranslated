@@ -8,13 +8,13 @@ Following Melty’s and Black Hound’s rapid-fire declarations of resolve, Suba
 
 “For the time being, I have stationed the castle above the clouds. Between raising it to its altitude limit and the effect of *recognition inhibition*, we should be able to buy ourselves some time. In the interim, we will settle our next move and course of action. Is that acceptable?”
 
-So reasoned Russell, having lifted his hands from the black sphere that piloted the castle—the Sky-Control Orb—and brought Castle Kugelschreiber to a halt in mid-sky. For the record, Subaru had pushed to call the sphere the Orb-Wheel, only for Beatrice to shoot him down on the grounds that it already had an official name.
+So reasoned Russell, having lifted his hands from the black sphere used to pilot the castle—the Sky-Control Orb—and brought Castle Kugelschreiber to a halt in mid-sky. For the record, Subaru had pushed to call the sphere the Orb-Wheel, only for Beatrice to shoot him down on the grounds that it already had an official name.
 
 “I would like to take Subaru’s side, but I cannot ignore a name Mother gave it first, in fact. Betty will tell you all sorts of things about this castle later, I suppose.”
 
-“Promise. Come to think of it, picking up what you left behind here kinda got swept under the rug too.”
+“Promise. Come to think of it, picking up what you left behind here kinda got lost in the shuffle too.”
 
-In the first place, before the Beloved Children had attacked, Subaru and the others had been on their way to retrieve something Beatrice had left behind in the castle four hundred years ago. A gift from her mother, she’d said—which meant they definitely had to get it back into Beatrice’s hands.
+In the first place, before the Beloved Children had attacked, Subaru and the others had been on their way to retrieve something Beatrice had left behind in the castle four hundred years ago. A gift from her mother, she’d said—and they had to see that safely back in Beatrice’s hands, too.
 
 And to do that—
 
@@ -26,11 +26,11 @@ And to do that—
 
 “Hmm. I understand he is someone close to you, yet I must say it is a bad habit to bring up Roswaal to judge me at every turn. Librarian, doing so may cause you to misjudge the true nature of things.”
 
-“W-w-what a thing to say, in fact…!”
+“H-h-how can this be, in fact…!”
 
 Having it pointed out, Beatrice looked back on her own words and went pale with shock.
 
-Subaru had figured she was doing it on purpose, but apparently it had been completely unconscious. Patting the head of Beatrice—frozen solid at realizing how constantly she’d been thinking of the absent Roswaal—Subaru sharpened his voice. “Russell-san.”
+Subaru had figured she was doing it on purpose, but apparently it had been unconscious. Patting the head of Beatrice—frozen solid at realizing how constantly she’d been thinking of the absent Roswaal—Subaru sharpened his voice. “Russell-san.”
 
 “—Silver Fox, please. Even with no one else present, you should not let your guard down.”
 
@@ -40,9 +40,9 @@ Subaru had figured she was doing it on purpose, but apparently it had been compl
 
 “I heard going straight to the boss is a life-or-death move for them. It’s not like I’m being used or anything.”
 
-“I see—wise of them. Still, both White Sheep and Black Hound had their curse seals engraved with full knowledge of the risks. Raising objections after the fact is rather out of line.”
+“I see. Wise of them. —Still, both White Sheep and Black Hound had their curse seals engraved with full knowledge of the risks. Raising objections after the fact is rather out of line.”
 
-“Keeping them from spilling secrets, fine, I can swallow that much. Gagging them from talking back is going way too far. Whether it’s a dictator or a one-man CEO, if the guy at the top blows the steering, it’s game over… If a whole country’s riding on it, you could afford to be a little more careful.”
+“Keeping them from spilling secrets, fine, I can swallow that much. Gagging them so they can’t even object is going way too far. Whether it’s a dictator or a one-man CEO, if the guy at the top blows the steering, it’s game over… If a whole country’s riding on it, you could stand to be more careful.”
 
 “Careful, you say. —I am under the impression that I am being as careful as humanly possible.”
 
@@ -52,7 +52,7 @@ Something in the tangled shade of emotion beneath that murmur caught at Subaru, 
 
 “Those two… White Sheep and Black Hound are fundamentally inclined toward goodness. I could easily imagine that, given enough time together, they would warm up to you. And once they did, that you would take their side as well. It comes as no surprise.”
 
-“So what, Russell-san thinks of himself as more on the villain side, so we can’t get along?”
+“So you see yourself as more on the villain side, Russell-san, and that’s why we can’t get along?”
 
 “No, I do not consider myself a villain. —If pressed, I would say I am nothing.”
 
@@ -66,7 +66,7 @@ It was eerie, sure, but Crusch and Ferris were already using the decent guest ro
 
 Scanning the room without a trace of emotion, Russell went on without meeting Subaru’s eyes.
 
-“Originally, fearing a bird-letter might fail to arrive, I dispatched several. The one who tipped you off was Black Hound, no doubt. It comes quite close to violating the terms of the curse seal, though… neither of those two was ever in a position of sworn loyalty to the Kingdom to begin with. A slight slipping through the cracks is within expectations.”
+“From the outset, several bird-letters are sent, out of concern that one might fail to arrive. The one who tipped you off was Black Hound, no doubt. It was a move right on the very edge of violating the terms of the curse seal, though… neither of those two was ever in a position of sworn loyalty to the Kingdom to begin with. A certain amount of slipping through loopholes is within expectations.”
 
 “Since you already know, I’ll fess up—Black Hound said he peeked at a bird-letter. …If it’s an important report, doesn’t sending a bunch of them just raise the risk?”
 
@@ -84,11 +84,11 @@ Still, just as Russell said, he must have been skating right on the edge.
 
 “Their entire body is wracked by unbearable agony. Should they leak a secret that must not be revealed, not even their life is spared. By adhering to these rules… these regulations, we have held our ground against the Beloved Children.”
 
-“So because you’ve been soaking in that world, Russell-san doesn’t bat an eye no matter what happens to anyone? That’s why you call yourself nothing? Come on, a human heart isn’t that simple.”
+“So because you’re steeped in all that, you don’t bat an eye no matter what happens to anyone, Russell-san? That’s why you call yourself nothing? Come on, a human heart isn’t that simple.”
 
 That’s right. The human heart wasn’t some convenient tool that stopped cracking just because you decided that was how you’d be.
 
-Even people with values utterly beyond ordinary comprehension—like the Sin Archbishops or the Witches—couldn’t escape being bound by their own hearts.
+Even people with values utterly beyond ordinary comprehension—like the Sin Archbishops or the Witches—surely couldn’t escape being bound by their own hearts.
 
 And yet—
 
@@ -96,7 +96,7 @@ And yet—
 
 “A mechanism… you’re saying you’re a slave to a system?”
 
-“I do not ask for sympathy. Nor for understanding. When two paths are weighed against each other within me, the one of greater value is chosen. That is the one unerring compass I possess.”
+“I do not ask for sympathy. Nor for understanding. When two paths are weighed against each other within me, the one of greater value is chosen. That is the sure compass I have within me.”
 
 “…And that’s your excuse for hiding what happened to Emilia and the others?”
 
@@ -104,7 +104,7 @@ And yet—
 
 Subaru felt a deep, wide line being drawn between them.
 
-He didn’t think Russell was trying to blow smoke in his eyes with hollow, inscrutable logic. In his own way, Russell was probably dealing with them in complete sincerity. It was just that, as the man himself admitted, his standards of judgment were vastly different from Subaru’s.
+He didn’t think Russell was trying to blow smoke in his eyes with hollow, inscrutable logic. Russell was probably treating them with his own kind of sincerity. It was just that, as the man himself admitted, his standards of judgment were vastly different from theirs.
 
 Position and circumstance did a lot to shape who a person became. Still, even more than his post as head of the Six Tongues, the biggest factor defining Russell’s way of being had to be the Divine Protection of Appraisal.
 
@@ -112,9 +112,9 @@ Position and circumstance did a lot to shape who a person became. Still, even mo
 
 That had come up in passing during an earlier chat with Russell.
 
-Hearing it had left Subaru with pretty complicated feelings—because he’d been guessing that Hoshin, the founder of the Kararagi City-States, was another otherworlder summoned here just like himself. If Hoshin was a *Divine Protection holder*, though, that theory got awfully shaky.
+Hearing it had left Subaru with pretty complicated feelings—because he’d been guessing that Hoshin, the founder of the Kararagi City-States, was another person transported here from another world, just like himself. If Hoshin was a *Divine Protection holder*, though, that theory got awfully shaky.
 
-Of course, if it were a case like Subaru acquiring an Authority after the fact, or if otherworld reincarnation existed on top of summoning, that would be a different story—but he could chew on that later.
+Of course, if it were a case like Subaru’s, sprouting an Authority after the fact, or if there was not just transportation to another world but even reincarnation into one, that would be a different story—but he could chew on that later.
 
 The role played by Hoshin of the Wastes, wielder of that Divine Protection of Appraisal, had been monumental—a staggering achievement passed down across hundreds of years.
 
@@ -122,13 +122,13 @@ Anyone capable of pulling off a feat like that was bound to see the world and we
 
 Because—
 
-“Even whether to ask for understanding or not… you already weighed the options and settled on your answer.”
+“You’ve already weighed even whether to ask for understanding or not, and settled on your answer.”
 
 “—Yes. Precisely so.”
 
 As Subaru spoke with a shiver, Russell’s lips curved into a smile and he nodded.
 
-Even that pleasant, inoffensive smile—when Subaru thought about how differently it had been constructed from anyone else’s, the sheer harshness of the road Russell had walked left him half in awe.
+Even that pleasant, inoffensive smile—when Subaru thought about how differently it had been constructed from anyone else’s, the sheer harshness of the road Russell had walked was enough to inspire even awe.
 
 It was like blending into a crowd of aliens who saw and felt the world in an entirely different way, spending your whole life making sure they never caught on that you weren’t like them.
 
@@ -154,9 +154,9 @@ Feeling that gulf acutely, Subaru let out a long breath.
 
 “Hmm. Might I ask why?”
 
-“The Six Tongues already lost track of my friends once. Knowing your personality, Russell-san, you wouldn’t step in the same rut twice. Especially not when the castle’s security had to be cranked up to the absolute max.”
+“The Six Tongues already lost track of my friends once. Knowing your personality, Russell-san, you wouldn’t make the same mistake twice. Especially not when the castle’s security had to be cranked up to the absolute max.”
 
-If the Six Tongues existed to protect the Kingdom of Lugunica, the safety of Royal Selection candidates like Emilia had to be one of their highest priorities. At the very least, there was no way they’d adopted a policy of neglecting them. Surveillance had to have been trained on them more tightly than ever.
+If the Six Tongues existed to protect the Kingdom of Lugunica, the safety of Royal Selection candidates like Emilia had to be one of their highest priorities. At the very least, there was no way they’d adopted a policy of neglecting them. Watchful eyes had to have been trained on them, and then some.
 
 Under Subaru’s steady gaze, Russell fell silent for a beat before beginning to speak.
 
@@ -180,13 +180,13 @@ And on top of that, Filore being with them—
 
 “—As you know, Heinkel Astrea.”
 
-That too was a fact that had come to light during the two months since Filore became a Royal Selection candidate—and easily one of the most shocking pieces of Royal Selection news.
+That too was a fact that had come to light during the two months since Filore became a Royal Selection candidate—and one of the more shocking pieces of Royal Selection news.
 
 In Subaru’s mind, his impression of Heinkel still refused to settle. Sure, his first impression had been rock-bottom terrible, yet between his conduct in the Vollachian Empire and the suspicion that he’d sided with Al while Subaru and Beatrice were sealed in the black orb, he was an impossible man to pin down.
 
 Still, Subaru didn’t quite think Heinkel was just buttering Filore up to exploit a kind-hearted girl for his own ends.
 
-“Though that’s basically wishful thinking dressed up as a hunch. Emilia-tan and Felt are gonna have a super awkward time around that guy, too.”
+“Though that’s basically just a hunch with some wishful thinking mixed in. And Emilia-tan and Felt are probably gonna have a super awkward time around that old guy.”
 
 “If we’re talking about conversations not going smoothly, the Captain of the Royal Guard is a close match, I suppose. …Even knowing the details, there is still no end to the worry, in fact.”
 
@@ -194,9 +194,9 @@ Still, Subaru didn’t quite think Heinkel was just buttering Filore up to explo
 
 Clashing with the Beloved Children firsthand had taught Subaru that their real menace wasn’t raw combat power, but the nasty tricks they pulled with their strange abilities. And here was one observation Natsuki Subaru had arrived at over his life in another world: the heavy hitters of this world were weak to dirty tricks.
 
-Because for them, a fight usually came down to whoever hit harder first.
+Because for them, a fight usually went to whoever hit hard first.
 
-Which was why Subaru saw his own job as seeing through the enemy’s tricks and then putting his allies in the right spots to hit the enemy harder first.
+Which was why Subaru saw his own job as seeing through the enemy’s tricks and then putting his allies in the right spots to hit the enemy hard first.
 
 “Put the winning hand in the winning spot. Like rigging a game of rock-paper-scissors so we can’t lose. And to do that, we really do need to meet up with Emilia-tan and the—”
 
@@ -204,9 +204,9 @@ Which was why Subaru saw his own job as seeing through the enemy’s tricks and 
 
 “Huh?”
 
-Half panicked, half raring to move, Subaru’s face drained of color—for a second, his brain simply failed to catch up with Russell’s follow-up.
+His expression shifting with equal parts panic and eagerness to move, Subaru for a second simply couldn’t catch up with the words Russell had gone on to say.
 
-What had Russell just said? Activate Melty’s and Black Hound’s curse seals?
+What had Russell just said? —Activate Melty’s and Black Hound’s curse seals?
 
 “…That makes no sense, I suppose. Killing the two of them brings you no benefit whatsoever, in fact.”
 
@@ -220,17 +220,17 @@ What had Russell just said? Activate Melty’s and Black Hound’s curse seals?
 
 As Russell spoke flatly, in a tone that left no room to doubt he was telling the truth, cold sweat slid down Subaru’s cheek.
 
-It was an unmistakable threat, and just as unmistakably no empty bluff. Russell had the sheer inhumanity to make you believe he’d actually do it. To borrow Beatrice’s words, that really did make him Roswaal’s best friend.
+It was an unmistakable threat, and just as unmistakably no empty bluff. Russell had the sheer inhumanity to make you believe he’d actually do it. To borrow Beatrice’s words, that was Roswaal’s best friend for you.
 
-And yet—
+And—
 
 “…Our answer is the same as before, I suppose. Even if you torment them rather than kill them, that is meaningless to Betty and Subaru, in fact.”
 
 “—Do you truly believe that, Librarian?”
 
-At that question, Beatrice trembled beside Subaru. Her eyes flicked sideways to him, and she bit her lip in frustration.
+At that question, Beatrice’s shoulders trembled at Subaru’s side. Her eyes flicked sideways to him, and she bit her lip in frustration.
 
-He’d tried as hard as he could to keep it off his face. No luck. It showed. Russell’s threat worked like a charm on Subaru.
+He’d tried as hard as he could to keep it off his face. But it was no use after all. It showed. —That Russell’s threat worked like a charm on Subaru.
 
 “I told you, did I not? That I could easily imagine those two warming up to you.”
 
@@ -242,7 +242,7 @@ He’d tried as hard as he could to keep it off his face. No luck. It showed. Ru
 
 “For now, I shall gladly accept that assessment.”
 
-Russell didn’t change expression at Beatrice’s bitter spit of words.
+Beatrice spat the words out bitterly, but Russell didn’t so much as change expression.
 
 In practice, his scheme had all but succeeded. Knowing Melty and Black Hound would be put through torture-grade agony because he moved, Subaru couldn’t make that choice.
 
@@ -272,41 +272,41 @@ Because—
 
 “—Take away my cheap cunning and low-down scheming, and what the hell do I have left?”
 
-Subaru squeezed Beatrice’s hand tight, and with his other hand gripped the black orb at his chest. In both hands he held resolve and readiness—fueling his soul with them, he looked straight ahead.
+Subaru squeezed Beatrice’s hand tight, and with his other hand gripped the black orb at his chest. In both hands he held resolve and readiness—setting his soul ablaze with them, he looked straight ahead.
 
 Natsuki Subaru wouldn’t change. And if Russell Fellow claimed he wouldn’t either—
 
-“—Beako, got anything to write with in here? A brush, a pencil, a crayon, whatever!”
+“—Beako, got anything to write with in here? A brush, a pencil, even a crayon’s fine.”
 
-“—! I certainly don’t know what a crayon is, I suppose. But there is something, in fact!”
+“—! A crayon, now that is beyond even me, I suppose. But there is something, in fact!”
 
-Catching sight of Subaru’s face as he looked forward, Beatrice bounced her twin drills and darted off. From a small back chamber of the study, she came running back with something like a black writing brush.
+Catching sight of Subaru’s face as he looked forward, Beatrice darted off, her twin tails bouncing. From a small back chamber of the study, she came running back with something like a black writing brush.
 
 “Use this, I suppose! It’s a brush Mother used—its ink never runs dry, in fact.”
 
 “Not knowing how that works is freaky! Still, lifesaver. And… I can use this as scratch paper, right?”
 
-Taking the brush of unknown principle, Subaru pulled a sheet from a stack of documents on the nearby workbench—one Russell had already appraised and dismissed as worthless. Checking that the back of the old paper was blank, Subaru set the brush flying across it.
+Taking the brush of unknown principle, Subaru pulled a sheet from a stack of documents on the nearby workbench—one Russell had already appraised and judged unneeded. Checking that the back of the old paper was blank, Subaru set the brush flying across it.
 
 “—? Librarian, what on earth is Gray Star suddenly…?”
 
-“Hmph, Betty doesn’t know either, I suppose. But I know this much, in fact—right about now, Subaru is going to blow your mind, I suppose.”
+“Heheh, Betty doesn’t know either, I suppose. But this much I do know, in fact. —Any moment now, Subaru is going to blow your mind, I suppose.”
 
 “————”
 
-Unable to fathom Subaru’s intent, Russell narrowed his eyes at Beatrice’s tone of absolute certainty. If only to live up to Beatrice’s faith in him, he had to blow the guy’s mind. —Even if he didn’t quite pull that off, all he could do was believe this gamble would work.
+Unable to fathom Subaru’s intent, Russell narrowed his eyes at Beatrice’s air of certainty. If only to live up to Beatrice’s faith in him, he had to blow the guy’s mind. —Even if he didn’t quite pull that off, all he could do was believe this gamble would work.
 
 —Russell placed the size and fluctuation of value, as read by his Divine Protection of Appraisal, at the very core of his judgment.
 
 Given that he’d pinpointed the entrance to Castle Kugelschreiber where the Beloved Children struck by a sudden crash in its value, and applied the same power to selecting operations and options, its accuracy had to be high. The mere fact that he’d gone toe-to-toe with Capella—just about the worst possible foe in an intelligence war—proved that much.
 
-Yet for that exact reason, Russell couldn’t lie to his own Divine Protection.
+Yet for that exact reason, Russell shouldn’t be able to lie to his own Divine Protection.
 
 In which case—
 
 “—This oughta work on you!”
 
-With that, Subaru folded the paper he’d been scribbling away on, tore it cleanly down the center crease into two halves, took one in each hand, and turned back to face Russell.
+With that, Subaru folded the paper he’d been scribbling away on, tore it down the center crease into two halves, took one in each hand, and turned back to face Russell.
 
 Then he held out the two sheets—one in his left hand, one in his right—right in front of Russell’s eyes. Written on them was—
 
@@ -326,7 +326,7 @@ Of course, leaving Emilia and the others’ fate unknown and counting on him to 
 
 Even so, Natsuki Subaru was certain of one thing.
 
-That he was stronger when he was beside the person he cared about than when he was stuck worrying over her—
+That he was stronger when he was beside the person he cared about than when he was stuck worrying over them—
 
 “Well, Russell-san? You’ve gotten this far by trusting that Divine Protection of yours. Use that Divine Protection of Appraisal to take a good hard look at which version of me is worth more to you, and pick your next words carefully.”
 
@@ -350,13 +350,13 @@ And so—
 
 “You are the second. No—if I include Librarian, that makes three.”
 
-Faced with Subaru and Beatrice pressing straight in for his answer, Russell finally spoke. Pausing there, he rubbed the bridge of his nose with his fingers as if hesitating.
+Faced with Subaru and Beatrice pressing straight in for his answer, Russell abruptly spoke. Having said that much, he rubbed the bridge of his nose with his fingers for a moment, as if hesitating.
 
 It was a gesture almost as though he were doubting the truth of what his own eyes saw, double-checking it.
 
 “————”
 
-After taking plenty of time, however, Russell opened his eyelids again and let out a short sigh. —Apparently, what appeared before his eyes hadn’t changed from a moment ago.
+After taking plenty of time, however, Russell opened his eyes again and let out a short sigh. —Apparently, what appeared before his eyes hadn’t changed from a moment ago.
 
 Which meant—
 
@@ -380,15 +380,15 @@ Her desperate cry was drowned out by the screams and angry shouts erupting all a
 
 The people trying to cross the dragonback bridge and the ground dragons pulling them cried out one after another, shouting in sheer panic at the unthinkable disaster that had struck them.
 
-She understood how they felt. Still, they couldn’t do that. Even if they stopped in their tracks and screamed desperately for help, everyone around them was in the exact same trouble.
+She understood really well how they felt. But that wouldn’t do. Even if they stopped in their tracks and screamed desperately for help, everyone around them was in the exact same trouble.
 
 And swallowing up all their screams with a deafening wail of its own was none other than Milesta Dragonback Bridge itself.
 
-“No, no, no, no! This is bad, Emilia! I can’t explain it well, but it’s really bad!!”
+“No, no, no, no! This is bad, Emilia! I can’t explain it well, but it’s a really big no!!”
 
-Rising even above the bridge’s groaning shriek was Filore’s hugely loud voice.
+Rising even above the bridge’s groaning shriek was Filore’s tremendously loud voice.
 
-Looking over, Filore was leaning out from the back of the dragon carriage Emilia had just jumped from, pointing behind her with her pretty red eyes wide and flailing her arms.
+When she looked, Filore was leaning out from the back of the dragon carriage Emilia had just jumped from, pointing behind Emilia, her pretty red eyes wide and her arms flailing.
 
 At the same instant, feeling the death throes of the violently bucking dragonback bridge racing right up behind her—
 
@@ -402,7 +402,7 @@ Emergency patches like that across the bridge—one spot, two spots, three spots
 
 Her robe’s hem whipping in the howling wind, her long silver hair dancing, Emilia bristled with indignation.
 
-Before Emilia’s eyes, across the dragonback bridge where rupturing cracks were still spreading, more than fifty dragon carriages were running besides the one Emilia and the others had been riding in. Counting those trying to cross on foot, there might even be hundreds—over a thousand people out here.
+Before Emilia’s eyes, across the dragonback bridge where rupturing cracks were still spreading, more than fifty dragon carriages were running besides the one Emilia and the others had been riding in. Counting those trying to cross on foot, there might even be anywhere from several hundred to well over a thousand people out here.
 
 And they dared—
 
@@ -410,4 +410,4 @@ And they dared—
 
 Against pursuers willing to stop at nothing and mercilessly snuff out the lives of over a thousand people, Emilia took her stance in white-hot fury.
 
-It was the opening curtain of a pitched battle that would mark the final day—the last sight of the proud silhouette—of Milesta Dragonback Bridge, which boasted over three hundred years of history since its construction.
+It was the opening curtain of the pitched battle for Milesta Dragonback Bridge, which boasted over three hundred years of history since its construction—a battle that would be the last sight of its proud form, on what would be its final day.

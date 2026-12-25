@@ -10,7 +10,7 @@ However, that was—
 
 “Looks like that caught your side by surprise, too.”
 
-“—No, I wonder about that? Maybe it’s our plan to make you think so. Believing too much in what you see with your own eyes is a bad habit of yours, My Friend. Haven’t I been telling you that forever?”
+“—Nah, you sure about that? Maybe it’s our plan to make you think so. Believing too much in what you see with your own eyes is a bad habit of yours, My Friend. Haven’t I been telling you that forever?”
 
 “Subaru-sama, a wind of lies…”
 
@@ -20,19 +20,19 @@ However, that was—
 
 Having gauged Subaru and the others’ reaction, Tiga flicked his gaze beside Subaru—to Melty, who stood there still watching him.
 
-Melty’s gaze on Tiga was laden with expectation and heat, unmistakably charged with meaning. From the fact that she had called his name, too, there was no doubt the two of them shared some kind of history.
+Melty’s gaze on Tiga was laden with expectation and heat, charged with meaning. From the fact that she had called his name, too, there was no doubt the two of them shared some kind of history.
 
 “And it feels like the same goes for you… Black Hound, what’s your backstory with that little spirit?”
 
 “I don’t remember a single solitary teeny-tiny thing at aaall! Sorry to the pint-sized spirit I don’t know, my bad, I’m sooorry!”
 
-“…Oh, is that right? Don’t worry about it.”
+“…Ah, is that right. Don’t worry.”
 
 Just like Melty, Black Hound had a history too—apparently no ordinary connection with the squirrel-like spirit perched on Tiga’s shoulder glaring their way. Even with him acting like this, Subaru judged from two months’ worth of experience that he probably wasn’t lying.
 
-Frankly, the sheer volume of information being crammed into his head was enough to make him dizzy, yet now that Bellaris—the actual cause of his dizziness—had been silenced, he couldn’t use that as an excuse to stop thinking. Right now, aside from a lively Black Hound and a somewhat lively Crusch, their fighting force consisted of half-dead Subaru, Ferris, and Melty. Even the first two were battered and worn down, far from full strength, so reckless moves were out of the question.
+Frankly, the sheer volume of information being crammed into his head was enough to make him dizzy, yet now that Bellaris—the actual cause of his dizziness—had been silenced, he couldn’t use that as an excuse to stop thinking. —Right now, aside from a lively Black Hound and a somewhat lively Crusch, their fighting force consisted of the half-dead trio of Subaru, Ferris, and Melty. Even the first two were battered and worn down, far from full strength, so reckless moves were out of the question.
 
-Still, it wasn’t as if their side had no shot at hope. To roll that number—
+Still, it wasn’t as if there was no hope at all on their side’s dice. To roll that number—
 
 “Now then, there’s five of us here, and only two on your side even counting the little spirit on your shoulder. By the numbers, we’ve got more than double your forces—an overwhelming advantage. If you’re gonna surrender, now’s your chance, y’know?”
 
@@ -44,13 +44,13 @@ Still, it wasn’t as if their side had no shot at hope. To roll that number—
 
 “When you say it with that much poise while you’ve got a hole in your back, I almost accidentally believe you.”
 
-Shrugging as though he had zero intention of actually believing it, Tiga clearly had no talent for acting whatsoever. For the time being, learning that the squirrel-like spirit’s name was Pooka and confirming that their opponent was willing to indulge in conversation counted as a win.
+Shrugging as though he had zero intention of actually believing it, Tiga apparently had no talent for acting whatsoever. For the time being, learning that the squirrel-like spirit’s name was Pooka and confirming that their opponent was willing to humor them with a conversation counted as a win.
 
-Even so, as this extended small talk that could hardly be called negotiation dragged on, Crusch and Black Hound—sensing that a fight was unavoidable—naturally let their fighting spirit simmer higher and higher—
+Even so, as this extended small talk that could hardly be called negotiation dragged on, the fighting spirit of Crusch and Black Hound, who sensed that a fight was unavoidable, naturally crept higher and higher—
 
-“—Tch! Whaaat’re you chatting so leisurely foooor! Do it, do iiit! Finish ’em oooff, Enforcer! That’s what you’re here foooor!”
+“—Tch! Whaaat’re you taking your sweet time chatting foooor! Do it, do iiit! Finish ’em oooff, Enforcer! That’s what you’re here foooor!”
 
-Yet the one who lost patience with the situation even before Subaru’s group and raised his voice was Reborn.
+Yet the one who had grown even more impatient with the situation than Subaru’s group, and who raised his voice, was Reborn.
 
 Propping himself up on his half-shears, Reborn had lost his sight to Crusch’s sword strike and could no longer use *Soundless*, which depended on vision. Even so, relying on presence alone, he shouted at Tiga, demanding he fulfill the duty that had brought him rushing here.
 
@@ -58,7 +58,7 @@ At that demand, Subaru ran his tongue over his dry lips, cursing him for opening
 
 “…Honestly, him attacking without a word is the worst-case scenario.”
 
-Even with the restraints of *Soundless* and Ring Finger gone, letting Subaru’s mouth and mind work at their usual speed, that could never overturn a decisive gap in strength.
+Even if the restraints of *Soundless* and Ring Finger were gone and Subaru’s mouth and mind could work as usual again, there was no way that could overturn a decisive gap in strength.
 
 He could provide combat support with the cheat combo of Cor Leonis × Blue, yet there was no telling how long that would hold out.
 
@@ -72,39 +72,39 @@ That was why having Tiga come at them with brute force right now would be the bi
 
 Yet Tiga’s next words betrayed both Subaru’s fears and Reborn’s demand.
 
-Issuing an order by name to the third Beloved Child who wasn’t even present, Tiga spun cleanly on the spot and closed the distance to Reborn, whose bleeding face was turned toward him. Then, with the pommel of his drawn curved blade, he struck the back of the frozen Reborn’s neck with a sharp blow.
+Issuing an order by name to the third Beloved Child, who wasn’t present, Tiga spun cleanly on the spot and closed the distance to Reborn, whose bleeding face was turned toward him. Then, with the pommel of his drawn curved blade, he struck the back of the frozen Reborn’s neck with a sharp blow.
 
 “Gah—”
 
-“I told you, time’s up. In the first place, it’s your own fault for jumping the gun without waiting for orders.”
+“I told you, time’s up. In the first place, you guys are the ones at fault for jumping the gun without waiting for orders.”
 
-As the small frame crumpled with a short groan, Tiga tossed him effortlessly over his shoulder and snapped out the words. Then he turned back toward the stunned Subaru and the others.
+The small frame crumpled with a short groan, and Tiga curtly threw out those words as he hoisted him effortlessly onto his shoulder. Then he turned back toward the stunned Subaru and the others.
 
 “You heard me. We’re taking the bratty kids and retreating. That’s it for today.”
 
-“Hey, hey, hey, isn’t that a pretty damn selfish way of putting it? You just barge right in here, drop a bunch of riddles, and peace out? Leave your life and your answers behind!”
+“Hey, hey, hey, isn’t that a pretty damn selfish opinion you’ve got there? You just barge right in here, drop a bunch of riddles, and peace out? Leave your life and your answers behind!”
 
 “Wh-what a crude, barbaric way of talking…! I can hardly believe someone like that is my contractor! Did you trick me?!”
 
-“How the hell would I know, you dummy! Burn to a crisp along with your dead weight—burning!”
+“Like hell I’d know, like hell I’d have a clue, you dummy! Burn to a crisp along with your dead weight—burning!”
 
 Capping off the shouting match at full volume, Black Hound thrust out his palm and unleashed hellfire.
 
-The green flames swept horizontally like the breath of a Dragon, cutting off any escape for Tiga and the indignant spirit perched on his shoulder. Caught off guard by that reckless outburst, Subaru nearly let out a yelp of “Wha—!”, only for an even louder cry to rise from Melty beside him.
+The green flames swept horizontally like the breath of a Dragon, cutting off any escape for Tiga and the indignant spirit perched on his shoulder. Caught off guard by that reckless outburst, Subaru nearly let out a yelp of “You id—!”, only for an even louder cry to rise from Melty beside him.
 
-That wasn’t a shriek of panic, though.
+That one wasn’t a yelp, though.
 
 “Stop! Fire doesn’t work on Pooka!”
 
 “Huuuh?!”
 
-Black Hound let out a puzzled grunt at her certain shout. And the truth of her words was proven the instant the green flames reached Tiga and Pooka—and were devoured head-on.
+Black Hound let out a puzzled cry at the certainty in her shout. And the truth of her words was proven the instant the green flames reached Tiga and Pooka—and were devoured head-on.
 
 Right at the center of the surging green blaze, the exact section colliding with Tiga and his companion was neatly bitten away and vanished. The culprit was Pooka, giving a quick lick of the lips.
 
 The adorable-looking spirit lightly wiped its mouth with a forepaw.
 
-“Looks like that girl knows her stuff—that I’m a Great Spirit of Fire.”
+“Looks like that girl knows it full well. —That I’m a Great Spirit of Fire.”
 
 “If you knew, if you had a clue, then say so! Trying to show off your femme-fatale streak right now? You sure don’t slack on self-promotion!”
 
@@ -116,9 +116,9 @@ Shooting back at Black Hound’s unfair protest, Melty turned her gaze toward Ti
 
 “…Oh, my? Does that mean… you trust me, and you love me? I do too…!”
 
-Just how stubborn could she be? Without having learned a single lesson, Bellaris answered Tiga’s words with love. What drifted out next was that sweet scent that whipped the mind into a frenzy and stripped away sanity.
+Just how tenacious could she be? Without having learned a single lesson, Bellaris answered Tiga’s words with love. What drifted out next was that sweet scent that whipped the mind into a frenzy and stripped away sanity.
 
-Bellaris’s Ring Finger activated, and once again, the substance that caused emotions to breach flooded the air.
+Bellaris’s Ring Finger activated, and once again, the substance that breached the dam of one’s emotions flooded the air.
 
 “Ferris! I’m about to lose it here, so handle me please, yoo-hoo!”
 
@@ -132,17 +132,17 @@ To stop him, Crusch and Black Hound each sprang into motion, but—
 
 “—Ngh!”
 
-Puffing out its cheeks, Pooka let out a bark and spat back the very flames of Black Hound it had just devoured.
+Puffing out its cheeks, Pooka let out a bark and spat back Black Hound’s flames, which it had just devoured.
 
 The green flames rushed at the pair trying to pursue Tiga. Crusch sliced through them with an upward slash and stepped past the curtain of fire—only to collide squarely with Black Hound.
 
-Overlapping cries of “Eek?!” and “Whoa?!” rang out as the unexpected collision sent both of them tumbling to the floor. This wasn’t a replay of their infighting under the sway of Ring Finger.
+Overlapping cries of “Eek?!” and “Whoa?!” rang out as the unexpected collision sent both of them tumbling to the floor. It was a replay of their infighting under the sway of Ring Finger—except it wasn’t.
 
 “—Why?! Where’d Tiga go?!”
 
 Beyond the tripped-up Crusch and Black Hound, Subaru too had lost sight of Tiga.
 
-It had happened the very instant Pooka’s spat-out flames blocked their vision and hid Tiga and the others from sight. Having lost track of an opponent who ought to have been right there, Subaru doubted his own eyes. Yet Subaru wasn’t the only one who had lost sight of Tiga. Ferris, pressed close to Subaru with his armless torso, was blinking wide-eyed in confusion, stammering, “Huh? Huh?”
+It had happened right after the flames Pooka spat out blocked their vision for an instant, hiding Tiga and the others from sight. Having lost track of an opponent who ought to have been right there, Subaru doubted his own eyes. Yet Subaru wasn’t the only one who had lost sight of Tiga. Ferris, pressed close to Subaru with his armless body, was blinking wide-eyed in confusion, stammering, “Huh? Huh?”
 
 Subaru could feel Ferris’s healing power right next to him, closer than anything. Which meant this wasn’t the effect of Bellaris’s Ring Finger—
 
@@ -154,11 +154,11 @@ Just like that, helpless to intervene, they were going to let Tiga slip away as 
 
 “Wait!”
 
-In that instant, Melty strained her slender voice and stepped into his path, striking staff in hand.
+In that instant, Melty raised her thin voice to a shout and stepped into his path, striking staff in hand.
 
 Catching the faintest glimpse of Melty at the edge of his vision, Subaru wrenched his head that way to fight against *detour*—and saw Melty standing before the door leading out of the basement, facing down the onrushing Tiga.
 
-Carrying both Beloved Children with both arms full, Tiga’s gaze sharpened.
+With the two Beloved Children taking up both his arms, Tiga’s gaze sharpened.
 
 “Get out of the way! You’ll get hurt!”
 
@@ -172,7 +172,7 @@ Tiga’s eyes widened in shock at the answer from Melty blocking his path. The d
 
 “Hold on tight to those two!”
 
-Answering his call, Pooka sprang from Tiga’s shoulder and ballooned all at once, swelling before their eyes from twenty centimeters to a massive five meters in size. Swinging a round tail that had grown in proportion, the spirit caught Tiga softly against the back and launched him forward.
+Answering his call, Pooka sprang from Tiga’s shoulder and ballooned all at once, swelling before their eyes from twenty centimeters to a massive five meters or so. Swinging a round tail that had grown in proportion, the spirit caught Tiga softly in the back and launched him forward.
 
 “—Ah, Tiga!”
 
@@ -190,29 +190,29 @@ His feet never stopped. *Detour* wouldn’t let anyone catch up to his receding 
 
 Just as her voice failed to reach him no matter how many times she screamed, her outstretched hand failed to reach him too.
 
-The gap between them widened steadily until the receding footsteps faded away completely. Behind him, the giant form of Pooka dissolved into particles of mana and vanished in pursuit of the retreating Tiga.
+The gap between them widened steadily until the receding footsteps faded away completely. Behind them, the giant form of Pooka dissolved into particles of mana and vanished in pursuit of the retreating Tiga.
 
-“Damn it, they got clean away…”
+“Damn it, they got clean…”
 
-They had escaped—yes, he had no choice but to accept that unfinished thought as the final result of their skirmish with the Beloved Children here in Castle Kugelschreiber.
+They had gotten away. —Yes, that conclusion, the words he had left unsaid, was what he had no choice but to accept as the result of their chance battle with the Beloved Children here in Castle Kugelschreiber.
 
 ***
 
 —With Tiga Rauleon and Pooka crashing the party, the outcome of the fight had been thoroughly muddled.
 
-Honestly, there was no way to put it except that Tiga had totally outplayed them. Setting aside how credible his information was, if they had secured the two defeated enemies, they could have gotten at least a little closer to the hidden secrets of the Beloved Children. Even if not, they would have whittled down a troublesome foe’s fighting strength.
+Honestly, there was no way to put it except that Tiga had totally outplayed them. Setting aside how credible any information would have been, if they had secured the two defeated enemies, they should have been able to get at least a little closer to the hidden secrets of the Beloved Children. Even if not, they would have whittled down a troublesome foe’s fighting strength.
 
 Yet all of that had gone up in smoke now that he’d snatched them back.
 
 “Still, if the fight had kept going like that, we’re the ones who would’ve been in trouble. I never figured Tiga was a spirit arts user—he really had me fooled.”
 
-“—No, that’s not right. Tiga isn’t a spirit arts user; he should only be traveling alongside Pooka…”
+“—No, that’s not right. Tiga isn’t a spirit arts user; he should only be together with Pooka, nothing more…”
 
 “Without a contract, you mean? Like the deal between Anastasia-san and Scarfdna, maybe… If that’s the case, then what kind of relationship do those two have?”
 
 “That’s… I’m sorry. I don’t know. Only that they aren’t bound by a contract.”
 
-Clutching her retracted striking staff with her head bowed, Melty’s answer was vague. Still, it didn’t strike Subaru as the vagueness of someone lying or dodging the question. In all likelihood, Melty genuinely didn’t know the details of Tiga and Pooka’s relationship.
+Melty’s answer, as she clutched her retracted striking staff with her head bowed, was vague. Still, it didn’t strike Subaru as the vagueness of someone lying or dodging the question. In all likelihood, Melty genuinely didn’t know the details of Tiga and Pooka’s relationship.
 
 When it came to her own connection with Tiga, however, that had to be a different story.
 
@@ -240,7 +240,7 @@ She had probably meant to add *keep going*. Yet contrary to her will to answer t
 
 “Huh…? Subaru…sama…”
 
-“It’s gotta be the side effects of the Dragon Eye. You pushed yourself way too hard for us, Crusch-san.”
+“It’s gotta be the side effects of the Dragon Eye. You fought like crazy for us, Crusch-san.”
 
 “But I still…”
 
@@ -256,13 +256,13 @@ Then Subaru pulled the eyepatch from the pocket of Crusch’s coat and gently sl
 
 Nodding as her consciousness faded, Crusch let her uncovered eye close as well.
 
-Over these past two months, whenever she had been forced to rely on the Dragon Eye’s power and fell asleep from exhaustion, she had always looked stern and tense. Seeing that the harshness had softened from her sleeping face now brought Subaru a small measure of relief.
+Over these past two months, whenever she had been forced to rely on the Dragon Eye’s power and fell asleep from exhaustion, she had always seemed stern and tense. Now, to Subaru’s eyes, the severity seemed to have left her sleeping face, and that brought him a small measure of relief.
 
 “—Subaru-kun.”
 
 As Subaru adjusted his hold on the sleeping Crusch, Ferris stood before him.
 
-From both sleeves of his black suit, his missing arms now extended intact, and he opened and closed his palms as if showing off his full recovery. Seeing that they had reconnected properly brought another wave of relief.
+From both sleeves of his black suit, the arms he had lost now extended, and he opened and closed his palms as if showing off his full recovery. Seeing that they had reconnected properly brought another wave of relief.
 
 “Honestly, it was pretty gruesome and I couldn’t look straight at it… You can really heal even from that, huh?”
 
@@ -292,11 +292,11 @@ All the more so now that the castle had burst out into the outside world—above
 
 “After all, word is this castle was made by Echidna. Knowing her, she’s totally capable of declaring some Trial to test the challengers who barged in—like escaping before this flying castle crashes to the ground.”
 
-“What kind of impression do you have of her? Isn’t she Beatrice-chan’s mother?”
+“What kind of view of her is that? Isn’t she Beatrice-chan’s mother?”
 
 “…A twisted piece of work, just barely shy of a Sin Archbishop?”
 
-Strictly speaking, in terms of sheer nastiness she wasn’t much different from a Sin Archbishop, so that rating only held because she was already dead and couldn’t cause any further damage. Then again, there was also Sphinx, who had gone on a rampage in the Vollachian Empire. Depending on whatever hidden sins were still out there, that rating still had plenty of room to plummet.
+Strictly speaking, in terms of sheer nastiness she wasn’t much different from a Sin Archbishop; that rating only held because she was already dead and couldn’t cause any further damage. Then again, there was also Sphinx, who had gone on a rampage in the Vollachian Empire. Depending on whatever hidden sins were still out there, that rating still had plenty of room to plummet.
 
 Subaru looked around at his companions, each wearing a grimace at that answer.
 
@@ -320,17 +320,17 @@ From the look of him, unlike Subaru and the others who had been through back-to-
 
 “What about Russell-san… Silver Fox? You were with him, right?”
 
-“Safe—more like, thanks to the guy’s judgment, we managed not to get spotted by the enemy. Just when we were heading back to the entrance with the documents, he said the value of the entrance suddenly tanked or something…”
+“Safe, or more like, thanks to the bastard’s judgment, we apparently managed not to get spotted by the enemy. Just when we were heading back to the entrance with the documents, he said the value of the entrance suddenly tanked or something…”
 
 “Value—you mean the Divine Protection of Appraisal? You can even use it like that…?”
 
-That explanation meant a sudden crash in the castle entrance’s value—in other words, Russell, as the holder of the Divine Protection, had sensed it shift from something useful into something harmful. If he had caught wind of something wrong at that point, then sure enough, they might well have been able to steer clear of the Beloved Children.
+That explanation presumably meant a sudden crash in the castle entrance’s value—in other words, Russell, as the holder of the Divine Protection, had sensed it shift from something useful into something harmful. If he had caught wind of something wrong at that point, then it made sense that they might have been able to steer clear of the Beloved Children.
 
 Honestly, Subaru would have liked a warning, though there was no helping it while they were separated. He’d just count himself lucky that nothing irreversible had happened while they were apart.
 
 “I’d love to catch up and all, Long Tongue-kun, but things are pretty crazy outside, aren’t they?”
 
-“Oh, right, that’s it! Word is the castle popped right out of the pocket dimension. It could be a Witch’s trap to wipe out all the intruders in one go. We need to—”
+“Oh, right, that’s it! Word is the castle popped right out of the pocket dimension. It could be a trap by the Witch to wipe out all the intruders in one go. We need to—”
 
 “No it ain’t. The one flying it is Librarian, and the one who gave the order is Silver Fox.”
 
@@ -340,7 +340,7 @@ Stopped short in his panic, Subaru went wide-eyed.
 
 The unexpected report that Beatrice and Russell were doing something together was shocking enough—and all the more so when it was something as loud and utterly devoid of secrecy as flying a castle.
 
-From two months of experience working alongside the Six Tongues, it should have gone without saying that Russell detested drawing public attention more than anything.
+From two months of experience working alongside the Six Tongues, it should have gone without saying that Russell detested that sort of attention-grabbing act more than anything, though.
 
 “The two of them are safe, right? What were they thinking, deciding to fly the castle? And what were you doing—didn’t you stop them?”
 
@@ -356,6 +356,6 @@ Dropping a remark that would have Beatrice puffing out her cheeks and stomping h
 
 “Huh?”
 
-“I’m saying that’s the answer to what they were thinking when they flew the castle. Making the castle our base—if we’re gonna take back the Kingdom for real, we can’t keep bouncing around in hiding forever.”
+“I’m saying that’s the answer to what they were thinking when they flew the castle. Making the castle our base. —If we’re gonna take back the Kingdom for real, we can’t keep bouncing around in hiding forever.”
 
 With that, he revealed why Russell—a man who hated flashiness—had still chosen to make the castle fly.

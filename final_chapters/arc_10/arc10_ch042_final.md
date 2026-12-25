@@ -2,7 +2,7 @@
 
 —The escape from Lugunica Royal Castle, where they had spent two whole months under house arrest.
 
-In a sense, the borderline reckless breakout had gone far better than expected, thanks to some unforeseen intervention from outside. Granted, behind the scenes, they might have picked up dead weight they didn’t need and stirred up trouble they hadn’t had to—so the good and the bad pretty much broke even.
+In a sense, a breakout that had verged on the height of recklessness had gone far better than expected, thanks to some unforeseen intervention from outside. Granted, behind the scenes, they might have picked up dead weight they didn’t need, and trouble had broken out that never needed to—so the good and the bad pretty much broke even.
 
 In any case—
 
@@ -10,11 +10,11 @@ In any case—
 
 That was Felt’s current assessment of herself—one of the royal castle escapees, and by her own reckoning, the one who had played the smallest part in it.
 
-The ones who had done the heavy lifting to get them out of the castle where they’d been held were Ram, who had been secretly colluding with Marcos, Captain of the Royal Guard, and Filore, who had charged in to rescue them on a completely unexpected whim—plus her babysitter, Heinkel.
+The ones who had done the heavy lifting to get them out of the castle where they’d been held were Ram, who had been secretly colluding with Marcos, Captain of the Royal Guard, and Filore, who had gone completely, unexpectedly off the rails and charged in to rescue them—plus her babysitter, Heinkel.
 
-Pinned down on a tangled board and split apart by duty and station, Felt’s own camp had been left completely out of the breakout—not just Felt herself, who’d simply been locked up, but her knight Reinhard, her strategist Old Man Rom, and even Lachins and the others.
+Set down on a tangled board and split apart by duty and station, Felt’s own camp had been left completely out of the breakout—not just Felt herself, who’d simply been locked up, but her knight Reinhard, her strategist Old Man Rom, and even Lachins and the others.
 
-As far as Felt was concerned, she couldn’t help chafing at how powerless her whole camp had been—
+As far as Felt was concerned, she couldn’t help chafing at how powerless her whole camp had been, but—
 
 “Still, Ram told me that because us Royal Selection candidates behaved ourselves and went along quietly, the people at the castle let their *guard* down a bit. If we hadn’t done that, I think Heinkel-san wouldn’t have been the only one to get hurt.”
 
@@ -30,7 +30,7 @@ Luxury was the enemy. For better or worse, luxury only put excess fat on your mi
 
 Originally, they’d planned to get through the gates with the help of guards Marcos had arranged, but instead they’d pulled it off using a medical supply wagon Heinkel had lined up separately.
 
-“Even if he didn’t know the whole story, once word gets out a soldier was involved, they’ll come down hard on him. With an outsider from beyond the castle, they can just say they were threatened and call it a day.”
+“Even if he didn’t know the whole story, once word gets out a soldier was involved, odds are they’ll come down hard on him. With someone from outside the castle, they can just say they were threatened and call it a day.”
 
 That suggestion had come from Heinkel, battered and half-dead as he was.
 
@@ -40,23 +40,23 @@ Sensing Felt’s tangled feelings, Emilia knitted her absurdly well-shaped brows
 
 “You’re worried about Reinhard, aren’t you?”
 
-“…Who knows. It’s less that I’m worried about the guy himself, and more that I’ve got no clue what he’s gonna pull. Unlike Big Bro, he ain’t fragile—he’ll manage somehow on his own.”
+“…Who knows. Maybe what worries me ain’t so much the guy himself as having no clue what he’s gonna pull. Unlike Big Bro, he ain’t fragile—he’ll manage somehow on his own.”
 
 “Hee-hee, then you’re worried about the exact same thing I am.”
 
-“The same? Me and Big Sis Emilia?”
+“The saaame? Me and Big Sis Emilia?”
 
 “Mm, yeah. I’m sure Subaru’s doing just fine too. Still, no matter how many times I tell him, he never stops pushing himself too hard and doing reckless things, so that’s what makes me reaaally worried.”
 
 Felt twisted her lips at Emilia, who smiled as if to say, “See? Just the same, right?”
 
-What made her itch was that Emilia wasn’t off the mark at all. Surprisingly enough, she really did see things clearly. Having that handed straight to her face was something Felt never knew how to handle.
+What made her itch was that she couldn’t exactly say Emilia was completely off the mark. Surprisingly enough, she really did see things clearly. Having that handed straight to her face was something Felt never knew how to handle.
 
 If it hadn’t been about Reinhard, she could have dodged it a little better, but—
 
 “No matter how much time goes by, I still can’t pin down what that idiot is to me…”
 
-He might be the strongest man in the Kingdom, fawned over as the Knight Among Knights, but if you asked Felt, Reinhard was a massive idiot who didn’t know the world—and didn’t even know himself.
+He might be the strongest man in the Kingdom, fawned over as the Knight Among Knights, but if you asked Felt, Reinhard was a massive idiot, clueless about the world and clueless about himself on top of that.
 
 For all that power he had, he couldn’t plant one solid, unshakable core inside himself, so his head kept swaying this way and that without ever settling down.
 
@@ -70,11 +70,11 @@ They were a few hours out from the Royal Capital, inside a safehouse tucked into
 
 Right now, in the back room, Filore was doing everything she could to treat the badly wounded Heinkel.
 
-“Properly speaking, I’m not supposed to use the sacrament without the Church’s permission, yet I got to thinking. If I simply ask for approval afterward, I can use it all I like—I mean, surely using the sacrament as needed is also the will of the Divine Dragon…!”
+“Properly speaking, I’m not supposed to use the sacrament without the Church’s permission, but I had a thought. If I simply ask for approval afterward, I can use it all I like… I mean, mightn’t using the sacrament as needed also be the will of the Divine Dragon…!”
 
 Whether Filore’s fist-clenching resolution would fly by the standards of a Saint was anybody’s guess.
 
-Not that Felt had any right to weigh in—she’d never studied the doctrines of the Church of the Divine Dragon, and she sure didn’t trust herself to be fair where Heinkel was concerned. If anything, once Heinkel was up to talking, she had a few things about Reinhard she wanted to ask him, and that was about it.
+Not that Felt had any right to weigh in—she’d never studied the doctrines of the Church of the Divine Dragon, and she sure didn’t trust herself to be fair where Heinkel was concerned. If anything, once Heinkel was up to talking, there was something concerning Reinhard she wanted to confirm with him, and that was about it.
 
 So whatever answer Filore came back with after all the “Hi-yah!” and “Nngh!” sounds coming from behind that door, Felt’s stance for now was to sit back and watch.
 
@@ -82,9 +82,9 @@ So whatever answer Filore came back with after all the “Hi-yah!” and “Nngh
 
 “That’s a relief. It’s all thanks to Filore and Heinkel-san coming for us. Still, Marcos-san, beating Heinkel-san to a pulp like that really was…”
 
-“——. Given the circumstances, I must ask that you consider it unavoidable. Had it been anyone other than him, I believe I would have held back more as well.”
+“——. Given the circumstances, I must ask that you consider it unavoidable. I do believe that I, too, would have shown more restraint had it been anyone other than him.”
 
-“You mean you didn’t like the guy’s face and got a little carried away?”
+“You mean you didn’t like the guy and got a little carried away?”
 
 “I mean I knew he was not a man who would stop for anything less. Indeed, even after taking all that, he neither died nor lost consciousness. Even at his worst, he is still an Astrea. …Though I hardly need to tell you that, Lady Felt.”
 
@@ -102,13 +102,13 @@ Still, that attitude was proof enough that his cooperation wasn’t some whim or
 
 “Parting ways after coming this far wouldn’t make a lick of sense. Besides, we want the same thing, don’t we? To clobber whoever’s trying to wreck the castle—no, the whole Kingdom.”
 
-“Mm, that’s right. Wrecking the country is Felt-chan’s campaign promise, after all. I remember our first time meeting cleaaarly, you know.”
+“Mm, that’s right. Wrecking the country is Felt-chan’s campaign promise, after all. I remember that first time cleaaarly, you know.”
 
 “When you put it like that, it makes it sound like I’m picking some rotten fight myself.”
 
 Apparently having meant to back her up, Emilia let out a small “Huh?” and blinked wide-eyed at Felt’s sour face. At the exchange between them, a faint, raspy puff of breath escaped nearby.
 
-Looking over, it was Marcos, the back of his hand pressed to his mouth as he tried to stifle a laugh. Meeting Felt’s involuntarily miffed glare, he followed up with a “My apologies,” and went on.
+She looked over to find it was Marcos, the back of his hand pressed to his mouth, apparently having stifled a laugh. Meeting Felt’s involuntarily miffed glare, he followed up with a “My apologies,” and went on.
 
 “Your banter struck me as amusing, and I slipped. For rivals in the Royal Selection, you two get along remarkably well.”
 
@@ -140,11 +140,11 @@ Against the heavy self-reproach in Marcos’s voice, half-hearted comfort wouldn
 
 The inadequacy he felt was an undeniable fact. If the knights were the sword that shielded the Kingdom, then neither Marcos nor the corps under his banner had lived up to it.
 
-And yet—
+But that—
 
-“—We can’t just let them get away with this, right? It’s reaaally frustrating.”
+“—We can’t just keep taking this lying down, right? It’s reaaally frustrating.”
 
-“Hah! Agreeing with Big Sis Emilia gives me the creeps.”
+“Hah! Agreeing with Big Sis Emilia scares the hell outta me.”
 
 “Huh, why?! Having Felt-chan on the same page makes me feel reaaally reassured.”
 
@@ -152,17 +152,17 @@ Emilia widened her eyes in indignation, and Felt answered with a half-hearted sh
 
 He threw open his mouth and let out a booming laugh.
 
-“Ha, hahahaha! Rich. You two really are something else.”
+“Ha, hahahaha! Funny. You two really are funny.”
 
-“Wh-Whoa, that startled me.”
+“Whoa, that startled me.”
 
 “So that’s the real you, Stoneface?”
 
 At the two candidates’ reactions, Marcos kept the lingering grin tugging at his mouth and replied.
 
-“Yeah, it is. Stiff formality never suited me. By now my authority as Captain is frozen anyway—or revoked outright, if they moved fast. Oh, don’t worry, I still respect you both plenty.”
+“Yeah, it is. Stiff formality never suited me. By now my authority as Captain has probably been frozen anyway… or if they moved fast, I’ve been dismissed. Oh, don’t worry, I still respect you both plenty.”
 
-“Mm, I can feel that. Besides, I think you look more lively like this, Marcos-san.”
+“Mm, I can feel that. Besides, I think you might look livelier like this, Marcos-san.”
 
 “Manners and etiquette are like armor and a helm. Strap them on tight for the battlefield when you need them, and set them aside when you don’t. Provided, of course, that the two of you permit it.”
 
@@ -202,7 +202,7 @@ Fixing Marcos with her pale pink eyes, she continued.
 
 “Emilia-sama is quite capable of judging matters properly without your relying on such underhanded rhetoric. One would hope the Captain of the Royal Guard might refrain from such vulgar tactics.”
 
-“Harsh as ever. It’s a trick I picked up from a bad old acquaintance—straight from Roswaal’s playbook, in fact.”
+“Harsh. It’s a trick I picked up from a bad old acquaintance—straight from Roswaal’s playbook, in fact.”
 
 “Any method becomes either admirable or vulgar depending on who employs it.”
 
@@ -222,7 +222,7 @@ Hearing Ram’s crisp reply, Emilia accepted it in high spirits.
 
 From what Felt had heard, throughout their two months under house arrest, Emilia had stubbornly insisted, “If I don’t get to eat Ram’s steamed potatoes once a day, I don’t know what I might do!”—and by doing so, she’d managed to keep her personal maid by her side.
 
-Even if Felt had wanted to leave Grassis with Reinhard, that was a stunt she never would have dreamed up herself; she’d had to tip her hat when she heard about it.
+Granted, Felt had wanted to keep Grassis at Reinhard’s side, but it was still a stunt she never would have dreamed up herself; she’d had to tip her hat when she heard about it.
 
 In any case—
 
@@ -234,11 +234,11 @@ As if she’d timed it on purpose, Filore threw the door open and burst in—and
 
 —By and large, the group agreed without objection on following Marcos’s lead to rendezvous with the *shadow guardians*.
 
-Filore and Heinkel had apparently had a plan of their own when they set out to bust Felt and Emilia loose, though what they’d intended to do after getting out of the castle and the capital was bold to the point of recklessness.
+Filore and Heinkel had apparently had a plan of their own when they set out to bust Felt and the others loose, though what they’d intended to do after getting out of the castle and the capital was about as bold as they come.
 
 “I was planning to take Emilia and Felt and march right into the Water Gate City of Priestella! I thought if the three of us Royal Selection candidates showed up with a big ta-da, rescued all the people waiting for salvation, and slammed down an achievement even the royal castle couldn’t argue with, things might just work out…!”
 
-It would have been a hell of a sight if they’d pulled it off, but unfortunately, the rendezvous point with the *shadow guardians* was in the exact opposite direction from Priestella—a town in the east of the Kingdom called Milesta.
+It would have been a hell of a sight if they’d pulled it off, but unfortunately, the rendezvous point with the *shadow guardians* was, they were told, in the exact opposite direction from Priestella—a town in the east of the Kingdom called Milesta.
 
 Still, short-sighted though it was, the idea of rattling the royal castle with an achievement too big to sweep under the rug wasn’t half bad. Once they linked up with the *shadow guardians*, it might be worth trying when they got the chance.
 
@@ -250,7 +250,7 @@ Even so—
 
 Fortunately, neither the second day nor the third brought any pursuers down on their flight.
 
-That was thanks to the *shadow guardians* Marcos was keeping in touch with, as well as the *recognition inhibition* robes he had prepared doing their job.
+That was thanks to the *shadow guardians* Marcos was keeping in touch with, and the *recognition inhibition* robes he had prepared had probably done their part as well.
 
 “I could only get hold of five, spares included, so Heinkel—who can’t walk on his own anyway—will just have to be stashed among the cargo. Not that calling him baggage is inaccurate.”
 
@@ -258,9 +258,9 @@ Such was Marcos’s remark, not softening his bite toward Heinkel one bit.
 
 Between his own sheer durability and Filore’s tireless treatment with the sacrament, Heinkel was out of immediate danger. All he needed now was rest, though life on the run didn’t leave much room for that.
 
-For now, if they could just reach Milesta without incident, both Felt’s worries and Heinkel’s condition would start to clear out of the fog—or so they’d thought.
+For now, if they could just reach Milesta without incident, both the worries Felt and the others carried and Heinkel’s condition would come clear of the fog—or so it should have gone.
 
-—Had they not been caught by their pursuers on Milesta Dragonback Bridge, with their destination right before their eyes.
+—If only their pursuers hadn’t caught up with them on Milesta Dragonback Bridge, with that very destination right before their eyes.
 
 ***
 
@@ -270,7 +270,7 @@ Milesta Gorge, which sliced right across the highway leading to the Royal Capita
 
 To put an end to that hardship, the Kingdom had undertaken the construction of a grand bridge spanning both rims of the gorge.
 
-The work lasted twenty years. The finished bridge stretched five hundred meters in length and towered more than a hundred meters above the water, supported by thick piers raised straight from the riverbed, forming a broad road that never shuddered even beneath steady dragon-carriage traffic.
+The work lasted twenty years. The finished bridge stretched five hundred meters in length and towered more than a hundred meters above the water, supported by numerous thick piers raised straight from the riverbed, forming a broad road that never shuddered even beneath steady dragon-carriage traffic.
 
 In the mornings, when river mist filled the gorge and hid the piers from view, only the roadway curving gently upward toward its crest emerged above the haze—looking for all the world like a giant dragon stretched across the chasm. Even before it was finished, the workers building it fondly called it the Dragon’s Back.
 
@@ -286,11 +286,11 @@ Two hundred and eighty years had passed since its opening. Time and again, wheel
 
 Roughly fifty dragon carriages were on the bridge.
 
-Counting merchant wagons piled high with goods, packed passenger coaches, and the travelers crossing on foot alongside them, more than a thousand people were out on the span.
+Counting merchant wagons piled high with goods, packed passenger coaches, and the travelers crossing on foot alongside them, well over a thousand people were out on the span.
 
 Every last one of them had been frozen in their tracks by the Dragonback Bridge’s sudden death throes.
 
-A massive fissure had split the roadway without warning, spidering outward like lightning in an instant, mercilessly swallowing the wheels of the lined-up dragon carriages and halting their advance. When the front carriages stopped dead, those behind could only haul back desperately on the reins; ground dragons swerved diagonally to avoid colliding, slamming carriages against the iron railings lining both sides of the bridge until the metal shrieked.
+A massive fissure had split the roadway without warning, spidering outward like lightning in an instant, mercilessly swallowing the wheels of the lined-up dragon carriages and halting their advance. When the front carriages stopped dead, those behind could only haul back desperately on the reins; ground dragons swerved diagonally to avoid colliding, slamming carriages against the iron railings securely enclosing both sides of the bridge until the metal shrieked.
 
 All the while, the sound of the Dragonback Bridge tearing apart and the violent shaking hammered at the hearts of everyone on it, people shoving and crowding between the carriages as panic spread.
 
@@ -300,7 +300,7 @@ Just when disaster seemed certain—
 
 A high, ringing, crystalline voice painted over the bridge’s death throes with a different sound.
 
-What echoed across the span now was the fragile crackle of freezing air—a conduit of absolute ice sealing shut one yawning chasm after another that the tremors had ripped open in the bridge, forcibly stitching it back together—
+What echoed across the span now was the fragile crackle of freezing air—the guiding hand of absolute ice, sealing shut one mouth to the abyss after another as the tremors opened them in the bridge, forcibly holding it together—
 
 “Honestly! Doing something this awful just to hunt us down…!”
 
@@ -312,7 +312,7 @@ And then—
 
 With a thrust of her hand, she sealed the great fissure that had been on the verge of bringing Milesta Dragonback Bridge crashing down.
 
-Freezing a bleeding wound shut like that was crude as hell, but right here and now, it was the single best way to save over a thousand lives.
+Freezing a bleeding wound shut like that was crude as hell, but right here and now, it was the single best way to save well over a thousand lives.
 
 In moments like this that ran on pure instinct, how reassuring her unhesitating decisiveness was.
 
@@ -326,7 +326,7 @@ The huge crack down the middle of the bridge had been plugged with ice, but carr
 
 “—Stay here, Lady Felt.”
 
-Just as she bent her knees to spring, a low voice stayed behind while a massive bulk rocketed past.
+Just as she bent her knees to spring, a massive bulk rocketed forth, leaving its own low voice behind.
 
 Leaving bootprints stamped into the paving stones, a boulder hurtled forward at blinding speed—no, Marcos. Reaching the carriage slipping into the chasm, he seized the leather harness linking the ground dragon to the vehicle, twisted it with inhuman strength, and ripped it clean apart.
 
@@ -338,7 +338,7 @@ Watching that monstrous strength, Felt caught her breath—then decided to leave
 
 A violent jolt hit the very next instant, slamming Felt flat against the carriage roof.
 
-A strangled “Ghk” tore from her throat. Forcing her watering eyes open to look around for what had happened, she felt a skin-pricking gust of cold wind sweep over her body. It carried white spray—and the moment she recognized the spray as shattered bits of ice, she realized what had happened. Countless spiderweb cracks had shot through the white ice that had held the bridge together as its new lifeline.
+A strangled “Ghk” tore from her throat. Forcing her watering eyes open to look around for what had happened, she felt a skin-pricking gust of cold wind sweep over her body. It carried white spray—and the moment she recognized the spray as shattered bits of ice, she finally realized. —Countless spiderweb cracks had shot through the white ice that had held the bridge together as its new lifeline.
 
 “Wh-What just…”
 
@@ -354,7 +354,7 @@ Lost amid the bridge’s screams, it was an eerily matter-of-fact voice.
 
 Spinning around on instinct, Felt spotted a slender figure standing on a broken balustrade beyond the line of carriages. It was a gloomy-looking woman with wavy green hair and a sickly pale face.
 
-Standing motionless on the balustrade, she wore an unusual gauntlet on her left hand; even from a distance, Felt could see white grains spilling from her fingertips and scattering down into Milesta Gorge. They looked like grains of ice.
+Standing motionless on the balustrade, she wore an unusual gauntlet on her left hand; even from a distance, Felt could see white grains spilling from her fingertips and scattering down into Milesta Gorge. —Grains of ice, or so they looked.
 
 Felt had no idea what it meant, yet one certainty hit her straight away.
 
@@ -372,7 +372,7 @@ She simply whipped out her own wand, aimed its tip at the target, and spoke.
 
 The unleashed blade of wind sliced smoothly across the chaos-choked bridge along a masterly trajectory.
 
-In second-rate hands, an assault like that would have caught dozens of bystanders in the crossfire, yet it held dead true on its mark, weaving cleanly past every obstacle as it closed in on the enemy.
+In second-rate hands, an assault like that would have caught a great many bystanders in the crossfire, yet it held dead true on its mark, weaving cleanly past every obstacle as it closed in on the enemy.
 
 Just when it looked as though the wind blade would shear the woman’s slender neck clean off—the blade burst apart like struck water, scattering into nothing.
 
@@ -390,7 +390,7 @@ That desperate cry came from Filore, who had scrambled down from the dragon carr
 
 Having leapt from the wagon bed to comfort a boy crying on the road, Filore was pointing past the broken balustrade, pleading frantically with everyone around her. Tracing the line of her finger, Felt understood what she was screaming about.
 
-Far below the bridge, a huge white shape was gliding across the distant surface of the river.
+Far below the bridge, a huge white shape was drifting along the distant surface of the river.
 
 “That’s a ship…!”
 
@@ -426,7 +426,7 @@ Both the ship’s passage below and the collapse of Milesta Dragonback Bridge we
 
 The bridge’s intermittent shrieks dropped an octave into a deeper, heavier groan.
 
-Instinct screamed that this was the final break. Sure enough, without even a major jolt, Felt felt the ground beneath her feet begin to sink with eerie slowness—and watched the entire bridge tilt.
+Instinct told her this one led to a fatal collapse. Sure enough, without any major jolt, she had the eerie sensation of the ground slowly sinking beneath her feet—and saw that the entire bridge was tilting.
 
 “————”
 
@@ -452,9 +452,9 @@ At first she thought the darkness sweeping beneath her feet was a cloud—it was
 
 “H-Huh?”
 
-Looking up, Felt’s jaw dropped, her raised dagger completely forgotten. Even the hostile woman froze with her fingers pinched around the ice, staring up at the exact same thing.
+Looking up, Felt let her jaw drop, forgetting even to lower the dagger she’d raised. Even the hostile woman froze with her fingers pinched around the ice, staring up at the exact same thing.
 
-Above the gorge, higher than the cliffs on either bank, looking down upon the Dragon’s Back, there was a castle. —There was a castle in the sky.
+Above the gorge, higher than the cliffs on either bank, as though looking down upon the dragon’s back, there was a castle. —There was a castle in the sky.
 
 “—Am I dreaming?”
 
@@ -478,17 +478,17 @@ A girl in a dress, and a black-haired boy holding her in his arms—
 
 A boisterous shout and a solemn incantation overlapped, and violet-blue radiance filled the sky.
 
-Countless arrows of light rained down from the balcony, pelting the Dragonback Bridge like a storm. Skimming over people’s heads and threading between the carriages, the bolts of light drove one after another into the tilting bridge girders and the white ice barely holding them together—and wherever the light pierced, the bridge transformed into violet-blue crystal.
+Countless arrows of light poured down from the balcony, pelting the Dragonback Bridge like rain. Skimming over people’s heads and threading between the carriages, the bolts of light drove one after another into the tilting bridge girders and the white ice barely holding them together—and wherever the light pierced, the bridge transformed into violet-blue crystal.
 
 “————”
 
-The tilting stopped, and solid resistance returned beneath the soles of Felt’s feet—proof that the bridge girders, which ought to have plunged helplessly into the abyss, had held firm at the final edge.
+The tilting stopped, and solid resistance returned beneath the soles of Felt’s feet—proof that the bridge girders, which ought to have gone on sinking helplessly, had held firm at the very last line.
 
 And a beat later, everyone saw what had become of Milesta Dragonback Bridge.
 
 It was—
 
-“Whoa, hey now… Big Bro’s still as ridiculous as ever.”
+“Whoa, hey now, Big Bro’s still as ridiculous as ever.”
 
 Felt couldn’t hold back a voice equal parts exasperation and awe.
 

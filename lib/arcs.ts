@@ -8,7 +8,7 @@ export const LIBRARY_ARCS = [7, 8, 9, 10] as const;
 export const ONGOING_ARCS: ReadonlySet<number> = new Set([10]);
 
 /** Arcs whose published chapters are still getting their final review. Remove an arc once its last chapter has had it. */
-export const IN_REVIEW_ARCS: ReadonlySet<number> = new Set([10]);
+export const IN_REVIEW_ARCS: ReadonlySet<number> = new Set();
 
 const ARC_NAMES: Record<number, string> = {
   1: "The Tumultuous First Day", // 怒涛の一日目

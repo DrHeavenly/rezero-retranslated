@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-11T02:53:26.709557+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch050_jp.md",
+  "source_sha256": "e35c69348e6495dedacfca3089ad5f83622cfe94f1ba2b64e88180841033cd29",
+  "final_path": "final_chapters/arc_10/arc10_ch050_final.md",
+  "output_sha256": "1b626643db8229f1fb8c084ce7de6eb3128d241c279252235ef69a948908e667",
+  "reference_sha256": "b75b4e620d3d74057de8aeb391c90aace431610bb82ad16e3bd02a51f761c336",
+  "profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/arc10-ch050-hydrogen-agent-20261210",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "496bf9c459e60337b2bb2b2b19c9e9ae038fd64af5539f23027ad4c387661c1f",
+    "writer": {
+      "role": "writer",
+      "agent": "antigravity-task-319429f9",
+      "model": "gemini-4-hydrogen",
+      "effort": "high",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-11T02:53:26.624875+00:00",
+      "source_sha256": "e35c69348e6495dedacfca3089ad5f83622cfe94f1ba2b64e88180841033cd29",
+      "reference_sha256": "b75b4e620d3d74057de8aeb391c90aace431610bb82ad16e3bd02a51f761c336",
+      "output_sha256": "5e28555a7f20fe8f2ded246467989e947c5a83fb8cd0610617709cf1cd7dcc5e",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "antigravity-task-f29831f7",
+      "model": "gemini-4-hydrogen",
+      "effort": "high",
+      "scope": "complete-source-review",
+      "completed_utc": "2026-12-11T02:53:26.665824+00:00",
+      "source_sha256": "e35c69348e6495dedacfca3089ad5f83622cfe94f1ba2b64e88180841033cd29",
+      "reference_sha256": "b75b4e620d3d74057de8aeb391c90aace431610bb82ad16e3bd02a51f761c336",
+      "output_sha256": "1b626643db8229f1fb8c084ce7de6eb3128d241c279252235ef69a948908e667",
+      "unresolved_material_issues": 0,
+      "draft_sha256": "5e28555a7f20fe8f2ded246467989e947c5a83fb8cd0610617709cf1cd7dcc5e"
+    }
+  }
+}

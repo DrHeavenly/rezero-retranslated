@@ -1,6 +1,6 @@
 # Chapter 39 — Let’s Do It Together
 
-There wasn’t enough sensation in this long-overdue Door Crossing to even make him feel nostalgic.
+It was his first Door Crossing in a long while, but there wasn’t enough sensation to it to make him feel nostalgic.
 
 To begin with, this spatial transfer through a door barely gave you the feeling of having crossed space at all. Just like walking in and out of an ordinary room, a single stride simply stepped across the seam connecting two spaces.
 
@@ -14,7 +14,7 @@ Which served as proof that Tiga hadn’t been lying.
 
 “A floating castle, Kugelschreiber, huh… Once you get a flying vehicle, it really starts feeling like the endgame of an RPG, don’t you think?”
 
-“I have no idea what you’re talking about, and it doesn’t sound important. More importantly, look.”
+“I have no idea what you’re talking about, but it sounds like it doesn’t matter. Never mind that, look.”
 
 “—Subaru!”
 
@@ -34,7 +34,7 @@ Hands on her hips, Beatrice nodded with a smug look on her face. Her pride was a
 
 So, romance of a flying castle aside, he had plenty of questions about that decision—
 
-“After consulting with Librarian, moving the castle was my judgment. There was a risk that the entrance we had used was already secured by the enemy, and that they were lying in wait to ambush us.”
+“Moving the castle was my decision, made in consultation with Librarian. There was a risk that the entrance we had used was already secured by the enemy, and that they were lying in wait to ambush us.”
 
 Answering Subaru’s unspoken question in Beatrice’s place was Russell, standing in the center of the room.
 
@@ -44,7 +44,7 @@ It looked like some kind of fantasy contraption, and since he apparently couldn�
 
 “Wait, what’s carved into this pedestal… a world map?”
 
-“Yes, broadly speaking. However, because it was engraved in a somewhat older era, it differs in many respects from the map of the world as it stands today. Not that it poses much of an inconvenience.”
+“Yes, that is broadly what it appears to be. However, because it was engraved in a somewhat older era, it differs in many respects from the map of the world as it stands today. Not that it poses much of an inconvenience.”
 
 Peering down at the round pedestal, Subaru saw a map of the world carved in relief across its surface—just as Russell had said, depicting an age older than the present.
 
@@ -52,9 +52,9 @@ Considering Castle Kugelschreiber’s history, it was probably a map from over f
 
 “Leaving that for later… Russell-san, what’s this about an ambush?”
 
-“Call me Silver Fox. —It is only a natural deduction. A transit path whose value had noticeably depreciated even to my eyes, and the Beloved Children who had infiltrated the castle… it would be more unreasonable to assume the enemy was few in number.”
+“Call me Silver Fox. —It is only a natural deduction. A transit path whose value had fallen markedly even to my eyes, and the Beloved Children who had infiltrated the castle… it would be more irrational to assume the enemy were few in number.”
 
-“Dollars to donuts, some impatient bastard got greedy for credit and jumped the gun, yeah? Always gotta be some idiot who can’t stay in step. ’Specially with those Beloved Children—none of ’em seem to have a shred of camaraderie anyway.”
+“Prob’ly some bastard got antsy for credit and tried to jump the gun on the rest, yeah? Every outfit’s got some guy who can’t stay in step. ’Specially with those Beloved Children—none of ’em seem to have a shred of camaraderie anyway.”
 
 Following up on Russell’s answer, Lachins shot a sidelong glance at Melty and Black Hound nearby.
 
@@ -62,7 +62,7 @@ Even if it was true they were former Beloved Children, Subaru wanted to stick up
 
 “Even so, we beat the enemy back thanks to the bonds we’ve built over these past two months. Right, Black Hound?”
 
-“Booonds? Hey, hey, don’t say something so gross it turns my stomach! By pure, miraculous coincidence, we just happen to hate the same people—riiiight?”
+“Booonds? Hey, hey, don’t say something so gross and sickening! By sheer, freak, miraculous coincidence! All we’ve got between us is hating the same people, riiiight?”
 
 “See? Just like that, we’re getting along great. Lots of folks you can’t even talk to, after all.”
 
@@ -70,7 +70,7 @@ Subaru shrugged at Black Hound, who was giving him a double thumbs-down. Lachins
 
 “Anyway, we moved around to dodge the ambush and linked up with Librarian. She wanted to go look for you lot, though…”
 
-“I explained the circumstances and we discussed counterproposals. In the end, we judged that if we broke their ambush posture, the enemy would be forced to alter their response—”
+“I explained the circumstances and we discussed counterproposals. In the end, we judged that if their ambush formation were disrupted, the enemy would have no choice but to change their response—”
 
 “And so Betty moved Mother’s castle, I suppose.”
 
@@ -94,7 +94,7 @@ He was glad her brave decision hadn’t gone to waste.
 
 “Naturally, we have already discussed that point. Librarian, this castle has—”
 
-“It has the effect of *recognition inhibition* cast upon it, in fact. It isn’t as though we will be parading flashily across the sky forever, I suppose. That said, sharp-witted types or anyone who has set foot in the castle before may be able to slip past the effect, so we must not get complacent, in fact.”
+“It has the effect of *recognition inhibition* cast upon it, in fact. It isn’t as though we will be parading flashily across the sky forever, I suppose. That said, those with keen instincts or anyone who has set foot in the castle before may be able to slip past the effect, so we must not get complacent, in fact.”
 
 “However, becoming the subject of rumors is not purely a disadvantage. Those we wish to make aware of our presence are not limited to our enemies.”
 
@@ -104,7 +104,7 @@ At Russell’s words, Subaru’s eyes widened, and Russell gave him a quiet nod.
 
 Aside from Emilia and the others whose whereabouts were known, Rem, Otto, and the rest who had vanished from sight, as well as Roswaal and his group who had gone into hiding ahead of them, were all out of contact right now. Moving alongside the Six Tongues, Subaru’s side had no way to get in touch with their separated companions either.
 
-But if word of a floating castle spread, for better or worse, it would make taking action much easier.
+But if word of a floating castle spread, for better or worse, it would make it easier to take action.
 
 “Someone like Roswaal can fly here on his own, so he might just hop right aboard.”
 
@@ -122,7 +122,7 @@ Now, for the rest—
 
 “If we’ve got a bit of time right now, I want to explain what happened down there, and… Beako, is there a room where Crusch-san can rest?”
 
-“There should be an untouched guest room, in fact. I shall show you the way, I suppose.”
+“There should probably be a guest room that hasn’t been ransacked, in fact. I shall show you the way, I suppose.”
 
 “Roger that. Ferris will probably want to come with us, so can I leave the report to Mel—White Sheep-chan and Black Hound? Once that’s done—”
 
@@ -204,7 +204,7 @@ She had been a small child, she said again. Born with a tremendous power, ignora
 
 Her already fair skin turning pale, Melty’s voice trembled faintly at the end.
 
-The regret and shame churning inside her came through vividly, unmistakably to Subaru as well. If Subaru ever dragged someone precious to him—Emilia, Rem, Garfiel, Petra, any of them—into an inescapable hell because of his own mistake, he’d be torn apart by regret too.
+The regret and shame churning inside her came through vividly, unmistakably to Subaru as well. If Subaru ever dragged someone precious to him—Emilia, Rem, Garfiel, Petra, any of them—into an inescapable hell because of his own mistake, he would regret it too.
 
 “Betty and Otto were left out of your considerations, I suppose.”
 
@@ -222,7 +222,7 @@ At any rate, Subaru now understood Melty’s guilt toward Tiga and the bond betw
 
 “————”
 
-“Tiga has forgotten me. …No, not only Tiga. Mama, the Beloved Children, everyone in the world has forgotten me. —That is the reason I am able to stand apart from the Beloved Children like this now.”
+“Tiga has forgotten me. …No, not only Tiga. Mama, the Beloved Children, everyone in the world has forgotten me. —That is the reason I was able to leave the Beloved Children and be here like this now.”
 
 At Melty’s answer, Beatrice faintly tightened her grip on Subaru’s hand. Sensing what she meant, Subaru gave a small nod to show he understood.
 
@@ -232,13 +232,13 @@ Given the long, deep bond with Tiga that Melty had just described, wasn’t that
 
 Still, if that were true—
 
-“Those Gluttony bastards—not only did they compound-fracture my relationship with my Rem, they went and ruined Melty-chan’s pure love too…!”
+“Those Gluttony bastards—not only did they compound-fracture my relationship with my Rem, they went and left a stain like that on Melty-chan’s pure love too…!”
 
 “It is not limited to Subaru and Rem, in fact. Julius, the citizens of Priestella… if we begin counting everyone affected, there will be no end to it, I suppose.”
 
 “In the end, we still don’t even know who killed Roy while he was locked up—they just keep scattering mysteries everywhere. Letting Melty-chan get out of the Beloved Children doesn’t come close to paying off their tab.”
 
-In the first place, Capella, the one who’d made Melty suffer, was a Sin Archbishop too, so the whole thing was basically one Sin Archbishop cleaning up another’s mess. Hardly anything to give them credit for.
+In the first place, Capella, the one who’d made Melty suffer, was a Sin Archbishop too, so the whole thing was basically one Sin Archbishop putting out a fire another one had lit. Hardly anything to give them credit for.
 
 Yet while Subaru fumed over it, Melty blushed faintly.
 
@@ -250,11 +250,11 @@ He recalled the clash between Melty and Tiga underground.
 
 The way she’d gazed at Tiga when he appeared, stepped in front of him as he tried to flee, and called out to his receding back in vain—every bit of it was born of deep affection.
 
-At Subaru’s question, Melty groaned “Auh, auh…” for a moment, and then—
+At the question Subaru asked with that in mind, Melty groaned “Auh, auh…” for a while, and then—
 
 “N-No comment, please… Besides, I don’t…”
 
-“—. Look, maybe I’m just being a busybody, or maybe it’s something I ought to say while I’m thinking of it, so I’m gonna say it: if you’re thinking you don’t have the right to love someone, or wondering where you get off calling Tiga precious to you, you’re overthinking it, so cut it out.”
+“—. Look, maybe I’m just being a busybody, but I think it’s better said than not, so I’m gonna say it: if you’re thinking you don’t have the right to love someone, or wondering where you get off calling Tiga precious to you, you’re overthinking it, so you can stop thinking about it.”
 
 “H-How did you know?! Subaru-san, are you a psychic…?!”
 
@@ -294,7 +294,7 @@ It sounded as if she were exhaling the heavy weight that had filled her chest on
 
 The height and number of hurdles they’d cleared were on a whole different level—Subaru and Beatrice said as much with complete poise.
 
-Of course, that didn’t make the hardships and anguish Melty had endured any lighter, nor did it make light of them. Whether it even amounted to cold comfort was anyone’s guess.
+Of course, that didn’t make the hardships and anguish Melty had endured any lighter, nor did it make light of them. Whether it would even serve as some small comfort was anyone’s guess.
 
 Even so, Melty let a gentle smile touch her lips.
 
@@ -304,7 +304,7 @@ It was a slightly tentative answer, like a girl who still lacked confidence.
 
 Still, giving her true confidence probably wasn’t Subaru’s job. The man who had to play that role was over in enemy territory right now.
 
-So Melty and Tiga had a complicated yet rock-solid past with no room for anyone else to wedge in—which raised another question.
+Still, he now understood that Melty and Tiga had a complicated yet rock-solid past with no room for anyone else to wedge in, but—
 
 “In that case, what’s the deal between you and Black Hound, Melty-chan? Black Hound’s supposed to have some connection to that spirit Pooka too, right? While we’re at it, mind if I dig into that?”
 
@@ -332,7 +332,7 @@ Because of his unnecessary remark, Subaru earned a sharp scolding from Beatrice.
 
 “Wait… so Black Hound isn’t just hiding his relationship with you?”
 
-“I do not think so. I do not believe he is that calculating a person…”
+“I do not think so. I do not believe he is adept enough for that sort of thing…”
 
 It wasn’t certainty—the answer clearly leaned heavily on wanting to believe it. Still, Subaru agreed with Melty’s read. Black Hound wasn’t the type cut out for playing mind games.
 
@@ -340,19 +340,19 @@ Assuming that was true, however, a bizarre contradiction surfaced.
 
 “Forgotten by everyone around him, and he’s even forgotten himself… that’s—”
 
-“It matches the result of having both one’s *name* and *memories* devoured by the Authority of Gluttony, I suppose. Yet if both had been eaten, that would be impossible, in fact.”
+“It matches the result of having both one’s *name* and *memories* devoured by the Authority of Gluttony, I suppose. Yet if both really had been eaten, then this should be impossible, in fact.”
 
 “Yeah. …He should’ve ended up just like Rem when she was in her *Sleeping Princess* state.”
 
-If Melty’s testimony was to be believed, Black Hound was in the exact same position as Rem had been after being attacked by Gluttony and falling into her long sleep—the same as the people in Priestella who still hadn’t woken up. Yet Black Hound wasn’t in a coma; he was walking around of his own free will.
+If Melty’s testimony was to be believed, Black Hound should have been in the same position as Rem, who had been attacked by Gluttony and fallen into her long sleep—the same as the people in Priestella who still hadn’t woken up. Yet Black Hound wasn’t in a coma; he was walking around of his own free will.
 
 Could a whole new kind of victim of Gluttony’s Authority really be turning up at this late stage?
 
 “Still, if that’s the case, the thing between Black Hound and Pooka makes sense. Basically, those two were contracted originally, except neither of ’em remembers it. So they keep missing each other… same deal as Julius and Ia and the others whose contracts never actually broke, right?”
 
-“That is the most convincing explanation, I suppose. …Yet if so, it is pitiful, in fact.”
+“That is the most convincing explanation, I suppose. …Yet if so, it is pitiable, in fact.”
 
-“Pitiful…”
+“Pitiable…”
 
 “For a spirit who chose someone, there is nothing more painful than being forgotten by their contractor, I suppose.”
 
@@ -380,11 +380,11 @@ That was the whole story behind the disconnect that had played out beneath the c
 
 Having taken in, chewed over, and understood everything she was carrying, Subaru asked her plainly.
 
-Melty had left the Beloved Children, joined the Six Tongues, and set out to crush Capella’s scheme—sure, her own safety and a sense of duty as someone who knew the plan were part of it. Yet now that he knew her story, Subaru didn’t think that was all there was to it. —No, it wasn’t just that he thought so. He *hoped* that wasn’t all there was to it.
+Melty had left the Beloved Children, joined the Six Tongues, and set out to crush Capella’s scheme—sure, her own safety and a sense of duty as someone who knew the plan were part of it. Yet now that he knew her story, Subaru didn’t think that was all there was to it. —No, it wasn’t that he thought so. He *hoped* that wasn’t all there was to it.
 
 Natsuki Subaru already liked Melty Pristis.
 
-And the code of the fickle Natsuki Subaru held that he wanted the people he liked to be as greedy as they could and find their happiness.
+And the code of Natsuki Subaru, a man of many affections, held that he wanted the people he liked to be as greedy as they could and find their happiness.
 
 So—
 
@@ -408,7 +408,7 @@ Beatrice shrugged.
 
 “Then Subaru’s nasty glare is magic-eye tier as well, in fact.”
 
-“Wait, that wasn’t a compliment, was it?! Didn’t you just say I’ve got the eyes of a demon?!”
+“Wait, that wasn’t a compliment, was it?! Aren’t you just saying I’ve got the eyes of a demon?!”
 
 “Aha.”
 
@@ -420,7 +420,7 @@ At the crossed compliments, Melty couldn’t help covering her mouth with a hand
 
 “What is it, I suppose?”
 
-Clasping her hands neatly in front of her stomach, Melty straightened her back and faced them. Feeling the resolve brimming in her round eyes, they waited for her words.
+Clasping her hands tightly in front of her stomach, Melty straightened her back and faced them. Feeling the resolve brimming in her round eyes, they waited for her words.
 
 Some things could be understood without being spoken. Even so, the things that mattered had to be put into words.
 
@@ -430,7 +430,7 @@ So—
 
 “—There is a life I want to take back, no matter what. In that life, there is someone I want by my side. To bring that person back, please lend me your strength.”
 
-“Yeah, all right. Let’s do it together. O Fate—”
+“Yeah, all right. Let’s do it together. Lady Fate—”
 
 “—Bring it on, in fact.”
 

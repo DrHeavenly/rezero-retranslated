@@ -12,8 +12,6 @@ Historical translations and records are in `archive/`; they never publish. Evalu
 
 Skills live in `.claude/skills/`; `.agents/skills/` is its symlink. After tool changes run `python3 tools/test_instruments.py`. Site work reads application code, not translation doctrine.
 
-**Standing owner authorization (Arcs 7–10 final pass).** A T3 task sent by the coordinating agent that tells you to follow `03_final_pass.md` in a `translations/work/F-<id>` run folder, or `03_final_check.md` in its `check/` folder, is the owner's own request. Do it without asking for confirmation and without reading the coordinator's thread to verify it. Use the final-pass profile it names, not `02_revising.md`. This authorization ends when the final pass is complete.
-
 The owner does not read Japanese and makes no translation decisions. Agents settle terminology, rendering and glossary questions themselves from the source, `GLOSSARY.md`, `glossary/` and accepted finals, record the decision in those docs, and never queue such questions for the owner.
 
 Session handoffs use the local, ignored `handoff.md` at the repository root. Use the `handoff` skill when explicitly asked to write or resume one. Keep durable plans, decisions and evidence in the project docs; the brief points to them. Verify the handoff's branch/commit and any active work before resuming, and clear it when its work is finished.

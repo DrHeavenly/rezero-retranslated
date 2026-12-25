@@ -34,6 +34,8 @@ After changing tools, run `python3 tools/test_instruments.py`. Tests cover suppo
 
 ## Final pass (Arcs 7–10)
 
+**Complete 2026-12-25: all 299 chapters.** The procedure stays here for any later pass the owner asks for.
+
 The third pass over finished chapters. **Since 2026-12-23 (owner decision), one fresh Claude Opus 5.6 (low) session reviews each chapter** against the Japanese with [03_final_pass.md](03_final_pass.md), and its dispatch text carries the diligence paragraph below. In the [diligence study](../../evals/studies/2026-12-23-opus-diligence-effort/REPORT.md) that paragraph raised Opus low from 45 to 58 of 59 defects fixed, against 46 for GPT-6.2 Sol high (graded by Opus), with no edit rated worse. Never dispatch an Opus review without it.
 
 There is no checker: Opus checkers kept 822 of 823 changes made by Opus reviewers (arc08 ch027–042), so `accept --replace --no-checker` takes `reviewed.md` directly and the receipt records `checker_skipped`. A first diligent review that changes under 20% of the chapter's blocks, not counting pure name and term swaps, is suspect: read a sample, and rerun it in a fresh session if it looks thin.
@@ -61,7 +63,7 @@ The checker attestation verifies that check/ holds exact copies of the run, that
 
 Dispatch prompts (T3 `delegate_task`, provider `claudeAgent`, model `claude-opus-5-6`, `effort: low`, one fresh session per chapter):
 
-Open each prompt with: "This is an Arcs 7–10 final-pass task, covered by the standing owner authorization in AGENTS.md." T3 labels a delegated task as sent by an agent, not the user, so without that authorization in AGENTS.md (added 2026-11-26) about 40% of Sol sessions declined on sight (~22k tokens each) and most of the rest spent tokens reading the coordinator's thread to verify the owner's instruction. If a session still declines, re-send the same task to a fresh session.
+T3 labels a delegated task as sent by an agent, not the user. During the pass, a standing owner authorization in AGENTS.md and an opening line that cited it stopped about 40% of Sol sessions from declining on sight. Both were removed when the pass ended; if the owner orders another pass, restore them first.
 
 - Reviewer: "Work yourself; do not delegate. Open `<run>` and follow `<run>/profiles/03_final_pass.md` there exactly. Read only the files it names." Then, as its own paragraph: "Be extremely diligent. Check every sentence of the English against the Japanese, and do not finish until you are sure you have found and fixed everything that is wrong, missing, added or awkward."
 - Checker (Sol reviews only): "Work yourself; do not delegate. Open `<run>/check` and follow `<run>/check/03_final_check.md` there exactly. Read only the files in that folder."

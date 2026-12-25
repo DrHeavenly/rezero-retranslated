@@ -4,7 +4,7 @@
 
 The instant he yanked the knife out of his flank, lightning tore through his brain.
 
-His vision flooded crimson, he forgot how to breathe in or out, and his innards writhed—yet that lasted only a few seconds. Obeying his brain the moment it rebooted, he let out a long, deep breath.
+His vision flooded crimson, he forgot how to breathe in or out, and his innards writhed—yet that lasted only a few seconds. Obeying his brain the moment it rebooted, he let out a deep, deep breath.
 
 Just barely, by a hair’s breadth, he had made it back alive—
 
@@ -14,13 +14,13 @@ Just barely, by a hair’s breadth, he had made it back alive—
 
 Right by Subaru’s ear as he confirmed he was still alive, Ferris’s curse came from whispering distance. Still, Subaru knew full well he had pulled off something reckless enough to deserve it, so his anger was completely fair.
 
-In truth, Subaru’s brush with death aside, Ferris’s own condition was pretty dismal too. —After all, he was in the painful state of having lost both arms below the elbow, and yet he had still prioritized treating Subaru. The left and right arms that had been the hindrance to his healing were still pinned to the wall by half-shears.
+In truth, Subaru’s brush with death aside, Ferris’s own condition was pretty dismal too. —After all, he was a painful sight, having lost both arms below the elbow, and yet he had still prioritized treating Subaru. His left and right arms, which had become a hindrance to that treatment, were still pinned to the wall by half-shears.
 
 Honestly, strategically speaking, a slightly slicker rescue would have been ideal, but—
 
 “Ferris’s arms getting pinned and an extra enemy showing up were unexpected… For the record, by my standards, this was supposed to be a zero-risk, totally safe plan.”
 
-“How? Both Subaru-kun and White Sheep-chan nearly died, didn’t you?”
+“How? You and White Sheep-chan both nearly died, Subaru-kun, you know?”
 
 “Yeah, but you’re here, right? So I figured we were a hundred percent good to go.”
 
@@ -32,15 +32,15 @@ Saying “we both” to Ferris, who held the ultimate trump card of healing magi
 
 For starters—
 
-“—Crusch-san, Melty-chan!”
+“—Crusch-san, get Melty-chan!”
 
-“Please!”
+“Please take care of her!”
 
 Just like Subaru, Melty had been stabbed and needed urgent treatment.
 
 In response to Subaru shouting while his half-healed flank twitched, Crusch conjured a gust of wind with magic and gently tossed the fallen Melty through the air.
 
-Catching that arcing body while still carrying Ferris on his back—
+To meet that body arcing through the air, Ferris still on his back—
 
 “—Invisible Providence.”
 
@@ -52,15 +52,15 @@ Making full use of the third arm that emerged, he somehow succeeded in catching 
 
 “You don’t have to tell me, you two idiots!”
 
-At Melty’s smile—putting on a brave front despite her pain—Subaru gave her a thumbs-up too.
+At Melty’s smile—putting on a brave front despite her pain—Subaru answered with a thumbs-up.
 
-Then, watching as Ferris began treating her wound right over Subaru’s shoulder while he held her, Subaru revealed the next card he could play in this situation.
+Then, watching as Ferris began treating her wound right over Subaru’s shoulder while he held her, Subaru once again revealed a card he could play in this situation.
 
 “—Cor Leonis, back online and full throttle!”
 
 It was the restart of the Authority that had been cut off when he was ninety-five percent dead.
 
-The effect of the Little King, taking on his allies’ burdens, resumed—and with it, Subaru shouldered alone the unstoppable emotional *Breach*, the strange power Bellaris had called Ring Finger. —No, Ferris was here too. The load he took on wasn’t limited to that.
+The effect of the Little King, taking on his allies’ burdens, resumed—and with it, Subaru shouldered alone the emotional *Breach* that could not be negated, the strange power Bellaris had called Ring Finger. —No, Ferris was here too. The load he took on wasn’t limited to that.
 
 “—Guh, ah—”
 
@@ -96,7 +96,7 @@ Naturally, right up until a moment ago, her mind too should have been eaten away
 
 Swinging her sword as she answered, Crusch had an ease about her, as though a taut string had slackened.
 
-Honestly, the change threw him for a loop, and both worry and nosy curiosity surged up at once wanting to hear what had happened, but he somehow forced them down.
+Honestly, the change threw him for a loop, and both his worry and his nosy curiosity tried to rear up at once, wanting to hear what had happened, but he somehow managed to force them down.
 
 Either way, whatever change had come over Crusch just now was giving her positive strength.
 
@@ -110,9 +110,9 @@ With pinpoint aim and rapid-fire speed, wind blades of absurd caliber hammered i
 
 Even factoring in her swordsmanship and the mana efficiency backed by the Divine Protection of Wind Indication, her command over a battlefield the size of this basement was in a league of its own.
 
-Including the brief combat boost from her Dragon’s Eye, her strength easily placed her near the top among the heavy hitters Subaru knew.
+Including the brief combat boost from her Dragon’s Eye, her strength would likely place her solidly in the upper ranks of the heavy hitters Subaru knew.
 
-Prey to an offensive barrage practically amounting to a stunlock, even this opponent saw the tide turn against him—
+Prey to an offensive barrage practically amounting to a stunlock, even an opponent this formidable saw the tide turn against him—
 
 “Liiike heeeell I’ll leeet youuu!”
 
@@ -128,7 +128,7 @@ Yet Reborn slipped into the gap where her barrage of wind blades paused, kicked 
 
 A completely soundless collapse felt like a nightmare shipped out after someone forgot to tack on the realism.
 
-Even though a deadly, no-joke mass was plummeting down like a building collapsing in a major earthquake, its gravity failed to register, to the point it almost felt like he was being mocked.
+Even though a mass that was no laughing matter was plummeting down like a building collapsing in a major earthquake, its seriousness failed to register, to the point it almost felt like he was being mocked.
 
 “————”
 
@@ -140,21 +140,21 @@ Crusch dodged the meteor shower of falling debris with swift footwork, but the m
 
 “—Oh.”
 
-The instant Ferris said it, the flood of tears that had welled up right behind Subaru’s eyes beat a hasty retreat. The wave of emotional eruption he had thought unbearable receded, and a short breath escaped the back of his throat.
+The instant Ferris said it, the flood of tears that had welled up right behind Subaru’s eyes beat a hasty retreat. The wave of emotional eruption he had thought unbearable receded, and a short breath escaped from the back of his throat.
 
-It was release from Bellaris’s *poison* that had been trying to eat away at him.
+It was his release from Bellaris’s *poison*, which had been trying to eat away at him.
 
-And just as Ferris—who had neatly outplayed Ring Finger—declared, his liege, who had vanished beyond the smoke, wasn’t soft enough to be crushed by falling debris either.
+And just as Ferris—who had neatly outplayed Ring Finger—had declared, his liege, who had vanished beyond the smoke, wasn’t soft enough to be crushed by falling debris either.
 
 “————”
 
-A soundless leap tore through the smoke screen, and Crusch burst out, using the falling rubble as footholds and kicking off it to climb toward the ceiling as if playing in reverse.
+A soundless leap tore through the smoke screen, and Crusch burst out, using the falling rubble as footholds and kicking off it to gain more and more height toward the ceiling, as if the scene were playing in reverse.
 
-Her trajectory closed in from a blind spot, using the lack of sound to approach Reborn as he drove his half-shears into the ceiling and clung upside down like a gecko.
+It was a trajectory that used the lack of sound to close in from a blind spot on Reborn, who had driven his half-shears into the ceiling and was crawling upside down like a gecko.
 
 Then, on the final kick to reach Reborn, Crusch sprang with enough force to blow apart a huge slab—and the sound of that kick rang out loud and clear into the silence.
 
-Naturally, that sound gave away her approach from his blind spot to Reborn—
+Naturally, that sound gave away to Reborn her approach from his blind spot—
 
 “—Bellaariiiis! Buuurn ’eeem!”
 
@@ -168,9 +168,9 @@ In that instant, Crusch, who should have been closing in on Reborn in midair, sw
 
 It wasn’t a wind blade. It was a magic-cutting stroke aimed at canceling an enemy attack.
 
-A feat of the Dragon’s Eye, severing the omen of magic before activation to stop it from taking form.
+A godlike feat made possible by the Dragon’s Eye, severing the omen of magic before activation to stop it from taking form.
 
-It moved to prevent whatever phenomenon was about to occur between Crusch and Reborn—yet the hostility that should have been severed was not severed, and colorful flames blossomed overhead above Subaru and the others. Soundlessly.
+It moved to prevent whatever phenomenon was about to occur between Crusch and Reborn—yet the hostility that should have been severed was not severed, and colorful flames blossomed above the heads of Subaru and the others. Soundlessly.
 
 “Wha—”
 
@@ -180,13 +180,13 @@ Yet the sword technique that had completely shut down Black Hound’s magic fail
 
 “Thiiis iiis thee eeend—!!”
 
-Crusch fell, blown away by the blast, while Reborn added that same wind to his own leap and caught up to her.
+Crusch fell, blown away by the blast, while Reborn, conversely, added that same wind to his own leap and gained on her.
 
-His raised half-shears bore down to cleave Crusch’s slender waist—at a surreal sight like watching a sword fight on mute save for Reborn’s scream, Subaru’s thoughts went white-hot and began spinning at top speed.
+His raised half-shears bore down to cleave Crusch’s slender waist—and at that surreal sight, like watching a sword fight on mute save for Reborn’s scream, Subaru’s thoughts went white-hot and began spinning at top speed.
 
 “————”
 
-All the cards had to be on the table already. —Recalling what Melty had told him, the Beloved Children had one ability each; *Soundless* and *detour* were easy enough to grasp, yet only Bellaris’s Ring Finger had displayed a power of a different nature so far.
+All the cards had to be in his hand already. —Recalling what Melty had told him, the Beloved Children had one ability each; *Soundless* and *detour* were easy enough to grasp, yet only Bellaris’s Ring Finger had displayed a power of a different nature so far.
 
 Simply removing emotional inhibitions couldn’t explain it. That power, different in flavor from the Authority of the Sin Archbishop of Wrath, had to share a common explanation with the power that had just caused an explosion.
 
@@ -198,27 +198,27 @@ Think think think apply apply apply pursue pursue pursue see through it see thro
 
 “—!”
 
-His eyes went bloodshot and his mouth parched fiercely at the exact same moment it brushed past his nostrils. What faintly grazed Subaru’s sense of smell was a stench like rotten eggs—and he only recognized the source of that odor because, back during compulsory education, Subaru had been a kid who loved science experiments.
+His eyes went bloodshot and a fierce dryness filled his mouth at the exact same moment that it brushed past his nostrils. What faintly grazed Subaru’s sense of smell was a stench like rotten eggs—and he only recognized the source of that odor because, back during compulsory education, Subaru had been a kid who loved science experiments.
 
 “Crusch-san! Don’t cut—kick up a wind!”
 
 How much time had he actually spent thinking before he shouted that?
 
-Before he knew it, Reborn had closed in on the airborne Crusch until he was right on top of her. Reborn’s blade nearly reached her—and at the very last instant, a wind blew.
+Before he knew it, Reborn had closed in to the very verge of catching up with the airborne Crusch. Reborn’s blade nearly reached her—and at the very last instant, a wind blew.
 
 It was probably a split-second reflex; Crusch likely hadn’t even stopped to think about it.
 
-The wind generated from her free hand blew wildly without aiming, happening to drive the air back toward the incoming Reborn—and right there, a golden-yellow blast of flame erupted.
+The wind generated from her free hand blew wildly without any aim, and just happened to drive the air toward the incoming Reborn—and right there, a golden-yellow blast of flame erupted.
 
 “Gwaaaah—!”
 
 Taking the unexpected explosion head-on, Reborn tumbled head over heels across the floor.
 
-Watching it happen, Subaru involuntarily clenched his fist, feeling the solid click of knowing his deduction had been right.
+Watching it happen, Subaru involuntarily clenched his fist, feeling the solid assurance that his reasoning had been right.
 
 “Amaz… ing… Subaru-san, how did you…”
 
-“Ring Finger… ‘Ring Finger,’ huh… Talk about hitting the nail on the head!”
+“Ring Finger… Ring Finger, as in ‘medicine finger,’ huh… Talk about hitting the nail on the head!”
 
 The foul stench mixed in with the myriad blooming blasts of flame—its true identity was the smell of sulfur.
 
@@ -246,7 +246,7 @@ Not only did an enemy hidden in soot and dust misunderstand him, Ferris chewed h
 
 It was a thoroughly rough spot for Subaru, and his bad luck kept right on rolling—
 
-“So you’re the bastard stickin’ his nose where it don’t belong…!”
+“So you’re the bastard who’s noticin’ things he’s got no business noticin’…!”
 
 Having eaten friendly fire from his own ally, a soot-blackened face turned straight toward Subaru.
 
@@ -270,7 +270,7 @@ However—
 
 In this one instance, Reborn might have been better off listening to Subaru’s voice.
 
-The black shadow hand stretching straight out from Subaru’s chest didn’t head for Reborn charging in from the front—instead, it went straight behind their huddled group, toward the stairs linking the basement to the upper floors.
+What the black shadow hand stretching straight out from Subaru’s chest headed for was Reborn, charging in from the front—or rather, not him, but the stairs linking the basement to the upper floors, directly behind their huddled group.
 
 It was the memorable spot where Subaru had entered the basement and promptly been stabbed by Melty, and there stood the door separating the stairwell from the basement. —The door Melty had shut when coming and going.
 
@@ -302,7 +302,7 @@ Cleaving the roaring blaze in two with a single stroke, Reborn burst straight th
 
 Meeting Reborn’s torso was a front kick from Black Hound, who had dashed past Subaru and the others. A fierce impact spread without a sound, yet his heel was stopped by the handle of the enemy’s weapon.
 
-“Try that again and—ogwah?!”
+“You keep on tryin’ that same—ogwah?!”
 
 In that instant, a striking staff swung diagonally smashed straight into Reborn’s triumphant face.
 
@@ -310,7 +310,7 @@ It was an all-out counterattack from Melty, who had sprung back to her feet.
 
 “Gah—”
 
-With his nose and front teeth broken, Reborn reeled back and did a backflip to escape any follow-up. Having swept Melty’s legs on his way back, he kept Black Hound from chasing as Black Hound caught the falling Melty.
+With his nose and front teeth broken, Reborn reeled back and did a backflip to escape any follow-up. Melty’s legs had been swept out from under her as he leapt away, and Black Hound, catching her as she fell, couldn’t give chase.
 
 Yet his retreat was brief; no respite waited for Reborn.
 
@@ -332,15 +332,15 @@ The half-shears raised to meet her were struck aside; her sword tip danced with 
 
 Just as Ferris murmured with deep feeling, that single flash settled the fight.
 
-Both eyes sliced by her blade, Reborn clutched his face, and his shriek thundered through the basement. —No longer soundless, it rang out loud and high, as if announcing his defeat to the entire castle.
+Both eyes sliced by her blade, Reborn clutched his face, and his shriek thundered through the basement. —No longer soundless, it rang out as if announcing his defeat to the entire castle, loud and clear, loud and clear.
 
 ***
 
-“Kuhahaha! Looks like you lot got roughed up pretty damn good! Beat to hell, drenched in blood, and one of you’s even missing both hands! There’s a limit to being forgetful, y’know!”
+“Kuhahaha! Looks like you lot got roughed up good and proper! Beat to hell, drenched in blood, and one of you’s even missing both hands! Even being forgetful has its bounds and limits, y’know!”
 
 “P-Please don’t talk like that, Black Hound! Subaru-san, Blue Snake-san, and Jade Beauty-san—everyone was fighting desperately…!”
 
-“It’s fine, Melty-chan, don’t worry about it. He’s probably just embarrassed. Because he slipped up and got taken out, so he showed up late to the main event.”
+“It’s fine, Melty-chan, don’t worry about it. He’s probably just embarrassed. ’Cause he slipped up and got himself taken out, and that made him late to the main event.”
 
 Subaru shrugged at the protesting Melty. Hearing that, Black Hound let out a suspicious “Meltyyy?”
 
@@ -348,23 +348,23 @@ Swapping his mask for an angry-faced one, he looked back and forth between Subar
 
 “Whoa now, what’s going on, aren’t you two awfully cozy? Even telling him your name’s Melty—did you snuggle up to him while I wasn’t around? You wicked woman!”
 
-“W-Wicked woman, I didn’t…!”
+“W-Wicked woman? I’m not…!”
 
 “C’mon, knock it off already! We literally just pulled off a wordless team-play victory, didn’t we? Nice job reacting so fast, Black Hound.”
 
-“Kuhaha, pure coincidence—your cute, precious little shrimp hammered it into me beforehand, that’s all! Otherwise, how’s anybody supposed to walk through a door into who-knows-where and just roll with it!”
+“Kuhaha, just a chance coincidence—your cute, precious little shrimp hammered it into me beforehand, that’s all! Otherwise, how’s anybody supposed to walk through a door into who-knows-where and just roll with it!”
 
 “…Yeah. I’ll never be able to repay Beako.”
 
 Even while treating Black Hound, she had probably kept constant awareness of her contract’s link with Subaru, preparing so she could respond the instant he reached out.
 
-Thanks to that, right after Ferris pulled him back from death’s door, she had relied on Cor Leonis across a castle freed from *detour* and sent reinforcements through a nostalgic Door Crossing.
+Thanks to that, right after Ferris pulled him back from death’s door, she had relied on Cor Leonis across a castle freed from *detour* and sent reinforcements through the good old Door Crossing.
 
 “That really saved us. …When infighting wrecked our lineup, I had no idea how things were gonna turn out.”
 
 “—When you put it like that, my own failings weigh so heavily that I am thoroughly ashamed.”
 
-When Crusch lowered her eyes and said that, Subaru caught on an “Ah…”
+When Crusch lowered her eyes and said that, Subaru let out an “Ah…” and was lost for words.
 
 There was something subdued and demure in Crusch’s manner—different from the sturdy, resolute Crusch Karsten of old she had shown over the past two months. —Having been nearly dead, he hadn’t caught the full story, yet it didn’t seem to have started just now.
 
@@ -376,13 +376,13 @@ And the reason for that was probably—
 
 Speaking up to offer healing to Crusch after her grand fight was Ferris—and in facing him, Crusch had likely had her own reasons.
 
-Ferris surely knew that, yet he didn’t bring it up. Crusch knitted her brows at that, but even more than that, at Ferris’s grim state she let out a sharp breath—“You…!”—and said,
+Ferris surely knew that, yet he didn’t bring it up. Crusch knitted her brows at that, but Ferris’s dreadful state affected her even more, and with a breathless “You…!” she said,
 
 “Forget me—your arms first…! We have to reattach them right away!”
 
-“Please don’t panic like that. Crusch-sama was the one who cut them off, wasn’t she?”
+“Please don’t panic like that. You’re the one who cut them off, Crusch-sama, you know?”
 
-“That’s precisely why I’m saying it! The cut should be clean enough, so will they reattach?!”
+“That’s precisely why I’m saying it! The cut should be clean enough, but will they reattach?!”
 
 Since he had deliberately put them off until later, he must have had a solid plan to heal them afterward. Yet Ferris didn’t say so outright, leaving Crusch to fret.
 
@@ -394,7 +394,7 @@ Yet right then—
 
 Like a curse from the depths of the earth, a voice threw cold water on the victory mood.
 
-Spinning around, Subaru and the others saw Reborn staggering to his feet, using his half-shears as a crutch—a man whose eyes had been slashed, his sight gone, who should have been utterly out of the fight, yet his face twisted with hatred, overflowing with malice and intent to kill.
+Spinning around, Subaru and the others saw Reborn staggering to his feet, using his half-shears as a crutch—a man whose eyes had been slashed, his sight gone, who should have been utterly out of the fight, yet his face twisted with hatred, overflowing with hostility and intent to kill.
 
 “Quit it already, stop! We’ve figured out the trick behind your *Soundless*! You can switch sounds on and off within your line of sight, right? That’s why you couldn’t erase a voice from behind you. Now that your eyes are gone…”
 
@@ -406,13 +406,13 @@ In fact, with Bellaris’s power, dulling the pain with adrenaline might have be
 
 And the unseen third member showed no sign of answering either.
 
-It was pathetic, yet Reborn was now simply waiting to be finished off. Still, his standing as one of the Beloved Children and his own temperament would never allow surrender.
+Pitiful as it was, Reborn was now simply waiting to be finished off. Still, his standing as one of the Beloved Children and his own temperament would never allow surrender.
 
 Even realizing he had no backup coming, he turned his face—streaming tears of blood—toward them.
 
 “Fine then, I don’t care… I’ll slaughter every last one of you myself—”
 
-“—No, that’s enough. You’ve gone more than far enough, all of you.”
+“—No, that’s enough. If anything, you’ve overdone it, all of you.”
 
 —In that instant, what rang out was a voice belonging to no one who had been in the basement until now.
 
@@ -426,7 +426,7 @@ A slender build, a black hat, and a curved blade shaped like a crescent moon at 
 
 He had thought there might come a day when they’d face each other like this.
 
-Never, though, had he imagined he’d show up right here, right now, shielding the Beloved Children.
+Never, though, had Subaru imagined that the man would show up right here, right now, shielding the Beloved Children.
 
 The man standing there was a pastor of the Church of the Divine Dragon, the handsome gentleman who served as Filore’s bodyguard—
 
@@ -442,7 +442,7 @@ The one who had called him wasn’t Subaru, nor Crusch, nor Ferris.
 
 “—Melty-chan?”
 
-Subaru caught his breath at the sight of the person who had called Tiga’s name—Melty.
+Subaru caught his breath in spite of himself at the sight of the person who had called Tiga’s name—Melty.
 
 Melty had both hands pressed over her mouth, staring at Tiga with wide, round eyes. What dwelled in her gaze was shock—and behind it, a huge swell of joy she couldn’t quite hide.
 
@@ -452,7 +452,7 @@ On the other hand, Tiga seemed to have no idea what was behind Melty’s surge o
 
 For a moment, Tiga’s intrusion and that tangled atmosphere held the room in a strange silence.
 
-Right after that—
+It was right after that.
 
 “—Tiga, she a girl you know, eh?”
 
@@ -460,7 +460,7 @@ With those words, a tiny presence leaned out on Tiga’s shoulder. —It was a s
 
 Tiga, who had brought an unfamiliar spirit with him, shook his head with a “No” at its question.
 
-“Someone I don’t know… or shouldn’t.”
+“Someone I don’t know, or at least I shouldn’t.”
 
 “—!”
 
@@ -474,7 +474,7 @@ Arrows of unknown history were flying every which way among the group, yet the o
 
 “You bastard, Enforcer! What’s the big idea?! This was supposed to be our job…!”
 
-“—Time’s up. The situation has changed. I didn’t plan on barging in here in a hurry either, you know. Still, not when things go off with a bang like that.”
+“—Time’s up. The situation has changed. I didn’t plan on barging in here in a hurry either, you know. But with a move that made that big a splash, well.”
 
 “Mind telling me what happened to make such a big splash, My Friend?”
 
@@ -486,6 +486,6 @@ Before Subaru could voice that question, however, Tiga answered him.
 
 What had happened to make such a big splash? The answer was—
 
-“This castle just popped out of its separate space right back into our world. —By now, it’s the center of attention across the entire Kingdom.”
+“This castle just burst out of its separate space and into our world. —By now, it’s the center of attention across the entire Kingdom.”
 
 —It was the news that, breaking four hundred years of silence, Castle Kugelschreiber had taken to the skies.

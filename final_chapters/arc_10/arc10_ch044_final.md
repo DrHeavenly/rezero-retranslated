@@ -1,10 +1,10 @@
-# Chapter 44 — Close Enough to Touch, Painful All the More to Do So
+# Chapter 44 — Close Enough to Touch, and the More You Do, the More It Hurts
 
 “—Subaru-sama, please, no more.”
 
-Holding back his impatience and mounting dread as he waited outside the guest room for a report, Subaru was called from the side and blinked wide-eyed, letting out a “Huh?”
+Holding back his impatience and gnawing anxiety as he waited outside the guest room for a report, Subaru heard those words from beside him and went wide-eyed with a “Huh?”
 
-Peering into his blinking face was Crusch, her brows drawn down with concern. With an eyepatch covering her left eye, sorrow clouded her single amber eye as she gently reached out and stayed Subaru’s arm—the right arm with which he had been unconsciously digging his nails into his skin, as if trying to claw it raw.
+Peering into his blinking face was Crusch, her brows drawn down with concern. With an eyepatch over her left eye and worry clouding her single amber eye, she had gently reached out a hand to stay Subaru’s arm—his right arm, which he had been unconsciously digging his nails into, as if to claw the skin raw.
 
 “Ah… sorry, making you see something gross like that…”
 
@@ -24,17 +24,17 @@ Inside that room, Beatrice and Ferris were in the middle of a desperate treatmen
 
 The instant the thought crossed his mind, a phantom creak of pain seized the depths of his chest, and Subaru ground his back teeth together.
 
-When they had rushed to her side aboard Castle Kugelschreiber, the Emilia fighting to defend the great bridge spanning the gorge had been just as lovely as when they parted, giving it everything she had. He had made it just in time for her crisis and had only just rejoiced from the bottom of his heart that she was safe.
+When they had rushed to her side aboard Castle Kugelschreiber, the Emilia fighting to defend the great bridge spanning the gorge had been just as lovely as when they parted, giving it everything she had. He had made it barely in time for her crisis, and had only just been rejoicing from the bottom of his heart that she was safe, and yet…
 
 *Why? How?* Endless doubt and self-recrimination swirled relentlessly through his head.
 
 “…Crusch-san, is your body holding up all right?”
 
-“Subaru-sama, right now, my condition is—”
+“Subaru-sama, please, do not concern yourself with me right now…”
 
 “Please, tell me. If I just sit here in silence, the frustration and helplessness are gonna kill me. I want to hear some good news—that one of our own is okay.”
 
-“—Thanks to Ferris, Subaru-sama, and the others, I am unharmed. I was only severely exhausted, and resting has already restored my strength.”
+“—Thanks to Ferris, Subaru-sama, and the others, I am unharmed. It was only that I was severely exhausted, and thanks to the rest, I have recovered from that as well.”
 
 Answering Subaru’s selfish plea, Crusch placed a hand over her chest and began to speak.
 
@@ -58,7 +58,7 @@ That feeling hadn’t been wrong. And on top of that, Subaru could more or less 
 
 “It’s nothing that grand. Just speaking from experience… Only ’cause I’ve agonized over the exact same thing myself.”
 
-Seeing Crusch widen her eye in surprise, Subaru shook his head with a wry note of self-admonition.
+Seeing Crusch widen her eye in surprise, Subaru shook his head in self-admonition.
 
 The path Crusch’s thoughts had taken was identical to Subaru’s when he had lost his *memories* at the Pleiades Watchtower. Desperate to close the gap between who you are now and who everyone around you takes you to be, you cling to the hope that if you just play the part of your past self wholesale, you can erase that absurd gulf.
 
@@ -80,7 +80,7 @@ Either way, he knew there was a limit to what an outsider had any right to say.
 
 “Hm?”
 
-“I simply found it impossible to accept. That Ferris entrusted my body to the Church of the Divine Dragon and severed any chance of the Royal Selection… that decision of his, breaking our oath.”
+“I simply found it impossible to accept. That Ferris entrusted my body to the Church of the Divine Dragon and cut off any chance I had in the Royal Selection… that decision of his, breaking our oath.”
 
 At Crusch’s quiet confession, murmured almost to herself, Subaru caught his breath.
 
@@ -92,13 +92,13 @@ At Crusch’s quiet confession, murmured almost to herself, Subaru caught his br
 
 “—His Highness Fourier Lugunica ought to be a stranger to me?”
 
-Having his words anticipated made Subaru falter. Even so, after hesitating a beat, he nodded back with a firm “Yeah” and waited for Crusch’s answer.
+Having his words anticipated made Subaru falter. But though he had flinched, he nodded right back with a “That’s right” and waited for Crusch’s answer.
 
 Meeting his gaze, Crusch narrowed her single eye ever so slightly.
 
 “I apologized just a moment ago for the fact that my *memories* have not returned. With the apology barely out of my mouth, I hesitate to say this, yet… I do remember His Highness.”
 
-“You remember… wait, huh? You mean your *memories* are there?”
+“You remember… wait, huh? Y-You mean your *memories* are there?”
 
 “Strictly speaking, I should say I recalled them. More accurately, what I recalled was only a portion of my memories… the helplessness of losing His Highness, and the oath I made with Ferris afterward. All other memories remain vanished from within me, just as before.”
 
@@ -110,23 +110,23 @@ Meeting his gaze, Crusch narrowed her single eye ever so slightly.
 
 She had bared what was inside her at what must have felt like the cost of cutting her own flesh and heart open. Subaru had no intention of doubting her or blaming her for having been insincere up to now.
 
-In fact, Crusch’s answer explained the question Subaru had been carrying. Yet that very answer brought another question trailing right behind it.
+In fact, Crusch’s answer explained the question Subaru had been carrying—though that answer brought another question trailing along with it.
 
 “…Why did your *memories* come back? And only part of them?”
 
 If there was anything that came to mind, it was the end of Roy Alphard, brutally murdered in the Prison Tower.
 
-In the end, the culprit behind that incident remained unknown, yet if Roy had vomited up *memories* or *names* before he was killed, there might be a chance some of them had returned.
+In the end, the culprit behind that incident remained unknown, yet if Roy had vomited up *memories* or *names* before he was killed, there might be a chance that they had returned.
 
-Still, among all the victims of the Authority of Gluttony so far, there had never been a case where only a piece of someone’s *memories* or *name* came back. There were exceptions—Rem waking from the *Sleeping Princess* state while her *memories* and *name* remained lost, Subaru somehow remaining unaffected by the Authority and never forgetting Rem, and even Emilia having her *name* return right away upon Lye’s defeat after it had been eaten—but could Crusch’s case really be lumped in as just another exception?
+Still, among all the victims of the Authority of Gluttony so far, there had never been a case where only a piece of someone’s *memories* or *name* came back. There were exceptions—Rem waking from the *Sleeping Princess* state while her *memories* and *name* remained lost, Subaru somehow remaining unaffected by the Authority and never forgetting Rem, and even Emilia having her *name* return right away upon Lye’s defeat despite it having been eaten—but could Crusch’s case really be lumped in as just another exception?
 
-Even supposing one did treat Crusch’s case as an exception—
+But supposing one did treat Crusch’s case as an exception—
 
-“It strikes you as an arbitrary way for *memories* to return, does it not?”
+“It strikes you as a deliberately selective way for *memories* to return, does it not?”
 
 “Well… yeah, I think so.”
 
-“I believe there are two possibilities. One is that the fragment of *memories* that returned was chosen arbitrarily. The other is that it was the *memory* I most fiercely wished to reclaim.”
+“I believe there are two possibilities. One is that the fragment of *memories* that returned was deliberately selected. The other is that it was the *memory* I most fiercely wished to reclaim.”
 
 “————”
 
@@ -134,7 +134,7 @@ Even supposing one did treat Crusch’s case as an exception—
 
 Shaking her head slowly, Crusch brought her thoughts to a close.
 
-Subaru had started to nod along when he caught on a beat too late to her true intent, and he marveled at his own denseness. Just now, Crusch had deliberately drawn a line for Subaru’s sake.
+Subaru had started to nod along when he caught on a beat too late to her true intent, and he marveled at his own denseness—just now, Crusch had deliberately drawn a line for Subaru’s sake.
 
 She was telling him she would handle her own troubles herself, and had no intention of burdening him when he already had his hands full with Emilia.
 
@@ -142,7 +142,7 @@ She was telling him she would handle her own troubles herself, and had no intent
 
 Just as Subaru tried to say something in response to her consideration—that was the exact moment the door to the guest room where Emilia was being treated swung open.
 
-Emerging from within was not an Emilia restored to full energy by the treatment, but the two who had applied their skill to diagnosing her: Beatrice and Ferris.
+Emerging from within was Emilia, treated and brimming with energy—but no. It was the two who had applied their skill to diagnosing her, Beatrice and Ferris.
 
 Driven by his surging impatience at the sight of them, Subaru blurted out,
 
@@ -164,7 +164,7 @@ Unable to believe the diagnosis he had just been given, Subaru couldn’t stop h
 
 Yet Subaru still pressed closer to Ferris in front of the door.
 
-“A curse seal—that’s the thing the Six Tongues folks and Roswaal have carved into their bodies, right? Why would something that nasty be on Emilia?!”
+“A curse seal—that’s the thing the Six Tongues folks and Roswaal have carved into their bodies, right? Why would something that looks that bad for your health be on Emilia?!”
 
 “I don’t know either. I asked Beatrice-chan, and it’s not like Emilia-sama had one carved into her to begin with, right?”
 
@@ -178,9 +178,9 @@ Just as Beatrice said, Ferris wasn’t to blame for any of this. Seeing Subaru�
 
 “Subaru-kun isn’t the only one who loses his cool when someone precious to him is in danger, and when you work as a healer, you run into people like that all the time. I’m used to it.”
 
-“That’s not something you should just have to get used to. You even patched up the hole in my back, and I still never thank you enough.”
+“Being used to it isn’t the point with stuff like this. You even patched up the hole in my back, and I still never thank you enough.”
 
-“Yeah, you’re right. With a hole in your back like that, you might as well die. Not that I’d let you.”
+“Yeah, you’re right. For that hole in your back, you ought to drop dead. Not that I’ll let you.”
 
 Ferris fixed him with a narrow-eyed glare. Somehow Subaru got the feeling he was being reproached for something other than snapping just a second ago, though right now he was far too frantic over Emilia to dwell on it.
 
@@ -188,13 +188,13 @@ After all, of all things, it was a curse seal.
 
 “Honestly, I’ve got nothing but bad, scary impressions of curse seals…”
 
-In the first place, given that its main users were Roswaal and Russell, the curse seal struck him strongly as an absolute-obedience enforcement system exclusively for people with nerves of steel.
+In the first place, given that its main users were Roswaal and Russell, the curse seal struck him strongly as an absolute-compliance oath system, the go-to choice of people whose resolve was completely set.
 
 Roswaal, for instance, out of penance for his past deeds, had carved a “was that really necessary?” kind of curse seal into himself that would burn him away, soul and all, if he ever acted against the Emilia camp.
 
 Russell likewise carved them into members of the Six Tongues to prevent leaks and betrayal, and Melty and Black Hound were supposedly its victims.
 
-In a manner of speaking, a curse seal was proof of unshakable resolve—as an effect, that much might be true, yet having one carved into Emilia was another story entirely.
+In a manner of speaking, a curse seal was proof of unshakable resolve—that in itself might be just what the seal was meant to do, yet having one carved into Emilia was another story entirely.
 
 Not that she lacked resolve. Naturally, Subaru never wanted her to express her resolve through something like that, yet the real question was—
 
@@ -216,7 +216,7 @@ As if fearing that silence, Subaru called to his partner with a “Beatrice.”
 
 Both answers matched the exact image the words *curse seal* evoked.
 
-And in fact, upon their reunion, Emilia had looked as though she were wracked by unbearable agony right in front of Subaru before collapsing on the spot. Back then, Subaru had caught her falling body and called out to the unconscious Emilia again and again, yet with every moment the look of agony on her face had only deepened, never fading until Ferris rushed over and told him to let go.
+And in fact, upon their reunion, Emilia had looked as though she were wracked by unbearable agony right in front of Subaru before collapsing on the spot. Back then, Subaru had caught her falling body and called out to the unconscious Emilia again and again, yet each time he did, the look of agony on her face had only deepened, and it never eased until Ferris rushed over and told him to let go, and he did.
 
 From that, the rule of the curse seal placed on Emilia was clear—
 
@@ -238,15 +238,15 @@ Emilia had a curse seal carved into her forbidding contact with her First Knight
 
 “Subaru…”
 
-Unable to hold it in, a voice thick with bitter frustration slipped out. Hearing it, Beatrice tugged anxiously at the hem of his tracksuit, yet he couldn’t even bring himself to respond.
+Before he could hold it in, a voice thick with bitter frustration slipped out. Hearing it, Beatrice tugged anxiously at the hem of his tracksuit, yet he couldn’t even bring himself to respond.
 
 The sheer deflation brought on by this blindsiding turn weighed heavily even on Subaru.
 
-“…I can’t blame Subaru-kun for feeling down. Not after you went so far as to strong-arm Silver Fox just to arrange this reunion with Emilia-sama and the others.”
+“…I can’t blame Subaru-kun for feeling down. Not after you went so far as to threaten Silver Fox just to arrange this reunion with Emilia-sama and the others.”
 
-“—Calling it strong-arming gives the wrong impression, in fact. Betty and the others merely explained the meaning of unity properly, I suppose. And also to whom this castle belongs, in fact.”
+“—Saying we ‘threatened’ him makes it sound bad, in fact. Betty and the others merely explained the meaning of unity properly, I suppose. And also to whom this castle belongs, in fact.”
 
-“Like I said, I’m not blaming you. Silver Fox deserves to get talked back to and served a taste of his own medicine once in a while.”
+“Like I said, I’m not blaming you. And it serves Silver Fox right to get talked back to once in a while.”
 
 Shrugging at Beatrice’s answer on Subaru’s behalf, Ferris glanced back over his shoulder at the closed door—concerned for Emilia sleeping on the other side.
 
@@ -258,7 +258,7 @@ Shrugging at Beatrice’s answer on Subaru’s behalf, Ferris glanced back over 
 
 “No… Is there nothing at all that can be done?”
 
-“—If there were, I’d already be doing it.”
+“—If there were, I would already be doing it.”
 
 At Ferris’s answer as he looked away, Crusch—who had been voicing Subaru’s frustration in his place—lowered her eyes with a quiet “…I am sorry.”
 
@@ -268,9 +268,9 @@ Beside their exchange, the initial shock had finally begun to ebb from Subaru, a
 
 “L-Leave it to me, I suppose! Betty volunteers to be the Great Messenger Spirit, in fact.”
 
-Hearing Beatrice’s earnest, spirited reply, Subaru let out a long, deep breath, as if trying to wring out as much of the dregs pooled inside him as he could.
+Hearing Beatrice’s reply, so touchingly considerate of him, Subaru let out a long, deep breath, as if trying to wring out as much of the dregs pooled inside him as he could.
 
-Of course, not a shred of the gloom weighing on his heart actually cleared, yet—
+Of course, the gloom in his heart did not clear at all, not one bit, not even a shred, but—
 
 “Aside from the curse seal, there’s nothing else wrong with Emilia, right?”
 
@@ -278,7 +278,7 @@ Of course, not a shred of the gloom weighing on his heart actually cleared, yet�
 
 “Like there’s anything in this world more trustworthy than your eyes for a diagnosis. I’m not doubting you.”
 
-“—Hmph.”
+“—Hmmm.”
 
 “How long till Emilia wakes up?”
 
@@ -288,13 +288,13 @@ Of course, not a shred of the gloom weighing on his heart actually cleared, yet�
 
 Having received the attending healer’s word on Emilia’s condition, Subaru turned back to Crusch. Nodding at his call, Crusch wore the face of someone who already knew what came next.
 
-Originally, the reason the sleeping Crusch had been woken up was to fulfill that very role. It was only that treating Emilia had been the higher emergency and taken priority.
+Originally, the reason the sleeping Crusch had been woken up was to fulfill that very role. It was only that treating Emilia had been more urgent and had taken priority.
 
 So—
 
 “————”
 
-Before speaking his next words, a faint lingering attachment pulled Subaru’s thoughts back toward the closed door. Yet telling himself that right now even holding her sleeping hand would only make her suffer more, he said,
+Before he could speak his next words, a faint lingering attachment pulled Subaru’s thoughts back toward the closed door. Yet telling himself that right now even holding her sleeping hand would only make her suffer more, he said,
 
 “Let’s verify the identities of the others who joined up with us. It’s your turn, Crusch-san, Ferris.”
 
@@ -310,7 +310,7 @@ With the hood of her *recognition inhibition* robe lowered, her taut expression 
 
 “Guh, roger. …So yeah, hold on just a sec, Nee-sama.”
 
-“I see, understood. Very well. —Remember this.”
+“I see, so that is how it is. Very well. —Remember this.”
 
 Stopped short from speaking, Subaru received a look from Ram suggesting she had zero intention of making allowances for the circumstances.
 
@@ -320,13 +320,13 @@ Subaru could understand why Russell turned such a stern eye and strict judgment 
 
 “————”
 
-Currently, the balcony already held Russell himself, along with Melty, Black Hound, and Lachins—the usual lineup gathered ahead of them. Joining them now were Subaru and his group; truth be told, he hadn’t wanted to leave Emilia alone in the guest room, yet necessity had forced everyone waiting outside her door to come out here.
+Currently, the balcony already held Russell himself, along with Melty, Black Hound, and Lachins—the full range of personnel, gathered ahead of them. Joining them now were Subaru and his group; truth be told, he hadn’t wanted to leave Emilia alone in the guest room, yet necessity had forced everyone waiting outside her door to come out here.
 
 In other words, everyone in the castle except Emilia was assembled in this one spot—including Ram and all the rest who had linked up with them on Milesta Dragonback Bridge.
 
 “————”
 
-Standing side by side at the edge of the flying Castle Kugelschreiber’s balcony were the people who had escaped Lugunica’s Royal Castle alongside Emilia—no matter how many times he looked, it was a bizarre lineup.
+Made to stand side by side at the edge of the flying Castle Kugelschreiber’s balcony were the people who had escaped Lugunica’s Royal Castle alongside Emilia—no matter how many times he looked, it was a bizarre lineup.
 
 He understood Ram, who had been Emilia’s attendant, and Felt, who had been held captive for the same reason. The puzzle was the other three: Filore, Heinkel, and Marcos.
 
@@ -346,7 +346,7 @@ Which only made Emilia’s current state all the more bitterly ironic.
 
 “U-Um, please calm down, Filore. Once we finish the necessary checks, we’ll be able to talk properly too…”
 
-“It makes me happy that you’re being so kind, truly, yet just who *are* you?! You act as though you know me very well, and it’s making me feel dreadfully awkward!”
+“It makes me happy that you’re being so kind to me, but just who *are* you?! You act as though you know me very well, and it’s making me feel dreadfully awkward!”
 
 “Khahaha, what a tangled, long-winded mess! Let’s just get this over with already, hey!”
 
@@ -414,7 +414,7 @@ At most, he thought he’d offered a brief greeting at the commendation ceremony
 
 “He seems awfully close with that Silver Fox, I suppose. He spoke as though he knows Roswaal as well, in fact.”
 
-“True. Wait, does that mean he’s part of Roswaal’s shady secret club just like Silver Fox…?”
+“True. Wait, does that mean he’s part of Roswaal’s mystery club, just like Silver Fox…?”
 
 If so, that raised some pretty dark suspicions about how the Royal Guard was being run. As Subaru mulled that over, Marcos noticed his stare and raised a brow slightly.
 
@@ -430,7 +430,7 @@ In fact, Subaru could easily sense that if Roswaal had been standing here, the t
 
 Be that as it may—
 
-“Barusu, the necessary business is finished, is it not? Out with it—tell us about Emilia-sama, briskly.”
+“Barusu, the necessary business is finished, is it not? Spit out what you know about Emilia-sama, and make it snappy.”
 
 “Yes, yes, exactly! More importantly, where is Emilia’s room? I want to go visit her! If it comes to it, I won’t hesitate to use my sacrament!”
 
@@ -470,7 +470,7 @@ Yet if that were the case—
 
 “Then how the curse seal got carved into Emilia is still a complete mystery, huh.”
 
-“Maybe so on that front, yeah, but somethin’ just clicked for me.”
+“True enough on that front, but somethin’ just clicked for me.”
 
 “Something clicked?”
 

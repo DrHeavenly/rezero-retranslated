@@ -18,9 +18,9 @@ At Dandon, who was so overcome with relief at finally having voiced that wish th
 
 “…Capella’s the boss of you Beloved Children, right? And you want to take her down?”
 
-“Yes, that is right. Aiming for my own parent’s life makes me quite the *unfilial son*, doesn’t it? Yet my brothers and sisters and I cannot escape that monster on our own.”
+“Yes, that is right. Seeking my own parent’s life makes me quite the *unfilial son*, doesn’t it? Yet my brothers and sisters and I cannot escape that monster on our own.”
 
-“Really? From the sound of it, looks like you’d stand a pretty solid chance.”
+“Really? From what I’m hearing, I’d say you’d have a pretty solid shot.”
 
 He glanced over at Arbalest sitting beside Dandon, then pictured the Beloved Children he had run into so far. If the Beloved Children, each armed with a unique power, banded together as one to confront her, surely even against Capella they’d have a path to victory—
 
@@ -28,11 +28,11 @@ He glanced over at Arbalest sitting beside Dandon, then pictured the Beloved Chi
 
 “Discipline…”
 
-“Once, I was turned into a small fish and placed in a tank. With a fish’s brain, you understand. I do not remember the details, only swimming frantically so I would not be eaten by a larger fish in the same tank. Turns out there was nothing to fear—the big fish was my grandfather. There had been no need to be afraid at all.”
+“Once, I was turned into a small fish and placed in a tank. With a fish’s brain, you understand. I do not remember the details, only fleeing frantically so I would not become food for a larger fish in the same tank. Yet it was nothing, really. The large fish was my grandfather. There had been no need to be afraid.”
 
 “————”
 
-“Some were ordered to bury bodies, digging graves over and over for corpses with their own exact face and form. Those who went to sleep and woke up a different age or sex cannot bear to look in a mirror. Anything that enters our mouths might, until moments ago, have been part of one of us. Unbearable, wouldn’t you say?”
+“Some were ordered to bury bodies, digging graves over and over for corpses with their own exact face and form. Those who went to sleep and woke up a different age and sex cannot bear to look in a mirror. Anything that enters our mouths might, until moments ago, have been part of one of us. Unbearable, wouldn’t you say?”
 
 As he spoke, Dandon wiped the tears from his cheek with his fingers. Those fingers were trembling faintly. As if to hide it, he laced his hands together on the table and let out a deep breath.
 
@@ -40,17 +40,17 @@ As he spoke, Dandon wiped the tears from his cheek with his fingers. Those finge
 
 Dandon’s flat, deliberately unemotional delivery sounded as though he were afraid to face his own heart. In truth, he probably was. Subaru could picture what Dandon and his siblings had been put through as vividly as if it were right before his eyes—no, not “as if.”
 
-It *was* before his eyes. —No, not just pictured. Subaru knew it firsthand.
+It *was* before his eyes. —No, this wasn’t him picturing it. Subaru, too, knew it.
 
 “Forgot how to grieve, how to fight back, how to live, did you? Oh my, oh my, you can line up all those boring excuses you want, and I couldn’t care less, y’know.”
 
 “Grieve, for my sake. Fight back, for my sake. Live, so you can love me.”
 
-“If you’re gonna whine that you’ve lost and forgotten and thrown away everything, then I’ll just have to discipline you myself, won’t I? —After all, that’s a *mother*’s duty, ain’t it?”
+“If you’re gonna whine that you’ve lost and forgotten and misplaced everything, then I’ll just have to discipline you myself, won’t I? —After all, that’s a *mother*’s duty, ain’t it?”
 
 “—Meili.”
 
-Quietly, pressing a hand to his mouth, the name of a certain girl slipped from Subaru’s lips.
+Quietly, past the hand Subaru had pressed to his mouth, slipped the name of a certain girl.
 
 What flashed back into Subaru’s mind right then was a scene far too horrifying, far too shocking, from back when he had read Meili’s Tome of the Dead and glimpsed her life.
 
@@ -60,7 +60,7 @@ In the name of discipline, that monster had turned Meili’s body into countless
 
 The instant he remembered it, he balked at swallowing even his own saliva. Seized by an urge to check what was inside his mouth right now, he pressed his lips tight and ran his tongue along the inside.
 
-He knew it. Because he knew it, he couldn’t dismiss it as some tall tale, couldn’t deny that anyone could be that cruel. That infuriated him more than anything.
+He knew it. Because he knew it, he couldn’t dismiss it as some overblown tall tale, couldn’t reject it by insisting that nobody could possibly do something so cruel. That infuriated him more than anything.
 
 “Ah, yes—Meili is with your group now, isn’t she? I do hope she is well.”
 
@@ -68,9 +68,9 @@ He knew it. Because he knew it, he couldn’t dismiss it as some tall tale, coul
 
 “I doubt she thinks of herself as one of the Beloved Children, though. Her older sister was rather overprotective, after all. She must have kept Meili away from Mother and the rest of our siblings as much as she possibly could.”
 
-“Is that… right. …Man, I didn’t want to hear that now of all times.”
+“Is that… right. …Man, I didn’t want to hear that at this point.”
 
-With a nod, Dandon had just shared a surprisingly human story: how Meili’s older sister—Elsa—had shielded her little sister from Capella’s twisted maternal “love.”
+What Dandon had conveyed with that nod was a human story: how Meili’s older sister—Elsa—had shielded her little sister from Capella’s vicious maternal love.
 
 Which inevitably meant Elsa, too, had been a Beloved Child with deep ties to Capella.
 
@@ -84,7 +84,7 @@ Filore slammed her hands onto the table without thinking, her face draining of c
 
 That was just how utterly vile Capella Emerada Lugunica was.
 
-“I understand you bear a bitter grudge down to the bone against the Sin Archbishop. I agree she is beneath contempt. Still—once Lust is defeated, what do the rest of you intend to do?”
+“I understand that you bear the Sin Archbishop a bone-deep grudge. I agree she is beneath contempt. Still—once Lust is defeated, what do you people intend to do?”
 
 While Subaru and the younger crowd darkened at that horrific story, it was Marcos who cut straight to the practical heart of the matter. Standing as the person responsible for these talks, the man nicknamed Crag kept his solid, unshakeable bearing and fixed Dandon with an unflinching stare.
 
@@ -96,7 +96,7 @@ Meeting Marcos’s gaze, Dandon gave a single nod as if to say *precisely*.
 
 “Saying that to someone who stood at the very heart of the Kingdom alongside his grandfather is rather too ironic, wouldn’t you say?”
 
-Perhaps he had expected that retort, for Marcos’s expression did not twitch by a hair. Still, there was no room to poke holes in what Dandon had said so far. Everyone here hated Capella all the same.
+Perhaps he had expected that retort, for Marcos’s expression did not twitch by a hair. Still, there was no room to poke holes in what Dandon had said so far. When it came to hating Capella, everyone here was alike.
 
 Which left only one question: what did he—no, what did the Beloved Children want beyond that?
 
@@ -112,7 +112,7 @@ Immunity for the Beloved Children’s crimes. Having made that demand, Dandon we
 
 “From what you have heard so far, it should be clear. They too are *victims*. Forced to obey through terror disguised as discipline, unable to refuse any atrocity. Are they not truly pitiable *weaklings*?”
 
-“Are you kidd—! Victims? Weaklings? After all the havoc you people have raised—”
+“Are you kidd—! Victims? Weaklings? After all the havoc you people have wreaked—”
 
 “And yet you negotiated with the Kingdom to secure immunity for Meili, who stood in the exact same position. By what logic is she, one of the Beloved Children, pardoned, while my other brothers and sisters are not?”
 
@@ -128,7 +128,7 @@ Of course—Dandon had come into this parley specifically to get this demand thr
 
 “You brought her into the conversation quite unintentionally. Still, for Meili to speak of that discipline to someone else on her own means she must trust you deeply. That is truly gratifying to hear.”
 
-“Gratifying? That she talked about stuff like that? If she could’ve just never had to remember it—”
+“Gratifying? That she talked about stuff like that? If she could get by without ever having to remember that—”
 
 “—Yes, gratifying. Even for an *adult* like me, confessing it takes courage.”
 
@@ -144,17 +144,17 @@ Beside Subaru, Marcos asked that in a low voice. His profile remained as stern a
 
 Anger. —In the face of a story likely to make anyone feel sympathy, Marcos was furious.
 
-“Do not spin a tragic past and upbringing to justify yourselves. There were crowds of people on that Dragonback Bridge where our forces clashed with the Beloved Children. Thanks to the Royal Selection candidates and Natsuki-dono’s group, casualties were kept to a minimum—but that was only after the fact.”
+“Do not spin a tragic past and upbringing to justify yourselves. There were crowds of people on the Dragonback Bridge during the recent clash with the Beloved Children. Thanks to the Royal Selection candidates and Natsuki-dono’s group, casualties were kept to a minimum—but that is only how it happened to turn out.”
 
 “—. Yes, I received the report. I heard Clarissa lost her life as well.”
 
-“She was one of the perpetrators. A Beloved Child, no doubt. I consider it the natural consequence of the crimes she committed. And I believe whoever gave the order shares the exact same guilt. The one who ordered that attack was—”
+“She was one of the perpetrators. A Beloved Child, no doubt. I consider it just retribution for the crimes she committed. And I believe whoever gave the order shares the exact same guilt. The one who ordered that attack was—”
 
 “Me. Whether it was that incident, or sending my brothers and sisters to the flying castle, I was the *mastermind*.”
 
 “—Kh!”
 
-“What is more, while my grandfather was the one who placed shackles upon the two Royal Selection candidates and Reinhard-dono, it was I who instructed him to do so. Those two were hostages to bring you to the table, and doing it to Reinhard-dono was simply establishing the baseline conditions.”
+“What is more, while my grandfather was the one who placed shackles upon the two Royal Selection candidates and Reinhard-dono, it was I who instructed him to do so. Those two were hostages to bring you to the table, and doing it to Reinhard-dono was laying down the precondition for any of this in the first place.”
 
 Having rattled all of that off smoothly, Dandon gave a wry smile and added, “Though, mind you,”
 
@@ -176,7 +176,7 @@ Just as his thoughts reached that point, Subaru caught sight of Reinhard at the 
 
 “————”
 
-The trigger for this parley taking place was undeniably the curse seals placed on Emilia and Felt. Yet in terms of what had clinched it, his presence loomed huge.
+The trigger for this parley taking place was undeniably the curse seals placed on Emilia and Felt. Yet in terms of what had clinched it, his presence loomed large.
 
 Reinhard had even affixed his signature as the Sword Saint to endorse holding these talks. And in the end, when they reunited, his sight and breathing were bound, his very survival restricted.
 
@@ -214,7 +214,7 @@ After a stretch of silence, Marcos put that question to Dandon. The severity in 
 
 Dandon didn’t remark on it, merely shaking his head slowly from side to side.
 
-“I do not consider myself that much of an *optimist*. Earlier I called them obedient *victims*, though of course they bear guilt as well. Still, following Meili’s precedent, there ought to be room for extenuating circumstances. Even so, someone has to take responsibility.”
+“I do not consider myself that much of an *optimist*. Earlier I called them obedient *victims*, though of course they bear guilt as well. Still, following Meili’s precedent, it is not as though there is no chance of leniency. Even so, someone has to take responsibility.”
 
 “And you claim that is your duty as the eldest brother? What becomes of Arbalest-dono’s position?”
 
@@ -242,7 +242,7 @@ Without even a trace of a wry smile at their reaction, Dandon continued with his
 
 “She may be our mother, yet she is beyond defending—a loathsome *monster*, a *villain* who deserves to die in agony, and a *toxic parent* worthy of every ounce of hatred.”
 
-“Saying all that… well, she’s definitely earned every word of it.”
+“You’d go that far… Well, she’s definitely earned every word of it.”
 
 “Come to think of it, Sylphy and the others didn’t have a single good word to say about the Sin Archbishop of Greed either, in fact.”
 
@@ -268,13 +268,13 @@ Ignoring Subaru’s wandering thoughts, Dandon suddenly tilted his head back to 
 
 Lowering his gaze from the stalactites, Dandon spread both hands wide as if delivering the punchline to a joke.
 
-Ordering them to avenge her, and nobody lifting a finger. It really was a joke—albeit pitch-black.
+Ordering them to avenge her, and nobody lifting a finger. It was a joke, all right. A black one, though.
 
-“Everyone’s reaction varied. Some went blank and couldn’t move; others couldn’t believe it and shut themselves away. There were even some who wept, screamed, and thrashed around for no clear reason. And as for me—”
+“Everyone’s reaction varied. Some went blank and could not move; others could not believe it and shut themselves away inside. There were even some who wept, screamed, and thrashed around without knowing why themselves. And as for me—”
 
 “————”
 
-“—I was stunned by the freedom of it. Yet I was amazed to no longer feel suffocated. For the first time since meeting that *monster*, I felt as though I were alive.”
+“—I was stunned by the freedom of it. Yet I was amazed to no longer feel suffocated. For the first time since meeting that *monster*, I was able to feel that I was alive.”
 
 With a faint heat creeping into his voice, Dandon clenched the palms of his outstretched hands into tight fists. Yet a moment later, they fell weakly open, leaving only a frail, wry smile upon his lips.
 
@@ -292,7 +292,7 @@ Dandon’s eyes flicked toward Subaru’s face, and he nodded. “Yes.”
 
 “Because of what happened that day, you made up your mind that someday—with true news, not a false alarm—you’d save your brothers and sisters by telling them Capella had been taken down.”
 
-“…And that’s your roundabout little version of brotherly love, I suppose.”
+“…And that’s your own roundabout form of brotherly love, I suppose.”
 
 “Such synchronized severity. Truly worthy of a Spirit Knight and a Great Spirit.”
 
@@ -308,7 +308,7 @@ Honestly, both his reason for betraying Capella and his certainty that the rest 
 
 —Titled: Organization-Building 101, as Taught by the Sin Archbishop of Lust.
 
-In that vein, Russell—hiding his true role as Director of Six Tongues—and Marcos—acting as representative in charge—traded completely straight-faced pleasantries. For anyone who knew the truth, it was a conversation that kept you sweating bullets. Seriously, though, they got along way too well, that best-buddy triangle.
+In that vein, Russell—hiding his true role as Director of Six Tongues—and Marcos—standing in as the one in charge—kept up their blatantly put-on exchange. For anyone who knew the truth, it was a conversation that kept you sweating bullets. Still, they really did get along great, that best-buddy triangle.
 
 At any rate—
 
@@ -336,7 +336,7 @@ As Dandon answered Subaru’s pressing question, the expressions on both Heinkel
 
 Now that they knew the Beloved Children’s circumstances, the two who had swung their swords against them had to be feeling conflicted.
 
-Still, at the very least, from Subaru and his allies’ side, those casualties had been unavoidable. In fact, at Castle Kugelschreiber, Subaru himself had been forced to use Return by Death. And it ranked as one of the most unforgettable *deaths* of his entire life in this other world—no matter how badly he wanted to forget it.
+Still, at the very least, from Subaru and his allies’ side, those casualties had been unavoidable. In fact, at Castle Kugelschreiber, Subaru himself had been put through Return by Death. And it ranked as one of the most unforgettable *deaths* of his entire life in this other world—no matter how badly he wanted to forget it.
 
 “Couldn’t you have handled it smarter, though? Like… yeah, telling them you’d spotted us and sending your siblings off on a total wild goose chase somewhere.”
 
@@ -352,7 +352,7 @@ Still, at the very least, from Subaru and his allies’ side, those casualties h
 
 “Flee?”
 
-“Yes. —Thinking, perhaps, if we leave it to this *formidable foe*, they might actually kill Mother for us.”
+“Yes. —Into the thought that, if we leave it to this *formidable foe*, they might kill Mother for us.”
 
 What he offered was nothing more than a passive escape route for the mind, permitted only to the weak. Yet precisely because of that, Subaru marveled a third time at Dandon’s thoroughness.
 
@@ -404,7 +404,7 @@ Shooting a sideways glance at Reinhard beside him, Dandon smiled at Subaru.
 
 “‘Enough’? Hey, you—”
 
-“—Besides, I have already proven that I have no intention of going back on my word.”
+“—Besides, I have already shown that I have no intention of taking it back now.”
 
 Adding that quietly, Dandon rose slowly to his feet. Before the startled eyes of Subaru and the others, he unfastened the front of his long coat as Grassis stepped softly up beside him.
 
@@ -418,11 +418,11 @@ Seeing the dark crimson light glowing like Sanskrit characters across Dandon’s
 
 A word they had already heard until they were sick of it—appearing yet again in a whole new way.
 
-“Once I join hands with you, I will never betray you. Should I break my oath to cooperate in Mother’s subjugation and lifting the curses, and act to ensnare you, my soul will swiftly burn away into nothingness. This is proof of that pledge.”
+“If I am to join hands with you, I will never betray you. Should I break my oath to cooperate in subjugating Mother and in lifting the curses, and act to ensnare you, my soul will swiftly burn away into nothingness. This is my declaration of that.”
 
 “I see—most admirable. However, whether that curse seal truly carries such an effect…”
 
-“I carved the oath in Reinhard-dono’s presence. That was my condition for asking him to convey my words to you.”
+“I carved the oath in Reinhard-dono’s presence. That was the condition for having him convey my words to you.”
 
 Cutting off Russell before he could voice doubts to close any loopholes in the seal, Dandon gestured toward Reinhard beside him.
 
@@ -446,7 +446,7 @@ Over on the far side, Heinkel’s mouth was opening and shutting without a sound
 
 “…There is no mistaking it—that is a curse seal, in fact. Honestly, I can scarcely believe it, I suppose. You people shouldn’t go throwing around oaths bound to the soul so lightly, in fact. If breaking a curse seal’s oath burns up your Od, your soul vanishes without ever reaching Od Laguna, I suppose. It is sheer blasphemy, in fact.”
 
-“A *blasphemer* and a *fool*—I suppose I was braced for that sort of assessment, more or less.”
+“A *blasphemer* and a *fool*—and if I were to say I came prepared for assessments of that sort?”
 
 “Don’t you go acting shameless about it, human, I suppose. Betty dislikes you, in fact.”
 
@@ -456,7 +456,7 @@ As Dandon returned to his seat, Marcos fixed him with a steady look. “I unders
 
 “Your goal, your demand, and your motive. You have laid out your resolve too, yet there is still one thing you have not spoken of. —If you are also a Beloved Child, then like Arbalest-dono and the others, you must hold some trump card of your own. And it likely ties into lifting the curse seals as well.”
 
-“Ah, I hadn’t gotten to that part yet. To lift the curses, Grandfather—the one who used Shared Doom—must release the shackles. Yet for that to happen, Grandfather first needs to be made able to speak. And that is where my Brand comes in.”
+“Ah, I had yet to speak of that. To lift the curses, Grandfather—the one who used Shared Doom—must release the shackles. Yet for that to happen, Grandfather first needs to be made able to speak. And that is where my Brand comes in.”
 
 “B-Brand? Wait—you mean your power is the reason he’s like that right now?”
 
@@ -500,7 +500,7 @@ Calling him a hopelessly soft-hearted pushover was going way too far.
 
 “Eh?! Y-Yes, indeed. I think Subaru-sama is, well, wonderful?”
 
-“Even I can tell. A wind of lies is blowing off milady…”
+“Even I can tell. A wind of lies blows from you…”
 
 “Augh, my apologies…”
 
@@ -508,7 +508,7 @@ Because he’d carelessly tossed the ball her way, Subaru had ended up making Cr
 
 While Subaru and Beatrice were veering off the main track all on their own like that—
 
-“While he is kind enough to panic for our demonstration, the power is not quite so lawless as that. It does not take effect simply from calling someone a name, nor can I apply a brand with zero basis in truth—say, branding Marcos-dono a *coward*, or Reinhard-dono a *weakling*. That sort of thing is impossible.”
+“As you can see, he is obligingly flying into a panic for us, but the power is not quite so lawless as that. It does not take effect simply from calling someone a name, nor can I apply a brand with zero basis in truth—say, branding Marcos-dono a *coward*, or Reinhard-dono a *weakling*. That sort of thing is impossible.”
 
 “Magnifying and deepening, you said. —I see. That explains it.”
 
@@ -516,7 +516,7 @@ Hearing that explanation, Russell stroked the beard on his chin as if a puzzle p
 
 When Subaru and the others looked over, wondering what he had noticed, Russell let out a small sigh.
 
-“It is just that I had found it rather puzzling. True enough, Natsuki-dono and Duchess Karsten are currently wanted across the entire nation—yet even so, I sensed an unnatural level of hostility toward the two of you among the knights and commoners in the Capital.”
+“It is just that I had found it rather puzzling. True enough, Natsuki-dono and Duchess Karsten are currently wanted across the entire nation—yet even so, I sensed an unnatural level of hostility toward the two of you among the knights and commoners in the Royal Capital.”
 
 “I noticed that among my own men as well. It took real effort to keep them in check, so that was why.”
 
@@ -524,9 +524,9 @@ When Subaru and the others looked over, wondering what he had noticed, Russell l
 
 As Dandon nodded in confirmation, Subaru, Beatrice, and Crusch exchanged glances.
 
-All three of them instantly thought back to their run-in with the knights around the time they escaped the Capital. At the time, they’d simply assumed they’d been cornered by an unusually hot-blooded bunch of knights.
+All three of them instantly thought back to their run-in with the knights around the time they escaped the Royal Capital. At the time, they’d simply assumed they’d been cornered by an unusually hot-blooded bunch of knights.
 
-“Come to think of it, when I thought everyone was a *replacement doll*, there was one guy who wasn’t one at all, and he hated my guts so bad I had no clue why.”
+“Come to think of it, I figured the place was crawling with *replacement dolls*, but then there was a guy who wasn’t one, and he hated my guts so bad I was all, ‘Why? What’d I do?’”
 
 “Knight Zeol, you mean. I heard about it from Ferris afterward.”
 
@@ -544,17 +544,17 @@ The huge man, whose own epithet was practically a brand in itself, folded his th
 
 “…Let us hear it.”
 
-“Cease aiding your mother—no, the Sin Archbishop of Lust—and demonstrate an attitude of submission to the Kingdom. Only those who comply will be considered for immunity. Strictly those who comply, and no one else.”
+“Cease aiding your mother… no, the Sin Archbishop of Lust, and demonstrate an attitude of submission to the Kingdom. Only those who comply will be considered for immunity. Strictly those who comply, and no one else.”
 
 “————”
 
-The answer Marcos laid down was the exact fruit of everything Dandon had staked on this parley.
+The answer Marcos laid down was the very fruition of the hopes Dandon had staked on this parley.
 
 Hearing it, Dandon closed his eyes, pressed his forehead against his laced hands on the table, and fell silent. After letting a long moment pass, he finally opened his mouth.
 
 “An attitude of submission—what does that mean specifically? As I have said many times, not all of them can overcome their terror of Mother. Even if you expect them to act as brave *soldiers*…”
 
-“For that part, why not follow the precedent yourself?”
+“C’mon, that’s exactly where you follow the precedent.”
 
 “…The precedent? You mean—”
 
@@ -564,7 +564,7 @@ As Dandon’s eyes went wide in surprise, Subaru—pleased with the reaction—r
 
 Earlier, when Dandon had thrown Meili in his face, Subaru hadn’t been able to fire anything back, and it had stung. Which was exactly why he was going to say it right here—the difference between Meili and the rest of the Beloved Children.
 
-“Meili helped us out. At the start, sure, she did stuff to us that was arguably even nastier than the other Beloved Children, and afterward she even pushed me off a high—well, almost pushed me off a high place—but things are different now. What drives her isn’t fear anymore; it’s a whole lot of Big Love and gratitude.”
+“Meili helped us out. At the start, sure, she did stuff to us that was arguably even nastier than the other Beloved Children, and afterward she even pushed me off a high—well, almost pushed me off a high place—but things are different now. More than fear, it’s a Big Love of gratitude.”
 
 “Big L—…? And you expect that from my brothers and sisters as well?”
 
@@ -572,7 +572,7 @@ Earlier, when Dandon had thrown Meili in his face, Subaru hadn’t been able to 
 
 “That it is, in fact.”
 
-When Subaru snapped up a thumb, Beatrice stuck up her thumb right along with him. Staring at the pair striking matching hero poses, Dandon sat stunned for a long moment—
+When Subaru snapped up a thumb, Beatrice stuck up her thumb right along with him. Staring at the pair and their matching look-how-cool-we-are faces, Dandon sat stunned for a long moment—
 
 “—Ha, hahaha… I see. So that is what it means to be the *eldest brother*, is it?”
 
@@ -582,29 +582,29 @@ Seeing him like that, Subaru’s eyes softened, before he glanced nervously over
 
 “Uhh, sorry, I kinda jumped in and ran my mouth without asking…”
 
-“—. To prevent any further spread of the damage, we will need your prompt cooperation. What we will weigh for immunity is their actual deeds. Iscarl, this is not a deal where you buy their future with your head.”
+“—. To prevent any further spread of the damage, we will need your prompt cooperation. What we will weigh for immunity is the service they render. Iscarl, this is not a deal where you buy their future with your head.”
 
 “—Kh! Marcos-dono, even coming from you, that is—”
 
 “Silence. The authority to decide rests with me. What you asked for was immunity for the Beloved Children. Yet even should they escape execution, they will not simply walk free. Do not forget—you were the one who brought Reinhard here as witness, Iscarl. Do not think a promise sworn before the Sword Saint can be overturned.”
 
-Dandon still tried to press his protest, but at the end of his gaze, Reinhard too was quietly nodding. Even where he looked for an ally, every escape route had been sealed off, and Dandon’s breath caught in his throat.
+Dandon still tried to press his protest, but at the end of his gaze, Reinhard too was quietly nodding. With the look of a man whose escape route had been cut off even where he sought an ally, Dandon caught his breath.
 
-Laughing fiercely at a speechless Dandon, Marcos glanced over at Russell at the end of the table. With one eye closed, Russell hadn’t chimed in on either Subaru’s words or Marcos’s, yet—
+Grinning fiercely at the speechless Dandon, Marcos glanced over at Russell at the end of the table. With one eye closed, Russell hadn’t chimed in on either Subaru’s words or Marcos’s, yet—
 
 “Something to add, merchant?”
 
 “Not at all. If both sides can give their all without lingering worries, I have no objections whatsoever. I shall simply look for business opportunities within my own victory conditions. —Though I do think it a worthwhile judgment.”
 
-With an unreadable smile, Russell gave his reply, letting Subaru breathe a huge sigh of relief. Out of the corner of his eye, Marcos turned back toward the front with a “So there you have it.”
+With an unreadable smile, Russell gave his reply, letting Subaru breathe a huge sigh of relief. Taking that in with a sidelong glance, Marcos turned back toward the front with a “So there you have it.”
 
 “Under those terms, we accept your proposal. —Any objections?”
 
-“None. —Only… thank you all.”
+“None. —Only, you all have my gratitude.”
 
 Dandon’s reply was brief.
 
-The man who had expended so many words, schemed so hard, and fought his way to this parley opened his mouth as if to say something more—and then closed his lips without a sound.
+The man who had expended so many words, schemed so hard, and fought his way to this parley began to open his mouth once more—and then closed his lips, unable to say anything.
 
 Nothing could put what filled Dandon’s chest right now into words. Instead, Dandon rose from his chair, knelt beside the wheelchair, and gripped his grandfather’s hand tight. —And that was enough.
 
@@ -616,13 +616,13 @@ Even with his eyes covered by black cloth so their gazes couldn’t meet, it fel
 
 Accepting the quiet consideration of the girl at his side, Reinhard curved his lips into a smile.
 
-“I left a heavy burden on your shoulders. Still, I am glad you came. I knew you would be willing to hear Dandon out.”
+“I left a heavy burden on your shoulders. Still, I am glad you came. I thought that you, of all people, would lend an ear to what Dandon had to say.”
 
 “…I’m not *heartless* enough to get a letter like that from you and not come see your face.”
 
 “Indeed. You are a *warm-hearted soul*—one of the finest among anyone I know.”
 
-“If you ask me, you’re the hardcore *good man* and *born martyr* here. Who in their right mind goes this far to help the guy who put him in a state like this?”
+“If you ask me, you’re the dyed-in-the-wool *good man* and *long-suffering soul* here. Who in their right mind goes this far to help the guy who put him in a state like this?”
 
 “And yet, rather than abandon someone like me, you lent me your hand. You are my *greatest benefactor*.”
 
@@ -638,4 +638,4 @@ As Subaru and Reinhard traded smiles, a small clearing of a throat cut into thei
 
 “—You two, branding people is supposed to be my signature! Kindly stop playing *thief*!”
 
-So rang out the voice of Dandon Iscarl of the Brand, who had pulled himself back together—echoing high, clear, and far across the wide cavern of the Dagza Abandoned Mine.
+So rang out the voice of Dandon Iscarl of the Brand, who had pulled himself back together—echoing high, high and far across the wide cavern of the Dagza Abandoned Mine.

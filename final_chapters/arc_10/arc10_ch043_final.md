@@ -2,11 +2,11 @@
 
 —She loved the sound of something cracking and breaking apart.
 
-It was the thin crust of ice formed over a morning puddle, when her breath turned white in the air.
+It was the thin crust of ice that had formed over a puddle on a morning when breath turned white.
 
-It was an old, yellowed plate holding a meager meal.
+It was an old plate, yellowed in many places, that held a meager meal.
 
-It was the countless windows glittering across the cityscape of her hometown, spread out in a single sweeping view from the high ground.
+It was the countless windows that made the cityscape of her hometown glitter, spread out in a single sweeping view from the high ground.
 
 She would pick up a sliver of ice, a shard of pottery, a fragment of window glass, and rub it between her fingertips.
 
@@ -18,25 +18,25 @@ She wanted to hear more sounds, wanted to hear something bigger break, wanted to
 
 There was a white stone that had made her hometown famous as a quarrying town, used in every house and every building; she secretly carried a piece of it out and climbed to the highest vantage point.
 
-Standing on the overlook that commanded a full, unbroken view of her hometown in every direction, her chest trembling, she raised her hand and ground the small piece of white stone to dust between her fingertips.
+Standing on the overlook that commanded a full, unbroken view of her hometown in every direction, her heart trembling, she raised her hand and ground the small piece of white stone to dust between her fingertips.
 
 —The sound of everything cracking, everything breaking apart, sent a shudder of rapture through her whole body.
 
 The tiresome voices of other people, the detestable entanglements of human ties, the irritating business of dealing with others—all of it was drowned out by that sound, never reaching her ears.
 
-Seeing something so magnificent—something someone had striven for, poured themselves into, and painstakingly built—crack, break, and come crashing down was utterly irresistible.
+To have something truly magnificent—something someone, with some purpose or other in mind, had somehow striven at, given so much of themselves to, and built up—crack, break, and come crashing down was utterly irresistible.
 
-So she craved it, wandering on and on, crying *more, more, more, more, more*.
+So she craved it and wandered on and on, *more, more, more, more, more*.
 
-She abandoned the hometown she had turned into a mountain of rubble and wreckage, raising mountains of rubble and wreckage wherever she went, walking, walking, walking in search of the next place ripe to become a mountain of rubble and wreckage.
+She abandoned the hometown she had turned into a mountain of rubble and wreckage, raising mountains of rubble and wreckage wherever she went, and, in search of the next place ripe to become a mountain of rubble and wreckage, she walked, and walked, and walked.
 
 Making it crack, breaking it. Making it crack, breaking it again. Making it crack, over and over.
 
 And so, wanting to crack and break something even bigger, even more beautiful, she pointed her fingers at that grand, ancient castle—so well worth cracking—and—
 
-“—My, my, aren’t you a naughty little thing, trying to get up to mischief? That castle belongs to yours truly, and yet here’s an ill-mannered little brat sneaking up on it. Looks like you’ll be well worth disciplining, hmm?”
+“—My, my, aren’t you a naughty little thing, trying to get up to mischief? That castle belongs to yours truly, and yet what an ill-mannered little brat we’ve got here. Looks like you’ll be well worth disciplining, hmm?”
 
-At that voice, she heard the sound of something cracking and breaking—terribly, terrifyingly close.
+At that voice, she heard the sound of something cracking and breaking, incredibly close by.
 
 Why was it? She had loved the sound of things cracking and breaking so much, and yet—that one sound alone, still ringing on and on even now, made her feel so sick, so unbearably sick she couldn’t stand it.
 
@@ -50,11 +50,11 @@ Her eyes wide and fixed in disbelief, Clarissa stood stunned by the sight before
 
 The vast Milesta Dragonback Bridge had tilted sharply, warped, its collapse only a matter of time. Faced with that imminent end, pandemonium spread, and everyone kept making one wrong choice after another.
 
-The voices of people who had abandoned any effort to stave off the end, weeping and screaming and begging for mercy, sounded to Clarissa like nothing but loathsome noise. —Why did human beings always insist on lingering beside things that were large, beautiful, and grand?
+The voices of people who had abandoned any effort to stave off the end, weeping and screaming and begging for mercy, sounded to Clarissa’s ears like nothing but unspeakably loathsome noise. —Why did human beings always insist on lingering beside things that were large, beautiful, and grand?
 
 Because of that hateful human habit, impurities kept creeping into the moving, transcendent sound of large, beautiful, grand things cracking and breaking—the sound Clarissa yearned for above all else.
 
-As far as she was concerned, humans could stay dead forever except when they were making something worth cracking and breaking. She wanted them to crawl out of their graves only to build something grand and beautiful, swarm together to finish it, and then go right back to being dead.
+As far as she was concerned, humans could stay dead forever except when they were making something worth cracking and breaking. She wanted them to shuffle back up only to build something grand and beautiful, swarm together to finish it, and then go right back to being dead.
 
 For all eternity, she wanted them to do nothing but build things for Clarissa to break, and when those things were broken, build something new out of the resulting mountain of rubble and wreckage.
 
@@ -62,9 +62,9 @@ Breaking formless things did nothing to quench the thirst in Clarissa’s heart.
 
 That was why, when she heard she could break something huge and grand, she had even followed Dandon’s instructions. Even though it wasn’t an order from Mama, she had gone out of her way to travel all the way out here.
 
-And she had done every bit of it because she was told she could crack and break this bridge.
+And yet she had done every bit of it only because she was told she could crack and break this bridge.
 
-“—Tch.”
+“—Ngh.”
 
 Clenching her back teeth, Clarissa ignored the tilted footing and ran to a fissure in the road surface—one of the wounds that had made the bridge shriek—and stared at the detestable gleam filling it.
 
@@ -86,25 +86,25 @@ Just a little more—she had been so close—and at this rate she wouldn’t be 
 
 With the situation shifting at breakneck speed, everyone’s head was swimming with question marks.
 
-In the middle of an immediate crisis, wave after wave of sudden upheaval easily swept people’s minds away. —In that raging torrent of confusion, the very first person to move was none other than Felt.
+In the middle of an immediate crisis, wave after wave of sudden upheaval easily swept people’s minds away. —In that raging torrent of information, the very first person to move was none other than Felt.
 
-The instant she judged that the failing bridge had been reinforced by support from the suddenly appearing castle and that the sinking slope beneath her feet had stopped, Felt spun around to locate the enemy.
+The instant she judged that the failing bridge had been reinforced by support from the suddenly appearing castle and that the sinking footing beneath her had stopped tilting, Felt spun around to locate the enemy.
 
-She didn’t even need to scan the area. Far from fleeing, the culprit was kneeling right in front of a fissure just ahead—one filled with that magical glow—frantically clawing at the ground with her fingers.
+She didn’t even need to scan the area. Far from fleeing, the culprit was kneeling before the fissure right at her feet—the one filled with that magical glow—frantically clawing at the ground with her fingers.
 
 Honestly, it made zero sense, but—
 
-“Like hell I’m lettin’ you do whatever the heck you’re tryin’ to pull!”
+“Like hell I’m just gonna let you keep doin’ stuff that makes no sense!”
 
 Even if she couldn’t figure out the woman’s angle, letting an enemy have her way never ended well.
 
-From the look of it, the green-haired woman’s cheek was twitching as she scraped desperately at the road surface. If that was her trying to fight back after having her plans derailed, then whatever she was doing meant something.
+From the look of it, the green-haired woman’s face was strained tight as she scraped desperately at the road surface. If that was her trying to fight back after having her plans derailed, then whatever she was doing meant something.
 
-To stop her from pulling it off, Felt kicked off the ground, raising her dagger once more—and in that split second, the whistle of something slicing the air sounded behind her head, and she ducked her upper body on pure reflex.
+To stop her from pulling it off, Felt kicked off the ground, raising her dagger once more—and in that split second, the whistle of something slicing the air sounded behind her head, and she tilted her upper body aside on pure reflex.
 
 “—Whoa?!”
 
-Grazing Felt’s tilted cheek and neck, a razor-sharp impact punched straight into the balustrade. Eyes wide at the booming crack and the sheer force rattling the entire bridge, Felt whipped around to see what had caused it—and could hardly believe her eyes.
+Grazing the leaning Felt’s cheek and neck, a razor-sharp impact punched straight into the balustrade. Eyes wide at the booming crack and the sheer force rattling the entire bridge, Felt whipped around to see what had caused it—and ended up doubting her eyes even more.
 
 Standing there was—
 
@@ -114,25 +114,25 @@ Felt muttered in dumbfounded shock. Blocking her view was an impossibly huge, re
 
 “————”
 
-Eight legs thicker than a human torso, bristling with jet-black hairs as stiff as iron. Each time its joints flexed and extended, its carapace gave off a slick, dull sheen, and between its opening and closing mandibles, countless dagger-like fangs clicked and clattered together.
+Eight legs thicker than a human torso, bristling with jet-black hairs as stiff as iron. Each time its joints flexed and extended, its carapace gave off a slick, dull sheen, and between its pair of opening and closing mandibles, countless dagger-like fangs clicked and clattered together.
 
 Horrifyingly massive as it was, up to that point its features matched the spiders Felt knew.
 
 Yet one single detail—just one—overturned all of it. —Its eyes.
 
-Set in the center of the round head that housed those drooling, fang-packed mandibles were two eyes. Felt had never exactly studied spiders up close, but she knew there were supposed to be pitch-black clusters of eyes there.
+Set in the center of the round head that bore those mandibles, with their horde of savagely drooling fangs, were two eyes. Felt had never exactly studied spiders up close, but she knew that what belonged there were eyeballs like pitch-black lumps.
 
-What sat there instead wasn’t a cluster of black orbs, but human eyes. Two human eyeballs.
+What sat there instead wasn’t black lumps, but human eyes. Two. Human. Eyeballs.
 
-“That ain’t a witchbeast…!”
+“That ain’t a Witchbeast…!”
 
-Faced with a monstrosity this huge, her first fleeting thought had been an unknown witchbeast, but that single detail—the eyes—ruled out the most obvious possibility.
+Faced with a monstrosity this huge, her first fleeting thought had been an unknown Witchbeast, but that single detail—the eyes—ruled out the most obvious possibility.
 
-This was an abomination crafted by malice, built on a completely different logic from a witchbeast—
+This was an abomination crafted by malice, built on a completely different logic from a Witchbeast—
 
 “What the hell do you think human beings are…!”
 
-Sensing what had brought about this grotesque transformation, Felt trembled with fury—and before her, the giant spider reared its front legs and straddled the road, blocking the path to Clarissa. The motion violently swept aside a stranded dragon carriage, instantly drawing a panicked shriek from a ground dragon that had been too slow to escape—
+Sensing what had brought about this grotesque transformation, Felt trembled with fury—and before her, the giant spider reared its front legs and straddled the road, blocking the path to Clarissa. The motion violently swept aside a stranded dragon carriage, and at once the whinnying cry of a ground dragon that had been too slow to escape rang out—
 
 “Damn it!”
 
@@ -156,15 +156,15 @@ Dodged, dodged, dodged, dodged, dodged-dodged-dodged-dodged—!
 
 “Gyah—?!”
 
-Just as she let her racing thoughts carry her forward, trying to push past her limit—
+—she could do this. It happened just as she gave herself over to her white-hot thoughts and tried to break past her limit.
 
-She collided with someone standing frozen behind her, tangling together and tumbling flat on the stones. Wondering what soft thing had just sandwiched her face, she looked up to see a pair of breasts wildly out of proportion to the fluttering habit—
+She collided with someone standing frozen behind her, and the two of them tangled together and toppled over. Wondering what soft thing had just sandwiched her, she looked to see a pair of breasts wildly out of proportion to the fluttering habit—
 
 “Filore! Don’t get in my way!”
 
-“I am not getting in your way! I had just finished returning a crying little boy to his mother when—wait, a spider?! And a huge one?! I—I—I’ve been terrified of spiders ever since I was little!!”
+“I am not getting in your way! I had just finished returning a crying little boy to his mother when—wait, a spider?! And a huge one?! I—I—I’ve never been able to stand spiders, ever since I was little!!”
 
-“What a coincidence! I just started hatin’ ’em two seconds ago!”
+“What a coincidence! As of just now, I can’t stand ’em either!”
 
 Still clutching Felt’s head against her chest from their tangle, Filore practically had her in a full nelson. While Felt struggled to wrench free, the giant spider aimed two of its legs straight at both their heads. —In that instant, Felt sensed the spider’s focus, which had been fixed solely on her a moment ago, split in two.
 
@@ -172,19 +172,19 @@ Whether that was simply because there were now two targets within reach, or beca
 
 “—Ngh! I am Felt’s older sister—!!”
 
-Without knowing either way, Filore twisted her body to shove Felt underneath her, trying to shield her from the plunging legs.
+With that still unclear, Filore twisted her body and pushed Felt down beneath her, trying to shield her from the plunging legs.
 
 What a foolish older sister—ignoring the obvious fact that if they were wounded, leaving Filore standing to heal them with the power of the sacrament gave them both a far better shot at surviving.
 
 Felt tried to shove her away, hoping at least to cut down the damage they’d both take, but—
 
-“Not gonna make it—”
+“Not gonna make—”
 
 “—My apologies for the delay.”
 
 In that instant, just before the two descending legs could skewer Felt and Filore through chest and torso, thick arms shot out, seized the legs, and halted them dead in midair.
 
-Right before Felt’s and Filore’s wide eyes, the muscles in those massive arms bulged as they gripped the spider’s legs; the next moment, all six legs planted on the pavement were yanked off the ground, and the giant spider was hurled straight over the balustrade.
+Then, as Felt and Filore stared wide-eyed, the muscles in those massive arms bulged as they gripped the spider’s legs; the next moment, all six legs planted on the pavement were yanked off the ground, and the giant spider was hurled straight over the balustrade.
 
 “————!!”
 
@@ -210,11 +210,11 @@ Accepting a hand from Filore, who had scrambled up first, Felt got to her feet a
 
 “That individual? …Wait, what the heck is that?”
 
-Looking down the bridge where Marcos pointed, Felt pulled a huge grimace. Out ahead, a large merchant caravan that had been in dire straits—its wheels trapped in the cracked pavement—was having its ground dragons and dragon carriages effortlessly hoisted by human hands and carried to safety.
+Looking down the bridge where Marcos pointed, Felt pulled a huge grimace. Out ahead, the large merchant caravan that had been in especially dire straits—its wheels swallowed by the cracks in the broken bridge—was having its ground dragons and dragon carriages effortlessly hoisted by human hands and carried to safety.
 
 Unless everyone had suddenly woken up with superhuman strength, the trick probably lay with the suspicious figure in a mask and black clothes yelling at them as if kicking them in the rear.
 
-“Kuhahaha! Come on, come on, hurry up, run, sprint right through! Who’d’ve thought the magic I swiped from that pint-sized Librarian would come in handy—turns out you lot have been livin’ pretty good lives after all!”
+“Kuhahaha! Come on, come on, hurry up, run, sprint right through! Who’d’ve thought the magic I swiped from that pint-sized Librarian would come in handy—turns out, surprise, surprise, you lot have been livin’ pretty good lives after all!”
 
 Despite the overbearing way they talked, the suspicious figure was relentlessly throwing themselves into saving people.
 
@@ -242,13 +242,13 @@ Shielding the cowering Filore at an angle, Felt glared at the returning giant sp
 
 The moment Felt saw that outstretched palm, her eyes went wide. “Stoneface…!” Marcos’s palm was seared raw, blood oozing slowly from the blistered skin.
 
-“What happened to your hand… don’t tell me it’s that thing’s legs?! Poison?!”
+“What happened to your hand… don’t tell me it’s that bastard’s legs?! Poison?!”
 
 “If one touches them carelessly, it would appear so. Judging by how the pavement is melting, it is a strong acid. I could never forgive myself if anything were to mar the skin of two young ladies.”
 
-“Is that what you should be worryin’ about?! At this rate your whole body’s gonna melt right off—”
+“Is that what you should be worryin’ about?! One wrong move and your whole body’s gonna melt right off too—”
 
-“—Ah, my apologies for speaking so politely. You’re in the way. Back off, brats.”
+“—Ah, sorry for putting it so nicely. You’re in the way. Back off, brats.”
 
 “Ma—Marcos-sama?”
 
@@ -268,13 +268,13 @@ Tugging the bewildered girl along as she let out a startled “Whoa?!”, Felt s
 
 “Stoneface is doin’ that himself!”
 
-“By himself?! Why?!”
+“He’s doing it himself?! Why?!”
 
 Felt widened her eyes at Filore’s question as the girl kept glancing back while being dragged along, then cracked a small grin that showed her snaggletooth. “Isn’t it obvious?”
 
 ““—Because it makes it easier to punch things.””
 
-Felt’s mutter overlapped with the muffled voice booming from inside the stone helmet, and a heavy footstep shook the ground. The next instant, the giant spider’s barrage of stabbing strikes rained down on Marcos—yet every last one glanced off his sturdy rock armor, unable to deliver either impact or acid inside the Crag.
+Felt’s mutter overlapped with the muffled voice booming from inside the stone helmet, and a heavy footstep shook the ground. The next instant, the giant spider’s barrage of stabbing strikes rained down on Marcos—yet every last one glanced off his sturdy rock armor, unable to deliver either impact or poison inside the Crag.
 
 “‘Die’ might be a bit crude. —Drop dead!”
 
@@ -282,9 +282,9 @@ In answer, a colossal boulder of a fist smashed straight into the giant spider�
 
 ***
 
-—When an unfamiliar castle rose into the sky beyond the bridge, tearing through the river mist, everyone around her froze in astonishment, yet Emilia’s eyes were drawn straight to a single spot on its balcony.
+—When an unfamiliar castle rose into the sky beyond the bridge, tearing through the river mist, everyone around her froze in astonishment, yet Emilia alone had her eyes drawn to a single spot on its balcony.
 
-Of course, Emilia herself had been terribly surprised to see a castle come flying out of nowhere. She had never even imagined a castle could fly, nor did she have any idea how it was doing so. On top of that, she had been desperately trying to hold up a bridge on the verge of collapse, only for the ice meant to bind it together to shatter, leaving her completely at her wits’ end.
+Of course, Emilia herself had been terribly surprised to see a castle come flying out of nowhere. She had never even imagined a castle could fly, nor did she have any idea how it was doing so. On top of that, she had been desperately trying to hold up a bridge on the verge of collapse, only for the ice meant to bind it together to be broken, leaving her stuck with no way forward and her head in a complete tizzy.
 
 Still, maybe that was exactly why, Emilia thought.
 
@@ -292,13 +292,13 @@ Always—every single time Emilia found herself in a terrible *big pinch*—the 
 
 So even when a flying castle appeared, she was surprised, yet she immediately knew it was Subaru’s doing. Once she knew that, all she had to do was look for Subaru, who always loved standing out. —That was why, while everyone else stared in shock at the flying castle, Emilia had spotted Natsuki Subaru faster than anyone.
 
-The surprise over the castle actually flying caught up a beat later with a quiet, “Whoa, how?”
+The surprise at the castle actually flying came after that: “Whoa, how?”
 
 “—Honestly, you’re always surprising me like this.”
 
 At what her knight had just pulled off, Emilia’s lips couldn’t help curving into a smile.
 
-Beatrice’s Yin magic, raining down from the castle’s balcony, was crystallizing spots all across the Milesta Dragonback Bridge just shy of collapse, forcibly pinning it in place.
+Beatrice’s Yin magic, raining down from the castle’s balcony, was crystallizing spots all across the Milesta Dragonback Bridge, which had been on the verge of falling, and forcibly holding it in place.
 
 The principle behind the Yin spell Minya was a frightening one—warping the passage of time on whatever it struck until it crumbled to pieces and shattered. Yet Beatrice was a Great Spirit of Yin affinity; in her hands, the spell’s effect could be converted to serve purposes beyond destruction.
 
@@ -306,7 +306,7 @@ That was how the Dragonback Bridge, which Emilia alone hadn’t been able to sav
 
 “If Subaru and Beatrice are here, the bridge is going to be fine. Now all that’s left…”
 
-The top priority was lending a hand to the people still crying for help and getting everyone safely across the bridge. Reuniting with Subaru and Beatrice felt agonizingly far away, yet that would have to wait until afterward.
+The top priority was lending a hand to the people still crying for help and getting everyone safely across the bridge. As terribly frustrating as it was, reuniting with Subaru and Beatrice would have to wait until after that.
 
 So—
 
@@ -350,21 +350,21 @@ Did she have no intention of talking properly, or was she actually trying to hav
 
 “Thank you! Now stop getting in my way!”
 
-“Yes, gratitude is super important too! And people who get in the way are super annoying! I think so too!”
+“Yes, gratitude is super important too! And people who get in the way are super in the way! I think so too!”
 
-Driven back by the rush of swordplay from the girl who had named herself Luciereca, Emilia struggled to keep her footing.
+Driven back by the rush of swordplay from the girl who had named herself Luciereca, Emilia had a hard time of it.
 
 Even though Luciereca kept saying they felt the same way, Emilia didn’t feel like they were on the same page at all. Worse yet, Luciereca’s movements had an unpredictable quality—unlike ordinary swordsmanship, they were almost animalistic, making her terribly hard to fight.
 
-She created ice weapons in midair, weaving magic and kicks in with her blade work. Ice stakes, ice blades, midair ice footholds—she shifted styles with chaotic, protean abandon.
+She created ice weapons in midair, weaving magic and kicks in with her blade work. Ice stakes, ice blades, footholds made of ice—she was forever changing things up, and it was all just crazy.
 
 “Felt-chan and Filore are…!”
 
 Having leapt out of the dragon carriage first, Emilia was behind the carriage carrying the others, which was farther ahead.
 
-Moments ago, Felt seemed to have found the person who had damaged the bridge. If she was keeping that opponent pinned down, Emilia still had a way to help, but—
+Moments ago, Felt seemed to have found the person who had apparently broken the bridge. If she was keeping that opponent pinned down, there were things Emilia could do too, but—
 
-“If I fill in the holes in the road with ice, we could push the stuck carriages out too.”
+“If I fill in the holes in the road with ice, I could push the stopped dragon carriages out for them too.”
 
 If she poured cold air into the fissures and built ice upward from inside, she could avoid accidentally freezing the wheels solid. With that in mind, she tried laying down ice whenever she found an opening against Luciereca—yet no matter how much ice Emilia spread over the ground,
 
@@ -384,19 +384,19 @@ And just like that—
 
 “Uh-huh, uh-huh, I get it! We don’t have time to mess around like this, do we? I think you’re completely right about everything! So let’s wrap this up! There—all done!”
 
-Above the laughing Luciereca’s head—which meant right over the Milesta Dragonback Bridge—an impossibly colossal mass of ice had been formed in full, massive glory.
+Above the head of Luciereca, who had declared this with a laugh—which meant right over the Milesta Dragonback Bridge—an impossibly colossal mass of ice had been built, as big as big could be.
 
 “————”
 
 Confronted with that sight, Emilia went completely speechless.
 
-That chunk of ice, as large as a small mountain, rivaled the one Emilia had once made at Roswaal’s request during the battle to retake the imperial capital of the Vollachian Empire.
+That chunk of ice, as large as a small mountain, rivaled the one Emilia had once made at Roswaal’s request for the battle to retake the imperial capital of the Vollachian Empire.
 
 If something like that came crashing down, no matter how hard Beatrice tried, the bridge really would be destroyed this time. And countless people would be crushed beneath that mass of ice—
 
 “No! Stop it, Luciereca!”
 
-“Yes, you’re right! Just like you say, I think it’s better to stop doing this too! And yet keeping at it anyway—people who just won’t listen are the worst, aren’t they! Awful!”
+“Yes, you’re right! Just like you say, I think I’d better stop doing this too! And yet keeping at it anyway—people who just won’t listen are the worst, aren’t they! Awful!”
 
 Nodding eagerly at Emilia’s plea while paying it no mind whatsoever, Luciereca swung her arm down. Following the sweep of her arm, the mountain-sized mass of ice plummeted straight down from above.
 
@@ -410,11 +410,11 @@ What do I do—
 
 “We’ll take care of it! Trust us!!”
 
-At the voice hurled down from the distant castle overhead, Emilia’s chest leaped so hard it almost hurt.
+At the voice hurled down from the distant castle overhead, Emilia’s heart leaped hard.
 
-Jolted awake by a sensation sharp enough to mistake for pain, Emilia locked eyes with Subaru and Beatrice, who had remained on the flying castle’s balcony, continuously firing Yin magic at the bridge’s fractures.
+Her mind spurred by that leap, strong enough to be mistaken for pain, Emilia locked eyes with Subaru and Beatrice, who had remained on the flying castle’s balcony, continuously firing Yin magic at the bridge’s fractures.
 
-The instant she saw that nod, all hesitation vanished from Emilia, and her stride surged forward.
+The instant she saw them nod, all hesitation vanished from Emilia, and her stride surged forward.
 
 “Whoa, ignoring me! You’re ignoring me, aren’t you?! I thought that was the best way too! Who cares what happens to anyone besides yourself, right? I totally understand!”
 
@@ -426,7 +426,7 @@ The instant she saw that nod, all hesitation vanished from Emilia, and her strid
 
 As the shadow of the falling iceberg slowly closed in from overhead, Emilia kicked powerfully off the tilted pavement, closing the distance to Luciereca in a single burst.
 
-Swinging both hands back, she formed a huge, huge—as huge as she could possibly make it—ice hammer. The moment she moved to bring it down, Luciereca’s eyes sparkled brightly.
+Swinging both hands back, she formed a huge, huge hammer of ice, as huge as she could possibly make it. The moment she moved to bring it down, Luciereca’s eyes, too, sparkled brightly.
 
 “That’s it! I thought that was the way to go too!”
 
@@ -442,7 +442,7 @@ Right into that opening—
 
 Twisting in midair, Emilia drove a spinning back kick straight into Luciereca’s midsection.
 
-The direct hit folded Luciereca’s body in half, sending her flying backward with a sharp “Kyaun!” The girl bounced across the bridge like a hand ball before slamming into the side of an overturned dragon carriage and coming to a stop. Emilia pinned Luciereca to the carriage with a restraint of ice, then gasped and whipped her head up toward the iceberg plunging down above them.
+The direct hit folded Luciereca’s body in half, sending her flying backward with a sharp “Kyaun!” The girl bounced across the bridge like a child’s ball before slamming into the side of an overturned dragon carriage and coming to a stop. Emilia pinned Luciereca to the carriage with a restraint of ice, then gasped and whipped her head up toward the iceberg plunging down above them.
 
 Its base was already a hair’s breadth from smashing into the Milesta Dragonback Bridge—
 
@@ -458,9 +458,9 @@ She was pretty sure he was someone from Felt’s camp—a realization that was s
 
 “Whoa.”
 
-Before Emilia’s wide eyes, the iceberg that had been casting a hopeless shadow over the Milesta Dragonback Bridge only a moment ago went skittering away like a scrap of paper from that single small explosion on its side.
+Before Emilia’s wide eyes, the iceberg that had been casting a hopeless shadow over the Milesta Dragonback Bridge only a moment ago went bounding away like a scrap of paper from that single small explosion on its side.
 
-Spinning wildly on its side, the mass of ice soared clean over the Dragonback Bridge. It plunged into the forested stretch beyond the gorge, where the small mountain regained its true weight and slammed into the earth with a thunderous roar and a violent tremor.
+Spinning sideways with tremendous force, the mass of ice soared clean over the Dragonback Bridge. It plunged into the forested stretch beyond the gorge, where the small mountain regained its true weight and slammed into the earth with a thunderous roar and a violent tremor.
 
 “I see. They made it light, and then—”
 
@@ -472,7 +472,7 @@ Now all that remained—
 
 “—Ngh!”
 
-At the edge of Emilia’s vision as she started to turn, a loud shattering sound rang out. Looking over, she saw the iceberg that had flattened the forest cracking and exploding into scattered shards of ice.
+At the edge of Emilia’s vision as she started to turn, a loud shattering sound rang out. Looking over, she saw the iceberg that had flattened the forest cracking, shattering, and turning into scattered shards of ice.
 
 And if that ice had just shattered—
 
@@ -498,11 +498,11 @@ It was a colossal spider moving on eight thick, long, jet-black legs. For an ins
 
 “————!!”
 
-Never mind its steel-like bristles, the giant spider that had bounded in had been subjected to horrific violence, bleeding from wounds all over its badly mangled body. Worse still, despite managing to scramble over in that state, it was getting berated mercilessly by its own ally, Luciereca.
+For all its steel bristles, the giant spider that had bounded in had been subjected to horrific violence, bleeding from wounds all over its badly mangled body. Worse still, despite managing to scramble over in that state, it was getting berated mercilessly by its own ally, Luciereca.
 
 Even Emilia hesitated to stick up for the giant spider, yet—
 
-“The orders were to either let her die or bring her back, though both are looking pretty tough! Still, that’s just because you worked so hard, so it’s not my fault, right? Good work!”
+“The orders were ‘let die or bring back,’ though somehow both are looking pretty tough! Still, that’s just because you worked so hard, so it’s not my fault, right? Good work!”
 
 With that, Luciereca nimbly hopped onto the giant spider’s back. Caught off guard by the abrupt pivot, Emilia instinctively reached out a hand. “Wait!”
 
@@ -516,7 +516,7 @@ In a flash, the giant spider’s massive bulk vanished from in front of her; Emi
 
 She skidded across the pavement and slammed into the balustrade, coming to a stop. Looking up, she saw it had been a strike from the giant spider, which had leaped the short distance in the blink of an eye; its raised black leg gleamed slickly in the light. Drops of liquid dripped from its tip, hissing against the pavement as white vapor curled upward.
 
-Poison—or acid. A direct hit wouldn’t just eat through her clothes, it would punch a hole straight through her body. —If it had landed cleanly.
+Poison—or acid. A direct hit would open a hole not just in her clothes but in her body. —If, that is, it had been a direct hit.
 
 “Yes, that’s the right answer! When you need to protect yourself in a pinch, wrapping yourself in ice is the best move! I thought that was the best way too!”
 
@@ -536,9 +536,9 @@ At this rate—
 
 “—Clarissa?”
 
-Luciereca’s puzzled voice struck Emilia’s ears through her panic. At the sound of Luciereca’s attention catching on something, Emilia raised her head to look.
+Luciereca’s puzzled voice struck Emilia’s ears through her panic. At Luciereca’s reaction, as if something had caught her attention, Emilia raised her head to find out what was going on, and saw it.
 
-—Clarissa’s gauntleted hand was holding a purplish-black crystal pinched between her fingertips.
+—Clarissa’s gauntleted hand, holding up a purplish-black crystal in its fingertips.
 
 ***
 
@@ -568,11 +568,11 @@ The ice dagger tossed over along with the abuse had shattered while she was usin
 
 “—That’s enough for now! We’ve been told to come back, and I thought that sounded good too! So quit dawdling and get up, Clarissa! You slowpoke!”
 
-The noise spoke again.
+The noise came again.
 
-The noise was trying to drag Clarissa back. What a joke. The power of Breaker was heavily affected by Clarissa’s line of sight and distance. Even from farther away, she might still be able to crack the crystallized bridge and bring it down with the shock. —To hell with that.
+The noise was trying to drag Clarissa back. Out of the question. The power of Breaker was heavily affected by Clarissa’s line of sight and distance. Even from farther away, she might still be able to crack the crystallized bridge and bring it down with the shock. —To hell with that.
 
-“I refuse… I… refuse.”
+“I refuse… I must… decline.”
 
 “—Clarissa?”
 
@@ -590,7 +590,7 @@ Chasing after the giant spider, the empty bed of a dragon carriage hurtled throu
 
 The ones who had fought Luciereca and the giant spider, the ones scrambling around trying to stop Clarissa, the ones swept up in panic and desperately trying to survive—every last one of them was a nuisance.
 
-Right now, she wanted to break something beautiful. That sound alone could save Clarissa. —With no escape, that loathsome sound closing in on her was ringing inside her own self.
+Right now, she wanted to break something beautiful. That sound alone could save Clarissa. —The loathsome sound that hounded her, that left her nowhere to run, was ringing inside her own self.
 
 “With this—”
 
@@ -600,7 +600,7 @@ She didn’t need any plan to escape right now. Right now, she just wanted to si
 
 “——?”
 
-Trying to rub her fingers together to stop the noise, she couldn’t. For some reason, the fingers she tried to move wouldn’t obey. —No, not just her fingers; her arm, her shoulder, her entire body wouldn’t move. Worse yet, the gleaming crystal pinched in her fingers was drifting away from Clarissa.
+Trying to rub her fingers together to stop the noise, she couldn’t. For some reason, the fingers she tried to do it with wouldn’t move. —No, not just her fingers; her arm, her shoulder, her entire body. Worse yet, the gleaming crystal pinched in her fingers was drifting away from Clarissa.
 
 She couldn’t stop the crystal as it tilted and receded. She couldn’t stop it, yet she felt no panic. In that moment, Clarissa’s mind was entirely captivated by a faint sound she had just heard.
 
@@ -622,7 +622,7 @@ And the man who had taken her head sheathed the sword that had made that clear s
 
 “Still just a kid, ain’t she.”
 
-She didn’t mind pretending she hadn’t heard that piece of noise.
+That piece of noise, she could probably pretend she hadn’t heard.
 
 Slowly collapsing, Clarissa’s body—and her tumbling head—could no longer even see the crystal her hand had held. Still, maybe that was fine. Maybe it was all right, she thought.
 
@@ -636,7 +636,7 @@ Because it had been such a terribly, terribly clear, beautiful sound.
 
 —Once the last ground dragon had crossed and they confirmed no one remained, the magic was released, and the Milesta Dragonback Bridge brought three hundred years of history to a close.
 
-The moment the purplish-black glow faded and vanished, the spans it had held together tilted all at once, sending a staggering mass of stonework plunging to the bottom of the gorge. The delayed roar shook even the highway, and at the height and number of the plumes of water rising below, Emilia narrowed her eyes in regret.
+The moment the purplish-black glow faded and vanished, the spans it had held together tilted all at once, sending a staggering mass of stonework plunging to the bottom of the gorge. The delayed roar shook even the highway, and at the height and number of the plumes of water rising below, Emilia narrowed her eyes in frustration.
 
 “Even though some people got hurt, I’m glad nobody died, but…”
 
@@ -670,7 +670,7 @@ Emilia felt a tiny pang of guilt toward Felt, who was still separated from Reinh
 
 Unable to wait a moment longer, Emilia ran to close the distance to Subaru as he sprinted toward her. Naturally, they both slowed their steps, stopping just one pace apart—close enough to touch.
 
-Standing face-to-face with him for the first time in so long, Subaru was the exact same Subaru Emilia knew. Holding Beatrice in one arm, he scratched his cheek with his free hand.
+Face-to-face with her for the first time in so long, he—Subaru—was exactly as Emilia knew him. Before her, holding Beatrice in one arm, Subaru scratched his cheek with his free hand.
 
 “Sorry I’m late, Emilia-tan. I wanted a ride flashier than a pumpkin carriage, only the castle kinda stalled on us.”
 
@@ -678,25 +678,25 @@ Standing face-to-face with him for the first time in so long, Subaru was the exa
 
 “That’s right, in fact, Subaru. Besides, I resent you talking as if Mother’s castle were at fault, I suppose. Without this castle, we could never have reached the bridge this fast, in fact.”
 
-“I know, I know! I’m sorry! I was just covering up being embarrassed!”
+“I know, I know! I’m sorry! I was just hiding my embarrassment!”
 
-Protested by Beatrice in his arm, Subaru let his voice crack in that familiar way of his. Feeling a wave of relief at the sight, Emilia tilted her head slightly toward Beatrice.
+At the protest from Beatrice in his arm, Subaru’s voice cracked in a way that was so like him. Feeling relieved at that sight too, Emilia tilted her head slightly toward Beatrice.
 
-“Beatrice, reaaally, thank you too. You saved the bridge for us.”
+“Beatrice, I’m reaaally grateful to you too. You saved the bridge for us.”
 
 “You’d best feel properly indebted, I suppose. Once again, Subaru and Betty are completely tapped out, in fact.”
 
 “Been fighting nonstop, so we’re running on fumes here. Seriously glad we barely had enough.”
 
-“Mm, really. …Really, though.”
+“Mm, really. …Really.”
 
 “Emilia-tan?”
 
-Smiling sheepishly at her, Subaru watched as Emilia nodded and tried to go on, only for the words to catch and refuse to come out. Even Subaru looked puzzled.
+Emilia nodded to Subaru, who was smiling bashfully, and tried to go on, but somehow the words wouldn’t come out right. Even Subaru looked at her in puzzlement.
 
 “…Huh? Why is that? I’m being weird, aren’t I.”
 
-Looking at Subaru—who was giving her that familiar smile with the corners of his eyes crinkled—there had been so many, so many things she wanted to tell him, yet none of them would turn into words.
+There should have been so many, so, so many things she wanted to say to Subaru—who was giving her that smile she knew so well, the corners of his eyes crinkling—yet they wouldn’t turn into words.
 
 Somehow, it felt as if her chest had filled up to the brim.
 
@@ -708,7 +708,7 @@ Somehow, it felt as if her chest had filled up to the brim.
 
 “Hehe, really? Is that right? Then, yeah—maybe I was running low on Subaru too.”
 
-Not maybe—it really was true, she realized the moment she said it aloud. During their separation, of course she had missed everyone else terribly too, yet standing right in front of Subaru now, she knew for certain. —Without Subaru, Emilia had been lonely and hurting.
+Not maybe—surely it really had been true, she thought now that she’d said it aloud. During their separation, of course she had missed everyone else terribly too, yet standing right in front of Subaru now, she knew for certain. —Without Subaru, Emilia had been hurting.
 
 So—
 
@@ -724,11 +724,11 @@ She always wanted Subaru to be smiling, and yet knowing he had a face he tried t
 
 It was the exact instant her fingertips touched Subaru’s cheek. —Deep inside her chest, something wrenched tight.
 
-Trying instinctively to grab Subaru’s clothes, her hand instead clutched fiercely at her own chest. Unable even to draw the breath to check what had happened, Emilia stared at Subaru right in front of her.
+She instinctively tried to grab Subaru’s clothes, but her hand clutched fiercely at her own chest. Unable even to draw the breath to check what had happened, Emilia stared at Subaru right in front of her.
 
 “…Emilia?”
 
-Seeing no trace of pain or grief on Subaru’s face, Emilia felt a flash of relief. —Then whatever was creaking deep inside her chest right now was happening only to her.
+Seeing no trace of pain or grief on Subaru’s face, Emilia felt a flash of relief. —Because that meant she was the only one feeling this creaking deep inside her chest right now.
 
 “I’m—”
 
@@ -744,6 +744,6 @@ Subaru’s voice sounded far away.
 
 Even though he was right beside her, even though they were touching, he felt so, so far away, and she felt so lonely.
 
-Happy to see him, yet feeling so distant and lonely all the same, tears spilled from Emilia’s eyes.
+She was happy to see him, and yet he was far away and she was lonely, and tears spilled from Emilia’s eyes.
 
 By the time those fallen tears hit the ground, Emilia’s consciousness was already gone.
