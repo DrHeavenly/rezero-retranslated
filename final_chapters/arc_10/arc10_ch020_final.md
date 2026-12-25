@@ -8,17 +8,17 @@ That single color filled Subaru’s entire field of vision.
 
 The man in the clown mask who had appeared out of nowhere—whose allegiance and motives were a complete mystery—had hurled a massive fireball at Subaru and the others by way of both hello and goodbye.
 
-The surging wave of heat scorched his skin, lighting up the dim sewer as bright as midday.
+The surging wave of heat scorched his skin, and the dim sewer grew as bright as midday.
 
-Yet all that light did was force them to see, in crystal clarity, the wall of flame expanding to fill the narrow waterway with nowhere to run—serving only to stir up a certain kind of despair.
+Yet all that did was show them, with perfect clarity, the flames bearing down on them, spread wide enough to fill the narrow waterway and leave nowhere to run—serving only to stir up a certain kind of despair.
 
 With Crusch on his back and both his once-a-day E.M.T. and E.M.M. already spent, Subaru was running on fumes and had no way to deal with this—
 
-“Dammit all!”
+“Shiiit!”
 
-A rough curse spat out, followed immediately by a thick, viscous splash.
+The curse was roughly spat out, and the next thing he heard was a thick, viscous splash.
 
-At the edge of his vision, Lachins—who had been right beside him—was gone. Just as shocked as Subaru by the clown mask’s sudden appearance, he had reacted to the oncoming flames faster than Subaru had. Without hesitation, he had dived headfirst into the only escape route available: the sewage channel running beside the walkway.
+At the edge of his vision, Lachins—who had been right beside him—was gone. Just as shocked as Subaru by the clown mask’s sudden appearance, he had reacted to the oncoming flames faster than Subaru had. —Without hesitation, he had dived headfirst into the only escape route available: the sewage channel running beside the walkway.
 
 “Subaru! Betty and you should—”
 
@@ -26,7 +26,7 @@ At the edge of his vision, Lachins—who had been right beside him—was gone. J
 
 Seeing Lachins’s split-second decision, Beatrice grabbed the hem of Subaru’s tracksuit. With all the meager strength of her tiny frame, she tried to tug him down into the sewage with her.
 
-Subaru, however, planted his feet and resisted her pull. Caught off guard, Beatrice’s voice cracked with a “Subaru?!”, but—
+Subaru, however, planted his feet and resisted her pull. At that unexpected reaction, Beatrice’s voice cracked with a “Subaru?!”, but—
 
 “Trust me, Beatrice.”
 
@@ -36,11 +36,11 @@ Eyes wide, Beatrice stared at Subaru in stunned silence as he said it with absol
 
 Before she could say a word, the mass of flame closed right in front of their faces.
 
-Its overwhelming firepower should have burned Subaru and Beatrice to ashes where they stood, along with Crusch on his back—yet it did not.
+Its overwhelming firepower mercilessly burned Subaru and Beatrice to ashes where they stood, along with Crusch on his back—except it didn’t.
 
 “—!”
 
-The fire rushed in, searing his skin, as if about to boil every drop of moisture from his body at once—and then, just as the heat wave seemed ready to singe Subaru’s bangs, it vanished in an instant.
+The fire closed in, searing his skin and boiling away every drop of moisture in his body at once. —Or so it felt; then, just as that heat wave began to singe Subaru’s bangs, it abruptly vanished.
 
 Like a magic trick, as though someone had hidden the sun right before his eyes, the brightness in the sewer dropped away all at once. All that remained were the lamps in their hands, the faint glow of the lagmite ore shards scattered on the walkway, and the sewer air still hot and scorched from the vanished flames.
 
@@ -54,7 +54,7 @@ Like a magic trick, as though someone had hidden the sun right before his eyes, 
 
 Floating in the hazy gloom was the clown mask’s white face.
 
-Tilting his head, tilting his mask, Clown Mask wore a baffled expression—in fact, at some point he had swapped out the blatantly villainous mask he’d first shown for a different one, now stuck to his face with X-marks where the eyes should be.
+Tilting his head, tilting his mask, Clown Mask wore a baffled expression—and literally so: at some point he had swapped out the blatantly villainous mask he’d first shown, and the one now stuck to his face had a different expression, with X-marks for eyes.
 
 Irritated by the childish stunt, Subaru blew his singed bangs out of his eyes and said,
 
@@ -64,9 +64,9 @@ Irritated by the childish stunt, Subaru blew his singed bangs out of his eyes an
 
 “…Still, I won the bet.”
 
-“What a confident guy! Wouldn’t expect less from a Royal Selection candidate’s First Knight! Up till now, all the way to here, that’s how you’ve carved your path forward—trusting your own judgment and insight! Amazing, splendid, I’m in awe! Downright enviable!”
+“What a confident guy! Wouldn’t expect less from a Royal Selection candidate’s First Knight! Up till now, all the way to here, that’s how you’ve carved your path forward—trusting your own decisiveness and insight! Amazing, splendid, I’m in awe! Downright enviable!”
 
-Loudly singing his praises in a voice that clearly didn’t respect Subaru one bit, Clown Mask clapped his hands with theatrical gusto. As the sharp, echoing applause rang hollowly through the sewer, Subaru gritted his teeth and took the insults dressed up as flattery in silence.
+Loudly singing his praises in a voice that clearly didn’t respect Subaru one bit, Clown Mask clapped his hands with theatrical gusto. As the loud, air-splitting applause rang hollowly through the sewer, Subaru gritted his teeth and took the insults dressed up as flattery in silence.
 
 It was all to avoid provoking the guy unnecessarily, and yet—
 
@@ -74,7 +74,7 @@ It was all to avoid provoking the guy unnecessarily, and yet—
 
 In place of Subaru, who had held his tongue, Beatrice glared daggers at the man and snapped back. At that, Clown Mask clapped a hand to his head with a “Taha!”
 
-“How devoted, how full of love! A spirit and her contractor really are a lock and key snapped tight together. Neither one can stand without the other. And thaaat’s why! Bonds can be medicine—or poison!”
+“How devoted, how full of love! A spirit and her contractor really are a lock and key snapped tight together. Neither one can stand without the other. And thaaat’s why! Bonds can be poison or mediciiine!”
 
 “There is no reasoning with this one, in fact… That loathsome manner reminds me of a Sin Archbishop, I suppose.”
 
@@ -92,7 +92,7 @@ Being treated like a Sin Archbishop weighed that heavily on Subaru’s mind.
 
 “Me, a Sin Archbishop…”
 
-“Even absurd, malicious rumors have their limits, in fact. If that were true, what would that make of Subaru thrashing the Witch Cult time and again, I suppose? Would they call it infighting among comrades, in fact?”
+“There is a limit even to absurd, groundless suspicion, in fact. If that were true, what would that make all the times Subaru has thrashed the Witch Cult, I suppose? Would they call it infighting among comrades, in fact?”
 
 “Whooo knows—dunno, can’t tell, couldn’t care less! Maybe nobody cares about the truth at all, and someone just wants to spin whatever story suits them best, dress it up to their liking, and spread it around to come out ahead. People like that… really piss you off, don’t they?”
 
@@ -110,11 +110,11 @@ Not only was he being hunted by Kingdom soldiers, he was being branded a Sin Arc
 
 Focusing solely on the Clown Mask in front of him brought one obvious question to the fore.
 
-The man’s objective was to secure Crusch. Yet he wasn’t allied with the Kingdom soldiers. Naturally, that pointed to him being in league with whoever had framed Subaru and the others.
+The man’s objective was to secure Crusch. Yet he wasn’t allied with the Kingdom soldiers. —That being so, the natural guess was that he was in league with whoever had framed Subaru and the others.
 
 Honestly, even setting Crusch aside, Subaru and Beatrice running on empty stood no chance in a straight fight against someone who could sling magic on that level.
 
-He had to draw out information, buy time, and find an opening—right then.
+He had to somehow draw out information, buy time, and find an opening—and that was when it happened.
 
 “—? Hey, what’s that?”
 
@@ -128,7 +128,7 @@ That blinking light rang a bell for Subaru.
 
 “Don’t tell me—is that a Conversation Mirror?”
 
-“Ahh! Eee! Ooo! No way, no how, not a chance! Let me tell you something! Even if my belly’s flashing like a lantern, it’s not gonna change your fate one—”
+“Ahh! Eee! Ooo! No way, no how, not a chance! Let me tell you something! Even if my belly’s flashing away, it’s not gonna change your fates one—”
 
 “The light is growing brighter, I suppose. It must be quite an urgent matter, in fact.”
 
@@ -138,17 +138,17 @@ Spitting the words out in a flurry, Clown Mask turned his back on Subaru and Bea
 
 Facing away, Clown Mask rummaged inside his robe and pulled out something—most likely a Conversation Mirror—and began talking to someone through it.
 
-Even turning a completely defenseless back, he clearly didn’t see them as a threat. Nothing could have been more infuriating, and yet—
+Even with his defenseless back turned to them, the likes of Subaru and Beatrice were no threat. It was as if he were telling them just that, and nothing could have been more infuriating, and yet—
 
 “Now’s our only shot. Oi, pull me up…!”
 
-Just as Subaru steeled himself to make a move, a hushed voice hit his ears.
+Just as Subaru inched forward, having decided only that he had to move, a hushed voice hit his ears.
 
 Glancing toward the sound, he looked down into the sewage flowing right beside them—where Lachins was floating with just his head poking above the black water.
 
 “Dick! You’ve been in the sewage this whole time?!”
 
-“I didn’t wanna draw that bastard’s attention by climbing out early! Plus there’s a chain sunk down here, and it’s tangled around my leg so I can’t get up…”
+“I didn’t wanna do something careless and draw that bastard’s attention! Plus there’s a chain sunk down here, and it’s tangled around my leg so I can’t get up…”
 
 “If you had drowned like that, it would have been the worst possible way to die, I suppose.”
 
@@ -156,11 +156,11 @@ Glancing toward the sound, he looked down into the sewage flowing right beside t
 
 At Lachins’s plea from the water, Subaru hesitated for a split second.
 
-Of course he wanted to help haul him out, but with Crusch on his back, both of Subaru’s hands were full. That meant relying on Beatrice, and it was doubtful her light frame and tiny arms could pull Lachins out. If anything, they’d just end up with one more sewage victim.
+Of course he wanted to help haul him out, but with Crusch on his back, both of Subaru’s hands were full. That meant relying on Beatrice, and it was doubtful her light frame and tiny arms could pull Lachins out. If anything, they might just end up with one more sewage victim.
 
 In that case, maybe he could use Murak’s gravity manipulation and simultaneously look for a breakthrough—
 
-“Gah, damn it all, son of a bitch! I’m doing my job right! Sure, I’m a little flashy and I won’t say I never improvise, but I’m not ignoring orders or going off-script—don’t make it sound so awful!”
+“Gah, damn it all, son of a bitch! I’m doing my job right! Sure, I’m a little flashy and I won’t say I never act on my own, but I’m not ignoring orders or going off-script—don’t make it sound so awful!”
 
 “—!”
 
@@ -178,7 +178,7 @@ Turning back around with a sighing slump of his shoulders, Clown Mask suddenly t
 
 As already noted, Subaru’s hands were occupied with Crusch. So it was Beatrice, throwing both hands out in a panic, who caught the mirror as it traced a gentle arc through the air.
 
-“I nearly dropped it, I suppose! What are you thinking…?”
+“I-I nearly dropped it, I suppose! What are you thinking…?”
 
 “The one on the other side of that mirror says they want to talk with you, exchange a few words with you!”
 
@@ -194,13 +194,13 @@ Floating on the mirror’s surface was the image of the person Clown Mask had be
 
 “————”
 
-Seeing the face reflected in the mirror as she spoke, Subaru had no idea how to react.
+At those words, and at the sight of the person shown in the mirror, Subaru had no idea how to react.
 
 He had never in a million years expected the person appearing in the Conversation Mirror handed over by Clown Mask to be a young-looking girl.
 
 She wasn’t anyone he knew. Her age looked to be a year or two younger than Subaru.
 
-She had long, glossy navy-blue hair tied high on both sides, and large, round golden eyes that commanded attention. Framed inside the narrow border of the mirror, the girl’s neat features carried a faintly uncertain air; she wore a crisp white shirt finished at the collar with a neat slim tie under a jet-black jacket—a black suit prioritizing practicality over flair, from which she gazed back through the glass.
+She had long, glossy navy-blue hair tied high on both sides, and large, round golden eyes that commanded attention. Framed inside the narrow border of the mirror, the girl’s well-formed features carried a faintly uncertain air; a crisp, slim tie adorned the collar of her white shirt, and over it she wore a jet-black jacket—dressed in a black suit that prized practicality over flair, she gazed back at them through the mirror.
 
 The sheer disconnect between the girl’s earnest gaze and the situation threw Subaru completely off balance.
 
@@ -236,13 +236,13 @@ And judging by her next words, she knew it herself from facing the mirror every 
 
 “You really don’t mince words, do you. …Aren’t you scared?”
 
-“Course I am. Still, a crisis right in front of my face is better than the alternative. Way better than fumbling around while it rolls somewhere out of my reach.”
+“Course I am. Still, if the crisis is right here in my hands, that’s not so bad. Way better than it rolling off somewhere out of my reach while I’m fumbling around.”
 
 “—. Once again, I’m truly sorry. Black Hound meddling with you like that was because of our own misstep, and because he was looking out for me.”
 
 “Feels like I’m getting painted as some selfish, self-centered jerk here, kuhahahaha!”
 
-While White Sheep apologized for her comrade’s blunder, the masked Black Hound played dumb in the most literal sense.
+While White Sheep apologized for her comrade’s blunder, the masked Black Hound turned a blank face to it all, in the most literal sense.
 
 Ignoring Black Hound, who wasn’t worth covering for, the girl’s gaze shifted inside the mirror—a sign that her attention had turned to Subaru’s back, visible from White Sheep’s angle.
 
@@ -264,7 +264,7 @@ Defying Subaru’s expectation, however, White Sheep looked puzzled and echoed, 
 
 “Yes. We need that power. —For the fight against the Beloved Children.”
 
-She spoke that unfamiliar name with fierce determination and resolve.
+She spoke that unfamiliar term with fierce determination and resolve.
 
 ***
 
@@ -274,13 +274,13 @@ White Sheep had said they needed Crusch’s Divine Protection for that fight.
 
 Hearing that their aim in securing Crusch had nothing to do with the Dragon Eye residing in her left eye, Subaru felt the conversation’s focus slipping past him.
 
-He hadn’t even imagined having a completely unknown enemy dangled in front of him right here.
+For that matter, he had never imagined having a completely unknown enemy dangled in front of him right here.
 
 “My head’s starting to spin all over again… What are these ‘Beloved Children’?”
 
 “Our enemies. And probably yours as well, Natsuki Subaru-san…”
 
-“…Can I take that to mean they’re tied to the mess going on right now?”
+“…Can I take that to mean they’re tied to the tight spot we’re in right now?”
 
 “—Yes. They’re the ones pulling the strings behind the current chaos in the Royal Capital.”
 
@@ -294,13 +294,13 @@ Except—
 
 “N-no, um, the Royal Capital is pretty tense right now, and without someone as capable as Black Hound, even walking around carelessly is dangerous, so…”
 
-“Pluuus, the guy I tailed by pure, total coincidence just happened to hit the jackpot—it’s not like I was picked to be the negotiator! So don’t go blaming White Sheep for it, all right? You hear me?”
+“Pluuus, the guy I tailed just happened, by pure coincidence, to be the winning ticket—it’s nooot like I was picked to be the negotiator! So don’t go blaming White Sheep for it, all right? You two hear me?”
 
 “How can you act so high and mighty about that, in fact? Do not tell me you meant that as a defense of her, I suppose? If so, it is not taste you lack, but an understanding of the human heart, in fact.”
 
 “Kuhahahaha, you little pipsqueak in a gutter-stinking dress! Shall I shut and seal that little mouth of yours?”
 
-Thanks to that massive fireball meant to intimidate them and his behavior since, Beatrice’s hostility toward Black Hound ran deep. Combined with Black Hound’s mocking retort, Subaru couldn’t muster a shred of goodwill for the man either.
+Thanks to that massive fireball meant to intimidate them and his words and conduct, Beatrice’s hostility toward Black Hound ran deep. And what with Black Hound’s mocking retort, he was someone Subaru couldn’t muster a shred of goodwill for either.
 
 On top of that, something in what Black Hound had just said caught Subaru’s ear.
 
@@ -314,23 +314,23 @@ On top of that, something in what Black Hound had just said caught Subaru’s ea
 
 Following Black Hound’s gaze as he swayed his hips side to side, Subaru looked toward the sewage channel just as Lachins—still left completely abandoned there—roared at them.
 
-On Felt’s orders, Lachins had used his knowledge of the Capital’s underbelly to find Subaru and Beatrice, which was a huge score—only for Black Hound and his side to ride his coattails. Not that it dimmed Subaru’s gratitude toward Lachins by more than a tiny sliver.
+On Felt’s orders, Lachins had used his knowledge of the Capital’s underbelly to find Subaru and Beatrice, which was a huge score—but it seemed Black Hound and his side had taken advantage of that. Not that it dimmed Subaru’s gratitude toward Lachins by more than a tiny sliver.
 
 “Can’t leave him treading water forever. Mind if I haul him out?”
 
 “Haul him ooout? A guy soaked in filthy, stinking muck like that? Leaving him sunk just like that, right as he is, would keep this talk way more sanitary, if you ask me.”
 
-“…Black Hound, if we caused someone trouble…”
+“…Black Hound, if you’ve caused someone trouble…”
 
-“Fine, fiiine! Maybe I bear just a tiny little bit of responsibility for him jumping in. Maybe I did think, just a tiny, teeny fraction, that if only the Duchess on his back dropped off and everybody else got charred black, it’d save a whole lot of hassle.”
+“Fine, fiiine! Maybe I bear just a tiny little bit of responsibility for him jumping in. Maybe I did think, just a tiny, teeny fraction, that if only the piggybacked Duchess got dropped and everybody else got charred black, it’d save a whole lot of hassle.”
 
 “Before you ruin our impression of you any further with that wretched mouth, get moving at once, I suppose.”
 
-Black Hound’s unnecessary remarks were wrecking whatever goodwill the reasonable White Sheep had earned. Now that the true intent behind his warning fireball was out in the open, his danger rating had only climbed higher.
+Black Hound’s unnecessary remarks were wrecking whatever goodwill the comparatively reasonable White Sheep had earned. Now that the true intent behind his warning fireball was out in the open, his danger rating had only climbed higher.
 
 Keeping that in mind, Subaru and Beatrice stepped back a pace, watching warily as Black Hound reached a hand down toward Lachins in the sewage.
 
-Against a mage of his caliber, him merely taking his eyes off them was no reason to let their guard down.
+Against a mage of his caliber, the mere fact that he had taken his eyes off them was no reason to relax.
 
 And that vigilance on Subaru and Beatrice’s part—
 
@@ -338,7 +338,7 @@ And that vigilance on Subaru and Beatrice’s part—
 
 —proved useful not against Black Hound, who was crouching by the water’s edge, but in noticing a different anomaly altogether.
 
-*Crack.* Somewhere nearby came a sound like a fingernail scoring thin porcelain. Instinctively, Subaru’s eyes snapped toward it. Deeper down the sewer, illuminated by the faint glow of the lagmite ore Lachins had tossed at Black Hound’s feet and left behind, someone’s silhouette stood out in the dark.
+*Crack.* Somewhere nearby came a sound like a fingernail scoring thin porcelain. Instinctively, Subaru’s eyes snapped toward it. —Deeper down the sewer, illuminated by the faint glow of the lagmite ore Lachins had tossed at Black Hound’s feet and left behind, someone’s silhouette stood out in the dark.
 
 “————”
 
@@ -356,7 +356,7 @@ One arm hung limp at her side, while between the fingers of her left hand, raise
 
 At the terrifying phenomenon, Lachins—just reaching for Black Hound’s hand—cried out.
 
-The racing fissures didn’t stop at the floor. They climbed the walls, spread across the ceiling, leaping from one grimy sewer stone to the next and turning the ancient, damp stonework supporting the Royal Capital’s foundations a cloudy, opaque white.
+The racing fissures didn’t stop at the floor. They climbed the walls, spread across the ceiling, leaping from one grimy sewer stone to the next and turning the ancient, damp framework supporting the Royal Capital’s foundations a cloudy, opaque white.
 
 It looked as though everything in sight were being turned into glass.
 
@@ -382,7 +382,7 @@ Black Hound clicked his tongue loudly.
 
 At the name Black Hound spat out, both Subaru and White Sheep on the other side of the mirror gasped.
 
-The woman called Clarissa didn’t answer. Instead, from a small pouch held in her lowered hand, she pinched out another tiny fragment. It looked like a pebble.
+The woman called Clarissa didn’t answer. Instead, from a small pouch held in her lowered hand, she pinched out another tiny fragment. A pebble, it looked like.
 
 “Wait, wait, wait, wait—don’t you dare do that in here—”
 
@@ -418,7 +418,7 @@ Having ridden Beatrice’s coattails to escape the cave-in, Black Hound yelled w
 
 It hurtled straight for Clarissa in the gloom—yet the instant another light *snap* rang out, the airborne stones shattered in midair, turning to dust before they ever reached her.
 
-“Is breaking those stones how it works?”
+“Does breaking those stones have something to do with it?”
 
 Straining his eyes at Clarissa’s movements, watching the crushed stone powder sift from her left hand, Subaru deduced that the gesture itself held the key to that unnatural destruction.
 
@@ -426,11 +426,11 @@ And that the pouch in Clarissa’s hand still held plenty more pebbles for it.
 
 “Hey, use fire! If it doesn’t have a physical form, she shouldn’t be able to break it to stop it!”
 
-“Good point, makes total sense, too bad! Already used fire—it’s not in my hand anymore!”
+“Good point, makes total sense, too bad! Already played my fire—that card’s not in my hand anymore!”
 
 “Huh?! —Wait, oh crap!”
 
-As Subaru reeled at Black Hound’s nonsensical refusal, Clarissa smoothly pinched out the next pebble with motions like a solemn ritual.
+As Subaru reeled at Black Hound’s nonsensical refusal, Clarissa smoothly pinched out the next pebble with motions like those of a sacred ritual.
 
 The floor and walls all around them were already on the verge of collapse; if Clarissa broke that fragment, this whole stretch of sewer might shatter all at once.
 
@@ -452,17 +452,17 @@ Hauling it up from the bottom coated in black sludge, Lachins yelled at the top 
 
 The sudden lesson in sewer engineering sent a jolt of electricity down Subaru’s spine.
 
-A settling tank, brimming with rotting sludge—meaning the worst possible thing—
+A settling tank; what had collected in it was rotting sludge; and that meant the worst of all possibilities—
 
 “Are you serious, man…?!”
 
 “Heh! Catch on quick, don’tcha!”
 
-Drenched in filth, hair plastered to his forehead, looking an absolute mess, Lachins nevertheless grinned with his wild, white-ringed eyes shining bright at Subaru for reaching the same conclusion—and yanked the chain with everything he had.
+Drenched in filth, hair plastered to his forehead, looking an absolute mess, with only his wild, white-ringed eyes blazing bright, Lachins grinned at Subaru for reaching the same conclusion and yanked with everything he had.
 
 Rusted and caked in muck, the chain gave a dull clank—followed by a heavy *creak* from beneath the water.
 
-As if answering the sound, bubbles rose along the water’s edge. Small and sparse at first, they rapidly multiplied until the black surface boiled furiously. In an instant, the sewer air—already foul—was overwhelmed by the stench of rotten eggs.
+As if answering the sound, bubbles rose along the water’s edge. Small and sparse at first, they rapidly multiplied until the black surface boiled furiously. —In that instant, the sewer air—already foul—was overwhelmed by the stench of rotten eggs.
 
 Subaru understood Lachins’s play.
 
@@ -470,13 +470,13 @@ There was no time to hesitate.
 
 “Crusch-san—”
 
-Conscious of Crusch sleeping on his back, Subaru wavered for a heartbeat. Thinking about what came next, leaving her unconscious like this was far too dangerous.
+Conscious of Crusch sleeping on his back, Subaru wavered for a heartbeat. Considering what they were about to do, it was far too dangerous for her in her unconscious state.
 
-In that instant of hesitation, Black Hound moved. —Subaru was shoved hard from behind.
+In that instant of hesitation, Black Hound moved. —Out of nowhere, Subaru was sent flying with a shove.
 
-“Hey—!”
+“You—!”
 
-“Better this than getting tossed around and cracked apart!”
+“This beats throwing stuff and flinging stuff just to have it cracked!”
 
 With those words, Black Hound hurled himself straight into the sewage, dragging Subaru, Crusch, and Beatrice right along with him. Just before they hit the surface—blackness suddenly enveloped Subaru’s vision, and the expected splash of filthy water never came.
 
@@ -500,9 +500,9 @@ They tumbled backward in a tangle. The instant after, the sphere sealed complete
 
 A tremor and a roar rumbled from beyond the thick earthen wall.
 
-Yet something far worse followed—
+But something greater still—
 
-“Blow to hell. —Goa.”
+“Get blown to hell. —Goa.”
 
 Still sprawled on top of Subaru, Lachins spat the words and snapped his fingers. Instantly, red light bloomed even through the earthen wall—and the sound and shockwave hit a beat later.
 
@@ -520,11 +520,11 @@ Spinning round and round in a violent blur, heaven and earth whirled as the subm
 
 What had been trapped in the settling tank was flammable gas brewed from massive amounts of sewage.
 
-Lachins had pulled the tank’s lid open, ignited the flood of gas that poured out, and blown the entire sewer—Clarissa included—sky-high. No, he couldn’t even tell what had happened to the sewer. He couldn’t see. Couldn’t hear. Couldn’t comprehend.
+Lachins had pulled the tank’s lid open, ignited the flood of gas that poured out, and blown the entire sewer sky-high, along with Clarissa, who had been targeting them. —No, Subaru couldn’t actually tell what had happened to the sewer. He couldn’t see. Couldn’t hear. Couldn’t comprehend.
 
 Tossed relentlessly by the churning water and the ricocheting earthen sphere, Subaru simply clung with all his might—holding tight, tighter, to the small familiar warmth in his arms and the person he had to protect.
 
-Clenching his teeth, he endured. That was all Subaru could do right now.
+Clenching his teeth, he endured. —That was all Subaru could do right now.
 
 “————”
 
@@ -538,7 +538,7 @@ Until his consciousness was swallowed by an unseen muddy torrent, he kept enduri
 
 Neither the stench of rotten eggs nor the filth-soaked reek of the sewer.
 
-What met his nose was the scent of alcohol and dry cloth. Air warmed without an open flame passed through his nostrils; taking a deep breath of that strangely clean air, he immediately choked.
+What met his nose was the scent of alcohol and dry cloth. Air warmed without an open flame passed through his nostrils; he took a deep breath of that strangely clean air—and choked.
 
 “Gah! Hack! Ack!”
 
@@ -562,9 +562,9 @@ As Subaru started to sit up, Beatrice’s small palm slapped squarely onto his f
 
 On the bed right beside his, Crusch was lying there too.
 
-“Crusch-san… thank goodness. She’s unhurt… right?”
+“Crusch-san… thank goodness. There’s nothing wrong with her… right?”
 
-“She is unhurt, as far as I have been told, in fact. However, she has not woken up once since then, I suppose. Even Betty cannot say how long the exhaustion from that eye will last, in fact.”
+“There is nothing wrong, as far as I have been told, in fact. However, she has not woken up once since then, I suppose. Even Betty cannot say how long the exhaustion from that eye will last, in fact.”
 
 “I see… Oh, Dick’s here too. What a relief.”
 
@@ -610,7 +610,7 @@ Hearing that voice, and seeing the man who stepped into view, Subaru gasped and 
 
 Because once again, Subaru knew the man who had appeared alongside White Sheep.
 
-“You’re… Russell-san?”
+“You’re… Russell… san?”
 
 The name Subaru faltered out belonged to someone he’d had dealings with long ago—a merchant he’d met right when the Royal Selection began, whom he’d petitioned to supply provisions for the battle against the White Whale right afterward; even if they hadn’t fought shoulder to shoulder on the battlefield, they were men who had faced the same enemy.
 
@@ -620,13 +620,13 @@ Standing right there was Russell Fellow, representative of the Royal Capital’s
 
 His mind spinning in utter confusion, Subaru could only stare blankly at Russell’s composed stance. Meeting Subaru’s gaze, the gentleman in the finely tailored suit smiled and gave a deep nod.
 
-For some reason, that smile sent a chill down Subaru’s spine. It felt like a smile carrying far too many schemes behind it for any ordinary merchant.
+For some reason, that smile sent a chill down Subaru’s spine. —It felt like a smile carrying far too many schemes behind it for any ordinary merchant.
 
-And Subaru’s chill hit the bull’s-eye.
+And that chill of Subaru’s proved right on the mark.
 
-“It is truly a stroke of good fortune to meet you like this, Natsuki-dono. In this unprecedented crisis facing the Kingdom, I would very much like to borrow your strength and insight.”
+“It is truly a stroke of good fortune to meet you like this, Natsuki-dono. In this unprecedented crisis facing the Kingdom, I would very much like you to lend us your strength and insight.”
 
-“An unprecedented crisis facing the Kingdom…?”
+“An unprecedented, massive pinch for the Kingdom…?”
 
 “Indeed.”
 

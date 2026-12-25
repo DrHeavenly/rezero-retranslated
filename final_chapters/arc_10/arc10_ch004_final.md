@@ -2,7 +2,7 @@
 
 “—Not a steam engine, a magic-stone engine. Development of something like that is urgently needed.”
 
-Holding the reins from the driver’s box and staring straight ahead, Natsuki Subaru declared as much. At his words, Beatrice—tucked snugly right onto his lap—knitted her brows.
+Holding the reins from the driver’s box and staring straight ahead, Natsuki Subaru declared as much. At his words, Beatrice—tucked snugly into his lap—knitted her brows.
 
 “…You’re spouting weird nonsense yet again, in fact. What in the world is a ‘magic-stone engine,’ I suppose?”
 
@@ -34,25 +34,25 @@ Even if she couldn’t picture a locomotive in detail, she had clearly grasped t
 
 The shock of Al’s betrayal still weighed heavily on them; partly to swallow it down, they had left the tower in almost forced high spirits—yet the road to the Royal Capital itself was a long one.
 
-After all, from the easternmost edge of the Kingdom of Lugunica to its westernmost, it meant crossing practically the entire kingdom.
+After all, going from the easternmost edge of the Kingdom of Lugunica to its westernmost meant crossing practically the entire kingdom.
 
 Even with a vigorous, top-notch earth dragon like Patrasche running for them, the journey would still take a considerable number of days, and the more keyed up they were, the more their impatience mounted.
 
-In that chafing state of mind, it was only half-unavoidable that a sort of escapism—mulling over new means of transportation—would drift across Subaru’s thoughts.
+With his mind in that chafing state, one could probably call it more or less unavoidable that a sort of escapism—mulling over new means of transportation—would drift across Subaru’s thoughts.
 
 “Seriously though, if we actually made a locomotive or a train, how much would it cut travel time down by…? No doubt it’d move faster than an earth dragon, and without needing to rest.”
 
-He had zero bandwidth for it right now, but once things settled down a little, he wondered if he ought to bring the idea to Roswaal and Otto in earnest.
+He had zero bandwidth for it right now, but he wondered if, once things had settled down a little more, he ought to bring the idea to Roswaal and Otto more seriously.
 
-The linked dragon carriages devised in the Empire came close in concept, yet even those still depended on the running power of earth dragons and other mounts, so a magic-stone engine ought to be far more practical.
+The linked dragon carriages devised in the Empire came close in concept, yet even those still depended on the running power of earth dragons and other mounts, so a magic-stone engine ought to have the edge in convenience.
 
 “If we pulled it off, I bet it’d blow Abel’s mind. Just picturing him grudgingly asking how we did it makes it feel worth doing.”
 
-“If magic stones are involved, Betty might be willing to lend her counsel, but I will not cooperate for a purpose as petty as showing up that Abel, in fact.”
+“If magic stones are involved, Betty might be able to lend her counsel, but I will not cooperate for a purpose as petty as showing up that Abel, in fact.”
 
 “Fair point. Seeing Abel eat crow is a pretty petty reason. Forget it, forget it.”
 
-Waving away the hazy image of Abel’s scowling face, Subaru rested his chin atop Beatrice’s head and let out a small sigh. Naturally, Beatrice became aware of the sigh above her head—and of the hard sensation pressing against the back of her skull: the black sphere hanging from Subaru’s neck.
+Waving away the hazy image of Abel’s scowling face, Subaru rested his chin atop Beatrice’s head and let out a small sigh. Naturally enough, that seemed to make Beatrice conscious of the sigh above her head, and then of the hard sensation against the back of it—the black sphere hanging from Subaru’s neck.
 
 “Subaru, that forbidden art—”
 
@@ -80,13 +80,13 @@ It wasn’t the sort of thing that simply weathered away with time; it made far 
 
 “It’s magic that interferes with another’s mind using dreams as a medium, in fact. That too is a type of forbidden art, and its practitioners were nearly wiped out, I suppose.”
 
-“Oh, there is totally a survivor of that! Interfering with people’s minds? Sounds like they just planted a convenient memory of ‘Yep, we wiped ’em all out!’ and let the real mastermind slip away!”
+“Oh, that’s totally the kind of thing where there’s a survivor! Interfering with people’s minds? I bet whoever was wiping them out just got a convenient memory of ‘Yep, we wiped ’em all out!’ planted in their heads and let the real target slip away!”
 
 “Y-You’re being far too pessimistic, in fact! …Ahem. In any case, I suppose, the approach Mother used when you and Emilia encountered her in the Tomb seems to apply the principles of Dream Arts, yet strictly speaking it is something different, so she shouldn’t be able to cross between the minds of the living the way one crosses dreams, in fact.”
 
 Subaru nodded along as Beatrice wagged a raised finger and delivered her adorable lecture.
 
-He didn’t grasp the finer mechanics, but apparently Echidna’s Castle of Dreams was anchored strictly to that special place, the Tomb, with no reach beyond it.
+He didn’t grasp the finer mechanics, but that Castle of Dreams of Echidna’s was anchored strictly to that special place, the Tomb, with no reach beyond it—or so it seemed.
 
 If so, that at least ruled out the worry that Echidna had been pulling all of this off by herself, though.
 
@@ -124,7 +124,7 @@ Regardless—
 
 The Witch Cult revered the Witch of Envy and held up the worship of her existence as their creed.
 
-Because that surface-level picture passed as common knowledge, it might have masked the fact that they were trying to erase the traces of every Witch besides the Witch of Envy.
+Because that surface-level picture passed as common knowledge, the fact that they were trying to erase the traces of every Witch besides the Witch of Envy might have been kept concealed.
 
 “Instead of hiding a tree in a forest, it’s hiding the Witches inside the Witch of Envy’s lore, huh. …Wait, if that’s true, then the one who created the Witch Cult—”
 
@@ -132,7 +132,7 @@ Because that surface-level picture passed as common knowledge, it might have mas
 
 Following the exact same line of thought as Subaru, Beatrice rejected the conclusion before he could voice it.
 
-Pursing her lips tight and staring straight ahead, Beatrice kept her expression out of Subaru’s sight. Yet what filled her words was far too fragile to call conviction—it was a frail prayer.
+Beatrice had pursed her lips tight and was facing forward, her expression hidden from Subaru’s view. Yet what filled her words was far too fragile to call conviction—it was a frail prayer.
 
 Logically speaking, she had to know Subaru’s reasoning added up.
 
@@ -166,9 +166,9 @@ And yet, Subaru’s impatience was about to be resolved by an unexpected means.
 
 It began—
 
-“—Good grief, I grew tired of waiting. So you’ve finally come back.”
+“—Good grief, I’m worn out from waiting. So you’ve finally come back.”
 
-—with the shock of arriving in Mirula, the post town just past the sea of sand, to be greeted by a bald giant waiting for them with arms thick as tree trunks folded across his chest: Old Man Rom.
+—with the shock of arriving in Mirula, the post town past the sea of sand, and being greeted by a bald giant waiting for them with arms thick as logs folded across his chest—Old Man Rom.
 
 ***
 
@@ -180,7 +180,7 @@ It began—
 
 Old Man Rom, the giant in question, answered Beatrice as she stared up closely at his massive frame. Hearing that, Subaru frowned at the bleak reality facing the Giant Clan.
 
-After all, if the sole survivor was an elderly man like Old Man Rom, there was no hope of descendants; extinction was all that remained. If the last survivor of the race had been young, maybe a thread of possibility would still have remained, yet—
+After all, if the sole survivor was someone as extremely elderly as Old Man Rom, there was no hope of descendants; extinction was all that remained. If the last survivor of the race had been young, maybe a thread of possibility would still have remained, yet—
 
 “Bah, a race dying out once its role is done makes sense enough. There’s no reason to keep the likes of the Giant Clan or the Oni Clan around in the ages to come. Let each live as they please and perish as they please… That’s about the size of it.”
 
@@ -190,7 +190,7 @@ After all, if the sole survivor was an elderly man like Old Man Rom, there was n
 
 As Subaru poked the inside of his cheek with his tongue to show his vexation, Old Man Rom smirked and clapped a huge palm onto his shoulder.
 
-Come to think of it, this was the first time Subaru had held a proper conversation with Old Man Rom since the day the Royal Selection was announced, when they had schemed together on how to sneak into the castle.
+In fact, this was the first time Subaru had held a proper conversation with Old Man Rom since the very day the Royal Selection was declared open, when they had schemed together on how to sneak into the castle.
 
 He had heard Rom was serving as the brains in Felt’s camp, and finally trading words with him face-to-face after so long made it actually sink in.
 
@@ -212,15 +212,15 @@ There was no way he had—Reinhard had such an overwhelming presence that even i
 
 At Subaru’s remark, Reinhard gave a wry smile and shrugged.
 
-“Fortunately, I have had no such occasion thus far. Not that it does not weigh on me in its own way—for one cannot undo one’s own deeds.”
+“Fortunately, I have had no such occasion thus far. That is not to say it never weighs on me in its own way—for one cannot undo one’s own deeds.”
 
-As he spoke, Reinhard’s gaze flicked briefly behind Subaru—to where Garfiel stood in imposing stillness.
+As he spoke, Reinhard’s gaze flicked briefly behind Subaru—to where Garfiel stood tall and imposing.
 
 Barely having bothered with a greeting, Garfiel had his sharp emerald eyes trained silently on Reinhard. Meeting that gaze, Reinhard narrowed his own blue eyes slightly.
 
 “You appear to have grown considerably stronger since we last met. In such a short span of time, that is remarkable.”
 
-“Tch, real easy for ya to say. Over here I’ve been goin’ through hell over and over just to grind up my levels, and I still ain’t got a clue how damn deep your strength goes.”
+“Tch, real easy for ya to say. Over here I’ve been goin’ through hell over and over just to grind up my levels, and I’ve got less and less of a damn clue how deep your strength goes.”
 
 “Will you no longer challenge me as you did in Priestella?”
 
@@ -236,7 +236,7 @@ And Garfiel had thought all the way to that conclusion on his own, and held hims
 
 “Huh?! What the hell, Cap’n, stop pattin’ my head! I just said something pathetic about not bein’ able to win right now, didn’t I?! Ain’t no reason to praise me!”
 
-“There is, there is, there totally is! Hey, everybody, let’s praise Garfiel!”
+“There is, there is, there is, there is, there totally is! Hey, everybody, let’s praise Garfiel!”
 
 “G-Gaaawr!”
 
@@ -250,7 +250,7 @@ Once they had finished thoroughly doting on Garfiel—
 
 It was Petra, the most levelheaded member of their group, who properly brought up the main issue.
 
-Hands on her hips, playing the camp’s negotiator with all her might—looking at Petra’s small back filled Subaru with unexpected reassurance, warming his chest.
+Petra had her hands on her hips, playing the camp’s negotiator with all her might, and the sight of her small back filled Subaru with unexpected reassurance, warming his chest.
 
 Unbidden, he felt as though he were catching a glimpse of the lost loops—of just how desperately she had fought to bring Subaru back during the battle against Al.
 
@@ -284,7 +284,7 @@ Besides, Subaru was surprised himself. Not that he’d ever gotten the impressio
 
 Subaru shrugged at Old Man Rom’s half-obligatory warning.
 
-That whole insignia-theft uproar in the Royal Capital was tangled up in Roswaal’s scheming—having hired Elsa behind the scenes. And Elsa was tangled up with Meili standing right here, which meant the Emilia camp actually stood to get the worse stomachache if anyone went poking around.
+That whole insignia-theft uproar in the Royal Capital was tangled up with the scheming of Roswaal, who had hired Elsa behind the scenes. And Elsa was tangled up with Meili, who was standing right there, which meant the Emilia camp actually stood to get the worse stomachache if anyone went poking around.
 
 In the first place, Subaru couldn’t see Emilia bringing up Felt stealing her insignia now—especially not after they’d become friends.
 
@@ -294,7 +294,7 @@ In the first place, Subaru couldn’t see Emilia bringing up Felt stealing her i
 
 “Yeah. I like that version of Emilia-tan better too. Still…”
 
-The problem was that this very Emilia had been driven into a state of anxious unrest.
+The problem was the fact that this very Emilia had been driven to the point of being beside herself with worry.
 
 Wondering what on earth had happened in the Royal Capital, Subaru suddenly hit upon the possibility that he himself might be the cause of Emilia’s current distress.
 
@@ -314,7 +314,7 @@ A crisis shaking the very foundation of the Royal Selection sounded dire enough 
 
 Whether it was because Priscilla’s death had removed her from the Royal Selection candidates, or whether there was some other cause altogether, he couldn’t tell—
 
-“The camps will need to hold various discussions regarding this matter. So after I took it upon myself to fetch Rom-dono, who had remained in the domain, I came straight here to fetch you and the others as well.”
+“The camps will need to hold various discussions regarding this matter. So, having accepted the task of fetching Rom-dono, who had remained in the domain, I came straight on to fetch you and the others as well.”
 
 “Then you guys must be itching to get back to Felt in the Royal Capital as fast as possible too…”
 
@@ -330,7 +330,7 @@ Still—
 
 “We can’t exactly afford not to hear it. No time to waste—let’s talk while we move.”
 
-“Yes, let us do that. I too have an extraordinary number of things I wish to hear from your own lips—what happened in the Empire after we parted ways in Priestella, and whatever else you are able to share.”
+“Yes, let us do that. I too have an extraordinary number of things I wish to hear from your own lips—such as what happened in the Empire after we parted ways in Priestella—insofar as you are able to share them.”
 
 “There’s nothing I can’t tell you. I’ll give you the whole story. I’ve got plenty of things I wanna ask someone carrying a title as massive as the Sword Saint, too.”
 
@@ -338,7 +338,7 @@ Still—
 
 Exchanging nods, Subaru’s group and Reinhard’s reached an understanding.
 
-For Subaru, who had been chafing at the travel time badly enough to pine for a nonexistent locomotive, getting Reinhard’s help wasn’t just a stroke of luck—it was the Millennium Falcon.
+For Subaru, who had been chafing at the travel time badly enough to pine for a nonexistent locomotive, getting Reinhard’s help wasn’t just a ship turning up right when he needed to cross—it was the Millennium Falcon.
 
 And so, before they set off once more for the Royal Capital—
 
@@ -348,15 +348,15 @@ And so, before they set off once more for the Royal Capital—
 
 “You probably won’t get what I mean, but just hear me out.—Thanks.”
 
-Just as Subaru had predicted, Reinhard raised a brow, clearly bewildered by the sudden gratitude. Letting a smile tug at his lips at having caught the Sword Saint off guard, Subaru went on.
+Reinhard raised a brow at Subaru’s words of thanks, presumably not getting what they meant, just as he had been warned. Letting a smile tug at his lips at having caught the Sword Saint off guard, Subaru went on.
 
 “I don’t know the details myself, either, but I’ve got this rock-solid certainty that I put you through a ton of trouble. So—thank you.”
 
 “Nothing comes to mind, so I am rather at a loss as to how I should respond.”
 
-“Then just say, ‘You’re welcome.’”
+“Then just say something like, ‘*You’re welcome*.’”
 
-“Very well.—You’re welcome.”
+“Very well.—*You’re welcome.*”
 
 “Whoa, your pronunciation is insanely good.”
 
@@ -366,4 +366,4 @@ Since Reinhard had crossed a distance that normally took days in a single burst 
 
 “————”
 
-He never noticed Reinhard—one hand resting on the hilt of the sword at his hip—watching Subaru’s back with a searching, appraising gaze as he prepared to depart with his companions.
+As he went on preparing to depart with his companions, Subaru never noticed Reinhard, one hand resting on the hilt of the sword at his hip, watching his back with an appraising gaze.

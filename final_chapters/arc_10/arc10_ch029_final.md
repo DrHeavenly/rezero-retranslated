@@ -4,7 +4,7 @@
 
 Beneath the blazing chandeliers suspended from the ceiling, the graceful strains of stringed instruments filled the great hall, where guests clad in colorful formal attire chatted cheerfully with goblets in hand.
 
-Held in the opened grand hall of the manor belonging to Viscount Disken Moreau, the lord who governed the surrounding region, the evening banquet brimmed with the voices of a great many guests and bore every sign of a splendid success.
+The evening banquet, held in the great hall that Viscount Disken Moreau, the lord who governed the surrounding region, had thrown open at his manor, brimmed with the voices of a great many guests and bore every sign of a splendid success.
 
 The guests included nobles on close terms with Viscount Moreau, merchants with major trade routes through the domain, and notables whose influence spanned multiple villages—a roster lacking nothing in stature.
 
@@ -20,11 +20,11 @@ Viscount Disken Moreau had recently made sweeping changes to the way he governed
 
 Previously, Viscount Moreau had been conservative—to put it less kindly, timid by nature and fearful of change. Over the past few months, however, he had departed from his old attachment to the status quo, launching several major undertakings that drew in the influential figures around him.
 
-Past fifty, content to enjoy fine wine and good food while guarding his comfortable seat—so people had once mocked his way of life. This transformation, so drastic it seemed a lie, had been warmly welcomed by all those who profited from it.
+Past fifty, enjoy fine wine and good food, and guard his comfortable seat—that, people used to scoff, was Viscount Moreau’s art of getting by in the world. The change in him, which made such mockery hard to believe now, had been warmly welcomed by all those who profited from it.
 
-Tonight’s banquet, too, had been hosted under the pretext of inviting those who had profited from his most recent major venture and expressing unstinting gratitude for their cooperation.
+Tonight’s banquet, too, had been hosted under the pretext of inviting those who had profited from his most recent major deal and expressing unstinting gratitude for their cooperation.
 
-Having left middle age behind and now nearing his twilight years, Disken Moreau’s talent had finally blossomed in the truest sense. Such was the estimation of Viscount Moreau in this hall.
+Only now, having left middle age behind and nearing his twilight years, had Disken Moreau seen his talent blossom in the truest sense. Such was the estimation of Viscount Moreau in this hall.
 
 —For none of them had any way of knowing that Disken Moreau had been swapped out for someone else, his position stripped away root and branch.
 
@@ -38,25 +38,25 @@ By doing so, he carefully gauged just how far the *poison* had taken hold.
 
 *Poison*—not in the sense of having slipped a physically lethal toxin into anyone’s cup.
 
-Rather, the *poison* was himself—the impostor wearing Disken Moreau’s name and usurping his station. Slowly eating away at its host, reaching even for its life before it ever realized. *Poison* administered for that very purpose was now, he heard, spreading through every corner of the Kingdom.
+Rather, the *poison* was himself—the impostor wearing Disken Moreau’s name and usurping his station. It slowly ate away at its victim, laying hands even on their life before they ever noticed. *Poison* administered for that very purpose was now, he heard, spreading through every corner of the Kingdom.
 
 It was hearsay only because he himself did not know the full details of the plan to sow that *poison*. Yet he could hardly be the only one, and one could quietly sense its effects simply by observing the state of the realm.
 
 In all likelihood, the moment when the *poison* took effect in earnest was drawing near.
 
-For the sake of that coming hour, he had a duty to clear away every obstacle.—Which was precisely why the veteran retainers and servants who had dared to doubt what lay inside him, despite his appearance being identical in every respect, all had to disappear together.
+For the sake of that coming hour, he had a duty to clear away every obstacle.—Which was precisely why the veteran retainers and servants who had doubted whether what lay inside him was genuine, though he was identical in every outward respect, all had to disappear together.
 
 Invitations had been sent to them as well.
 
-Not to the glittering banquet unfolding before him, however, but instructing them to enter the annex through the rear service entrance under the pretext of an explanation and talks toward reconciliation.
+These, however, were not invitations to the glittering banquet unfolding before him; they instructed the recipients to enter the annex through the rear service entrance, under the pretext of an explanation and talks toward reconciliation.
 
 All of them had already arrived and been escorted down to the manor’s cellar. And by the time the orchestra finished its final piece, they would quietly depart the estate.—As corpses.
 
-The bodies were to be loaded onto a dragon carriage and staged to look like a bandit attack along the highway.
+The bodies were to be loaded onto a dragon carriage, and the scene staged to look as though bandits had attacked them along the highway.
 
-Having failed to mend relations with their lord, they had left the banquet in a huff. Afterward, the guests gathered here would offer words of comfort as “Viscount Moreau” plaintively lamented the breakdown of his talks with his retainers—and later learn of the tragedy that followed.
+Having failed to mend relations with their lord, they had left the banquet in a huff. After this, “Viscount Moreau” would plaintively lament that his talks with his retainers had broken down, and the guests gathered here would accept his words while offering comfort—and later learn of the tragedy that followed.
 
-Once tonight was over, all discord would vanish from this domain. It was his dearest duty as *poison*.
+Once tonight was over, all discord would vanish from this domain. It was his dearest wish as *poison*.
 
 Certain of this, the man calling himself “Viscount Moreau” returned a smile to the flattery of an approaching merchant.
 
@@ -74,9 +74,9 @@ Holding an open fan to her lips, the woman chatted amiably with an older noblewo
 
 If he recalled correctly, a young lady who had inherited a vast fortune from her suddenly deceased father—so the guest list had noted. Added at the last minute through a letter of introduction from another domain, she was one of the few unfamiliar faces at a gathering meant to be filled with allies.
 
-Standing beside her was her husband, a tall figure with deep green hair tied back in one bundle.
+Standing beside her was her husband, a tall figure with deep green hair tied back in a single tail.
 
-Dressed in formal attire that stopped short of ostentation, he wore an ornate longsword at his hip. Apparently hailing from a martial house, he carried the marks of disciplined training in his posture and gait, yet what drew the eye most was his face—specifically the eyepatch over his left eye, which made his handsome features all the more striking. He gave the impression that the very lack only heightened the beauty that remained, making them a well-matched pair who stood side by side without either outshining the other.
+Dressed in formal attire that stopped short of ostentation, he wore an ornate longsword at his hip. Apparently hailing from a martial house, he carried the marks of disciplined training in his posture and gait, yet what drew the eye most was his face—specifically the eyepatch over his left eye, which made his handsome features all the more striking. He gave the impression that the very lack only heightened the beauty that remained, and even beside his wife he did not suffer by comparison—they were a well-matched couple.
 
 “If you mean those two, I had the pleasure of speaking with them just a moment ago.”
 
@@ -86,9 +86,9 @@ Noticing where the lord was looking, a perfumed lady stepped into the conversati
 
 “It seems several others have taken an interest as well. Naturally, I am among them myself, though I felt it would be rather presumptuous to step ahead of our host, the viscount.”
 
-He met the lady’s mischievous glance and the merchant’s self-serving deference with a polite smile. Over the next little while, however, talk of the Schwarzes reached his ears again and again.
+He met the lady’s mischievous glance and the merchant’s bid for his gratitude with a polite smile. Over the next little while, however, talk of the Schwarzes reached his ears again and again.
 
-So much so that by the time the name had been firmly etched into “Viscount Moreau’s” mind—
+And so, just as the name had been firmly etched into “Viscount Moreau’s” mind as well—
 
 “—I am Natsumi Schwarz. Please do forgive the discourtesy of my belated greeting.”
 
@@ -108,7 +108,7 @@ Yet just as “Viscount Moreau” weighed which card to play, the husband cut hi
 
 Matching her husband’s slightly lowered tone, the wife broached the true subject.
 
-So the couple had thoroughly rehearsed how to steer the conversation. In that case, dancing around the point with roundabout pleasantries would only waste both sides’ time.
+So the couple had evidently talked through between them, and thoroughly, how to steer the conversation. In that case, dancing around the point with roundabout pleasantries would only waste both sides’ time.
 
 They would move to another room, talk business, and have the Schwarzes shoulder a share of “Viscount Moreau’s” duty to spread the *poison* as well.—His worries were vanishing, and his hand was growing stronger. What a fine day indeed.
 
@@ -118,9 +118,9 @@ Even “Viscount Moreau’s” guards were kept out of the parlor into which he 
 
 At any rate, separated from the bustle of the hall by a single thick door, “Viscount Moreau” was alone with the couple.
 
-“We heard that over the past several months, this domain has undergone remarkably vigorous changes—expanding the highways, building new markets. ‘Stagnation is the same as decline’—my father raised House Schwarz to believe that change and growth are the only path to prosperity.”
+“We heard that over the past several months, this domain has undergone remarkably vigorous changes—expanding the highways, building new markets. ‘Stagnation is the same as decline’—my father drilled into me that, for House Schwarz, change and growth are the very path to advancement.”
 
-Giving a wry smile at the wife’s words—spoken without hiding the glint of ambition befitting such a house motto—“Viscount Moreau” poured wine into three glasses by his own hand and took his seat. Leaving his own glass untouched, the husband picked up where his wife left off with “I hope you will not take offense,”
+Giving a wry smile at the wife’s words—spoken without hiding the glint of ambition befitting such a house motto—“Viscount Moreau” poured wine into three glasses with his own hands and took his seat. Leaving his own glass untouched, the husband picked up where his wife left off with “I hope you will not take offense,”
 
 “Like my wife, I sense real potential in the Moreau domain. To trust in that potential and take action ourselves, there are a few things I would like to confirm.”
 
@@ -134,7 +134,7 @@ At the mention of that topic, irritation toward those useless retainers welled u
 
 It was a nuisance that would be cleared away before the night was out, yet that did not dull his anger at those who got in his way—all the more so if they threatened to impede his recruitment of promising new prospects.
 
-“Merit and past service ought not to be weighed on the same scale, certainly, yet cutting loose those who have served you long is no easy decision. Surely there were some among them who had stood by your side since your youth.”
+“Past service and ability ought not to be weighed on the same scale, certainly, yet cutting loose those who have served you long is no easy decision. Surely there were some among them who had stood by your side since your youth.”
 
 So what he wanted to know was how he would be treated once negotiations succeeded and they became business partners.
 
@@ -144,13 +144,13 @@ An unnecessary worry. So long as someone remained useful, he would not go out of
 
 In any event, if it would put the Schwarzes’ doubts to rest, “Viscount Moreau” spoke with rising emotion of his memories with those retainers he had tearfully been forced to dismiss, and of their past service.
 
-None of those memories were fabrications; every single one had truly happened. Even when recounting the scar from a fall off an earth dragon, he could name the exact spot, the injury sustained, and the face and name of every servant involved.
+None of those memories were fabrications; every single one had truly happened. Take the story of the wound from a fall off an earth dragon: he could name where he had fallen, the injury sustained, and the face and name of every servant involved.
 
 Only by going that far could he fulfill his duty as *poison*, rather than a mere placebo.
 
 “—I see. I understand completely.”
 
-To “Viscount Moreau,” who had spoken through tears of his bond with his retainers, the husband nodded as if deeply impressed. His amber eyes flicked sideways toward his wife sitting beside him.
+To “Viscount Moreau,” who had spoken through tears of his bond with his retainers, the husband nodded as if deeply moved. His amber eye flicked sideways toward his wife sitting beside him.
 
 So the husband handled the negotiations while the wife held the final say? Still, after hearing everything up to this point, she ought to have no choice left but to nod in agreement—
 
@@ -186,7 +186,7 @@ Not that it would have mattered even if there had been a hundred or two hundred 
 
 The instant that crisp, ringing voice sounded, “Viscount Moreau’s” thoughts froze for a heartbeat.
 
-Locked still with the goblet raised to moisten his lips, “Viscount Moreau” watched the husband who had spoken reach up and pull off his eyepatch.
+Rigid, with the goblet still raised to moisten his lips, “Viscount Moreau” watched the husband who had spoken reach up and pull off his eyepatch.
 
 The left eye revealed beneath—it was a dazzling golden Dragon’s Eye.
 
@@ -198,15 +198,15 @@ With a sharp clatter, the small table flew up as a barrier between them—only t
 
 Taking the sole of a cleanly extended kick squarely in the chest, “Viscount Moreau” had the breath knocked out of him and went flying straight backward. Yet falling back and rolling was exactly what he wanted.
 
-Keeping his foes in sight, he drew the staff concealed behind the backrest of the settee he had been sitting on and leveled the magic-stone-set wand at the insolent couple—no, his mortal enemies.
+Keeping his foes in sight, he drew the staff concealed behind the backrest of the settee he had been sitting on and leveled the tip of the magic staff, set with a magic stone, at the insolent couple—no, his mortal enemies.
 
-“Viscount Moreau” knew full well that one bearing the Dragon’s Eye was an enemy to them, the *poison*. Holding nothing back, blades of wind swelled at the tip—
+“Viscount Moreau” knew full well that one bearing the Dragon’s Eye was an enemy to them, the *poison*. And so he held nothing back, and blades of wind swelled—
 
 “—E.M.T.!” “I suppose!”
 
 An explosive gale should have surged forth to tear his mortal foes to shreds.
 
-Instead, the wind blades meant to be loosed from the magic staff abruptly lost all potency, dissolving into harmless, formless, meaningless air. And at the very same instant that baffling phenomenon occurred, an even more baffling sight leaped into “Viscount Moreau’s” eyes.
+Instead, the wind blades meant to be loosed from the magic staff abruptly lost all potency, turning into something harmless, without meaning or form, and scattering. And at the very same instant that baffling phenomenon occurred, an even more baffling sight leaped into “Viscount Moreau’s” eyes.
 
 Natsumi Schwarz, standing behind the Dragon’s Eye—her voluminous skirt had flipped wide open, and out from beneath it stepped a young girl in a dress.
 
@@ -214,7 +214,7 @@ Had she truly been hiding under that skirt the entire time? Bewilderment seized 
 
 “Unfortunately, it seems you picked the wrong opponents.”
 
-With a flashing blade pressed to his throat, sealing his every move, “Viscount Moreau” stared as it was not the sword-wielding Dragon’s Eye who looked down in triumph, but—inexplicably—Natsumi Schwarz, standing beside a little girl.
+A flashing blade was pressed to “Viscount Moreau’s” neck, sealing his every move—yet it was not the sword-wielding Dragon’s Eye who gloated over him but, for some reason, Natsumi Schwarz, with a little girl at her side.
 
 ***
 
@@ -226,7 +226,7 @@ Only then, looking out over the people gathered in a tucked-away room on the man
 
 “I am truly relieved from the bottom of my heart that nothing happened to any of you…”
 
-“Hey, how much longer are you gonna stay in character?! You’re way too natural at it—is that seriously a knight’s special skill, huh?!”
+“Hey, how much longer are you gonna stay in character?! You’re way too natural at it—and that’s the special skill of a guy who’s supposed to be a knight, huh?!”
 
 Barking from the side at Subaru—still in full Natsumi Schwarz mode, pressing a handkerchief to his eyes to hold back tears of emotion—was Lachins, dressed in a server’s uniform.
 
@@ -234,7 +234,7 @@ Clad in black and white reminiscent of a bartender or waiter, his hair neatly st
 
 “Still, with a glare like yours, I understand how it feels. Ever since I was little, people around me have had all sorts of things to say about my eyes as well.”
 
-“Don’t lump me in with you on your own! We just happen to be stuck together. I don’t need some guy who happily cross-dresses as one of my pals.”
+“Don’t go lumping me in with you. We just happen to be stuck together. I don’t need some guy who happily cross-dresses as one of my pals.”
 
 “Are you sure you ought to say such things? There might well be a gentleman in your own camp who looks surprisingly good in women’s clothes, you know.”
 
@@ -242,21 +242,21 @@ Clad in black and white reminiscent of a bartender or waiter, his hair neatly st
 
 “—What? Were you just talking about me?”
 
-Mid-curse, Lachins’s lip twisted and his cheeks stiffened. Glancing back with his stark white-rimmed eyes, he saw the door to the adjoining room open and Ferris step through, dressed in the same server’s uniform.
+Lip curled and mid-curse, Lachins felt his cheeks stiffen. Glancing back with his stark white-rimmed eyes, he saw the door to another room open and Ferris step through, dressed in the same server’s uniform.
 
 Having shed his jacket and rolled up his shirtsleeves, Ferris wiped blood from his hands with a cloth while glaring at Lachins and, for some reason, Subaru.
 
 “Thank you for your hard work, Blue Snake. Are the injured all right?”
 
-“—Well, just barely. Only because Long Tongue-kun and the others stopped them right as the people gathered in the annex—all the inconvenient ones after the swap—were about to be executed together. Even so, the first one they picked came pretty close.”
+“—Well, just barely. The people gathered in the annex… the ones who were inconvenient after the swap were all about to be executed together, and it’s thanks to Long Tongue-kun and the others for putting a stop to it. Even so, it was touch and go for the one picked to be first, you know.”
 
-“He pulled through from that? Your magic’s still a monster as ever.”
+“He pulled through from that? Your magic’s as much of a monster as ever.”
 
-“I’ll take that as a compliment. Whenever Long Tongue-kun’s on the brink of death, this monster here will be sure to patch you right up.”
+“I’ll choose to take that as a compliment. When Long Tongue-kun’s on the brink of death, too, this monster here will be suuure to patch him right up.”
 
 Against the sharp-tongued Lachins, Ferris did not soften his own barbed wit one bit.
 
-Smiling wryly at the two of them—forever one step shy of getting along—Subaru watched relief spread across the anxious faces of the people gathered there: Disken Moreau’s old retainers, spared from execution. Hearing that their badly wounded comrade had survived, their own safety was finally starting to sink in.
+Smiling wryly at the two of them—forever one step shy of getting along—Subaru watched relief spread across the anxious faces of the people gathered there: Disken Moreau’s old retainers, spared from execution. Now that they had heard their badly wounded comrade had survived, their safety must finally have begun to sink in.
 
 Just then—
 
@@ -264,21 +264,21 @@ Just then—
 
 A booming laugh poured cold water over the room just as relief was bringing it together.
 
-Striding heavily across the floor and peering brazenly into the room was a tall young man with dark skin, unruly wheat-colored hair, and a bold, rugged build. Twisting features that would have looked dashing if composed into a deeply mocking grin, he lifted a bottle of liquor to his lips in high spirits.
+Striding heavily across the floor and peering brazenly into the room was a tall young man of bold, valiant looks, with dark skin and unruly wheat-colored hair. His face, which would likely have been ruggedly handsome had he kept it composed, was twisted in deep mockery as he drank in high spirits from the bottle of liquor in his hand.
 
-He was nominally wearing the same server’s uniform as Ferris and the others, yet his bearing and manner made it look like an entirely different outfit altogether—a strange thing to see.
+He was nominally wearing the same server’s uniform as Ferris and the others, yet his bearing and the way he talked made it look like an entirely different outfit—a strange thing to see.
 
 Of course, Subaru and his companions were used to his attitude and could shrug it off, but for people who had just escaped death moments ago, it was a bit much.
 
 “Honestly, Black Hound, what is that attitude? Saying something so inconsiderate to people who were just in terrible danger…”
 
-“Ooh, what’s this, a lecture? Buuut! Before you go complaining about my attitude, maybe take a look at your own getup hiding the truth, eh? Besides, on top of this and that and the other, I’m their honored lifesaver here. Don’t think I’ve got any reason to take lip from anyone, yeah?”
+“Ooh, what’s this, a lecture? Buuut! Before you go on about my attitude, it’s more a case of ‘Consider thine own guise, which hideth the truth,’ eh? Besides, on top of this and that and the other, I’m their honored lifesaver here. There’s nooo reason I should have to take lip from anyone, yeah?”
 
-“That’s a completely separate matter—”
+“This and that are separate matters…”
 
 “If you get to split things up however suits your logic, I’ll lump ’em together however suits mine. Go on, comfort ’em all you like. I’ll just pour for myself over here. Though if a pretty duchess wants to pour for me, I’m all for that too. Kuhahahaha!”
 
-When both sides were running on their own logic, there was only so hard one could press Black Hound—especially when he delivered results.
+Told that both sides were just going by their own logic, Subaru could not press Black Hound too hard—not when he delivered results.
 
 In truth, without his cooperation, they could never have kept casualties from the utterly heinous *replacement doll* affair at Viscount Disken Moreau’s manor down to zero.—No, even now, perhaps they could not truly say it was zero.
 
@@ -300,7 +300,7 @@ He had seemed mocking enough when hiding behind his mask and robe, yet taking th
 
 Be that as it may—
 
-“—Then our lord was nowhere to be found.”
+“—So our lord was nowhere to be found, then.”
 
 Facing the assembled group, one of the veteran retainers sitting in a chair let those words slip in a hoarse voice.
 
@@ -310,19 +310,19 @@ The rest of them surely shared the same anguish for their lord as the man who ha
 
 “…Long Tongue.”
 
-“Tch, sorry to tell you guys, but I checked not just the main house, the annex and the cellar too. And those two checked for hidden rooms and all that. Came up empty.”
+“Tch, sorry to tell you guys, but it wasn’t just this house, I checked the annex and the cellar too. And those two over there checked for hidden rooms and all that. But we came up empty.”
 
 “Then the master is…”
 
 Their suspicions had been proven true, and the real lord whose seat the impostor had stolen was nowhere to be seen. Despair and resignation began to cloud the old retainers’ faces.
 
-Subaru, however, spoke up with a firm “Wait,”
+Subaru, however, called out, “Wait,”
 
 “It is still too soon to give up. I tested the impostor myself.—About the story of the appas between Viscount Moreau and someone who used to work at this manor.”
 
-“You mean the story with my predecessor as steward? Wait, how could…”
+“You mean the story with my predecessor as steward? But that is…”
 
-“He is a collaborator of ours. And it was four days ago that he wrote a letter mentioning that matter… Yet that impostor answered it flawlessly. Isn’t that right, Jade Beauty?”
+“He is a collaborator of ours. And it was four days ago that he wrote a letter mentioning that matter… and to that, the impostor gave a flawless answer. Isn’t that right, Jade Beauty?”
 
 “It is. There was no lie in his words. They were not his own memories, yet the story itself was unquestionably true.—I see. So that is why you added an unplanned question.”
 
@@ -354,21 +354,21 @@ Under her sharp gaze, their voices trembled. “Why…?”
 
 “That may be, but…”
 
-“When the real Disken Moreau returns, if his domain lies in ruin, his people suffer, and nothing remains of what the viscount ought to protect, can that truly be called saving your lord?”
+“When the real Disken Moreau returns, if his domain lies in ruin, his people suffer, and nothing remains of what the viscount ought to protect, then that can hardly be called saving your lord in the true sense.”
 
 “————”
 
 As Crusch pressed on, the confusion and resistance that had first shown on the retainers’ faces began to give way to understanding and conviction, drawing them naturally to listen to her counsel.
 
-It was proof of the innate charisma she possessed—the gift of one born to be heard and to lead.
+It was proof of the innate charisma she possessed, the gift of one born to be heard and to lead—
 
-“From here on, your task is to maintain the domain as though nothing has changed since yesterday. Lest the enemy realize the impostor has been removed, govern by council and put out word that the viscount has fallen ill.—Guard his seat, the place he will return to, for the day your lord comes home.”
+“From here on, your task is to keep up the appearance of a domain no different from what it has been until today. Lest the enemy realize the impostor has been removed, govern by council and put out word that the viscount has fallen ill.—Guard his seat, the place he will return to, for the day your lord comes home.”
 
 Thinking of the weight carried by those words coming from Crusch, Subaru glanced at her profile.
 
 Facing the veteran retainers and delivering her crisp charge, her expression held no personal sentimentality. Yet she too was someone stripped of her place on false charges and hunted without respite.
 
-“Doing that again…”
+“There you go again…”
 
 Murmuring softly from behind was Ferris, who could not help harboring the fiercest, most impulsive feelings over Crusch’s plight. Yet those words did not reach Crusch as she stood before the loyalists, who slapped their own drawn cheeks and nodded deeply.
 
@@ -380,9 +380,9 @@ To the resolved words of the veteran retainer, Crusch too returned a deep nod.
 
 And then—
 
-“—Even should I shed every last drop of blood in my veins, I will cut out the rot festering in this Kingdom and lift this burden from your hearts.”
+“—Even should I shed every last drop of blood in my veins, I swear I will cut out the rot festering in this Kingdom and lift this burden from your hearts.”
 
-Though stripped of her station, she answered with a pride perhaps more fitting a Royal Selection candidate than anything else could ever be.
+Though stripped of her station, she answered with a pride that, perhaps, could not have been more fitting for a Royal Selection candidate.
 
 ***
 
@@ -394,15 +394,15 @@ Though stripped of her station, she answered with a pride perhaps more fitting a
 
 Bowing repeatedly and flushing shyly at Beatrice’s praise was White Sheep, who had played an especially large role in tonight’s operation.
 
-Instead of her usual black suit, she wore a pale blue evening gown for infiltrating the banquet. Slipping into the party as a guest alongside Subaru and Crusch’s Schwarz couple, she had put her natural warmth to work, deftly steering the other guests’ chatter so that the fake “Viscount Moreau” would take an interest in the Schwarzes.
+Instead of her usual black suit, she wore a pale blue evening gown for infiltrating the banquet. Slipping into the party as a guest alongside Subaru and Crusch’s Schwarz couple, she had apparently put her natural warmth to work, deftly steering the other guests’ chatter so that the fake “Viscount Moreau” would take an interest in the Schwarzes.
 
 “I mean, we did our best to pull it off smoothly too, of course, but White Sheep-chan’s competence never stops amazing me. You really saved our bacon.”
 
-“N-no, Subaru-san… I mean, Natsumi-san, it only succeeded because of you and the others! I hardly did anything special at all.”
+“N-no, Subaru-san… I mean, Natsumi-san, I think it only succeeded because of you and the others! I hardly did anything special at all.”
 
 “Saying you didn’t do much is a flat-out lie. And hey, I already took off the wig and washed off the makeup, so Subaru’s fine, not Natsumi. I don’t wanna go by Natsumi while I’m half-done.”
 
-“Uh, but you’re still wearing the dress… Ah, never mind. Yes, sir.”
+“Uh, but you’re still wearing the dress… Ah, never mind. Right.”
 
 Subaru tilted his head at White Sheep trailing off and swallowing whatever she had been about to say. Still, before he could press her on it, the fatigue of the tension finally breaking hit him all at once.
 
@@ -414,11 +414,11 @@ What had happened in that manor tonight would be kept under wraps, and until the
 
 However—
 
-“Just so you know, they’ve gotta realize it too. The odds that the enemy catches on and finishes off the real viscount.”
+“Just so you know, even those guys back there have gotta realize it. That the enemy could catch on and finish off the real viscount.”
 
 “Lachins…”
 
-“Don’t go getting all sappy about how they entrusted it to us, either. Like hell we can just keep piling other people’s baggage onto our backs. I’ve got my hands full enough with yours as it is.”
+“Don’t go getting all sappy about how they entrusted it to us anyway. Like hell we can just keep piling other people’s baggage onto our backs. I’ve got my hands full enough with yours as it is.”
 
 Against Lachins’s click of the tongue, Subaru had no comeback.
 
@@ -452,7 +452,7 @@ Standing in the doorway of the hunting lodge deep in the forest away from Moreau
 
 “Mgh, we’re still counted as mid-operation?”
 
-“At the very least, until you have changed out of that dress, transferred the captured impostor of Disken Moreau into custody, and we can confirm we have safely escaped this area.”
+“At the very least, until you have changed out of that dress, the captured false Disken Moreau has been transported, and we can judge we have safely escaped this area.”
 
 At Russell’s reply, cautious to a fault, Subaru scratched his cheek with a finger.
 
@@ -466,11 +466,11 @@ Having seen how their enemies moved, Subaru could hardly offer optimistic platit
 
 “Even though it did not affect the operation in the end, inserting an unnecessary exchange carried an exceedingly high risk of arousing the target’s suspicion. Kindly refrain from acting so thoughtlessly. Such conduct endangers all of us—which is to say, the Kingdom itself.”
 
-Narrowing his eyes, Russell delivered the warning in a quiet tone, drawing a low “Ugh” from Subaru.
+Narrowing his eyes, Russell delivered the warning in a quiet tone, drawing a small “Ugh” from Subaru.
 
 Honestly, he had gone off-script fully expecting that rebuke. It was Subaru himself who had asked the informant—Viscount Moreau’s former steward—to write the appa story into his letter in the first place.
 
-All of it had been because he wanted proof that when asked something the impostor didn’t know, he was contacting his source—the living, breathing real viscount—to get the answer.
+All of it had been because he wanted proof that when asked something the impostor didn’t know, he was contacting his source—the real viscount, who was being kept alive—to get the answer.
 
 And what that piece of information saved wasn’t something grand like the Kingdom of Lugunica that Russell prized—
 
@@ -482,11 +482,11 @@ More than anyone, she was the one Subaru’s unilateral gamble had dragged into 
 
 “Jade Beauty, are you saying you endorse his actions?”
 
-“If one prioritizes pure rationality, Gray Star’s unilateral act can hardly be praised. From the standpoint of a duchess, it was the wrong call.—However.”
+“If one prioritizes pure rationality, Gray Star’s unilateral act can hardly be praised. From the standpoint of a duchess, too, it could be called the wrong decision.—However.”
 
 “However?”
 
-“I am now a fugitive hunted by my own nation, stripped of my title as duchess. Moreover, speaking purely from personal bias, I find this man’s softness rather to my liking. You have my sympathies for the burden it places on you.”
+“I am now a fugitive hunted by my own nation, stripped of my title as duchess. Moreover, speaking from my own personal view, I even find this man’s softness to my liking. You have my sympathies for the burden it places on you.”
 
 “…I will take your opinion under advisement.”
 
@@ -496,11 +496,11 @@ At Crusch’s unabashed partiality toward Subaru, Russell rubbed the corners of 
 
 With that, Crusch stepped past Russell into the hunting lodge. Uninterested in the conversation, Black Hound had already gone inside, and White Sheep gave a hurried bow before darting in as well, likely to brew tea for everyone.
 
-“Hah, I get why you’d want to chew him out. So I don’t mind if you lay into him all you want. Still, idiot or not, he’s not dumb enough to pull a stunt like that without some kind of angle.”
+“Hah, I get why you’d want to chew him out. So I don’t mind if you lay into him all you want. Still, idiot or not, he’s probably not dumb enough to pull a stunt like that without figuring he had a shot.”
 
-Cackling at Subaru’s scolding, Lachins slung his shed jacket over his shoulder and walked into the lodge. Offering no reply to words that were hard to tell from comfort or sympathy, Russell glanced past Subaru toward Ferris.
+Cackling at Subaru for getting scolded, Lachins slung his shed jacket over his shoulder and walked into the lodge. Offering no reply to words that were hard to pin down as either appreciation or sympathy, Russell glanced past Subaru toward Ferris.
 
-“Blue Snake, inside as well, please. You may be tired.”
+“Blue Snake, inside as well, please. I realize you may be tired.”
 
 “Not really? Both the headcount and the wounds were way milder than the worst we’ve seen. If I got worn out over this much, I’d be useless at the Royal Capital’s healing clinic.”
 
@@ -510,15 +510,15 @@ Subaru knew full well he was doing his part to add to Russell’s stress, and ho
 
 “Probably just gonna rub him the wrong way, though.”
 
-“It can’t be helped, in fact. Such is the burden of those who stand at the top, I suppose. Emilia and Roswaal being free of that sort of torment is the oddity, in fact.”
+“It can’t be helped, in fact. Such is the duty of those who stand at the top, I suppose. Emilia and Roswaal being free of that sort of torment is the oddity, in fact.”
 
 “Maybe. Plus, if I’m totally honest with him, I feel like Russell-san’s just gonna get madder.”
 
 Even knowing Russell was meeting him halfway as far as he possibly could, Subaru still couldn’t stop himself from selfishly asking for more.
 
-Today’s gamble was the prime example—and Lachins might have said what he said, but—
+Today’s gamble was the prime example—and Lachins had been good enough to say what he did, but—
 
-“You didn’t actually have an angle, did you?”
+“You didn’t actually figure you had a shot, did you?”
 
 “Ferris…”
 
@@ -528,7 +528,7 @@ Today’s gamble was the prime example—and Lachins might have said what he sai
 
 “Gray Star-kun really knows how to get spoiled, huh.—I’m so jealous I can hardly stand it.”
 
-Hit with that sharp, un-cute glare delivered in an adorable voice, Subaru was left speechless.
+Hit with those words in an adorable voice and a glare whose sharpness was anything but adorable, Subaru was left speechless.
 
 Allowing no further reply, Ferris slipped past Subaru into the hunting lodge as well, leaving only Subaru and Beatrice outside.
 

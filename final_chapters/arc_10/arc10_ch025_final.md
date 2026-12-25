@@ -1,28 +1,28 @@
 # Chapter 25 — Longing to See You Smile
 
-—He had always imagined the day his mounting debts finally came due would arrive with a little more drama.
+—He had always imagined the day his mounting debts finally came due would arrive with more drama.
 
 “—Heinkel Astrea-dono, a summons has been issued for your appearance in the Royal Capital. We must ask you to accompany us.”
 
-Surrounded by knights in the white uniforms of the Kingdom’s Knights, Heinkel was sitting in the corner of a tavern in broad daylight with cheap liquor in hand, nursing a headache over how bleak his prospects looked.
+With those words, knights in the white uniforms of the Kingdom’s Knights surrounded Heinkel as he sat in the corner of a tavern in broad daylight, cheap liquor in hand, agonizing over how bleak his prospects looked.
 
-Knowing full well who he was and still calling on him to surrender—Heinkel felt genuine sympathy for the knights stuck doing a job nobody wanted.
+As the knights called on him to surrender, knowing full well who he was, Heinkel thought they had been stuck with a job they didn’t want, and sympathized with them from the bottom of his heart.
 
 “The Royal Capital, the Royal Capital, huh… Just what crime are you planning to haul me in for?”
 
 “Regrettably, we do not have the authority to disclose that. However, should you choose to resist…”
 
-A taut silence crept between the knights as the tension climbed.
+Inch by inch, the tension among the knights climbed.
 
-His breath reeked of liquor, yet the buzz hadn’t dulled his head. By Heinkel’s instincts, there was another squad of knights stationed outside the tavern beyond the three standing in front of him.
+His breath reeked of liquor, but the buzz hadn’t dulled his head yet. Heinkel’s instincts told him there was another squad of knights stationed outside the tavern beyond the three standing in front of him.
 
-Put simply, they weren’t about to shy away from using force. And Heinkel didn’t have the strength to beat down their sense of duty.
+Put simply, it seemed they wouldn’t shy away from using force. And Heinkel didn’t have the strength to beat down their sense of duty.
 
 More than anything—
 
-“Nowhere to run even if I bolt, huh…”
+“Even if I bolt, I’m at a dead end, huh…”
 
-It wasn’t as though he’d been guzzling cheap booze out of sheer desperation alone. Before he’d even raised a cup to his lips, he had racked his brains looking for a way out. His feet had carried him into a tavern afterward only because, no matter how far he pushed it, he hadn’t wanted to admit it—that he was completely out of options.
+It wasn’t as though he’d been guzzling cheap booze out of sheer desperation alone. Before he’d even raised a cup to his lips, he had racked his brains looking for a way out. His feet had carried him into a tavern afterward only because, to the bitter end, he hadn’t wanted to admit it—that he was, by now, completely out of options.
 
 “————”
 
@@ -30,27 +30,27 @@ Looking down at the cup still half-full on the counter, Heinkel bit his lip.
 
 Both of the goals Heinkel had to achieve required a single indispensable foothold—a position from which he could intervene in the Royal Selection.
 
-His contact with Priscilla had started by pure chance, and falling into that position had been sheer luck, yet only after gaining it had he realized too late that it was something he could never afford to lose. That was why, setting aside the Crusch camp with his father and the Felt camp with his son, getting taken in by one of the remaining two camps had been the best play Heinkel had left.
+His contact with Priscilla had started by pure chance, and falling into that position had been sheer luck, yet only after gaining it had he realized, belatedly, that it was something he could never afford to lose. That was why, setting aside the Crusch camp with his father and the Felt camp with his son, getting taken in by one of the remaining two camps had been the best play Heinkel had left.
 
 “Emilia-sama’s camp is out of the question, and the Kararagi one… Anastasia-sama’s camp too.”
 
 Even Heinkel could tell how slim his chances were.
 
-He had wanted to hold out hope for Anastasia’s merchant pragmatism, but as he had seen in the Vollachian Empire, she was remarkably close with Emilia. Anastasia had almost certainly heard straight from Emilia’s own lips about the disgraceful spectacle Heinkel had made of himself before her.
+He had wanted to hold out hope for Anastasia’s merchant pragmatism, but as he had seen in the Vollachian Empire, she was remarkably close with Emilia. Anastasia had probably heard straight from Emilia’s own lips about the disgraceful spectacle Heinkel had made of himself before her.
 
 Even without that, Heinkel was well aware that his reputation couldn’t be any worse.
 
-Consequently, there wasn’t a single Royal Selection candidate who stood any chance of taking Heinkel into her service.
+Consequently, there was no chance of Heinkel being taken into the service of any Royal Selection candidate.
 
-And that was reason enough for the faint glimmer of light he had begun to see to snuff out, leaving him crushed.
+And with that, the faint glimmer of light he had begun to see had gone out—reason enough to leave him crushed.
 
 “Heinkel Astrea-dono—your answer, if you please.”
 
-Pressed for a definitive reply amid the taut silence, Heinkel knocked back the rest of the liquor in his cup in one gulp and lowered his hand.
+Pressed for a definitive reply with the tension still high, Heinkel knocked back the rest of the liquor in his cup in one gulp and lowered his hand.
 
 Not once did the nerve to reach for the beloved sword at his hip stir within him.
 
-On the road to the capital, pushed into a dragon carriage with his hands left unbound, Heinkel felt strangely let down.
+On the road to the Royal Capital, bundled into a dragon carriage with his hands left unbound, Heinkel felt strangely let down.
 
 He had braced himself for far rougher handling—the kind of journey where they didn’t even treat him like a human being.
 
@@ -60,7 +60,7 @@ Sandwiched between knights who still refused to answer a single question, Heinke
 
 He had left his duties as Vice-Captain of the Royal Guard and his responsibilities as lord of the Astrea domain completely abandoned, and suspicion of meddling in the internal affairs of the Vollachian Empire was more than plausible. Most recently, there was also the fact that he had tried to cooperate with the scheme Aldebaran had cooked up.
 
-Though as far as that went, the whole thing seemed to have been snuffed out before a single piece could move—enough to make Heinkel, the one roped into it, want to shout, “That wasn’t the deal!”
+Though as far as that went, the whole thing seemed to have been snuffed out before a single thing could begin—enough to make Heinkel, the one who had been approached about it, want to shout, “That wasn’t the deal!”
 
 Still, Heinkel felt no urge to blame Aldebaran for that.
 
@@ -76,7 +76,7 @@ Time to have even his reason to struggle stripped away, to have it shoved in his
 
 “…Even so, this is strange.”
 
-After several days on the road to the Royal Capital with knights who patiently refused to crack, Heinkel stepped down from the dragon carriage and furrowed his brow at finding himself neither at the Royal Castle, nor a knightly garrison, much less a prison.
+After several days on the road to the Royal Capital with knights who patiently refused to crack, Heinkel was let off the dragon carriage and furrowed his brow at finding himself at neither the Royal Castle nor a knightly garrison, much less a prison.
 
 Standing before him was an old church tucked into a corner of the Royal Capital—one belonging to the Church of the Divine Dragon, a building Heinkel had his own reasons for finding hard to look straight at.
 
@@ -84,13 +84,13 @@ The Church of the Divine Dragon was the state religion of the Kingdom of Lugunic
 
 Once, Heinkel too had come here again and again, praying for his sleeping wife to wake. Yet after a certain night, he had never set foot inside again. He had no right to—that was how Heinkel currently saw his standing with the Church.
 
-Nudged through the doorway of that house of prayer belonging to the Church of the Divine Dragon, Heinkel found waiting for him a girl in a nun’s habit, with long golden hair and red eyes—
+As good as shoved through the doorway of that house of prayer belonging to the Church of the Divine Dragon, Heinkel found waiting for him a girl in a nun’s habit, with long golden hair and red eyes—
 
 “Oh! I have been waiting for you, Heinkel-sama!”
 
 The instant she laid eyes on Heinkel, the girl sent the chair she had been sitting on clattering backward and came pattering over toward him. Caught off guard by the momentum of the restless, beaming girl, Heinkel instinctively took half a step back.
 
-What he sensed wasn’t hostility. It was goodwill. He hadn’t stepped back out of any sense of threat, but out of suspicion. And looking her over from head to toe again, the reason for that suspicion quickly took shape.
+What he sensed wasn’t hostility. It was goodwill. It wasn’t any sense of threat that had made him step back. It was suspicion. And once he looked her over again from head to toe, the reason for that suspicion quickly took shape.
 
 Beautiful golden hair, and red eyes like burning gemstones.
 
@@ -102,9 +102,9 @@ Those were features that had no business existing.
 
 “—? Yes, that is right, Filore. That is me… oh, of course! Anyone who knows would be surprised, wouldn’t they? Everything around me has been so hectic lately that it completely slipped my mind.”
 
-At the girl who stuck out her tongue in a sheepish little gesture as she spoke—the one who had called herself Filore—a shock beyond words washed over Heinkel.
+As she spoke, the girl stuck out her tongue as if to hide her embarrassment—and the shock that struck Heinkel at this girl who had given her name as Filore was beyond words.
 
-Because there was supposed to be no second person in this world bearing that name.
+Because there weren’t supposed to be two people in this world bearing that name.
 
 “Thank you all so very much for your help as well. I am sure the Dragon is pleased with your splendid work. As scripture says, ‘It is the arm of man that swings the sword, and the will of the Dragon that governs life. The footsteps of the chosen knight turn even tracks of blood into a silver road.’”
 
@@ -136,7 +136,7 @@ What deeply unsettling eyes they were. Her well-formed features, too, bore far t
 
 “Filore Lugunica is the princess who disappeared from the castle fifteen years ago. And they already found her in the slums, and she’s in the Royal Selection right now—”
 
-“—Ah, you mean Felt. Yes, I have heard that she is under the same suspicion. However, we have come to the conclusion that either way is fine on that point.”
+“—Ah, you mean Felt. Yes, I have heard that she is under the same suspicion. However, as far as that goes, we have come to the conclusion that it does not matter either way.”
 
 “Wha…?”
 
@@ -144,11 +144,11 @@ What deeply unsettling eyes they were. Her well-formed features, too, bore far t
 
 “D-don’t give me that nonsense!”
 
-Heinkel raised his voice at Filore for brushing off one of the biggest incidents in the kingdom’s history so breezily.
+Heinkel raised his voice at Filore for so boldly making light of one of the biggest incidents in the kingdom’s history.
 
-It really was absurd. Because of that incident, so many things had been knocked off their proper course. And Heinkel himself was hardly unconnected to it.
+It really was nonsense. Because of that incident, so many things had been knocked off their proper course. And Heinkel himself was hardly unconnected to it.
 
-The chain of events that had unfolded in Lugunica’s Royal Castle on that night fifteen years ago—
+The many events that had unfolded in Lugunica’s Royal Castle on that night fifteen years ago—
 
 “It ties right into what you just said! Running your mouth with all that garbage about me being from the lineage of the Sword Saint, or chosen by the Dragon…”
 
@@ -180,23 +180,23 @@ So Heinkel twisted his cheek into a servile sneer and mocked Filore with ugly ve
 
 At that, Filore’s eyes flew wide open, and she caught her breath at his flat denial. Had it never even crossed her mind that he might deny it? If so, she was a foolish girl.
 
-“You think if you charge straight at something head-on, everything bounces back neat and clean? If you do, that’s some carefree thinking. The world doesn’t work that smoothly.”
+“You think if you charge straight at something head-on, everything bounces back neat and clean? If you do, that’s one hell of a carefree way to think. The world doesn’t work that smoothly.”
 
 “Heinkel-sama…”
 
-“Don’t slap an honorific on me like it’s some hand-me-down livery! I don’t know what you were expecting from me, but tough luck. Chosen by the Divine Dragon? Give me a break. The lineage of the Sword Saint? Is that what you’re after? The Royal Castle and the Church of the Divine Dragon have been keeping their distance from each other! To your lot, who want everyone worshiping the Divine Dragon above all else, Reinhard must be a real nuisance!”
+“Don’t slap an honorific on me like it’s standard issue! I don’t know what you were expecting from me, but tough luck. Chosen by the Divine Dragon? Give me a break. The lineage of the Sword Saint? Is that what you’re after? The Royal Castle and the Church of the Divine Dragon have been keeping their distance from each other! To your lot, who want everyone worshiping the Divine Dragon above all else, Reinhard must be a real nuisance!”
 
 As he rattled off invective after invective, a thick, black sludge spread through his chest.
 
-He was only spouting whatever came to mind, yet strangely enough, it started to feel like he wasn’t far off the mark. The renown of the Sword Saint in the Kingdom of Lugunica was immense, and in the current generation—with Reinhard, hailed as the greatest in history—it was practically bordering on religious devotion.
+He was only spouting whatever came to mind, yet strangely enough, it started to feel like he wasn’t far off the mark. The renown of the Sword Saint in the Kingdom of Lugunica was immense, and in the current generation—with Reinhard, hailed as the greatest in history—it could be said to be finally reaching the realm of religious faith.
 
 Perhaps, to the Church of the Divine Dragon, Reinhard really was a thorn in their side.
 
-A scheme to use Heinkel to get rid of him was entirely plausible. The very card Heinkel himself had used to bargain with the Royal Selection candidates suddenly took on a clammy, unpleasant feel.
+A scheme to use Heinkel to get rid of him was entirely plausible. The very card Heinkel himself had been using until now to bargain with the Royal Selection candidates suddenly took on a clammy, unpleasant feel.
 
 And yet, considering one of Heinkel’s own goals, perhaps even that—
 
-“—The reason I searched for you, Heinkel-sama, is because I wanted you to become my knight.”
+“—The reason I searched for you, Heinkel-sama, is that I wanted you to become my knight.”
 
 ——.
 
@@ -208,11 +208,11 @@ And yet, considering one of Heinkel’s own goals, perhaps even that—
 
 He wondered if grinding his teeth over his thoughts until he tasted blood had made him hear things.
 
-Heinkel scowled at a mishearing that defied any other explanation, yet paying no heed to his bewilderment, Filore lifted her face and opened her mouth.
+Heinkel scowled at what could only be explained as a mishearing, yet paying no heed to his bewilderment, Filore lifted her face and opened her mouth.
 
 Once more, this time locking straight onto his blue eyes—
 
-“Heinkel Astrea-sama, I would like you to become my knight. The First Knight of Filore Lugunica, joining the Royal Selection late.”
+“Heinkel Astrea-sama, I would like you to become my knight. The First Knight of this Filore Lugunica, who is joining the Royal Selection late.”
 
 “Id—! A-are you out of your mind…!?”
 
@@ -220,43 +220,43 @@ Once more, this time locking straight onto his blue eyes—
 
 She piled on the scolding as if to drive home that he hadn’t misheard. Yet no matter how many points she stacked on top, a conversation with a crumbling foundation was never going to hold together.
 
-Filore had said it. She meant to make Heinkel her First Knight as a Royal Selection candidate.
+Filore had said it. That she, a Royal Selection candidate, would make Heinkel her First Knight.
 
 “Who fed you this? What did they tell you? Don’t tell me—was it Reinhard? Did he say something to you? Is that why—”
 
-“Don’t be ridiculous! As if I would decide something this important on someone else’s say-so! I made this decision properly, all by myself!”
+“Don’t be ridiculous! As if I would decide something this important just like that, on someone else’s say-so! I made this decision properly, all by myself!”
 
-“Then your judgment is even worse! Didn’t you ask anybody about me? Like those knights outside! There had to be plenty of people you could’ve asked!”
+“Then you’ve got an even worse eye for people! Didn’t you ask anybody about me? Like those knights outside! There had to be plenty of people you could’ve asked!”
 
-“Yes, I did ask. Everyone made a grave face and insisted that I ought to reconsider.”
+“Yes, I did ask. Everyone looked grave and insisted that I ought to reconsider.”
 
 “Then shut up and listen to them! Reconsider!”
 
-“I did reconsider! And no matter how many times I thought it over, Heinkel-sama was still the very best choice.”
+“I did reconsider! And no matter how many times I thought it over, you were still the very best choice, Heinkel-sama.”
 
 At Filore’s answer, delivered with her hands on her hips and her chest puffed out, Heinkel was struck speechless.
 
-She was clearly the type to charge straight ahead once her mind was made up. He had gathered as much from her behavior so far. He got that—so what the hell were the people around her doing?
+She was probably the type to charge straight ahead once her mind was made up. He could more or less tell as much from her words and actions so far. He got that—so what the hell were the people around her doing?
 
 “Miss Priscilla was stubborn too once she made up her mind, but with Miss Priscilla, her decisiveness and her power to see things through left no room for argument…”
 
 When it came to refusing to listen to anyone around them, the two might be an even match.
 
-Yet between Priscilla and Filore, there was a chasm in personal dependability—in sheer individual strength.
+Yet between Priscilla and Filore, there was a wide gulf in how dependable they were in themselves—or rather, in something like their strength as individuals.
 
 Put bluntly, Priscilla was an adult, and Filore was a child. When a child was about to make a mistake, it was an adult’s duty to stop them.
 
-Even if that child carried a lofty title like Royal Selection candidate, and the adult in a position to lecture her was a foolish, miserable wretch with no right to still be breathing.
+Even if that child carried a lofty title like Royal Selection candidate, and the adult in a position to admonish her was a foolish, miserable wretch who should have died already, with no right to do any such thing.
 
 “Dreamy is one thing, but what you’re having is a nightmare. Worse, it’s a bad dream where everyone around you is telling you it’s a bad dream and you won’t listen. Like hell I’m playing along with that.”
 
-Having spat the words out, Heinkel mocked himself for his own idiocy.
+Having spat the words out, Heinkel mocked himself for his own idiotic decision.
 
-He had lost every Royal Selection candidate he could cling to and been drowning himself in drink because he couldn’t achieve his wish—and now that an unhoped-for hand was held out to him, he couldn’t bring himself to take it.
+He had been left with no Royal Selection candidate to cling to and been drowning himself in drink because at this rate he couldn’t achieve his wish—and now that an unhoped-for hand was held out to him, he couldn’t bring himself to take it.
 
-If it truly mattered to him, he ought to grab at it by any means necessary. If, after fifteen years, he was still picking and choosing which hand to take, maybe he wasn’t serious after all.
+If it truly mattered to him, he ought to be able to reach for it by any means necessary—in which case, if he had spent fifteen years and was still trying to choose which hand to take, maybe he wasn’t serious after all.
 
-Maybe it was all just the dregs of a hollow obsession, and Heinkel himself was nothing but an empty—
+Maybe it was all just the dregs of a deluded obsession, and Heinkel himself was nothing but an empty—
 
 “*—Sooo cute! Heinkel-san!*”
 
@@ -268,11 +268,11 @@ For nearly twenty years now, he hadn’t heard that voice even once.
 
 Still, if he closed his eyes and pictured her smile, it wasn’t merely like yesterday—it felt as though she were right there in this very moment, speaking to him. Of course it did. Because he loved her.
 
-Even if Heinkel were nothing but an empty shell, the warmth named Louanna packed inside it—and everything it had given him—was real.
+Even if Heinkel were nothing but an empty shell, the warmth named Louanna packed inside it, and everything it had given him—those, at least, were all real.
 
 Not once, not for a single second, had that ever faded.
 
-“I have been entrusted with the office of Saint of the Church of the Divine Dragon. What I set forth as a Royal Selection candidate begins with resolving the rift between the Royal Castle and the Church—and abolishing, without exception, every obstacle that stands in the way of salvation.”
+“I have been entrusted with the office of Saint of the Church of the Divine Dragon. What I set forth as a Royal Selection candidate is, beginning with the resolution of the rift between the Royal Castle and the Church, the abolition, without exception, of every cause that stands in the way of salvation.”
 
 Before the silent Heinkel, Filore spoke in a quiet, forceful voice.
 
@@ -290,7 +290,7 @@ He could feel it—that she was choosing her words carefully, pouring her heart 
 
 “That is why I want you to become my knight. Being chosen by the Dragon is certainly a reason I cannot overlook as the Saint, of course. But you are someone who cannot give up on doing everything in your power for the person you cherish. I am certain you and I will be a match!”
 
-Raising her voice, Filore extended her fair, smooth hand. Take this hand, her blazing red eyes seemed to plead as they shone fiercely at Heinkel.
+Raising her voice, Filore extended her fair, smooth hand. Take this hand, she appealed to Heinkel, her red eyes blazing fiercely.
 
 What a foolish girl—no matter how much he listened to her, that impression wouldn’t go away.
 
@@ -300,15 +300,15 @@ There wasn’t a single shred of a reason for Filore to choose Heinkel as her kn
 
 Refuse her. He ought to refuse her. Not for anyone else’s sake, but for the foolish girl in front of him.
 
-So that this foolish, gentle girl wouldn’t be laughed at as an idiot and pointed at behind her back by everyone, Heinkel had to turn down this offer.
+So that this foolish, gentle girl wouldn’t be laughed at as an idiot, or have anyone pointing fingers behind her back, Heinkel ought to turn down this offer.
 
-He was supposed to turn it down, and yet—
+He ought to have turned it down, and yet—
 
 “—Tell me one thing.”
 
 He had meant to scoff, turn his back, and walk out, yet the words slipped from his mouth.
 
-Neither a refusal nor an insult. At this sign that he meant to keep talking, Filore tilted her head.
+It wasn’t a refusal. It wasn’t an insult, either. At this sign that he meant to keep talking, Filore tilted her head.
 
 “What is it?”
 
@@ -318,7 +318,7 @@ Neither a refusal nor an insult. At this sign that he meant to keep talking, Fil
 
 “—! So it’s real!”
 
-Heinkel pounced on Filore’s words, which made it plain she knew exactly what he meant. Startled by his intensity, Filore widened her eyes, then lowered her gaze ever so slightly.
+Heinkel pounced on Filore’s words, which suggested she knew what he meant. Startled by his intensity, Filore widened her eyes, then lowered her gaze ever so slightly.
 
 That shift in her expression affirmed the sacrament’s existence, while also telling him she had no certainty it would fulfill Heinkel’s hope—of waking his sleeping wife.
 
@@ -328,7 +328,7 @@ Sure enough, after a beat of silence, Filore shook her head.
 
 Yet he didn’t sink too far into despair. Heinkel was used to having his hopes betrayed and being shoved off a cliff. He had proven plenty of times already that it wouldn’t kill him.
 
-“I see. Of course… Yeah, figures.”
+“I see. So that’s how it is. …Yeah, figures.”
 
 He had already lived in disgrace long enough.
 
@@ -336,13 +336,13 @@ By any sensible standard, he shouldn’t even have asked that question. Yet he h
 
 With that—
 
-“—Which is why we simply have to try it, don’t we? They lecture me until they are blue in the face not to use it lightly, but it is to help someone, so I am sure it will be fine.”
+“—Which is why we simply have to try it, don’t we? They lecture me until they are blue in the face not to use it too much, but it is to help someone, so I am sure it will be fine.”
 
 “—Huh?”
 
 “Oh, though as I just said, I have no certainty it will work. The sacrament isn’t all-powerful either—it depends on the state of the person’s soul, you might say… Still, the Church of the Divine Dragon has plenty of other things it hasn’t brought to light, and as long as we do not give up, a path is sure to open. Yes, I am certain of it.”
 
-Clenching her free hand tightly into a fist while the other stayed stretched out, Filore declared it with the same fervor as before.
+Clenching her free hand tightly into a fist while the other stayed stretched out, Filore once again made her case with the same fervor as at the start.
 
 At the substance of her passionate words, Heinkel blinked and let out a hoarse breath.
 
@@ -352,13 +352,13 @@ Filore hadn’t said she could do it.
 
 She hadn’t told him to leave it to her, nor promised she would definitely save her. She had only vowed not to give up.
 
-For twenty years now, what Heinkel had clung to despite never being understood and being mocked as a fool again and again—the girl before him had affirmed it as if it were the most natural thing in the world.
+What Heinkel had been unable to let go of for twenty years now, understood by no one and mocked as a fool again and again—the girl before him had affirmed it as if it were the most natural thing in the world.
 
-He knew. That by now, everyone—even the Heinkel staring back from the mirror—had kept thinking, somewhere in the back of their minds, that it was impossible.
+He knew. That by now, everyone—even the Heinkel staring back from the mirror—had kept thinking, somewhere in the back of their minds, that maybe it was impossible.
 
 “Heinkel-sama, please lead the way. No, House Astrea is famous enough that I have a fair idea where it is, of course, but barging in without a member of the household present feels rather awkward. Besides, things between Felt and me are a little complicated…”
 
-Briskly striding off as if there were no time to lose, Filore came to a halt. She looked back over her shoulder at Heinkel, whom she had just passed, to call him along.
+Filore, who had briskly set off as if there were no time to lose, came to a halt. She looked back over her shoulder at Heinkel, whom she had just passed, to call him along.
 
 As she turned, Filore’s eyes went wide with astonishment. Because right there before her, Heinkel had dropped to one knee and bowed his head.
 
@@ -388,7 +388,7 @@ Yet among all those calculations, not a single one was the foremost reason Heink
 
 “No, I will not! Never!”
 
-At Filore smiling as brightly as a blooming flower, Heinkel felt a sheepish sting and bit the inside of his cheek.
+At Filore smiling as brightly as a blooming flower, Heinkel was left abashed and bit the inside of his cheek.
 
 Still kneeling, he unfastened the sword at his hip, laid it upon the floor, and offered the highest salute. The way he straightened his back, the angle at which he lifted his face to his liege, the knight’s courtesy of presenting his blade—not even twenty years of disgrace had erased them.
 
@@ -396,6 +396,6 @@ The wreckage of a knight who had once sworn fealty to the royal family, putting 
 
 How absurd. Truly, utterly absurd.
 
-Smeared in that humorless absurdity, Heinkel Astrea became the First Knight of the new Royal Selection candidate, Filore Lugunica.
+Still smeared in that absurdity he couldn’t laugh at, Heinkel Astrea became the First Knight of the new Royal Selection candidate, Filore Lugunica.
 
 —Such was the day the bond of liege and vassal was forged between the Saint and the Sword-Bearer.

@@ -2,7 +2,7 @@
 
 The Prison Tower briefly erupted into uproar, pale-faced people rushing frantically back and forth.
 
-Watching the commotion from a distance, Subaru leaned his back against a stretch of castle wall a little ways off and hugged his knees.
+Watching the commotion from a distance, Subaru sat with his back against a stretch of castle wall a little ways off, hugging his knees.
 
 “————”
 
@@ -14,7 +14,7 @@ Too many shocking things had happened all at once. Seeing a grisly corpse withou
 
 At the voice directed down at his buried head, Subaru slowly lifted his face. There before him stood Rem, her expression clouded with concern.
 
-Crouching right beside him, she peered into his face and gently wiped his downcast cheeks with a handkerchief. The faintly damp cloth felt cool, and Subaru breathed a relieved “Sorry.”
+Crouching right beside him, she peered in at him and gently wiped his downcast face with a handkerchief. The faintly damp cloth felt cool, and Subaru breathed a relieved “Sorry.”
 
 “There is nothing to apologize for. …I hear you saw something terrible inside.”
 
@@ -28,7 +28,7 @@ Even Subaru wouldn’t deny that meaningful deaths existed, or deaths that came 
 
 If he could have denied that much, he wouldn’t have seen Priscilla off in silence.
 
-Yet the death he had just witnessed in the watchtower—the gruesome end of Gluttony, Roy Alphard—was far removed from any such nobility, something ugly and loathsome.
+Yet the death he had just witnessed in the tower—the gruesome end of Gluttony, Roy Alphard—was far removed from any such nobility, something ugly and loathsome.
 
 There was no sane meaning in taking another’s life and then desecrating the corpse to such an extent.
 
@@ -38,9 +38,9 @@ What lay there was either some wicked scheme, or a rage so fierce it could not b
 
 Feeling something churning in his chest, Subaru clicked his tongue in frustration.
 
-It was anger at whoever had torn Roy to shreds, and at the same time the galling sting of watching the solution to the Authority of Gluttony—just when a lead had seemed within reach—slip out of grasp all over again.
+It was anger at whoever had torn Roy to shreds, and at the same time the galling sting of watching the solution to the Authority of Gluttony—just when a lead had seemed within reach—slip out of his grasp all over again.
 
-Honestly, the thought did cross his mind. If Subaru and the others had hurried straight for the Royal Capital after linking up with Reinhard instead of taking a detour, Roy might not have had to die.
+Honestly, the thought did cross his mind. —If Subaru and the others had hurried straight for the Royal Capital after linking up with Reinhard instead of taking a detour, Roy might not have had to die.
 
 And in the end, Subaru had a way to verify that. In fact, back when his body was shrunk and his head was still stuck in that Empire mindset, he would have acted on it without hesitation.
 
@@ -50,7 +50,7 @@ Still—
 
 Gripping the Al-orb hanging from his neck, Subaru bit the inside of his cheek.
 
-Hypothetically, if Subaru were to lose his life right now and trigger Return by Death, his most recent restart point would be back at the Pleiades Watchtower, right before he sealed Al away with Ol Shamak. There was a chance the save point had shifted since then, but by his gut feel at the moment, that was the last one.
+Hypothetically, if Subaru were to lose his life right now and trigger Return by Death, his most recent restart point would be back at the Pleiades Watchtower, right before he sealed Al away with Ol Shamak. There was a chance the restart point had shifted since then, but by his gut feel at the moment, that was the last one.
 
 —And Natsuki Subaru could not go back to that timeline and repeat that moment of preemptively shutting Al down just as he was about to move.
 
@@ -86,7 +86,7 @@ What flashed across his mind was the chill of that moment back in the fortified 
 
 “Huh?”
 
-“No, that was too flattering. Even a wet puppy would still be cute, so you look more like a wet… a wet wyvern, perhaps.”
+“No, that was too flattering. Even a wet puppy would still be cute, so you look more like a wet… a wet flying dragon, perhaps.”
 
 “…I’d rather be called cool than cute, honestly.”
 
@@ -94,21 +94,21 @@ What flashed across his mind was the chill of that moment back in the fortified 
 
 To Subaru, bewildered at being told he’d misunderstood, Rem paused a beat to gather her words. Then, prefacing with “Listen carefully,” she went on.
 
-“I understand the gist of the situation. The person held in this tower… someone connected to Spica-chan was a lead toward recovering my *memories*. Yet that person died, and you are terribly frustrated about it. …More so than me, the actual person involved.”
+“I understand the gist of the situation. The person held in this tower… someone connected to Spica-chan was a lead toward recovering my *memories*. But that person died, and you are terribly frustrated about it. …More so than me, the actual person involved.”
 
 “—When you put it like that, I sound like a massively selfish jerk.”
 
 “It seems you have finally realized where you stand.”
 
-Calmly and methodically, Rem paved the road until Subaru could see it for himself. As he listened to her, the breathing room returned to Subaru’s chest, easing the corner he’d backed himself into on his own.
+Calmly and methodically, Rem paved the road that led Subaru to understanding. As he listened to her, Subaru, who had backed himself into a corner all on his own, found room to breathe again.
 
-Reading the shift in his expression, Rem softened the corners of her eyes as if relieved.
+Perhaps reading that in the shift in his expression, Rem, too, softened the corners of her eyes as if relieved.
 
-“I am feeling down as well. Right on the verge of maybe getting my *memories* back… Yet seeing you take it harder than I do leaves me no time to mope.”
+“I am feeling down as well. Right on the verge of maybe getting my *memories* back… But seeing you take it harder than I do leaves me no time to feel down.”
 
-“Uh, well, I’m glad you didn’t have to mope, Rem.”
+“Uh, well, I’m glad you didn’t have to feel down, Rem.”
 
-“Excuse me? Instead, you are the one moping and making all of us worry about you.”
+“Excuse me? You are feeling down in my place instead and making all of us worry about you, are you not?”
 
 “I am so, so sorry!”
 
@@ -116,7 +116,7 @@ Under Rem’s stern gaze, Subaru clutched his head and offered a full apology.
 
 He’d never expected to be accused of stealing someone’s right to feel down. Still, it really was how he felt. Subaru wished Rem and Emilia and the rest would never have a single spare moment to feel down for the rest of their lives.
 
-“I dislike how you seem to think everything is fine as long as you are the only one feeling miserable.”
+“I dislike how you seem to think everything is fine as long as you are the only one feeling down.”
 
 “Rem…”
 
@@ -126,31 +126,31 @@ He’d never expected to be accused of stealing someone’s right to feel down. 
 
 “That is what I have been saying from the very beginning.”
 
-“Were you?! No, wait, maybe you were. Yeah, you were. You totally were. Idiot me for not noticing! Idiot, idiot!”
+“Were you?! No, wait, maybe you were. Yeah, you were. You totally were. I’m such an idiot for not noticing! Idiot, idiot!”
 
 Before Rem, who had turned her face briskly away, Subaru bonked himself lightly on the head. Even as he did, he felt a separate wave of self-reproach welling up inside him.
 
 After all, Rem had simply been worried about Subaru and had come over to speak to him out of pure concern. Yet because Subaru hadn’t faced her properly, he hadn’t even been able to accept her kindness straight on, and had made her spell out things she shouldn’t have had to say.
 
-“Sorry. I dragged you all the way out here full of steam, and all I did was get your hopes up for nothing.”
+“Sorry. I got all fired up and dragged you all the way out here, and all I did was get your hopes up for nothing.”
 
 “I do not think it is anything you are responsible for. It is just…”
 
 “Just?”
 
-“It will place an unnecessary burden on Spica-chan.”
+“We will end up placing an unnecessary burden on Spica-chan, will we not.”
 
 With the deaths of both Lye Batenkaitos and Roy Alphard—the Gourmet and the Bizarre Eater, who had styled themselves Sin Archbishops of Gluttony—Spica was now the sole surviving holder of that Authority.
 
-Which meant the hopes of safely recovering the *names* and *memories* still devoured by Gluttony now rested entirely on Spica’s shoulders.
+Which meant the hopes of safely recovering the *names* and *memories* devoured by Gluttony, which had still not returned, now rested entirely on Spica’s shoulders.
 
 Rem looked uneasy at putting that kind of pressure on Spica, but—
 
-“Spica wouldn’t think of it as an unnecessary burden. …Still, I’ll contact Abel and make sure they keep a close eye on her safety. Have Cessy stay on guard too. Whether Cessy can actually pull that off is another story.”
+“Spica wouldn’t think of it as an unnecessary burden. …Still, I’ll contact Abel and make sure they keep a close eye on her safety. Have Ceci stay on guard too. Whether Ceci can actually pull that off is another story.”
 
 “—Yes.”
 
-This tragedy had befallen Gluttony. There was no guarantee the same threat wouldn’t creep up on Spica, so Subaru shared Rem’s worry and resolved to reach out to Vollachia. Spica had decided what she needed to do and stayed behind in Vollachia; he didn’t want anyone getting in her way.
+This tragedy had befallen Gluttony. There was no guarantee the same threat wouldn’t creep up on Spica, so Subaru shared Rem’s concern and unease and resolved to reach out to Vollachia. Spica had decided what she needed to do and stayed behind in Vollachia; he didn’t want anyone getting in her way.
 
 Even if people called him overprotective, he had to take every precaution he could.
 
@@ -160,7 +160,7 @@ Just as the conversation between Subaru and Rem reached a natural pause, Reinhar
 
 “Reinhard, how’s it inside? What about Sirius…”
 
-“Fortunate, if I may call it that. I was almost certain of it, and she is safe in her underground cell. Each solitary cell in the Prison Tower is isolated, so she did not even know that Gluttony was imprisoned in the same tower. Nor is it only her. Not a single other prisoner has come to any harm.”
+“I wonder if I may call it fortunate. I was almost certain of it already, but she is safe in her underground cell. Each solitary cell in the Prison Tower is isolated, so apparently she did not even know that Gluttony was imprisoned in the same tower. Nor is it only her. Not a single other prisoner has come to any harm.”
 
 “Sirius and the other prisoners are all safe… Yeah, whether you can really call that good news or not, at least one thing’s clear.”
 
@@ -208,11 +208,11 @@ As they’d established so far, killing Roy in his monolith state required both 
 
 “Between all my old grudges, I almost wanna cling to the theory that Olbart-san did it.”
 
-Unfortunately, even the Wicked Elder couldn’t satisfy the requirement of being a Yin-magic user.
+Unfortunately, even the Wicked Elder probably couldn’t satisfy the requirement of being a Yin-magic user.
 
-Though if someone told him shinobi techniques included a trick that produced a similar effect and Olbart had pulled it off on the sly, Subaru wouldn’t be entirely shocked on the strength front.
+Though if someone told him shinobi techniques included a trick that produced a similar effect and Olbart had pulled it off on the sly, the old man was capable enough that Subaru would, just barely, not be surprised.
 
-“There is no doubt that Vollachia has a warlike national character, yet given the Empire’s current situation, I hardly think they would blindly risk their diplomatic ties. In the first place, I hear Emilia-sama and the rest came to the Royal Capital for reasons not unrelated to Vollachia.”
+“There is no doubt that Vollachia has a warlike national character, but given the Empire’s current situation, I hardly think they would blindly risk their diplomatic ties. In the first place, I hear Emilia-sama and the rest came to the Royal Capital for reasons not unrelated to Vollachia.”
 
 “…Yeah, true. Rather than suspecting Vollachia has a death wish, I’d rather believe those wolves finally got a little more sensible. Still, sorry for everything, Reinhard.”
 
@@ -236,19 +236,19 @@ Still, once he’d already thought it, swallowing the words felt awkward too.
 
 “A sigh!”
 
-As Rem shifted from a cold stare to a flat sigh, Subaru covered his face with his hands. Watching them, Reinhard let his lips curve in a small smile.
+As Rem shifted from a cold stare to a sigh, Subaru covered his face with his hands. Watching them, Reinhard let his lips curve in a small smile.
 
-Then, keeping that gentle smile in place, he spoke.
+Then, keeping that smile in place, he spoke.
 
-“It is really nothing much. —You are welcome.”
+“It is really nothing much. —*You’re welcome.*”
 
 ***
 
-“…I see, so Gluttony was… Somehow, nothing seems to go right lately, and it’s frustrating.”
+“…I see, so Gluttony was… Somehow, things just won’t go right, and it’s frustrating.”
 
 In a room of the Royal Guest Hall, having heard the report of what had happened at the Prison Tower, Emilia knit her finely shaped brows and murmured the words, her complexion noticeably pale.
 
-That visible fatigue was a rare sight on the usually boundless-energy Emilia. Still, knowing he bore part of the blame for wearing her down left Subaru feeling pretty pathetic.
+Such visible fatigue was a rare sight on Emilia, who was always bursting with energy. Still, knowing he bore part of the blame for wearing her down left Subaru feeling pretty pathetic.
 
 —Parting ways with Reinhard as he returned to Felt’s side, Subaru had brought Rem and Beatrice to the Royal Guest Hall where Emilia and the others were staying, reuniting with the group that had arrived ahead of them.
 
@@ -268,7 +268,7 @@ Yes, Ram—even more aggressive than usual—was right here in the room as well.
 
 Naturally, when they’d set out to bring Rem to the Royal Capital and Ram heard the reason why, she had insisted on coming along. Subaru understood her sisterly insistence that she couldn’t possibly miss the moment Rem’s *memories* returned, and since he wanted Ram there too, he had agreed.
 
-Still, between tackling the Pleiades Watchtower and charging headlong into the Empire, the toll of the past several months of travel must have been heavy. Ram, who had been running on sheer willpower, had finally snapped her thread of tension now that this trip had come up empty, leaving her groggy even as she spat barbs.
+Still, between tackling the Pleiades Watchtower and charging headlong into the Empire, the toll of the past several months of travel must have been heavy. Ram had been running on sheer willpower, and now that this trip had come up empty, the thread of tension had finally snapped, leaving her wiped out even as she spat barbs.
 
 In the end, right after delivering that parting jab at Subaru, she was led straight to a bedroom by Rem and Petra, likely to be nursed back to health for a while.
 
@@ -300,7 +300,7 @@ When Emilia, after mulling it over for a while, affirmed his thinking like that,
 
 He had already shared his thoughts with Beatrice, Petra, and the others on the road. So the ones forming a fresh reaction to his explanation now were Emilia, who had just answered him; Otto, who looked as if he’d bitten into an unripe persimmon; and—
 
-“—Al-san loved Priscilla-san. I do not have much I can say.”
+“—Al-san loved Priscilla-san. As for me, there is not much I can say.”
 
 Rem, who had just returned to the parlor with Petra after tucking Ram into bed.
 
@@ -326,11 +326,11 @@ In truth, Subaru included, everyone was thoroughly at a loss over the whole affa
 
 “Yes, we saw it with our own eyes. Right, Otto-kun?”
 
-“I could hardly stare intently at a noblewoman, of course, yet at the very least, the black, twisted marks that had been visible seemed to be gone.”
+“I could hardly stare intently at a lady, of course, but at the very least, the black, twisted marks that had been where I could see seemed to be gone.”
 
 Beside Emilia, who nodded, Otto’s eyes flicked briefly toward Subaru’s leg as he answered.
 
-Meaning if the same conditions applied, Subaru’s leg could be healed too. Honestly, it didn’t cause him much inconvenience, yet every time they shared a bath he might have been making Otto and Garfiel feel awkward about it, so if it could be fixed, he’d like to get it fixed.
+Meaning if the same conditions applied, Subaru’s leg could be healed too. Honestly, it didn’t cause him much inconvenience, but every time they shared a bath he might have been making Otto and Garfiel feel awkward about it, so if it could be fixed, he’d like to get it fixed.
 
 “Still, owing a favor to the Church of the Divine Dragon just for that sounds pretty scary—ack!”
 
@@ -338,9 +338,9 @@ Meaning if the same conditions applied, Subaru’s leg could be healed too. Hone
 
 “No, I just figured putting myself last like that might be another scolding offense…”
 
-“If you understand that, then please act more dignified.”
+“If you understand that, then please carry yourself with more confidence.”
 
-Poked by Meili and met with exasperation from Rem. Still, if he actually said out loud that he didn’t want to make a disadvantageous deal for the camp over something causing him no real harm, he’d definitely get yelled at, so Subaru could only try to cover it up clumsily with an “Ahem, ahem.”
+He ended up poked by Meili and met with exasperation from Rem. Still, if he actually said out loud that he didn’t want to make a disadvantageous deal for the camp over something causing him no real harm, he’d definitely get yelled at, so Subaru could only try to cover it up clumsily with an “Ahem, ahem.”
 
 Then, probably not intending to bail Subaru out, Garfiel spoke up with a “Hey, listen…” from where he sat on the room’s windowsill.
 
@@ -350,9 +350,9 @@ Scratching roughly at his own head with a rasping sound, he went on hesitantly.
 
 “Garfiel… mm, let’s hear it. What is it?”
 
-“—Look, if they can heal the folks in Priestella, I wanna get them healed right away, and I wanna let them do it. Black dragons, flies—it’s all damn misery, ain’t it?”
+“—Look, if they can heal the folks in Priestella, I wanna get them healed right away, and I want them to do it. Black dragons, flies—it’s all damn misery, ain’t it?”
 
-Hugging one knee with half his body bathed in sunlight, Garfiel’s plea was earnest.
+Hugging one knee, half his body bathed in sunlight, Garfiel was in dead earnest as he made his plea.
 
 There was a family in Priestella that Garfiel had grown close to. During that battle, the father of that family had been turned into a black dragon by Lust’s wicked power, and had even been used as a decoy once. Even now, his draconic body remained as it was, kept asleep in ice by Emilia’s hand in a corner of the city alongside the other victims.
 
@@ -364,11 +364,11 @@ If people in that plight could be healed, who you relied on to do it came second
 
 “Now that you mention it, I might’ve said something like that, huh—good memory, Petra!”
 
-“I’m not gonna forget. I mean, I was pretty shocked! Part of me thought Rem nee-sama was so lucky, and part of me thought, hey, even after hearing that, I’m a pretty tough kid for not giving up.”
+“I’m not gonna forget. I mean, I was pretty shocked! Part of me thought, no fair, Rem nee-sama, and part of me thought, hey, even after hearing that, I’m a pretty tough kid for not giving up.”
 
 As Petra pouted playfully, Subaru scratched his head, completely unable to argue back.
 
-In fact, before Rem woke up, he really had boasted that while anyone could wake her as long as she opened her eyes, he still wanted to be the one to do it. He was a little too scared to look over and see what kind of face Rem was making after hearing that, though.
+In fact, before Rem woke up, he really had boasted that while he didn’t care who did it as long as she woke from her endless sleep, he still wanted to be the one to do it. He was a little too scared to look over and see what kind of face Rem was making after hearing that, though.
 
 In any case—
 
@@ -382,11 +382,11 @@ In the end, how to handle that person’s standing wasn’t something Subaru and
 
 Depending on how the people at the royal castle—or more specifically, the Sage Council—ruled on it, this camp centered on Emilia would decide its own posture.
 
-Thinking that far, what weighed on Subaru’s mind was Filore herself.
+With his thoughts having gotten that far, what weighed on Subaru’s mind was Filore herself.
 
 “Emilia-tan, you met her in person, right? What kind of person was she?”
 
-“Let’s see… I thought she was reaaally trying her hardest, and a good girl.”
+“Let’s see… I thought she was trying reaaally hard, and that she was a good girl.”
 
 “Gotcha. And what do you think of Meili?”
 
@@ -394,19 +394,19 @@ Thinking that far, what weighed on Subaru’s mind was Filore herself.
 
 “I get what Subaru-onii-san is trying to say, buuut stop using me as your example, okaaay?”
 
-It wasn’t that he doubted Emilia’s judgment of character, exactly, yet in Emilia’s eyes, practically anyone ran the risk of being judged a serious, earnest, hardworking good person. Then again, Subaru’s own assessment of Meili wasn’t much different, so doubting Emilia’s eye for people on that basis alone would be unfair.
+It wasn’t that he doubted Emilia’s judgment of character, exactly, but in Emilia’s eyes, practically anyone ran the risk of being judged a serious, earnest, hardworking good person. Then again, Subaru’s own assessment of Meili wasn’t much different, so doubting Emilia’s eye for people on that basis alone would be unfair.
 
 Honestly, asking Abel for his evaluation might have been more on the mark.
 
 “What about you, Otto? If you even caught a glimpse of her, what did you think?”
 
-“I did not exchange many words with her, yet my impression was of a devout believer of the Church of the Divine Dragon. Someone who sincerely believes dedicating herself to others is the highest good, and…”
+“I did not exchange many words with her, but my impression was of a devout believer of the Church of the Divine Dragon. Someone who sincerely believes dedicating herself to others is the highest good, and…”
 
 “And?”
 
 “She seems a bit reckless. From what I heard, this whole incident was Filore-san acting entirely on her own, ignoring the Church’s wishes.”
 
-“On her own? Healing Crusch-san, and making the insignia glow?”
+“On her own? Helping Crusch-san, and making the insignia glow?”
 
 “The former, yes, while the latter was apparently just how things played out. Judging from the circumstances, I can only think the Church of the Divine Dragon had been trying to keep her existence hidden.”
 
@@ -416,13 +416,13 @@ Nobody in the room had an answer to Subaru’s unspoken *why*.
 
 Was Filore really the vanished princess from fifteen years ago, or wasn’t she? What was the deal with her appearance bearing the traits of the Lugunican royal family, and that name of hers? Why had the Church of the Divine Dragon kept her existence a secret while letting the Royal Selection begin and carry on?
 
-There were simply too many mysteries. Too many—
+There were simply too many mysteries. Too many, and so—
 
 “Hey, Emilia-tan—”
 
 “Um, Subaru, actually—”
 
-Lifting their heads at the exact same moment to voice the idea that had just struck them, Subaru and Emilia’s voices overlapped. Their eyes widened as they looked at each other, and feeling the exact same thought pass between them, they broke into a laugh together.
+Subaru and Emilia lifted their heads at the exact same moment to voice the idea that had just struck them, and their voices overlapped. Their eyes widened as they looked at each other, and feeling as if the thought had passed between them through their gazes, they broke into a laugh together.
 
 Apparently, Emilia had the exact same idea.
 
@@ -434,9 +434,9 @@ Namely—
 
 —Come to think of it, Subaru didn’t actually have a full grasp of the Royal Capital Lugunica’s layout.
 
-Near the fountain in the commoner district where he’d made his grand otherworld arrival; the commercial street with the fruit stand run by that shopkeeper he kept running into; the various candidates’ estates where he’d been put through the wringer after his awful falling-out with Emilia; and the slums where the Loot House had stood—he had memories tied to each of those places, yet they were only a tiny fraction of the vast Royal Capital.
+Near the fountain in the Commoner District where he’d made his grand otherworld arrival; the Commercial District with the fruit stand run by that shopkeeper he kept running into; the various candidates’ estates where he’d been put through the wringer after his awful falling-out with Emilia; and the slums where the Loot House had stood—he had memories tied to each of those places, yet they were only a tiny fraction of the vast Royal Capital.
 
-So the chapel of the Church of the Divine Dragon, tucked quietly into a corner of the capital’s commoner district, had been right under Subaru’s nose—built just outside the edge of his awareness.
+So the chapel of the Church of the Divine Dragon, tucked quietly into a corner of the capital’s Commoner District, had been right under Subaru’s nose—built just outside the edge of his awareness.
 
 “I can’t believe there was such an obvious church right here…”
 
@@ -446,39 +446,39 @@ So the chapel of the Church of the Divine Dragon, tucked quietly into a corner o
 
 Back then, between the classic pairing of a church and a wedding and his overriding mission to rescue Emilia no matter what, he hadn’t had the headspace to think about the setting’s background. Now that he thought about it, though, it definitely had been a church, and in a kingdom with no custom of worshiping gods, any church naturally had to be tied to the Church of the Divine Dragon.
 
-“Which means, sure, wedding Emilia-tan was a feast for the eyes, yet the whole event itself is a cursed memory for me, so my impression of the Church of the Divine Dragon is starting in the negatives.”
+“Which means, sure, wedding Emilia-tan was a feast for the eyes, but the whole event itself is a cursed memory for me, so my impression of the Church of the Divine Dragon is starting in the negatives.”
 
-“Betty was not there herself, yet a Sin Archbishop truly never does anything decent, I suppose. Still, letting that lower your impression of the Church of the Divine Dragon is just picking a fight, in fact.”
+“Betty was not there herself, but a Sin Archbishop truly never does anything decent, I suppose. Still, letting that lower your impression of the Church of the Divine Dragon is just picking a fight, in fact.”
 
-“Well, this man’s flippant remarks hardly began today.”
+“Well, this man’s flippant remarks are hardly anything new.”
 
 “Booed by both Beako and Rem… Do girls really dream about wedding dresses after all? Like, talking bad about churches ruins the vibe or something?”
 
 At Subaru’s timid question, Beatrice and Rem exchanged a glance and shrugged in unison. When Subaru’s shoulders slumped in defeat at that reaction, Emilia covered her mouth with a soft giggle and smiled, easing the mood.
 
-Catching that smile out of the corner of his eye, Subaru took the chance to rally his spirits.
+Catching that smile out of the corner of his eye, Subaru decided not to waste a rare opportunity and rallied his spirits.
 
-“Still, whatever errands brought us out here, me and Emilia-tan, plus Beako and Rem… moving around with this lineup is kind of a dream party, isn’t it?”
+“After all, whatever errands brought us out here, me and Emilia-tan, plus Beako and Rem… moving around with this lineup is kind of a dream party, isn’t it?”
 
-“I do not know about dreamy, yet it is certainly quite rare, I suppose.”
+“I do not know about dreamy, but it is certainly quite rare, I suppose.”
 
 “Now that you mention it, that’s true. Until Subaru brought Beatrice out of the Forbidden Library, she hardly ever came on outings with us. I’m sure it was the same for Rem before she fell asleep, too.”
 
-“I have no memory of that, yet I am sure that must have been the case. I am enjoying walking out and about with Emilia-san and Beatrice-chan as well.”
+“I have no memory of that, but I am sure that must have been the case. I am enjoying walking out and about with Emilia-san and Beatrice-chan as well.”
 
-“Heeey, you left me out on purpose just now, didn’t you! I’m lonely! I’m sad!”
+“Heeey, you left me out on purpose just now, didn’t you! I’m lonelyyy, I’m saaad.”
 
 Even as he said it, it was such a rare and welcome pairing that Subaru didn’t mind one bit.
 
-For now, this group was the go-visit-Filore-of-the-Church-of-the-Divine-Dragon team, tasked with scouting out the other side.
+For now, this group was the go-visit-Filore-of-the-Church-of-the-Divine-Dragon team, charged with the mission of scouting out the enemy.
 
 Now they were finally approaching the chapel where the Church of the Divine Dragon folks ought to be, and Subaru was just wondering what excuse to use to ask for Filore—when it happened.
 
 “—Enough! Stop calling me a liar already! Fine, I shall show you. This is proof that I went up to the castle!”
 
-A spirited voice rang out from inside the grounds of a large building enclosed by a stone wall—judging by the look of its roof and structure, almost certainly the church itself.
+A spirited voice rang out from inside grounds enclosed by a stone wall, over which showed the top of a large building—judging by the look of its roof and structure, probably the church.
 
-The instant they blinked in surprise at the commotion, Subaru and the others saw it. Beyond the stone wall, a vivid red glow swelled faintly upward, announcing its presence.
+The instant they blinked in surprise at the commotion, Subaru and the others saw it. —Beyond the stone wall, a vivid red glow swelled faintly, announcing its presence.
 
 “Wait, could that be…”
 
@@ -494,7 +494,7 @@ The lively clamor of young children’s voices, and the voice of the woman appar
 
 And the moment the stone wall ended and they reached the front entrance to the church grounds—
 
-“Now behold! This is the radiance of our Divine Dragon that burns away wicked hearts! The scripture itself declares it: ‘Man is born of earth, and the Dragon descends from heaven. Those who forget to look up to the skies and arrogantly believe wings grow upon their own backs shall know their sin by their fall!’”
+“Now behold! This is the radiance of our Divine Dragon that burns the wicked of heart to ash! The scripture itself declares it: ‘Man is born of earth, and the Dragon descends from heaven. Those who forget to look up to the skies and arrogantly believe wings grow upon their own backs shall know their sin by their fall!’”
 
 “Eek!”
 
@@ -502,7 +502,7 @@ And the moment the stone wall ended and they reached the front entrance to the c
 
 “Gyaaah!”
 
-Proclaiming that at the top of her lungs, a nun was holding up a glowing red light in her hand—the dragon jewel of the insignia—and chasing shrieking, scattering children around the yard with it.
+They witnessed a nun proclaiming that at the top of her lungs, a red light shining in her upraised hand—she was making the dragon jewel of an insignia glow and using it to chase shrieking, scattering children all around.
 
 Unaware of her visitors, she pursued the fleeing kids with an “Oh-ho-ho-ho!” while brandishing the glowing insignia—
 
@@ -510,7 +510,7 @@ Unaware of her visitors, she pursued the fleeing kids with an “Oh-ho-ho-ho!”
 
 “————”
 
-Stopping dead in her tracks, the nun turned back around as if her joints were creaking. Discovering Subaru and the others standing there watching the whole display, her jaw dropped wide open.
+Stopping dead in her tracks, the nun turned back around as if her joints were creaking. There she discovered Subaru and the others watching the whole display, and her jaw dropped wide open.
 
 Seeing the reaction of the blonde, red-eyed nun, Subaru had no idea what to say. Beside him, however, Emilia rummaged around in the front of her clothes—
 

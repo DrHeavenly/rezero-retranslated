@@ -4,7 +4,7 @@
 
 He knew that was the real name of the person standing before him.
 
-He had heard it secondhand before, and above all, the man himself had just given it. Contrary to his dainty appearance, Subaru had once thought it had a manly ring to it.
+He had heard it secondhand before, and above all, the man himself had just given it. Subaru had even thought once that, for someone of such dainty appearance, it had a manly ring to it.
 
 Yet even standing before him right after he had actually introduced himself by that name, Subaru could not quite reconcile the fact with what was happening in front of him.
 
@@ -28,15 +28,15 @@ Bewilderment and confusion—Emilia’s reaction was completely justified. —Ye
 
 “—Tch, isn’t it obvious? To Crusch-san’s place. This is going way too far.”
 
-Gritting his teeth, Subaru raised his low voice in anger when his turning back was called to a halt.
+Called to a halt just as he was about to turn on his heel, Subaru gritted his teeth and raised his low voice in anger.
 
 He could guess the circumstances. Borrowing the Church of the Divine Dragon’s aid to rid Crusch of the agony of the Dragon’s Blood eating away at her body had put the Crusch camp’s standing in the Royal Selection in jeopardy.
 
 And that had been Ferris’s decision, made in place of Crusch while her consciousness was clouded.
 
-Ferris’s judgment had saved Crusch, yet it had made victory in the Royal Selection an uphill battle. Even if it had been a decision Crusch—who had a fierce motive to become king—would never have wanted.
+Ferris’s judgment had saved Crusch, yet it had made victory in the Royal Selection an uphill battle. Even if it had likely been a decision that Crusch, with her strong motive for becoming king, did not want.
 
-“Still, you did all of it for Crusch-san’s sake, didn’t you?! And she fires you for that… That’s just wrong!”
+“But you did all of it for Crusch-san’s sake, didn’t you?! And she fires you for that… That’s just wrong!”
 
 “Subaru!”
 
@@ -46,7 +46,7 @@ Yet Subaru did not stop. He meant to run straight back to the Karsten estate, co
 
 However, Subaru’s very first step was blocked by someone planting herself in his path with both arms spread wide—Rem.
 
-“Rem, don’t stop me. I don’t want you guys seeing me go off and scream my head off like a total emotional wreck.”
+“Rem, don’t stop me. I don’t want you guys seeing me go scream my head off like a total emotional wreck.”
 
 “If you are aware that you are getting excessively emotional, then please stop right there. Besides, before you go on a rampage like that, should you not properly look at the other person’s face?”
 
@@ -58,11 +58,11 @@ Ferris—the very fuel for Subaru’s rage—wore an exasperated look at Subaru�
 
 “Thanks, Rem-chan… This is my first time seeing you up and walking around like this, and you’re a much better girl than I thought. Guess you just have bad taste in boys?”
 
-“…I have heard that Ferris-san looked after me while I was asleep. Since you are a benefactor of mine, I shall answer with restraint, but… that is a terrible misunderstanding.”
+“…I have heard that I was in your care as well while I was asleep, Ferris-san. Since you are a benefactor of mine, I shall answer with restraint, but… that is a terrible misunderstanding.”
 
 “Right. If that’s how you see it, Rem-chan, that’s fine by me. Still, I’m glad you woke up.”
 
-Across Subaru, caught right between them, Rem and Ferris traded that exchange. At that, Rem pursed her lips with a complicated look, and Ferris shifted gears with a “Now then.”
+Rem and Ferris had that exchange over Subaru, who was caught between them. At that, Rem pursed her lips with a complicated look, and Ferris shifted gears with a “Now then.”
 
 Narrowing his eyes as he looked down at Subaru, he said,
 
@@ -80,11 +80,11 @@ The instant he saw that smile, Subaru felt as though he had been doused in cold 
 
 “————”
 
-Catching his breath, he stared back at Ferris, who had just spoken just as harshly of himself as he had lambasted Subaru. Ever since noticing them at the mausoleum, Ferris’s demeanor had not changed—elusive, or rather, far too composed to Subaru’s eyes.
+Catching his breath, he stared back at Ferris, who had just run himself down as harshly as he had lambasted Subaru. Ever since noticing them at the mausoleum, Ferris’s demeanor had not changed—elusive, or rather, far too composed to Subaru’s eyes.
 
 A tranquil, windless sea, one might say. —Yet that could not be. Considering what had happened to Ferris, he ought to be in the middle of a violent storm, nowhere near a calm sea.
 
-Subaru strained his eyes to search Ferris’s expression for any sign of a storm. Yet Ferris himself paid no mind, winking one eye closed before letting out an “Oh.”
+Subaru strained his eyes to search Ferris’s expression for any sign of a storm. Yet Ferris himself paid no mind, closing one eye before letting out an “Oh.”
 
 “That reminds me. If you’d like, Emilia-sama, would you all care to pay your respects too?”
 
@@ -96,9 +96,9 @@ Subaru strained his eyes to search Ferris’s expression for any sign of a storm
 
 “Whoa, you really don’t know anything, do you, Subaru-kun? Acting as First Knight like that is going to embarrass Emilia-sama, you know?”
 
-At Ferris sticking his tongue out with a soft laugh, Subaru clamped his mouth shut.
+As Ferris gave a small laugh and stuck out his tongue, Subaru clamped his mouth shut.
 
-More than having his ignorance pointed out, the words “First Knight” coming out of Ferris’s mouth felt like an extraordinarily delicate subject given the current situation.
+It was less because his ignorance had been pointed out than because the words “First Knight” coming out of Ferris’s mouth felt like an extraordinarily delicate subject given the current situation.
 
 Of course, with that mischievous glint in his eyes, Ferris had no doubt brought it up on purpose.
 
@@ -112,21 +112,21 @@ Within the Royal Cemetery, that mausoleum’s presence stood unmistakably apart 
 
 Constructed of white marble selected from across the entire kingdom and adorned throughout with dragon motifs—the symbol of the Dragonfriend Kingdom—the building possessed a grandeur that overwhelmed the viewer at a mere glance. Its exterior walls, gleaming in the sunlight, radiated a majesty that seemed to bar all things wicked from entry, and the carved dragon that formed a single image across the closed double doors appeared to stand eternal guard over the dignity of the deceased royalty.
 
-Stepping inside, the monuments of slumbering royals lined the white marble corridor stretching ahead. The neatly ordered sarcophagi bore carvings and ornaments befitting each royal, so that merely looking upon them brought the departed to life in the mind’s eye.
+Once one stepped inside, the monuments of slumbering royals stood throughout the white marble corridor stretching ahead. The neatly ordered sarcophagi bore carvings and ornaments befitting each royal, so that merely looking upon them brought the departed to life in the mind’s eye.
 
 Above all, the monument of the fourth prince—their destination—evoked that feeling most strongly.
 
 “This is His Highness’s… Fourier Lugunica-sama’s grave.”
 
-Leading Subaru and the others across the polished floor with the tap of his shoes, Ferris stopped and gestured toward a particularly conspicuous monument—the sarcophagus of Fourier Lugunica.
+Leading Subaru and the others across the polished floor, his shoes tapping, Ferris stopped and gestured toward a particularly conspicuous monument—the sarcophagus of Fourier Lugunica.
 
-Inside a mausoleum kept in austere, hushed order, that rule wavered ever so slightly here.
+Within a mausoleum kept in austere, hushed order, that order wavered ever so slightly here.
 
 After all, the fourth prince’s monument was far too colorful for a place where the dead slumbered.
 
 “Are these… offerings? Letters, knitted things, and carved wooden animals…”
 
-“None of them really feel like offerings for royalty, do they? Actually, the ones who asked me to leave those here were mostly kids who didn’t have much to do with upper-class etiquette and all that, so it couldn’t be helped.”
+“None of them really feel like offerings for royalty, do they? Actually, the ones who asked me to leave those here were often kids who didn’t have much to do with upper-class etiquette and all that, so it couldn’t be helped.”
 
 “People who didn’t have much to do with it—wait, gifts from ordinary citizens? Don’t those get inspected or confiscated before they’re even brought in?”
 
@@ -140,7 +140,7 @@ A proxy visitor was someone granted special permission by the cemetery’s caret
 
 Ferris, as the fourth prince’s proxy visitor, had been entrusted with the people’s sentiments.
 
-“To begin with, the Lugunican royals were all good-natured—gentle folks who were good at getting people to dote on them—and Prince Fourier was especially bright and fun to be around. So he was always sneaking out of the castle to go play with the people in the Royal Capital, right?”
+“To begin with, the Lugunican royals were all good-natured—gentle folks who were good at getting people to dote on them—and Prince Fourier was especially bright and fun to be around. So he was always sneaking out of the castle to go mingle and play with the people in the Royal Capital, you know.”
 
 “…That’s wild. You hear stories like that all the time in manga. Still, if someone actually pulled that, it’d turn into a huge mess, wouldn’t it?”
 
@@ -180,7 +180,7 @@ In truth, that was the extent of what Subaru had ever been told about Fourier. O
 
 The instant he seconded Emilia’s suggestion, Subaru writhed as Rem pinched his side. Watching them with a wry smile, Ferris stood up.
 
-“Like I said before, I’d like you not to go lecturing Crusch-sama. I went into this prepared for it to end up like this from the start.”
+“Like I said before, I’d like you not to go to Crusch-sama and say this and that to her. I went into this prepared for it to end up like this from the start.”
 
 “But—”
 
@@ -190,17 +190,17 @@ Raising a finger to his lips, Ferris paused his words for a beat, then pointed t
 
 “If someone from the outside—me, or the Sage Council, or whoever—told you to reconsider your master-and-retainer relationship with Subaru-kun, Emilia-sama, what would you do?”
 
-“Huh? Things between Subaru and me are something I thought really hard about and decided on. So if someone said that to me, I’d feel reaaally unsettled and wonder what gives them the right—oh.”
+“Huh? The way things are with Subaru and me is something I decided after thinking really hard about it. So if someone said that to me, I’d feel reaaally unsettled and wonder what gives them the right—oh.”
 
-“That’s what it is. What you’re trying to do right now, Emilia-sama.”
+“It’s the same thing. What you’re trying to do right now, Emilia-sama.”
 
 Unwanted, oversized meddling by outsiders. Having it explained so plainly by Ferris, Emilia visibly drooped her shoulders in dejection. Faced with that reaction, Subaru could hardly relish the fact that Emilia had said she did not want anyone interfering in her relationship with him.
 
-More than anything, that persuasion hit home not just for Emilia, but for Subaru as well.
+More than anything, that argument was effective not just on Emilia, but on Subaru as well.
 
 No doubt fully aware of that, Ferris shrugged at Subaru over the crestfallen Emilia’s shoulder.
 
-“To answer your earlier question, Crusch-sama isn’t so narrow-minded. So Prince Fourier is only part of why she entered the Royal Selection.”
+“To answer your earlier question, Crusch-sama doesn’t see things that narrowly. So Prince Fourier is only part of why she entered the Royal Selection.”
 
 “…Still, it’s not a small enough part to ignore, is it?”
 
@@ -212,7 +212,7 @@ Even so, showing no sign of having been struck in a sore spot, Ferris continued.
 
 “————”
 
-“Crusch-sama didn’t let it show on the surface, either, yet she was hurt again and again, and suffered terribly. —Still, what hurt Crusch-sama most came after His Highness passed away.”
+“Crusch-sama didn’t let it show on the surface, either, yet she was hurt again and again, and suffered terribly. —But what hurt Crusch-sama most came after His Highness passed away.”
 
 “Huh…?”
 
@@ -234,11 +234,11 @@ Spilling out like a sigh, that murmur belonged to Emilia, who had arrived at the
 
 “What do you mean, ‘not all of it’…?”
 
-“Crusch-sama hated it. Truly hated it. …The thought that if she hadn’t been close to Prince Fourier, she probably would have thought the exact same way as everyone else.”
+“Crusch-sama really, truly hated it. …The thought that if she hadn’t been close to Prince Fourier, she surely would have thought the same way as everyone else.”
 
 That was something nobody could know without it actually happening, and since it could never actually happen, it was no reason for Crusch to blame herself.
 
-No matter how one struggled against it, Crusch had met Fourier and arrived at that conviction. Hating a version of herself who had never met him—a self that did not exist—could only bring pain.
+No matter how one struggled against it, Crusch had met Fourier and arrived at that way of thinking. Hating a version of herself who had never met him—a self that did not exist—could only bring pain.
 
 Yet even as he thought that, Subaru realized Crusch’s predicament was not merely that she had made a choice contradicting her platform in the Royal Selection.
 
@@ -258,13 +258,13 @@ Now that he knew the resolve and determination Crusch had carried, the ideal and
 
 If only Subaru had offered up an arm or a leg and taken Crusch’s curse onto himself instead—
 
-“See, that’s why I said you’re arrogant, Subaru-kun.”
+“Like I keep telling you, Subaru-kun, you’re arrogant.”
 
 “Wha—”
 
-“Anyone can tell just by looking at your face. No wonder Beatrice-chan can’t let go of your hand. And sure, it might be a tiny bit better, yet you know it wouldn’t solve a thing, don’t you?”
+“Anyone can tell just by looking at your face. No wonder Beatrice-chan can’t let go of your hand. And sure, it might be a tiny bit better, but you know it wouldn’t solve a thing, don’t you?”
 
-Tilting his head, Ferris’s tone—like someone reasoning patiently with a child—chided the shallowness of Subaru’s thinking without getting emotional.
+Tilting his head, Ferris spoke as though reasoning with a child, chiding the shallowness of Subaru’s thinking without getting emotional.
 
 He knew. What Subaru had just thought was an armchair fantasy, and just as Ferris said, meaningless.
 
@@ -278,7 +278,7 @@ Even if the one who saved her were Emilia’s knight, Natsuki Subaru, instead of
 
 And he was quoting none other than Crusch herself.
 
-Back when the Witch Cult had targeted Emilia and Subaru had begged Crusch for help with no bargaining chip, Crusch had cut down his pathetic plea with bracing poise.
+Back when the Witch Cult had targeted Emilia and Subaru had begged Crusch for help with no bargaining chip, Crusch had cut down his unsightly plea with bracing poise.
 
 That had been a lesson Subaru needed to learn. So he held no grudge against Crusch for it. He held no grudge at all—which made seeing it flipped right back onto her far too cruel an irony.
 
@@ -288,7 +288,7 @@ In place of Subaru, who had hung his head and run out of words, Emilia called ou
 
 Stepping forward beside Ferris, she stood before Fourier Lugunica’s gravestone, gazed at the many offerings arranged there, and then clasped the magic crystal at her chest and closed her eyes.
 
-Looking over, lined up behind Emilia, Beatrice and Rem were each offering their own silent prayers for the dead.
+Lined up behind her, Beatrice and Rem, too, could be seen each offering their own prayers for the dead.
 
 When she finished, Emilia looked at a particularly vibrant bouquet—the one Ferris had straightened while crouching, which must have been the one he himself had brought—and asked,
 
@@ -304,9 +304,9 @@ And then—
 
 ***
 
-The mausoleum doors swung shut with a heavy sound, and Subaru’s eyes met those of the dragon carved as a single image across the double doors.
+The mausoleum doors swung audibly shut, and Subaru’s eyes met those of the dragon carved as a single image across the double doors.
 
-He knew it was modeled after the Divine Dragon Volcanica, the same figure stamped onto the kingdom’s coins, yet after hearing the tragic romance surrounding Crusch and Prince Fourier, his feelings toward that Divine Dragon had grown even more tangled than before.
+He could tell it was presumably modeled after the Divine Dragon Volcanica, the same figure stamped onto the kingdom’s coins, yet after hearing the tragic romance surrounding Crusch and Prince Fourier, his feelings toward that Divine Dragon had grown even more tangled than before.
 
 “I even ran into the real deal up on the tower, and with his head all empty like that, hearing about the covenant with the kingdom or him being worshipped by the Church of the Divine Dragon just doesn’t feel very convincing…”
 
@@ -322,11 +322,11 @@ At any rate—
 
 “After this?”
 
-“Yes. Because you can’t go back to Crusch-san’s place right now… well, it’d be hard to go back, right? You lived in the same mansion all this time, so do you have somewhere to go?”
+“Yes. Because you can’t go back to Crusch-san’s place right now… well, it’d be hard to go back, right? You must have lived in the same mansion all this time, so do you have somewhere to go?”
 
-On their way to return the mausoleum key to the cemetery caretaker, asked that by Emilia, Ferris knitted his brows in trouble and scratched his cheek with a finger, at a loss for an answer.
+Asked that by Emilia on their way to return the mausoleum key to the cemetery caretaker, Ferris, his brows knitted in trouble, scratched his cheek with a finger as he wavered over how to answer.
 
-Judging by that reaction, Emilia’s question had landed a critical hit on Ferris.
+Judging by that reaction, Emilia’s point must have landed a critical hit on Ferris.
 
 In all likelihood, Wilhelm telling Subaru and the others where to find Ferris had been a painful decision born of worry for his future.
 
@@ -356,9 +356,9 @@ Yet Ferris, hearing it, clapped a hand to his forehead with a “Taha—”
 
 “Yes, yes, of course—I know you’re always serious, Emilia-sama. And I’m happy you’d invite me like that. Really, I am.”
 
-“…Still, from the way you’re answering—”
+“…But from the way you’re answering—”
 
-“—Right. It’s a lovely invitation, truly, yet I can’t nod yes.”
+“—Right. I appreciate the invitation, but I can’t say yes to it.”
 
 Shaking his head slowly with a wry smile, Ferris turned down Emilia’s offer. Strong as the urge was to press him further, Subaru could understand why he could not say yes.
 
@@ -384,13 +384,13 @@ Hit with that comeback, Subaru was shut down with nothing left to say.
 
 “…Are you really not going to change your mind?”
 
-Even Emilia could tell that Ferris’s *hate* just now was not his true feeling. That Ferris had used likes and dislikes as a pretext to refuse her offer. And that no matter what was said to him, no matter how he was treated, his devotion to Crusch would never waver.
+Even Emilia could tell that Ferris’s *hate* just now was not his true feeling. That Ferris had used likes and dislikes as a pretext to refuse her offer. And that no matter what was said to him, no matter how he was treated, his support for Crusch would not change.
 
-“Please don’t worry so much. I’m not sure whether I’ll stay in the Royal Guard, so I’ll consult the Captain, yet whether it’s a healing house or anything else, there’s no shortage of places wanting me.”
+“Please don’t worry so much. The Royal Guard… I’m not sure I’ll stay on, so I’ll talk it over with the Captain, but whether it’s a treatment clinic or anything else, there’s no shortage of places that want me.”
 
-“…You’re not gonna do anything reckless, right?”
+“…You’re not gonna give up on yourself or anything, right?”
 
-“Reckless? You mean like despairing of the world and ending my life… that sort of thing? Me, the person who hates seeing people die more than anything else in this world?”
+“Give up on myself? You mean like despairing of the world and ending my life… that sort of thing? Me, the person who hates seeing people die more than anything else in this world?”
 
 “—. My bad.”
 
@@ -402,9 +402,9 @@ Even parted from Crusch’s side, Ferris would never bend who he was as Blue, as
 
 “Were you not just scolded by Ferris-san for that very arrogance?”
 
-“Oh, yes, yes, just as Rem-chan says.”
+“Ooh, right, right, just like Rem-chan says.”
 
-“Come on, Rem…”
+“But, Rem…”
 
 “—. No matter what, there are problems that only the parties involved can resolve, you know.”
 
@@ -420,9 +420,9 @@ To Subaru voicing that frustration, Rem lowered her eyes and let out a small sig
 
 “Don’t suddenly snap back to your senses! Me, you, precious!”
 
-“Us too! We think Rem is reaaally precious!”
+“Us too! Us, Rem, reaaally precious!”
 
-“—. Thank you very much, Emilia-san.”
+“—. To you, Emilia-san, thank you very much.”
 
 “What about me?!”
 
@@ -442,7 +442,7 @@ With their banter in the background, Beatrice called out “Hey” to Ferris. St
 
 “Even if Subaru-kun is about to fall off a cliff?”
 
-“I will scoop Subaru up first, and then rush over at top speed, in fact.”
+“First comes scooping up Subaru, and then rushing over at top speed, in fact.”
 
 Hands on her hips, Beatrice huffed through her nose. At her answer, Ferris widened his eyes slightly, then pressed a hand to his mouth and let out an “Aha.”
 
@@ -450,13 +450,13 @@ The urge to laugh grew stronger, and before long, teardrops welled at the corner
 
 “Aw, come on. Don’t make me cry, Beatrice-chan-sama.”
 
-“A crybaby, just as you claimed yourself, I suppose.”
+“Just as you said yourself, you are a crybaby, I suppose.”
 
-At Beatrice’s remark, Ferris’s smile burst out in an even smaller, brighter laugh.
+At Beatrice’s remark, Ferris’s smile bubbled over all the more in small bursts.
 
 ***
 
-“If you change your mind, come visit anytime, okay? I’ll tell everyone to make sure someone’s always there to welcome you! It’s a promise, all right? Can you keep a promise, Ferris?”
+“If you change your mind, come visit anytime, okay? I’ll tell everyone to make sure someone’s always there to welcome you! It’s a promise, all right? Are you someone who can keep a promise, Ferris?”
 
 “I just caught a stray bullet!”
 
@@ -468,7 +468,7 @@ He knew full well there was no malice or scheme behind it, and guilt had mounted
 
 “It’s not like I have any hard feelings toward Emilia-sama and the rest, though.”
 
-Even if he had relinquished the title himself, Ferris had been Crusch’s knight.
+Even if he had relinquished the right himself, Ferris had been Crusch’s knight.
 
 For someone like him to take shelter from the rain beneath the umbrella of a Royal Selection candidate other than Crusch, even temporarily, was out of the question. If word got out, it would not reflect well on Crusch, and above all, he was terrified of what Crusch would think of him.
 
@@ -476,9 +476,9 @@ For someone like him to take shelter from the rain beneath the umbrella of a Roy
 
 In the mausoleum, before the gravestone and sarcophagus, he had thought he had confessed as much as time allowed. Even so, only a brief while later, lingering regrets he wanted someone to hear were already welling up again.
 
-Moping on and on—even after switching his attire to men’s clothes, the spineless softness at his core would not peel away at all. He truly despised himself.
+Moping on and on—even after switching his attire to men’s clothes, the unmanly softness at his core would not peel away at all. He truly despised himself.
 
-If there was even a single thing he could consider a right decision—
+If there was one thing, just one, that he felt someone like him had decided rightly—
 
 “I’m glad I was the one to bring it up.”
 
@@ -486,7 +486,7 @@ Just as he had told Emilia and the others, Ferris had been the one to propose hi
 
 The moment the Church of the Divine Dragon extended its hand and he decided to borrow the power of Filore’s sacrament, he had braced himself to lose his right to remain by Crusch’s side. Only, Ferris’s soul could not sit still and wait to hear those words spoken from Crusch’s own mouth.
 
-So he had spoken first, sparing himself from having Crusch cut him off herself. —What a joke. He had tried to praise a right decision, and it was just another display of that spinelessness he hated.
+So he had spoken first, avoiding having Crusch be the one to cut him off. —Oh, so that was all it was. He had tried to praise a right decision, and it was just another display of that unmanly softness he hated.
 
 “All I ever do is lie…”
 
@@ -500,7 +500,7 @@ His dismissal as a knight had been to protect his own fragile heart, and he knew
 
 And as for Emilia and her camp—rising from an overwhelmingly disadvantaged start to rack up achievement after achievement, giving the high nobles endless headaches over her half-elf heritage—there was no way he felt nothing toward their rapid ascent, and especially toward the exploits of Subaru, who stood in the same position of knight.
 
-In fact, Ferris had never asked Subaru about his ungloved right hand.
+In fact, Ferris had never asked Subaru about the story behind his ungloved right hand.
 
 Since Subaru had not brought it up himself, Ferris could guess it was probably a method difficult to put to use in treating Crusch. Yet a guess was only a guess. He had not confirmed it. The reason was obvious: he had fled from the possibility that there might have been an answer other than relying on the Church of the Divine Dragon.
 
@@ -512,7 +512,7 @@ If you truly cared for someone, wouldn’t you cherish the convictions they refu
 
 Wasn’t it the very fury of confronting that unacceptable reality that had made Crusch remember Fourier, forcing her—of all people—to see the callousness of what Ferris had done?
 
-If that tangle of Crusch’s *memories* recalling Fourier Lugunica had been summoned by fury at Ferris trampling her vow—
+If that tangling of Crusch’s *memories*, in which she had recalled Fourier Lugunica, had been summoned by fury at what Ferris had done in trampling her vow—
 
 Then Ferris might be hated not only by Crusch, but by Fourier as well.
 
@@ -520,9 +520,9 @@ Then Ferris might be hated not only by Crusch, but by Fourier as well.
 
 He realized he was once again pretending at remorse while fishing for words to comfort himself.
 
-If he had time to waste on such triviality, he needed to settle his own footing from here on out so he would not cause worry to Emilia and the others—or to Wilhelm, whom he had left caught between himself and Crusch.
+If he had time to waste on such triviality, he needed to settle where he would stand from here on out so he would not have to worry Emilia and the others—or Wilhelm, whom he had left caught between himself and Crusch.
 
-In truth, he had lost his reason to remain a knight. His title of Blue was still intact, so if he showed up at a healing house or a magic research institute, he would be welcomed with open arms. Securing a livelihood would be easy, yet merely drifting along would have no meaning.
+In truth, he had lost his reason to remain a knight. His title of Blue was still intact, so if he showed up at a treatment clinic or a magic research institute, he would be welcomed with open arms. Securing a livelihood would be easy, yet merely drifting along would have no meaning.
 
 Continuing to save people with these healing hands was a given, yet he had another wish as well.
 
@@ -530,7 +530,7 @@ Even if Ferris—no, Felix Argyle—had thrown away his own right to wish for it
 
 “—Ah, thank goodness. I was worried we might miss each other.”
 
-Suddenly, on the way back from the cemetery, the ears of Ferris—who had been glaring down at the cobblestones of the noble district—twitched in response to a voice addressed to him.
+Suddenly, as Ferris glared down at the cobblestones of the Noble District on his way back from the cemetery, his ears twitched in response to a voice addressed to him.
 
 He stopped and looked ahead. Directly in front of him, standing in the middle of the street, was a lone figure. —Someone he recognized.
 
@@ -540,7 +540,7 @@ After all, the man was—
 
 “—Russell Fellow, right? From the Merchants’ Guild.”
 
-“Yes, indeed. I am greatly honored that you remember me. On my end, would Ferris-sama be preferable? Or Felix-sama?”
+“Yes, indeed. I am greatly honored that you remember me. For our part, would Ferris-sama be acceptable? Or perhaps Felix-sama?”
 
 “…Either one, whichever you like.”
 
@@ -552,7 +552,7 @@ At the man bowing with polished courtesy—Russell Fellow—Ferris closed one ey
 
 The man was the shrewd representative of the Royal Capital’s Merchants’ Guild, renowned for standing head and shoulders above even the seasoned old hands among the capital’s merchants. In fact, they had borrowed his help with supplying and transporting provisions during the White Whale subjugation, so he was hardly a stranger to the Crusch camp.
 
-“Even so, as I am now, I can’t get in on any moneymaking schemes, you know? Sorry to say…”
+“That said, as I am now, I can’t get in on any moneymaking schemes, you know? Sorry to say…”
 
 “You dissolved your master-and-retainer contract with Duchess Karsten. Yes, I am aware.”
 
@@ -564,11 +564,11 @@ Because Russell had plainly been lying in wait for him. He had never done anythi
 
 And there was one more foolish thing he had been slow to notice.
 
-“…Even though it’s still evening, is this street usually this deserted?”
+“…It’s still only evening. Is this street usually this deserted?”
 
 “————”
 
-Russell stood in the middle of the street, about ten meters from Ferris. Neither around Russell nor around Ferris was there a single soul approaching along the noble-district avenue.
+Russell stood in the middle of the street, about ten meters from Ferris. Neither around Russell nor around Ferris was there any sign of a single soul approaching along the Noble District avenue.
 
 Late at night or early in the morning would be one thing, yet at an hour when the sun had not even finished setting, that was impossible. And when the impossible happened, there was always a reason behind it.
 
@@ -586,9 +586,9 @@ Slowly, Russell shook his head as if in lament. —In that instant, someone who 
 
 Catching his breath, Ferris was frozen in place. It happened too fast to do anything. All he could tell was that the blade held to him was a thin, deeply curved saber, and that the person standing behind him was considerably taller than he was. —No, and one more thing.
 
-“…You’re not just a merchant, are you?”
+“…Doesn’t look like you’re just a merchant, does it?”
 
-“Who can say? I do hope I can be one.”
+“Who can say? I do wish I could be just that.”
 
 As Russell closed the distance step by step, Ferris—helpless with a blade against his throat—tried at least not to look away, and hated himself all over again.
 
@@ -596,6 +596,6 @@ How could he ever have assumed a man capable of such cold eyes was an ordinary c
 
 He bit his lip tight, holding back any sign of weakness or a groan. That was the utmost he could manage right now, Ferris admonished himself.
 
-Looking down at Ferris from up close, his eyes remaining cold, Russell declared:
+Looking at Ferris from up close, his eyes remaining cold, Russell declared:
 
-“Now that you are no longer the Duchess’s knight, there is no hesitation in interrogating you. You will tell me everything—about the Sacrament of the Immortal King handed down in House Argyle.”
+“Now that you are no longer the Duchess’s knight, I have no hesitation even about interrogating you. You are going to talk. —About the Sacrament of the Immortal King handed down in House Argyle.”

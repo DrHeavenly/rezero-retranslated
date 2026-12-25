@@ -1,4 +1,4 @@
-# Chapter 15 — Together to Hell
+# Chapter 15 — Together All the Way to Hell
 
 —When the spreading hellfire swallowed Natsuki Subaru, Beatrice doubted her own eyes.
 
@@ -18,9 +18,9 @@ And yet—
 
 “————”
 
-Within the gaze of Beatrice, who narrowed her eyes as she asked, the one who answered was Tiga Rauleon, leaning half his body against the wall as he pushed himself upright.
+Beatrice had asked with narrowed eyes, and the one in her sight who answered was Tiga Rauleon, who had raised himself up where he was, half his body leaning against the wall.
 
-In the thick of the fierce clash, the young man who ought to have been knocked clean out after being kicked into the wall by the rampaging girl with the Dragon Eye—Crusch—let out a long, exhausted breath. With one hand he gripped his favored sword, and with the other he pressed against his own flank. —Seeing the clothes around his flank charred where his hand rested, and the skin beneath blackened to charcoal, Beatrice shuddered.
+The young man who ought to have been knocked clean out, kicked into the wall in the thick of the fierce clash by the rampaging girl with the Dragon Eye—Crusch—let out a long, exhausted breath. With one hand Tiga gripped his favored sword, and with the other he pressed against his own flank. —Seeing the clothes around his flank charred where his hand rested, and the skin beneath blackened to charcoal, Beatrice shuddered.
 
 That was not a wound dealt by Crusch. And that very wound was—
 
@@ -46,11 +46,11 @@ His method was—
 
 “Even so, slicing open your own belly and casting magic from the wound while prepared to scorch your own insides—neither is an easy choice, in fact. …Only a human whose mind is bound by something far beyond a sense of duty could do that, I suppose.”
 
-“Feels a bit unfair to be called out of my mind like that. …Though I guess I can’t blame you.”
+“You make it sound like I’m out of my mind, which feels a bit unfair. …Though I guess I can’t blame you.”
 
-Though exhaustion weighed down his voice, the answer itself was matter-of-fact, and Beatrice felt a chill creep through a liver she did not possess.
+Though exhaustion weighed down his voice, the answer itself was matter-of-fact, and Beatrice felt a creeping chill spread through guts she did not possess.
 
-The Tiga Beatrice knew was from a bare day or two since they had met at the Church of the Divine Dragon—an exceedingly brief span of time. Even so, in that short window, it was true that she had taken a liking to how well he got along with Subaru, and to his nimble way of speaking and easy manner.
+All Beatrice knew of Tiga came from the bare day or two since they had met at the church of the Church of the Divine Dragon—an exceedingly brief span of time. Even so, in that short window, it was true that she had taken a liking to how well he got along with Subaru, and to his nimble way of speaking and easy manner.
 
 That impression refused to line up with the Tiga before her eyes. —Indeed, this mechanical judgment that disregarded his own self just to carry out the necessary task was the exact opposite of how he had seemed until now.
 
@@ -58,7 +58,7 @@ What on earth drove him to go this far?
 
 An obsession beyond the bounds of reason, far past any mere sense of duty—Beatrice knew a human who moved on that kind of resolve. Tiga’s obsession was of the very same nature as Roswaal’s.
 
-A man who spent four hundred years warping countless fates, aiming for the realm of a fiend in order to see his goal through. —Was Tiga trying to reach the same place as Roswaal?
+A man who had spent four hundred years warping countless fates, aspiring to the realm of a devil who would see his goal through even so. —Was Tiga trying to reach the same place as Roswaal?
 
 “I’m just doing what has to be done. —To take back my life.”
 
@@ -84,7 +84,7 @@ Within Beatrice, her first impression of Tiga was now beyond recovery.
 
 Facing Tiga head-on, Beatrice narrowed her round eyes and nodded.
 
-In truth, it was so. From the moment Beatrice and the others had witnessed the carnage at the McMahon estate and encountered Crusch, its perpetrator, there had been nothing mistaken in Tiga’s actions. He had deferred to Subaru’s intentions as far as he could and tried to cooperate in subduing Crusch, and it was undeniably Crusch herself who had rejected every last bit of that judgment.
+In truth, it was so. From the moment Beatrice and the others had witnessed the carnage at the McMahon estate and encountered Crusch, its perpetrator, there had been nothing mistaken in Tiga’s actions. He had deferred to Subaru’s intentions as far as he could and tried to cooperate in subduing Crusch, and it was undeniably Crusch herself who had rejected that judgment at every turn.
 
 To protect himself from such a dangerous figure, Tiga had the right to make a ruthless decision. Even if that decision meant catching Subaru—his ally in the fight—in the blast, there was no moral ground to condemn him out of hand for it.
 
@@ -110,7 +110,7 @@ Tiga’s words and deeds were justifiable, and yet—
 
 Soundlessly severed, the flickering fire parted, and standing composed in the space opened at its center was the girl with the Dragon Eye—Crusch Karsten, her right hand having loosed the knife-hand strike that split the flames, her left arm cradling an unconscious Subaru.
 
-“Cut the heat… no, the flow of force. So this is what they call a *death point*.”
+“I cut the heat… no, the flow of force. So this is what they call a *death point*.”
 
 Touching the eyelid of her Dragon Eye with the right hand that had delivered the strike, Crusch murmured in satisfaction.
 
@@ -126,7 +126,7 @@ Beatrice would side with Crusch Karsten.
 
 “—That’s hardly a wise decision, Miss Beatrice. Just because she saved your contractor Subaru doesn’t mean you should let your eyes be clouded. The Duchess is dangerous.”
 
-“Don’t treat Betty like some reckless, thoughtless spirit, in fact. Oh, though if Betty really were a rash, indiscriminate spirit, then siding with the girl who saved Subaru would be only natural after all, I suppose.”
+“Don’t treat Betty like some reckless, thoughtless spirit, in fact. Oh, though if Betty really were a rash, indiscriminate spirit, then siding with that girl who saved Subaru might be only natural after all, I suppose.”
 
 “Is this really the time to be nitpicking?! People are going to notice this fire and come running any moment now. Once you pick the wrong side, it’ll be too late to regret it. What happens to Subaru then!”
 
@@ -160,7 +160,7 @@ The explosive gust unleashed shook the entire mansion, radiating out from the st
 
 ***
 
-“—After that, we shook that man off and fled into the sewers, I suppose. We wanted to get farther away, but we couldn’t push our luck while Subaru was sound asleep, in fact.”
+“—After that, we shook that man off and fled into the sewers, I suppose. We wanted to get farther away, but we couldn’t push our luck while Subaru was off in dreamland, in fact.”
 
 Nestling gently at his side to support his body, Beatrice recounted what had happened, and Subaru, sorting through the information with a muddled head, managed to mutter, “I see…”
 
@@ -178,9 +178,9 @@ Yet that part of the story was the only moment his lips could loosen even a frac
 
 “Tiga did this…”
 
-“There’s no mistake, I suppose. Saying he couldn’t use magic during the fight was either a bluff, or… no, it’s nothing, in fact.”
+“There’s no mistake, I suppose. When he said mid-fight that he couldn’t use magic, it was either a bluff, or… no, it’s nothing, in fact.”
 
-“What is it? Now I’m worried you’ve got something to worry about.”
+“What is it? It sounds like something’s bugging you, and that’s bugging me.”
 
 “I only thought it wasn’t something to dwell on when we already have enough worries, I suppose. In any case, that man cast his magic fully expecting you to be caught in it, in fact. Betty’s opinion of him has plummeted to rock bottom, I suppose.”
 
@@ -188,7 +188,7 @@ Yet that part of the story was the only moment his lips could loosen even a frac
 
 At Beatrice’s anger, her brows raised and her cheeks puffed out, Subaru’s own feelings were hopelessly tangled.
 
-Of course, he had no intention of just brushing off being hit with an attack that could have killed him. He didn’t—and yet, overwhelmed by Crusch, it had been the lifeline Tiga found on the razor’s edge between life and death. He couldn’t dismiss out of hand the decision Tiga had made in the heat of battle.
+Of course, he had no intention of just brushing off being hit with an attack that could have killed him. He didn’t—and yet, it had been the lifeline Tiga found while overwhelmed by Crusch, on the razor’s edge between life and death. He couldn’t dismiss out of hand the decision Tiga had made in the heat of battle.
 
 Just then, Beatrice’s gaze on Subaru turned stern.
 
@@ -216,7 +216,7 @@ Leading the way through the dim sewers by the glow of a lagmite ore lamp, she ma
 
 “…C-Crusch-san?”
 
-“I will not permit you to make contact with Tiga Rauleon. Leaving aside the fact that we crossed blades, that man is one of those commanding the pursuers currently on our trail. Go to meet him carelessly, and you will only find yourself placed in chains.”
+“I will not permit you to make contact with Tiga Rauleon. That we crossed blades is one reason, but that man is also one of those commanding the pursuers on our trail at this very moment. Go to meet him carelessly, and you will only find yourself placed in chains.”
 
 “Well, yeah, but from Tiga’s position he didn’t really have much choice, I mean, given how things went down…”
 
@@ -230,7 +230,7 @@ The atrocity at the McMahon estate, and now her pointing a dagger at Subaru righ
 
 With that thought in mind, their standoff stretched on for a while, until—
 
-“…Astonishingly, no wind of deceit blows from you.”
+“…Astonishingly, no wind blows of any intent to deceive me.”
 
 Saying so, it was Crusch who lowered the dagger first.
 
@@ -272,7 +272,7 @@ Being called honest for that was hardly something he could be glad about.
 
 “Beatrice…”
 
-“And Subaru is just as bad, in fact. What are you moping over something that isn’t your fault for, I suppose? At this rate, you’ll start blaming yourself if a child so much as trips by the roadside, in fact. If that happens, you’ll be too busy to have time to dote on Betty, I suppose. I lodge a fierce protest, in fact.”
+“And Subaru is just as bad, in fact. Why are you moping over something that isn’t your fault, I suppose? At this rate, you’ll start blaming yourself if a child so much as trips by the roadside, in fact. If that happens, you’ll be too busy to have time to dote on Betty, I suppose. I lodge a fierce protest, in fact.”
 
 Hands planted on her hips, Beatrice put on an out-of-place show of indignation. Realizing that this was her way of looking out for them, shrinking the tension between Subaru and Crusch down to size, Subaru let out a breath.
 
@@ -282,7 +282,7 @@ Crusch, too, nodded solemnly with an “Indeed.”
 
 “…Cooperation?”
 
-“Yes. Right now, the nation stands in the midst of a crisis of survival, brought on by the schemes of numerous traitors who have infiltrated all the way to the Kingdom’s very core. It is precisely in this moment that I wish to borrow your strength—the strength of Natsuki Subaru, who joined hands with my house and made a tremendous contribution to the subjugation of the White Whale.”
+“Yes. Right now, the nation stands in the midst of a crisis that threatens its very survival, brought on by the schemes of numerous traitors who have infiltrated all the way to the Kingdom’s very core. It is precisely in this moment that I wish to borrow your strength—the strength of Natsuki Subaru, who joined hands with my house and made a tremendous contribution to the subjugation of the White Whale.”
 
 “——Hk.”
 
@@ -304,9 +304,9 @@ At Crusch so plainly declaring the return of her *memories*, Subaru’s cheeks s
 
 The shock that hit him was a complicated mix of joy and indignation. That Crusch’s *memories* had returned was, in itself, something to rejoice over from the bottom of his heart. Even so, for her to disparage the Crusch from the time she had no *memories* so viciously—
 
-“A wind of dissatisfaction. Surely you do not mean to say you supported me without my *memories*?”
+“A wind of dissatisfaction. Surely you do not mean to say that you support the version of me with no *memories*?”
 
-“It’s not some simple thing like that! Now with your *memories*, and back then without your *memories*—both of ’em are Crusch-san to me—”
+“It’s not some simple thing like that, all right? You now, with your *memories*, and you back then, without your *memories*—they’re both Crusch-san to me, so—”
 
 “—No, you are wrong. A Crusch Karsten without her *memories* cannot possibly be Crusch Karsten. That is why!”
 
@@ -346,15 +346,15 @@ A band of pursuers searching for Subaru, Beatrice, and Crusch had descended into
 
 “On top of that? What? There’s something even worse?”
 
-“Even though Tiga Rauleon knew your true intentions, you too have been deemed complicit in the murder of Miklotov McMahon. That man must have reported it so.”
+“Even though Tiga Rauleon, who knows your intentions, was there, you too have been deemed complicit in the murder of Miklotov McMahon. That man must have reported it so.”
 
 “————”
 
-“The rest is your choice. If you deem me unworthy of trust, then ask the pursuers coming behind us for protection. —Farewell.”
+“The rest is for the two of you to choose. If you deem me unworthy of trust, then ask the pursuers coming behind us for protection. —Farewell.”
 
 Having said everything she pleased, Crusch turned her back as if she had no intention of entertaining any further conversation, dropped her lamp into the sewage, and broke into a brisk run.
 
-Once not even the faint light of the lamp sinking into the dirty water reached her receding back, only her fading footsteps pressed Subaru to choose like a countdown.
+Once not even the faint light of the lamp sinking into the dirty water reached her receding back, only her fading footsteps, like a countdown, pressed Subaru to choose.
 
 Reject Crusch’s claim, join up with the soldiers chasing them, spill everything, and ask for protection—or chase after the back of Crusch, disappearing into the dark to fight a massive conspiracy all on her own. One of the two.
 
@@ -362,11 +362,11 @@ Reject Crusch’s claim, join up with the soldiers chasing them, spill everythin
 
 She had misunderstood Ferris’s true feelings, and she was in a state of mind where she would not hesitate to turn a blade even on Subaru. Including her sudden bursts of emotion, Crusch’s mental state was unstable.
 
-At worst, cutting down Miklotov and everything else carried the terrifying possibility of being an utterly groundless rampage by a Crusch gripped by paranoia.
+At worst, there was the alarming possibility that everything, cutting down Miklotov included, was a rampage without the slightest justification by a Crusch gripped by paranoia.
 
 In a situation like this, what was the right thing to do—
 
-“Subaru, calm down and listen, I suppose. No matter which you choose or whose side you take, Betty is on Subaru’s side and will stay right beside you always, in fact.”
+“Subaru, calm down and listen, I suppose. No matter which you choose or whose side you take, Betty is on your side and will stay right beside you always, in fact.”
 
 “Beako…”
 
@@ -380,7 +380,7 @@ No matter what choice he made, scrambling with everything he had to turn it into
 
 “I can’t leave Crusch-san alone. You’re coming with me all the way to hell, Beatrice!”
 
-“As long as I’m with Subaru, I wouldn’t even mind being sealed away for four hundred years, I suppose!”
+“As long as I’m together with Subaru, I wouldn’t even mind being sealed away for four hundred years, I suppose!”
 
 “I’d mind, so don’t say something that scary?!”
 
@@ -388,7 +388,7 @@ Saying so, Subaru scooped his dependable, beloved partner up into his arms and s
 
 Whether she was right or wrong, he could not leave Crusch alone.
 
-Whether to stop her or to help her, he must not let Crusch out of his sight.
+Whether to stop her or to help her, he must not leave Crusch’s side.
 
 “Ah, dammit, my arm hurts!”
 
@@ -398,9 +398,9 @@ Carrying that pain with him, even more than lamenting how he had been swept alon
 
 Causing them trouble was bad enough, yet the pain of making them worry hurt far worse.
 
-Emilia, Rem, Ram, Petra, Meili, Garfiel—all of them. And so, chewing down the pain in body and soul alike, Subaru strained his eyes into the dimness,
+Emilia, Rem, Ram, Petra, Meili, Garfiel—all of them. And so, biting down on the pain in body and soul alike, Subaru strained his eyes into the dimness,
 
-“Somehow—pull something off for me, Otto!”
+“Somehow, make this work out for me, Otto!”
 
 —flinging this sudden crisis onto a friend who was not even there as he ran.
 
@@ -408,13 +408,13 @@ Emilia, Rem, Ram, Petra, Meili, Garfiel—all of them. And so, chewing down the 
 
 —At that same hour, in the Royal Guest Hall of the Royal Capital of Lugunica.
 
-For both the Kingdom of Lugunica and the camp of Royal Selection candidate Emilia, this day was supposed to have been the starting point of an event of tremendous significance.
+For both the Kingdom of Lugunica and the camp of Royal Selection candidate Emilia, this day was supposed to have been the starting point of an event of great, great significance.
 
 A golden opportunity to remove the lingering bane left behind by the Witch Cult’s calamity that had struck the Water Gate City of Priestella. With the cooperation of the Church of the Divine Dragon, Emilia and her camp were meant to stand witness to that moment and watch months of helplessness finally be wiped away—or so the plan had been.
 
 “—And yet, what sort of situation is this supposed to be?”
 
-Having finished preparations to depart, all that remained was waiting for Subaru and Beatrice to return from their errand away from the hall. While the camp had been passing the time over tea in the parlor, Otto Suwen put that question as calmly as he could to the sudden visitors.
+With preparations to depart complete, all that remained was waiting for Subaru and Beatrice to return from their errand away from the hall. The camp had been enjoying teatime in the parlor in the meantime, and from among them, Otto Suwen put that question as calmly as he could to the sudden visitors.
 
 The ones who had come tramping noisily into the Royal Guest Hall were all Royal Soldiers wearing gear that marked their official standing in the Kingdom—and as a heavy, tense air hung about them, Otto stepped forward to shield the women, Emilia included.
 
@@ -438,7 +438,7 @@ If they had at least enough sense to recognize that—
 
 The instant that low voice rang out, the Royal Soldiers fanned out across the parlor snapped their backs straight in unison with crisp discipline. Slipping through the ring of soldiers now standing at attention, approaching with heavy, booming strides, was a towering man of immense build.
 
-Clad head to toe in gleaming steel-colored armor, with a face like carved crag, he was the Captain of the Royal Guard of the Kingdom of Lugunica—the man standing at the very pinnacle of the Kingdom’s knights, Marcos Gildark.
+Clad head to toe in gleaming steel-colored armor, with a face like a great crag, he was the Captain of the Royal Guard of the Kingdom of Lugunica—the man standing at the very pinnacle of the Kingdom’s knights, Marcos Gildark.
 
 “Marcos-san…”
 
@@ -448,7 +448,7 @@ Emilia blinked her violet eyes at Marcos stepping forward. In contrast to his ru
 
 Then, raising his head, he fixed his gaze upon Emilia and everyone in the camp gathered around her—especially Otto and Garfiel, who met him with stern looks—and spoke.
 
-“The reason I have called upon you in this manner is to request that Emilia-sama attend at the Royal Castle. There is an urgent matter of suspicion that we must verify without delay.”
+“The reason I have called upon you in this manner is to request that Emilia-sama attend at the Royal Castle. There is a matter of suspicion that we must, at all costs, verify without delay.”
 
 “That’s rather out of the blue. Suspicion? Just what could that be…”
 
@@ -456,7 +456,7 @@ Then, raising his head, he fixed his gaze upon Emilia and everyone in the camp g
 
 “About Subaru?”
 
-Following proper etiquette, showing due respect, yet brooking no refusal—hearing that the suspicion Marcos spoke of concerned Subaru, Emilia reacted in words, and Otto and the rest each showed their reaction in expression and bearing.
+Marcos followed proper etiquette and showed due respect, yet his bearing brooked no refusal. Hearing that the suspicion he spoke of concerned Subaru, Emilia reacted in words, and Otto and the rest each showed their own reaction in expression and manner.
 
 Otto regretted that it gave Marcos an opening to speak his next words.
 

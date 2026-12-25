@@ -24,9 +24,9 @@ It was while the three of them were coordinating the cleanup like this that they
 
 Splashing soap suds up in the washbasin, Garfiel answered Petra’s remark as he scrubbed the dishes. Narrowing his emerald eyes, he wrestled with a stubborn stain on a plate using a hemp cloth in place of a sponge.
 
-“I ain’t laid eyes on her myself, sure, but if she’s the kind of person whose looks alone cause that much of a fuss, she ain’t something ya can hide even if ya try. All the more if she’s healin’ the Duchess’s body and gonna do the same thing in Priestella.”
+“I ain’t laid eyes on her myself, sure, but if she’s the kind of person whose looks alone cause that much of a fuss, she ain’t something ya can hide even if ya try. All the more if she’s healed the Duchess’s body and she’s gonna do the same thing in Priestella.”
 
-“—Mm, I think that’s a hundred out of a hundred for Garf-san’s understanding. You’re really starting to read the political climate now. Good boy, good boy.”
+“—Mm, I think that understanding of yours gets a hundred out of a hundred, Garf-san. You’re really starting to read the political climate now. Good boy, good boy.”
 
 “Don’t talk like ya were testin’ me! Just so ya know, I’m older than ya are, Petra!”
 
@@ -56,7 +56,7 @@ If that alone functioned as sufficient proof of bloodline in this world, it woul
 
 “—The Dragon Stone.”
 
-Raising an eyebrow at having his conclusion stolen, Subaru looked over to find Petra holding out the plate she had just finished wiping dry from Garfiel, her eyes fixed on him.
+Raising an eyebrow at having his conclusion stolen, Subaru looked over to find that Petra had finished drying the plate Garfiel had passed her and was holding it out, her eyes fixed on him.
 
 “Yep,” Subaru nodded, taking both the plate and her conclusion from her.
 
@@ -64,25 +64,25 @@ Raising an eyebrow at having his conclusion stolen, Subaru looked over to find P
 
 “Huh? Way ya say it, something about it botherin’ ya, Cap’n?”
 
-“Nah, when I first heard about it I didn’t think much of it, y’know? It’s a fantasy world, so I actually got kinda hyped thinking, oh, cool, a mysterious magic item like that exists…”
+“Nah, when I first heard about it I didn’t think anything of it, y’know? It’s a fantasy world, so I actually got kinda hyped thinking, oh, cool, a mysterious magic item like that exists…”
 
 “But not anymore?”
 
-“Yeah. Because right now, I’ve got way too many things that come to mind when I hear about items that tell you the future… and pretty much all of ’em are bad memories.”
+“Yeah. Because these days, all sorts of things come to mind when I hear about items that tell you the future… and more than a few of ’em are damn bad ones, too.”
 
 At Subaru’s sour expression, as if he had bitten down on something bitter, Petra and Garfiel exchanged a glance.
 
 Subaru had been living in this other world for nearly two years now, and honestly, there were way too many things here that dressed themselves up as prophecy or the guidance of fate just to plant ideas in people’s heads.
 
-In Vollachia, Abel had treated the Stargazers as enemies; the Witch of Greed he’d met at the Tomb had handed Beatrice a blank book meant to dictate how she lived her life. And above all, he’d even heard that the Gospels delivered into the hands of Witch Cultists twisted their very nature into something evil.
+In Vollachia, Abel had treated the Stargazers as enemies; the Witch of Greed he’d met at the Tomb had handed Beatrice a blank book meant to dictate how she lived her life. And above all, he’d even heard that the Gospels said to be delivered into the hands of Witch Cultists twisted their very nature into something evil.
 
 How was this Dragon Stone any different from all those other forces meddling from the sidelines to bend fate out of shape?
 
-“I get why people lean on something when they’re told it shows the future. Especially if it’s got a track record to back it up. Still, letting you win a little at first so they can bleed you dry later is a classic con-artist move.”
+“I get why people end up leaning on something when they’re told it shows the future. Especially if it’s got a track record to back it up. Still, letting you win a little at first so they can bleed you dry later is a classic con-artist move.”
 
 Letting you win on the small stuff so they can rope you into a choice that suits them later.
 
-As long as you didn’t know what you’d be made to do when that crucial big choice rolled around, trusting fate’s little tattletale to have your best interests at heart was dangerous.
+As long as you didn’t know what you’d be made to do when that crucial big choice rolled around, it was surely dangerous to put too much faith in fate’s little tip-offs being good for you.
 
 Thinking that, Subaru felt a real sense of alarm toward the Dragon Stone’s prophecies themselves—
 
@@ -104,7 +104,7 @@ Facing a puzzled Subaru, the two of them spoke one right after the other.
 
 “Yeah.” “Mm.”
 
-Seeing both of them nod in unison, Subaru thought for a second it had to be some kind of joke. Yet their eyes were completely serious, their faces plainly marked with bewilderment and unease, leaving Subaru blinking in surprise.
+Seeing both of them nod in unison, Subaru thought for a second it had to be some kind of joke. Yet their eyes were completely serious, their faces plainly marked with bewilderment and confusion, leaving Subaru blinking in surprise.
 
 Their reaction felt like that of people who’d just been shown a completely unexpected way to solve a quiz—a genuine brush with something wholly outside their frame of reference. It had been a while since he’d hit a culture gap like this—no, actually, he’d just tasted one over royal succession by bloodline not long ago.
 
@@ -116,41 +116,41 @@ At the same time, the weight of this country being called the Dragonfriend Kingd
 
 “Petra’s a lovely young maiden who bloomed in a country village, and Garfiel’s our golden rookie who grew up in a hidden village cut off from the outside world.”
 
-In other words, compared to people born and raised in the major cities, neither of them had received much of a Lugunican citizen’s formal education or direct benefits—and if even these two never entertained the thought of doubting the Dragon Stone, that was proof of just how deeply trust in the Dragon had settled like sediment at the bottom of their subconscious.
+In other words, compared to people born and raised in the major cities, neither of them had received much of the education or the benefits due a citizen of the Kingdom—and if even these two never entertained the thought of doubting the Dragon Stone, that was proof of just how deeply trust in the Dragon had settled like sediment at the bottom of their subconscious.
 
 If that was true for people with their backgrounds, then anyone whose identity was tightly bound to the Kingdom would be even less likely to ever take the Dragon Stone lightly. —That was precisely why this country had the foundation to launch the Royal Selection without hesitation in the royal family’s absence.
 
 And if that was the case—
 
-“—What Crusch-san was trying to do was seriously incredible, wasn’t it.”
+“—What Crusch-san was trying to do was seriously incredible, huh.”
 
-Setting aside whether her ideal was right or wrong, Subaru finally understood all over again what a staggering decision Crusch had made in championing independence from the Dragon’s covenant in a world where faith in the Dragon ran this deep.
+Setting aside whether her ideal was right or wrong, Subaru at last came to a fresh understanding of what a staggering decision it had been for Crusch to champion independence from the Dragon’s covenant in a world where faith in the Dragon ran this deep.
 
 In fact, going by early expectations alone, Crusch had been the overwhelming frontrunner of the Royal Selection.
 
-The very fact that the Royal Selection hadn’t immediately become a one-woman race for Crusch showed just how hard her platform was for the present Kingdom to swallow. —At the same time, Subaru guessed at the true aim behind the White Whale subjugation right after the Royal Selection began.
+The very fact that the Royal Selection hadn’t immediately become a one-woman race for Crusch showed just how hard her platform was for the present Kingdom to swallow. —At the same time, Subaru guessed at the aim behind the White Whale subjugation right after the Royal Selection began.
 
-Of course, part of that subjugation had surely been Crusch wanting to let Wilhelm—whom she had welcomed into her camp—carry out his vengeance. Yet by bringing down the White Whale, one of the Three Great Mabeasts that had tormented people for centuries, all on her own, hadn’t she been trying to prove something?
+Of course, part of that subjugation had surely been Crusch wanting to let Wilhelm—whom she had welcomed into her camp—carry out his vengeance. Yet by bringing down the White Whale, one of the Three Great Witchbeasts that had tormented people for centuries, all on her own, hadn’t she been trying to prove something?
 
 Her resolve and her ideal: that she could lead the Kingdom forward in strength without leaning on the Dragon’s covenant.
 
-—In the end, through Subaru’s intervention, the subjugation of the White Whale became known to the world as the triumph of a joint operation by three camps, with the Emilia and Anastasia camps cooperating as well.
+—In the end, through Subaru’s intervention, the subjugation of the White Whale became known to the world as the achievement of a joint operation by three camps, with the Emilia and Anastasia camps cooperating as well.
 
-Even so, Crusch wouldn’t have minded. Wilhelm had claimed his vengeance, and even facing headwinds from all around her, Crusch had taken the first step toward seeing her ideal through.
+Even so, Crusch surely hadn’t minded. Wilhelm had claimed his vengeance, and even facing headwinds from all around her, Crusch had taken the first step toward seeing her ideal through.
 
-And yet that ideal of hers had been cut down in the most unexpected way—
+And yet that ideal of hers had been cut down in an unexpected way—
 
 “Am I an idiot? No, I *am* an idiot.”
 
 Only now that his understanding had reached this far did Subaru feel the full sting of his own shallowness.
 
-Before he’d even grasped the true meaning of the ideal Crusch had nearly had snapped in two, he had gone to see her and offered her comfort on the strength of shallow sympathy and sentiment, promising to help. Putting that together with the tragic love story between Crusch and the Fourth Prince that Ferris had told him at the mausoleum afterward, just thinking about how tone-deaf and glib his own words had been made him want to die of shame.
+Before he’d even grasped what it was, this ideal of Crusch’s that had nearly been snapped off, or what it truly meant, he had gone to see her and offered her comfort on the strength of shallow sympathy and sentiment, promising to help. When he put that together with the tragic love story between Crusch and the Fourth Prince that Ferris had told him at the mausoleum afterward, just thinking about how tone-deaf and glib his own words had been made him want to die of shame.
 
 Still—
 
-“Hey, Cap’n. Not to pile on or nothing, but ya blurtin’ stuff out on impulse is kinda like *Garagockle’s lovesickness*, ain’t it—”
+“Hey, Cap’n. Maybe I shouldn’t be sayin’ this, but ya blurtin’ out all kinds of stuff on impulse, sure, that’s a case of *Garagockle’s lovesickness*, but—”
 
-“We’re the ones who got saved by that recklessness and impulsiveness of yours, Subaru, so I kind of don’t want you talking badly about it.”
+“We did kind of get saved by that recklessness and rashness of yours, Subaru, so I’d sort of like you not to talk too badly about it.”
 
 “Huh?! Hey, I was just about to say that!”
 
@@ -166,7 +166,7 @@ He still regretted his choice of words to Crusch, yet he didn’t want to keep s
 
 “Oh really? Then I want to spoil you more and more, Subaru. Right, Garf-san?”
 
-“Dunno if ‘spoilin’’ is the right word for it, but Cap’n and Otto-nii both look after everyone else while never lookin’ after themselves. Once in a while, I wouldn’t mind tossin’ ya up in the air for a lift.”
+“Dunno if ‘spoilin’’ is the right word for it, but Cap’n and Otto-nii both look after everyone else while hardly ever lookin’ after themselves. Once in a while, I wouldn’t mind hoistin’ ya up, up, and away like a little kid.”
 
 “Last time you did that, Otto went straight through the ceiling…”
 
@@ -184,7 +184,7 @@ There were plenty of people smarter and more knowledgeable than Subaru. If he co
 
 What power worked within it, what will was trying to guide them toward what future—he wanted to believe that being able to doubt it was the strength of Natsuki Subaru, the otherworlder.
 
-First, he’d start by learning. —If he truly wanted to stand by Crusch and Ferris in the way they actually needed, after having been unable to do a thing and letting nothing but frustration build up.
+First, he’d start by learning. —If he wanted to be there, in the way they truly wished, for Crusch and Ferris, for whom he’d been unable to do a thing while his frustration only mounted.
 
 Even so—
 
@@ -202,9 +202,9 @@ Having unexpectedly overheard the conversation in the kitchen, she was seriously
 
 At the words of Meili, who had popped her head out from behind her, Rem said, “No,” shifting her grip on the water pitcher as she shook her head.
 
-She had come to the kitchen to refill the nearly empty pitcher. Inside, Subaru and the others on dinner cleanup duty were washing dishes in smooth coordination while talking about the Royal Selection. Reluctant to interrupt the flow of their conversation, Rem had been listening from outside the kitchen, thinking she would wait for a pause in the topic—
+She had come to the kitchen to change the water in her pitcher, which had run low. Inside, Subaru and the others on dinner cleanup duty were washing dishes in smooth coordination while talking about the Royal Selection. Somehow reluctant to interrupt the flow of their conversation, Rem had been listening from outside the kitchen, thinking she would wait for a pause in the topic—
 
-“Don’t you think Subaru-onii-san has a really troublesome personalityyy? No wonder everyone has such a hard time when he tries to shoulder every single thing~”
+“Don’t you think Subaru-onii-san has a really troublesome personalityyy? Why does he always try to shoulder every single thing like that? No wonder everyone has such a hard time~”
 
 When the talk inside the kitchen turned to Subaru’s disposition—the part of him that blamed himself far too readily—Petra and Garfiel had immediately stepped in to correct and push back, and Rem could tell it had struck a warm chord with Subaru.
 
@@ -222,15 +222,15 @@ Still, recalling the moment when she had told him much the same thing—the sigh
 
 Because she knew her own attitude was part of the reason he thought that way.
 
-“In the first place, Subaru-onii-san~ he’s got this bad habit of only counting all the times he messed up~ It’s honestly just rude~”
+“In the first place, Subaru-onii-san~ it’s no good how he seems to only ever count the times he messed up~ It’s honestly just rude~”
 
-In front of Rem, who had lowered her eyes in sentiment and tightened her grip on the pitcher, Meili crossed her arms and glared at the kitchen door as she grumbled.
+In front of Rem, who had lowered her eyes in a moment of sentiment and tightened her grip on the pitcher, Meili crossed her arms and glared at the kitchen door as she grumbled.
 
 “Rude, you say?”
 
-“Well, isn’t it~? Believe it or not, I consider myself someone Subaru-onii-san has saved, tooo. Petra-chan and the others feel the same, which is why they’re cheering him up like thaaat… and yet he acts like that—doesn’t it tick you off~?”
+“Well, isn’t it~? Believe it or not, I consider myself someone Subaru-onii-san has saved, tooo. It’s the same for Petra-chan and the others, which is why they’re cheering him up like thaaat… and yet he acts like that—doesn’t it tick you off~?”
 
-Putting a finger to her lips, Meili puffed out her cheeks. At that childish pout, Rem blinked several times—and then couldn’t help letting out a small laugh.
+Holding a finger up to her lips, Meili puffed out her cheeks. At that childish pout, Rem blinked several times—and then couldn’t help bursting into laughter.
 
 “Oh myyy, were you just laughing at me~?”
 
@@ -240,13 +240,13 @@ Putting a finger to her lips, Meili puffed out her cheeks. At that childish pout
 
 “…I do not know what you are talking about.”
 
-“Reaaally? Hehehe, is it reaaally?”
+“Is that sooo? Hehehe, is that sooo?”
 
 At once, looking triumphant at having paid her back for treating her like a child, Meili covered her mouth with her hand and giggled.
 
 Letting out a breath at Meili’s reaction, Rem looked once more toward the kitchen door.
 
-“It seems everyone in this camp has been saved by him at some point, have they not.”
+“It seems the people in this camp have all been saved by him at some point, have they not.”
 
 “Seems like it~ Maybe that’s also why it’s hard to tell Subaru-onii-san nooo when he tries to do something dangerous~ —Still, I don’t think you need to beat yourself up over it~”
 
@@ -260,7 +260,7 @@ Pinching the end of her own braided hair between her fingers, Meili shrugged. At
 
 Meili clearly carried no light burden of her own.
 
-Unlike Emilia and the others, with whom Rem had been able to deepen her ties in the Vollachian Empire, Rem had met Meili for the first time back in the Kingdom of Lugunica—and inside the dragon carriage Reinhard had carried for them, at that.
+Unlike Emilia and the others, with whom Rem had been able to deepen her ties in the Vollachian Empire, Meili was someone she had met for the first time back in the Kingdom of Lugunica—and inside the dragon carriage Reinhard had carried for them, at that.
 
 She had heard in broad strokes that Meili had originally been an enemy of Subaru and the others, yet Subaru—unwilling to make things needlessly awkward between them—had kept his explanation far too vague, so Rem had never learned what specific friction had existed with Meili.
 
@@ -296,7 +296,7 @@ Rem didn’t know the deeds that made her think this way. She didn’t even know
 
 Perhaps, if she learned the details of the truth, Rem’s own feelings might shift as well. —Yet right now, she did not know.
 
-And what could only be said now, while she did not know, could only be said right now—so she thought.
+And what she could say now, precisely because she did not know, could only be said now—so she thought.
 
 “I do not mean to compare, but I have similar troubles myself, you know.”
 
@@ -304,7 +304,7 @@ And what could only be said now, while she did not know, could only be said righ
 
 “Yes. …I would like to think I am not so naive as to accept everything that has been done for me and take it all for granted.”
 
-What came back to her were her own actions—waking without her *memories*, in an environment with no one to lean on, treating him—Subaru—so coldly, and pushing his hand away.
+What came back to her were her own actions after waking without her *memories*, in an environment with no one to lean on: how coldly she had treated him—treated Subaru—and how she had pushed his hand away.
 
 Harsh as her circumstances had been back then, there was a limit to how much they could justify. Even though the gifts Subaru offered her were by no means limitless.
 
@@ -312,11 +312,11 @@ Harsh as her circumstances had been back then, there was a limit to how much the
 
 “—You’re pretty hard on yourself~”
 
-“Do you think so? Considering it the consequence of being harsh toward someone else… toward someone who cherished me, I think it is only natural. Still, that is my own affair.”
+“I wonder about that. If I consider it my just deserts for being harsh toward someone else… toward someone who cherished me, I think it is only natural. Still, that is my own affair.”
 
 “——?”
 
-Stepping closer to Meili as she spoke, Rem hesitated for a brief moment, then gently placed her hand atop the head of the girl looking up at her in puzzlement.
+Taking a step closer to Meili as she spoke, Rem hesitated for a brief moment, then placed her hand with a light pat atop the head of the girl looking up at her in puzzlement.
 
 And then—
 
@@ -336,7 +336,7 @@ Rem knitted her brow at Meili, who still hadn’t raised her face, wondering wha
 
 Suddenly feeling a strange sensation against the hand resting on Meili’s head, Rem let out an involuntary shriek.
 
-Looking down, she saw a tiny creature poke its head out from between the strands of Meili’s dark-blue hair. Recognizing it as a scorpion gleaming with a deep crimson sheen, and jerking back the arm clutching the water pitcher, happened at almost the exact same instant—as did the half-pitcher of water still inside soaking Meili from head to toe.
+Looking down, she saw a tiny creature poke its head out from between the strands of Meili’s dark-blue hair. Recognizing it as a scorpion gleaming with a deep crimson sheen, and reflexively jerking in the arm clutching the water pitcher, happened at almost the exact same instant—as did the half-pitcher of water still inside soaking Meili from head to toe.
 
 “Ah.”
 
@@ -356,15 +356,15 @@ Before she could, however, a laugh—“Aha!”—rang out first. —It was Meil
 
 “Haaah, how funny. Guess there’s no time to be moping around~”
 
-“Why are you so refreshed about this?! Hey, Petra! Towels! Bring some towels!”
+“Why do you look so refreshed? Hey, Petra! Towels! Bring some towels!”
 
 “Whoa, Meili-chan, you’re soaked! You’ve gotta change right away!”
 
 Pattering over with towels in hand, Petra began toweling off Meili’s head, scorpion and all. Clutching the now-empty pitcher, Rem bowed her head to Meili, who was letting Petra fuss over her.
 
-Trying to be considerate and ending up drenching her instead was about as backwards a result as it got. Yet Meili waved a hand at the contrite Rem, saying, “Don’t mind it~”
+Trying to be considerate and ending up drenching her instead was about as backwards a result as it got. Yet Meili waved a hand at the contrite Rem, saying, “Don’t worry about it~”
 
-“Insteeead, I’m gonna take what you said earlier seriously~”
+“In exchaaange, I’m gonna take what you said earlier seriously~”
 
 “————”
 
@@ -386,7 +386,7 @@ After seeing the heartwarming pair of girls off, Subaru looked at Rem and said, 
 
 “Yeah? All right, then let’s do it together.”
 
-Dodging the hand he reached toward the pitcher, Rem offered to help. Looking faintly surprised for a second, Subaru immediately agreed, and Rem narrowed her eyes slightly at his answer.
+Dodging the hand he reached toward the pitcher, Rem offered to help. Looking faintly surprised for a second, Subaru immediately agreed, and Rem gave him a slightly reproachful look at his answer.
 
 “…You agree immediately to proposals like this, do you not.”
 
@@ -394,7 +394,7 @@ Dodging the hand he reached toward the pitcher, Rem offered to help. Looking fai
 
 “It is nothing. Garf, I will help as well, so please move further in.”
 
-“Sure, I’ll take the help, but why the hell am I the only one ya call so casually?”
+“Sure, I’ll take the help, but why the hell’s my name the only one ya get so sloppy with?”
 
 “Because Nee-sama calls you that, and somehow it feels right.”
 
@@ -422,9 +422,9 @@ Without an answer to that question, Rem spoke quietly in her heart to the object
 
 ***
 
-—Just when a new question had taken root, a new goal had been set, and he’d resolved to get things moving, events rarely went according to plan.
+—A new question had taken root, a new task had been set, and he’d resolved to get things moving; yet at just such a point, events seldom obliged by going according to plan.
 
-More often than not, the road to one’s objective was blocked either by environmental stagnation or by some wholly unexpected upheaval.
+More often than not, the road to one’s objective was blocked either by environmental stagnation or by some unexpected upheaval.
 
 In this case, it was the latter that cut Natsuki Subaru off at the knees right out of the gate.
 
@@ -432,7 +432,7 @@ In this case, it was the latter that cut Natsuki Subaru off at the knees right o
 
 With a soft sigh, a hand rose to cover a mouth already opening wide, hiding the yawn.
 
-Not that it wasn’t an unmistakably obvious yawn—and Subaru could even see a tear welling faintly at the corner of her eye. He wondered about this from time to time: in terms of manners, was it considered more refined to let out an obvious yawn, or to stifle it until tears formed? Then again, if yawning at all was already a breach of etiquette, that settled the debate before it started.
+That said, it was an unmistakably obvious yawn, and on top of that, Subaru could even see a tear welling faintly at the corner of their guest’s eye. He wondered about this from time to time: in terms of manners, was it considered more refined to let out an obvious yawn, or to stifle it until tears formed? Then again, if yawning at all was already a breach of etiquette, that settled the debate before it started.
 
 “—It is only humble tea, but please.”
 
@@ -442,11 +442,11 @@ As the warm, fragrant aroma of fine tea leaves drifted up, their guest’s yawn 
 
 “What a lovely aroma. Dropping in on you so suddenly like this and still being welcomed so warmly—it almost makes me feel guilty, ufufu.”
 
-“No, it’s fine. We were all just about to have tea anyway, so in fact, I think your *timing* was reaaally good. Um…”
+“No, it’s fine. We were all just about to have tea anyway, so if anything, I think your *timing* was reaaally good. Um…”
 
 “—Sakura Element, Emilia-chan.”
 
-With a faint smile, the woman—this representative of the Church of the Divine Dragon who had introduced herself as Sakura Element—lifted the cup of tea to her lips without hesitation.
+With a faint smile, the woman—someone from the Church of the Divine Dragon who had introduced herself as Sakura Element—lifted the cup of tea to her lips without hesitation.
 
 Sakura had arrived at the Royal Guest Hall where the Emilia camp was staying right around the border between early morning and morning proper, just as Subaru and the others’ heads were starting to clear. Not that Subaru and his group were in any position to talk, yet dropping by unannounced like this did feel a little like a sneak attack—
 
@@ -456,7 +456,7 @@ Having had his pace thrown off, Otto sounded decidedly displeased.
 
 Polite though his phrasing was, the note of protest in Otto’s voice was unmistakable, and Subaru figured his nerves were wound pretty tight right now.
 
-“Guess yesterday’s venting wasn’t enough… He’s definitely got a streak of thinking that as long as he’s polite, he’s being totally courteous.”
+“Guess yesterday’s venting wasn’t enough… Seems like he’s got this idea that as long as he talks in polite phrases, he’s showing people every courtesy.”
 
 “I *can* hear you, you know. You really *do* put me in a difficult position, Natsuki-san.”
 
@@ -466,7 +466,7 @@ Otto was snapping even at his own allies without mercy, though of course his bat
 
 With the Church of the Divine Dragon—at the very eye of the storm—going out of its way to show up on their doorstep the very next day, nobody could possibly fail to connect it to the Royal Selection.
 
-Naturally, Sakura, whom they had ushered into the parlor, had to have a reason for coming that they couldn’t afford to take lightly—
+Naturally, Sakura, whom they had ushered into the parlor, presumably had a reason for coming that called for caution, too—
 
 “—Subaru-chan, isn’t it? If you stare at me so intently, I’ll get embarrassed, you know.”
 
@@ -484,7 +484,7 @@ Then, tilting her head at the blank silence that settled over the room, she aske
 
 “…Wait, were you expecting something from me just now?”
 
-“Well, yeah! With the way that conversation was going, wouldn’t anyone expect to hear what rumors you’ve heard about me?”
+“Well, yeah. With the way that conversation was going, wouldn’t anyone expect to hear what rumors you’ve heard about me?”
 
 “Really? But surely Emilia-chan and the rest of your own camp know you far better than anyone else, Subaru-chan. What does it matter at this point what kind of rumors are going around about you?”
 
@@ -498,7 +498,7 @@ At any rate, with Petra standing by along the wall, it was Subaru, Emilia, Beatr
 
 So far, Sakura gave off the impression of an utterly elusive woman, yet—
 
-“Sakura-san, are you close with Filore? We just became friends ourselves.”
+“Sakura-san, are you close with Filore? I’ve only just become friends with her myself.”
 
 “Oh yes, I’ve heard about you from Filore-chan until I was sick of it. Every chance she got, she was going around saying, ‘My Emilia, my Emilia’… Well, I suppose you could say I’m a fellow member of the church, and something of an older sister to Filore-chan.”
 
@@ -508,7 +508,7 @@ So far, Sakura gave off the impression of an utterly elusive woman, yet—
 
 “Only a stand-in older sister, mind you. That girl was raised hidden away with the utmost care as the church’s treasured jewel, so you might say she’s like the youngest daughter of the entire church. Ufufu.”
 
-Dropping the corners of her eyes, Sakura kept her smile at the exact same even temperature. Because of that, it was a mystery how much of her explanation about Filore they could actually take at face value.
+The corners of her eyes crinkling as she spoke, Sakura kept her smile at the exact same even temperature. Because of that, it was a mystery how much of her explanation about Filore they could actually take at face value.
 
 Still, her description of Filore as the church’s treasured jewel, raised hidden away, caught their attention.
 
@@ -518,15 +518,15 @@ Still, her description of Filore as the church’s treasured jewel, raised hidde
 
 “So Filore going rogue really was outside the church’s plans…”
 
-If he didn’t know her personally, it would’ve been hard to swallow, yet having actually traded words with Filore himself, Subaru found the turn of events completely believable.
+If he hadn’t known her personally, it would’ve been impossible to believe, yet having actually traded words with Filore himself, Subaru found the turn of events completely believable.
 
 Even yesterday, she’d been forced to stay behind at the church, and judging by how she’d looked then, she’d seemed ready to hit the limit of her patience and bolt outside on her own at any second.
 
-“In fact, she actually did bolt out. Which is why I’ve come to bother Emilia-chan and the rest of you today.”
+“Or rather, she actually did bolt out. Which is why I’ve come to bother Emilia-chan and the rest of you today.”
 
 “…Huh?! She bolted out—you mean today?!”
 
-“Yes, just this morning. Even though I gave her a thorough talking-to last night about today’s errands, she really is such a handful…”
+“Yes, just this morning. Even though I made a point of explaining today’s business to her yesterday, she really is such a handful…”
 
 “Wait, wait, wait—is this really a ‘what a handful’ situation where you can sit here sipping tea?!”
 
@@ -574,9 +574,9 @@ When Sakura nodded and said, “Of course she is,” Otto replied,
 
 At the matter-of-fact certainty from Otto and Petra, Subaru and Emilia both felt the scales fall from their eyes with a quiet “Oh, I see.”
 
-“Sure, but that’s only if she’s just lost on the street, right? What if it’s some kind of wicked, sinister, malicious clutches of an evil mastermind… Wouldn’t that not be foolproof then?”
+“Sure, but that’s only if she’s having trouble on the street, right? If it’s, like, the wicked, devilish clutches of some malicious somebody… then that wouldn’t exactly be foolproof either, would it?”
 
-“What on earth is that pileup of wicked, sinister, and evil… Judging by Sakura-san’s attitude, there’s no need to worry about that either. In the first place, the reason she’s here is—”
+“Who on earth is this somebody who’s all malice and wickedness and devilry… Judging by Sakura-san’s attitude, I doubt there’s any need to worry about that either. In the first place, the reason she’s here is—”
 
 “—My, Otto-chan really is quick on the uptake. That’s right—I came ahead to intercept her.”
 
@@ -586,7 +586,7 @@ Her explanation was a bit light on details, yet connecting it to the real Filore
 
 “So Filore ran off saying she was going to Emilia-tan’s place, except she didn’t know the exact address, so she’s asking around everywhere on her way here…”
 
-“So you, her stand-in older sister, came ahead of Filore—who will arrive sooner or later—and sat here drinking tea with Betty and the others, in fact.”
+“So you, her stand-in older sister, came ahead of Filore—who will arrive sooner or later—and are sitting here drinking tea with Betty and the others, in fact.”
 
 “Clap, clap, clap—spot on. The children in Emilia-chan’s camp are terribly bright, aren’t they.”
 
@@ -598,17 +598,17 @@ Apparently sharing the same worry, Emilia knitted her well-shaped brows.
 
 “—Emilia-san, may I have a moment? You have a visitor.”
 
-Rem’s voice, accompanied by a knock at the parlor door, cut right across Emilia’s worry. Every eye turned instinctively toward the door, and Emilia tilted her head with a “A visitor?”
+Rem’s voice, accompanied by a knock at the parlor door, cut right across Emilia’s worry. Every eye turned instinctively toward the door, and Emilia tilted her head. “A visitor?”
 
 An instant later, the door was shoved open from the outside with a loud bang—
 
-“—It’s terrible, Emilia! Help me, my friend!”
+“—It’s terrible, Emilia! Help me, your friend!”
 
 “Filore?!”
 
 Right before Emilia’s eyes, wide with astonishment, the very person they had been talking about came clattering into the parlor.
 
-Her red eyes glistening, Filore bolted straight toward Emilia as she looked at her, diving headfirst into Emilia’s chest without slowing down an inch. With that kind of momentum it was practically a headbutt, yet Emilia effortlessly caught Filore’s charge and wrapped her arms around her.
+Her red eyes glistening, Filore bolted straight toward Emilia, who was staring at her, and dove headfirst into Emilia’s chest without slowing down an inch. With that kind of momentum it was practically a headbutt, yet Emilia effortlessly caught Filore’s charge and wrapped her arms around her.
 
 “Whoa, you startled me! Are you okay, Filore? You’re not hurt, are you?”
 
@@ -644,9 +644,9 @@ Subaru agreed completely with Beatrice’s assessment. Paying them no mind, Emil
 
 “So, can you tell me what happened? What do you mean by ‘help me’?”
 
-“Well, well… Something dreadful has happened, Emilia.”
+“You see, you see… Something terrible has happened, Emilia.”
 
-“Dreadful… *gulp*.”
+“Terrible… *gulp*.”
 
 At Filore’s suspenseful tone, Emilia audibly swallowed. Looking closely at Emilia, Filore went on.
 
@@ -662,8 +662,8 @@ Hearing that, Emilia widened her amethyst eyes, Otto clapped a hand to his foreh
 
 “My bad feeling hit the mark, in fact.”
 
-“Whatever am I supposed to—Ack! Sakura?!”
+“Whatever am I supposed to do… Ack! Sakura?!”
 
 Beside Subaru and Beatrice, who had succeeded in an unwelcome bit of future-telling, Sakura—who had been sitting with her back to the parlor entrance and thus gone unnoticed by Filore—gave her a little wave.
 
-At that unexpected run-in with her own handler, Filore, bearer of storms, dropped her jaw so wide it looked ready to unhinge. —What a waste of a pretty face.
+At that unexpected run-in with one of her own, Filore, bearer of storms, opened her mouth wide, so wide her jaw looked ready to unhinge. —What a waste of a pretty face.

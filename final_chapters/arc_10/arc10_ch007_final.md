@@ -10,17 +10,17 @@
 
 ““…What’s that mean?””
 
-“It means it isn’t just doing bad things—if you don’t reflect on even thinking about them, I’ll get mad! Now shoo, I have guests to attend to! Go play outside!”
+“It means never mind doing bad things—if you so much as think about them and don’t reflect on it, I’ll get mad! Now shoo, I have guests to attend to! Go play outside!”
 
 A clear, carrying voice gently chased the guileless children outdoors. At that, the kids ran noisily out of the building with shrill shrieks of laughter.
 
-Two boys and one girl—the sharpest-tongued of them being the girl—and since all three wore indigo-dyed habits nearly dark enough to be black, they probably belonged to the church as well.
+There were two boys and one girl, and going by the fact that the girl had the foulest mouth of the lot, and that all three wore habits dyed an indigo close to black, they probably belonged to the church.
 
-Either way, being full of energy was a good thing, Subaru took it in stride.
+Either way, Subaru simply took it as a good thing that they were so full of energy.
 
-“I’m so sorry about how rowdy our children are. I try to lecture them every day, truly, yet it never seems to take—or maybe they just don’t take me seriously at all… Phew.”
+“I’m so sorry about how rowdy our children are. I do lecture them every day, but it never seems to have much effect, or perhaps they just don’t take me seriously… Phew.”
 
-Seeing the children off and giving a loose shrug was the blonde-haired, red-eyed nun—Filore. She lamented how the kids had clung to her endlessly while she prepared to welcome her guests, though from the look of it, their attitude toward her was about half fondness and half teasing.
+Seeing the children off and giving a loose shrug was the blonde-haired, red-eyed nun—Filore. It was the lament of someone the kids had pestered endlessly while she prepared to welcome her guests, though from the look of it, it really was about half being liked and half not being taken seriously.
 
 Still, rather than offering words of comfort, Subaru and the others found their attention completely hijacked by her perilous footwork as she approached carrying a tea set on a silver tray.
 
@@ -30,7 +30,7 @@ Waiting at the parlor table where they had been shown in, Subaru and the rest sw
 
 “…Um, shall I help you with that?”
 
-“Wait, please, do not touch it! Right now, if I may say so myself, an exquisite balance is being maintained atop this tray, and a single misstep will ruin everything. Slowly, slowly…”
+“Wait please don’t touch it! Right now, if I may say so myself, an exquisite balance is being maintained atop this tray, and a single misstep will ruin everything. Slowly, slowly…”
 
 “T-Try reaaally hard…!”
 
@@ -38,7 +38,7 @@ Slipping between Rem, who offered to help, and Emilia, who cheered her on in dea
 
 Subaru and the others couldn’t help applauding with an “Ooh!” as she made a show of wiping her brow.
 
-“Ahem—thank you for waiting. And I apologize for putting you on edge right away. Normally I leave welcoming guests like this to someone else, only right now I’m the only one here.”
+“Ahem—thank you for waiting. And I apologize for putting you on edge right away. Normally I leave welcoming guests like this to others, but at the moment I’m the only one here.”
 
 “No, it’s fine. Thank you for having us. If anything, it seems like we came at a bad time when you’re short-handed.”
 
@@ -68,7 +68,7 @@ At the twin jabs from Subaru and Beatrice, Filore clutched her chest and groaned
 
 ““Ow, ow, ow!””
 
-Made to pay the price for their mischief, Subaru and Beatrice took damage too. By the time the tea was merely served, the tally already stood at three casualties.
+Made to pay the price for their mischief, Subaru and Beatrice took damage too. By that count, merely serving the tea had claimed a full three casualties.
 
 Well, setting that nonsense aside—
 
@@ -76,27 +76,27 @@ Well, setting that nonsense aside—
 
 “————”
 
-Filore placed a hand over her chest and introduced herself, and Subaru’s group fell silent. Watching them, her expression clouded over in an instant.
+Filore placed a hand over her chest and introduced herself, and Subaru’s group said nothing. At that, Filore’s expression clouded over before their very eyes.
 
 “S-Say something, please. Otherwise I’m going to get nervous.”
 
 “Nah, I was just thinking you actually realize you caused an uproar.”
 
-“Of course I do. …I do. When everyone at the castle looks at you the way they’d look at some indescribable creature, anyone would think, ‘Oh? Did I mess up?’”
+“Well, sure I do. …I do indeed. When everyone at the castle looks at you like that, as if they were looking at, well, something quite beyond description, anyone would think, ‘Oh? Did I mess up?’”
 
 “Well, we weren’t there ourselves, but that unbearable feeling of being totally out of place? Honestly, I know it waaay too well.”
 
 “Really?! That sheer, living hell of a feeling?!”
 
-“Oh, do you mean that time you insisted to everyone that you were my knight all on your own, and I got embarrassed and said you weren’t?”
+“Oh, do you mean that time you went and insisted in front of everyone that you were my knight without even asking me, and I got embarrassed and said you weren’t?”
 
 “Ugh, pretty much!”
 
-Filore lunged in on one side, Emilia clasped her hands before her chest on the other, and hit with guileless awe from both flanks, Subaru’s own old wound throbbed fresh all over again.
+With Filore pouncing on one side and Emilia clasping her hands before her chest on the other, guileless wonder struck him from both flanks, and this time it was Subaru’s own old wound that throbbed afresh.
 
 Wait—so in Emilia’s mind, her denial back then had been filed under “because I was embarrassed”? He’d never gone back to interview her about her exact feelings that day, and cute as the reason was, the damage Subaru had taken was brutal.
 
-“…Just hearing about it makes it sound like an excruciating situation, but did that truly happen?”
+“…What you just described is an excruciating situation even to hear about, but did that truly happen?”
 
 “Unfortunately, Betty had not yet formed a contract with Subaru at the time, so she does not know the details, in fact. Still, knowing how Subaru was back then, it would be no surprise if he pulled such a stunt, I suppose.”
 
@@ -112,7 +112,7 @@ Yet as Subaru was getting beaten up by his own past misdeeds—
 
 “—I understand that feeling.”
 
-Clasp—two hands shot across the table and wrapped firmly around Subaru’s right hand. Looking up, he saw Filore leaning straight forward, nodding earnestly at him.
+Two hands shot across the table and clasped Subaru’s right hand in a powerful grip. Looking up, he saw Filore leaning forward right in front of him, nodding at him.
 
 Her red eyes blazed brilliantly as she stared at the startled Subaru.
 
@@ -138,7 +138,7 @@ Across the table, hands clasped tightly together, Subaru and Filore nodded to on
 
 Yes, Subaru and Filore were kindred spirits who had both gotten carried away and blown it at the royal castle—
 
-“However, between Filore-san, who produced results on the spot, and you, who postponed your chance to redeem yourself, are your positions not rather different?”
+“However, between Filore-san, who produced results on the spot, and you, who I am told postponed your chance to redeem yourself, are your positions not rather different?”
 
 “S-Stop it… We had such a good thing going just now…”
 
@@ -154,11 +154,11 @@ Yes, Subaru and Filore were kindred spirits who had both gotten carried away and
 
 Moved to the brink of conversion by how deeply she’d empathized with him, Subaru was brought back to earth by a loving slap from Beatrice. If love for the object of worship was the main driving force of faith, then Subaru was already a devout follower of the Church of Beatrice—and held concurrent memberships in the Church of Emilia and the Church of Rem besides.
 
-“Wait, by that logic, I belong to a lot of religions. I’ve always acted irreligious like a typical Japanese guy, but from a god’s point of view, am I actually a two-timer…?”
+“Wait, by that logic, I belong to a lot of religions. I’ve always acted like I wasn’t religious, being Japanese and all, but from a god’s point of view, am I actually a two-timer…?”
 
 “—Well, would that not be the case?”
 
-“Such a clean, ice-cold stare!”
+“Man, that is just a plain old cold stare!”
 
 The moment he muttered that timidly, Rem’s pale blue eyes impaled him on the spot. Beside her, Emilia and Beatrice were both wearing wry smiles as well, so Subaru decided to drop the subject.
 
@@ -174,7 +174,7 @@ With those words, Subaru bowed so deeply his forehead nearly struck the table. A
 
 Even with his preface about it sounding strange, her surprise hadn’t faded. Yet Emilia bowed her head to Filore as well.
 
-“Let me thank you too. All of us wanted so badly to do something for Crusch-san. And you’re the one who managed to help her.”
+“Let me thank you too. All of us wanted to do something for Crusch-san. And you’re the one who actually did it.”
 
 “In truth, we were still searching for a way to act, I suppose. You did splendidly, in fact.”
 
@@ -192,25 +192,25 @@ Out of gratitude and a samurai’s mercy, of course, Subaru kept that to himself
 
 ***
 
-“—I was left outside the church as a baby and taken in. That was a little over fifteen years ago.”
+“—I was found abandoned outside the church as a baby and taken in. That was a little over fifteen years ago.”
 
 Once the flurry of greetings had settled down, Filore began telling them about her position, the circumstances surrounding her, and her own background.
 
-At that opening confession of being a foundling, Subaru and the others couldn’t help exchanging glances. Naturally, it was an unavoidable topic when it came to the whole *Filore = the missing princess* suspicion.
+At that opening confession of being a foundling, Subaru and the others couldn’t help exchanging glances—because that was the very topic there was no avoiding when it came to the whole *Filore = the missing princess* suspicion.
 
 “Abandoned… Then you don’t remember your parents at all?”
 
 “No, I don’t know their faces or their names. Still, everyone at the church is my family. As for ever feeling lonely because of it… well, occasionally some thoughtless person would tease me and make me grit my teeth, sure, but basically never. Someone was always there for me.”
 
-“I see. Still, y’know, didn’t you ever think it was weird yourself? I mean, blonde hair, red eyes, and the name Filore—that’s basically a full house, or like a critical hit…”
+“I see. Still, y’know, didn’t you ever think it was weird yourself? I mean, blonde hair, red eyes, and the name Filore—that’s basically a royal flush, or like a critical hit…”
 
 “This is the Church of the Divine Dragon, you know? It’s only natural for the church to keep its distance from the royal family and the castle, so news like that never reached me. …No, thinking back on it now, they must have kept it from me on purpose. Curse them…”
 
-Trembling with both fists planted on the table, Filore seethed over her own upbringing.
+Her fists quivering on the table, Filore seethed over her circumstances.
 
 Between their fairly shocking first impression and this brief conversation so far, it was easy to tell that Filore was the impulsive sort—someone easily swept along by her emotions.
 
-Her direct appeal at the royal castle, which had forged such a strong bond of sympathy with Subaru, looked like an eruption of that exact temperament.
+Her direct appeal at the royal castle, which had forged such a strong bond of sympathy with Subaru, also looked to have come from those emotions exploding.
 
 “I’d already thought the Witch Cult’s rampages lately were beyond the pale. And then what happened in Priestella came on top of it. …I just couldn’t hold back anymore.”
 
@@ -232,7 +232,7 @@ That was—
 
 At the word Emilia brought up, the air in the parlor tightened ever so slightly.
 
-The sacrament—that was the *something* Filore was said to have used to heal Crusch’s body, the possibility of overturning an Authority that she had marched into the royal castle to prove.
+The sacrament—that was the *something* Filore was said to have used to heal Crusch’s body, the possibility of overturning an Authority, which she had gone so far as to march into the royal castle to prove.
 
 And for whatever reason, it was a means of saving the Witch Cult’s victims that the Church of the Divine Dragon had kept hidden from the public eye.
 
@@ -240,7 +240,7 @@ And for whatever reason, it was a means of saving the Witch Cult’s victims tha
 
 Moistening his lips with his tongue, Subaru tried to rein in the faint tension.
 
-Called a sacrament, it was obviously a closely guarded secret of the Church of the Divine Dragon. Depending on how they treated it, merely knowing it existed could be enough to earn the church’s hostility.
+As was only natural for something called a sacrament, it was presumably a rather important secret of the Church of the Divine Dragon. In some cases, it might even be the sort where merely knowing it existed could be enough to earn the church’s hostility.
 
 If they tried to dig into it, even Filore would probably clam up—
 
@@ -260,13 +260,13 @@ Naturally, the Church of the Divine Dragon had been thrown into a panic by her u
 
 Setting aside the chaos it caused, though, it was undeniable that her motive had been pure goodwill.
 
-“Right about now, they’re discussing what to do with me at the royal castle… The church’s higher-ups and my oldest family members from here are taking part in it too.”
+“Right about now, they’re discussing what to do with me at the royal castle… The church’s higher-ups and some of my longtime family from here are taking part in it too.”
 
 “It’s about you, Filore, and you aren’t in that meeting?”
 
-“Even if I wanted to join, they kicked me out! They said that even though it’s about me, having me there would only complicate things… There’s at least a small chance it wouldn’t, isn’t there? Don’t you think that’s awful?!”
+“I wanted to join, but they kicked me out! They said that even though it’s about me, having me there would only complicate things… There’s at least a small chance it wouldn’t, isn’t there? Don’t you think that’s awful?!”
 
-“It is rather sad that you yourself estimate the chance of it not complicating things as the smaller one, I suppose.”
+“It is sad that you yourself reckon the chance of that not happening to be the slimmer one, I suppose.”
 
 “Don’t say that to her, Beako.”
 
@@ -282,7 +282,7 @@ Honestly, Subaru had no idea what the Church of the Divine Dragon had been aimin
 
 “Never heard of a Saint with that kind of motivation.”
 
-It only meant she wanted to save people that badly, though she was certainly the least saintly Saint imaginable.
+It probably just meant she wanted to save people that badly, though she was certainly the least saintly Saint imaginable.
 
 Still, thinking back on what Garfiel had said at the Royal Guest Hall, and thinking of the victims waiting in Priestella for that moment, Subaru could only agree with how Filore felt.
 
@@ -294,17 +294,17 @@ Part of him even wanted to give Filore a push from behind.
 
 “You didn’t make a promise, right? And even if you did, if someone ends up saved because of it, a little bit of—”
 
-“Subaru? Are you trying not just to break promises yourself, but to make other people break theirs too? That’s a reaaally bad thing to do…?”
+“Subaru? Are you maybe trying to make other people break their promises too, and not just break your own? That’s a reaaally bad thing to do…?”
 
-“A habitual promise-breaker has finally reached the very end of the road, in fact.”
+“The habitual promise-breaker has finally gone as far as one can go, in fact.”
 
 “Guh…!”
 
-Reprimanded with a tone that clearly said *we understand how you feel, still no*, Subaru could only let out a strangled groan. Alongside Filore, who made much the same noise, he bowed his knee before the sanctity of a promise.
+Reprimanded with a tone that clearly said *we understand how you feel, but*, Subaru could only let out a strangled groan. Alongside Filore, who made much the same noise, he bowed his knee before the sanctity of a promise.
 
 For now, all he could do was pray that the talks at the castle wrapped up positively as soon as possible.
 
-“—Even so, Filore-san, you said you are a nun of the Church of the Divine Dragon.”
+“—That aside, Filore-san, you did say you are a nun of the Church of the Divine Dragon.”
 
 “Rem?”
 
@@ -336,7 +336,7 @@ Yet he must never forget—because of her heritage and appearance, Emilia was co
 
 And that resemblance to the Witch of Envy could hardly be something the Church of the Divine Dragon—devoted to the Divine Dragon, one of the Three Great Heroes who halted that very Witch’s rampage four hundred years ago—could simply ignore or accept without reservation.
 
-All the more so for Filore, the bearer of the church’s secret sacrament, standing in the role of a Saint. Raised under the teachings of the Church of the Divine Dragon, it wouldn’t have been strange at all for her to harbor any sort of impression of Emilia.
+All the more so for Filore, the bearer of the church’s secret sacrament, standing in a role akin to a Saint’s. Raised as she was under the teachings of the Church of the Divine Dragon, there would be nothing strange about it no matter what impression of Emilia she had.
 
 “Am I an idiot? No, I *am* an idiot.”
 
@@ -374,9 +374,9 @@ Right after their exchange, Subaru called out to Beatrice. As if she’d been wa
 
 “Eek?! What was that all of a sudden?”
 
-Startled by the abrupt move, Emilia gently touched Subaru’s cheek. Soothing the stinging skin with the coolness of her pale fingertips, Subaru shrugged and said, “Nah.”
+Startled by the abrupt move, Emilia gently touched Subaru’s cheek. His stinging cheek soothed by the coolness of her pale fingertips, Subaru shrugged and said, “Nah.”
 
-“Just had her put some spirit back into me. Rebuilding my mindset with Beako… Let’s call it Beantalism. Or Beatherapy. Which one’s better?”
+“Just had her put some spirit back into me. Getting back on my feet with Beako-powered mentalism… Let’s call it Beantalism. Or Beatherapy. Which one’s better?”
 
 “Sorry, I kind of have no idea what you’re talking about.”
 
@@ -396,7 +396,7 @@ With that cheer from Rem as well, Subaru’s sagging spirits bounced right back.
 
 She was a nun of the Church of the Divine Dragon—a Saint. Yet for that exact reason—
 
-“I think it really means something when someone like you is free of that prejudice. So, what do you say, Filore? How about forming friendly relations with Emilia-tan right here?”
+“I think it really means something when someone like that is set free from prejudice. So, what do you say, Filore? How about forming friendly relations with Emilia-tan right here?”
 
 “Friendly relations? Hey, Subaru, does that mean…”
 
@@ -414,7 +414,7 @@ With a loud *bang*, Filore slammed her hands onto the table and took the bait.
 
 Her big red eyes trembling wildly, she looked back and forth between Subaru and Emilia.
 
-“No, forgive me, there must be some mistake. I probably misheard you. Not ‘friend,’ maybe… yes, *friendless*. As in the fact that I have no friends.”
+“No, forgive me, there must be some mistake. I probably misheard you. Not ‘friend,’ but, for example… yes, *friendless*. As in the fact that I have no friends.”
 
 “Uh-oh, this Saint is way too much of a loner.”
 
@@ -440,7 +440,7 @@ Then, when Emilia laid a hand over hers on the table, Filore gave a start and st
 
 “No, it’s not a dream. And I’ll say it clearly so there’s no misunderstanding. If you’d like, with me—no, let’s be friends!”
 
-“—Yes, certainly, I’d be delighted!!”
+“—Yes yes of course I’d be delighted!!”
 
 In an instant, all her meek fragility vanished; Filore’s face lit up as she gripped Emilia’s hands right back, the two of them cultivating a brand-new friendship at point-blank range.
 
@@ -474,9 +474,9 @@ At the very least, a friendly bond had been forged between Emilia and Filore. Fo
 
 Emilia, for her part, was gaining confidence from making several friends in short order. At this rate, she looked ready to start calling out to passersby in the street and racking up friends left and right.
 
-That didn’t sound half bad, except it also sounded like a recipe for a weird kind of notoriety, so they might need to put a brief brake on Emilia’s friendship appetite.
+That didn’t sound half bad, except it also sounded like a recipe for a bad reputation of a different sort, so they would have to put the brakes on Emilia’s friendship appetite for the time being.
 
-“Hey, wait, Emilia… I’ll call you Emilia, all right? We just became friends, didn’t we? And yet you’re bringing up the names of friends other than me—isn’t that a little cruel? I mean, I don’t mind, okay? I don’t mind, really, only maybe you could pay a bit more attention to me since we just became friends…”
+“Hey, wait, Emilia… I’ll call you Emilia, all right? We just became friends, didn’t we? And yet you’re bringing up the names of friends other than me—isn’t that a little cruel? I mean, I don’t mind, okay? I don’t mind, really, it’s just that maybe you could pay a bit more attention to me since we just became friends…”
 
 Filore, meanwhile, might simply have gone far too long without any friends at all. Perhaps she was pinning excessive expectations on friendship, because her words were taking on a slightly yandere edge.
 
@@ -488,7 +488,7 @@ It was probably because all her longing for friendship was focused on one person
 
 “Oh man, no wonder this Saint couldn’t make any friends!”
 
-Pulling Emilia’s arm to spin herself neatly into Emilia’s embrace, Filore had Subaru pressing a hand to his forehead, wondering if this friendship might be trickier than he’d bargained for.
+Filore tugged on the arm of Emilia’s she was holding and spun neatly into her embrace, and at that attitude, Subaru pressed a hand to his forehead, thinking this friendship might be trickier than he’d bargained for.
 
 Watching their back-and-forth, Emilia gave a wry smile as she ended up hugging Filore from behind.
 
@@ -506,7 +506,7 @@ The rift that might have opened between the silver-haired half-elf and the Churc
 
 Suddenly, the parlor door swung open, and a young man stepped into view.
 
-A slender, handsome man wearing a wide-brimmed black hat and deep purple attire—spotting Filore inside along with Subaru and the others, his yellow eyes widened with an “Oh?”
+A handsome, slender-faced man wearing a wide-brimmed black hat and deep purple attire—spotting Filore inside along with Subaru and the others, he widened his yellow eyes with an “Oh?”
 
 “You had guests over. Good grief, those kids didn’t even tell me—just ditched their watch duty. I’ll have to give them a proper scolding later.”
 
@@ -514,7 +514,7 @@ A slender, handsome man wearing a wide-brimmed black hat and deep purple attire�
 
 The young man tilted his hat brim down, shadowing his eyes. To him, Filore proudly introduced Emilia, who was still hugging her, joy trickling out of her in quiet giggles.
 
-Being a gorgeous girl barely kept it within acceptable bounds, though that was the face of someone slipping into a friendship addiction.
+The fact that she was a gorgeous girl just barely kept it within acceptable bounds, but that was the face of someone slipping into a friendship addiction.
 
 At Filore’s words, the young man called Tiga raised a brow—“Emilia?”—and looked from Emilia to Subaru and the rest.
 
@@ -524,11 +524,11 @@ At Filore’s words, the young man called Tiga raised a brow—“Emilia?”—a
 
 “Yeah. I’m Tiga Rauleon. And you’re…”
 
-“Natsuki Subaru. Pleased to meet you, my friend.”
+“Natsuki Subaru. Pleased to meet you, My Friend.”
 
-“—Yeah, pleased to meet you, *my friend*.”
+“—Yeah, pleased to meet you, *My Friend*.”
 
-Tiga strolled over with an easy air and held out a hand, which Subaru shook without hesitation. He didn’t miss a beat with the foreign phrase tossed his way, even throwing in a slick wink—and murmured “my friend, my friend” under his breath a few times to get comfortable with it right away.
+Tiga strolled over with an easy air and held out a hand, which Subaru shook without hesitation. Tiga didn’t miss a beat with the foreign phrase tossed his way, even throwing in a slick wink—and murmured “My Friend, My Friend” under his breath a few times to get comfortable with it right away.
 
 Meanwhile, the one unable to hide her shock at Subaru and Tiga’s lightning-fast friendship was Filore, long afflicted by friend deficiency.
 
@@ -538,7 +538,7 @@ Staring wide-eyed in disbelief, she pointed back and forth between Subaru and Ti
 
 “Hey, how’d you guys raise her over here? She’s got a fearless personality everywhere else, so being timid only about making friends makes zero sense.”
 
-“No excuses on that front. She was kept strictly sheltered, so she’s starved for contact with the outside world. We might be seeing a lot of each other from now on, so ease her into it gradually, would you? She doesn’t bite.”
+“No excuses on that front. She was kept strictly sheltered, so she’s starved for contact with the outside world. This might turn into a long acquaintance, so ease her into it gradually, would you? She doesn’t bite.”
 
 “Unnecessary remark! Of course I don’t bite! What do you take me for?! I’m Emilia’s friend! And almost a Saint!”
 
@@ -546,11 +546,11 @@ Staring wide-eyed in disbelief, she pointed back and forth between Subaru and Ti
 
 Rem’s quiet mutter was fair enough; their impression of Filore had been a rollercoaster in record time.
 
-Still, if Tiga—clearly someone from the church—had returned, did that mean the castle talks Filore mentioned had reached some sort of conclusion?
+Still, if Tiga—apparently someone from the church—had returned, did that mean the castle talks Filore mentioned had reached some sort of conclusion?
 
 “That’s right. That said, we still have a lot to talk over among ourselves. Sorry, but I’ll have to ask you to head home for today.”
 
-“Seriously, my friend? Keeping secrets between us is kinda cold, don’t you think?”
+“Seriously, My Friend? Keeping secrets between us is kinda cold, don’t you think?”
 
 “You think spilling everything is the requirement for being friends? I’d say friends are people who show consideration when it counts and work together to keep the relationship going—what do you think?”
 
@@ -560,7 +560,7 @@ Still, if Tiga—clearly someone from the church—had returned, did that mean t
 
 “That truly was nothing more than sour grapes, was it not.”
 
-Not that he’d seriously debated the definition of friendship, yet Tiga’s phrasing carried enough weight that pushing back looked like a losing battle.
+It wasn’t as if he’d seriously examined the definition of friendship, but Tiga’s way of putting it carried enough weight that pushing back looked like a losing battle.
 
 So, riding on Beatrice’s sour grapes—she’d read his cue nicely—it looked like they had no choice but to beat a quiet retreat.
 
@@ -576,7 +576,7 @@ Subaru had worried she might cling to Emilia forever, refusing to let go, yet Fi
 
 Switching places with Emilia as she returned to Subaru’s side, Tiga stepped beside Filore, doffed his hat, and gave a suave bow.
 
-“Along with my thanks, it’d feel wrong to just shoo away Filore’s friend and my *my friend* empty-handed. I’ll pass along one piece of good news for you too.”
+“Along with my thanks, it’d feel wrong to just shoo away Filore’s friend and my My Friend empty-handed. I’ll pass along one piece of good news for you too.”
 
 “Good news for us? What is it?”
 
@@ -584,7 +584,7 @@ Switching places with Emilia as she returned to Subaru’s side, Tiga stepped be
 
 “—! Crusch-san?”
 
-Subaru leaned forward instinctively to ask, and Tiga gave a playful, knowing nod. He’d reacted right on cue, exactly as Tiga intended—felt like he’d been played.
+Subaru leaned forward instinctively to ask, and Tiga gave a playful, knowing nod. He’d reacted right on cue, exactly as Tiga intended, and it felt like he’d been played.
 
 Even so, he didn’t mind being played. Crusch waking up was undeniably good news.
 
@@ -618,9 +618,9 @@ In any case, sorry as he felt for Filore, Subaru’s own urge to see for himself
 
 “Leave this to me—you guys go on ahead!”
 
-Holding back the still-protesting Filore, Tiga stepped into the villain role with an almost heroic send-off.
+Holding back the still thoroughly reluctant Filore, Tiga, who had volunteered to play the villain for them, saw them off with words that were all too dependable.
 
-So, feeling only the slightest tug of guilt, Subaru and the others made their escape from the church.
+So, though they did feel a tug of reluctance to leave, Subaru and the others made their escape from the church.
 
 “Aww, leaving already?”
 
@@ -640,13 +640,13 @@ Unable to hold back his racing eagerness, Subaru’s stride only grew faster and
 
 —Watching the Emilia camp depart, Tiga finally released Filore from his hold.
 
-Freed, Filore stumbled to brace a hand against the table, gazing wistfully after the vanished trace of Emilia and the others before glaring at Tiga.
+Freed, Filore stumbled to brace a hand against the table, wistfully following with her eyes the lingering traces of the departed Emilia and the others before glaring at Tiga.
 
 “What’s with that look? Got something to say to me?”
 
 “Hatred…”
 
-“Don’t just drop a nasty word like that! Couldn’t be helped, could it? Both that we have things to discuss and that Duchess Karsten woke up are facts.”
+“Don’t just drop a nasty word like that! Couldn’t be helped, could it? It’s a fact that we have things to discuss, and it’s a fact that Duchess Karsten woke up.”
 
 “Hmph. Mr. Supremely Sociable Tiga Rauleon wouldn’t understand, so there.”
 
@@ -656,11 +656,11 @@ Swept up in the whirlwind of events and conversation, she truly hadn’t even ha
 
 Narrowing his yellow eyes, Tiga studied Filore’s profile—
 
-“Even so, of all people, Lady Emilia, huh.”
+“Still, Lady Emilia, of all people, huh.”
 
-“…What about her? Don’t tell me even you have something to say about a silver-haired half-elf.”
+“…What is it? Don’t tell me even you have something to say about a silver-haired half-elf.”
 
-“There’s that too. Though that’s not all. —Filore, the insignia?”
+“That’s part of it. But that’s not all. —Filore, the insignia?”
 
 Prompted by Tiga, Filore looked faintly put out, then drew an insignia from her breast. When she opened the palm cradling it, the crimson dragon jewel blazed with dazzling light.
 
@@ -668,4 +668,4 @@ Gazing at it—no, at that light, and at Filore who made it shine—he murmured.
 
 What he said was—
 
-“—Things are going to get busy from here on out. After all, we’re a year and a half behind the starting line.”
+“—Things are going to get busy from here on out. After all, we’re a whole year and a half late off the starting line.”

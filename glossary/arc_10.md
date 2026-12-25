@@ -8,6 +8,10 @@
 - **賢人会 → Sage Council** for the Lugunican institution, following the Arc 7 glossary. **近衛騎士団 → Royal Guard** and **近衛騎士団長 → Captain of the Royal Guard** for the corps and its formal title.
 - **近衛騎士団副団長 → Vice-Captain of the Royal Guard** and **副団長 → Vice-Captain** for the corresponding short form when it identifies the Royal Guard rank.
 - **『茶道の加護』 → Divine Protection of Tea Ceremony** for Reinhard’s named protection.
+- **『伝心の加護』 → Divine Protection of Thought Conveyance** (Reinhard, Chapter 5; Liliana in Arc 5). It is not Flam’s **『念話の加護』 → Divine Protection of Telepathy**.
+- **王都 → the Royal Capital** in Arc 10 (Arc 7’s entry says “the Capital”).
+- **道化師マスク → clown mask**, and **Clown Mask** where the narration uses it as Black Hound’s name (Chapter 20).
+- Garfiel’s **大将** for Subaru → **Cap’n**, as in Arcs 7–9.
 - **カチュア → Katya** in the main story. **『聖女』 → Saint** for the formal Church of the Divine Dragon title. **修道女 → nun** for the religious role.
 - **商業組合 → Merchants’ Guild** for Russell Fellow’s Lugunican organization. **親竜王国 → Dragonfriend Kingdom** for Lugunica’s formal epithet.
 - **ボルドー・ツェルゲフ → Bordeaux Zellgef** and **リッケルト・ホフマン → Rickert Hoffman**. Preserve the source’s full or short form.

@@ -4,19 +4,19 @@
 
 Had she murmured it in a barely audible thread of a voice, Heinkel would have taken it as a moment of weakness from Filore, worn down by being stonewalled over and over.
 
-Always throwing her whole heart and soul into everything—he might even have felt a flicker of relief to know her spirit could falter, too.
+She threw her whole heart and soul into everything, always; he might even have felt a flicker of relief to know that a spirit like hers could falter, too.
 
 However—
 
 “Sorry. Run that by me one more time.”
 
-“I said! How do you suppose one might pull off an escape from the castle?”
+“I *said*, how do you suppose one might pull off an escape from the castle?”
 
 “—So I didn’t mishear you…”
 
 Her red eyes hadn’t lost an ounce of their fire, and her voice rang clear and firm; there wasn’t a shred of the frailty of someone broken by hardship anywhere in Filore’s bearing.
 
-She at least seemed aware that they shouldn’t be overheard, keeping her voice low, yet she couldn’t hide the defiance brimming in her eyes and tone at all.
+She at least seemed aware that they shouldn’t be overheard, keeping her voice low, yet she was utterly failing to hide the defiance brimming in her eyes and voice.
 
 Where had the meekness she’d shown in front of Tiga and Sakura just moments ago vanished to?
 
@@ -26,13 +26,13 @@ Where had the meekness she’d shown in front of Tiga and Sakura just moments ag
 
 “Because you’re my knight, aren’t you, Heinkel-sama? You’re on my side, not the Church of the Divine Dragon’s! …Right?”
 
-“Don’t confide something like this to someone who makes you nervous just saying it.”
+“If just saying that makes you nervous, I’m not someone you should be confiding this to.”
 
 As Filore began tilting her head mid-question, Heinkel vigorously scratched at his scalp.
 
 It was too absurd to take seriously, yet he could tell Filore had actually given it some thought in her own way. If he cut her off before she’d gotten it all out of her system, there was no telling what reckless stunt she’d try on her own.
 
-The prudent move was to humor her and let her vent the poison out.
+The prudent move was to humor her and draw the poison out of her.
 
 “First things first, about this escape you’re talking about… what you mean is busting out Miss Felt and Emilia-sama, right?”
 
@@ -46,13 +46,13 @@ They hadn’t known each other long, yet one thing he’d already learned from d
 
 Completely oblivious to her knight’s inner thoughts, Filore chuckled, “Hehehe, I’m so glad you asked,” and surreptitiously pulled a folded sheet of paper from inside her clothes.
 
-“Naturally, I didn’t just blurt this out on a whim. Lately, I’ve been quietly looking into the castle in my own way.”
+“Naturally, I didn’t just blurt this out on a whim. Lately, I’ve been looking into the castle bit by bit, in my own way.”
 
 Saying so, Filore shoved aside the stack of reply letters on her desk and spread the sheet out there.
 
 It was a floor plan of the Royal Castle, sketched from her own eyes and footsteps across the sections she’d entered for worship and petitions. Areas open to visitors and healers, doors restricted to castle personnel—even to Heinkel, who was still nominally Vice-Captain of the Royal Guard, the level of detail was impressive.
 
-What was more, the hand-drawn map used different-colored brushes to annotate the security network: the number of knights spotted on each visit, the times the guards changed shifts, and more. It was far more painstakingly compiled than Heinkel could have imagined—the undeniable fruit of espionage.
+What was more, the hand-drawn map used different-colored brushes to annotate the security network: the number of knights spotted on each visit, the times the guards changed shifts, and more. —It was more painstakingly compiled than Heinkel had imagined, the fruit of espionage that no excuse could explain away.
 
 “Y-you, this is—!”
 
@@ -62,21 +62,21 @@ What was more, the hand-drawn map used different-colored brushes to annotate the
 
 Roaring at Filore, who clearly didn’t grasp the gravity of what she’d done, Heinkel snatched up the hand-drawn map and crumpled it into a tight ball in his fist. Filore let out a shriek of “Aah!” but he didn’t care. If anyone found this, it would be a massive scandal.
 
-Proof that Filore—both a Royal Selection candidate and the Saint of the Church of the Divine Dragon—harbored treasonous designs against the Royal Castle. Worse still, it happened to be true.
+Proof that Filore, both a Royal Selection candidate and the Saint of the Church of the Divine Dragon, harbored treasonous designs against the Royal Castle—and, worse still, it was true.
 
 “Listen to me. Forget about this thing, and forget the whole plan. First off, it doesn’t stand a chance of working. And even if it did, what the hell comes after?”
 
-It was a plan born of a child’s tantrum, not even worth debating for feasibility.
+It was a plan on par with a child’s tantrum, its feasibility not even worth debating.
 
 Certainly, Felt and Emilia were in a tough spot right now, stripped of their freedom. Every appeal Filore made was stonewalled by the castle and the Church alike, which had to be stifling beyond belief.
 
 Still, that was all it was. This state of affairs couldn’t last forever. The Royal Selection had a firm deadline, and letting unrest in the Royal Capital drag on meant eroding the authority of the Sage Council and the Royal Castle itself.
 
-“So right now is the time to keep your head down and endure it. If you do that—”
+“So right now is the time to keep your head down and endure it. If you do that…”
 
 “—If we do that, then what? Are you saying that if we simply sit back and wait for time to pass, the clouds hanging over our heads will clear, and the order of things will change come tomorrow?”
 
-It was Filore’s quiet voice, piercing straight through Heinkel as he sat there squeezing the map smaller and smaller in his fist, forcing his words out in a mutter.
+It was Filore’s quiet voice, piercing straight through Heinkel as he squeezed the map smaller and smaller in his fist and forced his words out in a mutter.
 
 Having literally had the fruit of her labor crushed before her eyes, she showed no sign of hurt on her face, fixing Heinkel with a steady gaze.
 
@@ -84,13 +84,13 @@ Having literally had the fruit of her labor crushed before her eyes, she showed 
 
 “————”
 
-“For the past month and a half, I thought I was doing everything I could. Yet if I give up here, I’ll start to feel like all that time I was only making excuses for myself. Comforting myself and Emilia and the others, just so they’d tell me it didn’t work out, but thank you for trying so hard… as if I’d only done it to hear that. —That was never what I meant to do!”
+“For the past month and a half, I thought I was doing everything I could. Yet if I give up here, I’ll start to feel like all that time I was only making excuses for myself. Comforting myself and Emilia and the others, hearing ‘It didn’t work out, but thank you for trying so hard’… as if I’d been doing it all just to be told that. —That was never what I meant to do!”
 
 Raising her voice on that final line, Filore slapped her palm against the room’s wall. Carved into it was the same magnificent emblem of the Divine Dragon revered by the kingdom that adorned the walls throughout the Royal Castle.
 
 It was proof that the Church of the Divine Dragon worshiped, praised, and believed in the very same being as the Dragonfriend Kingdom.
 
-Filore was a Royal Selection candidate and the Church’s Saint—meaning she was someone recognized by both the kingdom and the Church of the Divine Dragon alike.
+Filore was a Royal Selection candidate and the Church’s Saint—meaning she could even be called someone recognized by both the kingdom and the Church of the Divine Dragon.
 
 Yet the resolve she held now was undeniably a betrayal of both.
 
@@ -102,13 +102,13 @@ Yet the resolve she held now was undeniably a betrayal of both.
 
 “…Do you even understand what that means?”
 
-Declaring one’s unashamed ideals with one’s chin held high must feel wonderful.
+Declaring, chin held high, a wish one has no cause to be ashamed of must feel good.
 
 One might even call it heroic—provided one actually understood the meaning and value of everything one was throwing away for it.
 
-“If you turn your back on both the castle and the Church, what the hell is left of you? You’re a Royal Selection candidate and a Saint—that’s the only reason anyone listens to a word you say.”
+“If you turn your back on both the castle and the Church, who the hell are you then? You’re a Royal Selection candidate, you’re the Saint, and that’s why everyone listens to what you say.”
 
-Just as no one could afford to ignore him—no matter how pathetic and despicable a wretch he was—only because he bore the Sword Saint’s bloodline, held the post of Vice-Captain of the Royal Guard, and was the biological father of the strongest Sword Saint in history.
+Just as no one could ignore him, no matter how pathetic and despicable a wretch he was, because he bore the Sword Saint’s bloodline, held the post of Vice-Captain of the Royal Guard, and was the biological father of the strongest Sword Saint in history.
 
 Throw that away, and who on earth would listen to the words of a nobody—
 
@@ -116,7 +116,7 @@ Throw that away, and who on earth would listen to the words of a nobody—
 
 —Filore said it as though she had an army of ten thousand at her back.
 
-With her hand still resting on the Dragon emblem on the wall, she declared a choice that might betray the very faith she’d devoted herself to—and she declared it to Heinkel, clad in the uniform of the Church that served it.
+With her hand still resting on the Dragon emblem on the wall, she declared a decision that might betray the very thing to which she had always devoted her faith—and she declared it to Heinkel, clad in the uniform of the Church that revered it.
 
 She had no idea how utterly foolish a decision that was.
 
@@ -128,15 +128,15 @@ Regardless of status, regardless of usefulness, Heinkel regretted ever taking Fi
 
 Because he had, he’d ended up having to listen to this utterly senseless scheme.
 
-And after listening to it, he’d ended up having to help a girl who had no one else to rely on.
+And after listening to it, he’d ended up having to help a girl who had no one but him to rely on.
 
 *“—Congratulations.”*
 
 Reinhard’s words of blessing, spoken in a corridor of the Royal Castle, echoed back in his ears.
 
-Reinhard had congratulated Heinkel on being chosen as Filore’s knight. He didn’t think it had been a lie or empty flattery. Reinhard wasn’t the type for that sort of double-dealing.
+Reinhard had congratulated Heinkel on being chosen as Filore’s knight. He didn’t think it had been a lie or empty flattery. Reinhard surely wasn’t the type for that sort of double-dealing.
 
-Still, was it really? Was this something to celebrate?
+Still, was it really so? Was this something to celebrate?
 
 If being chosen as someone’s knight and pledging one’s sword was supposed to be a joyous, wonderful thing, then why did his stomach and chest ache so fiercely, and why did his heart and soul have to groan in agony?
 
@@ -144,9 +144,9 @@ If being chosen as someone’s knight and pledging one’s sword was supposed to
 
 Before Heinkel, who had buried his face in his palms and fallen dead silent, Filore carefully pieced her words together.
 
-Peering timidly at him, she had said everything she needed to say. Now she was waiting for his answer on where they went from here.
+Peering timidly at him, she had presumably said everything she needed to say. Now she was waiting for his answer on where they went from here.
 
-This was a girl who’d written a hundred letters and been handed endless deferrals in return. She was sick and tired of waiting. Her heart was doubtless racing for an answer right this instant.
+This was a girl who’d written a hundred letters and been handed endless deferrals in return. She was sick and tired of waiting. Her heart was doubtless clamoring for an answer right this instant.
 
 It was cruel to Filore, then, that Heinkel’s answer was—
 
@@ -154,31 +154,31 @@ It was cruel to Filore, then, that Heinkel’s answer was—
 
 “Huh?”
 
-“If you’re going to sneak into the castle, you do it properly and you do it for real.”
+“If you’re going to sneak into the castle, you get a lot more serious than this, and you do it properly.”
 
 As he spoke, he laid the crumpled, hand-drawn map back out on the desk. Smoothing out the creases with his palm, he glared down at the hole-ridden plan she’d doubtless put together in dead earnest.
 
 As it stood, it was completely unusable.
 
-“I’ll need at least half a month to prepare and work out a plan. The castle’s guard posts and patrol routes get revised on a regular basis. The info you gathered, Miss Filore, isn’t usable as is. You don’t wanna swallow outdated intel and get caught like an idiot, do you?”
+“I’ll need at least half a month to prepare and work out a plan. The castle’s guard posts and patrol routes are bound to get revised on a regular basis. The info you gathered, Miss Filore, isn’t usable as is. You don’t wanna swallow outdated intel and get caught like an idiot, do you?”
 
 “—! Does that mean…!”
 
 “Stop making that face. I think you’re an idiot, Miss Filore.”
 
-“That’s fine by me! Since you’re going along with this idiot, that makes you quite the idiot too, doesn’t it, Heinkel-sama? That makes us a pair of grand idiot master and knight!”
+“That’s fine by me! Since you’re going along with this idiot, that makes you quite the idiot too, doesn’t it, Heinkel-sama? Together we make a grand pair of idiots, master and knight!”
 
-“Idiots don’t get to be ruler. You’re going to lose your status and your honor.”
+“An idiot can’t be ruler. You’d be throwing away your status and your honor.”
 
-Filore’s face had brightened in an instant at Heinkel’s reply. Before she could practically burst into a song of joy, Heinkel shoved reality back in her face.
+Filore’s face had brightened in an instant at Heinkel’s reply. She looked ready to burst into a song of joy at any moment, so Heinkel shoved reality in her face once more.
 
-They hadn’t done anything yet. Right now, there was still every way to turn back.
+They hadn’t done anything yet, after all. Right now, they could still turn back however they liked.
 
-“The stupidest thing about this plan is that whether it succeeds or fails, everyone involved ends up worse off. Obviously, you’ll lose your standing as a Royal Selection candidate, Miss Filore, and the Church of the Divine Dragon will be suspected of plotting treason against the kingdom—the whole Church will be investigated. Tiga and Sakura will get grilled to spill everything they know, too.”
+“The stupidest thing about this plan is that whether it succeeds or fails, everyone involved ends up worse off. Obviously, you’ll lose your standing as a Royal Selection candidate, Miss Filore, and the Church of the Divine Dragon will be suspected of plotting treason against the kingdom—the whole Church will be investigated. Tiga and Sakura will probably get grilled to spill everything they know, too.”
 
-Of course, the Church of the Divine Dragon had its own murky secrets. He didn’t think a single act by Filore would drag all of that darkness into the light, but what mattered here was making the warning stick.
+Of course, the Church of the Divine Dragon had its own murky secrets. He didn’t think a single act by Filore would drag all of that darkness into the light, but what he needed here was to be convincing.
 
-“If you move now, it’ll get that much harder to reach out to the people you could’ve saved down the line. You’ll never get permission to use the sacrament on the victims from Priestella again, either. That threat of revoking your Saint title will become very real. It’ll be a total repudiation of everything you’ve done up to now. Even so—”
+“If you move now, it’ll get that much harder to reach out to the people you could’ve saved down the line. You’ll never, ever be granted permission to use the sacrament on the victims in Priestella, either. For that matter, they’ll probably go through with revoking your recognition as the Saint. It’ll be a total repudiation of everything you’ve done up to now. Even so—”
 
 “—I’ll do it.”
 
@@ -192,7 +192,7 @@ Of course, the Church of the Divine Dragon had its own murky secrets. He didn’
 
 Filore pointed crisply at his face; pushing her finger back down with his hand, he warned her, “Keep your voice down.” She hurriedly clapped both hands over her mouth, and a sigh slipped out of him at the sight.
 
-How had things come to this? He didn’t even understand himself. Yet watching Filore’s fired-up expression, Heinkel found himself unable to let go of the hand he’d once grasped, and a thought crossed his mind.
+How had things come to this? He didn’t even understand himself. Yet seeing how fired up Filore was, Heinkel found himself loath to let go of the hand he’d once grasped, and a thought crossed his mind.
 
 *—Am I still trying to play the knight?*
 
@@ -200,7 +200,7 @@ Once again, Heinkel had no answer of his own to the question he’d asked himsel
 
 ***
 
-—Over the half-month that followed, Heinkel dredged up his memories as the largely ornamental Vice-Captain of the Royal Guard like scraping the bottom of an old wine cask.
+—Over the half-month that followed, Heinkel dredged up his memories of being the largely ornamental Vice-Captain of the Royal Guard, as one might scrape the bottom of an old wine cask.
 
 He quietly smuggled out an old castle blueprint kept by the Guard showing emergency evacuation routes, overlaid it with Filore’s hand-drawn floor plan, and worked out a viable escape route.
 
@@ -212,13 +212,13 @@ He was a man who specialized less in swordsmanship or professionalism than in wi
 
 In short, an inferior version of Heinkel himself. Granted, when it came to dereliction of duty and laziness in the Guard, Heinkel and Zeol weren’t even in the same league. At the very least, Zeol actually did his Guard work—hardly competently, perhaps, but he did it.
 
-The only reason Heinkel hadn’t been kicked out of the Guard was sheer weight of his family name.
+The only reason Heinkel hadn’t been kicked out of the Guard was the sheer weight of his family name.
 
 “Still, nobody writes a duty roster assuming someone’s gonna doze off.”
 
 The reason Zeol and his cronies were assigned to guard the East Wing, where the supposedly high-priority Felt and Emilia were confined, was that the castle considered them sufficient.
 
-Which meant Felt and Emilia had been behaving themselves remarkably well in captivity—or else they’d been saddled with some reason that forced them to behave.
+Which meant Felt and Emilia were probably behaving themselves remarkably well in captivity—or else they’d been saddled with some reason that forced them to behave.
 
 And the exact same thing applied not only to Felt and Emilia, but to Reinhard as well, doing as the Royal Castle told him and staying away from his master’s side.
 
@@ -230,7 +230,7 @@ In that case, the ladder wouldn’t just be pulled out from under them—it woul
 
 Yet with direct meetings strictly forbidden, it was next to impossible to unearth whatever hidden circumstances might exist.
 
-“I don’t wanna gamble blindly with a hole this big in the plan, though…”
+“I don’t wanna gamble blindly with something this crucial left as a hole in the plan, though…”
 
 Half a month was the deadline Heinkel himself had set—naturally, if the risk grew too great, extending the timeline would be the sensible thing to do.
 
@@ -242,7 +242,7 @@ Needless to say, Filore was a terrible liar.
 
 Whenever she was scheming something, it showed all over her face and behavior, immediately giving away what was on her mind. Heinkel had worried she’d never manage to keep it from Tiga and Sakura, who’d known her for so long.
 
-Yet Filore brushed those worries aside, playing her usual self so convincingly and openly that even Heinkel, who knew the truth, was half-fooled.
+Yet Filore brushed those worries aside, letting nothing slip and boldly playing her unchanged self to the end, so well that even Heinkel, who knew the truth, was fooled.
 
 She kept up her daily routines, never stopped filing petitions for a hearing on the two captives or requesting permission to use the sacrament for the people of Priestella, never stopped writing letters or appealing in person—and every time she was handed another deferral, she wept and raged in dead earnest, staying true to herself.
 
@@ -254,11 +254,11 @@ Just as Heinkel had judged, the necessary preparations came together over half a
 
 A pretext to enter the castle, the hour when the watch was thinnest, a diversion to draw eyes elsewhere, a route to reach the captive Felt and Emilia, a route to spirit them out—and the evacuation of the one person he knew would become their weak point if left behind in the Royal Capital.
 
-Over half a month, reckless daydreaming had been shaped into something at least solid enough that courage alone could pay the ferryman’s fare for their fate. By coincidence, it fell on the exact day two months had passed since Heinkel and Filore had sworn their oath as master and knight.
+Over half a month, a reckless scheme on paper had been improved at least to the point where courage was the only fare they needed to pay to entrust their fates to its passage. —By sheer coincidence, that day was exactly two months after Heinkel and Filore had sworn their oath as master and knight.
 
 —Beneath a Royal Capital sky just beginning to pale, the bells were ringing to announce morning worship.
 
-Having completed her daily prayers and fulfilled her duties as the Saint that morning too, Filore stood before the main gate of the Royal Castle holding her one-hundred-and-fiftieth petition in total.
+Having completed her daily prayers and fulfilled her duties as the Saint that morning too, Filore stood before the main gate of the Royal Castle holding what was, all told, her one-hundred-and-fiftieth petition.
 
 “…Adding fifty more in half a month is overkill.”
 
@@ -268,7 +268,7 @@ Having completed her daily prayers and fulfilled her duties as the Saint that mo
 
 Her efforts were as misdirected as ever, though her spirits seemed sky-high.
 
-In fact, whereas Heinkel’s mood had grown heavier with every day drawing closer to this one, Filore’s complexion had only grown brighter—proof enough of the gulf between them.
+In fact, whereas Heinkel’s mood had grown heavier with every day drawing closer to this one, Filore’s complexion had only grown brighter—he could feel the difference in their caliber.
 
 Be that as it may—
 
@@ -282,21 +282,21 @@ Be that as it may—
 
 Their banter had its usual rhythm, leaving him nothing to do but marvel at her nerve.
 
-He couldn’t very well drag his feet now. Shouldering his heavy resolve, Heinkel lifted his gaze to the castle.
+In that case, he couldn’t very well be a drag on her. Dragging his heavy resolve along, Heinkel raised his head and looked at the castle.
 
-Between his duties as Vice-Captain of the Royal Guard and escorting Filore as her knight, he’d had plenty of occasions to set foot in the Royal Castle. Yet walking into the castle with a scheme up his sleeve—this was only the second time in Heinkel’s life, and the first in fifteen years.
+Between his duties as Vice-Captain of the Royal Guard and escorting Filore as her knight, he’d had plenty of occasions to set foot in the Royal Castle. —Yet as for walking into the castle with a scheme up his sleeve, this was only the second time in Heinkel’s life, and the first in fifteen years.
 
-“I’ve sent Tiga and Sakura off on a proper errand. They’ve been tied up right until today securing the route to the clinic, so I doubt they suspect a thing.”
+“I made sure to send Tiga and Sakura off on an errand. They’ve been completely tied up until today securing the clinic route, so they shouldn’t suspect a thing.”
 
 “Lucky for us that side wrapped up right at the half-month mark, too. —You can still turn back here, you know?”
 
-“You really needn’t test my resolve so many times. Even scripture says so: ‘The wise unravel what is difficult, while the holy prize what is plain. Yet the law of the Dragon is simple: love, protect, and believe. No deeper wisdom stands beside this.’”
+“You really needn’t test my resolve so many times. Even scripture says so: ‘The wise unravel what is difficult, while the holy prize what is plain. Yet the law of the Dragon is simple: love, protect, and believe. There is no wisdom deeper than this, nor any to equal it!’”
 
-“Not really the line for someone about to betray that Church.”
+“That’s no line for someone who’s about to betray that very Church.”
 
-Heinkel shrugged at Filore, who could brazenly quote the teachings of the Church of the Divine Dragon—in which a part of her own creed undeniably rested—without batting an eye.
+Heinkel shrugged at Filore, who could come right out and say that without batting an eye, even though a part of her own creed undeniably rested on the teachings of the Church of the Divine Dragon.
 
-There was no turning back anymore. As if to seal it—
+There was no turning back anymore. As if to prove it—
 
 “—Thank you for waiting. Please, pass through.”
 
@@ -314,17 +314,17 @@ Such was Filore’s reaction, welcoming how everything was unfolding just as the
 
 It was a harsh thing to say, yet since things actually were going smoothly, he hesitated to argue back. Besides, it would be absurd to complain when a plan was working.
 
-That day too, Filore went to press her petition for a hearing before the Sage Council and the high nobility, and was predictably brushed off with hollow replies.
+That day too, Filore went to appeal to the Sage Council and the high nobility on the grounds of her petition for a hearing, and was predictably shooed away with careless, hollow replies.
 
-Soothing Filore—whose frustration needed no acting—on the pretext of calming her indignation out of sight, they slipped away from prying eyes and entered their planned route.
+Heinkel soothed Filore, whose frustration was no act but entirely real, and on the pretext of letting her calm her indignation, the two slipped away from prying eyes—and stole onto their planned route.
 
 “—? Heinkel?”
 
-Slipping past the patrolling guards, they reached the depths of the East Wing, where two sentries stood before the target room. One of them was the long-haired knight Zeol Zandrick—a man who’d long had it out for Heinkel, and whom Heinkel hated right back.
+Slipping past the patrolling guards, they reached the depths of the East Wing, where two sentries stood before the target room. One of them was the long-haired knight Zeol Zandrick—a man who’d long had it in for Heinkel, and whom Heinkel hated right back.
 
-Zeol and his fellow crony knight widened their eyes in surprise upon spotting Heinkel striding briskly down the corridor with Filore behind him.
+Zeol and the other man, one of his crony knights, widened their eyes in surprise upon spotting Heinkel striding briskly down the corridor with Filore behind him.
 
-“Why are you here…”
+“Why are *you* here…”
 
 “Because it’s your shift.”
 
@@ -342,7 +342,7 @@ Then he turned back to Zeol, who had sunk to his knees clutching his throat.
 
 Tossing the parting shot at Zeol as the man gasped for breath, Heinkel struck the back of his head, knocking him out cold and leaving both guards sprawled on the floor.
 
-Only then did he let out a long breath. Now, truly, there was no going back.
+Only then did he let out a long breath. —Now, truly, there was no going back.
 
 “Guess I’ll count myself lucky it was Zeol…”
 
@@ -370,11 +370,11 @@ Though it was confinement in all but name, the official pretext was protective c
 
 Seeing Heinkel’s face, the room’s occupant stared back in frank astonishment.
 
-“…Now there’s a face I didn’t expect. Just so ya know, I haven’t seen your son’s face in a while either.”
+“…Now there’s a mug I didn’t expect. Just so ya know, I haven’t seen your son’s mug in a while either.”
 
-“—You don’t need to tell me. I’ve been crossing paths with him plenty.”
+“—I know that without you telling me. I’ve been crossing paths with him a fair bit myself.”
 
-Hit with Reinhard’s name right out of the gate, Heinkel answered with a sour grimace.
+Hit with talk of Reinhard right out of the gate, Heinkel answered with a sour grimace.
 
 Still, it was to be expected. The only common ground between Heinkel and her—Felt—was, naturally enough, his son.
 
@@ -382,7 +382,7 @@ Right then, unable to hold back any longer, Filore popped her head out from besi
 
 “—Heinkel-sama, is it all right? Are we safe now? Nobody’s there?”
 
-Whether she lacked all sense of caution or simply didn’t care, Filore literally stuck her neck into the room. Meeting her eyes, Felt pulled a blatantly disgusted face.
+It was hard to say whether she had any sense of caution or none at all, but Filore quite literally stuck her head in. Meeting her eyes, Felt pulled a blatantly disgusted face.
 
 “You’re a pain in the neck even when I’m not locked up, and now ya show up while I am…?”
 
@@ -392,7 +392,7 @@ Honestly, Felt’s reaction was exactly what he’d expected—and he couldn’t
 
 Filore immediately jumped in with a “Now, now, now.”
 
-“It’s fine, Heinkel-sama! I already know arguing with Felt over that is pointless for both of us. More importantly, we have something fruitful to discuss!”
+“It’s fine, Heinkel-sama! I already know arguing with Felt over that is fruitless for both of us. More importantly, we ought to be discussing something fruitful!”
 
 “Keep your voice down. Something fruitful?”
 
@@ -404,9 +404,9 @@ Ignoring Heinkel as his mind wandered into thoughts he had no business entertain
 
 “Of course it’s fruitful! A bountiful harvest! You see, I figured it was about time you were losing your patience, Felt. Because I am too! Well—did I hit the mark?”
 
-“…Well, I ain’t gonna deny it. Wait—what d’ya mean *you* lost your patience?”
+“…Well, I ain’t gonna deny it. Wait—what d’ya mean, *you* lost your patience too?”
 
-“—Let’s break out of here. Me, you, Emilia—all of us together.”
+“—Let’s have ourselves a jailbreak. You, Emilia, and I—all of us together.”
 
 Straight ahead, no detours—as blunt and direct as it got.
 
@@ -436,9 +436,9 @@ Given their history, she probably couldn’t stand even speaking to Heinkel, yet
 
 “Whaaat?!”
 
-No idea why she’d expected praise for that, Filore puffed up in indignation at having her hopes dashed.
+Why she’d expected praise for that was anyone’s guess, but Filore looked disgruntled at having her hopes dashed.
 
-Beside her, Felt crossed her slender arms, tapping a finger against her sleeve as she thought it over; about ten seconds later, she gave a curt “All right” and nodded.
+Beside her, Felt crossed her slender arms, tapping a finger against her own arm as she thought it over; about ten seconds later, she gave a curt “All right” and nodded.
 
 “Fine, I’m in. Truth be told, I was plannin’ to make a move pretty soon myself. Course, my plan was just to choke out whoever brought my food, swipe their keys and sword, and make a run for it—and if I bumped into Big Sis Emilia on the way, all the better. Pretty much wingin’ it.”
 
@@ -454,7 +454,7 @@ Playing along with Filore’s breezy cheer, Felt flashed a grin that showed her 
 
 Going by prior impressions alone, the two of them had every reason to be at each other’s throats given their complicated relationship, yet they’d apparently hit it off over their willingness to use any means necessary for what mattered.
 
-“I can already feel the headache coming on later, but never mind that now. Come with us. Emilia-sama’s on a higher floor. They’ve set up countermeasures to seal her magic—”
+“This is gonna give me a headache later, but never mind that now. Come with us. Emilia-sama’s on a higher floor. They’ve set up countermeasures to seal her magic—”
 
 “—What about Reinhard?”
 
@@ -482,7 +482,7 @@ That wasn’t sarcasm or spite—it was Heinkel’s unvarnished truth.
 
 She couldn’t have missed what Heinkel’s answer meant, yet Felt gave only that short reply, showing neither dejection nor disappointment on her face.
 
-Instead, when her eyelids—closed for a single beat—opened again, fire burned in those red eyes: a dazzling, blinding flame of rage.
+Instead, when her eyelids, closed for a single beat, opened again, what burned in those red eyes was fire—a truly, truly blinding fire of rage.
 
 Feeding that fury into the fire, she nonetheless laughed boldly.
 
@@ -520,7 +520,7 @@ Brooding over things he couldn’t do anything about, at moments when brooding w
 
 “Hah—yep, definitely the old man I know.”
 
-“Why are you two bonding over something so violent?!”
+“Why are you two bonding over something so violent?”
 
 Leaving Filore to tilt her head in bewilderment, Heinkel checked the corridor, confirmed nothing had been discovered yet, and jerked his chin for the two of them to follow.
 
@@ -530,13 +530,13 @@ Fortunately, persuading Felt had gone well, defying his gloomier fears. They sti
 
 Glancing back over his shoulder, he looked at Filore and Felt trailing behind him.
 
-Golden hair and red eyes—the two girls who shared the same features also shared the same title of Royal Selection candidate. Being chosen and backed for a position like that required a reason: the reason of having fate on one’s side. Maybe they really did have it.
+Golden hair and red eyes—the two girls who shared the same features also shared the same title of Royal Selection candidate. Being chosen and backed for a position like that required a reason. —The reason that fate was on one’s side. Perhaps these girls had it.
 
 “Watch your footsteps and stay close.”
 
 Issuing an order that went without saying for Felt—but that he’d be uneasy not spelling out for Filore—Heinkel led them toward the upper floor where Emilia was being held.
 
-He’d been cut off earlier, but Emilia’s room was rigged with a spell array to seal her magic and guarded even more heavily than Felt’s. That owed less to her greater combat strength than Felt’s, and more to the lingering fear of her heritage.
+He’d been cut off earlier, but Emilia’s room was supposed to be rigged with a spell array to seal her magic and guarded even more heavily than Felt’s. That owed less to her greater combat strength than Felt’s, and more to the lingering fear of her heritage.
 
 Even so, there was a ray of hope—the ray of hope that Reinhard wouldn’t come.
 
@@ -546,11 +546,11 @@ The East Wing should now be the most heavily guarded part of the Royal Castle, y
 
 That was nothing less than the result of fearing Felt’s influence over him.
 
-With Felt in the picture, the kingdom couldn’t help harboring a sliver of doubt over the leverage that let them move Reinhard as they pleased. That was what kept Reinhard away from the East Wing.
+With Felt in the picture, the kingdom couldn’t help harboring a sliver of doubt over the leverage that let them move Reinhard as they pleased. —That was what kept Reinhard away from the East Wing.
 
-Under the pretext of maintaining order in a Royal Capital whose unrest still hadn’t fully settled, Reinhard had been assigned to defend the capital’s outer perimeter today rather than the Royal Castle.
+Partly under the pretext of maintaining order in a Royal Capital whose unrest still hadn’t been fully quelled, Reinhard had been assigned to defend the capital’s outer perimeter today as well, rather than the Royal Castle.
 
-It was no exaggeration to say Heinkel had spent more than half of his half-month of preparation making sure of that one fact. Therefore, Reinhard would not come.
+It was no exaggeration to say Heinkel had spent more than half of his half-month of preparation making sure of that one fact. —Therefore, Reinhard would not come.
 
 “Stop.”
 
@@ -572,17 +572,17 @@ Just as she said, there wasn’t a soul in the corridor where guards were suppos
 
 “Something’s off.” “No way this is right.”
 
-Before a stunned Filore, Heinkel and Felt spoke in perfect unison.
+In front of Filore, who was trembling with awe, Heinkel and Felt spoke in perfect unison.
 
 While Filore muttered behind him, “Even though he’s *my* knight…,” Heinkel bit back a click of his tongue.
 
 Strange as it was, he would have felt far more at ease if the guards had been standing there right on schedule.
 
-Something that ought to be there wasn’t. Something that should exist was gone. Any break from expectations—even one that looked like good luck—clamped Heinkel’s stomach in a vise.
+Someone who ought to be there wasn’t. Something that ought to be there wasn’t. —Any break from expectations—even one that looked like good luck—clamped Heinkel’s stomach in a vise.
 
 When a streak of coincidences keeps going at a gambling den, only an amateur celebrates their luck.
 
-Suspect you’re being let win—that was the creed of a man used to losing.
+Suspect that you’re being allowed to win. —That was the creed of a man used to losing.
 
 “—Stay here.”
 
@@ -590,9 +590,9 @@ Ordering the two to remain where they were, Heinkel climbed the rest of the stai
 
 Step by slow step, he paced down the corridor, closing the distance toward where the sentries should have stood. A ringing silence beat against his eardrums; his heart hammered hot and painful in his chest.
 
-Taking another stride to find out whether this was merely phantom pain born of cowardice—in the next split second, a presence made the hair on his nape stand on end, and Heinkel’s right hand flashed by reflex to the hilt of his sword.
+He sought, with yet another stride, a chance to find out whether this was a phantom pain born of cowardice—and in that split second, a presence made the hair on his nape stand on end, and Heinkel’s right hand flashed by reflex to the hilt of his sword.
 
-A snap draw—that split-second motion rooted in sheer survival instinct halted. No, it was stopped, with the blade barely an inch clear of the scabbard.
+A snap draw—that split-second motion rooted in sheer survival instinct halted. —No, it was stopped, with the blade barely an inch clear of the scabbard.
 
 “—Ghk!”
 
@@ -610,10 +610,10 @@ At the incomprehensible reality—and the wildly out-of-place thoughts racing th
 
 Reinhard would not come. That deduction had been right.
 
-Yet he should never have made one mistake. Even with Reinhard absent, there was a reason the Lugunica Royal Castle was famed as impregnable.
+But make no mistake. Even with Reinhard absent, there was a reason the Lugunica Royal Castle was famed as impregnable.
 
 And that very reason was—
 
 “Do you understand what you are doing? —Heinkel.”
 
-—none other than the Captain of the Royal Guard, Marcos Gildark, cloaked in a heavy, formidable aura of the sword.
+—none other than the man cloaked in a heavy, formidable aura of the sword, the Captain of the Royal Guard, Marcos Gildark.

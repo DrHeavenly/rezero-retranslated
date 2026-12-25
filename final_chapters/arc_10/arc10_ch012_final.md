@@ -18,17 +18,17 @@ He simply wanted to be there—as the knight of Emilia, who would be one of the 
 
 “That’s why I asked Reinhard, even though he’s been working nonstop lately, to let me tag along with the expedition group he’s carrying to Priestella.”
 
-“Naturally, Betty is coming along too, in fact. Along with Emilia to thaw the frozen citizens, and Garfiel and Otto, who both have unfinished business in that city, I suppose.”
+“Naturally, Betty is coming along too, in fact. Along with Emilia to thaw the citizens she froze, and Garfiel and Otto, who both have unfinished business in that city, I suppose.”
 
-“For Garfiel, the dad of that family he’s close with was a victim of Lust, and for Otto… it’s picking up that book he left with the restorer, huh.”
+“For Garfiel, the dad of that family he’s close with is apparently one of Lust’s victims, and for Otto… it’s picking up that book he left with the restorer, huh.”
 
 “So it seems, in fact. …Honestly, what a shrewd man, I suppose.”
 
 Puffing her cheeks out in a huff, Beatrice muttered that, and Subaru felt for the complicated feelings she must be carrying.
 
-The book Otto had entrusted to a restorer in Priestella was the Book of Wisdom said to have been left behind by the Witch of Greed, Echidna—specifically, the copy that had been handed down to Roswaal. Otto’s sheer tenacity in salvaging what was practically burnt scraps just to verify its contents was astonishing enough, but the skill of the restorer who had boasted he could repair it was even harder to believe.
+The book Otto had entrusted to a restorer in Priestella was the Book of Wisdom said to have been left behind by the Witch of Greed, Echidna—specifically, the copy that had been handed down to Roswaal. Otto’s sheer tenacity in reportedly carrying it home when it was practically burnt scraps, all out of a desire to verify its contents, was astonishing enough, but the skill of the restorer who had supposedly boasted of being able to repair it was even harder to believe.
 
-Still, for Beatrice, who had let the Book of Wisdom entrusted to her burn to ashes, it couldn’t have been an easy thing to sit with.
+Still, for Beatrice, who had let the Book of Wisdom entrusted to her burn to ashes, it must have stirred feelings that were hard to put into words.
 
 “There is no need to worry, Subaru, in fact.”
 
@@ -36,17 +36,17 @@ Still, for Beatrice, who had let the Book of Wisdom entrusted to her burn to ash
 
 “If Betty needs a guidepost for her future, she has Subaru now, I suppose. Otto’s penny-pinching obsession with salvaging burnt scraps is downright appalling, in fact. Still, if it lets us wipe the smirk off Roswaal’s face, it is not such a bad feeling, I suppose.”
 
-“…Yeah.”
+“…I see.”
 
 Brushing off his worry like that and puffing out her chest with such gusto made Beatrice look so endearing that Subaru stroked his adorable contracted spirit’s head to his heart’s content.
 
 As mentioned, the group taking the Reinhard Express to Priestella happened to be the exact same lineup that had gone to Priestella last time. Ideally, Subaru would have liked to move with the whole camp together, but he couldn’t push Ram while she was down from overwork.
 
-Joining them from outside the camp were Reinhard, tasked with carrying the dragon carriage, and Felt, who was apparently coming along as his supervisor—and then the star and key figure of this expedition, Filore, along with her minder, Sakura.
+Joining them from other camps were Reinhard, tasked with carrying the dragon carriage, and Felt, who was apparently coming along as his supervisor—and then the star and key figure of this expedition, Filore, along with her minder, Sakura.
 
-“Honestly, with everything already backed up to hell right now, sticking Felt and Filore together in a single dragon carriage kinda feels like a ‘do not mix’ hazard waiting to happen.”
+“Honestly, with our to-do list already in a traffic jam right now, suddenly sticking Felt and Filore together in a single dragon carriage kinda feels like a ‘do not mix’ hazard waiting to happen.”
 
-“From what I heard, though, the two of them have already met face-to-face, in fact.”
+“From what I heard, though, the two of them have long since met face-to-face, in fact.”
 
 “Yeah, the very day Filore first showed up at the castle and treated Crusch-san. Apparently they ran into each other that same day… and it was Felt herself who handed Filore the insignia to check if she qualified as a Royal Selection candidate.”
 
@@ -54,11 +54,11 @@ Joining them from outside the camp were Reinhard, tasked with carrying the drago
 
 “She never counted on her own origins in the first place, I guess. That clean, decisive streak of hers—kinda makes you think she’s cool, doesn’t it.”
 
-There was a charisma to that forthright way Felt lived, one that drew people to her.
+There was a charisma to that forthright way Felt lived, one that drew many people to her.
 
 Indeed, those who wished to put Felt on the throne were captivated by her words, her actions, and the way she carried herself, following her because they saw an ideal in that small back of hers.
 
-If all of that had been earned purely through the unalloyed radiance of Felt’s soul, then the current situation was nothing more than an unwelcome complication tangled around it.
+If all of that had been earned purely through the unalloyed radiance of Felt’s soul, then the current situation was as good as an unwelcome complication tangled around it.
 
 “Felt and Filore—one of them’s the real princess, and the other’s a fake, huh.”
 
@@ -66,7 +66,7 @@ If all of that had been earned purely through the unalloyed radiance of Felt’s
 
 The more he thought about it, the more unnatural the handling of the surviving-princess theory felt.
 
-Just as Beatrice said, far from making use of such a powerful advantage, both Felt and Filore had been saddled with a negative stigma: if one of them was real, then the other was guaranteed to be a fake.
+Just as Beatrice said, far from anyone making any use of such a powerful advantage, one could even say that Felt and Filore had both been saddled with a negative stigma: if one of them was real, then the other was guaranteed to be a fake.
 
 Which meant the first thing on his mind was still—
 
@@ -92,9 +92,9 @@ And for that—
 
 “—Miklotov-san’s invitation was a godsend.”
 
-“Indeed it was, in fact.”
+“It was, in fact.”
 
-Beside Beatrice, who gave a terse nod, Subaru recalled the other day—when he and Emilia had accompanied Filore as she accepted the summons to join the Royal Selection, and the time he had exchanged words with Miklotov in the castle’s conference room.
+Beside Beatrice, who gave a terse nod, Subaru recalled the other day—when he and Emilia had accompanied Filore as she accepted the request to join the Royal Selection, and the time he had exchanged words with Miklotov in the castle’s conference room.
 
 Filore’s bombshell remark about choosing her knight had thrown the room into an uproar and ended the meeting in a frantic scramble, yet Subaru hadn’t walked away empty-handed.
 
@@ -118,9 +118,9 @@ Before that major undertaking, Subaru was heading to the appointed address just 
 
 “They say the Dragon Stone is kept under strict guard, much like the Dragon’s Blood, I suppose. Even so, if Betty were to see it, she should be able to form a hypothesis about what its workings resemble, in fact.”
 
-“It’s not like I think the Dragon Stone itself is suspicious or anything, it’s just—leaving out the royal family getting wiped out, while going into rich detail on the Royal Selection aftercare? Come on.”
+“It’s not like I think the Dragon Stone itself is suspicious or anything, it’s just—it let the royal family getting wiped out slide by, and then only the Royal Selection, the follow-up to that, gets written up in rich detail, y’know?”
 
-He couldn’t help suspecting there was some kind of malice or orchestration behind it. He didn’t want to believe that even the deaths of the royal family had been engineered by someone, yet—
+He couldn’t help suspecting there was some kind of malice or orchestration behind it. He didn’t want to believe that even the deaths of the royal family had been engineered by something, yet—
 
 “————”
 
@@ -128,13 +128,13 @@ At the mausoleum, he had seen with his own eyes the stone sarcophagi of the Lugu
 
 It was just as he thought that, clenching the hand not holding Beatrice’s—
 
-“—Now that looks like a mighty dangerous thought you’re having there, my friend.”
+“—Now that looks like a mighty dangerous thought you’re having there, My Friend.”
 
 Startled by the breezy voice calling out from the side, Subaru whipped his head around. There, at the head of the T-junction where the streets met, a smartly dressed young man was waving at them.
 
 At that easygoing greeting, Subaru’s face broke into a grin.
 
-“‘My friend’? Talk about getting chummy out of nowhere…”
+“‘My Friend’? Talk about getting chummy out of nowhere…”
 
 “Hey, hey, hey, you’re the one who called me that first! Don’t pull the rug out from under me!”
 
@@ -166,11 +166,11 @@ Perhaps helped along by that adorable gesture, Tiga let out a soft breath of a l
 
 “You bastard, who’re you calling a *Lolimancer*, huh?!”
 
-“You literally just said you wouldn’t get mad!”
+“I only told you because you said you wouldn’t get mad!”
 
-Outraged by the sudden return of that dishonorable epithet, Subaru lunged to grab him. Tiga, however, neatly dodged every single grab and ducked smoothly behind Beatrice.
+Outraged at that dishonorable epithet popping up for the first time in ages, Subaru lunged to grab him. Tiga, however, neatly dodged every single grab and ducked smoothly behind Beatrice.
 
-At that refreshingly shameless bit of evasion, Beatrice shrugged at Subaru.
+At that downright refreshing last-ditch struggle, Beatrice shrugged at Subaru.
 
 “We will get nowhere at this rate, so let us call a truce here, I suppose. Subaru should be the adult, in fact.”
 
@@ -178,7 +178,7 @@ At that refreshingly shameless bit of evasion, Beatrice shrugged at Subaru.
 
 “Pretty sure real adults don’t have to advertise it that hard, honestly.”
 
-Straightening up from his crouch, Tiga adjusted his hat and jerked his chin down the intersection toward their shared destination.
+Springing up from his crouch, Tiga adjusted his hat and, at the crossroads where they had stopped, jerked his chin in the direction of their shared destination.
 
 “We’re headed to the same place. Probably at the same appointed time, too. Let’s go together.”
 
@@ -190,7 +190,7 @@ Straightening up from his crouch, Tiga adjusted his hat and jerked his chin down
 
 “That’s—”
 
-Banter for banter—Subaru had tossed the line out expecting a volley back, yet Tiga shut his mouth as if caught for words, his eyes darting about for a moment.
+Banter for banter—Subaru had tossed the line out expecting a volley back, yet Tiga shut his mouth as if caught for words, his eyes darting about for a while.
 
 At that reaction, Subaru exchanged a glance with Beatrice and tilted his head.
 
@@ -202,7 +202,7 @@ At that reaction, Subaru exchanged a glance with Beatrice and tilted his head.
 
 “Act like a devoted guy and then drop the scummiest line imaginable?!”
 
-Feeling the rhythm come back, Subaru laughed at Tiga’s crisp comeback. He had thought from the start that they were on the same wavelength, and “my friend” wasn’t just for show.
+Feeling the rhythm come back, Subaru laughed at Tiga’s crisp comeback. He had thought from the start that they were on the same wavelength, and “My Friend” wasn’t just for show.
 
 Tiga, too, caught Subaru’s laughter and smiled, the odd moment from seconds before forgotten.
 
@@ -210,7 +210,7 @@ Tiga, too, caught Subaru’s laughter and smiled, the odd moment from seconds be
 
 Without them noticing, Beatrice had walked a little ahead and was standing at the street corner beckoning them over. Taking long, brisk strides just short of a jog, Subaru and Tiga hurried up and drew level beside her at almost the exact same moment.
 
-There, on the edge of the noble district, they spotted a grand estate matching the given address and the roof color they had been told to look for, and figured it had to be Miklotov’s mansion.
+There, on the edge of the Noble District, they spotted a grand estate matching the given address and the roof color they had been told to look for, and figured it had to be Miklotov’s mansion.
 
 “What did you have to talk to Miklotov-san about, Tiga?”
 
@@ -218,9 +218,9 @@ There, on the edge of the noble district, they spotted a grand estate matching t
 
 “Me and Beako are chasing historical romance—wanted to ask about the kingdom’s shady underside and see if we could get just one look at the Dragon Stone.”
 
-“I see. So that’s what led into that dangerous talk earlier. Just some friendly advice, but you probably shouldn’t go talking in the middle of the street about doing anything to the Dragon Stone—”
+“I see. So that’s what led into that dangerous talk earlier. Just some friendly advice, but I wouldn’t go talking in the middle of the street about doing anything to the Dragon Stone—”
 
-He had clearly been about to finish the thought, yet Tiga’s words broke off right there.
+*If I were you* was presumably how he had meant to go on, yet Tiga’s words broke off right there.
 
 When Subaru and Beatrice turned to see what was wrong, Tiga had stopped dead on the way to the front gate of Miklotov’s mansion, glaring at the stone wall enclosing the estate.
 
@@ -232,9 +232,9 @@ What he said was—
 
 ***
 
-Beatrice in his left hand, Guiltywhip in his right. —Holding tight to the two things he relied on most, Subaru held his breath and advanced through the mansion thick with the stench of blood.
+Beatrice in his left hand, Guiltywhip in his right. —Letting the two things he was relying on settle firmly into his hands, Subaru held his breath and advanced through the mansion, where the stench of blood hung in the air.
 
-“—Subaru, don’t stray from me. We cover each other’s blind spots.”
+“—Subaru, stick close. We’ll cover each other’s blind spots.”
 
 Speaking in that hushed voice was Tiga, keeping watch ahead of them.
 
@@ -252,7 +252,7 @@ Fortunately, thanks to Beatrice being far calmer than he was, they avoided falli
 
 Entering from the rear of the estate, they had already found over ten people connected to the household, every single one of them slaughtered and already dead, each cut down in a single stroke.
 
-Whether to call a painless strike mercy, or to call an overwhelming blow that gave them no chance to fight back merciless, he couldn’t think of any final words to dress up their deaths.
+Whether to call it mercy, a blow that inflicted no suffering, or to call it merciless, an overwhelming force that gave them no chance to show their true strength—he couldn’t think of any final words with which to adorn the dead.
 
 Simply standing this close to the raw, fresh breath of death made Subaru’s heart hammer as if it might burst.
 
@@ -264,9 +264,9 @@ Yet at the same time, there was still a real chance that by pushing in right now
 
 Because—
 
-“Every one of them was just killed.”
+“Every one of them was only just killed.”
 
-“…I agree, in fact. If only even one person is still breathing, I suppose…”
+“…I agree, in fact. If only at least one of them were still breathing, I suppose…”
 
 They found another—a slash carved into the hallway wall, and a corpse collapsed directly beneath it. A sweeping blow had cleaved through the person diagonally, slicing straight into the wall behind them as well.
 
@@ -278,13 +278,13 @@ The most horrific, hellish sight of Natsuki Subaru’s life—painfully enough, 
 
 He had seen so many deaths there. That was why he could tell—roughly when a living person had become a corpse, and how much they had suffered before breathing their last.
 
-“They didn’t… suffer.”
+“They weren’t made… to suffer.”
 
 That brought the bodies they had found inside the mansion to thirteen, and not a single one had been made to suffer. Whether that was the result of mercy or simply the sheer sharpness of the killer’s technique, there was no telling.
 
-The fact that they hadn’t died in agony probably only comforted the hearts of those checking on them. *Arrogant*—even at a moment like this, Ferris’s bitter reproach brushed across his mind.
+The fact that they hadn’t died in agony was probably a comfort only to their own hearts, as the ones who had confirmed it. *Arrogant*—even at a moment like this, Ferris’s scathing abuse flitted across his mind.
 
-Why, he wondered. Maybe it was because he thought that Ferris, who had said he hated death more than anything in this world, would understand the helplessness Subaru felt in the face of this tragedy right now.
+Why, he wondered. Maybe it was because he thought that Ferris, who had said he hated death more than anything in this world, and Subaru as he was now, feeling powerless in the face of this tragedy, could understand each other.
 
 “Damn it.”
 
@@ -300,13 +300,13 @@ And besides—
 
 Subaru had by no means exchanged many words with Miklotov.
 
-Nor did he have fond memories of the Sage Council, sitting atop the kingdom’s wisest men.
+Nor did he have fond memories of the Sage Council, who stood at the pinnacle of the kingdom’s wise men.
 
 Yet among their handful of encounters, buried inside memories smeared with dark feelings he never wanted to recall, there was one thing Subaru distinctly remembered.
 
 *“At the very least, he has shown that you are not the sort of half-elf the world fears. —You have a fine attendant.”*
 
-Those were the words spoken when Subaru’s selfish outburst had made a spectacle of himself before a crowd, leaving him without a single ally as he was driven from the throne room.
+Those were the words spoken when Subaru, in a selfish outburst, had made a disgraceful spectacle of himself before a crowd, when he was left without a single ally and was being driven from the throne room.
 
 He hadn’t remembered them until this very moment. —Yet on that day, in that place, there had been someone who looked at Subaru’s actions with different eyes from everyone else.
 
@@ -318,7 +318,7 @@ To Miklotov, Subaru would return gold greater even than this feeling of having b
 
 Subaru had been forging his resolve and determination into the drive that kept him from running. Calling out to him and Beatrice beside him was Tiga, who had reached a set of large doors.
 
-They couldn’t say they had checked every corner of the mansion, but they had finished checking the main rooms. Judging by the estate’s layout, the room meant to serve as a refuge in an emergency was the very one right in front of them.
+They couldn’t say they had checked every corner of the mansion, but they had finished checking the large rooms. Judging by the estate’s layout, the room meant to serve as a refuge in an emergency was the very one right in front of them.
 
 Which meant the master of the house was most likely inside this room—
 
@@ -326,7 +326,7 @@ Which meant the master of the house was most likely inside this room—
 
 Not on a shout, but right after a single nod, they threw the doors open and burst inside with Tiga in the lead.
 
-The instant they entered, the first thing to strike their eyes inside the plain room was a massive flag of the Kingdom of Lugunica hung across the white wall—two dragons facing each other around a single sword, and it too had been slashed diagonally in half, one side fallen to the floor.
+The instant they entered, the first thing to strike their eyes inside the plain room was a huge, huge national flag of the Kingdom of Lugunica, hung so as to cover the white wall—two dragons facing each other around a single sword, and it too had been slashed diagonally in half, one side fallen to the floor.
 
 —And there, wrapped in the fallen length of the flag, a single figure—presumably struck by that very same slash—had slumped back against the wall in a pool of blood.
 
@@ -334,7 +334,7 @@ The instant they entered, the first thing to strike their eyes inside the plain 
 
 Before he knew it, a groan escaped from the back of his throat.
 
-The figure slumped against the wall had his head bowed, hiding his face. Even so, there was no mistaking who it was. Even his unmistakable, long white beard was soaked in the torrent of blood that had poured from him, dyed bright crimson.
+The figure slumped against the wall had his head bowed, his face not clearly visible. But it was clear who it was. After all, even his long white beard, too distinctive to be mistaken for anyone else’s, was soaked in the torrent of blood that had poured from him, dyed bright crimson.
 
 “————”
 
@@ -344,9 +344,9 @@ And yet, not even that death, not even that end, was the reason for Subaru’s g
 
 The reason Subaru groaned was not the victim, Miklotov. —It was the perpetrator.
 
-In the center of the room, facing the diagonally slashed flag and Miklotov’s corpse wrapped within it, stood the perpetrator, her back turned to them.
+In the center of the room, facing the diagonally slashed flag and Miklotov’s corpse wrapped within it, stood the perpetrator, back turned to them.
 
-Down her slender, shapely back swayed long, lustrous green hair. Her richly feminine curves could not be concealed by her deep navy attire, painting a decadent, alluring beauty across the scene of carnage.
+Down a slender, graceful back swayed long, lustrous green hair. Her richly feminine curves could not be concealed by her deep navy attire, painting a decadent, alluring beauty across the scene of carnage.
 
 And on the long, sharp straight sword gripped in her hand, not a single drop of blood clung. —Of course not. Because her sword strikes cut down their foes not with steel, but with wind.
 

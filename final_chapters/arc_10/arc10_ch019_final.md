@@ -10,7 +10,7 @@ Catching his ragged breath and wiping the sweat trickling down his chin, Subaru 
 
 Until just a little while ago, they had been hounded nonstop by squads of Kingdom soldiers, without a moment to catch their breath.
 
-Cut off, boxed in, with the choice between getting captured or forcing their way through flashing through his head again and again, it had been one close call after another at every turn, until—
+Cut off, boxed in, with the choice between getting captured or forcing their way through flashing through his head again and again, it had been touch and go for them and their pursuers alike, until—
 
 “Somehow we made it out thanks to that crazy-huge earthquake… Come to think of it, I don’t remember ever running into an earthquake since coming to this world, so what the heck was that?”
 
@@ -22,7 +22,7 @@ Saying that, Subaru set Beatrice down on the ground after carrying her in his ar
 
 Beatrice opened and closed her palms as if testing them, then wrapped Subaru’s right arm—the one bound with a handkerchief in place of a bandage—in a pale healing light.
 
-Feeling the persistent, throbbing dull ache ease away, Subaru let out an involuntary sigh.
+Feeling the dull ache that had been throbbing the whole time ease, Subaru let out an involuntary sigh.
 
 “You really were trying to tough it out, I suppose. If it hurt, you should’ve told me sooner, in fact.”
 
@@ -46,17 +46,17 @@ It made him want to lament his pitifully low otherworlder aptitude from the bott
 
 “That was an utterly unnatural state where your Od was warped, so Betty doesn’t have a very good impression of it, in fact. There’s no telling how many human experiments it took to pull that off, I suppose.”
 
-“Even after he’s not our enemy anymore and we’ve already left the Empire, Olbart-san—or rather, the Shinobi—just keep getting darker and darker, huh…”
+“Even now that he’s not our enemy anymore and we’ve already left the Empire, the darkness around Olbart-san—or, like, the Shinobi—still just keeps getting deeper, huh…”
 
-Come to think of it, kneading something like an Od—a soul—into whatever shape you liked wasn’t something anyone could master without practice. Which meant Olbart, or the Shinobi village, had been practicing kneading souls, proving he more than lived up to the name the Wicked Elder.
+She had a point: kneading an Od—basically a soul—into whatever shape you liked didn’t seem like something anyone could learn to do without practice. Which meant Olbart, or else the Shinobi village, had been practicing kneading souls, so there was nothing false about the name the Wicked Elder.
 
 “—It seems the soldiers are occupied dealing with that tremor from earlier. The vigilance carried on the wind has receded, and the tension has thinned. It is safe to assume we have shaken them for now.”
 
 Cutting into the conversation was Crusch, who had been scanning their surroundings with a sharp gaze.
 
-Illuminating the sewer with a dimmed lagmite ore lamp, she narrowed the single amber eye uncovered by her eyepatch, gazing at Subaru as his arm was healed before falling silent.
+Illuminating the sewer with a dimmed lagmite ore lamp, she narrowed the single amber eye uncovered by her eyepatch, gazed at Subaru as his arm was healed, and fell silent.
 
-For a split second Subaru wondered at her reaction, but he immediately realized it was the healing light—it had reminded Crusch of someone close to her, someone impossible to forget.
+For a split second Subaru wondered at her reaction, but he immediately realized it was the healing light—it had reminded Crusch of something close to her, something hard to forget.
 
 “…Not really something we can talk about right now, is it.”
 
@@ -70,19 +70,19 @@ He had wanted to ask Crusch her real reason and true intentions for dismissing F
 
 Ferris would probably call it arrogant meddling, sure, but Subaru didn’t care.
 
-Selfish, arrogant, and impossible to put up with from the outside—that was Natsuki Subaru.
+In other people’s eyes, a selfish, arrogant man who couldn’t hold himself back—that was Natsuki Subaru.
 
 “—To the two of you.”
 
 “…Hm?”
 
-“I am grateful to you both. For following me under such circumstances.”
+“To the two of you, I am grateful. For coming after me under such circumstances.”
 
 “————”
 
 Suddenly lowering her tone, Crusch offered those words, and Subaru fell silent.
 
-It felt embarrassingly cheap of him to think that a single “I am grateful” made this whole half-day of nonstop running feel worthwhile. Still, at the very least, if he hadn’t chosen to chase after her back there, he never would have drawn those words out of her.
+It felt embarrassingly cheap of him to think that a single “I am grateful” made this half a day or so of nonstop running feel worthwhile. Still, at the very least, if he hadn’t chosen to chase after her back there, he never would have drawn those words out of her.
 
 “Still, I can’t just cheerfully say ‘you’re welcome’ on my end. My burn hurts, and sure, it sounds like you shielded me from Tiga, but you’re the one who started the fight in the first place, Crusch-san, and we’re definitely causing Emilia-tan and the others tons of worry and trouble, and poor devoted Beako’s already braced herself to spend four hundred years of hell with me…”
 
@@ -100,7 +100,7 @@ Their usual banter loosened a tiny bit of the tension that had knotted all the w
 
 “—! Crusch-san, did you just laugh?”
 
-Hearing a small puff of air vibrate between them, Subaru widened his eyes in spite of himself.
+At a sound that faintly stirred the air, Subaru’s eyes went wide in spite of himself.
 
 Looking over, he saw Crusch standing by the grimy sewer wall with a hand raised to her mouth. Meeting Subaru’s gaze, she added a brief “Forgive me,” and then—
 
@@ -116,7 +116,7 @@ Looking over, he saw Crusch standing by the grimy sewer wall with a hand raised 
 
 “Subaru…”
 
-“Huh?! Did the mood just go sour again?!”
+“Huh?! Did the mood just go a little sour again?!”
 
 Crusch narrowed her eye with one hand pressed to her eyepatch, and Subaru flailed in a panic as even Beatrice gave him an exasperated look. Yet after a quiet sigh, Crusch slowly shook her head.
 
@@ -126,7 +126,7 @@ Crusch narrowed her eye with one hand pressed to her eyepatch, and Subaru flaile
 
 “Still?”
 
-“…That kind of strength—you used to have it too, didn’t you, Crusch-san.”
+“…If it’s this kind of strength, I’m pretty sure you had it too, Crusch-san.”
 
 At Subaru’s answer, Crusch pressed her lips into a tight line.
 
@@ -142,13 +142,13 @@ As Subaru hesitated over what to say next, Beatrice gave his arm a light pat.
 
 “That sounds super horrifying, so message received. —Now then.”
 
-Doubly grateful to Beatrice for stepping in at just the right moment to give them a breather, Subaru turned squarely back to Crusch. His wound was treated, and their pursuers were shaken for now. Which meant there was a mountain of things he needed to talk through with her.
+Doubly grateful to Beatrice for stepping in at just the right moment to give them a breather, Subaru turned squarely back to Crusch. His wound was treated, and their pursuers were shaken for now. Which meant there was a mountain of things he wanted to talk over with her anew.
 
-First, the thing he had to confirm right away—
+First, what he wanted to confirm right away was—
 
-“Crusch-san, do you have any leads or anything to go on in this situation?”
+“Crusch-san, do you have anyone or anything you can count on in this situation?”
 
-“A lead, you say. Before things came to this, I did. However, I cut it down with my own hand.”
+“Something to count on, is it. Before things came to this, I had one. However, I cut it down with my own hand.”
 
 “…Wait, the way you just put that—don’t tell me the person you were counting on was…”
 
@@ -158,11 +158,11 @@ First, the thing he had to confirm right away—
 
 Met with her matter-of-fact nod, Subaru felt his vision go dark and tilted his head back toward the heavens, only for his gaze to bounce off the low, filthy sewer ceiling.
 
-Subaru was in no position to talk since he’d done the exact same thing, but way too many roads for Kingdom intel led straight to relying on Miklotov. The fact that even Crusch—put in a tight spot as a Royal Selection candidate by the Church of the Divine Dragon—had thought to turn to him showed just how trusted Miklotov was.
+Subaru was in no position to talk since he’d done the exact same thing, but way too many roads for Kingdom intel led straight to relying on Miklotov. The fact that even Crusch—put in a tight spot as a Royal Selection candidate by the Church of the Divine Dragon—had thought to turn to him showed how much trust Miklotov’s character inspired.
 
 And yet—
 
-“That Miklotov-san was nursing some nation-toppling evil plot under his sleeve…?”
+“That same Miklotov-san was harboring some nation-toppling evil plot deep down…?”
 
 “Indeed. —Lord McMahon graciously welcomed my unscheduled visit. However, claiming he was expecting other guests, he had me wait in a separate room…”
 
@@ -172,7 +172,7 @@ And yet—
 
 “What we saw…”
 
-A slashed Miklotov, and servants and guards felled all throughout the mansion. Even hearing her lay out again how she had come to cut them down, it still wasn’t an answer he could easily nod along to.
+A slashed Miklotov, and servants and guards felled all throughout the mansion. Even with her laying out again how she had come to cut them down, it still wasn’t an answer he could easily nod along to.
 
 In the end, the problem was that Crusch’s sole basis for suspecting Miklotov and his people was a suspicious wind—in other words, something rooted entirely in her Divine Protection of Wind Indication.
 
@@ -186,7 +186,7 @@ And that was—
 
 Talking with Crusch, Subaru felt a tight squeeze in his chest.
 
-It was the exact reverse of an exchange Subaru had once had with Crusch—back when the Royal Selection had barely begun, when Subaru’s eyes had been clouded by hatred for the Sin Archbishop of Sloth, Petelgeuse Romanée-Conti, who had brought devastation to Roswaal Manor and Earlham Village.
+It was the exact reverse of an exchange Subaru had once had with Crusch—the very same situation as when the Royal Selection had barely begun and Subaru’s eyes had been clouded by hatred for the Sin Archbishop of Sloth, Petelgeuse Romanée-Conti, who had brought devastation to Roswaal Manor and Earlham Village.
 
 “Back then, blood rushed to my head, nobody understood me so my eyes got totally clouded over, and I couldn’t listen to a single word anyone around me tried to say…”
 
@@ -196,19 +196,19 @@ Crusch’s words and actions right now were just like Subaru’s had been when h
 
 Of course, compared to the idiot Subaru had been back then, Crusch looked far more rational.
 
-Yet unlike powerless Subaru, Crusch had both strength and standing.
+But then, unlike Subaru, who had been powerless, Crusch had both strength and standing.
 
-“—Yeah, no good.”
+“—Yeah, this really is no good.”
 
 “…Subaru?”
 
-“Once I realize it’s the same as me, walking away and abandoning Crusch-san here isn’t even an option anymore. Whether it means helping her or stopping her.”
+“Now that I’ve realized it’s the same as it was with me, walking away and abandoning Crusch-san here isn’t even an option anymore. Whether it means helping her or stopping her.”
 
 Beatrice quietly watched from beside him as Subaru bit his lip and clenched his fist.
 
 Back then, Crusch had been on the eve of a massive undertaking—the subjugation of the White Whale. Even so, she had patiently kept facing Subaru, ignorant, pigheaded, and rude as he was. And in the end, she had listened to his words and lent him her strength to achieve his dearest wish.
 
-This time, it was Subaru’s turn to do that. —If she was right, he would stand beside her; if she was wrong, he would stand in her way and stop her. That was what he was here for.
+This time, it was Subaru’s turn to do that. —If she was right, he would stand beside her; if she was wrong, he would stop her, even if it meant standing in her way. To that end.
 
 “Crusch-san, I—”
 
@@ -228,7 +228,7 @@ Looking in the same direction she was watching, Subaru saw nothing at all, yet�
 
 “—Wait, wait, wait! Don’t jump the gun! I got it! I got it already!”
 
-Just as Crusch readied herself with a dagger she had drawn without Subaru noticing, a flustered voice rang back from the darkness further down the waterway, prompted by her rising tension and sharp warning.
+Just as Crusch readied herself with a dagger she had drawn without Subaru noticing, a flustered voice rang back from the darkness further down the waterway, prompted by the rising tension and her sharp warning.
 
 After a flash of astonishment that Crusch’s eye had been right, Subaru furrowed his brow with a “Hm?” at the voice itself. —He recognized it.
 
@@ -236,15 +236,15 @@ After a flash of astonishment that Crusch’s eye had been right, Subaru furrowe
 
 “Damn it! I’m comin’ over right now! Got that? Don’t pull anything! I ain’t got the slightest intention of throwin’ down with you guys!”
 
-“That depends on how you approach. Let me make clear that I will offer no careless promises. Though with you alone against the three of us, the numbers—”
+“That depends on what you do. Let me make clear that I will offer no careless promises. Though with you alone against the three of us, the numbers—”
 
-“—Wait, is that you, Dick?”
+“—Wait, could that be you, Dick?”
 
 “What?”
 
 Crusch, still on guard against the shouting man, raised an eyebrow at Subaru’s question. Beatrice, stepping closer to Subaru’s side, murmured “Dick…” under her breath.
 
-“If I remember right, that’s the man we ran into in Priestella, in fact.”
+“If I remember right, that’s the man we saw in Priestella, in fact.”
 
 “Yeah, that’s him. Felt’s been looking after him lately…”
 
@@ -264,7 +264,7 @@ Just as expected, it was a man with an even nastier glare than Subaru’s, with 
 
 “A reckless Dick, in fact.”
 
-Leaving Subaru—who was genuinely moved to see a familiar face—off to the side, Lachins and Beatrice launched into a pointless bickering match.
+Leaving Subaru—who was genuinely moved to see a face he hadn’t seen in so long—off to the side, Lachins and Beatrice launched into a pointless bickering match.
 
 In fact, Subaru hadn’t seen Lachins since Priestella—and back then, it had been during Sirius’s rampage that kicked off the Witch Cult’s rotten little gathering. Of course he’d confirmed Lachins was safe afterward, so it was a relief to see him looking this lively.
 
@@ -278,7 +278,7 @@ In contrast to Subaru’s instinctive joy at reuniting with an acquaintance, Cru
 
 Come to think of it, Lachins hadn’t stayed at the Water Feather Inn, and after his run-in with Sirius he’d been out of the fight, so he’d never had a chance to cross paths with Crusch.
 
-Crusch’s wariness seemed completely reasonable—until:
+Crusch’s wariness, too, was only natural—or so it seemed, but—
 
 “Huuuh? Sayin’ you don’t know me—Duchess Karsten’s got a pretty cold heart, huh?”
 
@@ -292,7 +292,7 @@ Sticking out his long tongue as he said that, Lachins left Crusch looking genuin
 
 “Dude, come on, making up nonsense like that on the spot…”
 
-“It ain’t nonsense! …Even I come from a halfway decent family, y’know. Decent enough that I’ve at least met a ducal house face-to-face—well, maybe on one hand, anyway.”
+“It ain’t nonsense! …Even I come from a halfway decent family, y’know. Decent enough that I’ve come face-to-face with ducal houses, even if you could count the times on one hand.”
 
 “For real?! If you’re lying, your delusions are seriously next-level, man…”
 
@@ -322,9 +322,9 @@ Who would have thought Lachins really came from Lugunican nobility?
 
 “Yeah. Beako’s right. …Crusch-san, put that down. Dick here is probably all right. I’ll vouch for him.”
 
-“—If I see a suspicious move, or feel a suspicious wind, I will cut him down.”
+“—If he makes a suspicious move, or a suspicious wind blows, I will cut him down.”
 
-“Forget my moves, how am I supposed to take responsibility for the wind?!”
+“My moves are one thing, but how the hell am I supposed to take responsibility for the wind…?!”
 
 Facing a trembling Lachins, Crusch slowly lowered her dagger and relaxed her guard. That said, she didn’t go so far as to sheathe it, keeping her single eye fixed closely on Lachins’s every movement.
 
@@ -346,19 +346,19 @@ Ever since fleeing Miklotov’s mansion, he hadn’t had a single chance to get 
 
 “Word that we’re with Crusch-san must’ve reached Emilia and the others by now. Which means we’ve gotta be causing them a crazy amount of worry and trouble…”
 
-Both the mental toll of worry and the physical toll of being questioned by the Kingdom, with the whole camp scrambling in chaos on top of it. —Yet Subaru’s expectation was completely overturned.
+Both the mental toll of worry and the physical toll of being questioned by the Kingdom, with the whole camp scrambling in chaos on top of it. —Yet Subaru’s expectation was betrayed.
 
-And in a way he could never have imagined in his wildest dreams.
+And spectacularly so, in a way he had never even imagined.
 
 “Uh…”
 
 “——?”
 
-Asked that, Lachins widened his eyes slightly, then wore an uncharacteristically considerate expression as he spoke.
+Asked that, Lachins’s eyes, white showing all around their irises, widened slightly, and then he put on an uncharacteristic look of concern for Subaru as he spoke.
 
 And what he said was—
 
-“Your half-elf got detained up at the castle. And the rest of your camp ran off and went into hiding. —Same as you, every last one of ’em’s wanted.”
+“Your half-elf got detained up at the castle. And word is the rest of your camp ran off and went into hiding. —Same as you, every last one of ’em’s wanted.”
 
 ***
 
@@ -376,21 +376,21 @@ He tried, and yet—
 
 Gasping out the words with a pale, stunned face, Subaru realized his teeth were chattering.
 
-Apparently, events too far beyond comprehension could rob a person of their very warmth. Blood gone icy cold coursed through his body until his fingers and toes felt on the verge of frostbitten necrosis.
+Apparently, events too far beyond comprehension could rob a person of their very warmth. Blood gone icy cold coursed through his body until his fingers and toes felt ready to rot off from frostbite.
 
 Taking Subaru’s hand, Beatrice quietly shared her warmth with him. Even so, his body wouldn’t stop shaking. —The situation was far worse than Subaru’s shallow imagination had pictured.
 
-“It’s my… Because of me, Emilia and everyone…”
+“It’s my… It’s my fault that Emilia and everyone…”
 
-“Tch, I figure you wanna spout pathetic crap like that, but knock it off with the ‘it’s all my fault’ face. Any way you slice it, you guys got framed here.”
+“Tch, I figure you wanna spout pathetic crap like that, but knock it off with the ‘it’s all my fault’ face. Any way you slice it, you guys got set up here.”
 
 “Huh?”
 
 With a high-pitched ringing in his ears and dizziness making him sway, Subaru blinked in surprise. At his reaction, Lachins folded his arms and clicked his tongue impatiently.
 
-Just now, Lachins had said they’d been “framed” as if it were obvious.
+Just now, Lachins had said they’d been “set up” as if it were obvious.
 
-“Framed? What do you mean…?”
+“Set up? What do you mean…?”
 
 “What do I mean? Exactly what I said! C’mon, don’t you think it’s weird? Way too much bad crap’s been blowin’ up all over the place all at once.”
 
@@ -400,11 +400,11 @@ Taking over for Subaru, whose head still felt half-numb and sluggish, Beatrice r
 
 “Betty and Subaru being chased, and Emilia being locked up in the castle… I suppose?”
 
-“—That ain’t all of it. The reason the rest of your camp bolted without askin’ questions is probably ’cause they realized whoever’s behind this is out for blood.”
+“—That ain’t all of it. The reason the rest of your camp bolted without askin’ questions is probably ’cause they realized the other side was movin’ in for the kill.”
 
-“Out for blood…?!”
+“For the kill…?!”
 
-“Figure of speech, figure of speech! Nobody can actually up and murder a Royal Selection candidate out of nowhere. …That’s why that firecracker still managed to send us out before anything else.”
+“Figure of speech, figure of speech! Nobody can actually up and murder a Royal Selection candidate out of nowhere. …That’s why that firecracker could at least get as far as sendin’ us out.”
 
 At the grim words, Subaru’s eyes bugged out, and Lachins kicked the grimy wall.
 
@@ -424,13 +424,13 @@ When Subaru raised an eyebrow at her remark, Beatrice nodded and jerked her chin
 
 It was unmistakably the face of someone who had just had a sore spot poked—
 
-“…Wait, did you come looking for us for more than just the fact that Emilia and Felt became friends, Dick?”
+“…Wait, Dick, maybe you didn’t come just because Emilia and Felt became friends?”
 
-“Damn it, what a sharp little squirt…”
+“Damn it, the squirt just had to go and notice stuff she didn’t need to…”
 
-“Filling in for what Subaru misses is Betty’s job, in fact. Besides, keep calling me squirt over and over… Do you want to be taught a lesson, human, I suppose?”
+“Filling in for what Subaru misses is Betty’s job, in fact. Besides, squirt this and squirt that, over and over… Do you want to be taught a lesson, I suppose, human?”
 
-“Then teach your master how to call people by their real names first!”
+“Then teach your master to call people by their proper names!”
 
 Snapping at Beatrice, whom he clearly didn’t get along with, Lachins let out a deep sigh. After hesitating for a few moments, he spoke again.
 
@@ -442,19 +442,19 @@ Snapping at Beatrice, whom he clearly didn’t get along with, Lachins let out a
 
 Considering it exposed his camp’s weakness, it made sense Lachins had been reluctant to share it—but having that piece of information changed the entire premise.
 
-Subaru had completely assumed his own actions had been exploited for a personal attack on Emilia, yet whoever was behind this clearly had far bigger ambitions than that.
+Subaru had completely assumed his own actions had been exploited for a personal attack on Emilia, yet it seemed that what the other side was after went far beyond that.
 
-If their reach extended to Emilia and Felt, along with Subaru and Reinhard, and even to both of their camps, there was zero chance it was coincidence.
+If there was a danger their reach extended to Emilia and Felt, along with Subaru and Reinhard, and even to each of their camps, there was zero chance it was coincidence.
 
-A covert plot aimed at the Royal Selection, shaking the Kingdom of Lugunica to its foundations. And Subaru had just heard talk on that exact kind of oversized scale.
+A covert plot aimed at the Royal Selection, shaking the Kingdom of Lugunica to its foundations. And as it happened, Subaru had only just heard talk on that sort of too-large scale.
 
-“Crusch-san, did you hear that?! What you were saying earlier—”
+“Crusch-san, did you hear that?! What you were saying…”
 
 Lifting his head with sudden energy, Subaru turned to bring Crusch, who had been watching their discussion, into the conversation.
 
-Until Lachins joined them, Subaru hadn’t been able to fully believe the validity of Crusch’s claims based solely on her Divine Protection of Wind Indication, yet this torrent of new information lent real weight to the suspicion he hadn’t quite been able to accept.
+Until Lachins joined them, Subaru hadn’t been able to fully believe the validity of Crusch’s claims based solely on her Divine Protection of Wind Indication, yet this torrent of new information lent a certain weight to the suspicion he hadn’t quite been able to accept.
 
-Perhaps the plot by Miklotov that had driven Crusch to draw her sword really was connected to the malice trying to ruin the Royal Selection.
+Perhaps the plot by Miklotov that had driven Crusch to wield her sword was also connected to the malice trying to ruin the Royal Selection.
 
 However—
 
@@ -462,19 +462,19 @@ However—
 
 Met with no response, Subaru looked at Crusch in puzzlement—and couldn’t believe his eyes. —Standing against the wall, Crusch was nodding off, her head bobbing up and down.
 
-Falling asleep in the middle of a conversation—and while keeping watch, no less—was so absurdly out of character for Crusch that it didn’t even make sense.
+Falling asleep in the middle of a conversation—and while keeping watch, no less—was wildly out of place, and not like Crusch at all.
 
-Noticing Subaru’s startled call, Crusch looked back at him with an unmistakably hollow gaze.
+When Subaru noticed and called out, Crusch looked back at him with an unmistakably hollow gaze.
 
 “…Forgive me, a sudden drowsiness. Likely… the strain of this left eye…”
 
 “Strain…? Wait, since when have you even had that eye—”
 
-“I leave the rest… to you… Subaru…-sama…”
+“Please, take care of the rest… Subaru…-sama…”
 
 “Hey, wait!”
 
-Having apparently reached her limit, her upper body swayed and then toppled straight forward. As Subaru scrambled to catch her, the dagger slipped from Crusch’s limp fingers and clattered sharply against the stone floor of the waterway.
+Apparently having reached her limit, Crusch swayed unsteadily from the waist up, then all at once pitched forward. As Subaru scrambled to catch her, the dagger slipped from Crusch’s limp fingers and clattered sharply against the floor of the waterway.
 
 Yet Crusch herself paid the sound no mind, already letting out quiet, even breaths in her sleep.
 
@@ -490,7 +490,7 @@ Yet Crusch herself paid the sound no mind, already letting out quiet, even breat
 
 Stepping between Subaru and Lachins, Beatrice peered at Crusch’s sleeping face and delivered her verdict. To Subaru’s eyes as well, the unconscious Crusch didn’t look to be in any particular pain—simply worn out, her drained body demanding a sleep as heavy as mud.
 
-Still, as Beatrice said, if this was a side effect of the Dragon Eye Crusch had spoken of, that unnatural thing clearly wasn’t something they could just leave alone.
+Still, if this was, as Beatrice said, the side effect of the Dragon Eye that Crusch had reported, then that unnatural thing probably wasn’t something they could just leave alone after all.
 
 In fact—
 
@@ -504,7 +504,7 @@ Given the circumstances, he had no choice but to suspect Tiga—but what about S
 
 “If my worst guess turns out to be right, I’ll be bummed too, sure, but Emilia’s gonna be heartbroken…”
 
-Even without that, Emilia was detained in the castle, with no way of knowing whether Otto and the others—or Subaru and Beatrice—were even safe.
+Even without that, Emilia was detained in the castle, probably with no way of knowing whether Otto and the others—or Subaru and Beatrice—were even safe.
 
 To lift even a fraction of that weight from her heart, he had to make his move. The best move possible.
 
@@ -516,19 +516,19 @@ Resolved, Subaru hoisted the sleeping Crusch onto his back and secured a firm ho
 
 “…It’s really hitting home all over again just how bad a spot we’re in.”
 
-The enemy was wielding a massive, truly massive power to snare Subaru and the others.
+The enemy was wielding a massive, truly massive power, scheming to snare Subaru and the others.
 
 Most likely, even running into Lachins here and getting this information from him had been a miraculous stroke of luck. Though calling it a miracle might be an insult to Lachins, who had tracked them down on Felt’s orders.
 
 Either way—
 
-“I want to let Crusch-san rest somewhere calm, too. If her body and mind can settle down even a little, we’ll be able to talk properly. So—”
+“I want to let Crusch-san rest somewhere calm, too. If her body and mind can settle down even a little, we should be able to talk more properly. So—”
 
 “—Well, isn’t that just convenient! Right now, at this very moment, this very instant, I was simply dying, simply burning to invite the fugitives throwing the whole Royal Capital into chaos, you see!”
 
 “—Wh—?!”
 
-In an instant, at a voice completely out of place echoing through the sewer, Subaru—with Crusch on his back—along with Beatrice and Lachins spun around, eyes wide in shock.
+That instant, at the completely out-of-place voice that rang through the sewer, Subaru, with Crusch on his back, spun around with eyes wide in shock, and so did Beatrice and Lachins.
 
 The voice came from farther down the waterway, beyond the dim reach of the lagmite ore lamp. Yet with a sharp “Tch,” Lachins hurled something into the dark—
 

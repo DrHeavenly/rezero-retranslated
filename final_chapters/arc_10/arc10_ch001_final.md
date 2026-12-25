@@ -8,7 +8,7 @@ Sitting across from her on the reception sofa with one knee drawn up, Felt had l
 
 No overwhelming grief or sense of loss flickered in Felt’s eyes—a slightly different shade of red from Priscilla’s—yet Emilia didn’t think her cold for it. She simply thought her strong.
 
-Including the fact that she had come all this way herself to learn the details of Priscilla’s death.
+Including the fact that she had come here of her own accord to learn the details of Priscilla’s death.
 
 Emilia and Felt were sitting opposite each other in a room of the Royal Guest Hall in the Royal Capital of Lugunica. In the reception room of the manor assigned to visiting dignitaries in the capital, Emilia was hosting Felt.
 
@@ -32,13 +32,13 @@ Still, if they were going to meet, she wished she could have brought back better
 
 Following Felt’s lead as she tapped between her own eyebrows, Emilia rubbed the spot between hers with her fingers.
 
-People often told her that her thoughts showed easily on her face, yet even she was surprised they came through that specifically. It made her uneasy, too. After all, she had been bracing herself with the thought that she’d already bounced back and was totally A-okay now—that nobody needed to worry about her.
+People often told her that her thoughts showed easily on her face, yet even she was surprised they came through that specifically. It made her uneasy, too.—After all, she had been bracing herself with the thought that she’d already bounced back and was totally A-okay now—that nobody needed to worry about her.
 
-“That’s no good at all. Subaru and the others are going to scold me at this rate.”
+“But I’m just no good at it. At this rate, Subaru and the others are going to scold me.”
 
 “That guy gettin’ mad at you, Big Sis Emilia? Can’t picture it.”
 
-“That’s not true. Subaru needs me to keep it together, too, otherwise he’d be in trouble. So when I’m doing something wrong, he makes sure to tell me properly.”
+“That’s not true. Subaru needs me to keep it together, too, otherwise he’d be in trouble. So he makes sure to tell me about my bad points.”
 
 “Huh. Wonder how true that actually is.”
 
@@ -72,7 +72,7 @@ If their places were reversed, and Emilia heard that someone she knew had lost t
 
 Her head would fill up with all those imaginings—some right, some wrong, none of them possible to verify—until she could no longer tell what was real.
 
-So even when it was terribly painful, having that room for doubt cut away was a mercy.
+So even when it was terribly painful, having that room for imagining cut away was a mercy.
 
 “And if the person telling you is someone you trust, I think that’s even better.”
 
@@ -106,7 +106,7 @@ Naturally, Felt wouldn’t have come to visit Emilia alone, and he had been list
 
 “Indeed. Thank you for noticing. Believe it or not, even I have the good sense not to butt into a conversation between two ladies of exalted standing.”
 
-Beside the startled, wide-eyed Emilia, Otto offered a wry smile—having been right there the entire time.
+Beside Emilia, who had raised her eyebrows in surprise, Otto offered a wry smile—having been right there the entire time.
 
 Since Otto was the only one who had accompanied Emilia on this trip to the Royal Capital, he had naturally been at her side everywhere, from her report at the royal castle to her meetings at the Royal Guest Hall. Just having Otto around made her feel secure, so even when he wasn’t talking, she had gotten completely comfortable.
 
@@ -164,7 +164,7 @@ And on top of that—
 
 “——In that case, perhaps I shall accompany you. We could not become friends, true, yet allow me to show you the effects of my Divine Protection of Tea Ceremony.”
 
-“You’re surprisingly petty, and being held a grudge against by the Sword Saint makes me feel like my life is hanging by a thread.”
+“You hold grudges more than I would have expected, and having the Sword Saint hold one against me makes me feel like my life is hanging by a thread.”
 
 Chatting away like that, the two of them left the room together.
 
@@ -180,9 +180,9 @@ Watching their backs disappear behind the closing door, Emilia turned back to Fe
 
 “I don’t have to take it to heart…”
 
-Felt looked so delighted—as if she might start humming at any moment—that after thinking it over for a beat, Emilia said, “All right,” and stood up.
+Felt must have found it awfully satisfying, for she was in such high spirits that she seemed about to start humming. Seeing her like that, Emilia thought for a moment, then said, “All right,” and stood up.
 
-Otto had given up on becoming Reinhard’s friend out of consideration for the Royal Selection. She felt sorry toward his decision and his thoughtfulness, but Emilia had made up her mind.
+Otto had given up on becoming Reinhard’s friend out of consideration for the Royal Selection. She felt bad for going against his decision and his thoughtfulness, but Emilia had made up her mind.
 
 After what happened with Priscilla, she didn’t want to have any more regrets.
 
@@ -190,9 +190,9 @@ After what happened with Priscilla, she didn’t want to have any more regrets.
 
 “Whoa? What’s up?”
 
-Striding briskly over, Emilia sat down right next to the upward-gazing Felt and turned to face her squarely, close enough for their shoulders to brush. Taken aback by the momentum as Emilia leaned right in, Felt blinked her red eyes rapidly.
+Striding briskly over, Emilia sat down right next to Felt, who was looking up at her, and turned to face her squarely, close enough for their shoulders to brush. Taken aback by the momentum as Emilia leaned right in, Felt blinked her red eyes rapidly.
 
-Thinking back on it now, Emilia’s very first meeting with Felt had begun when Felt stole her insignia proving her eligibility for the Royal Selection. Her mind had gone completely blank back then, and she’d even felt like taking her frustration out on Puck for not panicking in the slightest—either way, her meeting with Felt had hardly gotten off to a good start.
+Thinking back on it now, Emilia’s very first meeting with Felt had begun, of all things, when Felt stole her insignia proving her eligibility for the Royal Selection. Her mind had gone completely blank back then, and she’d even felt like taking her frustration out on Puck for not panicking in the slightest despite the situation—in any case, her meeting with Felt had hardly gotten off to a good start.
 
 Even so, looking at Felt—her fellow Royal Selection candidate—Emilia now felt this.
 
@@ -204,9 +204,9 @@ Even so, looking at Felt—her fellow Royal Selection candidate—Emilia now fel
 
 As Felt’s big eyes wavered in bewilderment, Emilia pressed on briskly.
 
-Anastasia took deep pride in being a merchant, so she would surely keep the promise they’d made. Unlike Subaru, she was someone Emilia could safely make a promise with.
+Anastasia firmly saw herself as a merchant, so she would surely keep the promise they’d made. Unlike Subaru, she was someone Emilia could safely make a promise with.
 
-“Subaru breaks his promises right away so it’s worrisome, but with Anastasia-san I can rest easy. Though even putting promises aside, I feel like I couldn’t be friends with Subaru, and I don’t think I want to be friends with Subaru either… oh? Wait, what was I talking about?”
+“Subaru breaks his promises right away, so I worry, but with Anastasia-san I can rest easy. Though even putting promises aside, I feel like I couldn’t be friends with Subaru, and I don’t think I want to be friends with Subaru either… oh? Wait, what was I talking about?”
 
 “About how you can’t be friends with Big Bro Subaru, Big Sis Emilia?”
 
@@ -236,7 +236,7 @@ At Emilia’s desperate attempt to reach out, Felt kept her face tilted upward a
 
 “————”
 
-“But I put off telling her. I’m hopeless, aren’t I? Even though I should’ve known that someone dear to you, someone who was lively just yesterday, can be taken away all of a sudden.”
+“But I put off telling her. I’m hopeless, aren’t I? Even though I should’ve known that a parting might come all of a sudden, even with someone dear to you who was fine just yesterday.”
 
 Pressing a hand tight to her chest, Emilia murmured as her fingers brushed the magic crystal hanging from her neck.
 
@@ -244,9 +244,9 @@ It had been the same with Puck, who still slept on, and the same with Emilia’s
 
 Parting with Priscilla had reminded forgetful Emilia of that sad truth.
 
-“I don’t want to forget that ever again. So I decided I’m not going to hold back anymore—about telling the people I care for that I care for them, or telling the people I want to be friends with how I feel.”
+“I don’t want to forget that ever again. So I decided I’m not going to hold back anymore—about telling the people I care for that I care for them, and telling the people I want to be friends with that I want to be friends.”
 
-“—Damn it, that princess really pulled one over on us right to the very end.”
+“—Damn it, that princess really got us good, right up to the very end.”
 
 “——?”
 
@@ -290,13 +290,13 @@ Carrying the silver tray loaded with the tea set, Otto nodded without looking ba
 
 “I’m grateful you picked up on it. Thanks to Felt-sama’s visit, Emilia-sama finally seemed able to smile naturally again, and I didn’t want to ruin that atmosphere.”
 
-“Priscilla-sama’s passing has weighed heavily on her after all.”
+“So it seems Priscilla-sama’s passing had indeed weighed quite heavily on her.”
 
 “Honestly, I doubt anyone who took part in that battle came away unaffected. Even I, who barely had any contact with her, am left with a heavy, unsettled feeling.”
 
 Of course, the shock Otto had felt couldn’t compare to that of Emilia, who had been fond of Priscilla, or Subaru and Al, who had watched her vanish right before their eyes.
 
-Even so, having worked to bring home as many of the allies who fought alongside them against the Great Disaster as possible, the death of someone from the Kingdom—a Royal Selection candidate—had hit Otto hard. At the same time, he couldn’t deny that a part of him was coolly analyzing the elimination of a rival candidate who possessed absurd charisma.
+Even so, for Otto, who had worked to bring home as many as possible of the allies who fought alongside them against the Great Disaster, the death of someone from the Kingdom—a Royal Selection candidate—had hit hard. At the same time, he couldn’t deny that a part of him was coolly analyzing the elimination of a rival candidate who possessed absurd charisma.
 
 “…That is unexpected.”
 
@@ -306,11 +306,11 @@ At that reaction, Otto let the corner of his mouth curl in faint self-deprecatio
 
 “Are you surprised that Priscilla-sama’s death pains me? To be sure, I’d be lying if I claimed there wasn’t a part of me that welcomed a rival candidate dropping out…”
 
-“No, I was surprised that you spoke so candidly of your own vulnerability. You do not need to go out of your way to paint yourself in a cynical light like that.”
+“No, I was surprised that you spoke so candidly of your own weakness. Perhaps you need not go out of your way like that to make yourself out to be a worse man than you are.”
 
 “————”
 
-“Or perhaps baring your true feelings is a sign that you have lowered your guard… a sign that we might become friends?”
+“Or perhaps baring your true feelings is proof that you have lowered your guard… a sign that we might become friends?”
 
 “It would appear I chose my words poorly.”
 
@@ -334,7 +334,7 @@ Namely—
 
 The moment he broached the subject, Otto felt the air in the corridor unmistakably shift.
 
-Whether it grew drier or heavier, the humidity changed. Whether it rose or fell, the temperature changed. And the only certainty was that the one causing it was the Sword Saint walking right beside him.
+Whether it grew drier or damper, the humidity changed. Whether it rose or fell, the temperature changed. And the only certainty was that the one causing it was the Sword Saint walking right beside him.
 
 “Heinkel-san took part in the battle in the Empire as a member of Priscilla-sama’s camp, and he survived. However, after Priscilla-sama’s death, he was seen in a terribly distraught state, and since then his whereabouts have been unknown.”
 
@@ -366,7 +366,7 @@ At any rate—
 
 As he relayed this, Otto deliberately left unspoken the possibility that Heinkel might take his own life.
 
-From what he’d heard, Heinkel had been so unhinged by Priscilla’s death that he had tried to shift his allegiance to Emilia, going so far as to beg to become her subordinate. Rejected by Emilia and left with nowhere to turn, the chance that he might do something desperate couldn’t be ruled—
+From what he’d heard, Heinkel had been so unhinged by Priscilla’s death that he had tried to shift his allegiance to Emilia, going so far as to beg to become her subordinate. Now that Emilia had rejected him and left him with nowhere to go, the chance that he might do something desperate couldn’t be ruled—
 
 “—That will not happen, Otto. My father would never take his own life.”
 
@@ -378,11 +378,11 @@ With his thoughts read dead-on, Otto rubbed between his brows with one hand. At 
 
 “If so, that’s reassuring on one hand, yet it only makes me more uneasy on the other. Driven into a corner, who knows what he might do… What if he approaches Felt-sama next?”
 
-From Heinkel’s perspective, it was a far more plausible move than clinging to Emilia in the first place.
+From the outset, it was surely a far more viable option for Heinkel than clinging to Emilia.
 
 Naturally, that choice would erase Heinkel’s sole, absolute advantage—the leverage of being able to exert some measure of compulsion over Reinhard, the Sword Saint. Even setting that aside, however, it was an option with a strong chance of getting him taken in.
 
-Having lost Priscilla and been turned away by Emilia, choosing Felt as his next host to latch onto struck Otto as an entirely realistic possibility.
+Now that he had lost Priscilla and been turned away by Emilia as well, Heinkel choosing Felt as his next host to latch onto struck Otto as an entirely realistic possibility.
 
 And yet—
 
@@ -394,7 +394,7 @@ Spoken with even greater certainty than before, it cut off whatever Otto was abo
 
 A shadow like nightfall seeped into those eyes that mirrored a clear blue sky. Even the last trace of a smile vanished from his lips as Reinhard walked beside the silent Otto.
 
-Two steps, then three, the two of them closed the distance to the kitchen without a word. Just when it seemed the conversation would end in silence,
+Two steps, then three, the two of them closed the distance to the kitchen, unable to say anything. Just when it seemed the conversation would end in silence,
 
 “My father wants me to give up being the Sword Saint. Therefore, in a Royal Selection that he must win at all costs, it is unthinkable that he would lend his strength to Felt-sama, whom I support.”
 
@@ -402,7 +402,7 @@ Two steps, then three, the two of them closed the distance to the kitchen withou
 
 “That is right. On that single point, my father and I are irreconcilable. Whatever my father may wish, I am the Sword Saint.—I must be the Sword Saint.”
 
-Everyone had their own circumstances.
+Everyone, no doubt, had their own circumstances.
 
 Otto understood that well enough not to poke his nose into another household’s affairs. Even while sensing how undeniably warped that relationship was for a father and son—and even if those final words sounded as though Reinhard were trying to convince himself.
 
@@ -448,7 +448,7 @@ Just as Reinhard said, for those who bore a Divine Protection, the troubles it b
 
 It was like constantly trying to answer an impossible question with no model solution—one that couldn’t be shared not only with those without a Divine Protection, but even between people who bore different ones.
 
-His answer to Reinhard’s flattery had been Otto’s genuine truth. He had never once been conceited enough to think he had mastered the Divine Protection of Soul Language. And he probably never would.
+His answer to Reinhard’s flattery, too, had unmistakably been how Otto truly felt.—He had never once been conceited enough to think he had mastered the Divine Protection of Soul Language. And he probably never would.
 
 “Unlike your Divine Protection of the Sword Saint, Reinhard-san, mine isn’t the sort of thing that leaves a name in history.”
 
@@ -466,25 +466,25 @@ As their exchange shifted onto lighter, easier footing, Otto lowered his guard t
 
 At least right now, Otto had no reason to rush into political maneuvering against Felt or Reinhard at the cost of souring their impression of him. His own condition was hardly at its best, either.
 
-Above all, far away right now, Subaru was pouring his heart out for Al’s sake.
+Above all, right about now, in a distant land, Subaru was in the very midst of devoting himself heart and soul to helping Al.
 
 “Even I have a guilty conscience about scheming behind the scenes while Natsuki-san and the others are trying to save someone’s heart.—Margrave Mathers is another story, of course.”
 
-Unlike Subaru and the others, who had headed for the Pleiades Watchtower with Al, Roswaal had accompanied Priscilla’s attendant, Schult, back to her territory, the Barielle Domain. Beneath his show of concern and solicitude, there was no doubt his real aim was to seize this opening to meddle in the Barielle Domain.
+Unlike Subaru and the others, who had headed for the Pleiades Watchtower with Al, Roswaal had accompanied Schult, who had been Priscilla’s attendant, back to her territory, the Barielle Domain. Behind that concern and solicitude, there was no doubt he also aimed to seize this opening to meddle in the Barielle Domain.
 
-As a participant in the Royal Selection, those actions were proper, diligent, and thoroughly despicable.—At the same time, unable to be quite that ruthless himself, Otto felt both soft and marginally better for it.
+For someone involved in the Royal Selection, such conduct was proper, zealous, and worthy of contempt.—At the same time, Otto felt that being unable to go quite that far in ruthlessness made him soft, and also made him the better for it.
 
 “Well then, shall I brew the tea? Allow me to show off my skill.”
 
 “By all means—I’ll gladly witness your handiwork.”
 
-The moment they reached the kitchen, Reinhard took the tea set off the tray and began his preparations. Watching him, Otto let out a breath, taking a brief respite even as his thoughts turned to what lay ahead.
+The moment they reached the kitchen, Reinhard commandeered the tea set from the tray and began his preparations. Watching him, Otto let out a breath, taking a brief respite even as his thoughts turned to what lay ahead.
 
 Still, he had a premonition—a feeling that something was about to move again very soon.
 
-“…Some discussion at the castle is being prioritized enough to put off Emilia-sama’s and Felt-sama’s summons. Just what on earth is going on?”
+“…Some discussion at the castle is taking priority, even to the point of putting off Emilia-sama’s and Felt-sama’s attendance there. Just what on earth is going on?”
 
-Beside Otto as he murmured, a tiny shadow stirred in the shade of a pillar—a zodda bug with whom he had struck a deal to report if anything stirred at the castle.
+Beside Otto as he murmured, a tiny shadow squirmed where it lurked in the shade of a pillar—a zodda bug with whom he had struck a deal to report if anything stirred at the castle.
 
 —Otto’s premonition would prove right in two different ways.
 

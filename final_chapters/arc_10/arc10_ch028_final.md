@@ -8,17 +8,17 @@
 
 —Mad Prince.
 
-Each and every one of them was one bestowed with the title of the strongest in this world.
+Each and every one of them had been bestowed with the title of the strongest in this world.
 
-The Kingdom of Lugunica, the Vollachian Empire, the Kararagi City-States, and the Holy Kingdom of Gusteko—each hailed as the mightiest in one of the Four Great Nations, transcendent beings who had reached a level of strength beyond mortal comprehension.
+The Kingdom of Lugunica, the Vollachian Empire, the Kararagi City-States, and the Holy Kingdom of Gusteko—they were the ones hailed as the mightiest in each of these Four Great Nations, transcendent beings who had reached a level of strength beyond mortal comprehension.
 
-Yet, as everyone knew, even among them, the one renowned for standing a head above the rest was the current Sword Saint, the strongest being on earth: Reinhard van Astrea.
+Yet, as everyone knew, even among them, the one known for strength that stood a head above the rest was the current Sword Saint, the strongest being on earth: Reinhard van Astrea.
 
-Spoken of as a life-form whose equal would never be born across past, present, or future, Reinhard’s existence could not even be contained within the framework of the Four Great Nations’ strongest.
+It was even said of Reinhard that, across all of past, present, and future, no greater life-form would likely ever be born; his existence could not be contained even within the framework of the strongest of the Four Great Nations.
 
 Yet precisely because of that, a certain fact went quietly overlooked.—Hidden behind the anomaly that was Reinhard, the renown of a warrior of sufficient caliber to rightly be named alongside the other three was sorely underestimated.
 
-The figure forced to remain in the shadow of the strongest Sword Saint in history’s glory—that man was none other than—
+The figure left with no choice but to remain in the shadow of the glory of the strongest Sword Saint in history—that man was none other than—
 
 “—Marcos.”
 
@@ -32,13 +32,13 @@ As if to demonstrate the gulf in stature between Marcos, Captain of the Royal Gu
 
 “—Take your hand off your sword, Heinkel.”
 
-A low voice that vibrated from the pit of the gut echoed down the corridor.
+A low voice that made the pit of the stomach tremble echoed down the corridor.
 
-A frame nearing two meters tall, thick muscles built to support that towering bulk, his honed body clad in full silver plate—even standing in stillness, the unconcealable sword-aura and domineering presence he radiated made him loom larger still, earning him the saying that he was more giant than any giant.
+A frame that reached two meters, thick muscles fit to support that towering bulk, his honed body clad in full silver plate—even in quiet stillness, the sword-aura and domineering presence he could not conceal made him loom larger still, so that he was even said to be more giantlike than a giant.
 
 Marcos Gildark—Captain of the Kingdom of Lugunica’s Royal Guard, and a formidable warrior known by the epithet Crag.
 
-Since his youth as a mere rank-and-file knight in the order, he had been the man who made even the Sword Devil, Wilhelm van Astrea, declare that the future seat of Captain was unquestionably his.
+He was the man who, as far back as his youth as a mere rank-and-file knight in the order, had made even the Sword Devil, Wilhelm van Astrea, declare that the future seat of Captain was unquestionably his.
 
 “—Ngh.”
 
@@ -48,7 +48,7 @@ His back went soaking wet, and greasy sweat broke out across his face and neck. 
 
 “Felt-sama, Filore-sama, please step away from this man.”
 
-Paying no mind to Heinkel, who had once again committed the folly of his bad habit of letting out-of-place thoughts hijack his mind, Marcos cast a brief, sharp glance down the corridor—at the two peeking out from the stairwell.
+Paying no heed to Heinkel, who was once again committing the folly of his bad habit, letting out-of-place thoughts take him over, Marcos cast a brief, sharp glance down the corridor—at the two peeking out from the stairwell.
 
 At his order, there was the sound of Filore and Felt catching their breath, and—
 
@@ -64,11 +64,11 @@ He had no leeway to look back. Even so, he could picture Filore behind him, her 
 
 His chest ached. Still, it was necessary. Necessary to keep her mouth shut.
 
-Even now, there was still—
+Even now, he could still—
 
 “No sooner do you slither into the seat of Filore-sama’s knight than you infiltrate the royal castle targeting Felt-sama and Emilia-sama. —Who put you up to this, Sword-Bearer?”
 
-Sensing the unconcealable disgust and contempt beneath his tightly controlled voice, Heinkel twisted his cheek in self-derision.—Yes, even now, he could still make it look that way.
+Sensing the unconcealable disgust and contempt beneath his tightly controlled voice, Heinkel let his cheek twist in self-derision.—Yes, even now, he could still make it look that way.
 
 That all of it had been Heinkel’s own scheme, that Filore had merely been used by him, and that Felt too had simply been dragged out by force, harboring no treasonous intent toward the royal castle or the Church of the Divine Dragon.
 
@@ -82,37 +82,37 @@ He had been caught by an opponent he could never defeat, not if he challenged hi
 
 Beside Filore, who had been cowed into silence by his shout, Felt murmured under her breath.
 
-The tone of her voice was proof she’d caught on to the meaning behind Heinkel’s insurance. What a sharp girl she really was. She probably wasn’t Lugunican royalty at all. Filore, with her stubborn, slow-on-the-uptake breathing, was far more convincing as a member of that good-natured clan.
+The tone of her voice was proof she’d caught on to the meaning behind Heinkel’s insurance. What a sharp girl she really was. She probably wasn’t Lugunican royalty. Filore, whose very breathing was that of someone who would neither give up nor see reason, was far more convincing as a member of that good-natured clan.
 
 And on top of that—
 
-“You abandoned your duties as Vice-Captain, drowned yourself in drink, and left your son to clean up your messes time after time—and now you drag Royal Selection candidates into whatever you are plotting. —Answer me.”
+“You abandoned your duties as Vice-Captain, drowned yourself in drink, and left your son to clean up your messes time after time—so what are you plotting now, dragging Royal Selection candidates into it? —Answer me.”
 
 “————”
 
-“Answer me, Heinkel. Just once in your life, show a shred of knighthood.”
+“Answer me, Heinkel. Just once in your life, try acting like a knight.”
 
 At those words, Heinkel’s vision flared crimson.
 
-Just once in his life, act like a knight—hearing that from a man blessed with the strength to act like a knight, blessed with the opportunity, blessed with the courage, a thick, black impulse welled up from the bottom of his heart.
+Just once in his life, act like a knight—told that by a man blessed with the strength to act like a knight, blessed with the opportunity, blessed with the courage, he felt a thick, black impulse well up from the bottom of his heart.
 
 Marcos had to know.
 
 What Heinkel had lost, what he had thrown away, and what he had done it all for. Knowing all of that, what right did he have to berate Heinkel for still thrashing and struggling?
 
-“Do not spew excuses, Heinkel.”
+“Don’t give me your sniveling, Heinkel.”
 
 “—Ah.”
 
-“There are countless others placed in dire straits just like you who keep their heads up without breaking. Born into a far more fortunate station than any of them, you went and ruined even that by your own deeds. —Who on earth would sympathize with you?”
+“There are plenty of others driven into dire straits just like you who keep their heads up without losing heart. You were born into a more fortunate station than any of them, and you went and ruined even that by your own deeds. —Who on earth would sympathize with you?”
 
 He couldn’t say a word. Nothing.
 
-A flat voice, neither shouting nor spitting venom, gouged deep into Heinkel’s guts. With his insides hollowed out like that, Heinkel bit the inside of his cheek and used the pain to lift his face.
+A flat voice, neither shouting nor spitting venom, gouged deep into Heinkel’s guts. With his guts still gouged open like that, Heinkel bit the inside of his cheek and used the pain to lift his face.
 
 He glared straight into Marcos’s ice-cold eyes right in front of him and opened his mouth.
 
-To utter a wicked, fitting word to cash in the insurance he’d laid—
+To utter a single wicked line, one fit to cash in the insurance he’d taken out—
 
 “—Hgh.”
 
@@ -120,33 +120,33 @@ Yet from his constricted throat, not even the “That’s right” he ought to h
 
 “—. You truly never grow at all, do you.”
 
-It was a single remark like a sigh, neither quite disappointment nor dismay.
+It was a single remark like a sigh, one that could have been either disappointment or dejection.
 
 Yet the massive fist that followed it swept aside all the quiet exchange that had come before, slamming into the side of Heinkel’s head and driving him straight into the stone wall.
 
 “Kh—”
 
-The stone wall caved in from the blow, radial cracks racing across floor and ceiling like lightning. His choked cry was swallowed by the roar of shattering masonry, and stone fragments rained down over Heinkel’s crumpled head.
+The stone wall caved in from the blow, radial cracks racing across floor and ceiling like lightning. His choked cry was swallowed by the roar of shattering masonry, and stone fragments rained down over the head of the crumpled Heinkel.
 
 He had been punched. That was all.
 
-Not even properly squared up—a single blow like brushing aside a nuisance—and that alone had sent Heinkel’s body flying like a snapped twig.
+He hadn’t even squared up properly. A single blow, in a motion like brushing aside a nuisance—that alone had sent Heinkel’s body flying like a thin twig.
 
 In the Vollachian Empire, Heinkel had been forced into an unwanted confrontation with a Dragon, and the crushing pressure he felt from Marcos was the exact same thing he had felt from that Dragon—unmistakably the sensation of facing a life-form built on a different foundation altogether.
 
 “Heinkel-sama!!”
 
-A shriek-like cry—Filore’s scream sounded distant.
+A voice like a shriek—Filore’s cry sounded distant.
 
 Amid the crumbled stone fragments, he planted a hand to push himself up. But the hand that should have caught the floor slipped, and Heinkel dropped face-first into the rubble in a pathetic heap.
 
-Searing pain shot through the bridge of his nose, and blood streamed down. Just as the blood trickled into his throat and made him cough, a merciless boot tip blasted through Heinkel’s jaw.
+Searing pain shot through the tip of his nose, and blood dripped down. Just as the blood trickled into his throat and made him cough, a merciless boot tip blasted through Heinkel’s jaw.
 
 “Gah—?!”
 
 Kicked square in the face, Heinkel’s body rocketed straight upward and slammed into the ceiling.
 
-Before he could even finish embedding himself in the stone, a hand seized his leg and yanked him violently down into the floor.—No, wrenched him back up off the floor, swinging him upward into the ceiling, then downward into the floor. Ceiling, floor, ceiling, floor, whipped up and down like a child playing with a doll.
+Before he could even finish embedding himself in the stone, a hand seized his leg and yanked him violently down into the floor.—No, wrenched him back out of the floor, swinging him upward into the ceiling, then downward into the floor. Ceiling, floor, ceiling, floor, up and down, he was swung about like a doll in a child’s game.
 
 “S-stop…”
 
@@ -154,13 +154,13 @@ Before he could even finish embedding himself in the stone, a hand seized his le
 
 His plea, mixed with blood and stomach acid, was swallowed by an impact like a gale-force gust—and granted.
 
-After slamming every inch of his body against floor and ceiling, it ended with him being hurled into the cracked stone wall.
+The battering that had slammed every inch of his body against floor and ceiling ended, at last, with him being hurled into the cracked stone wall.
 
 The accumulated trauma was far beyond Heinkel’s comprehension; he had no idea what parts of his body were still intact and what parts were no longer intact.
 
 Even though he couldn’t tell—
 
-“You never listen, do you.”
+“There’s no getting through to a bastard like you.”
 
 “Ah, gkh—!”
 
@@ -172,15 +172,15 @@ The hard heel smashed the back of his hand and his wrist; he tried to yank his a
 
 “Quit your howling. It is unbearable to hear.”
 
-Curse-lashed for the spineless nature that let out such an ugly shriek, Heinkel bared his teeth. He bit down on the ankle crushing his right hand, trying to pry it off. Useless. The other foot kicked his face away, stamping a deep boot print right into his forehead.
+Reviled for the very nature that let out such an ugly shriek, Heinkel bared his teeth. He bit down on the ankle crushing his right hand, trying to pry it off. Useless. The other foot kicked his face away, stamping a deep boot print right into his forehead.
 
 “Just give up already.”
 
-Displaying the overwhelming gulf in strength between them, Marcos tossed the words out with exasperation.
+Displaying the overwhelming gulf in strength between them, Marcos tossed the words out as if he could hardly be bothered.
 
 Give up—what an absurd thing to say. His will to fight had been blown to smithereens ages ago. In the first place, he hadn’t had a scrap of anything as grand as “will to fight” from the moment he’d reluctantly gone along with this scheme.
 
-Right, of course, obviously.
+That’s right, that’s exactly right, of course that’s right.
 
 From the very beginning, Heinkel had known a plan like this could never possibly work.
 
@@ -188,11 +188,11 @@ From the very beginning, Heinkel had known a plan like this could never possibly
 
 His vision burst white.
 
-Seized by the back of his head, his face was smashed into the floor with all the man’s might.
+He was seized by the back of the head, and his face was smashed into the floor with full force.
 
 “You never show a shred of remorse.”
 
-Hauled up by the front of his collar, his feet dangling off the ground, a fist drove straight into his gut.
+He was hauled up by the front of his collar, and as his feet left the ground, a fist drove straight into his gut.
 
 With nowhere for the shock to escape, every organ inside him erupted into a chorus of agony as if they had all burst at once.
 
@@ -200,21 +200,21 @@ With nowhere for the shock to escape, every organ inside him erupted into a chor
 
 A second blow, a third, a fourth, a fifth—the impacts kept coming.
 
-The grand chorus broke off with each strike and resumed uglier than before; though it was his belly taking the punches, his mind felt like it was spilling out onto the floor, unable to form a single thought.
+The grand chorus broke off with each strike and resumed uglier than before; though it was his belly taking the punches, he couldn’t form a single thought, as if the contents of his head were spilling out.
 
 “What do you want to become?”
 
-There was something. There had to have been something. Something.
+There was. There had to have been. There was something.
 
 Something he wanted to say, or something he had to do, or a wish, or something he couldn’t let go of—some kind of something like that, there had to have been. Had to have been.
 
-“Tell me, Heinkel Astrea. —How many more times, how many more people, how much further do you have to disappoint others before you are satisfied?”
+“Tell me, Heinkel Astrea. —How many more times, how many more people, how much more do you have to disappoint others before you are satisfied?”
 
 Marcos’s hand released his collar.
 
 Unable to support himself on the toes touching the floor, Heinkel pitched forward and collapsed, slamming his knees and forehead into the stone, and blood pooled outward from where he lay sprawled face-down.
 
-From his mercilessly shattered face poured copious nosebleeds and vomit, while his organs, battered and churned over and over, emptied out in bloody stool.
+From his mercilessly shattered face poured vast amounts of vomit and blood from his nose, while his organs, struck and churned over and over, drained out of him as bloody stool.
 
 “————”
 
@@ -222,15 +222,15 @@ He couldn’t stand. Couldn’t stand. Couldn’t… stand.
 
 “Please! Stop this already! Don’t hurt Heinkel-sama any more!”
 
-Bleeding from above and below, drowning in his own blood on the verge of suffocation, Heinkel heard a girl’s shrill scream trying to shield him.
+Bleeding from above and below, choking on the blood he had shed and on the verge of drowning in it, Heinkel heard a girl’s shrill scream trying to shield him.
 
 How utterly ridiculous. There was nothing here worthy of that scream, or of that plea.
 
 “Filore-sama, you are being used by this man.”
 
-“No! That’s not it… that’s not it at all! I was the one who asked Heinkel-sama—”
+“No! That’s not it… that’s not it at all! I went to Heinkel-sama myself and—”
 
-“Idiot, shut up! Don’t go ruinin’ the Old Man’s pride!”
+“Idiot, stop! Don’t go ruinin’ the Old Man’s pride!”
 
 “—Kh, Felt, but!”
 
@@ -238,7 +238,7 @@ Over his fallen, immobile body, a frantic exchange was taking place.
 
 Felt was right. Filore was wrong. Against the Crag standing in their way, the girls would never be able to escape.
 
-Everyone always talked about Reinhard, yet Marcos too was that kind of existence.
+Everyone always talked about Reinhard, yet Marcos too was that kind of being.
 
 By now, the goal of this plan was no longer meeting its victory conditions, but reducing the fallout as much as possible and begging the other side for mercy.
 
@@ -250,25 +250,25 @@ That was why Felt was right, and Filore was wrong.
 
 Felt, who knew what had to be done, and Filore, who couldn’t let go of her starry-eyed ideals even in this situation—both of their voices were calling out to Heinkel.
 
-Unfortunately, he didn’t have the strength left to answer either of them. Barely clinging to a thread of breath, it took everything he had just not to drown in his own blood and stomach acid.
+Unfortunately, he didn’t have the strength left to answer either of them. He was clinging to the barest thread of breath, and it took everything he had just not to drown in his own blood and stomach acid.
 
-Besides, “quit it” and “don’t kill him” were pleas meant not for Heinkel, but for Marcos, who was beating Heinkel into a bloody rag—otherwise there was no point.
+Besides, whether it was “quit it” or “don’t kill him,” there was no point unless they pleaded not with Heinkel, but with Marcos, who was reducing that very Heinkel to a tattered rag.
 
-Even for Marcos, this must have crossed the line. Or perhaps his patience had finally reached its limit.
+As for Marcos, this must have been far more than he could stomach. Or perhaps his patience had finally reached its limit.
 
 He had turned eyes of contempt on Heinkel before, sure, but it had been a long time since he’d physically crushed him this thoroughly.
 
-Today, right now, the sight of Heinkel dragging Royal Selection candidates around for his own schemes was wicked and convenient. At last, he could rightfully unleash his everyday—no, his years-long, pent-up rage.
+Today, right now, the Heinkel reflected in his eyes, dragging Royal Selection candidates around to use in his own scheme, was wicked, and conveniently so. At last, he could rightfully bring down on him his everyday—no, his years upon years of pent-up rage.
 
-That was why, against Heinkel, who was now completely defenseless and incapable of doing anything, he kept at it so relentlessly—
+That was why, to a Heinkel who by now put up no resistance and could do nothing at all, he was so relentlessly—
 
-“—What now, after all this time, you fool.”
+“—What now, after all this time, you damn fool.”
 
 With a click of his tongue, Marcos stepped in.
 
 A fist was coming. The instant his awareness registered it, the oncoming wind of the punch slammed into the side of his face, shattering his cheekbone and spinning his body half around to crash into the corridor wall once more—this time the opposite one.
 
-Seized by the scruff of his neck from where he was embedded, he was yanked backward and his spine was driven up onto a knee. From his backbone and pelvis all the way up to his ribs, bones creaked and snapped, and he coughed up a torrent of blood.
+Embedded in the wall, he was seized by the scruff of his neck and yanked backward, and a knee drove up into his spine. From his backbone and hips all the way to his ribs, his bones creaked and cracked, and he coughed up a torrent of blood.
 
 “Guh, aaah—!!”
 
@@ -292,7 +292,7 @@ Crueler than merely killing, crueler than merely tormenting, an act that made on
 
 And yet, why did he still keep punching, kicking, trampling him?
 
-Against Heinkel, who long ago—no, from the very start—hadn’t had a shred of fight left in him—
+Against Heinkel, who long ago—no, from the very start—hadn’t had a shred of will to resist—
 
 “—After all this, you still intend to draw your sword?”
 
@@ -310,7 +310,7 @@ Intend to draw his sword? Not a shred of such willpower had stirred in him. In f
 
 His face had been beaten and crushed over and over, the right half of his vision pitch-black and seeing nothing. The sound of him barely breathing through the gaps in his teeth in a mouth brimming with blood was that of a dying man—there was no need to ask about the fighting spirit of a man who was barely alive.
 
-In that half-missing field of vision, he saw Marcos splattered with blood flung from Heinkel, and beyond him, the two girls forced to watch the fight—the one-sided violence—one with her cheeks stiff and tense, the other with tears brimming in her large eyes, hands clasped before her chest as if in prayer.
+In that half-missing field of vision, he saw Marcos splattered with blood flung from Heinkel, and beyond him, the two girls forced to watch the fight—or rather, the one-sided violence—one with her cheeks stiff and tense, the other with tears brimming in her large eyes, hands clasped before her chest as if in prayer.
 
 Even from the look of them, it came across vividly what an unbearable, brutal spectacle this was.
 
@@ -320,7 +320,7 @@ And then—
 
 At a faint, tiny sound vibrating against his eardrum, a puzzled noise leaked from his throat.
 
-It was a sound coming from Heinkel’s waist—from his beloved sword, hanging at the sword-belt cinched firmly there. Quietly, crisply, the sound of a drawn blade gliding from its scabbard—
+It was a sound coming from Heinkel’s waist—from his beloved sword, hanging from the sword belt cinched firmly there. Quietly, crisply, the sound of a blade being drawn, sliding from its scabbard—
 
 “————”
 
@@ -328,13 +328,13 @@ His right arm broken and crushed, his face smashed and caved in, his organs rupt
 
 “Ah, I see…”
 
-Of course.
+It was nothing complicated.
 
-Marcos really hadn’t been the kind of despicable man who went against chivalry to keep beating down a helpless, immobile opponent.
+Marcos was not, after all, the kind of despicable man who went against the spirit of chivalry to keep pressing the attack on an opponent who had fallen helpless and could not move.
 
-Heinkel had just still been standing.
+It was only that Heinkel had still been standing.
 
-He had just still been trying to draw his sword.
+Only that he had still been trying to draw his sword.
 
 “Still…”
 
@@ -344,13 +344,13 @@ He had just still been trying to draw his sword.
 
 “————”
 
-A blood-fouled whistle from his nose echoed foolishly down the corridor thick with deadly tension.
+A blood-fouled whistle from his nose echoed foolishly down the corridor, taut with a deadly serious air.
 
 Wordless, yet not silent. Playing at being a knight, yet nowhere near worthy of calling himself one.
 
 Even so, he had drawn his sword. For what? There wasn’t a single plausible answer.
 
-Only, from beyond his broken body and his fading consciousness, he could hear something.
+Only, from somewhere beyond his body, broken all over, and his hazy consciousness, he could hear something.
 
 Not a sound from this moment.
 
@@ -358,9 +358,9 @@ It was—
 
 *“—Heinkel-sama is here.”*
 
-An irresponsible voice reviving inside his head as his thoughts drained away along with his blood.
+An irresponsible voice, coming back to life inside a head whose thoughts had drained out along with his blood.
 
-Even when he threatened her that she would lose everything, she declared there was still something left at her side—the voice of a foolish woman, a girl with no eye for people, remained in his head.
+Even when he had threatened her that she would lose everything, she had declared that something would still remain at her side—the voice of that foolish woman, that girl with no eye for people, remained in his head.
 
 *“—Congratulations.”*
 
@@ -368,13 +368,13 @@ He heard a voice of congratulation.
 
 Neither sarcastic nor ironic—a voice genuinely blessing that station, that way of being.
 
-A voice forced into helplessness, knowing what a sword is drawn for and still unable to live by that ideal, remained in his heart.
+A voice that knew what a sword is drawn for, and yet was denied the freedom to hold to that way of being to the end, remained in his heart.
 
 *“—Sooo cute! Heinkel-san!”*
 
 He heard a beloved voice.
 
-Just distant, just far away, a voice that felt purely, utterly dear remained in his soul.
+Just distant, just far away, a voice that felt just, just so dear remained in his soul.
 
 Head, heart, soul—what else did he need?
 
@@ -388,9 +388,9 @@ That flash of steel undeniably reached Marcos’s thick neck.
 
 “————”
 
-Marcos’s stern face, truly worthy of the name Crag, narrowed its eyes.
+In Marcos’s stern face, truly worthy of the name Crag, the eyes narrowed.
 
-The slash had reached him. Marcos hadn’t tried to draw his sword, nor had he deflected it with a gauntlet. The slash was simply stopped by the gray bedrock coating Marcos’s thick neck—his very skin.
+The slash had reached him. Marcos hadn’t tried to draw his sword, nor had he tried to deflect it with a gauntlet. The slash was simply stopped at Marcos’s thick neck—by the gray bedrock covering its skin.
 
 A honed neck thick as a log. Covering it were layers of rising stone shell, a thick armor of rock that effortlessly caught the strike of steel.
 
@@ -406,9 +406,9 @@ A fist drove straight into Heinkel’s torso, left wide open by the swing.
 
 He didn’t even feel the pain.
 
-The instant the fist touched him, his vision flipped, the world alternating between dark and light. He only realized it was the result of him somersaulting backward through the air after the impact hammered his whole body, slammed him into the wall, and left him slumping against it with his legs sprawled out, down for good this time.
+The instant the fist touched him, his vision flipped, the world alternating between dark and light. He only realized it was the result of him flying head over heels through the air after the impact had hammered his whole body and he was slumped against the wall he’d crashed into, legs sprawled out, down for good this time.
 
-Half-embedded in the cracked wall, a high metallic clink sounded by Heinkel’s limp hand—the sword gripped in his dangling left hand tapping weakly against the floor.
+By the hand of Heinkel, slumped limp and half-embedded in the cracked wall, a high metallic clink sounded—the sword gripped in his dangling left hand was tapping weakly against the floor.
 
 This time for real, neither fingers, nor eyelids, nor tongue—nothing would move.
 
@@ -416,7 +416,7 @@ This time for real, neither fingers, nor eyelids, nor tongue—nothing would mov
 
 One step, two steps, three steps—he heard footsteps approaching.
 
-Feeling Marcos’s slow, deliberate approach down the corridor against his skin, Heinkel braced himself to meet the approaching end head-on, moment by moment.
+Feeling on his skin Marcos’s approach as he came treading slowly and firmly down the corridor, Heinkel braced himself to meet the approaching end head-on, moment by moment.
 
 It was ending. Was it ending? Could it be ended?
 
@@ -426,37 +426,37 @@ His own state of mind, unable to believe that would bring him any relief, felt s
 
 “…Shtop it.”
 
-He spoke to the slender back that had raced past Marcos to plant itself in front of him.
+He said it to the slender back that had raced past Marcos to plant itself in front of him.
 
 “No, I won’t stop. I could never stop.”
 
 Arms spread wide, the girl stood squarely before Marcos as if to shield Heinkel.
 
-Her face drained pale of blood, tears she couldn’t hold back wetting her cheeks, her teeth chattering under the crushing presence of Marcos that bordered on sheer beastliness—and still she stood.
+Her face pale and drained of blood, her cheeks wet with tears she couldn’t hold back, her teeth chattering before Marcos’s domineering presence, in which one could even sense an overwhelming savagery—and still she stood.
 
 Filore stood there, shielding the battered Heinkel.
 
 “Please step aside, Filore-sama.”
 
-“N-no. I refuse. I won’t do that. I am not moving from this spot.”
+“N-no. I refuse. I can’t allow that. I can’t step aside from here.”
 
 “That man is using you.”
 
 “No! That’s not true! All of this—I’m the one who asked him to do it!”
 
-Facing Marcos’s quiet advance, Filore raised her voice as if to rally her own courage and shouted back.
+At the words of Marcos, who was quietly edging closer, Filore raised her voice as if to steel her own heart and shouted back.
 
-Wait, stop, don’t let her say any more—his heart raced in panic. It was no use.
+Wait, stop, don’t let her say any more—his heart raced in panic. But it was no use.
 
-“I asked Heinkel-sama to lend me his strength to rescue Emilia and Felt—to think of a way to get them out of the castle!”
-
-“————”
-
-“Heinkel-sama tried to stop me over and over! He tried to talk me into giving up! He told me I’d lose my place as a Royal Selection candidate and my title as Saint, everything! And even so—!”
+“I asked Heinkel-sama to lend me his strength to rescue Emilia and Felt—to think of a way to get them out of the castle.”
 
 “————”
 
-“Even so, I asked him! I asked Heinkel-sama! —My knight!”
+“Heinkel-sama tried to stop me over and over! He tried to talk me into giving up. He told me I’d lose my place as a Royal Selection candidate and my title as Saint, everything. Even so!”
+
+“————”
+
+“Even so, I asked. I asked Heinkel-sama. —I asked my knight.”
 
 The more fiercely she spoke, the more the tremor vanished from Filore’s voice.
 
@@ -476,7 +476,7 @@ Filore was wrong.
 
 Clashing head-on in conviction, Filore and Marcos glared at one another.
 
-Height, age, strength—everything between them was different, a gulf in every regard—yet the one who lowered his eyes first wasn’t Filore. It was Marcos.
+Height, age, strength—everything between them was different, a gulf in every regard—yet the one whose eyes lowered first wasn’t Filore. It was Marcos.
 
 “Is that so.”
 
@@ -502,11 +502,11 @@ And that was—
 
 “Sheesh, give me a break. Just slippin’ past him to reach the door felt like puttin’ my life on the line.”
 
-Grumbling under her breath as she fell in beside Emilia, that was Felt’s handiwork.
+All thanks to Felt, who fell in beside Emilia with those curse-laced words.
 
 At the exact moment Filore had rushed in to shield Heinkel, Felt had exploited the gap in Marcos’s attention to dart for the door to Emilia’s room.
 
-And she had brought her out to witness this battlefield.—Though what Emilia thought of it, there was no telling.
+And she had brought Emilia out and made her see the state of the battle firsthand.—Though what she thought of it, there was no telling.
 
 “That’s enough, Marcos-san. Heinkel-san has a reaaally sturdy body, but if you do any more than this, he’s going to die. I absolutely can’t overlook that.”
 
@@ -514,13 +514,13 @@ And she had brought her out to witness this battlefield.—Though what Emilia th
 
 “Even if he were, it’s still no good. Besides, Filore was just trying as hard as she could to explain that isn’t true. Isn’t that right?”
 
-With that, Emilia gave Filore a meaningful glance. Caught off guard, Filore snapped back to herself and bobbed her head up and down furiously.
+With that, Emilia gave Filore a meaningful glance. Filore, who had been staring dumbfounded, came back to herself at the signal and hurriedly bobbed her head up and down with all her might.
 
 “Y-yes, yes, that’s right! It’s true! Heinkel-sama wasn’t trying to use Emilia or Felt at all! If anyone’s the mastermind here, it’s me!”
 
-“Quit sayin’ it like that, you’re makin’ it sound worse! Point is, the Old Man wasn’t tryin’ to hurt me or Big Sis Emilia!”
+“Quit sayin’ it like that, you’re just makin’ things messier! Point is, the Old Man wasn’t tryin’ to hurt us or Big Sis Emilia!”
 
-“He wasn’t!”
+“He wasn’t tryin’ to!”
 
 With Emilia and Felt flanking her on either side, Filore’s face lit up as though reinforced by an army of ten thousand, and she jabbed a finger briskly at Marcos.
 
@@ -554,7 +554,7 @@ At that exchange, it was Emilia who furrowed her brow, asking, “What do you me
 
 “W-wait, wait, wait! Hey, why the heck are you guys suddenly chattin’ like old pals?!”
 
-Beside Emilia, who had pressed a finger to her lips after Ram and Marcos’s answers, Felt finally interjected with some common sense at the sheer absurdity of the situation.
+Beside Emilia, who had pressed a finger to her lips after Ram and Marcos’s answers, Felt cut in with a sensible objection to the absurdity of the situation.
 
 She pointed straight at the crumpled, battered Heinkel.
 
@@ -580,7 +580,7 @@ Faced with their cryptic reactions, Filore ventured an “Um,” and went on.
 
 “Hehe, it’s all right, don’t worry. My sacrament isn’t magic.”
 
-Saying so, Filore knelt down right in front of Heinkel. Feeling her gaze up close, Heinkel still couldn’t move or say a word.
+Saying so, Filore crouched down right in front of Heinkel. Feeling her gaze up close, Heinkel still couldn’t move or say a word.
 
 “You don’t have to say anything. Your actions were all the proof anyone could need, Heinkel-sama.”
 
@@ -590,7 +590,7 @@ Saying so, Filore knelt down right in front of Heinkel. Feeling her gaze up clos
 
 While Heinkel remained mystified, Filore’s hand gently touched his face. From it, a soft, warm sensation slowly began to spread.
 
-It certainly felt different from healing magic.—If this was the sacrament of the Church of the Divine Dragon, then perhaps something that yielded results unlike magic could reach what magic could not.
+It certainly felt different from healing magic.—If this was the sacrament of the Church of the Divine Dragon, then perhaps this, yielding results unlike those of magic, could reach what was out of reach.
 
 Even in the middle of having his own body healed, Heinkel couldn’t help thinking that.
 
@@ -602,13 +602,13 @@ Meanwhile, paying no mind to Heinkel and Filore—
 
 “…Huh?! Marcos-san, you came to get us?”
 
-“Yes,” Marcos nodded heavily, and Ram, hugging her own elbows, filled in the rest.
+“Yes.” Marcos nodded gravely, and Ram, hugging her own elbows, filled in the rest.
 
 “Originally, Roswaal-sama instructed Ram: if anything happened in the Royal Capital, rely on Marcos-sama. He would surely lend his aid… That is why Ram accepted being detained alongside Emilia-sama.”
 
 “I never stated it as a certainty. It depends on the circumstances of the moment. Given my position, it is also undesirable for me to favor any single Royal Selection candidate. In this case, however, the circumstances are different.”
 
-“So you figured this was a situation where you had to back us up, huh.”
+“So you figured it too, that this was a situation where you had to back us up, huh.”
 
 “Precisely. To that end, I reduced the guard detail in this wing to the bare minimum, and to delay discovery for as long as possible…”
 
@@ -638,11 +638,11 @@ Heinkel’s past deeds weren’t so light that a minor shift in behavior could o
 
 “Is that really okay for the Captain of the Royal Guard? The Royal Capital’s already shaky enough as it is, ain’t it? If the Captain himself goes missin’ on top of all that…”
 
-“If blood must be shed to drain the pus, one must not shrink from bloodshed. Moreover, the order is not so fragile that it will crumble merely for the lack of me alone. I trust that each of them holds in his heart how a sword ought to be raised.”
+“If blood must be shed to drain the pus, one must not shrink from bloodshed. Moreover, the order is not so fragile that it will crumble merely for the lack of me alone. I trust that they each hold in their hearts how a sword ought to be raised.”
 
 Having already made up his mind, Marcos declared he had no intention of wavering.
 
-Emilia tucked her chin at his answer and looked to Filore.
+Emilia gave a small nod at his answer and looked to Filore.
 
 “Filore, we’re going with Marcos-san. What about you two…?”
 
@@ -666,7 +666,7 @@ Ignoring Marcos’s reaction, Felt scratched her head, and Emilia smiled.
 
 At the same time as Felt’s exasperated sigh, Filore lowered her outstretched hands and let out a long, long, deep breath.
 
-Beads of sweat on her brow, breathing just a touch ragged, she nodded with an “All right,” and looked down at him.
+Beads of sweat on her brow, breathing just a touch ragged, she nodded with an “All right,” and spoke.
 
 “That takes care of the worst of it. Heinkel-sama, think you can stand?”
 
@@ -678,7 +678,7 @@ Then again, the durability of Heinkel’s body was guaranteed for a certain reas
 
 Either way, to get back on his feet, he would still need a little more time—
 
-“—I cannot spare the time for banter, so excuse me.”
+“—I cannot spare the time for this back-and-forth, so excuse me.”
 
 With that, Marcos strode over without ceremony, hoisted Heinkel’s body effortlessly with one arm, and slung him roughly over his shoulder like a sack of luggage.
 
@@ -694,7 +694,7 @@ As he did, he pried the sword still clutched in Heinkel’s hand loose and slid 
 
 Chiding Filore for snapping at Marcos while he carried Heinkel, Emilia looked around at everyone gathered there and took the lead.
 
-Each of them was braced for the fact that making this choice meant stepping into a point of no return. Taking in all of their expressions, Emilia gave a deep nod in return.
+Each of them was prepared for the fact that making this choice meant stepping forward into a situation from which there was no turning back. Taking in all of their expressions, Emilia gave a deep nod in return.
 
 And then—
 
@@ -710,4 +710,4 @@ And as they slipped out of the castle—
 
 “…My nose is broken, though.”
 
-To Filore, who somehow looked proud despite having just watched him get beaten into a bloody rag, that was all the immobile Heinkel could muster in reply.
+To Filore, who somehow looked proud despite having just watched him get beaten into a tattered rag, that was all the immobile Heinkel could muster in reply.

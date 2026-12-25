@@ -2,7 +2,7 @@
 
 —There was a curious young man named Fourier Lugunica.
 
-When we first met, he was still a boy, and he remained a childish person whose impression as a human being barely changed from those days.
+When we first met, he was still a boy, and he was a childlike person who, in character, hardly seemed to change at all from those days.
 
 Bright, innocent, guileless—there was no telling what he might do or say a second later, so he always kept everyone around him on edge.
 
@@ -12,7 +12,7 @@ We knew each other for ten years.
 
 Ten years built out of unpredictable seconds, one stacked upon another—so many things happened.
 
-There must have been plenty of times when something happened that could hardly be laughed off.
+Surely, time and again, there were things that could hardly be laughed off.
 
 And yet, looking back, even those moments could be recounted with a smile.
 
@@ -34,19 +34,19 @@ And so—
 
 “—Your Highness, please, forgive me.”
 
-Neither this decision nor this surrender is the result of my love for you ever fading.
+Neither this decision nor this surrender is by any means the result of my love for you having faded.
 
 ***
 
 —The Church of the Divine Dragon is, as its name implies, a religious order that worships Divine Dragon Volcanica, who forged the covenant with the Kingdom, and venerates his power and grace.
 
-Its founding dates back all the way to four hundred years ago, to the era of the covenant that earned the Kingdom of Lugunica the name the Dragon Kingdom, so it may safely be called a venerable institution with a long history.
+Its founding dates back a full four hundred years, to the era of the covenant that earned the Kingdom of Lugunica the name the Dragonfriend Kingdom, so it may safely be called a venerable institution with a long history.
 
-Indeed, the Church of the Divine Dragon had of its own accord curbed the expansion of its influence, consistently keeping a set distance from the royal family and the royal castle at the heart of the Kingdom. That was proof, above all else, that the Church sought no power beyond what it needed, defining itself solely as a pillar of faith.
+Indeed, the Church of the Divine Dragon had of its own accord curbed the expansion of its influence, consistently keeping a set distance from the royal family and the royal castle at the heart of the Kingdom. That was nothing less than proof that the Church sought no power beyond what it needed, and had defined itself solely as a pillar of faith.
 
-For that reason, even when the Lugunican royal family perished to a fatal plague and the Royal Selection began to determine the next sovereign, the Church of the Divine Dragon refrained from active intervention in the Kingdom’s affairs.
+For that reason, even when the Lugunican royal family was wiped out by a fatal plague and the Royal Selection began to determine the next sovereign, the Church of the Divine Dragon refrained from active intervention in the Kingdom’s affairs.
 
-“—Or so we used to say, until the situation left us no room to sit back and stay quiet. Ever since I heard of the Witch Cult’s outrages in the Water Gate City, my patience has been inching closer to its limit day by day.”
+“—Or so we could once say in comfort, but the situation no longer allows for that. Ever since I heard of the Witch Cult’s outrages in the Water Gate City, my patience has been inching closer to its limit day by day.”
 
 “————”
 
@@ -54,31 +54,31 @@ For that reason, even when the Lugunican royal family perished to a fatal plague
 
 “————”
 
-“Punishment must never take precedence over salvation. The scripture itself says so: ‘Punishment without salvation is hollow lightning; the Dragon first spreads his wings to cherish and shelter the smallest of lives.’ That is what I believe to be the optimal path of humanity…!”
+“Punishment must never take precedence over salvation. The scripture itself says so: ‘Punishment without salvation is hollow lightning; the Dragon first spreads his wings to cherish and shelter the smallest of lives.’ That, precisely, is what I believe to be the optimal solution by the principles of humanity…!”
 
 Declaring this in a ringing voice, the woman snapped shut the thick book of scripture she held against her chest.
 
-She shut it with such force that one worried the bound pages might come loose and spill out. Fortunately, the forcefully closed volume did not fall apart, averting a catastrophe that would have sent the persuasiveness of her impassioned speech plummeting to the floor.
+She shut it with such force that one worried the bound pages might come loose and spill out. Fortunately, the forcefully closed volume did not fall apart, averting a catastrophe that would have sent the persuasiveness of her impassioned speech plummeting to rock bottom.
 
 “Ahem, ahem. Excuse me. I got a little too worked up, didn’t I? It’s a habit of mine. Whether it turns out to be a good habit or a bad one depends on how I conduct myself from here on, I suppose.”
 
-To him, who had been pointlessly worrying over the book, the woman who had just delivered the speech offered a slightly sheepish cough and said as much.
+So said the woman who had been holding forth, with a slightly sheepish cough, to her listener, who had been pointlessly worrying over the book.
 
-It was a self-reflection that, even while regretting her own outburst, stood out for its peculiar optimism.
+It was a way of taking stock that, even as it reproached her own conduct, stood out for its peculiar optimism.
 
-There was a strength in how firmly she declared that good or ill depended on her own resolve going forward—an outlook easy enough to view favorably. —Though it was a deeply complicated sort of favor.
+There was a strength in how firmly she declared that good or ill depended on her own resolve going forward, and it was a likable way of thinking. —Though the liking in question was a very, very complicated one.
 
 “————”
 
 The person he glanced toward was a beautiful woman clad in a nun’s habit.
 
-Having introduced herself as a sister of the Church of the Divine Dragon, she had first held discussions with the Sage Council at the royal castle before visiting this Karsten villa in the Royal Capital.
+Introducing herself as a nun of the Church of the Divine Dragon, she had first held discussions with the Sage Council at the royal castle, and then visited this Karsten villa in the Royal Capital.
 
 The purpose of her visit was astonishing, and the shock of it had still not faded. Yet the shock she brought with her did not stop at the purpose of her visit.
 
-A nun with long golden hair and a strong-willed light dwelling in her red eyes. Her physical traits—and above all her name, having introduced herself as Filore—had dealt this aging body a shock fully equal to her errand.
+A nun with long golden hair and a strong-willed light dwelling in her red eyes. Her physical traits, and above all her name—the fact that she had introduced herself as Filore—had dealt this aging body a shock to match that of her errand.
 
-“…I hesitate to say this for fear of sounding self-conscious, but when you stare at me so intently like that, it makes me rather flustered. …I am flustered. Quite.”
+“…I hesitate to say this for fear of sounding full of myself, but when you stare at me so intently like that, it makes me rather flustered. …I am flustered. Quite.”
 
 “—My apologies. I was somewhat discourteous.”
 
@@ -106,11 +106,11 @@ His reply was a single word, yet it carried the tremor of a great boulder shifti
 
 At the deference woven into that tone, Wilhelm slowly shook his head.
 
-“Please, do not stand on such ceremony. It has been more than ten years since I served as Captain of the Royal Guard. I am merely an old relic, not to be compared with the man who leads the Kingdom’s knights today.”
+“Please, do not stand on such ceremony. It has been more than ten years since I served as Captain of the Royal Guard. I am merely an old relic, not to be compared with you, who lead the Kingdom’s knights today.”
 
 “An old relic? You jest.”
 
-Responding to Wilhelm’s remark, a faint smile surfaced on Marcos’s craggy face.
+As he passed that verdict on Wilhelm’s remark, a faint smile surfaced on Marcos’s craggy face.
 
 He seemed to take it for modesty, yet it was Wilhelm’s unvarnished assessment of himself. He strove to reclaim the keen edge of his former swordsmanship, yet the results he hoped for did not easily take root in an aging frame.
 
@@ -120,7 +120,7 @@ At this rate, he would fall far short of fulfilling the reason an old soldier st
 
 Naturally, only a warrior of the very first rank in the Kingdom was appointed Captain of the Royal Guard.
 
-Without intending any self-praise, just as Wilhelm had been, Marcos too possessed strength worthy of that station—indeed, Wilhelm judged him among the most formidable in the order’s history. Overshadowed though he was by Wilhelm, whose deeds drew endless talk, and by Reinhard, the strongest Sword Saint in history, the formidable strength of the current knights rested squarely on the might of the man who led them.
+Wilhelm had no intention of praising himself, but just as he had once been, Marcos too was a man of strength worthy of that station—indeed, Wilhelm judged him among the most formidable in the order’s history. He was overshadowed by Wilhelm, whose deeds merely made for outsized talk, and by Reinhard, the strongest Sword Saint in history, but the formidable strength of the current knights existed only because of the might of the man who led them.
 
 For that reason as well, Wilhelm regarded Marcos as the man best suited to the post among all the Captains in memory. Granted, the appraisal of a man who had abandoned his duties to put personal vengeance above loyalty would probably sound like worthless nonsense to him.
 
@@ -136,25 +136,25 @@ Namely—
 
 To Wilhelm’s confirmation, which left the subject unspoken, Marcos did not feign ignorance or ask what he meant.
 
-Whether that answer owed more to his character or his station was unclear, yet confirming that the Sage Council had tasted the same shock as himself drew a sigh from Wilhelm.
+Whether that answer owed more to his character or his station was unclear, yet confirming that the Sage Council must have tasted the same shock as he had drew a sigh from Wilhelm.
 
 “To bear the very same name as Filore Lugunica-sama, daughter of His Highness Ford Lugunica, younger brother to the King…”
 
-The murmur that spilled out alongside his sigh carried an emotion neither relief nor lament, leaving Wilhelm unable to sort out his own feelings. And as noted, that was not true of Wilhelm alone—it held for the Sage Council and everyone who had attended the talks at the royal castle.
+The murmur that spilled out alongside his sigh seemed to him to carry an emotion that was neither relief nor lament, leaving Wilhelm unable to sort out his own feelings. And as noted, that was not true of Wilhelm alone—it held for the Sage Council and everyone who had attended the talks at the royal castle.
 
-Filore Lugunica, who had vanished fifteen years ago—a girl possessing the same physical traits of the Lugunican royal line, and matching her even in name, had suddenly appeared out of nowhere.
+After all, Filore Lugunica had vanished fifteen years ago—and now a girl possessing the same physical traits of the Lugunican royal line as she had, and matching her even in name, had suddenly appeared out of nowhere.
 
 “————”
 
-Glancing sideways at Filore as she raised her seventh cup of tea to her lips to cover her idle hands, Wilhelm searched her profile for some vestige of the royal family in his memory.
+Glancing sideways at Filore as she raised her seventh cup of tea to her lips to cover for having nothing to do, Wilhelm searched her profile for some vestige of the royals he remembered.
 
-If one said it was there, it seemed to be; if one said it was not, that too passed muster—leaving only an ambiguous impression.
+If one said it was there, it was; if one said it was not, that would hold up too—it left only an ambiguous impression.
 
 To begin with, the princess had disappeared while she was still an infant, so how she might have grown had she survived remained purely a matter of imagination. —Yet if her lineage truly were what Wilhelm and the others suspected, it was a grave crisis capable of shaking the Kingdom to its foundations.
 
-It could imperil the very continuation of the Royal Selection—and depending on the Church of the Divine Dragon’s designs, it might even be called a seed of calamity capable of splitting the Kingdom in two.
+It could imperil the very continuation of the Royal Selection—and depending on the Church of the Divine Dragon’s designs, it might even be called a seed of calamity that could bring about the very division of the Kingdom.
 
-So grave that no one could imagine what that seed might sprout, or what flower it might bloom into.
+One so grave that no one could imagine what might sprout from that seed, or what sort of flower it would bring into bloom.
 
 Even so, there was one thing that could already be stated with certainty.
 
@@ -164,13 +164,13 @@ Two Royal Selection camps stood to be profoundly affected by Filore’s existenc
 
 Closing his eyes, Wilhelm thought of the master who had extended a saving hand to him.
 
-One of the Royal Selection candidates and a woman of rare brilliance who stood to inherit the Karsten dukedom, she was an irreplaceable benefactor to Wilhelm, who had spent his years hunting the White Whale, his wife’s killer. Yet gratitude alone was not why he still believed, without a flicker of doubt, that she was the one fit to rule.
+A Royal Selection candidate who had succeeded to the Karsten dukedom, and one of the most brilliant women in the Kingdom, she was an irreplaceable, great benefactor to Wilhelm, who had spent his years hunting the White Whale, his wife’s killer. Yet gratitude alone was not why he still believed, without a flicker of doubt, that she was the one fit to rule.
 
-Crusch’s bearing, her character, her way of being—those fierce, honed-blade ideals and that resolve were the very reason Wilhelm wished from the bottom of his heart to see her ascend the throne.
+Crusch’s bearing, her character, her way of being—those values and that demeanor, fiercely splendid as a finely honed sword, were the very reason Wilhelm wished from the bottom of his heart to see her ascend the throne.
 
 Even when she fell into the clutches of Gluttony and her *memories* were lost, it could not strip away the earnest nobility and unwavering sincerity at her core.
 
-That, he could believe, was the radiance of the soul she had been born with.
+That, he could believe, was the radiance of the very soul she had been born with.
 
 Thus, that a further calamity had befallen his master was Wilhelm’s deepest regret, a bitter ordeal that thrust upon him a helplessness fit to tear his body apart.
 
@@ -178,7 +178,7 @@ Yet to be able to regret one’s own failures, to lament one’s misjudgments an
 
 “—Ferris.”
 
-The name he spoke next was that of the devoted First Knight who, so far as Wilhelm knew, had spent the days since the Royal Selection began tormented by the sharpest regret and helplessness of all.
+The name he spoke next was that of the devoted First Knight who, so far as Wilhelm knew, had probably spent the days since the Royal Selection began tormented by the sharpest regret and helplessness of all.
 
 “————”
 
@@ -206,9 +206,9 @@ He must have tried to compose himself. Yet tracks of tears remained on Ferris’
 
 Seeing those slender shoulders slumped, the cat ears and tail that marked his demi-human atavism drooping in exhaustion, Wilhelm hesitated over what words to offer him.
 
-He could not ask anything so hollow as “What happened?” Then “It isn’t your fault”? What gall on earth would let him say such a thing? Worse still, if he were to say “It couldn’t be helped,” he would want to strike off his own head.
+He could not ask anything so disingenuous as “How did it go?” Then what about “It isn’t your fault”? What gall on earth would let him say such a thing? Worse still, if he were to say “It couldn’t be helped,” he would want to strike off his own head.
 
-There were no words he could say. Every conceivable phrase would become a blade to Ferris right now. Among them, the silence he chose was the least cruel blade, the one with the shortest edge.
+There were no words he could say. Every conceivable phrase would become a blade to Ferris right now. Among them, the silence he could choose was the least cruel blade, the one with the shortest edge.
 
 “I don’t mind how much time it took. I believe I understand the weight of the responsibility you have to carry. …Though I suppose that’s little more than cold comfort.”
 
@@ -216,7 +216,7 @@ There were no words he could say. Every conceivable phrase would become a blade 
 
 When Filore spoke in place of the silent Wilhelm, Ferris answered her.
 
-His usual playful, impish banter had vanished completely, and his faint smile held a fragility like spun sugar, as though it might crumble at a single touch.
+His usual playful, impish banter had vanished completely, and his feeble smile held a fragility like spun sugar, as though it might crumble at a single touch.
 
 Though she must have felt that keenly, Filore pressed on with her words.
 
@@ -224,7 +224,7 @@ As if trying to put off the moment when Ferris, on the verge of shattering, woul
 
 “Let me hear your answer. —Your own answer.”
 
-Gently holding out her hand, Filore fixed her red eyes on Ferris and asked. Meeting that gaze head-on, Ferris’s thin lips trembled.
+Gently holding out her hand, Filore fixed her red eyes on Ferris and asked. As he met that gaze head-on, Ferris’s thin lips trembled.
 
 Hesitation rose within him—yet it had no power to hold back the devotion of Blue—
 
@@ -268,9 +268,9 @@ Midway through their increasingly puzzled conversation, Otto fell silent, lost i
 
 Folding her arms and tapping her toe impatiently against the floor, Felt muttered in irritation.
 
-Beside Felt as she gazed out the window, Emilia gently pulled her head against her side and looked not toward the castle where Reinhard had gone, but toward Crusch’s manor in the same noble district.
+Beside Felt as she gazed out the window, Emilia gently pulled her head against her side and searched the view not for the castle where Reinhard had gone, but for Crusch’s manor in the same Noble District.
 
-She hadn’t been able to check on Crusch since they parted ways in Priestella. Her chest ached with guilt at not having brought back immediate good news from the Pleiades Watchtower. If, as Otto had overheard, the Church of the Divine Dragon could save Crusch—
+She hadn’t been able to check on Crusch since they parted ways in Priestella. Her chest ached with guilt at not having brought back from the Pleiades Watchtower any good news that could help right away. If, as Otto had overheard, the Church of the Divine Dragon could save Crusch—
 
 “It doesn’t have to be us at all. So…”
 
@@ -288,11 +288,11 @@ And then—
 
 “—Felt-sama.”
 
-Cutting across Felt’s words, Reinhard called her name briskly. At the sharp edge in his manner, Felt narrowed her red eyes and clicked her tongue. “Tch.”
+Cutting across Felt’s words, Reinhard tersely called her name. At the sharp edge in his manner, Felt narrowed her red eyes and clicked her tongue. “Tch.”
 
 “Fine, got it. I’m going to the castle. What about Big Sis Emilia and the rest?”
 
-“Otto’s report has been corroborated. Indeed, the Church of the Divine Dragon has gone to Crusch-sama’s manor. As for going there—”
+“Otto’s report has been corroborated. It does indeed seem that the Church of the Divine Dragon has headed to Crusch-sama’s manor. As for that side of things—”
 
 “We’ll go! I can’t just sit still!”
 
@@ -304,21 +304,21 @@ Of course, there was a good chance things would be too hectic and they’d be tu
 
 “Merely paying a visit should be fine. Leave this side to us. …Will we need to go to the castle later as well?”
 
-“Yes. You would do well to expect so. Felt-sama.”
+“Yes. It would be best to assume so. Felt-sama.”
 
 “I heard you, you don’t have to keep calling my name.”
 
-Snorting at Reinhard as he held out his arms, Felt hopped lightly up onto the windowsill, then glanced back before leaping into his embrace. “Big Sis Emilia.”
+Snorting at Reinhard as he held out a hand to her, Felt hopped lightly up onto the windowsill, then glanced back before leaping into his embrace. “Big Sis Emilia.”
 
 “The night before Priestella got wrecked, I promised Big Sis Crusch we’d talk more. So…”
 
 “—! Yes, leave it to me! I’ll make sure to tell Crusch-san that Felt-chan was reaaally worried about her!”
 
-“Hmph. Dunno about making friends with everybody in the Royal Selection, though.”
+“Hmph. Dunno about packing the place full of friends, though. The Royal Selection, I mean.”
 
 Shrugging at Emilia’s earnest promise, Felt jumped into Reinhard’s arms. Catching her reverently and adjusting his hold, Reinhard spared Emilia and Otto a single brief glance—and the very next instant, leaped again, soaring straight toward the castle.
 
-“Good grief, he’s in a league of his own. Let’s hurry over on our own two feet like normal people.”
+“Good grief, he’s in a league of his own. Let’s hurry over on our own two feet like human beings.”
 
 “If I tried really hard, maybe I could carry Otto-kun and go boing right over there…”
 
@@ -326,9 +326,9 @@ Shrugging at Emilia’s earnest promise, Felt jumped into Reinhard’s arms. Cat
 
 “Right!”
 
-Nodding at Otto’s urging, Emilia dashed out into the streets of the Royal Capital.
+Nodding at Otto’s urging, Emilia hurried as well, dashing out into the streets of the Royal Capital.
 
-Their destination was the Karsten manor—running even faster and more impatiently than before along the very road they had once hurried down in worry for Crusch and her people after they were ambushed on the way back from defeating the White Whale.
+Their destination was the Karsten manor—and they ran there even faster and more impatiently than before, along the very road they had once hurried down in worry for Crusch and her people after they were attacked and hurt on the way back from defeating the White Whale.
 
 And then—
 
@@ -336,13 +336,13 @@ And then—
 
 “—Ferris!”
 
-When Emilia arrived breathlessly at the scene and saw Ferris kneeling as if in prayer, she called out his name in a voice almost like a cry.
+When Emilia arrived breathlessly at the scene and saw Ferris kneeling as if in prayer, she called out his name before she knew it, in a voice like a scream.
 
-At Emilia’s voice, flaxen cat ears twitched, and Ferris timidly looked back.
+At Emilia’s voice, flaxen cat ears trembled, and Ferris timidly looked back.
 
 “…Emilia-sama?”
 
-“Yes, it’s me. I haven’t heard everything, just part of it. I’m sorry I took so long to get here.”
+“Yes, it’s me. I’ve heard what’s going on, though not all of it. I’m sorry I took so long to get here.”
 
 At Ferris’s feeble voice, a sharp ache of pity tightened deep in Emilia’s chest.
 
@@ -352,23 +352,23 @@ Wanting only to hold him here, Emilia wrapped her arms around his slender frame 
 
 “—I’ll get tears and snot on you.”
 
-“That’s nothing at all. I’m A-okay. Leaving Ferris alone over something like that would hurt much, much more.”
+“That’s nothing at all. I’m A-okay. Leaving you alone over something like that, Ferris, would hurt much, much more.”
 
 “—Ah.”
 
 Taking care not to squeeze too tightly, Emilia hoped the warmth of her body and her worry for Ferris—and for Crusch—would reach him.
 
-Behind Emilia and Ferris, stepping softly across the carpet, came Wilhelm, who had received them. When Emilia and Otto had arrived at the manor in a panic, Wilhelm had not turned them away at the gate, instead letting them straight inside.
+Behind Emilia and Ferris, treading firmly across the carpet, came Wilhelm, who had received them. When Emilia and Otto had arrived at the manor in a panic, Wilhelm had not turned them away at the gate, instead letting them straight inside.
 
-Glancing toward Wilhelm, Otto—who had arrived a step behind Emilia—asked quietly,
+Glancing toward Wilhelm, Otto—who had arrived a step behind Emilia—asked,
 
-“I realize I’m the one who came calling, but was this really all right? In this situation…”
+“I realize we’re the ones who came calling, but was this really all right? In this situation…”
 
 “It was my own decision, precisely because of this situation. Right now, having even one more person praying from the heart for Crusch-sama’s safety gives us strength.”
 
 “…True enough. On that front, Emilia-sama’s strength is considerable.”
 
-Otto and Wilhelm were exchanging some quiet words behind her, but none of it reached Emilia’s ears. Right now, she wanted to pour her whole soul into Ferris in her arms. Holding his frail, painfully trembling body, Emilia gently stroked his back.
+Otto and Wilhelm were exchanging words of some sort behind her, but none of it reached Emilia’s ears. Right now, she wanted to pour her whole soul into Ferris in her arms. Holding his frail, painfully trembling body, Emilia gently stroked his back.
 
 “Ferris, where is Crusch-san…?”
 
@@ -378,21 +378,21 @@ Otto and Wilhelm were exchanging some quiet words behind her, but none of it rea
 
 Held in her embrace, Ferris indicated with his gaze the door before which he had been kneeling in prayer—the room Emilia remembered as a bedchamber.
 
-Beyond a doubt, Crusch was lying in there, undergoing treatment.
+Almost certainly, that was the room where Crusch had been laid, and her treatment was taking place inside.
 
 And yet the reason Ferris was out here in the hall—
 
 “—It is said to be a closely guarded sacrament of the Church of the Divine Dragon.”
 
-Emilia was startled to hear the answer come from the towering figure standing as still as a statue in the corridor. Looking at him, she recognized the Captain of the Royal Guard whom she had seen several times at the royal castle.
+Emilia was startled to hear the answer come from the towering figure standing as still as a statue in the corridor. Looking at him, she recognized the Captain of the Royal Guard whom she had seen many times at the royal castle.
 
-Had the Captain of the Royal Guard rushed over out of worry for Crusch too? Maybe he was good friends with Ferris, and was here for his sake.
+Had the Captain of the Royal Guard rushed over out of worry for Crusch too? Maybe he was good friends with Ferris, and was here because of that bond.
 
 In any case—
 
-“A sacrament… Can that really save Crusch-san?”
+“A sacrament… And that can save Crusch-san?”
 
-“I-I don’t know… but, but there was no other way… b-because I’m, I’m so useless…!”
+“I-I don’t know… but, but there was no other way… b-because I, because I’m useless…!”
 
 “That’s not…!”
 
@@ -400,9 +400,9 @@ Not true—she wanted to shout it at the top of her lungs. In fact, the Emilia o
 
 Yet now she understood that blurting it out on impulse without thinking wouldn’t truly encourage or comfort Ferris.
 
-Ferris was amazing. He truly had a remarkably special, gentle power.
+Ferris was amazing. He had a truly, incredibly special, very gentle power.
 
-And yet Ferris couldn’t use that power Emilia respected from the bottom of her heart for the sake of Crusch, the person he cared for most. While he was shedding so many tears and trembling under a reality so genuinely painful, cruel, and helpless, she couldn’t just say that without thinking.
+And yet Ferris couldn’t use that power Emilia respected from the bottom of her heart for the sake of Crusch, the person he cared for most. While he was shedding so many tears and trembling under a reality so genuinely painful, cruel, and helpless, there was no way it could be all right to say that without thinking.
 
 “It’s okay, it’s okay.”
 
@@ -412,11 +412,11 @@ Because when she herself had felt ready to freeze from the helplessness of being
 
 “—Hang in there, Crusch-san.”
 
-Supporting Ferris as he let out muffled sobs and shook, Emilia prayed.
+Supporting Ferris as he sobbed and shook, Emilia prayed.
 
 Behind Emilia and Ferris as they stayed close and prayed for Crusch’s safety, she could sense Otto, Wilhelm, and the Captain of the Royal Guard praying too.
 
-Someone from the Church of the Divine Dragon—whose face and name she didn’t even know—was struggling on the other side of that door.
+Someone from the Church of the Divine Dragon—about whom she knew nothing, not even their face—was struggling on the other side of that door.
 
 To save Crusch, who had fought for the people and suffered such terrible wounds.
 
@@ -424,7 +424,7 @@ Wishing for their effort to reach her, she prayed, and prayed, and prayed—unti
 
 “—You may come in.”
 
-At the voice suddenly drifting from beyond the door, Emilia’s head snapped up as if startled awake.
+At the voice suddenly drifting from beyond the door, Emilia’s head snapped up as if on a spring.
 
 A woman’s utterly exhausted voice. At its words, Ferris jolted in Emilia’s arms and stared up at her face in disbelief.
 
@@ -438,7 +438,7 @@ Rising ahead of Ferris, Emilia lent him her arm to help him up. His slender knee
 
 Supporting Ferris by the shoulder, Emilia walked toward the door with him. And in place of Ferris, whose whole body wouldn’t stop shaking, she turned the doorknob.
 
-The door swung open with a soft sound, revealing the bedchamber beyond. On the bed set in the center of the room lay a single woman, and her figure—
+The door swung open with an audible sound, revealing the bedchamber beyond. On the bed set in the center of the room lay one woman, and her figure—
 
 “—Ah.”
 
@@ -448,9 +448,9 @@ Yet they didn’t. Unconsciously shaking off Emilia’s supporting hand, Ferris 
 
 “Crusch-sama… Crusch-sama… Crusch-samaaa…!”
 
-Listening to his strained, tearful voice calling his beloved master’s name over and over, Emilia too stepped into the center of the room and looked at Crusch, whom Ferris was gazing upon.
+Listening to his strained, tearful voice calling, over and over, the name of the one he held dear, Emilia too stepped into the center of the room and looked at Crusch, whom Ferris was gazing upon.
 
-Though she had been cared for every day through her long bedridden months, Crusch’s beauty had grown gaunt, her skin pale as an invalid’s. —Yet the wicked poison that had stretched like roots across her face, neck, and body was nowhere to be seen on any part of her visible skin.
+Though her daily care had never been neglected through all her long time confined to bed, Crusch’s beauty had grown gaunt, her skin pale as an invalid’s. —Yet the wicked poison that had stretched like roots across her face, neck, and body was nowhere to be seen on any part of her visible skin.
 
 “Prayers do reach their mark, you see.”
 
@@ -458,13 +458,13 @@ Though she had been cared for every day through her long bedridden months, Crusc
 
 Standing beside Ferris as he clung to the bed, Emilia turned around to see a golden-haired woman sitting on the floor on the far side of the bed with her legs stretched out.
 
-She was the member of the Church of the Divine Dragon who had performed the method to save Crusch. Breathing heavily with deep exhaustion and drenched in sweat across her brow, the woman nevertheless let her lips curve into a smile.
+She was the member of the Church of the Divine Dragon who had attempted the method to save Crusch. Breathing heavily with deep exhaustion, her brow drenched in sweat, the woman nevertheless let her lips curve into a smile.
 
 “The scripture says so as well: ‘The salvation of one is wrought by the prayers of ten thousand; to share is what makes the Dragon’s grace supreme.’”
 
 “—Thank you.”
 
-“Something like this is a piece of cake. …It was only to be expected.”
+“Something like this is a piece of cake. …It was only the natural thing to do.”
 
 The woman who had flashed a bold grin immediately composed her expression and corrected herself. Thanking her from the bottom of her heart for her efforts, Emilia crouched down and put an arm around Ferris’s shoulders.
 
@@ -486,19 +486,19 @@ With gratitude for everyone present in that room, Emilia let the corners of her 
 
 “————”
 
-Witnessing firsthand that the sacrament of the Church of the Divine Dragon had taken effect, Otto watched Ferris clinging to his master on the bed, and Emilia supporting him.
+Witnessing firsthand that the sacrament of the Church of the Divine Dragon had taken effect, Otto watched Ferris clinging to his master as she lay on the bed, and Emilia supporting him.
 
 “Crusch-sama, well done… oh, well done…”
 
-Beside him, Wilhelm too was overcome with emotion at the sight, his voice trembling.
+Wilhelm, witnessing that same sight, was overcome with emotion, his voice trembling.
 
-Even he, known as the Sword Devil and famed for his legendary swordsmanship, had suffered deeply and worn himself down over his inability to help his master through her agony.
+It was proof that even he, called the Sword Devil and famed for his legendary swordsmanship, had been aching inside and steadily wearing down his heart over his inability to help his master through her agony.
 
 It could not be compared to Ferris, her First Knight who had devoted years of loyalty to her, yet one could plainly see relief and gratitude soaking into Wilhelm’s chest.
 
 And to no small degree, Otto felt the very same.
 
-Just moments ago, as he had happened to reflect upon with Reinhard, the shock of Priscilla’s death had weighed on Otto too. Knowing that, he felt genuine relief that Crusch, who had suffered such grievous wounds in the battle at the Water Gate City, had been saved.
+As he had happened to reflect on with Reinhard just before this, the shock brought by Priscilla’s death had struck Otto too. That being so, he also felt genuine relief that Crusch, who had suffered such grievous wounds in the battle at the Water Gate City, had been saved.
 
 Thank goodness. Truly, thank goodness.
 

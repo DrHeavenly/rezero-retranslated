@@ -22,7 +22,7 @@ Right, it was nothing at all. Nobody could stop them in their tracks.
 
 With that declaration to settle both herself and him, Felt broke through that thin film of resistance and stepped forward.
 
-Her knight—Reinhard—nodded and pushed the door open. Beyond it, just as always, the chamber was packed with the presence of a great many people and filled with an eerie tension.
+When she showed her face beyond the door that her nodding knight—Reinhard—had opened, the place was, just as always, packed with the presence of a great many people and filled with an extraordinary tension.
 
 It was a space where all manner of wills collided in a messy tangle, trading blows through gazes and words; yet the instant Felt stepped inside, those scattered wills involuntarily snapped into alignment.
 
@@ -34,7 +34,7 @@ Regardless of the Royal Selection, that was simply Felt’s knack for getting by
 
 In fact, that ingrained habit had served her well even after becoming a Royal Selection candidate.
 
-After all, she was swamped with occasions to meet far more people than she ever had in the slums and see through their motives. If she had been forced to build that sense of judgment from scratch, there was no telling how much grief it would have cost her.
+After all, she was swamped with occasions on which she met incomparably more people than in her slum days and had to discern what they were after. If she had been rebuilding that sense of values from scratch, there was no telling how much grief it would have cost her.
 
 Though—
 
@@ -44,29 +44,29 @@ Emilia, who—despite being a fellow Royal Selection candidate—maintained an a
 
 Felt figured that behind Emilia’s ability to stay that way lay the extraordinary toil of her knight, Natsuki Subaru, and Otto and the others who had accompanied her this time as well.
 
-At the same time, however, Felt’s assessment was that neither the Royal Selection nor the environment surrounding it was gentle enough for someone to get by purely on being sheltered at every turn. In her own way, Emilia possessed a solid eye for people and the intuition to sense their designs.
+At the same time, however, Felt’s assessment was that neither the Royal Selection nor the environment surrounding it was gentle enough for someone to get by purely on being sheltered at every turn. For all that she was like that, Emilia too possessed a solid eye for people and the intuition to sense their designs.
 
-And she still chose to act like that on top of it, which made things awkward for Felt in all sorts of ways.
+And she still acted like that on top of it, which made things awkward for Felt in all sorts of ways.
 
 “Ended up lettin’ her make friends with me, too.”
 
 Looking back on the decision she had just made, Felt let out a deep sigh.
 
-She didn’t regret accepting Emilia’s offer, yet she also felt her view of the road ahead had grown murky all over again. Not that she had ever intended to rely on dirty tricks or underhanded schemes, mind you, but there was no denying it was easier to make ruthless decisions when rival camps were clashing sparks head-on.
+She didn’t regret accepting Emilia’s offer, yet she also felt her view of the road ahead had grown murky all over again. Not that she had ever had the slightest intention of relying on dirty tricks or underhanded schemes, mind you, but there was no denying it was easier to make decisions without pulling punches when they were rival camps going at it with sparks flying.
 
-If the other side held one-sided goodwill toward you, only they stood at a disadvantage.
+If it were only the other side holding one-sided goodwill toward you, the disadvantage would be theirs alone.
 
-Felt suspected that very thing had been Anastasia’s core strategy—her true aim in inviting the other camps to Priestella. —Though unfortunately for her, that calculation seemed to have been shattered by the turn of events of becoming friends with Emilia after the Royal Selection.
+Felt suspected that very thing had been Anastasia’s core strategy—her true aim in inviting the other camps to Priestella. —Though unfortunately for her, that calculation seemed to have been shattered by the way things had gone, with her set to become friends with Emilia after the Royal Selection.
 
 At any rate—
 
-“Fine by me, I don’t hate it. Been a while since I’ve had appraising stares aimed straight at me.”
+“Fine by me, I don’t hate it. Been a while since I’ve had appraising stares aimed at me personally.”
 
 Without a trace of bravado, Felt crooked the corner of her mouth and took in the attention fixed upon her.
 
 In the throne room she had entered—the very place where the start of the Royal Selection had been declared—numerous officials of Lugunica Castle were gathered, including the Sage Council, who stood at the heart of the Kingdom’s governance.
 
-She had exchanged words with them only days ago when reporting on the Augria Sand Dunes and the Pleiades Watchtower—and on the track record of Meili Portroute, who had sold her own worth by offering to guide the way to the Sage’s tower—yet the atmosphere today was unmistakably different.
+She had exchanged words with them the other day when reporting on the Augria Sand Dunes and the Pleiades Watchtower—and on the track record of Meili Portroute, who had sold her own worth by offering to guide the way to the Sage’s tower—yet the atmosphere today was unmistakably different.
 
 Directed at Felt were the stares reserved for a heretic or an outsider—just like when she had first attended the Royal Selection and picked a fight with everyone in the room.
 
@@ -90,13 +90,13 @@ Indeed, even when Felt opened by speaking up to seize the initiative, neither of
 
 “Rumors, huh? What kinda rumors are goin’ around about me?”
 
-“Small and adorable yet commanding and grand, bold enough not to yield a single step to anyone, a real tomboy… word is that the gap in your charm is enough to make a person dizzyyy.”
+“Small and adorable yet commanding and grand, bold enough not to yield a single step to anyone, a real tomboy… word is that the gap between your charms is enough to make a person dizzyyy.”
 
 “Now that’s a rumor I sure didn’t ask for…”
 
 At Felt’s weary reply, the woman giggled in a sultry tone.
 
-Clad in attire as deep a crimson as ripe fruit, with a matching hat perched at a tilt over her lovely face, her dress and bearing suggested a scribe from somewhere, or perhaps a lady-in-waiting to some noble personage. Yet the combination of her forwardness in closing the distance and her languid, sleepy red eyes made her somehow impossible to pin down.
+Clad in attire as deep a crimson as ripe fruit, with a matching hat perched at a tilt over her lovely face, she had the dress and bearing of a scribe from somewhere, or perhaps a lady-in-waiting to some noble personage. Yet the combination of her forwardness in closing the distance and her languid, sleepy red eyes made her somehow impossible to pin down.
 
 To put it plainly, she gave the impression of someone who would not be dealt with easily—
 
@@ -106,7 +106,7 @@ Standing beside the woman, the handsome young man chided his companion’s manne
 
 Sure enough, at his reprimand, the woman called Sakura merely smiled with a “Hmm,” and said,
 
-“Even you’re gonna make me out to be the villain, Tiga-chan? I’m already in a tough spot thanks to that girl’s selfishness, and now my only ally says that to me—I’m crushed, you knooow.”
+“Even you’re going to make me out to be the villain like that, Tiga-chaaan? I’m already in a tough spot thanks to that girl’s selfishness, and now my only ally says that to me—I’m crushed, you knooow.”
 
 “Then all the more reason not to make more enemies. First impressions drag on for a long time. Especially right now, when we’re hardly welcome here… right?”
 
@@ -158,7 +158,7 @@ Since Otto was the actual source of the tip that the castle’s talks with the C
 
 In any case—
 
-“—The Church of the Divine Dragon, huh. I don’t like the sound of that.”
+“—It bein’ the Church of the Divine Dragon, that’s what’s no good.”
 
 “Oh myyy, do you dislike the Church too, Felt-chan? I’d like to think our activities have had a positive impact on the slums as well, you knooow.”
 
@@ -174,7 +174,7 @@ True, Crusch was a rival camp, yet the reason she had fallen into her current st
 
 After all—
 
-“—Duchess Crusch Karsten declared before the Royal Selection that she would sever the covenant sworn with the Dragon and break free from the sheltered complacency of its protection.”
+“—Duchess Crusch Karsten declared at the Royal Selection assembly that she would sever the covenant sworn with the Dragon and break free from the sheltered complacency of its protection.”
 
 “————”
 
@@ -194,7 +194,7 @@ Yet—
 
 “—Ferris.”
 
-Lowering his eyes slightly, Reinhard spoke the name of his friend—Crusch’s First Knight, bearer of the title Blue, who was even now in the midst of torment.
+Lowering his eyes slightly, Reinhard spoke the name of his friend—the bearer of the title Blue, and First Knight to Crusch, who was even now in the midst of her suffering.
 
 Felt herself had seen, when visiting Crusch’s sickbed, how gaunt his lovely face—easily mistaken for that of a fair young woman—had grown as he suffered and gasped beside his mistress. She had heard nothing of Crusch’s condition improving since then. Which meant his state of mind must be just the same.
 
@@ -210,7 +210,7 @@ His cherished liege, burning endlessly in a hell of venomous flame. If offered a
 
 She understood the logic, and she understood the reason behind it. Accepting it in her gut was another matter entirely.
 
-Having joined the Royal Selection, Felt meant to keep fighting to win. Yet if Priscilla had died in the recent events in the Empire, and Crusch were to drop out over this, that was nothing like the way Felt wanted the contest settled.
+Having joined the Royal Selection, Felt meant to keep fighting to win. Yet with Priscilla having died in the recent events in the Empire, if Crusch were now to drop out over this, that was nothing like the way Felt wanted the contest settled.
 
 If that was how it was going to be decided, how was it any different from Reinhard going on a rampage and rendering every other Royal Selection candidate unfit to continue?
 
@@ -240,7 +240,7 @@ And yet, there had to be a reason why Felt alone had been summoned here.
 
 Felt’s voice dropped and trailed slightly in that second half—her view of Divine Dragon Volcanica, whom the Church of the Divine Dragon so grandly revered, had just been turned on its head not long ago.
 
-“After all, when I tagged along with Meili to the Pleiades Watchtower, I ended up watchin’ Reinhard go at it up close with that empty-headed Dragon…”
+“After all, when I tagged along with Meili to the Pleiades Watchtower, I got stuck watchin’ from up close while Reinhard went at it with that empty-headed Dragon…”
 
 The battle between the Sword Saint and the Divine Dragon had supposedly taken place under conditions where neither could bring their full strength to bear, and yet it had been a cataclysmic clash like the end of the world. Having witnessed that fight, Felt knew the Divine Dragon was in no state that bore any resemblance to the majesty spoken of in legend—yet if asked to recount the details, she would be at a loss for what to say.
 
@@ -254,7 +254,7 @@ In response to Felt’s misgivings, however, Tiga merely shrugged his shoulders.
 
 “Huh…?”
 
-At Tiga’s answer, delivered with knitted brows and a troubled expression, Felt couldn’t help letting out a low groan.
+At Tiga’s answer, delivered with knitted brows and a troubled expression, Felt couldn’t help letting out a low growl.
 
 The statement made no sense. She had understood the sequence of events to be that the Church of the Divine Dragon possessed a means to restore victims of the Witch Cult, had declared they would save Crusch with it, and had contacted the royal castle. Yet what Tiga had just said knocked the legs right out from under that premise.
 
@@ -272,7 +272,7 @@ If that was the truth, then the Church of the Divine Dragon apparently had some 
 
 Even so—
 
-“That still doesn’t explain why I was called here.”
+“In the end, that still doesn’t explain why I got called here.”
 
 “Hmm. On that point, we ourselves have been greatly perplexed. As Knight Reinhard happened to be present, we asked that you come as well, Felt-sama. After all, regarding the matter we face, you are a concerned party.”
 
@@ -286,11 +286,11 @@ The move by the Church of the Divine Dragon with Crusch’s future hanging in th
 
 That reason was—
 
-“The individual from the Church of the Divine Dragon who contacted us alone, of whom we have been speaking… is a young woman with lovely golden hair and red eyes. Moreover…”
+“The individual from the Church of the Divine Dragon who approached us unaccompanied, of whom we have been speaking… is a woman with beautiful golden hair and red eyes. Moreover…”
 
 Felt did not interrupt Miklotov’s words.
 
-The features relayed to her with such unmistakable weight—Felt was not so slow on the uptake that she couldn’t guess what they meant.
+The features relayed to her with such unmistakable weight—Felt liked to think she was not so slow on the uptake that she couldn’t guess what they meant.
 
 Watching Felt’s reaction, Miklotov spoke the rest of his explanation.
 
@@ -300,15 +300,15 @@ Watching Felt’s reaction, Miklotov spoke the rest of his explanation.
 
 —Filore Lugunica, daughter of the King’s younger brother, Ford Lugunica.
 
-The weight carried by that name and existence was immense for the Kingdom of Lugunica, yet for Felt above all, it carried a massive, overwhelming meaning.
+The meaning carried by that name and existence was great for the Kingdom of Lugunica as well, yet for Felt above all, it carried a great, great meaning.
 
-After all, behind Felt’s having been dragged into the Royal Selection—at least as much as her having made the insignia set with a Dragon Jewel shine, the qualification to participate—lay the suspicion that Felt herself might be that vanished Filore.
+After all, behind Felt’s having been dragged into the Royal Selection—at least as much as her having made the insignia set with a dragon jewel shine, the qualification to participate—lay the suspicion that Felt herself might be that vanished Filore.
 
 Indeed, the infant Filore had disappeared fifteen years ago.
 
 The age matched Felt’s, and Felt’s hair and eye colors matched the traits seen in the Lugunica royal family. Of course, Felt had never once thought of herself as a member of royalty, nor had she ever tried to exploit the notion. —Yet neither was she selfish enough to completely ignore what possibility those around her were hoping to see in her.
 
-Many in the Kingdom of Lugunica saw in Felt the possibility of a surviving royal.
+Many in the Kingdom of Lugunica saw in Felt the possibility of the vanished royal.
 
 No matter how Felt saw herself, it was human nature not to budge from the hopes and longing invested in that possibility. And never mind a framework as broad as the Kingdom’s citizenry—even the officials present on the day the Royal Selection had been declared, even Reinhard himself, had harbored a sliver of that hope.
 
@@ -336,11 +336,11 @@ The unmistakable agitation that had sprouted within Felt was what had kept her f
 
 When Reinhard had first brought her to the Royal Selection, Felt—having been hauled out of the Loot House and kept confined in his manor—had been able to feel nothing but fierce defiance and hostility. In the end, swept along by events that included Old Man Rom bursting in, she had ended up deciding to join the Royal Selection; yet the reason Reinhard had brought Felt there and backed her as a candidate in the first place must have been that suspicion of her being a royal survivor—the very foundation that had just been shaken to its core.
 
-And now it had been denied. —No, not denied; it had only ever been a suspicion. On top of that, Felt herself had mocked that possibility and trampled all over it up until now.
+And now it had been denied. —No, not denied; strictly speaking, it was still a matter of suspicion. On top of that, Felt herself had mocked that possibility and trampled all over it up until now.
 
 Even so, the moment it was actually denied right in front of her, an undeniable tremor shook her chest. Not because she had wanted to be royalty.
 
-It was disappointment—over an unavoidable failing on her part that betrayed the expectations of those who had hoped Felt was of royal blood.
+It was disappointment at betraying the expectations of those who had hoped Felt was of royal blood, through a failing she could do nothing about.
 
 “…Pathetic.”
 
@@ -356,9 +356,9 @@ No matter what expression Reinhard might be wearing there—
 
 Steeling herself as she looked up, Felt met a pair of eyes holding the clear blue sky, gazing straight back at her—without a trace of unease or agitation. Still less any hint of disappointment or dismay.
 
-All that dwelt there was a vast, unshakable trust in Felt, and nothing else.
+All that dwelt there was a trust in Felt so vast as to be majestic, and nothing else.
 
-“…What kind of look is that, huh?”
+“…What the hell kinda look is that in your eyes, huh?”
 
 “For my part, I believe I hold an unshakable loyalty to you, Felt-sama.”
 
@@ -372,7 +372,7 @@ She had already known that, yet she had needed a push to plant her feet and own 
 
 Vexed, yes—but not a bad kind of vexed. Not that she would ever tell Reinhard that.
 
-It was right after Felt had made that clean break within herself.
+It was right after Felt had firmly settled the matter within herself like that.
 
 “—Knight Marcos Gildark has returned.”
 
@@ -406,19 +406,19 @@ No sooner had she taken her first step than she spotted Sakura waving at her. He
 
 She halted mid-stride with her weight pitched onto her front foot, and after a beat tried to turn her back and bolt.
 
-“Filore, everybody already knows, so be good and come on over.”
+“Filore, everybody’s already on to you, so be good and come on over.”
 
 “Guh—not just Sakura, Tiga too…”
 
 “Of course we came. Honestly, you really went and pulled a stunt on us.”
 
-At Tiga’s call, delivered with an exasperated shrug, Filore—half-turned away—winced, though she seemed to realize the jig was up.
+At Tiga’s call, delivered with an exasperated shrug, Filore—half-turned away—winced, though it seemed she had resigned herself.
 
 Giving up on fleeing backward, she shuffled over with her shoulders slumped, took a deep breath in front of Tiga and Sakura—clearly familiar faces to her—and then—
 
-“To devote our prayers for the people of the Kingdom is the true calling of the Church of the Divine Dragon; I merely followed our doctrine! How’s that?”
+“To devote ourselves to prayer for the people of the Kingdom is the true calling of the Church of the Divine Dragon; I merely followed our doctrine! How’s that?”
 
-“How’s what…”
+“Never mind ‘how’s that’…”
 
 “I don’t think you’re getting out of a scolding and a lectureee.”
 
@@ -426,13 +426,13 @@ Giving up on fleeing backward, she shuffled over with her shoulders slumped, too
 
 Right after puffing out her chest and declaring herself boldly, her bravado crumbled. Watching the nun—Filore—let out a shriek-like cry and clutch her head, Felt couldn’t help raising an eyebrow.
 
-She was a girl whose whole vibe was miles away from her first impression at a glance.
+She was a girl with quite a different air from the first impression she gave at a glance.
 
 And besides—
 
 “She’s way taller than me. Is that the difference from livin’ in luxury as a kid?”
 
-“Hold on—luxury? Did you just say luxury, about me? If so, that is a grave mistake! The motto of the Church of the Divine Dragon is the spirit of charity! Nearly all of the Church’s mercy and charity goes outward, not inward. Which means…”
+“Hold on—luxury? Did you just say luxury, about me? If so, that is a grave mistake! The motto of the Church of the Divine Dragon is the spirit of charity! The greater part of the Church’s spirit of mercy and charity is directed outward, not inward. Which means…”
 
 “Which means?”
 
@@ -444,9 +444,9 @@ Fixing her with the look of someone dealing with a troublesome little sister, he
 
 “Don’t go shouting our dirty laundry at the top of your lungs. We’ve managed to keep that secret hidden from the heart of the country all this time. You’re not planning to spill everything else at this rate, are you?”
 
-“O-Of course not! Do you two really think I’m that loose-lipped—”
+“O-Of course not! Do you two really think I’m that loose-lipped…”
 
-“Then whaaat about the sacrament?”
+“Theeen what about the sacrameeent?”
 
 “————”
 
@@ -454,7 +454,7 @@ The sound of Filore gulping at that accusation rang out remarkably loud across t
 
 With Tiga and Sakura peering into her face from either side, Filore’s mouth opened and shut silently for a moment before she muttered,
 
-“…I-I cleared the room first.”
+“…I-I did clear the room, you know.”
 
 ““Haaah…””
 
@@ -476,25 +476,25 @@ Called by name and questioned, Marcos kept his stern countenance as he answered,
 
 “Witnessed it, meanin’…”
 
-“—The wicked flame lodged within Duchess Crusch Karsten’s body has had its lifeblood severed and lost its hold.”
+“—The wicked flame lodged within Duchess Crusch Karsten’s body has had its lifeline severed and lost its hold.”
 
 At Marcos’s report, an unnameable emotion stiffened Felt’s cheeks.
 
 Crusch had been saved—that was cause for gladness. Yet she had been saved by the Church of the Divine Dragon—and that was nothing one could celebrate wholeheartedly.
 
-Still, just as she had braced herself to accept moments before, only those directly involved had the right to make that choice.
+Still, just as she had braced herself to accept moments before, only those directly involved had been able to make that choice.
 
 “—Hmm, is that so.”
 
 Accepting a similarly tangled sentiment with the grace of his years, Miklotov glanced toward Filore to gauge her demeanor. As Filore raised her face to meet his gaze, Miklotov stroked his long beard and continued with a “Now then.”
 
-“There are a great many matters we must discuss. Naturally, there is the sacrament Miss Filore has just demonstrated, and above all else…”
+“There are a great many matters we must discuss. Naturally, there is the sacrament Miss Filore has so kindly demonstrated, and above all else…”
 
 “—? Was there something else?”
 
 Tilting her head, Filore furrowed her brows as though she hadn’t the slightest inkling of what Miklotov had left unsaid.
 
-Filore’s reaction aside, Miklotov’s hesitation to speak the next part aloud was almost certainly out of consideration for Felt, standing right there in the room.
+Filore’s reaction aside, Miklotov’s hesitation to speak the next part aloud was probably out of consideration for Felt, standing right there in the room.
 
 Yet—
 
@@ -516,4 +516,4 @@ Then, shrugging at everyone in the room whose eyes had gone wide at what she had
 
 Where Felt pointed with a raised thumb stood Filore, cupping what she had caught in both hands—and within those palms, the insignia she had caught was shining brilliantly.
 
-It was, beyond a shadow of a doubt, the mark of a maiden chosen by the Dragon Jewel. —A vivid glimmer of light, blessing the existence of a sixth maiden acknowledged by the Dragon Jewel.
+It was, beyond a shadow of a doubt, the mark of a maiden chosen by the dragon jewel. —A vivid glimmer of light, blessing the existence of a sixth maiden acknowledged by the dragon jewel.

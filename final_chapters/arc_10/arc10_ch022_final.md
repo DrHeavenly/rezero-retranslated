@@ -2,9 +2,9 @@
 
 —At the very same hour that Natsuki Subaru was being told in the Six Tongues’ hideout of the colossal peril afflicting the Kingdom of Lugunica, a scene unfolded in the Commercial District of the Royal Capital.
 
-“—By whatever means they used, the enemy has already laid hands on the Dragon Stone and seized full authority. That is the situation the royal castle now finds itself in. I’ve filled in the missing holes in the intelligence with my own guesswork, mind, yet I doubt I’m far off the mark.”
+“—By whatever means they used, the enemy has already laid hands on the Dragon Stone and seized full authority. That is the situation the royal castle now finds itself in. I’ve filled in the gaps in the intelligence with my own guesswork, mind, but I doubt I’m far off the mark.”
 
-“…Indeed. That also explains why we’re being hounded right now. At the very least, we should assume the royal castle’s chain of command has been completely co-opted.”
+“…Indeed. That also explains why we’re being hounded right now. At the very least, we should assume the royal castle’s chain of command has been seized.”
 
 “————”
 
@@ -18,7 +18,7 @@ Shaking his head side to side, Garfiel confessed his all-too-honest feelings. St
 
 To speak plainly, Otto’s own head was spinning with confusion and bewilderment just the same. The only difference lay in their roles within the camp: Otto simply wasn’t allowed the luxury of letting his mind shut down.
 
-In the cornered predicament they had just faced, Garfiel had done his part thoroughly. —No, not just Garfiel. Every one of them had pulled together and given everything they had.
+Cornered as they now were, Garfiel had done his part to the full. —No, not just Garfiel. This was the result of every one of them pulling together and giving everything they had.
 
 The only one who had failed to play his part was Otto himself, pathetically stripped of his own weapon.
 
@@ -50,7 +50,7 @@ Whether what he had been about to say was a question or a deduction, he bit it b
 
 However—
 
-“—That anger is not directed at Reinhard, is it, but at my wife.”
+“—That anger, I expect, is directed not at Reinhard but at my wife.”
 
 In place of Otto, who had fallen silent, the elderly swordsman who had just opened the door—Wilhelm—seized the thread in a voice heavy with certainty.
 
@@ -58,11 +58,11 @@ Entering the room, Wilhelm had Rem and a short-haired older man with him. Lettin
 
 “Conwood, I’m sorry to impose on you like this. You have my deepest gratitude for sheltering us.”
 
-“Hah! Being thanked so meekly by Wilhelm Trias-san himself, the very incarnation of high-handedness and pigheadedness—it might just rain tomorrow.”
+“Hah! Being thanked so meekly by the Wilhelm Trias-san who used to be high-handedness and willfulness incarnate—it might just rain tomorrow.”
 
 “Come now…”
 
-“I’m joking. —Besides, it’s only natural. It’s the most natural thing in the world, Wilhelm. Lending you my strength isn’t something that calls for thanks—it’s simply a given.”
+“I’m joking. —Besides, it’s only natural. It’s only natural, Wilhelm. Me lending you my strength isn’t something that calls for thanks. It’s only natural.”
 
 “————”
 
@@ -78,7 +78,7 @@ As if amused by that reaction from his old acquaintance, the man’s face soften
 
 With that, the man clapped Wilhelm on the shoulder, stepped back out, and closed the door behind him. Watching his back disappear behind the wood, Otto called out, “Rem-san.”
 
-The place Wilhelm had guided them to was a private back room of a tavern offered as a hideout. While Otto and the others had been piecing together the situation in here, Rem had been in another room.
+The place Wilhelm had guided them to was a private room in a tavern, offered to them as a refuge. While Otto and the others had been going over the situation in here, Rem had been in another room.
 
 The reason for that was—
 
@@ -92,19 +92,19 @@ The reason for that was—
 
 “—I suppose we’ve just finished confirming where things stand.”
 
-So saying, Otto turned his pale-blue eyes toward the back of the room in answer to the tense-faced Rem.
+So Otto answered Rem, whose face was tense, her pale-blue eyes turned toward the back of the room.
 
-Following her gaze, seated in the private room—yet still towering higher than Otto or Wilhelm even while sitting—was a hulking figure.
+At the end of her gaze was a hulking figure who, though settled in one of the private room’s seats, still held his head higher than Otto or Wilhelm.
 
 A bald head, sun-bronzed skin, a giant of an old man—his name was—
 
-“—Valga Cromwell. One of the chief architects who widened the Kingdom’s civil war of old.”
+“—Valga Cromwell. One of those chiefly responsible for escalating the Kingdom’s civil war of old.”
 
 “…Unfortunately, I haven’t the faintest idea who you’re talking about. I’m Old Man Rom, nothing more than a big old geezer who used to live in the slums.”
 
 “How shameless can you be? What happened to the scar I carved across your chest? Are you hiding it beneath that grand thicket of white chest hair?”
 
-“Makes even less sense to me now. Not my place to say, but getting old is a sorry business. Even the famed Sword Demon’s wits can’t outrun his years, eh?”
+“Now I follow you even less. It’s not me we’re talking about, but getting old is a sorry business. Even the famed Sword Demon’s wits can’t outrun his years, eh?”
 
 “You bastard—”
 
@@ -112,7 +112,7 @@ A bald head, sun-bronzed skin, a giant of an old man—his name was—
 
 Stepping cleanly between the two glaring men, Rem fixed each of them in turn with a sharp stare. Beneath her stern gaze, Wilhelm bowed his head, and the hulking figure—the old giant who called himself Old Man Rom—cleared his throat and yielded to her as well.
 
-Grateful as he was for Rem’s judgment in stepping in to mediate, Otto couldn’t help feeling a certain understanding toward the bitter exchange between the two.
+Grateful as he was for Rem’s judgment in stepping in to mediate, Otto couldn’t help feeling that the hostile exchange between the two made a certain kind of sense.
 
 —Otto, too, was a citizen of this Dragonfriend Kingdom of Lugunica.
 
@@ -130,7 +130,7 @@ Be that as it may—
 
 “Made to disappear just like that… surely not…”
 
-“You have to plan for the worst possibility. Shy away from it and flee into optimism, and there’s no law saying the enemy will go easy on you for it. …All the more so now that Miklotov is dead.”
+“You have to plan for the worst possibility. You can shy away from it and flee into optimism, but there’s no law saying the enemy will go easy on you for it. …All the more so now that Miklotov is dead.”
 
 Rem fell speechless at Old Man Rom’s grim assessment, yet Otto was entirely of the same mind.
 
@@ -142,11 +142,11 @@ At that point, Garfiel, still seated against the wall, raised a hand lightly tow
 
 “My skill fell short back there, and for that I apologize. Without catching him off guard by slashing straight through you as well, I could not have made my blade reach Reinhard.”
 
-“That one? I braced myself and took it on purpose, so don’t sweat it. That cut’s already pretty much closed up anyway. …The Sword Saint’s chop, though—that one ain’t even close to healin’ yet.”
+“That one? I was braced for it when I took it, so don’t sweat it. That cut’s already pretty much closed up anyway. …The Sword Saint’s chop, though—that one ain’t even close to healin’ yet.”
 
 “————”
 
-“Forget that—what’ve ya been up to, Wilhelm-san? Sounds like my Cap’n and your Duchess are runnin’ together, or what?”
+“Forget that—what’ve ya been up to, Wilhelm-san? Sounds like our Cap’n and your Duchess are on the run together, but…”
 
 “Indeed. Allow me to tell you what happened on my end.”
 
@@ -168,7 +168,7 @@ Yet if Crusch had deliberately timed her departure for Wilhelm’s absence, it h
 
 Still, given what that had resulted in, it was impossible to fault the Sword Demon for blaming himself.
 
-“Naturally, it was unthinkable that Crusch-sama would commit such an outrage. I went straight to the royal castle and appealed to my old acquaintance, Lord Bordeaux Zellgef. Yet not only did he refuse to hear me out, on my way back I was set upon by soldiers. That was when—”
+“Naturally, it was unthinkable that Crusch-sama would commit such an outrage. I went straight to the royal castle and appealed to my old acquaintance, Lord Bordeaux Zellgef. Yet not only did he refuse to hear me out, on my way back I ended up pursued by soldiers. That was when—”
 
 “—I called out to him. To tell the truth, it was a bitter choice to make.”
 
@@ -180,7 +180,7 @@ Unquenchable anger and old bad blood couldn’t help but lace their words with v
 
 Watching Rem crisply chide the two men out of the corner of his eye, Otto felt the pieces of how they had joined forces—and how Wilhelm had come to meet up with them—fall cleanly into place.
 
-“In that case, what about your end, Rom-san? You seem to have been remarkably well-prepared, or at least awfully quick to react.”
+“In that case, what about your end, Rom-san? You seem to have been remarkably well-prepared, or rather, awfully quick to make your decision.”
 
 “Can’t blame you for being suspicious, but I only moved at the last second—no different from you lot. What tipped me off was my nose… Always had a sharp instinct for danger creeping up. It’d gone rusty for a while, sure, but all the commotion lately seems to have scraped the rust right off.”
 
@@ -190,7 +190,7 @@ Rolling his broad shoulders, Old Man Rom answered evenly, and Otto did not press
 
 Strictly speaking, they were only facing the same direction for the moment; by position, they belonged to rival camps. Keeping one’s cards hidden was only natural, and fault-finding over it would be small-minded.
 
-At the very least, Old Man Rom’s actions had pulled Otto and the others out of a crisis. Right now, weighing those actions mattered far more than suspecting his true motives.
+At the very least, Old Man Rom’s actions had pulled Otto and the others out of a crisis. For now, those actions ought to be given more weight than any suspicion of his true motives.
 
 “Frightening young fellow, aren’t you. Your eyes aren’t smiling at all.”
 
@@ -204,31 +204,31 @@ Having replied with a shrug, Otto immediately reproached himself for saying too 
 
 Keeping a thought in one’s head was one thing; speaking it aloud was the same as drawing a weapon. Pull a blade out of nowhere while standing face-to-face with someone, and you couldn’t complain if you ended up skewered for it.
 
-Clearly, having his Divine Protection of Soul Language outmatched was weighing on him more than he realized. He had lectured himself like a mantra about how dangerous it was to anchor his identity to a Divine Protection, yet lately he had leaned on it far too heavily. Now the bill had come due.
+Clearly, having his Divine Protection of Soul Language outmatched was weighing on him more than he realized. He had told himself over and over, like a curse, how dangerous it was to anchor his identity to a Divine Protection, yet lately he had leaned on it far too heavily. Now the bill had come due.
 
 “—In any case, all of us here stand in the same position. Our masters have been unjustly slandered, and the royal castle is turning a blind eye… no, actively leading the charge. Their goal is to eliminate the Royal Selection candidates, destroy the very rules of the Royal Selection, and seize control of the Kingdom.”
 
-“And for that, Emilia-san and that person are both being spoken ill of… as well as the people Wilhelm-san and Rom-san support, is it not?”
+“And for that, Emilia-san and that person are both being spoken ill of… and so are the people Wilhelm-san and Rom-san support, are they not?”
 
 “Emilia-sama, Felt-sama, the Duchess… That means the only ones left are Anastasia-sama and the Church’s new candidate, Filore-sama, huh?”
 
-“I wonder about that. If the Sage Council and the members of the Semicircle Table are willing to stoop to anything, there are any number of ways they could smear Anastasia-sama as well. Since Anastasia-sama hails from Kararagi, they could claim she’s laying the groundwork for the city-states to invade the Kingdom… or perhaps that she conspired with Emilia-sama in the Empire of Vollachia to murder Priscilla-sama—”
+“I wonder about that. If the Sage Council and the members of the Semicircle Table are willing to stoop to anything, there are any number of ways they could smear Anastasia-sama as well. Since Anastasia-sama hails from Kararagi, they could claim she’s making arrangements for the city-states to invade the Kingdom… or perhaps that she conspired with Emilia-sama in the Empire of Vollachia to murder Priscilla-sama—”
 
 “—Please do not be ridiculous!”
 
 At Otto’s conjecture of the foulest scenarios he could imagine, Rem raised her voice sharply.
 
-Her pale-blue eyes glistening, her breathing ragged, she clenched her fists tight and laid bare her fury at the notion of Priscilla’s death being twisted into slander.
+Her pale-blue eyes glistening, her breathing ragged, she clenched her fists tight and laid bare her fury at Otto’s conjecture about Priscilla’s death—at talk that would demean it.
 
-“I will never allow anyone to demean and exploit Priscilla-san—to exploit her death! If they truly intend to claim something like that, I will not forgive them…! If word of it reaches Abel-san, it will mean war with Vollachia, you know!”
+“I will never allow anyone to demean and exploit Priscilla-san, to demean and exploit her death. If they truly intend to claim something like that, I will not forgive them…! If word of it reaches Abel-san, it will mean war with Vollachia, you know!”
 
-“In fact, that isn’t even a joking matter. Treating Emilia-sama coldly when she brought back the achievement of a friendship treaty with the Empire is tantamount to smearing mud on the face of the Empire that recognized her. It’s a foolish pretext for war, yet history is overflowing with foolish pretexts for war. Besides…”
+“In truth, that isn’t so much of a joke. Treating Emilia-sama coldly when she brought back the achievement of a friendship treaty with the Empire is tantamount to smearing mud on the face of the Empire that recognized her. It’s a foolish pretext for war, yet history is overflowing with foolish pretexts for war. Besides…”
 
-“—Even if it did come to war, they have Reinhard. Controlling the royal castle also means being able to deploy the Sword Saint. Until now, the authority to issue orders to the Sword Saint was strictly guarded to prevent that very thing… yet the enemy has gotten their hands on it.”
+“—Even if it did come to war, they have Reinhard. Controlling the royal castle also means being able to deploy the Sword Saint. Until now, it seems, the authority to issue orders to the Sword Saint was strictly controlled to prevent that very thing… yet the enemy has gotten their hands on it.”
 
 “How could… such a thing…”
 
-It was truly the worst-case scenario, yet Old Man Rom did not dismiss Otto’s reasoning—instead, he filled in the missing pieces and paved the nightmare straight ahead.
+To be sure, it was only the very worst of the possibilities, yet Old Man Rom did not dismiss Otto’s reasoning—instead, he filled in the missing pieces, paving the nightmare smooth.
 
 At the sheer terror of it, Rem and Garfiel—who had only just staked their lives to slip past a single exchange with Reinhard—were left unable to find their next words.
 
@@ -266,11 +266,11 @@ Letting out a small breath, Rem straightened her spine sharply, as if forcing he
 
 “To be honest, I am also very worried about that person who is not here right now, yet Emilia-san and Nee-sama in the castle are in danger, are they not? How on earth are we going to get the two of them… no, Felt-san as well. How are we going to get them out?”
 
-“With Reinhard and the Captain of the Royal Guard and all of them over there, bustin’ straight through the front ain’t gonna cut it no matter how ya slice it. That’s a straight-up ‘Gadgy Guadzead’s mountain retreat’ situation. We gotta have a plan, Otto-nii.”
+“With Reinhard and the Captain of the Royal Guard and all of them over there, bustin’ straight through the front ain’t gonna cut it no matter how ya slice it. That’s a straight-up *Gadgy Guadzead’s mountain retreat* situation. We gotta have a plan, Otto-nii.”
 
 Still bearing the heavy toll of fighting Reinhard, Garfiel seconded Rem’s words and turned expectant eyes on Otto for their next move.
 
-Naturally, the two of them were worried about Emilia being detained in the castle, and even more anxious for the safety of Ram, who had stayed at her side as her attendant.
+Naturally, the two of them had to be worried about Emilia being detained in the castle, and even more anxious for the safety of Ram, who had stayed at her side as her attendant.
 
 It truly pained Otto to tell them this, yet—
 
@@ -284,7 +284,7 @@ Eyes wide with shock, Garfiel and Rem cried out in unison. At once, Garfiel brac
 
 “Exactly what I said. Nothing more, nothing less. As we are now, we have neither the preparation nor the strength to extract Emilia-sama and the others from the castle. Any half-baked scheme will be crushed by sheer force, and every last one of us will fall into enemy hands together. We cannot fight a losing battle like that.”
 
-“A losing battle… Still, Nee-sama and Emilia-san are in there!”
+“A losing battle… But Nee-sama is in there. Emilia-san is in there.”
 
 “I know. However, even if the enemy already controls the royal castle, they cannot casually lay hands on the Royal Selection candidates. Even Reinhard-san, obedient as he may be, could not overlook a move like that. Their freedom will be restricted, yes, but so long as they remain in the castle, there is a high chance Emilia-sama and the others will not be harmed. That is my judgment.”
 
@@ -292,7 +292,7 @@ Eyes wide with shock, Garfiel and Rem cried out in unison. At once, Garfiel brac
 
 Facing Otto, who kept his voice as calm and drained of emotion as he could manage, Garfiel and Rem wore their distress openly. Cutting into their exchange, Old Man Rom raised one massive hand. “May I?”
 
-“I’m of the same mind as the lad here. Even inside the castle, Felt and the others will manage somehow. What scares me more is our own movements handing that lot an excuse. Things already look bad enough for us after the witchbeast incident. I’d rather avoid giving them any more ammunition.”
+“I’m of the same mind as the lad here. Even inside the castle, Felt and the others will manage somehow. What scares me more is our own movements handing that lot an excuse. Things already look bad enough for us after the Witchbeast incident. I’d rather avoid giving them any more ammunition.”
 
 “Even Old Man Rom agrees with Otto-san… What about you, Wilhelm-san?”
 
@@ -300,11 +300,11 @@ Facing Otto, who kept his voice as calm and drained of emotion as he could manag
 
 At Wilhelm’s reply, delivered with a slow shake of his head, Rem bit her lip.
 
-Otto felt her frustration almost as painfully as his own. And there was something else Otto was deliberately keeping unspoken to avoid provoking her and Garfiel even further.
+Otto understood her frustration so well it hurt. And there was something else Otto was deliberately keeping unspoken to avoid provoking her and Garfiel even further.
 
-Even if the Sage Council had fallen into enemy hands, they could not harm a Royal Selection candidate. —Yet that same guarantee did not extend to an attendant or retainer.
+Namely, that even if the Sage Council had fallen into enemy hands, no harm could be done to a Royal Selection candidate. —But that this guarantee did not extend to the safety of an attendant or retainer.
 
-And Ram, who had volunteered to serve as Emilia’s attendant, had surely accepted that possibility from the very start, which was why she had refused to yield that role to either Rem or Petra.
+And that Ram, who had volunteered to serve as Emilia’s attendant, had accepted that possibility from the very start, which was why she had refused to yield that role to either Rem or Petra.
 
 “…Otto-nii, ya say we’re leavin’ the Capital, so what about the Cap’n and the rest?”
 
@@ -316,7 +316,7 @@ With that option stripped away, searching for Subaru and the rest without a sing
 
 “Valga, I will not pry deeply. Yet surely you could locate Crusch-sama or Subaru-dono…”
 
-“You think awfully highly of a mere old geezer from the slums, don’t you, but I’m afraid I can’t live up to those expectations. I’m not putting on airs, nor am I holding anything back. The tenuous thread has already frayed apart. I have no prospect of tying it back together.”
+“You seem to think awfully highly of a mere old geezer from the slums, but I’m afraid I can’t live up to those expectations. I’m not being coy, nor am I holding anything back. The tenuous thread has already frayed apart. I have no prospect of tying it back together.”
 
 “Useless when it matters most… No, I suppose I am no better.”
 
@@ -324,7 +324,7 @@ A barbed remark had nearly slipped out by reflex before Wilhelm checked himself 
 
 Still no way through. Faced with that, Rem gripped the hem of her skirt tightly.
 
-“I can trust Nee-sama and the others in the castle. I believe that those of us here can pull through if we work together. Yet that person alone… he will surely do something reckless. I just know it.”
+“I can trust Nee-sama and the others in the castle. I believe that those of us here can pull through if we work together. But that person alone… he will surely do something reckless. I just know it.”
 
 “Rem…”
 
@@ -352,7 +352,7 @@ Stopping before the downcast Rem, he set a gentle hand upon her shoulder.
 
 Not rising to trade insults, Wilhelm anchored his voice with unmistakable steel, his blue eyes alight with loyalty to his absent mistress as he looked to Rem and then around the entire room.
 
-“Even though she has lost her memories, the uprightness of her heart remains unmarred. It is not merely out of gratitude for what she did for my wife. —I have staked my entire soul on seeing that lady seated upon the throne.”
+“Even though she has lost her memories, the uprightness of her heart remains unmarred. It is not merely out of gratitude for what she did for my wife. —I have resolved, with my entire soul, to see that lady seated upon the throne.”
 
 “Wilhelm-san…”
 
@@ -396,13 +396,13 @@ Leaving the Royal Capital in such a state would naturally look like fleeing with
 
 Still, he would say it anyway.
 
-“This is by no means a defeat. —It is the groundwork for victory, so that next time we can punch them right back and win.”
+“This is by no means a defeat. —It is the groundwork for victory, so that next time we will punch them right back and win without fail.”
 
 “Heh, now that’s a hot-blooded speech right outta Otto-nii’s playbook!”
 
-“I am really not thrilled with that assessment, you know!”
+“I don’t agree with that assessment at all, you know!”
 
-Raising his voice in protest at Garfiel, who rubbed a finger under his nose amid the nodding faces around them, Otto exchanged a nod with Rem and then turned his thoughts beyond the wall—out toward the Royal Capital.
+Raising his voice in protest at Garfiel, who rubbed a finger under his nose amid the nodding faces around them, Otto gave Rem a nod and then turned his thoughts beyond the wall—out toward the Royal Capital.
 
 He had no idea where they were. Yet out there in this city, Subaru and Beatrice were surely thrashing about in a dead-end alley just like Otto and the others.
 
@@ -420,7 +420,7 @@ That was why, truthfully, Otto did not want to rely on him, and knew he shouldn�
 
 Counting on Natsuki Subaru as “the guy who’ll somehow pull it off,” just like everyone else did, felt no different to Otto from feeding on his kindness and his weakness.
 
-So, at the very least.
+So, so at the very least.
 
 So that his recklessness would not devour Natsuki Subaru whole and crush him beneath it.
 
@@ -460,7 +460,7 @@ Before the quizzical gazes of Subaru and the others, guilt and self-reproach fil
 
 With his impression of Capella’s twisted personality freshly reinforced, Subaru spat the words out. As if supplementing that exchange with White Sheep, Russell raised another finger.
 
-“Just as she says, the enemy likely realized our hand had grown well-stocked. When the Witch Cult launched its coordinated assault on Priestella, the fact that Lust—who had never shown herself openly before—brazenly revealed her face was almost certainly aimed at making us aware of her existence.”
+“Just as she says, the enemy likely realized our hand had grown well-stocked. When the Witch Cult launched its coordinated assault on Priestella, the fact that Lust—who had never shown herself openly before—brazenly revealed herself was, we believe, aimed at making us aware of her existence.”
 
 “Aware of her existence? What’s the point of pulling a stunt like that…”
 
@@ -474,7 +474,7 @@ With his impression of Capella’s twisted personality freshly reinforced, Subar
 
 “Yes. It scarcely bears stating.”
 
-Russell explained with utter detachment, devoid of emotion, how they had been outplayed—yet Subaru couldn’t imagine being in his shoes and not exploding in fury.
+Russell explained with utter detachment, devoid of emotion, how they had been outplayed—yet Subaru couldn’t imagine being in his shoes and not exploding in fury with a “Don’t screw with me!”
 
 Even that atrocity in Priestella, which had spawned so much tragedy—to Capella, had it all been nothing more than groundwork laid to toy with the Six Tongues later and seize control of the Kingdom?
 
@@ -514,9 +514,9 @@ With a hand pressed to his mouth, lost in thought, Lachins wasn’t in any state
 
 If Capella’s clutches had truly reached into the royal castle and replaced the high nobility starting with the Sage Council, then Lachins’s father was likely among them.
 
-Lachins spoke with plenty of defiance toward his father, yet in the flashes of unexpected sharpness he let slip between the cracks, there was unmistakably a core rooted in his upbringing.
+Lachins’s words conveyed plenty of defiance toward his father, yet Subaru felt that the unexpected intelligence glimpsed in him now and then did indeed have a core rooted in his origins.
 
-And that core clearly wasn’t unrelated to the father in question.
+And that this core wasn’t unrelated to the father in question, either.
 
 “Lachins, you holding up?”
 
@@ -526,7 +526,7 @@ And that core clearly wasn’t unrelated to the father in question.
 
 Even though Lachins surely understood what the question was really asking, Subaru respected his answer.
 
-Of course he was anxious. And right at this moment, Subaru had no way to ease that anxiety, and Lachins didn’t want to spill what was inside his chest.
+Of course he was anxious. And right at this moment, Subaru had no way to ease that anxiety, and Lachins didn’t want to talk about what was in his heart.
 
 Worrying over family was a heavy thing. From experience, Subaru knew talking about it didn’t always make it lighter, so he couldn’t force it either. Naturally, if the guy ever wanted to talk, Subaru would listen—
 
@@ -534,7 +534,7 @@ Worrying over family was a heavy thing. From experience, Subaru knew talking abo
 
 As if to smash that delicate atmosphere to pieces, the infirmary door was slammed open.
 
-Stomping in with heavy, brazen footsteps came the dangerous figure in black clothes and a jester’s mask—Black Hound, carrying a large sack in one hand.
+Stomping in with heavy, brazen footsteps came the dangerous figure in black clothes and a clown mask—Black Hound, carrying a large sack in one hand.
 
 Since Subaru and the others were safe, he had figured Black Hound was fine too, yet—
 
@@ -574,9 +574,9 @@ While Lachins spat back at the casual treatment, Subaru raised an eyebrow at the
 
 It was made of white cloth. Touching it told Subaru nothing, but Beatrice gave a small “Mm” and nodded.
 
-“Indeed, there is no mistaking Roswaal’s handiwork, in fact. That only makes the claim that that mustache is a friend of Roswaal’s more convincing, I suppose.”
+“Indeed, there is no mistaking Roswaal’s handiwork, in fact. Now the claim that that beard is a friend of Roswaal’s has gone and become more convincing, I suppose.”
 
-“You say that like it’s disappointing news… Wait, these robes are a huge help for wanted fugitives like us, sure, but did he say we’re moving? Isn’t this place the Six Tongues’ headquarters?”
+“You say that like it’s disappointing news… Wait, these robes are a huge help for wanted fugitives like us, sure, but did he say we’re moving? Isn’t this place the Six Tongues’ base?”
 
 “No, this is merely one of several small safehouses. It is insufficient to stand against the Beloved Children’s current strength… We are pulling out immediately.”
 
@@ -604,11 +604,11 @@ Inevitably, Subaru was left with no choice but to take his time swallowing what 
 
 “—I cannot nod along so easily, in fact. The way you put it just now, Emilia is to be left behind in the castle, I suppose?”
 
-“Yes. At the risk of being blunt, we cannot spare the manpower to link up with the rest of your camp currently fleeing through the Capital, either. We are already inside the enemy’s palm. If we do not move before those fingers close and seal every gap, it will be too late to recover.”
+“Yes. At the risk of being misunderstood, we cannot spare the manpower to link up with the rest of your camp currently fleeing through the Capital, either. We are already inside the enemy’s palm. If we do not move before those fingers close and seal every gap, it will be too late to recover.”
 
 “That’s… I mean, still…”
 
-“Let me say it again. We are abandoning this base and escaping the Royal Capital. This city is now a den of monsters ruled by the Beloved Children. —We cannot afford to lose.”
+“Let me say it again. We are abandoning this base and escaping the Royal Capital. This city is now a den of monsters ruled by the Beloved Children. —For us, defeat is not permitted.”
 
 —Faced with Russell, radiating fierce resolve and pride as he refused defeat, Subaru was struck speechless.
 
@@ -636,13 +636,13 @@ Could Natsuki Subaru really make a choice like—
 
 “…! Yes.”
 
-Before Subaru, locked in an embrace with Beatrice and torn apart by indecision, Russell suddenly called out to White Sheep. At his summons, White Sheep caught her breath faintly and nodded.
+Before Subaru, locked in an embrace with Beatrice and at a loss for an answer, Russell suddenly called out to White Sheep. At his summons, White Sheep caught her breath faintly and nodded.
 
 Then she stepped up to the bedside and gently clasped Subaru’s hand in both of hers.
 
 “White Sheep-chan…?”
 
-“I know how you feel—it hurts so much I can feel it too. Deciding to be separated from someone precious feels like being torn in two. Still, that doesn’t mean you just say, ‘Fine, then we’ll die together’… does it?”
+“I know how you feel too, so well that it hurts. Deciding to be separated from someone precious feels like being torn in two. Still, that doesn’t mean you just say, ‘Then I’ll die together with them’… does it?”
 
 “————”
 
@@ -654,17 +654,17 @@ It was pretty words, idealism—nothing more than the same ready-made conclusion
 
 “—Russell-san, what about Emilia and the others in the castle?”
 
-“They will hold off on laying hands on the Royal Selection candidates as well. They may be deprived of their freedom, yet their personal safety will not be violated. I have collaborators keeping watch over them.”
+“The enemy, too, will likely refrain from laying hands on the Royal Selection candidates. They may be deprived of their freedom, yet their personal safety will not be violated. I have collaborators keeping watch over them.”
 
 Taking a deep breath in and letting it out, Subaru asked, and Russell answered.
 
 The effort to ease Subaru’s anxiety as much as possible was clear in his tone—likely the fullest measure of consideration and concession Russell could offer.
 
-Trusting Emilia’s safety to the enemy’s restraint, and his friends’ lives to their own strength—considering who they were up against, there was no denying the odds felt stacked against them.
+Trusting Emilia’s safety to the enemy’s good sense, and his friends’ lives to their own strength—considering who they were up against, there was no denying the odds felt stacked against them.
 
 Even so—
 
-“—I swear I will save Emilia. Everyone else, too. Don’t you forget it.”
+“—I swear I will save Emilia. Everyone else, too. Remember that.”
 
 Feeling a black flame churn deep inside his chest, scorching his entire body, he made his resolve.
 
@@ -672,6 +672,6 @@ At Subaru’s answer, Beatrice stiffened in his arms, and White Sheep, still hol
 
 Only one person—Black Hound, leaning his back against the wall and raising a hand to his mask—
 
-“—Kha. Drop dead and rot, you piece of shit.”
+“—Kuha. Drop dead and rot, you piece of shit.”
 
-Mutters of disgust, aimed at no one in particular, fell onto the medicine-scented floor of the room and faded away.
+That disgusted mutter, aimed at no one in particular, fell to the floor of the medicine-scented room and faded away.

@@ -8,7 +8,7 @@ Sitting up on the bed as he heard that, Subaru first pinched and pulled at his o
 
 In other words—
 
-“So much *what the hell is that* keeps piling up that I’d almost rather be told it’s still a nightmare… Wait, am I cursed or something? Way too many shocking things are happening here…”
+“These *what the hell* moments keep coming so thick and fast that being told it’s a continuation of the nightmare would be an improvement… Wait, am I cursed or something? Way too many shocking things are happening here…”
 
 “If that is the case, Subaru is not the only one cursed, I suppose. You may rest easy, in fact.”
 
@@ -36,19 +36,19 @@ Normally, hearing the name of someone on your own side ought to be at least a li
 
 Apparently thinking the exact same thing, Russell shrugged with a “Good grief,” and said,
 
-“Though it is none of my affair, I cannot help feeling uneasy about how Roswaal treats Natsuki-dono and the members of his camp. To speak in my own defense, he and I are old friends. Our acquaintance goes back some fifteen years now, I believe.”
+“Though it is none of my affair, I cannot help feeling uneasy about how Roswaal treats you and the members of the camp, Natsuki-dono. For what it is worth, to speak in my own defense, he and I are old friends. Our acquaintance goes back some fifteen years now, I believe.”
 
 “Fifteen years…! That’s a pretty long friendship. Wait, then don’t tell me the reason you lent us a hand for the White Whale subjugation was…”
 
-“Ah, if you mean that, please put your mind at ease. Business and friendship lie on entirely different lines. Cooperating with Natsuki-dono back then was my own judgment, with no room for Roswaal to intervene. Rather, had he asked me to, I might well have refused.”
+“Ah, if you mean that, please put your mind at ease. Business and friendship lie on entirely different lines. Cooperating with you back then, Natsuki-dono, was my own judgment, with no room for Roswaal to intervene. Rather, had he asked me to, I might well have refused.”
 
-“Hmph. It seems you evaluate Roswaal properly, I suppose. If you had called yourselves inseparable best friends, we would have walked right out this instant, in fact.”
+“Hmph. It seems you evaluate Roswaal properly, I suppose. If you had called yourselves inseparable best friends, we would have walked out on the spot, in fact.”
 
 “The fact that bad-mouthing him is what earns Beako’s trust is so Roswaal…”
 
 Even so, Russell’s answer just now was a welcome one for Subaru.
 
-To join the White Whale subjugation Crusch and the others had planned as allies, it had been Subaru himself who’d thought things through and talked Anastasia and this very Russell into it.
+Crusch and the others had been planning the White Whale subjugation, and to join it as allies, Subaru had thought things through on his own initiative and won over Anastasia and this very Russell.
 
 If the negotiation that brought Russell on board had all been arranged behind the scenes by Roswaal, then even if the result was the same, it would’ve put a bit of a dent in Subaru’s self-esteem.
 
@@ -60,15 +60,15 @@ Glancing up at Russell with a considerate look, she seemed to be trying to steer
 
 “—Silver Fox, huh. Can I assume you’ll tell me all about that in detail?”
 
-“Of course. Now that we have welcomed Natsuki-dono here, we must open our hearts first and show our stance in seeking your cooperation. However, before that…”
+“Of course. Now that we have been able to welcome you here, Natsuki-dono, we must open our hearts first and show our stance in seeking your cooperation. However, before that…”
 
 “…Before that?”
 
-“I would like to confirm that Natsuki-dono is not a dangerous element. —Yes, *check*, was it, in your homeland?”
+“I would like to confirm that you are not a dangerous element, Natsuki-dono. —Yes, *check*, was it, in your homeland?”
 
 Perhaps having learned that from Roswaal’s letters as well, Russell stroked his neatly trimmed beard, deepened his smile, and looked at Subaru.
 
-Unconsciously, Subaru’s throat clicked—a reflex from his mouth suddenly going dry. Hearing “dangerous element,” the first thing that flashed through his mind was what Black Hound had said: the suspicion that Subaru was a Sin Archbishop. The humiliation of being lumped together with people who deserved every curse word in the world.
+Unconsciously, Subaru’s throat clicked—a reflex from his mouth suddenly going dry. —Hearing “dangerous element,” the first thing that flashed through his mind was what Black Hound had said: the suspicion that Subaru was a Sin Archbishop. The humiliation of being lumped together with people who deserved every curse word in the world.
 
 Still—
 
@@ -84,11 +84,11 @@ At that unwavering, cold remark, Subaru began to hang his head. Into his field o
 
 Seeing it, Subaru caught his breath. What rested there was—
 
-“…My cell phone?”
+“…A cell phone?”
 
 Letting out a hoarse murmur, Subaru stared intently at the cell phone placed in his hand.
 
-Without a doubt, it was a cell phone. Not just any phone, either—the flip phone Subaru himself had cherished, one of the few belongings he’d brought over from his original world and parted with a long time ago.
+Without a doubt, it was a cell phone. Not just any phone, either—the flip phone Subaru himself had cherished, long since parted with, one of the few belongings he’d brought over from his original world.
 
 He could never forget how he’d parted with it. It was the very item he had handed over to the man standing before him, Russell, in exchange for his cooperation in the White Whale subjugation. —And he’d done it by cleverly phrasing things so it wouldn’t be a lie, making it sound like the phone had the effect of a sensor that warned of approaching Witchbeasts.
 
@@ -100,13 +100,13 @@ He could never forget how he’d parted with it. It was the very item he had han
 
 “—No, that is quite enough. Confirmation is complete. You are Natsuki-dono without a doubt.”
 
-Sin Archbishops couldn’t apologize. —No, there were Sin Archbishops who threw around empty “thank you”s and “sorry”s with their lips, yet there couldn’t be one who truly reflected and apologized from the heart.
+Sin Archbishops couldn’t apologize. —No, there were Sin Archbishops who would say “thank you” or “sorry” as mere lip service, but there surely couldn’t be one capable of reflecting and apologizing from the heart.
 
 So Subaru, who had been about to use that as grounds to deny the Sin Archbishop theory, was thrown off balance instead by Russell’s unexpected reply, letting out a “Huh?”
 
 “What confirmation? All you did was hand me the cell phone… Oh, because I knew the word ‘cell phone’? That’s proof of my innocence?”
 
-“No, that is not it. We have no way of knowing where and how Natsuki-dono showed this off before it came into my hands, or to how many people you spread its name. Therefore, rather than any such external factor—I verified it with my own eyes.”
+“No, that is not it. We have no way of knowing where and how you showed this off before it came into my hands, Natsuki-dono, or to how many people you spread its name. Therefore, rather than any such external factor—I verified it with my own eyes.”
 
 “Your eyes… like a merchant’s intuition?”
 
@@ -114,11 +114,11 @@ So Subaru, who had been about to use that as grounds to deny the Sin Archbishop 
 
 Pointing to his own eye as he revealed the Divine Protection of Appraisal, Russell turned that finger toward the cell phone in Subaru’s hand, adding, “And—”
 
-“That Metia leaps in value only while it is in Natsuki-dono’s hands.”
+“That Metia leaps in value only while it is in your hands, Natsuki-dono.”
 
 “—!”
 
-“Presumably, it is an article that no one besides Natsuki-dono can make use of. Should I or anyone else hold it, that Metia emits no brilliance whatsoever. Yet while it is in your hands, it is another matter. Though it has remained silent for quite some time now…”
+“Presumably, it is an article that no one besides you can make proper use of, Natsuki-dono. Should I or anyone else hold it, that Metia emits no brilliance whatsoever. Yet while it is in your hands, it is another matter. Though it has remained silent for quite some time now…”
 
 “…Probably just out of battery. But it’s still shining in my hands?”
 
@@ -128,17 +128,17 @@ Pointing to his own eye as he revealed the Divine Protection of Appraisal, Russe
 
 Savoring the all-too-nostalgic feel and weight in his palm, Subaru chewed over those words and broke down the logic Russell had used to test his authenticity.
 
-No one besides Subaru could use the cell phone. Thus, if it shone in the hands of the Subaru holding it now, that was proof he was the same existence as back then—
+No one besides Subaru could use the cell phone. Thus, if it shone in the hands of the Subaru holding it now, that was proof he was the very same being he had been back then—
 
 “…Wait a sec? Doesn’t that mean, Russell-san, you knew from the start that you couldn’t use the cell phone yourself…?”
 
 “I became certain only after I accepted it as my reward. In my hands or my subordinates’, it holds no value at all. I had thought that if an opportunity to press you ever arose, it would surely give you quite a surprise.”
 
-“That sort of ‘the fool who got tricked is to blame’… will not work on Subaru, I suppose.”
+“‘That is the fault of whoever got tricked’… is not a line that holds for Subaru, I suppose.”
 
 “You seem to understand him well.”
 
-In an equal negotiation, Subaru had made Russell believe in the cell phone’s value without telling a lie. Crusch’s Divine Protection of Wind Indication, present at that meeting, vouched for that—yet as Beatrice said, whether Subaru felt guilty about it was another matter entirely.
+In an equal negotiation, Subaru had made Russell believe in the cell phone’s value without telling a lie. Crusch had been present at that meeting, and her Divine Protection of Wind Indication would vouch for that—yet, as Beatrice said, whether Subaru felt guilty about it was another matter entirely.
 
 Even so, he’d never imagined that his cell phone, reunited with him out of nowhere, would end up vouching for his identity. He wanted to leave it at that, but this still didn’t mean the problem was solved.
 
@@ -158,7 +158,7 @@ And if that earned him even a scrap of trust, all the better—
 
 “Yeah, that’s right.”
 
-“Speaking of the start of the Royal Selection, I hear Natsuki-dono made quite the bold speech in the Royal Castle.”
+“Speaking of the start of the Royal Selection, I hear you made quite the bold speech in the Royal Castle, Natsuki-dono.”
 
 “Y-Yeah, that’s right.”
 
@@ -172,7 +172,7 @@ And if that earned him even a scrap of trust, all the better—
 
 Trying to appeal to human sympathy, Subaru had his heart shattered by a merciless barrage of sound logic.
 
-Truth be told, any Witch Cultist who saw Subaru’s blunder in the Royal Castle and thought they could make use of him was an idiot, and if they’d already contacted him before that, then Subaru was an idiot for blundering in the castle. —In other words, Subaru had proved his own innocence through the sheer foolishness of his actions.
+Truth be told, any Witch Cultist who learned of Subaru’s blunder in the Royal Castle and still approached him thinking they could make use of him was an idiot, and if they’d already contacted him before that, then Subaru was an idiot for blundering in the castle. —In other words, Subaru had proved his own innocence through the sheer foolishness of his actions.
 
 “There’s actually a reason to be glad that event happened besides my own mental growth?!”
 
@@ -184,7 +184,7 @@ Be that as it may—
 
 “So, from Russell-san’s perspective, I’m innocent?”
 
-“Yes. From my perspective, including your many achievements, it is no exaggeration to say that Natsuki-dono is the single most reliable talent in the Kingdom of Lugunica right now.”
+“Yes. From my perspective, and with your many achievements included, it is no exaggeration to say that you, Natsuki-dono, are the person I would most like to rely on in the Kingdom of Lugunica right now.”
 
 “Oh, ooh, oooh… I’m saved…! My heart was just saved…!”
 
@@ -198,11 +198,11 @@ Be that as it may—
 
 Pulling Beatrice, who had turned her face away with puffed-out cheeks, onto the bed and tucking her neatly into the hollow of his crossed legs, Subaru looked back at Russell with a “So—”
 
-Russell’s assessment of Subaru was finished. Then next, it was finally Subaru’s turn to press in.
+Russell’s assessment of Subaru was finished. That meant it was finally Subaru’s turn to go on the offensive.
 
-“About time you told me. The Kingdom being in trouble is important too, sure, but before that big talk, who are you guys really? You’re not just some big-shot merchant in the Royal Capital, are you?”
+“About time you told me. The Kingdom being in trouble is important too, sure, but before we get into that important stuff, who are you guys really? You’re not just some big-shot merchant in the Royal Capital, are you?”
 
-Of course, everything up to this point could barely be squeezed under the label of a capable merchant. Still, Russell had said it at the start. —That the Kingdom was on the brink of ruin, brought about by their own longtime archenemy.
+Of course, everything up to this point could just barely be squeezed under the label of a capable merchant. Still, Russell had said it at the start. —That the Kingdom was on the brink of ruin, brought about by their own longtime archenemy.
 
 “No ordinary merchant talks about a longtime archenemy capable of destroying the country. Same with you being called Silver Fox, Russell-san. You and White Sheep-chan over there actually have another job. It’s—”
 
@@ -234,17 +234,17 @@ Still, to think that at this point—
 
 “In other words, the shadow boss running the dark underbelly of the Kingdom of Lugunica—that’s who you really are, Russell-san!”
 
-Eyes wide in stunned awe, Subaru looked anew at Russell standing with impeccable posture.
+Staring wide-eyed and motionless, Subaru looked anew at Russell standing with impeccable posture.
 
 At Subaru’s over-the-top reaction, Russell raised an eyebrow slightly, then slowly shook his head.
 
-“Please do not go broadcasting that too loudly. —Natsuki-dono’s life depends on it.”
+“Please do not go broadcasting that too loudly. —Your life, Natsuki-dono, depends on it.”
 
 And just like that, following ninjas, he gave an answer that promised Subaru would get a taste of the terror of spies as well.
 
 ***
 
-“Originally, Six Tongues was organized on the occasion of the Demi-Human War for the Kingdom’s counterintelligence efforts. Behind the civil war dragging on lay the fact that we had underestimated the high espionage capabilities of the demi-humans.”
+“Originally, Six Tongues was organized for the Kingdom’s counterintelligence efforts, with the Demi-Human War as the impetus. Behind the civil war dragging on lay the fact that we had underestimated just how capable the demi-humans were at espionage.”
 
 “Ah, yeah, I can see that. Even one of my friends can camouflage himself against walls and the ground.”
 
@@ -258,11 +258,11 @@ And just like that, following ninjas, he gave an answer that promised Subaru wou
 
 Poking the cheek of a sulking Beatrice, Subaru stole a glance at Russell.
 
-Russell met him with the same unruffled posture and expression as ever, yet knowing his true identity as the head of an intelligence agency gave his bearing and quiet pressure newfound weight.
+Russell met him with the same unruffled posture and expression as ever, yet knowing his true identity as the head of an intelligence agency made his bearing and the pressure he exuded newly convincing.
 
 In fact, the history of Six Tongues’ founding made total sense. —Subaru’s friend who could camouflage himself was Hiain of the Pleiades Battalion, and plenty of demi-humans had apparently taken part in the Demi-Human War against the Kingdom. And in war, combat strength wasn’t the only thing that mattered.
 
-“By the way, where did Lachins-dono hear of Six Tongues’ existence? From your father, perhaps?”
+“By the way, where did you hear of Six Tongues’ existence, Lachins-dono? From your father, perhaps?”
 
 “Huh? Like hell my old man’s gonna blab state secrets just ’cause I’m family. I just figured something like that had to exist, and a phrase I’d caught in rumors here and there clicked together. Never in a million years guessed you were the head, though.”
 
@@ -272,13 +272,13 @@ In fact, the history of Six Tongues’ founding made total sense. —Subaru’s 
 
 “You are quite right. My apologies.”
 
-Before Lachins’s sharp, pale-rimmed glare, Russell gave a theatrical bow. Yet even that exchange seemed to confirm the background Lachins had revealed in the sewers—that his family really was Kingdom nobility.
+As Lachins’s eyes, their whites showing all the way around, grew sharper still, Russell gave him a theatrical bow. But that exchange, too, seemed to confirm the background Lachins had revealed in the sewers—that his family really was Kingdom nobility.
 
 Taking that reply, Russell returned his gaze to Subaru with a “Once again—”
 
 “I cannot speak to classified details, but our supreme objective is national defense. Myself included, those who belong to us conceal their standing, falsify their identities, and engage in counterintelligence. The title of Representative of the Royal Capital’s Merchants’ Guild is likewise a cover to hide the truth.”
 
-“Isn’t Guild Representative a little too high-profile for a cover?”
+“Isn’t that a little too high-and-mighty for a cover? Being the guild master?”
 
 “It is the result of balancing the authority and influence needed on the surface. You need not worry; not every prominent figure in the Royal Capital is a member of the organization.”
 
@@ -288,7 +288,7 @@ Taking that reply, Russell returned his gaze to Subaru with a “Once again—�
 
 Slowly shaking his head, Russell put on a solemn expression at Beatrice’s remark. Subaru had no idea how much of that face reflected his true feelings, yet it looked like they were finally getting to the heart of the matter.
 
-The crisis currently assailing the Kingdom of Lugunica—it couldn’t be unrelated to Subaru and Beatrice being cornered, and wicked hands reaching all the way to Emilia and the others.
+The crisis currently assailing the Kingdom of Lugunica—it couldn’t be unrelated to Subaru and the others being cornered, and wicked hands reaching all the way to Emilia and the others.
 
 And standing at the center of it all was—
 
@@ -314,7 +314,7 @@ He’d imagined five or ten years, never thirty. For that matter, if Six Tongues
 
 “Hah, supposed to be a Kingdom-backed outfit and that’s all you’ve got? Pathetic. Just getting pushed around the whole time?”
 
-“I have no excuse. Indeed, across the Kingdom, sudden changes of heart among lords and influential figures, or treasonous acts passing intelligence to foreign nations, are too numerous to count. In the ten-odd years since I inherited the post of Director, we had no decisive blow to break the deadlock, only stopgap measures. —However, the situation changed.”
+“I have no excuse. Indeed, across the Kingdom, sudden changes of heart among lords and influential figures, and treasonous acts passing intelligence to foreign nations, are too numerous to count. In the ten-odd years since I inherited the post of Director, we had no decisive blow to break the deadlock, only stopgap measures. —However, the situation changed.”
 
 “Changed?”
 
@@ -322,7 +322,7 @@ He’d imagined five or ten years, never thirty. For that matter, if Six Tongues
 
 At those words, Subaru looked at White Sheep, who had been waiting quietly behind Russell.
 
-Black Hound, named alongside her, wasn’t here, yet Russell was saying the two of them had broken the dead end his Six Tongues had been trapped in.
+Black Hound, named alongside her, wasn’t here, yet Russell was saying the two of them had gotten the Six Tongues he led out of the dead end it had been trapped in.
 
 As Subaru wondered how on earth they’d managed that, White Sheep placed a hand over her chest, her lovely features tensing slightly.
 
@@ -348,7 +348,7 @@ At Subaru’s reaction, White Sheep lowered her gaze slightly.
 
 “Ah, n-no, it’s nothing! Anyway, that’s the position I was in!”
 
-Waving her hands hurriedly, White Sheep made Subaru furrow his brow faintly and hold his tongue.
+As White Sheep hurriedly waved her hands, Subaru furrowed his brow faintly and held his tongue.
 
 Before he could press that nagging point, though, Lachins’s rough voice cut across with a “Hey.”
 
@@ -360,13 +360,13 @@ Before he could press that nagging point, though, Lachins’s rough voice cut ac
 
 “—Please do not worry. Preventive measures against their betrayal are already in place. It was by accepting those that they bought… no, earned my trust.”
 
-Locking sharp gazes, Lachins and Russell traded barbs and viewpoints.
+Locking sharp gazes, Lachins and Russell fired their views back and forth.
 
-For Subaru’s part, he could see Lachins’s point, yet he’d already formed a strong impression of Russell as someone who never left an opening. With Lachins, he just couldn’t shake that first impression of a back-alley thug, so the sheer difference in presence between the two of them felt unmistakable.
+For Subaru’s part, he could see Lachins’s point, yet he’d formed, all on his own, a strong impression of Russell as a shrewd man who never left an opening. With Lachins, he just couldn’t shake that first impression of a back-alley thug, so the sheer difference in presence between the two of them felt unmistakable.
 
 “Wait, is thinking that kinda cold after he saved me…?”
 
-“If we go purely by count, being sheltered here is the beard’s achievement, I suppose. Even counting being saved in the sewers, the thug and the beard are even, in fact.”
+“If we go purely by count, being sheltered here is the beard’s achievement, I suppose. Counting being saved in the sewers as well, the thug and the beard are tied, in fact.”
 
 “True. That’s my Beako, good at math—”
 
@@ -374,7 +374,7 @@ For Subaru’s part, he could see Lachins’s point, yet he’d already formed a
 
 Swaying along with Beatrice tucked inside his crossed legs while debating whose side to lean toward, Subaru let out a weird “Hnuh?” at White Sheep calling his name.
 
-She stared at him earnestly, and then bowed her head deeply.
+But she stared at him earnestly, and then bowed her head deeply.
 
 And—
 
@@ -386,7 +386,7 @@ And—
 
 “…Petelgeuse?”
 
-Blinking wide at that and asking back, Subaru got a vigorous “Yes!” and a nod from White Sheep.
+When Subaru asked that back, his eyes round, White Sheep gave a vigorous nod with a “Yes!”
 
 Between the Royal Castle incident—the emblem of his dark past—and the White Whale subjugation tied to his cell phone, today really was a day for digging up events from the very start of the Royal Selection.
 
@@ -398,7 +398,7 @@ Still, while he might be praised for taking down Petelgeuse Romanée-Conti, he h
 
 “Hm? Hm? Hm? Wait, wait, I’m lost again. A Mama thrown into a rush because Petelgeuse was gone? What commotion are we talking about…?”
 
-“—I didn’t know who she really was for the longest time either. Every time we met, she had a different face, and we could never even have a proper conversation… But I finally figured it out.”
+“—I didn’t know who she really was for the longest time either. Every time we met, she had a different form, and we could never even have a proper conversation… But I finally figured it out.”
 
 Subaru voiced his confusion, yet White Sheep, speaking in growing agitation, also seemed unable to rein in her rising emotions. Instead of answering Subaru’s question, her eyes gleamed as if prying the lid off a secret she had kept bottled up inside for so long.
 
@@ -416,13 +416,13 @@ All the unprocessed information and emotions fell dead silent, as if doused with
 
 She nodded back at his gaze, moved her thin lips once more, and said it clearly.
 
-“—The Sin Archbishop of Lust, Capella Emerada Lugunica. That is the wicked person who made us Beloved Children call her Mama and forced us to obey her!”
+“—The Sin Archbishop of Lust, Capella Emerada Lugunica. That’s the bad person who made us Beloved Children call her Mama and forced us to obey her!”
 
 “——. ————. ————————. Are you kidding me?”
 
 It took a considerable amount of time to take in and process the name White Sheep had spoken.
 
-He bit into it, chewed it, swallowed it, regurgitated it, and repeated the cycle over and over.
+He bit it into pieces, chewed it, swallowed it, brought it back up to chew over again, and repeated the cycle.
 
 “————”
 
@@ -444,7 +444,7 @@ Sorry as Subaru felt for the crestfallen White Sheep, that little lecture actual
 
 —The Sin Archbishop of Lust, Capella Emerada Lugunica.
 
-Every Sin Archbishop of the Witch Cult could be summed up as “the worst,” yet Capella’s brand of malice stood out as a special object of loathing for Subaru even compared to the others.
+Every Sin Archbishop of the Witch Cult could be summed up as “the worst,” yet the evil of Capella’s nature stood out as a special object of loathing for Subaru even compared to the others.
 
 He’d only crossed paths with her once, in the battle at the City Hall of the Water Gate City of Priestella, yet honestly, if he didn’t have to see her, she topped the list of people he never wanted to meet again.
 
@@ -462,9 +462,9 @@ Fortunately, Beatrice had never seen Capella in the flesh, and Subaru thought th
 
 “Mama… Capella gathers all sorts of children from all sorts of places and treats all of them as her own children. Tells us to think of her as our mother. And yet…”
 
-“Wicked, unhinged, abusive—I can picture all of it. …Hard to shake the habit?”
+“Wicked, unhinged, emotionally abusive—I can picture all of it. …Hard to shake the habit?”
 
-“It really is… She drills it into everyone’s bodies.”
+“It really is… We’ve all had it drilled into our bodies.”
 
 Wearing a smile far too painful to call wry, White Sheep spoke of her past.
 
@@ -476,7 +476,7 @@ And if Subaru and the others defeating Petelgeuse had helped her escape that liv
 
 “Natsuki Subaru-san…”
 
-“Oh, but Black Hound isn’t nearly grateful enough. Pretty sure she was planning to roast me and cute little Beako to a crisp. Returning kindness with malice. I’m not forgiving her till she apologizes.”
+“Oh, but Black Hound isn’t grateful enough, if you ask me. Pretty sure she was planning to roast me and cute little Beako to a crisp. She’s trying to repay kindness with malice. I’m not forgiving her till she apologizes.”
 
 “I will not forgive her, in fact.”
 
@@ -484,23 +484,23 @@ Matching Subaru’s crisp point, Beatrice pointed at White Sheep with the exact 
 
 “Yes…! Understood. I’ll definitely make Black Hound apologize!”
 
-“Please do. Still, if we’re up against Capella… are the Beloved Children like a unit inside the Witch Cult? Sorta like Petelgeuse’s Fingers, or Regulus’s Brides…”
+“Yeah, do that. Still, if we’re up against Capella… are the Beloved Children like a unit inside the Witch Cult? Sorta like Petelgeuse’s Fingers, or Regulus’s Brides…”
 
-“If Sylphy heard you lump them together like that, she would punch you, I suppose. Do not say careless things, in fact. Subaru is already not thought well of by Sylphy as it is, I suppose.”
+“If Sylphy heard you lump them together like that, she would punch you, I suppose. Do not say careless things, in fact. Sylphy does not think well of Subaru as it is, I suppose.”
 
 “Hey, I contributed plenty to taking Regulus down… Well, I’m all for more girls stanning Emilia-tan, so I gotta bond with her over fan talk sometime.”
 
-Sylphy, one of the members currently waiting back at Roswaal Manor, had originally been one of Regulus’s wives, yet now she was a staunch supporter of Emilia. Thinking of that, with Subaru on the run and even Emilia imprisoned—a crisis for the entire camp—he worried about the group left behind at the manor: Sylphy, Ryuzu, and Ryuzu’s clones, the Meyers.
+Sylphy, one of the members currently waiting back at Roswaal Manor, had originally been one of Regulus’s brides, yet now she was a staunch supporter of Emilia. Thinking of that, with Subaru on the run and even Emilia imprisoned—a crisis for the entire camp—he worried about the group left behind at the manor: Sylphy, Ryuzu, and Ryuzu’s clones, the Meyers.
 
 On that front, he had no choice but to count on the one person able to move outside the Royal Capital—Roswaal.
 
-“Setting aside worrying about them… from what you know, White Sheep-chan?”
+“Worrying about them is on the list too, but… how do you see it, White Sheep-chan?”
 
 “…At the very least, I never thought of myself that way. I’ve never met any Witch Cultists either.”
 
 “I see… So more like a separate detachment from the Witch Cultists, or each Sin Archbishop’s private army? Either way, calling them ‘beloved children’—what a sickening name.”
 
-Not to hate the robe for the monk’s sake, yet the instant Capella was involved, Subaru felt like finding fault with everything she touched.
+It wasn’t quite a case of hating the monk down to his robes, but the instant Capella was involved, Subaru felt like finding fault with everything she touched.
 
 “————”
 
@@ -516,9 +516,9 @@ Never mind Subaru’s own arm and leg—the Dragon’s Blood poured into Crusch�
 
 “Indeed. The changes of heart and treasonous acts by lords and prominent figures are simple enough to explain. —Every one of them was likely replaced.”
 
-“Yeah, she’s the kind of monster who can pull that off. Seriously the worst—”
+“Yeah, she’s the kind who can pull that off, all right. Seriously the worst—”
 
-Nodding along with Russell’s deduction and about to spit out how vile she was, Subaru suddenly realized.
+Nodding along with Russell’s deduction and about to spit out how vile she was, Subaru realized something.
 
 Follow that deduction one step further, and it affirmed something unimaginably terrifying. And it was unmistakably—a quiet, thorough invasion, and a crisis threatening the Kingdom’s very survival.
 
@@ -526,9 +526,9 @@ Follow that deduction one step further, and it affirmed something unimaginably t
 
 “—This is the worst, in fact.”
 
-Having reached the exact same thought as Subaru at the exact same moment, Lachins’s face went rigid, his voice trembling, unable to put the possibility beyond it into words.
+Perhaps having reached the same thought as Subaru at the same moment, Lachins, his face rigid and his voice trembling, couldn’t put the possibility that lay beyond it into words.
 
-Beatrice, too, shrank her shoulders inside the hollow of Subaru’s crossed legs and shivered.
+Beatrice, too, hunched her shoulders inside the hollow of Subaru’s crossed legs and shivered.
 
 “Russell-san…”
 

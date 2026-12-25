@@ -8,11 +8,11 @@
 
 Evidently well aware of her own impulsive streak, Filore delivered an apt self-assessment as she wailed, glaring through tearful eyes at Sakura seated directly across from her.
 
-Sakura, who styled herself an older-sister figure, knitted her brows in mild trouble at Filore’s outburst.
+Sakura, who styled herself an older-sister figure, knitted her brows in a troubled look at Filore’s words.
 
 “Even if you say that, we’re in just as much of a bind ourselves, you know. Subaru-chan and Beatrice-chan understand, don’t you?”
 
-“No idea why you’re dragging me and Beako into this, but I’ve got a pretty good idea how this whole mess was bound to happen.”
+“No idea why you’re dragging me and Beako into this, but I kinda get that this whole mess was bound to happen.”
 
 “Setting aside where the blame lies, watching the two of you go back and forth makes it easy enough to guess that Filore is the one who set it off, I suppose.”
 
@@ -32,11 +32,11 @@ Beatrice sighed at Filore’s thoroughly spooked expression. Emilia, whose arm F
 
 “Come on, don’t look at Subaru like that, Filore. Subaru is reaaally kind, and he wouldn’t try to come between us. Besides, my relationship with Subaru and my relationship with you are completely different things, aren’t they?”
 
-“R-Right, I suppose so. …Incidentally, is one of us more important to you than the other?”
+“R-Right, of course. I think so too. …Incidentally, is one of us more important to you than the other?”
 
 “Huh? Well, that’s…”
 
-“Never mind! Stop right there! As the scripture says: ‘The trials the Dragon bestows are born of love. Just as gold grows purer in the flame, so too does the soul pass through hardship born of love to shine worthy of the Dragon’s will!’”
+“Never mind! Stop right there! As the scripture says: ‘The trials the Dragon bestows are born of love. Just as gold grows purer in the flame, so too does the soul pass through hardship born of love to shine with a radiance worthy of the Dragon’s heart!’”
 
 Hanging her head and clinging to the scripture, Filore looked less like a devout believer of the Church of the Divine Dragon and more like someone simply slapping scripture over anything inconvenient.
 
@@ -66,7 +66,7 @@ Her throat tight under the discomfort of those stares, she clung to Emilia.
 
 Turning pale, Filore snapped her wide eyes toward Sakura.
 
-“Besides, I hereby protest that the Church’s secretive habits are deeply questionable! Every bit of this is your fault for raising me so sheltered right up until today! Sure, it’s not like I never thought it was nice getting out of the studies the other children had to do, but for that to tear Emilia and me apart… I didn’t do anything wrong!”
+“Besides, I hereby protest that the Church’s secretive habits are open to question! Every bit of this is your fault for raising me so sheltered right up until today! Sure, it’s not like I never thought it was nice getting out of the studies the other children had to do, but for that to tear Emilia and me apart… I didn’t do anything wrong!”
 
 “There, there, don’t cry, Filore. I’m not angry at all, and I’ve never thought of the other Royal Selection candidates as my enemies.”
 
@@ -76,11 +76,11 @@ Emilia’s gentle hand stroking her head soothed Filore’s turbulent spirit.
 
 Watching the exchange, Sakura raised a hand to her mouth in surprise with a soft “Oh, my.”
 
-“Usually this is where she drags things out forever, but Emilia-chan is really so good at handling Filore-chan… Do you have a knack for it, or some secret?”
+“Usually this is where she drags things out forever, but Emilia-chan really is so good at handling Filore-chan… Do you have a knack for it, or some secret?”
 
 “Putting aside jokes about how any and every Filore is rendered completely harmless before Emilia-tan’s warm, fluffy embrace… what did Filore actually come here to do?”
 
-From everything she’d said and done so far, it was clearly no declaration of war for the Royal Selection. Surely she hadn’t raced all the way across the Royal Capital just to whine and make excuses.
+From everything she’d said and done so far, it was clearly no declaration of war for the Royal Selection. Surely she hadn’t seriously raced all the way across the Royal Capital just to whine and make excuses.
 
 “Do you really think so? Even if she had, it wouldn’t surprise me at all, in fact.”
 
@@ -128,25 +128,25 @@ The same held true for Filore, Emilia was saying.
 
 “But… but I never asked for this!”
 
-“Yes, I’m sure that’s true. I think if you hadn’t made the insignia glow, none of this would’ve happened either. …But the dragon jewel did shine, and you were chosen. You should understand what that means better than anyone, Filore.”
+“Yes, I’m sure that’s true. I think if you hadn’t been able to make the insignia shine, none of this would’ve happened either. …But the dragon jewel did shine, and you were chosen. You should understand what that means better than anyone, Filore.”
 
 “Ngh…”
 
 At Emilia’s words, spoken with an almost maternal warmth, Filore weakly hung her head.
 
-Filore was a nun of the Church of the Divine Dragon. It went without saying that someone who held such faith and reverence for the Dragon was in the very position to feel the binding force of the Dragon Stone’s words most keenly.
+Filore was a nun of the Church of the Divine Dragon. Even without being told, someone who held such faith in and reverence for the Dragon as she did was surely in the position to feel the binding force of the Dragon Stone’s words most keenly of all.
 
 Everything she had said and done up to now could even be called childish escapism.
 
 However—
 
-“Then… yes, how about this? You and I form a friendship alliance, Emilia! Then I’ll help with anything and everything so you can become king! That way, even in the Royal Selection…”
+“Then… yes, how about this? You and I form a friendship alliance, Emilia! Then I’ll help with anything and everything so you can become king! That way, joining the Royal Selection…”
 
-“Thank you, Filore. —But I would reaaally hate that.”
+“Thank you, Filore. —But I’m the one who would reaaally hate that.”
 
 Quietly, yet with unshakable firmness, Emilia stated it outright.
 
-At the quiet nobility in that silver-bell voice, a thin “eep” escaped Filore’s throat. Reaching into her breast pocket, Emilia opened her palm to show her the insignia she held.
+At the nobility in that silver-bell voice, a thin “eep” escaped Filore’s throat. Emilia reached into her breast pocket, then opened the hand that held the insignia so that Filore could see it.
 
 At once, a flood of red radiance from the dragon jewel lit up the parlor of the Royal Guest Hall in dazzling brilliance.
 
@@ -156,7 +156,7 @@ Holding out the dazzling dragon jewel, Emilia spoke so Filore would truly hear h
 
 Emilia’s initial motivation for entering the Royal Selection had been to borrow the power of the Dragon’s Blood kept in the royal castle to save her frozen homeland. Yet as time passed, and as she met people and learned more of the world, the feelings she staked on the Royal Selection had begun to change.
 
-Even so, that first wish would never waver or fade away.
+Even so, that first wish would surely never change or fade away.
 
 And—
 
@@ -166,15 +166,15 @@ And—
 
 “I’m sure everyone who can make the dragon jewel shine has a reason to join the Royal Selection… something they can only make come true that way. So that means you must have one too.”
 
-“Even… me…?”
+“Me… too…?”
 
-As Filore blinked in stunned silence, Emilia offered her a brave, radiant smile.
+As Filore blinked in a daze, Emilia offered her a smile both gallant and lovely.
 
 Filore had proposed that if she became a Royal Selection candidate, she would support her friend Emilia’s wish—yet Emilia couldn’t quite accept treating that as Filore’s own wish.
 
-On a reason like that, she wouldn’t recognize her as one of the contenders in the Royal Selection of the Kingdom of Lugunica.
+With a reason like that, she couldn’t recognize her as one of the contenders in the Royal Selection of the Kingdom of Lugunica.
 
-“Please, don’t just say you hate it right away because you’re overwhelmed from hearing it for the first time. Think about it reaaally carefully. They probably won’t let you turn down the Royal Selection. But I don’t want someone who’s only joining because she has no choice sitting in Priscilla’s seat.”
+“Please, don’t just say you hate it right away because you’re overwhelmed from hearing it for the first time. Think about it reaaally carefully. I’m sure they won’t let you turn down the Royal Selection. But I don’t want someone who’s only joining because she has no choice sitting in Priscilla’s seat.”
 
 —Those were words of strength, of resolve, and even of prayer.
 
@@ -202,17 +202,17 @@ What conviction would she raise against the inescapable fate of the Royal Select
 
 “If I become king, I will make this a nation where no one hesitates to help another.”
 
-It was little more than a rough-hewn idealism, still far short on practical details.
+It was nothing more than off-the-rack idealism, still far short on the finer details.
 
-Yet in Filore’s own way, it was a genuine wish to break through and mend the shackles and frustrations she had felt growing up and living within the Church of the Divine Dragon.
+Yet in Filore’s own way, it was a wish to break through the shackles and frustrations she had felt growing up and living within the Church of the Divine Dragon, and to make things better.
 
-And no one could laugh at a Filore who raised that banner as a mere seat-filler hoisted onto a palanquin against her will, reluctantly dragged into the Royal Selection.
+And surely no one would laugh at a Filore who could raise that banner, calling her a mere seat-filler hoisted by force onto a palanquin by those around her and reluctantly joining the Royal Selection.
 
-“…I really should have turned away an unannounced visitor after all.”
+“…I knew we should have sent an unannounced visitor packing.”
 
 Subaru heard Otto mutter that under his breath at Filore’s conclusion.
 
-Dressed light without his hat or cloak, he combed his fingers absently through his unruly gray hair as he passed that judgment on what had just transpired.
+Dressed lightly without his hat or cloak, he combed his fingers absently through his unruly gray hair as he passed that judgment on what had just transpired.
 
 Honestly, Subaru could understand why Otto felt like saying that.
 
@@ -220,7 +220,7 @@ Honestly, Subaru could understand why Otto felt like saying that.
 
 “I’d call this an absurdly self-sabotaging gift to the enemy, myself… and the troubling part is that the one who nudged it along was none other than our own leader.”
 
-“Relax. The stronger the opponent, the more Emilia-tan gets, y’know, fired up in a good way.”
+“Relax. The stronger the opponent, the more Emilia-tan kinda, y’know, gets into a good groove.”
 
 “If you’re trying to reassure me, couldn’t you come up with something a little better than that?!”
 
@@ -232,21 +232,21 @@ Certainly, taking just the bare facts of what had happened, you’d have to call
 
 Still, it had been worth it. In exchange for the arrival of a mega-powerful rival, without a doubt—
 
-“—I won’t lose to you either, Filore. Not a chance.”
+“—I absolutely won’t lose to you either, Filore.”
 
-—Emilia, striving to become king, had unquestionably shed an old skin and grown.
+—Emilia, striving to become king, had, without a doubt, shed an old skin and grown.
 
 ***
 
 “—And so, I humbly accept the request to participate in the Royal Selection.”
 
-Placing one hand over her chest while making the insignia glitter brightly in the other, Filore made her declaration boldly, fearlessly, and without the slightest hesitation.
+Placing one hand over her chest while making the insignia glitter brightly in the other, Filore made her declaration boldly, fearlessly, and as if to say there was nothing in the world to hold her back.
 
-The setting was the royal castle—not the throne room where they were summoned whenever something happened, but a conference chamber apparently used for more compact discussions. The room, about the size of a school classroom, held a round table where roughly twenty people could sit face-to-face; traditionally, meetings of the Sage Council and the castle’s civil officials were most often held here.
+The setting was the royal castle—not the throne room where they were summoned whenever something happened, but a conference chamber apparently used for more compact discussions. The room, about the size of a school classroom, held a round table where roughly twenty people could sit face-to-face; reportedly, meetings of the Sage Council and the castle’s civil officials had traditionally often been held here.
 
 “See, on the day the Royal Selection began, after you got kicked out of the room, Subaru, this was the conference room everyone moved to so we could keep talking.”
 
-“Ah, right—while Julius was beating me black and blue behind the scenes.”
+“Ah, so that’s what was going on behind the scenes while Julius was beating me black and blue.”
 
 “I still can’t remember it, but… Subaru, did you and Julius get into a fight? You made up properly… didn’t you? That’s why the two of you are reaaally close, right?”
 
@@ -264,9 +264,9 @@ That old man—Miklotov McMahon of the Sage Council—regarded Filore, who had u
 
 “Hmm. Your answer is most welcome to those of us who extended the request… though might I ask once again? While permission was granted, why is it that Emilia-sama and Natsuki-dono have accompanied you here today?”
 
-“I was consulting with them this morning before coming up to the castle. Emilia is my irreplaceable friend, and Subaru is her knight… Honestly, I wanted to bring everyone from Emilia’s camp who gave me the push to make up my mind.”
+“I was consulting with them this morning before coming up to the castle. Emilia is my irreplaceable friend, and Subaru is her knight… Honestly, I wanted to bring everyone from Emilia’s camp who gave me the push to declare my resolve.”
 
-“If you’d gone that far, neither I nor the Church would have a leg to stand on, you know.”
+“If you’d gone that far, neither I nor the Church would have any face left, you know.”
 
 When Filore answered Miklotov’s question, Sakura—the sole representative accompanying her on the Church’s behalf—put on a troubled look and chimed in.
 
@@ -322,7 +322,7 @@ Miklotov’s tone just now had revealed that the royal castle itself was by no m
 
 Subaru and Emilia tilted their heads, question marks floating over their heads at Miklotov’s reply. At that, Miklotov lowered his voice slightly.
 
-“It will become common knowledge sooner or later, yet keep this confidential for now. In truth, rumors have begun circulating among the townsfolk—that the Saint of the Church of the Divine Dragon saved Duchess Karsten.”
+“It will become common knowledge sooner or later, yet keep this confidential for now. In truth, it seems rumors are circulating among the townsfolk—that the Saint of the Church of the Divine Dragon saved Duchess Karsten.”
 
 “——!”
 
@@ -330,13 +330,13 @@ Subaru and Emilia tilted their heads, question marks floating over their heads a
 
 “That’s practically the entire secret leaked from top to bottom!”
 
-Miklotov’s face clouded as though calling it a bitter misfortune, yet if that were true, the royal castle’s information control had suffered an embarrassingly shoddy failure.
+Miklotov’s face clouded as if to say it was a matter of bitter regret, yet if that were true, the royal castle’s information control had suffered an embarrassingly shoddy failure.
 
 “Wait a second, Filore… don’t tell me you were so thrilled about saving Crusch-san that you went around bragging about it in a good mood—”
 
-“That explains it, I suppose.”
+“I am convinced, I suppose.”
 
-“Don’t jump to conclusions! And I did no such thing! Even I have some discretion! All right, I may have mentioned it to people close to me because I wanted material to persuade the Church. But as if I’d go around blabbing it in the streets!”
+“Don’t be! And I did no such thing! Even I have some discretion! All right, I may have mentioned it to people close to me because I wanted material to persuade the Church. But as if I’d go around blabbing it in the streets!”
 
 “Hmm, Beako?”
 
@@ -344,7 +344,7 @@ Miklotov’s face clouded as though calling it a bitter misfortune, yet if that 
 
 Subaru largely agreed with Beatrice’s harsh verdict.
 
-Sorry to Filore, who was stomping her feet in frustration, but no matter how fiercely she insisted she hadn’t done it, the impression she’d given so far made it impossible to shake the feeling that she totally might have.
+With apologies to Filore, who was stomping her feet in frustration, no matter how fiercely she insisted she hadn’t done it, the impression she’d given so far made it impossible to shake the feeling that she totally might have.
 
 In any event, regardless of who exactly was responsible for spreading the rumor—
 
@@ -354,7 +354,7 @@ In any event, regardless of who exactly was responsible for spreading the rumor�
 
 “So you’re getting all the groundwork out of the way ahead of time before it comes to that…”
 
-If Filore’s entry was a foregone conclusion either way, settling things early kept the air clearer for everyone. While he understood that grown-up pragmatism, realizing once again that Filore had never really had a right of refusal still rubbed him the wrong way.
+If Filore’s entry was a foregone conclusion either way, settling things early kept the air clearer for everyone. While he understood that grown-up pragmatism, realizing once again that Filore had never really had a right of refusal still rubbed him a bit the wrong way.
 
 If she hadn’t been able to talk things through with Emilia beforehand, Filore would have entered the Royal Selection in the worst possible frame of mind, without an ounce of the resolve a candidate needed.
 
@@ -368,7 +368,7 @@ If she hadn’t been able to talk things through with Emilia beforehand, Filore 
 
 Subaru was momentarily taken aback by Sakura’s sudden drop in tone.
 
-That single remark carried a poignant emptiness—the hollow resignation of a withering ancient tree with a gaping cavity hollowed out inside it.
+That single remark carried an almost aching emptiness—a hollow resignation, like that of a withering old tree with a great cavity gaping inside it.
 
 So much so that it felt as if she weren’t speaking about Filore at all, but voicing her own resignation—Sakura’s own.
 
@@ -376,11 +376,11 @@ So much so that it felt as if she weren’t speaking about Filore at all, but vo
 
 “Hey, Sakura! Why do you have to pour cold water on my enthusiasm like that?! If I’m doing this, I’m doing it to win… my determination is nothing less than the Dragon itself!”
 
-“Just out of curiosity, how does the Church of the Divine Dragon feel about Filore’s routine of casually invoking the Dragon like that?”
+“Just out of curiosity, how does the Church of the Divine Dragon feel about Filore’s shtick of flippantly riffing on the Dragon like that?”
 
 “Blasphemy, I should think.”
 
-“Blasphemy?!”
+“Blasphemy!!”
 
 That was harsher than expected, and it confirmed that her attitude really wasn’t recommended. Filore truly stuck to a stance miles away from anyone’s standard image of a saint.
 
@@ -408,13 +408,13 @@ So perhaps a Royal Selection candidate didn’t strictly need a knight.
 
 “Still, if you’re gonna do it, having one adds a lot of prestige. What’re you gonna do? As for someone around you who fits the bill… maybe My Friend?”
 
-“My Frie—… Oh, you mean Tiga. That might actually be good, though. Filore seems reaaally close with Tiga, too…”
+“My Frie… Oh, you mean Tiga. That might actually be good, though. Filore seems reaaally close with Tiga, too…”
 
 “Eeeh, Tiga as my knight? There’s nothing special about that at all!”
 
 Emilia clasped her hands in front of her chest in wholehearted agreement with Subaru’s nomination, only for Filore herself to boo the idea with unbelievable vigor.
 
-“Sure, Tiga is capable enough that he’d handle being appointed my knight without a hitch, but he nags constantly, suspects me the second anything happens, and honestly lacks the reverence and loyalty a knight ought to have! Besides, he already follows me everywhere even without being my knight, so what would be the point of going out of my way to name him? Rejected! Thoroughly rejected!”
+“Sure, Tiga is capable enough that he’d handle being appointed my knight without a hitch, but he nags constantly, suspects me the second anything happens, and honestly lacks the reverence and loyalty a knight ought to have! Besides, he already follows me everywhere even without being my knight, so what would be the point of going out of my way to name him? Rejected! I hereby reject it!”
 
 “Well, it’s your knight, so you can do whatever you want… Wait, how do people normally appoint a knight in the first place?”
 
@@ -426,13 +426,13 @@ Taking on a knight shouldn’t be exclusive to Royal Selection candidates, yet S
 
 “Whoa, didn’t expect Miklotov-san to explain it for me. …By the way, Miklotov-san, do you employ knights of your own too?”
 
-“My house as well has many trusted knights who have served us for long years. Speaking generally, one to whom an outstanding knight dedicates his blade naturally commands a certain measure of respect.”
+“My house as well has many who have long been in its service and in whom we place our trust. Speaking generally, one to whom an outstanding knight dedicates his blade naturally commands a certain measure of respect.”
 
 “Yeah… well, that makes sense.”
 
 Indeed, having the Sword Saint or the Finest of Knights as their First Knight must have lent enormous prestige to Felt’s and Anastasia’s names.
 
-A First Knight’s renown was an important barometer in the Royal Selection too. —Was Subaru truly managing to be a source of strength for Emilia as her knight? And what about Crusch, who had dismissed Ferris as her First Knight—would she consider taking on a new knight from here on?
+A First Knight’s renown was an important barometer in the Royal Selection too. —Was Subaru truly managing to be a source of strength for Emilia as her knight? And what about Crusch, who had reportedly dismissed Ferris as her First Knight—would she consider taking on a new knight from here on?
 
 “————”
 
@@ -456,7 +456,7 @@ Blessed with ears remarkably convenient to her own wishes, Filore had rearranged
 
 “—! How did you know… Is it because we’re best friends?”
 
-“Yes, maybe so. Well, what kind of person is he?”
+“Yes, maybe so. Well, what kind of person are they?”
 
 “Just so you know up front, Reinhard’s already sold out.”
 
@@ -474,13 +474,13 @@ Subaru sensed a subtly self-serving interpretation there, yet when it came down 
 
 With enough loose interpretation, you could maybe argue that Emilia—having cleared the Examination on the first floor of the Pleiades Watchtower—fit the bill too, though.
 
-“A twist where one Royal Selection candidate becomes another candidate’s knight would be pretty wild, I’ll admit, but Emilia-tan’s already got me, so that plotline’s rejected.”
+“A twist where one Royal Selection candidate becomes another candidate’s knight would be kinda fun for catching everyone off guard, I’ll admit, but Emilia-tan’s already got me, so that plotline’s rejected.”
 
 “Emilia as my knight… Th-That certainly does have a captivating ring to it. No, my hopes and expectations lie elsewhere! Honestly, stop trying to lead me astray!”
 
 Uncertain whether to tell her not to waver so easily or admit that wavering was understandable when Emilia was the comparison, Subaru kept quiet.
 
-Ignoring Subaru’s restraint, Filore gave a small cough.
+Paying no mind to Subaru’s consideration, Filore gave a small cough.
 
 “Listen. Are you listening? As I said, if I, the Saint of the Church of the Divine Dragon, am to stand as a Royal Selection candidate, my knight must be acknowledged by the Dragon. And as far as I know, there is only one person who meets that condition—”
 
@@ -500,15 +500,15 @@ None other than Felt’s First Knight, the Sword Saint, Reinhard van Astrea—
 
 “Huh?!”
 
-Feeling as if he’d just been handed the wrong answer, Subaru let out an awkward squawk. Yet Filore wore a triumphant smirk as she stood by her pronouncement, while Emilia and Beatrice beside him widened their eyes round with the exact same shock as Subaru.
+Feeling as if he’d just been handed the wrong answer, Subaru let out an awkward squawk. Yet Filore wore a triumphant smirk as she stood by her pronouncement, while Emilia and Beatrice beside him stared wide-eyed, showing the same shock as Subaru.
 
-An Astrea, yes—just the completely wrong Astrea from the one he’d expected.
+An Astrea, yes, but not the one he’d been thinking of—the wrong Astrea.
 
 “…Uh, Filore?”
 
 “Wh-What is it? Why is everyone reacting so strangely?”
 
-“Of course we are! Please, let me hear that one more time. Who did you say is worthy of being the knight of the Saint of the Church of the Divine Dragon?”
+“Of course we are. Please, let me hear that one more time. Who did you say is worthy of being the knight of the Saint of the Church of the Divine Dragon?”
 
 “Honestly, I’d rather not have to repeat myself… Heinkel Astrea-sama.”
 
