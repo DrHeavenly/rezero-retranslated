@@ -166,7 +166,7 @@ Into the tense air sparked by Otto’s declaration, Roswaal raised a hand with a
 
 “Ram, Anastasia-sama and her party, and I are part of the group that joined up later, aaafter all. When it comes down to it, we don’t know how this girl Louis has been behaving… Were there any suspicious signs? Naturally, Garfiel kept his eyes, ears, and nose peeled, did he not?”
 
-“I ain’t flashin’ all over the place like that! Still, me, I’m with Otto-nii. That’s why I kept watchin’ her nonstop from the second we ran into her right up to that huge battle, but…”
+“I ain’t goin’ around with everythin’ peeled like that! Still, me, I’m with Otto-nii. That’s why I kept watchin’ her nonstop from the second we ran into her right up to that huge battle, but…”
 
 “And your surveillance came up empty. Theeeen, on what grounds do we conclude the girl is a dangerous Sin Archbishop?”
 
@@ -282,7 +282,7 @@ Having listened in silence up until now, Anastasia rubbed the space between her 
 
 Even for a woman as sharp as she was, it was an enormous amount of information to digest. Managing to take it all in, Anastasia lowered her hand from her brow and spoke.
 
-“I’m curious about what happened to you after you blacked out in the demon city, too, Natsuki-kun, though that’s not the main point right now so we’ll set it aside.”
+“I’m curious about what happened to you after you blacked out in the Demon City, too, Natsuki-kun, though that’s not the main point right now so we’ll set it aside.”
 
 “Yeah, what matters right now is Louis. Like I just told you, she hasn’t shown any dangerous side so far. Plus, there’s that prophecy from Ubilluk, the Stargazer… That’s a factor too. So for the battles ahead, having Louis cooperate with us is—”
 
@@ -328,7 +328,7 @@ Anticipating the inevitable “why,” his answer captured the reason none of th
 
 “Subaru, Betty wants to take your side, in fact. Betty can even believe that that girl… that Louis has no ill will now, I suppose. Even so…”
 
-“As a matter of fact, we ourselves have suffered harm at the hands of *Gluttony*. All the more so when you consider how difficult it is for that damage to come to light—one wonders just how many hidden victims there truly areeee.”
+“As a matter of fact, we ourselves have suffered harm at the hands of *Gluttony*. And when you consider how difficult it is for that damage to come to light, one wonders just how many hidden victims there truly areeee.”
 
 “Though we have no means of verifying it… I can all too easily imagine the bitter regret of those who lost themselves, were forgotten by others, and had nowhere left to turn and no way back.”
 
@@ -336,7 +336,7 @@ Following Beatrice’s gentle concern for Subaru, Roswaal and Julius spoke their
 
 “————”
 
-Just as Roswaal and Julius said, those who even knew they had been victimized were the lucky ones.
+Just as Roswaal and Julius said, those who were at least known to have been victimized were the lucky ones.
 
 What was truly hopeless was the thought that there were probably many victims who’d had their *Names* or *Memories* stolen, lost any place to return to, and never been saved.
 
@@ -354,7 +354,7 @@ That wasn’t where the real issue lay—Emilia’s words, spoken with lowered b
 
 Having heard about Louis’s time with Subaru and knowing what had happened while Subaru was gone, Emilia and the others fully understood that the Louis of the *present* wasn’t someone who would harm them.
 
-Understanding that, the problem that remained was Louis’s deeds in the *past*.
+They understood that, and still the problem that remained was Louis’s deeds in the *past*.
 
 “—What you’ve done doesn’t ever just vanish into thin air.”
 

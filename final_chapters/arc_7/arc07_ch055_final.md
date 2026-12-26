@@ -610,9 +610,9 @@ Yet at the girl’s reaction, which could well be called admiration, Yorna could
 
 “Uuh?”
 
-“Even should a new castle be built, only that castle loved those days… Is it because my feelings fall short that I find the ruin of love so accursed?”
+“Even should a new castle be built, that castle alone is the one in which I loved those days… Is it because my feelings fall short that I find the ruin of love so accursed?”
 
-Looking down upon the Crimson Lapis Castle, at least half swallowed by the shadow and no longer retaining its original form, Yorna’s chest was struck by a bitter ache.
+As Yorna looked down upon the Crimson Lapis Castle, at least half swallowed by the shadow and no longer retaining its original form, her chest was struck by a bitter ache.
 
 However, Yorna had no time to immerse herself in sentimentality.
 

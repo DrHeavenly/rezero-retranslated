@@ -262,7 +262,7 @@ And then—
 
 “You open it by brute force?!”
 
-“Is that so~. Before, naked onee-san or Emilia-onee-san… and Sword Saint-san opened it, so I didn’t knooow.”
+“Is that so~. Before, the naked onee-san and Emilia-onee-san… and Sword Saint-san opened it, so I didn’t knooow.”
 
 Beside Petra, whose eyes had gone wide with astonishment, Meili hugged her elbows and murmured this.
 

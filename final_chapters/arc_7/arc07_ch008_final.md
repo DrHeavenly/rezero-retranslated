@@ -720,13 +720,13 @@ Wondering what was the matter, Subaru followed her gesture to the table. Louis h
 
 Smiling wryly at Rem’s phrasing, Subaru tilted his head with a weary air. After clearing away the remains of all four meals, including Todd’s abandoned portion, he reluctantly scooped up the sleeping Louis.
 
-He knew how light she was from the times she clung to him. She looked like an ordinary little girl—truly, an ordinary little girl on the outside alone.
+He knew how light she was from the times she clung to him. She looked like an ordinary little girl—though truly, it was only her looks that were ordinary.
 
 “What about you, Rem? Are you gonna be okay? My back’s free…”
 
 “Just what sort of ridiculous spectacle are you asking me to make of myself? I have no need of your help. I can at least take care of myself…”
 
-Reaching beside her bench, Rem took hold of what passed for a wooden cane propped against the table—a stout branch that looked as though it had been picked up somewhere.
+With that, Rem took hold of what passed for a wooden cane propped against the table—a stout branch that looked as though it had been picked up somewhere.
 
 A strip of cloth was wrapped around the grip to keep splinters from piercing her hand. It was a simple, improvised cane. Leaning on it, Rem stood up.
 
@@ -738,7 +738,7 @@ Her steps were still a little unsteady, yet—
 
 “I will not lean on you. I can manage this much myself. Just make sure you do not drop that child.”
 
-“Yeah, yeah, I’ve got her. Just keep one thing straight in your head, okay? The only reason I’m carrying this kid right now isn’t because I want to—it’s because I’m doing it for you.”
+“Yeah, yeah, I’ve got her. Just keep one thing straight in your head, okay? If I’m carrying this kid right now, it’s not because I want to—it’s because I’m doing it for you.”
 
 “Just what on earth makes you so determined to insist on that…?”
 

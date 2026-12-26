@@ -180,7 +180,7 @@ In any event—
 
 “Serina, surely you don’t desire a war with the Kingdom of Lugunica, either. Unless, of course, you’re angry enough with the Emperor to want to rise against him yourself.”
 
-“Fortunately, I’ve never once been dissatisfied with His Excellency, who judges people by merit. Even the doings of First General Yorna, who throws a tantrum now and then, are someone else’s problem for a landholder like me whose domain lies far from the demon city. However—”
+“Fortunately, I’ve never once been dissatisfied with His Excellency, who judges people by merit. Even the doings of First General Yorna, who throws a tantrum now and then, are someone else’s problem for a landholder like me whose domain lies far from the Demon City. However—”
 
 “However?”
 

@@ -530,7 +530,7 @@ Heinkel’s eyes couldn’t seem to focus, yet he glared up at Aldebaran with a 
 
 “————”
 
-He probably didn’t believe Aldebaran’s answer from the bottom of his heart. Still, seeing Heinkel’s head drop limp upon hearing it, Aldebaran pried the fingers off his wrist.
+He probably didn’t believe Aldebaran’s answer from the bottom of his heart. Still, seeing Heinkel’s head drop limp upon hearing it, Aldebaran slipped his wrist free of the man’s grip.
 
 Then, spotting Yae raising her heel as if to deliver a kick to Heinkel—
 

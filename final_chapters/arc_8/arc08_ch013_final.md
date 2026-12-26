@@ -752,7 +752,7 @@ Namely—
 
 She had to have been there, Subaru pressed, watching Abel’s face.
 
-By whatever turn of events, Priscilla and her merry band had made their way into the Vollachian Empire. Since Al had even accompanied them as far as Chaos Flame, the demon city, they had surely taken part in the battle for the imperial capital of Lupugana as well.
+By whatever turn of events, Priscilla and her merry band had made their way into the Vollachian Empire. Since Al had even accompanied them as far as Chaos Flame, the Demon City, they had surely taken part in the battle for the imperial capital of Lupugana as well.
 
 As for Yorna, Subaru and the others had also caught word that she had thrown in with the rebels. Tanza had sensed Yorna’s presence in the imperial capital too.
 

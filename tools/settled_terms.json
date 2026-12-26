@@ -1,0 +1,1329 @@
+{
+ "terms": [
+  {
+   "jp": "屍人(?!災害)",
+   "en": "[Cc]orpse",
+   "exceptions": [
+    "arc08_ch017:149",
+    "arc09_ch006:134"
+   ]
+  },
+  {
+   "jp": "屍人災害",
+   "en": "Corpse Disaster",
+   "exceptions": []
+  },
+  {
+   "jp": "飛竜船",
+   "en": "[Ff]lying dragon ship",
+   "exceptions": []
+  },
+  {
+   "jp": "飛竜",
+   "en": "[Ff]lying [Dd]ragon",
+   "exceptions": [
+    "arc08_ch009:16"
+   ]
+  },
+  {
+   "jp": "魔弾の射手",
+   "en": "Magic-Bullet Marksman",
+   "exceptions": []
+  },
+  {
+   "jp": "カチュア",
+   "en": "Katya",
+   "exceptions": [
+    "arc07_ch110:445",
+    "arc07_ch110:578"
+   ]
+  },
+  {
+   "jp": "バル兄",
+   "en": "Bal-nii",
+   "exceptions": [
+    "arc10_ch017:311"
+   ]
+  },
+  {
+   "jp": "マイルズ兄",
+   "en": "Miles-nii",
+   "exceptions": []
+  },
+  {
+   "jp": "セッシー",
+   "en": "Ceci",
+   "exceptions": []
+  },
+  {
+   "jp": "獣人",
+   "en": "[Bb]eastm[ae]n",
+   "exceptions": [
+    "arc07_ch025:25",
+    "arc08_ch006:127",
+    "arc08_ch006:143"
+   ]
+  },
+  {
+   "jp": "帝都",
+   "en": "[Ii]mperial capital",
+   "exceptions": [
+    "arc07_ch008:169",
+    "arc07_ch029:35",
+    "arc07_ch069:0",
+    "arc07_ch076:0",
+    "arc07_ch087:3",
+    "arc08_ch065:0"
+   ]
+  },
+  {
+   "jp": "水門都市",
+   "en": "Water Gate City",
+   "exceptions": []
+  },
+  {
+   "jp": "城郭都市",
+   "en": "[Ff]ortified city",
+   "exceptions": [
+    "arc07_ch018:0",
+    "arc07_ch023:178",
+    "arc07_ch055b:0",
+    "arc07_ch057b:209"
+   ]
+  },
+  {
+   "jp": "大要塞",
+   "en": "[Gg]reat fortress",
+   "exceptions": []
+  },
+  {
+   "jp": "都市庁舎",
+   "en": "[Cc]ity hall",
+   "exceptions": [
+    "arc07_ch023:538",
+    "arc07_ch024:253",
+    "arc08_ch006:10"
+   ]
+  },
+  {
+   "jp": "砂海",
+   "en": "[Ss]ea of sand",
+   "exceptions": [
+    "arc07_ch017:32"
+   ]
+  },
+  {
+   "jp": "鉄血の掟",
+   "en": "[Ii]ron-and-blood",
+   "exceptions": []
+  },
+  {
+   "jp": "宰相",
+   "en": "Chancellor",
+   "exceptions": []
+  },
+  {
+   "jp": "半獣",
+   "en": "[Hh]alf-beast",
+   "exceptions": [
+    "arc07_ch089:4"
+   ]
+  },
+  {
+   "jp": "狼人",
+   "en": "[Ww]olfm[ae]n",
+   "exceptions": []
+  },
+  {
+   "jp": "土鼠人",
+   "en": "[Mm]olem[ae]n",
+   "exceptions": []
+  },
+  {
+   "jp": "鹿人",
+   "en": "[Dd]eerkin",
+   "exceptions": []
+  },
+  {
+   "jp": "牛人",
+   "en": "[Oo]xkin",
+   "exceptions": []
+  },
+  {
+   "jp": "蜥蜴人",
+   "en": "[Ll]izardkin",
+   "exceptions": []
+  },
+  {
+   "jp": "多腕族",
+   "en": "[Mm]ulti-armed",
+   "exceptions": []
+  },
+  {
+   "jp": "亜人",
+   "en": "[Dd]emi-[Hh]uman",
+   "exceptions": []
+  },
+  {
+   "jp": "地竜",
+   "en": "[Gg]round dragon",
+   "exceptions": [
+    "arc07_ch056b:192",
+    "arc09_ch018:224",
+    "arc09_ch020:191"
+   ]
+  },
+  {
+   "jp": "疾風馬",
+   "en": "[Ww]indhorse",
+   "exceptions": []
+  },
+  {
+   "jp": "『邪龍』",
+   "en": "Wicked Dragon",
+   "exceptions": []
+  },
+  {
+   "jp": "(?<!『)邪龍",
+   "en": "[Ww]icked dragon",
+   "exceptions": []
+  },
+  {
+   "jp": "バルグレン",
+   "en": "Valgren",
+   "exceptions": []
+  },
+  {
+   "jp": "龍剣",
+   "en": "Dragonblade",
+   "exceptions": []
+  },
+  {
+   "jp": "魔剣",
+   "en": "[Mm]agic sword",
+   "exceptions": []
+  },
+  {
+   "jp": "邪剣",
+   "en": "Fiend Sword",
+   "exceptions": []
+  },
+  {
+   "jp": "呪具師",
+   "en": "Curse Tool Master",
+   "exceptions": []
+  },
+  {
+   "jp": "呪具(?!師)",
+   "en": "[Cc]urse tool",
+   "exceptions": []
+  },
+  {
+   "jp": "ミーティア",
+   "en": "Metia",
+   "exceptions": []
+  },
+  {
+   "jp": "対話鏡",
+   "en": "Conversation Mirror",
+   "exceptions": []
+  },
+  {
+   "jp": "竜歴石",
+   "en": "Dragon Stone",
+   "exceptions": []
+  },
+  {
+   "jp": "手裏剣",
+   "en": "[Ss]huriken",
+   "exceptions": []
+  },
+  {
+   "jp": "陰魔法",
+   "en": "Yin[- ]magic",
+   "exceptions": [
+    "arc08_ch005:53",
+    "arc10_ch043:151"
+   ]
+  },
+  {
+   "jp": "オド・ラグナ",
+   "en": "Od Laguna",
+   "exceptions": []
+  },
+  {
+   "jp": "呪印",
+   "en": "[Cc]urse[- ]seal",
+   "exceptions": [
+    "arc10_ch045:45",
+    "arc10_ch049:213"
+   ]
+  },
+  {
+   "jp": "呪術師",
+   "en": "[Cc]urse-user",
+   "exceptions": []
+  },
+  {
+   "jp": "魔眼",
+   "en": "[Mm]agic[- ][Ee]ye",
+   "exceptions": []
+  },
+  {
+   "jp": "認識阻害",
+   "en": "[Rr]ecognition[- ][Ii]nhibit",
+   "exceptions": []
+  },
+  {
+   "jp": "星食",
+   "en": "Star-Eating",
+   "exceptions": []
+  },
+  {
+   "jp": "死に逃げ",
+   "en": "[Dd]eath-escape",
+   "exceptions": [
+    "arc07_ch009:409"
+   ]
+  },
+  {
+   "jp": "雲切",
+   "en": "[Cc]loud-[Cc]leav",
+   "exceptions": []
+  },
+  {
+   "jp": "剣気",
+   "en": "[Ss]word aura",
+   "exceptions": [
+    "arc10_ch015:217",
+    "arc10_ch036:113"
+   ]
+  },
+  {
+   "jp": "剣鬼",
+   "en": "Sword Devil",
+   "exceptions": [
+    "arc09_ch026:166",
+    "arc09_ch028:35",
+    "arc09_ch028:148"
+   ]
+  },
+  {
+   "jp": "女好き",
+   "en": "[Ww]oman-[Ll]over",
+   "exceptions": []
+  },
+  {
+   "jp": "茨の王",
+   "en": "King of Thorns",
+   "exceptions": []
+  },
+  {
+   "jp": "荊棘帝",
+   "en": "Emperor of Thorns",
+   "exceptions": []
+  },
+  {
+   "jp": "極彩色",
+   "en": "Polychrome",
+   "exceptions": []
+  },
+  {
+   "jp": "眠り姫",
+   "en": "Sleeping Princess",
+   "exceptions": []
+  },
+  {
+   "jp": "滅亡から救い隊",
+   "en": "[Ff]rom Ruin Squad",
+   "exceptions": []
+  },
+  {
+   "jp": "死に戻り",
+   "en": "Return(s|ed|ing)? by[ —]+Death",
+   "exceptions": []
+  },
+  {
+   "jp": "大罪司教",
+   "en": "Sin Archbishop",
+   "exceptions": []
+  },
+  {
+   "jp": "魔女教",
+   "en": "Witch Cult",
+   "exceptions": []
+  },
+  {
+   "jp": "剣聖",
+   "en": "Sword Saint",
+   "exceptions": [
+    "arc10_ch018:87"
+   ]
+  },
+  {
+   "jp": "神龍",
+   "en": "Divine Dragon",
+   "exceptions": [
+    "arc10_ch006:236"
+   ]
+  },
+  {
+   "jp": "陽剣",
+   "en": "Yang Sword",
+   "exceptions": [
+    "arc08_ch027:129"
+   ]
+  },
+  {
+   "jp": "九神将",
+   "en": "Nine Divine Generals",
+   "exceptions": [
+    "arc07_ch026:317",
+    "arc07_ch027:33",
+    "arc07_ch028:7",
+    "arc07_ch028:201",
+    "arc07_ch028:260",
+    "arc07_ch034:7"
+   ]
+  },
+  {
+   "jp": "剣奴孤島",
+   "en": "Gladiator Island",
+   "exceptions": []
+  },
+  {
+   "jp": "魔都",
+   "en": "Demon City",
+   "exceptions": []
+  },
+  {
+   "jp": "瘴気",
+   "en": "[Mm]iasma",
+   "exceptions": []
+  },
+  {
+   "jp": "王選",
+   "en": "Royal Selection",
+   "exceptions": [
+    "arc10_ch028:266",
+    "arc10_ch042:80"
+   ]
+  },
+  {
+   "jp": "星詠み",
+   "en": "Stargazer",
+   "exceptions": [
+    "arc07_ch107:389"
+   ]
+  },
+  {
+   "jp": "シュドラク",
+   "en": "Shudraq",
+   "exceptions": [
+    "arc07_ch014:247"
+   ]
+  },
+  {
+   "jp": "シノビ",
+   "en": "[Ss]hinobi",
+   "exceptions": [
+    "arc09_ch040:187"
+   ]
+  },
+  {
+   "jp": "大精霊",
+   "en": "Great Spirit",
+   "exceptions": [
+    "arc09_ch018:10",
+    "arc10_ch044:134"
+   ]
+  },
+  {
+   "jp": "剣奴(?!孤島)",
+   "en": "[Gg]ladiator",
+   "exceptions": []
+  },
+  {
+   "jp": "プレアデス",
+   "en": "Pleiades",
+   "exceptions": []
+  },
+  {
+   "jp": "ヴォラキア",
+   "en": "Vollachia",
+   "exceptions": [
+    "arc07_ch097:56"
+   ]
+  },
+  {
+   "jp": "ルグニカ",
+   "en": "Lugunica",
+   "exceptions": []
+  },
+  {
+   "jp": "属性",
+   "en": "[Aa]ffinit",
+   "exceptions": [
+    "arc07_ch001:81",
+    "arc09_ch017:87",
+    "arc09_ch019:237",
+    "arc09_ch043:129",
+    "arc09_ch048:186",
+    "arc09_ch048:254"
+   ]
+  },
+  {
+   "jp": "『暴食』",
+   "en": "Glutton(y|ies)",
+   "exceptions": []
+  },
+  {
+   "jp": "『怠惰』",
+   "en": "Sloth",
+   "exceptions": [
+    "arc09_ch053:169"
+   ]
+  },
+  {
+   "jp": "加護",
+   "en": "Divine Protection",
+   "exceptions": [
+    "arc07_ch055:27",
+    "arc07_ch055:28",
+    "arc08_ch019:153",
+    "arc09_ch021:142",
+    "arc10_ch039:73",
+    "arc10_ch046:171"
+   ]
+  },
+  {
+   "jp": "権能",
+   "en": "Authorit",
+   "exceptions": []
+  },
+  {
+   "jp": "監視塔",
+   "en": "[Ww]atchtower",
+   "exceptions": [
+    "arc10_ch006:15"
+   ]
+  },
+  {
+   "jp": "大瀑布",
+   "en": "Great Waterfall",
+   "exceptions": []
+  },
+  {
+   "jp": "魔石砲",
+   "en": "[Mm]agic-stone cannon",
+   "exceptions": []
+  },
+  {
+   "jp": "シュバルツ",
+   "en": "Schwarz",
+   "exceptions": []
+  },
+  {
+   "jp": "カフマ",
+   "en": "Kafma",
+   "exceptions": [
+    "arc07_ch086:195"
+   ]
+  },
+  {
+   "jp": "チシャ",
+   "en": "Chisha",
+   "exceptions": [
+    "arc07_ch107:319",
+    "arc08_ch057:365",
+    "arc08_ch057:367",
+    "arc08_ch057:379",
+    "arc08_ch057:394"
+   ]
+  },
+  {
+   "jp": "スピカ",
+   "en": "Spica",
+   "exceptions": [
+    "arc08_ch062:46"
+   ]
+  },
+  {
+   "jp": "セシルス",
+   "en": "Cecilus",
+   "exceptions": [
+    "arc07_ch061:333",
+    "arc07_ch109:361",
+    "arc08_ch016:306",
+    "arc08_ch039:184",
+    "arc08_ch039:185",
+    "arc08_ch039:199",
+    "arc08_ch039:226",
+    "arc08_ch057:29",
+    "arc08_ch065:257",
+    "arc08_ch065:264"
+   ]
+  },
+  {
+   "jp": "アラキア",
+   "en": "Arakiya",
+   "exceptions": [
+    "arc07_ch024:541",
+    "arc07_ch025:98",
+    "arc07_ch025:125",
+    "arc07_ch025:176",
+    "arc08_ch009:139",
+    "arc08_ch009:190",
+    "arc08_ch009:220",
+    "arc08_ch009:250",
+    "arc08_ch043:51",
+    "arc08_ch043:102",
+    "arc08_ch056:104",
+    "arc08_ch065:244"
+   ]
+  },
+  {
+   "jp": "ヴィンセント",
+   "en": "Vincent",
+   "exceptions": [
+    "arc08_ch011:27",
+    "arc08_ch022:44",
+    "arc08_ch025:303",
+    "arc08_ch026:179",
+    "arc08_ch026:316",
+    "arc08_ch068:194"
+   ]
+  },
+  {
+   "jp": "アルデバラン",
+   "en": "Aldebaran",
+   "exceptions": [
+    "arc09_ch014:55",
+    "arc09_ch015:50",
+    "arc09_ch015:215",
+    "arc09_ch016:150",
+    "arc09_ch017:125",
+    "arc09_ch018:82",
+    "arc09_ch019:334",
+    "arc09_ch020:122",
+    "arc09_ch020:164",
+    "arc09_ch021:58",
+    "arc09_ch021:90",
+    "arc09_ch021:297",
+    "arc09_ch023:103",
+    "arc09_ch024:385",
+    "arc09_ch030:95",
+    "arc09_ch038:193",
+    "arc09_ch039:161",
+    "arc09_ch040:60",
+    "arc09_ch040:80",
+    "arc09_ch040:98",
+    "arc09_ch052:57",
+    "arc09_ch053:140",
+    "arc09_ch053:182",
+    "arc09_ch054:258",
+    "arc09_ch057:68",
+    "arc09_ch057:89"
+   ]
+  },
+  {
+   "jp": "ベルステツ",
+   "en": "Berstetz",
+   "exceptions": [
+    "arc07_ch109:173",
+    "arc08_ch027:413"
+   ]
+  },
+  {
+   "jp": "マデリン",
+   "en": "Madelline",
+   "exceptions": [
+    "arc07_ch056b:72",
+    "arc07_ch056b:77",
+    "arc07_ch056b:303",
+    "arc07_ch092:139",
+    "arc08_ch055:94",
+    "arc08_ch055:163",
+    "arc08_ch055:198",
+    "arc08_ch055:203",
+    "arc08_ch055:219",
+    "arc08_ch055:229",
+    "arc08_ch055:280",
+    "arc08_ch055:285",
+    "arc08_ch069:58",
+    "arc09_ch004:13",
+    "arc09_ch004:25",
+    "arc09_ch004:84"
+   ]
+  },
+  {
+   "jp": "モグロ",
+   "en": "Moguro",
+   "exceptions": []
+  },
+  {
+   "jp": "ゴズ",
+   "en": "Goz",
+   "exceptions": [
+    "arc08_ch014:166",
+    "arc08_ch014:295"
+   ]
+  },
+  {
+   "jp": "グルービー",
+   "en": "Groovy",
+   "exceptions": [
+    "arc08_ch039:58"
+   ]
+  },
+  {
+   "jp": "オルバルト",
+   "en": "Olbart",
+   "exceptions": [
+    "arc07_ch041:187",
+    "arc07_ch041:273",
+    "arc07_ch042:128",
+    "arc07_ch042:204",
+    "arc07_ch043:231",
+    "arc07_ch057:60",
+    "arc07_ch100:261",
+    "arc08_ch067:250"
+   ]
+  },
+  {
+   "jp": "ヨルナ",
+   "en": "Yorna",
+   "exceptions": [
+    "arc07_ch036:194",
+    "arc07_ch037:111",
+    "arc07_ch050:290",
+    "arc07_ch055:296",
+    "arc07_ch056:3",
+    "arc07_ch058:203",
+    "arc07_ch101:78",
+    "arc08_ch009:130",
+    "arc08_ch029:72",
+    "arc08_ch029:111",
+    "arc08_ch029:168",
+    "arc08_ch029:173"
+   ]
+  },
+  {
+   "jp": "ハインケル",
+   "en": "Heinkel",
+   "exceptions": [
+    "arc07_ch056b:97",
+    "arc07_ch093:176",
+    "arc07_ch093:204",
+    "arc09_ch021:59",
+    "arc09_ch027:171",
+    "arc09_ch029:69",
+    "arc09_ch037:186",
+    "arc10_ch025:90",
+    "arc10_ch026:60",
+    "arc10_ch026:64",
+    "arc10_ch026:271",
+    "arc10_ch027:180",
+    "arc10_ch046:282"
+   ]
+  },
+  {
+   "jp": "フィルオーレ",
+   "en": "Filore",
+   "exceptions": [
+    "arc09_ch044:153",
+    "arc10_ch003:221",
+    "arc10_ch007:145",
+    "arc10_ch010:304",
+    "arc10_ch011:204",
+    "arc10_ch011:240",
+    "arc10_ch026:12",
+    "arc10_ch026:52",
+    "arc10_ch026:374",
+    "arc10_ch027:26",
+    "arc10_ch027:90",
+    "arc10_ch028:286"
+   ]
+  },
+  {
+   "jp": "パラディオ",
+   "en": "Palladio",
+   "exceptions": [
+    "arc08_ch061:26"
+   ]
+  },
+  {
+   "jp": "ラミア",
+   "en": "Lamia",
+   "exceptions": [
+    "arc08_ch026:319",
+    "arc08_ch027:52",
+    "arc08_ch027:56",
+    "arc08_ch027:378",
+    "arc08_ch027:391"
+   ]
+  },
+  {
+   "jp": "スピンクス",
+   "en": "Sphinx",
+   "exceptions": [
+    "arc08_ch059:157",
+    "arc08_ch067:4",
+    "arc08_ch074:213"
+   ]
+  },
+  {
+   "jp": "エッゾ",
+   "en": "Ezzo",
+   "exceptions": []
+  },
+  {
+   "jp": "クリンド",
+   "en": "Clind",
+   "exceptions": [
+    "arc09_ch009:18",
+    "arc09_ch009:54",
+    "arc09_ch048:207"
+   ]
+  },
+  {
+   "jp": "ヤエ",
+   "en": "Yae",
+   "exceptions": [
+    "arc09_ch017:219",
+    "arc09_ch022:275",
+    "arc09_ch026:14",
+    "arc09_ch026:60",
+    "arc09_ch026:68",
+    "arc09_ch026:106",
+    "arc09_ch026:116",
+    "arc09_ch026:139",
+    "arc09_ch026:162",
+    "arc09_ch026:203",
+    "arc09_ch026:209",
+    "arc09_ch026:210",
+    "arc09_ch038:192",
+    "arc09_ch051:21",
+    "arc09_ch051:84",
+    "arc09_ch051:96",
+    "arc09_ch051:119",
+    "arc09_ch051:210",
+    "arc09_ch051:219",
+    "arc09_ch057:115"
+   ]
+  },
+  {
+   "jp": "メィリィ",
+   "en": "Meili",
+   "exceptions": [
+    "arc09_ch033:111"
+   ]
+  },
+  {
+   "jp": "タンザ",
+   "en": "Tanza",
+   "exceptions": [
+    "arc08_ch035:39",
+    "arc08_ch047:33",
+    "arc09_ch005:191"
+   ]
+  },
+  {
+   "jp": "ミゼルダ",
+   "en": "Mizelda",
+   "exceptions": [
+    "arc07_ch020:78",
+    "arc07_ch024:447",
+    "arc07_ch024:448",
+    "arc07_ch024:463"
+   ]
+  },
+  {
+   "jp": "タリッタ",
+   "en": "Taritta",
+   "exceptions": [
+    "arc07_ch045:133",
+    "arc07_ch045:227",
+    "arc07_ch045:251",
+    "arc07_ch045:253",
+    "arc07_ch045:269",
+    "arc07_ch055:72",
+    "arc07_ch055:202",
+    "arc07_ch057:170",
+    "arc07_ch057:219",
+    "arc09_ch003:76",
+    "arc09_ch003:81"
+   ]
+  },
+  {
+   "jp": "グスタフ",
+   "en": "Gustav",
+   "exceptions": []
+  },
+  {
+   "jp": "ヒアイン",
+   "en": "Hiain",
+   "exceptions": [
+    "arc07_ch066:267"
+   ]
+  },
+  {
+   "jp": "ヴァイツ",
+   "en": "Weitz",
+   "exceptions": []
+  },
+  {
+   "jp": "イドラ",
+   "en": "Idra",
+   "exceptions": []
+  },
+  {
+   "jp": "バルロイ",
+   "en": "Balleroy",
+   "exceptions": [
+    "arc08_ch051:183",
+    "arc08_ch053:125",
+    "arc08_ch053:229",
+    "arc08_ch053:238",
+    "arc08_ch053:261",
+    "arc08_ch055:164"
+   ]
+  },
+  {
+   "jp": "ロウアン",
+   "en": "Rowan",
+   "exceptions": [
+    "arc07_ch017:356",
+    "arc07_ch017:382"
+   ]
+  },
+  {
+   "jp": "トッド",
+   "en": "Todd",
+   "exceptions": [
+    "arc07_ch008:265",
+    "arc07_ch008:303",
+    "arc07_ch009:146",
+    "arc07_ch009:332",
+    "arc07_ch018:245",
+    "arc07_ch075:562",
+    "arc07_ch102:33",
+    "arc08_ch005:385"
+   ]
+  },
+  {
+   "jp": "ジャマル",
+   "en": "Jamal",
+   "exceptions": [
+    "arc07_ch018:455",
+    "arc07_ch023:629"
+   ]
+  },
+  {
+   "jp": "ウビルク",
+   "en": "Ubilluk",
+   "exceptions": []
+  },
+  {
+   "jp": "セリーナ",
+   "en": "Serina",
+   "exceptions": []
+  },
+  {
+   "jp": "ズィクル",
+   "en": "Zikr",
+   "exceptions": [
+    "arc07_ch021:61",
+    "arc07_ch021:67",
+    "arc07_ch021:223",
+    "arc07_ch024:515",
+    "arc07_ch096:112",
+    "arc07_ch096:177"
+   ]
+  },
+  {
+   "jp": "フロップ",
+   "en": "Flop",
+   "exceptions": [
+    "arc07_ch017:122",
+    "arc07_ch017:204",
+    "arc07_ch018:395",
+    "arc07_ch019:230",
+    "arc07_ch020:218",
+    "arc07_ch023:292",
+    "arc07_ch023:399",
+    "arc07_ch056b:57",
+    "arc07_ch058b:117",
+    "arc07_ch059b:423",
+    "arc07_ch076:274",
+    "arc07_ch110:506",
+    "arc08_ch025:66",
+    "arc08_ch025:167"
+   ]
+  },
+  {
+   "jp": "ミディアム",
+   "en": "Medium",
+   "exceptions": [
+    "arc07_ch018:395",
+    "arc07_ch018:461",
+    "arc07_ch060:118",
+    "arc08_ch033:136"
+   ]
+  },
+  {
+   "jp": "フランダース",
+   "en": "Flanders",
+   "exceptions": []
+  },
+  {
+   "jp": "ラチンス",
+   "en": "Lachins",
+   "exceptions": [
+    "arc09_ch019:254",
+    "arc09_ch020:279",
+    "arc09_ch023:41",
+    "arc09_ch045:138"
+   ]
+  },
+  {
+   "jp": "カンバリー",
+   "en": "Camberley",
+   "exceptions": []
+  },
+  {
+   "jp": "マーコス",
+   "en": "Marcos",
+   "exceptions": [
+    "arc10_ch028:87"
+   ]
+  },
+  {
+   "jp": "エミリア",
+   "en": "\\bEmilia\\b",
+   "exceptions": [
+    "arc07_ch008:41",
+    "arc07_ch057b:58",
+    "arc07_ch068:220",
+    "arc07_ch078:17",
+    "arc07_ch099:175",
+    "arc07_ch100:21",
+    "arc07_ch100:117",
+    "arc07_ch100:314",
+    "arc07_ch100:320",
+    "arc07_ch104:124",
+    "arc07_ch104:158",
+    "arc08_ch008:7",
+    "arc08_ch008:51",
+    "arc08_ch008:183",
+    "arc08_ch032:170",
+    "arc08_ch044:131",
+    "arc08_ch063:155",
+    "arc09_ch004:131",
+    "arc09_ch004:238",
+    "arc09_ch025:36",
+    "arc09_ch025:108",
+    "arc09_ch025:135",
+    "arc09_ch034:73",
+    "arc09_ch052:177",
+    "arc09_ch053:25",
+    "arc10_ch001:45",
+    "arc10_ch001:114",
+    "arc10_ch001:130",
+    "arc10_ch001:132",
+    "arc10_ch002:205",
+    "arc10_ch009:145",
+    "arc10_ch011:36",
+    "arc10_ch028:324",
+    "arc10_ch029:273",
+    "arc10_ch043:254",
+    "arc10_ch043:349",
+    "arc10_ch043:353",
+    "arc10_ch044:222",
+    "arc10_ch045:40",
+    "arc10_ch045:58",
+    "arc10_ch050:224"
+   ]
+  },
+  {
+   "jp": "ベアトリス",
+   "en": "\\bBeatrice\\b",
+   "exceptions": [
+    "arc08_ch017:187",
+    "arc08_ch020:45",
+    "arc09_ch012:455",
+    "arc10_ch031:132",
+    "arc10_ch039:45"
+   ]
+  },
+  {
+   "jp": "アベル",
+   "en": "\\bAbel\\b",
+   "exceptions": [
+    "arc07_ch012:234",
+    "arc07_ch012:369",
+    "arc07_ch013:204",
+    "arc07_ch019:236",
+    "arc07_ch020:74",
+    "arc07_ch020:208",
+    "arc07_ch020:248",
+    "arc07_ch020:479",
+    "arc07_ch023:360",
+    "arc07_ch024:385",
+    "arc07_ch024:422",
+    "arc07_ch024:433",
+    "arc07_ch024:538",
+    "arc07_ch025:284",
+    "arc07_ch026:184",
+    "arc07_ch029:45",
+    "arc07_ch041:120",
+    "arc07_ch045:112",
+    "arc07_ch045:116",
+    "arc07_ch054:250",
+    "arc07_ch059b:289",
+    "arc07_ch087:26",
+    "arc07_ch103:153",
+    "arc07_ch107:20",
+    "arc07_ch107:29",
+    "arc07_ch107:30",
+    "arc07_ch107:86",
+    "arc07_ch107:124",
+    "arc07_ch107:151",
+    "arc07_ch107:165",
+    "arc07_ch107:214",
+    "arc07_ch107:222",
+    "arc07_ch107:267",
+    "arc07_ch107:270",
+    "arc07_ch107:272",
+    "arc07_ch107:288",
+    "arc07_ch107:294",
+    "arc07_ch107:312",
+    "arc07_ch108:12",
+    "arc07_ch108:182",
+    "arc07_ch109:127",
+    "arc07_ch109:138",
+    "arc07_ch109:386",
+    "arc07_ch109:388",
+    "arc08_ch012:0",
+    "arc08_ch026:227",
+    "arc08_ch061:2"
+   ]
+  },
+  {
+   "jp": "プリシラ",
+   "en": "\\bPriscilla\\b",
+   "exceptions": [
+    "arc07_ch025:53",
+    "arc07_ch028:168",
+    "arc07_ch056b:244",
+    "arc07_ch056b:339",
+    "arc07_ch058b:247",
+    "arc07_ch080:195",
+    "arc07_ch080:212",
+    "arc09_ch004:180",
+    "arc09_ch027:141",
+    "arc09_ch051:125"
+   ]
+  },
+  {
+   "jp": "ガーフィール",
+   "en": "\\bGarfiel\\b",
+   "exceptions": [
+    "arc07_ch100:266",
+    "arc07_ch100:270",
+    "arc08_ch017:100",
+    "arc08_ch017:242",
+    "arc08_ch019:45",
+    "arc08_ch044:26",
+    "arc08_ch044:36",
+    "arc08_ch054:63",
+    "arc08_ch054:77",
+    "arc08_ch054:192",
+    "arc08_ch054:209",
+    "arc08_ch055:77",
+    "arc09_ch010:83",
+    "arc09_ch010:134",
+    "arc09_ch010:154",
+    "arc09_ch012:259",
+    "arc10_ch016:154",
+    "arc10_ch016:156",
+    "arc10_ch018:45",
+    "arc10_ch018:57",
+    "arc10_ch018:81"
+   ]
+  },
+  {
+   "jp": "オットー",
+   "en": "\\bOtto\\b",
+   "exceptions": [
+    "arc07_ch078:293",
+    "arc07_ch090:201",
+    "arc07_ch095:327",
+    "arc07_ch095:479",
+    "arc07_ch102:141",
+    "arc07_ch110:170",
+    "arc08_ch024:211",
+    "arc08_ch024:223",
+    "arc08_ch032:204",
+    "arc09_ch038:245",
+    "arc10_ch001:85",
+    "arc10_ch016:88",
+    "arc10_ch022:15",
+    "arc10_ch029:273"
+   ]
+  },
+  {
+   "jp": "ラインハルト",
+   "en": "\\bReinhard\\b",
+   "exceptions": [
+    "arc09_ch037:166",
+    "arc10_ch017:380",
+    "arc10_ch018:87",
+    "arc10_ch018:132",
+    "arc10_ch027:273"
+   ]
+  },
+  {
+   "jp": "ロズワール",
+   "en": "\\bRoswaal\\b",
+   "exceptions": [
+    "arc07_ch082:177",
+    "arc08_ch017:150",
+    "arc08_ch018:64",
+    "arc08_ch032:194",
+    "arc08_ch053:27",
+    "arc09_ch038:124",
+    "arc09_ch048:4",
+    "arc09_ch048:255"
+   ]
+  },
+  {
+   "jp": "ペトラ",
+   "en": "\\bPetra\\b",
+   "exceptions": [
+    "arc07_ch005:67",
+    "arc07_ch005:108",
+    "arc07_ch102:166",
+    "arc07_ch102:176",
+    "arc09_ch011:9",
+    "arc09_ch011:27",
+    "arc09_ch011:37",
+    "arc09_ch012:376",
+    "arc09_ch015:100",
+    "arc09_ch024:47",
+    "arc09_ch024:58",
+    "arc09_ch024:71",
+    "arc09_ch024:87",
+    "arc09_ch024:88",
+    "arc09_ch024:124",
+    "arc09_ch024:167",
+    "arc09_ch032:88",
+    "arc09_ch032:123",
+    "arc09_ch032:158",
+    "arc09_ch032:171",
+    "arc09_ch033:137",
+    "arc09_ch034:56",
+    "arc09_ch036:33",
+    "arc09_ch043:45",
+    "arc09_ch046:20",
+    "arc09_ch054:281",
+    "arc09_ch054:291",
+    "arc09_ch056:93",
+    "arc09_ch056:94",
+    "arc09_ch056:95",
+    "arc09_ch056:195",
+    "arc10_ch018:105",
+    "arc10_ch029:273"
+   ]
+  },
+  {
+   "jp": "ヴィルヘルム",
+   "en": "\\bWilhelm\\b",
+   "exceptions": [
+    "arc09_ch026:175"
+   ]
+  },
+  {
+   "jp": "クルシュ",
+   "en": "\\bCrusch\\b",
+   "exceptions": [
+    "arc10_ch008:56",
+    "arc10_ch008:63",
+    "arc10_ch010:70",
+    "arc10_ch013:45",
+    "arc10_ch014:169",
+    "arc10_ch014:177",
+    "arc10_ch037:55",
+    "arc10_ch038:118",
+    "arc10_ch038:126",
+    "arc10_ch044:71"
+   ]
+  },
+  {
+   "jp": "ユリウス",
+   "en": "\\bJulius\\b",
+   "exceptions": [
+    "arc07_ch001:136"
+   ]
+  },
+  {
+   "jp": "アナスタシア",
+   "en": "\\bAnastasia\\b",
+   "exceptions": [
+    "arc08_ch061:226",
+    "arc09_ch002:102"
+   ]
+  },
+  {
+   "jp": "クーナ",
+   "en": "\\bKuna\\b",
+   "exceptions": [
+    "arc07_ch015:122",
+    "arc07_ch019:121"
+   ]
+  },
+  {
+   "jp": "ホーリィ",
+   "en": "\\bHolly\\b",
+   "exceptions": [
+    "arc07_ch015:146",
+    "arc07_ch019:117"
+   ]
+  },
+  {
+   "jp": "ウタカタ",
+   "en": "\\bUtakata\\b",
+   "exceptions": [
+    "arc07_ch056b:288"
+   ]
+  },
+  {
+   "jp": "ハリベル",
+   "en": "\\bHalibel\\b",
+   "exceptions": [
+    "arc08_ch049:74",
+    "arc08_ch049:80",
+    "arc08_ch049:81",
+    "arc08_ch050:34",
+    "arc08_ch050:37",
+    "arc08_ch050:52",
+    "arc08_ch050:54",
+    "arc08_ch050:55",
+    "arc08_ch050:90",
+    "arc08_ch066:164",
+    "arc08_ch066:227"
+   ]
+  }
+ ],
+ "never": [
+  "\\b[Uu]ndead\\b",
+  "\\b[Ww]yverns?\\b",
+  "\\bKachua\\b",
+  "\\bCufman\\b",
+  "\\bSchwartz\\b",
+  "\\bMidium\\b",
+  "\\bMadelyn\\b",
+  "\\bVollakia",
+  "\\bLugnica"
+ ]
+}

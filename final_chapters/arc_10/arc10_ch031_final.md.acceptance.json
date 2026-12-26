@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch031_jp.md",
   "source_sha256": "25ad1cbd962d47471e607ee4743bcfa4413eca80d8862ece940b94a3ad626426",
   "final_path": "final_chapters/arc_10/arc10_ch031_final.md",
-  "output_sha256": "75e6674e67cb1ee3986db871aa46758248c2a5de2d3b0c83e773e2f4ba03ee20",
+  "output_sha256": "bd1314921582836fe00da42f56e65a501e3ae1d4e36e6b564b9bec3fe2d51cd7",
   "reference_sha256": "27bdbf4661e8a50629d556dca9998bba5c9fab20233beabf9a5f3a4973358f91",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,23 @@
         "organization takes the article: “the Six Tongues”"
       ],
       "prior_receipt_sha256": "7bb5d0f0367efb554765d1c13e69553228f27a166a4386929ffbd73bdad9d1f0"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "75e6674e67cb1ee3986db871aa46758248c2a5de2d3b0c83e773e2f4ba03ee20",
+      "output_sha256": "bd1314921582836fe00da42f56e65a501e3ae1d4e36e6b564b9bec3fe2d51cd7",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        149
+      ],
+      "findings": [
+        "\"Voiced the conclusion beyond their awe\" is a word-for-word calque of 驚嘆の先の結論 that does not parse naturally in English; the sense is that Crusch put into words the conclusion that lay past the initial amazement."
+      ],
+      "prior_receipt_sha256": "df5b373972acc1672cca30cbe40fc4d4a4caa0981eb970d1093e083c7302cbad"
     }
   ]
 }

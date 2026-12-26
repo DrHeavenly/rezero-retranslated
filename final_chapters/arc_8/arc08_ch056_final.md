@@ -370,7 +370,7 @@ Yet it was not enough. Only weakening her, only holding her back, was not enough
 
 To get in the way of the Great Disaster’s aim, Arakiya had stuffed it into her mouth.
 
-The Great Spirit, which had suffered whatever was done to it without resistance, had through being taken into Arakiya learned the fear of being lost.
+The Great Spirit, which had suffered whatever was done to it without resistance, had been taken into Arakiya, and through that had learned the fear of being lost.
 
 Just one more push. With one more push, the Great Spirit would understand.
 

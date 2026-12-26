@@ -11,6 +11,7 @@ import unittest
 from unittest.mock import patch
 import acceptance as ac
 import references as refs
+import settled_terms
 import translation as tr
 
 PROJECT=Path(__file__).resolve().parent.parent
@@ -349,6 +350,15 @@ import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{
         import dialogue_speaker_map as dsm
         self.assertEqual(dsm.paragraph_key('> \u201cHi,\u201d   said\n> Subaru.'),'7243c171d682b26c')
         self.assertEqual(dsm.paragraph_key('- \u201cHello.\u201d'),'b3bc106680420269')
+    def test_settled_terms_check_catches_drift(self):
+        data={'terms':[{'jp':'飛竜','en':'[Ff]lying dragon','exceptions':['c:3']}],'never':[r'\b[Ww]yverns?\b']}
+        text=[('c',1,'飛竜だ','A flying dragon.'),('c',2,'飛竜だ','A wyvern.'),('c',3,'飛竜だ','It flew.'),('c',4,'犬だ','A dog.')]
+        missing,retired=settled_terms.problems(data,text)
+        self.assertEqual(missing,{'飛竜':[('c:2','A wyvern.')]});self.assertEqual([r[0] for r in retired],['c:2'])
+    def test_published_finals_keep_settled_terms(self):
+        data=json.loads(settled_terms.DATA.read_text());text=list(settled_terms.blocks());self.assertGreater(len(text),90000)
+        missing,retired=settled_terms.problems(data,text)
+        self.assertEqual((missing,retired),({},[]),'See python3 tools/settled_terms.py')
     def test_skill_symlink(self):self.assertEqual((PROJECT/'.agents/skills').resolve(),(PROJECT/'.claude/skills').resolve())
 
 if __name__=='__main__':unittest.main(verbosity=2)

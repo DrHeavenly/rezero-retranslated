@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch009_jp.md",
   "source_sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d",
   "final_path": "final_chapters/arc_8/arc08_ch009_final.md",
-  "output_sha256": "e84ca3dca1a001221628bc65c1151319b97ee9cd657461aed432050f9b31b9e4",
+  "output_sha256": "8bf9d2ab4bd26ddc0201fce6723467f82f2a1dd4b1e3753a7a1efc80f11dc36f",
   "reference_sha256": "ab47eab0054073c3c76d47fc4423542ad1b8390a0b438724394920e63d5de00e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -160,6 +160,27 @@
         "\"As she spoke, Priska had swung the 'Yang Sword' through—the falling Arakiya never realized\" clashes in tense, leaves \"through\" hanging, and splices two sentences with a dash."
       ],
       "prior_receipt_sha256": "5ba9a9bdcb4da3216db86f58870657243560bcafbc815efedf19af5747ac6011"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e84ca3dca1a001221628bc65c1151319b97ee9cd657461aed432050f9b31b9e4",
+      "output_sha256": "8bf9d2ab4bd26ddc0201fce6723467f82f2a1dd4b1e3753a7a1efc80f11dc36f",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        90,
+        98,
+        107,
+        148
+      ],
+      "findings": [
+        "\"wolf-people\" departs from the settled term or the Japanese; \"wolfmen\" is right.",
+        "魔都 is settled as \"Demon City\"."
+      ],
+      "prior_receipt_sha256": "2e94fd5c8bd4353f65e141e0b977f1e79519bc81275d8b9871528e282aaed81f"
     }
   ]
 }

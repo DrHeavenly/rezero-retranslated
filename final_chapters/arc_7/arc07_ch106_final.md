@@ -192,7 +192,7 @@ Spoken to thus, the false Emperor warming the throne guarded his silence.
 
 Guarded it. Had what he guarded with that silence been mere petty pride, there might still have been some salvation in it.
 
-“You drove me from the throne, disposed of that wretch Goz when he learned what had happened, schemed to forestall and crush my measures after my escape, and even played a part in the annihilation of the demon city. The embers spread, setting the whole land ablaze, and you finally let insolent boots trample the imperial capital itself, the forbidden ground beyond the reach of any rebel’s treasonous intent.”
+“You drove me from the throne, disposed of that wretch Goz when he learned what had happened, schemed to forestall and crush my measures after my escape, and even played a part in the annihilation of the Demon City. The embers spread, setting the whole land ablaze, and you finally let insolent boots trample the imperial capital itself, the forbidden ground beyond the reach of any rebel’s treasonous intent.”
 
 “Do you mean to say that had it been you upon the throne, things would not have turned out so?”
 

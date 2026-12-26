@@ -16,7 +16,7 @@ It wasn’t that he couldn’t understand the principle. In short, what was happ
 
 “E-Even so, is this really something a person can get used to?”
 
-Meili sat quietly on the seat, resting her chin on her hands atop her knees. Answering Petra, who clung timidly to the cloak of the old hand playing it cool, Meili let out a smug little “Hmph,” and said,
+Meili sat quietly on the seat, resting her chin on her hands atop her knees. She was playing it cool as the one with experience, and at the question from Petra, who clung timidly to her cloak, Meili let out a smug little “Hmph,” and said,
 
 “So even Petra-chan has things she’s scared of~ How surprising~”
 

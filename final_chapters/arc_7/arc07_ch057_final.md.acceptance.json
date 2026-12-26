@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch057_jp.md",
   "source_sha256": "0334dcb613e48f9f3dcd21ffdffa30fee3319deba1e85ba204d92c7141dd401f",
   "final_path": "final_chapters/arc_7/arc07_ch057_final.md",
-  "output_sha256": "72a4551100722432dc9ba749c519a9a9e11672ce9a5287343f50f0ea7dbe0539",
+  "output_sha256": "2f15e6074fc07a6eba74546ff441ae17dc817e0111a6e1140ea8d5af645a9e84",
   "reference_sha256": "ff63df507cc7db2eac4c7178c6f0bafad6c054470e8ae41e6af956ee9eeab2ee",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -160,6 +160,28 @@
         "After the opening \"Under questioning from...\", the reader expects a main verb for \"the torment\", but the sentence stops without one."
       ],
       "prior_receipt_sha256": "af96140cf159545d82e2e742547497bc5c3591f5e307881e874b5a649200a953"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "72a4551100722432dc9ba749c519a9a9e11672ce9a5287343f50f0ea7dbe0539",
+      "output_sha256": "2f15e6074fc07a6eba74546ff441ae17dc817e0111a6e1140ea8d5af645a9e84",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        36,
+        87,
+        139,
+        182,
+        273,
+        295
+      ],
+      "findings": [
+        "魔都 is settled as \"Demon City\"."
+      ],
+      "prior_receipt_sha256": "f758465f6cd8c0f75c852060bb8f27368f6b281aa70159451cec5c0e6b4767b6"
     }
   ]
 }

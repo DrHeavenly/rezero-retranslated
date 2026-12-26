@@ -400,7 +400,7 @@ He had trained his subordinates hard enough that even if Gudda’s own head were
 
 All at once, before they could even put up a proper resistance, the imperial soldiers were smashed apart by the offensive power of the surging pack of insurgents and completely pulverized.
 
-At that all-too-shocking sight, a fierce emotion surpassing even the day he had watched his General’s head bitten to pieces right before his eyes dominated Gudda’s entire body—
+At that all-too-shocking sight, a fierce emotion surpassing even what he had felt the day he watched his General’s head bitten to pieces right before his eyes dominated Gudda’s entire body—
 
 “—This is absurd.”
 
@@ -422,7 +422,7 @@ Do you recall the lengthy lecture given earlier regarding the drawbacks of Yang 
 
 Heavily dependent on the caster’s skill and capacity, and frequently throwing the recipients’ coordination out of step, its deployment in group warfare had been a folly that carved the stigma of the Emperor of Great Defeat onto a past Emperor, and one that even Vincent Vollachia, hailed as a wise Emperor, had promptly abandoned at the consideration stage.
 
-Yet what if, supposing, such a thing as this were possible?
+Yet what if, just hypothetically, something like this were possible?
 
 Suppose every member of a force numbering in the hundreds or thousands could be enhanced to exactly the same degree, and every one of them started with so little fighting ability or skill that the gap between their ordinary and newly strengthened selves never tripped them up.
 

@@ -1,6 +1,6 @@
 # Chapter 5 — Nine Hundred and Thirty-One Blows
 
-—On the rooftop of the Great Fortress of Fortress City Garkla, a stronghold that towered with singular presence even in a city where the aftermath of the fierce battle against the Great Disaster still lingered heavily, an unusual atmosphere hung in the air.
+—On the rooftop of the great fortress of Fortress City Garkla, a stronghold that towered with singular presence even in a city where the aftermath of the fierce battle against the Great Disaster still lingered heavily, an unusual atmosphere hung in the air.
 
 The rooftop had been designed for a considerable number of soldiers to line up and loose arrows in times of crisis, yet it had surely never been meant to hold a crowd of this size—more than a hundred people gathered together.
 
@@ -54,7 +54,7 @@ Blood dripping steadily from his nose, Subaru forced the words out, his eyes blo
 
 At that voice, the man with the skull tattoo who had already punched Subaru more than twenty times—Weitz—twisted his fierce features and raised his fist once again.
 
-And so Subaru was struck again, and the blood from his nose spattered, further staining the floor of the Great Fortress’s rooftop.
+And so Subaru was struck again, and the blood from his nose spattered, further staining the floor of the great fortress’s rooftop.
 
 This had been repeated over and over these past few days, and for more than an hour today alone.
 
@@ -66,7 +66,7 @@ And watching it was Beatrice—no, not Beatrice alone.
 
 ““————””
 
-All around them, more than a hundred people crowded the rooftop of the Great Fortress.
+All around them, more than a hundred people crowded the rooftop of the great fortress.
 
 Every last one of them belonged to the Pleiades Battalion that Natsuki Subaru had won over to his side in this Empire, and at the same time, they were the witnesses to this duel.
 

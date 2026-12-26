@@ -2,7 +2,7 @@
 
 Breathing hard, being careful not to jostle the head of the girl cradled in her arms, she ran as though she were flying.
 
-The instant word reached her ears that a column of carriages had arrived on the south side of the city and a large crowd had come from the demon city of Chaos Flame, Emilia set her silver hair dancing as she raced toward their long-awaited reunion.
+The instant word reached her ears that a column of carriages had arrived on the south side of the city and a large crowd had come from the Demon City of Chaos Flame, Emilia set her silver hair dancing as she raced toward their long-awaited reunion.
 
 “We’ll be able to see Subaru real soon, Beatrice…!”
 
@@ -66,7 +66,7 @@ While using magic for all sorts of things was fairly common in the Kingdom, appa
 
 As Mizelda’s lips relaxed into a smile, Emilia smiled back with an “Is that so.”
 
-The name “Taritta,” which she had heard several times before, should have been the name of Mizelda’s younger sister. Taritta, of whom Mizelda was apparently so proud, had been part of the group that departed Guaral for the demon city to the southeast—
+The name “Taritta,” which she had heard several times before, should have been the name of Mizelda’s younger sister. Taritta, of whom Mizelda was apparently so proud, had been part of the group that departed Guaral for the Demon City to the southeast—
 
 “—! Right, that’s right! The people who went south have come back, haven’t they?”
 
@@ -122,7 +122,7 @@ Together, all of them would be able to welcome Subaru back after being separated
 
 Yes, that was what Emilia had been hoping for, and yet—
 
-“I am afraid Subaru-sama has gone missing again in the demon city of Chaos Flame. …There was no sign of Subaru-sama in any of the carriages that returned.”
+“I am afraid Subaru-sama has gone missing again in the Demon City of Chaos Flame. …There was no sign of Subaru-sama in any of the carriages that returned.”
 
 Looking pained just to speak the words aloud, Frederica delivered that sorrowful report.
 
@@ -210,7 +210,7 @@ The girl beside Medium wore a downcast look and had given her murmur a tone clea
 
 Yes, it was Emilia, whose brows had drooped at the sight of the girl.
 
-Holding the sleeping Beatrice in her arms, Emilia had been one of the hardest hit upon hearing that Subaru wasn’t among the group that had returned from the demon city.
+Holding the sleeping Beatrice in her arms, Emilia had been one of the hardest hit upon hearing that Subaru wasn’t among the group that had returned from the Demon City.
 
 Compared to her and Petra, calling Otto’s own disappointment by the same name would have been presumptuous. Not that he’d had a feeling their reunion might not go smoothly, of course.
 
@@ -272,7 +272,7 @@ And according to Kuna and Holly, it seemed that what finally made the enemy memb
 
 Which meant Medium’s brother-loving defense wasn’t far from the truth at all.
 
-Of course, having only just returned from the demon city, Abel had no way of knowing those particulars—
+Of course, having only just returned from the Demon City, Abel had no way of knowing those particulars—
 
 “Zikr.”
 
@@ -304,7 +304,7 @@ A fox-eared beauty with a presence so powerful it seemed out of place and an ext
 
 Even without it being stated outright, Otto could tell.
 
-This woman possessing such overwhelming presence was the very reason Abel and Medium had departed the fortified city and traveled to the demon city of Chaos Flame.
+This woman possessing such overwhelming presence was the very reason Abel and Medium had departed the fortified city and traveled to the Demon City of Chaos Flame.
 
 “First General Yorna Mishigure.”
 
@@ -314,7 +314,7 @@ Most likely, it had slipped from the lips of someone among the assembled crowd. 
 
 —Yorna Mishigure.
 
-She was the ruler of the demon city of Chaos Flame and one of the Nine Divine Generals, the Empire’s strongest military officers. She was also one of the indispensable figures who held the outcome of this upheaval in their hands.
+She was the ruler of the Demon City of Chaos Flame and one of the Nine Divine Generals, the Empire’s strongest military officers. She was also one of the indispensable figures who held the outcome of this upheaval in their hands.
 
 Winning her to their side would be at the heart of a change that could shake the very foundations of this vast Empire.
 
@@ -346,7 +346,7 @@ Word had reached Otto and his group as well that Chaos Flame had suffered heavy 
 
 Which was precisely why the carriages arriving in Guaral had formed such a long column, forcing the city to take in a massive influx of refugees all at once.
 
-And right in the middle of that great disaster striking the demon city—
+And right in the middle of that great disaster striking the Demon City—
 
 “—Subaru got sent flying somewhere.”
 
@@ -386,7 +386,7 @@ At the trust in her voice, so like certainty, the dark eyes behind the *oni mask
 
 Sure enough, after a single beat, Abel questioned Emilia: “How can you state that so definitively?”
 
-“You lot cannot know the particulars of what transpired in the demon city. He vanished in the midst of it all, where one wrong move could cost him his life. How can you claim that fellow survived? —Are you saying you lot are certain that fellow would survive those circumstances?”
+“You lot cannot know the particulars of what transpired in the Demon City. He vanished in the midst of it all, where one wrong move could cost him his life. How can you claim that fellow survived? —Are you saying you lot are certain that fellow would survive those circumstances?”
 
 “————”
 
@@ -466,7 +466,7 @@ That said, since Abel’s group was here for the express purpose of defying the 
 
 At Otto’s supplementary explanation, Yorna lowered the corners of her brows faintly and cast her eyes down.
 
-Spoken in a near-whisper, that word sounded like a person’s name. And from the way she phrased it, someone who had lost their life. —Most likely, not unrelated to the collapse of the demon city, either.
+Spoken in a near-whisper, that word sounded like a person’s name. And from the way she phrased it, someone who had lost their life. —Most likely, not unrelated to the collapse of the Demon City, either.
 
 Though digging any deeper into that would require bracing oneself to step straight into Yorna’s personal affairs.
 
@@ -730,7 +730,7 @@ With her natural height and the extra lift from her thick soles, Yorna looked do
 
 A clear statement of intent that Yorna would shield Louis.
 
-Since they had traveled to Guaral from the demon city together with Louis in the first place, Otto had known they had no intention of getting rid of her, but that in itself strained belief.
+Since they had traveled to Guaral from the Demon City together with Louis in the first place, Otto had known they had no intention of getting rid of her, but that in itself strained belief.
 
 “Allow me to repeat myself. She is a Sin Archbishop. Surely you are not suggesting the Vollachian Empire is unaware of how terrifying the Witch Cult is?”
 

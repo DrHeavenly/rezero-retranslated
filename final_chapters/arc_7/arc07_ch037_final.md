@@ -230,7 +230,7 @@ As Subaru struggled to come up with an answer, Yorna smiled before him, the corn
 
 “Invitations, you say?”
 
-Vincent furrowed his brow in displeasure, without a word about either affront, her lounging posture or the purple smoke.
+Vincent furrowed his brow in displeasure, without a word about either affront, her posture or the purple smoke.
 
 Folding his slender arms, he tapped an elbow with one finger as though in thought,
 

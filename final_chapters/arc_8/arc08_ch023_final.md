@@ -530,9 +530,9 @@ Louis’s eyes darted back and forth between Subaru’s face and his outstretche
 
 “————”
 
-“I don’t know what it’ll take for everyone else to forgive you. Only… only, I can tell you what it’ll take for me to forgive you.”
+“I don’t know what it’ll take for everyone else to forgive you. It’s just… just that I can tell you what it’ll take for me to forgive you.”
 
-Before coming here, before being granted this time, Emilia had told him.
+Before he came here, before he was granted this time, Emilia had told him.
 
 Emilia had said Subaru had taught her, but she had it all backward. Subaru was always the one being taught everything by everyone else.
 

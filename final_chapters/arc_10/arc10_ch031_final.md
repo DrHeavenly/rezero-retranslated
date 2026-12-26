@@ -296,7 +296,7 @@ Before long, a streak of pale purple light ran through the responding air, slowl
 
 “—I see. A door.”
 
-Crusch voiced the conclusion beyond their awe. Just as she said, the purple light extending from Beatrice’s outstretched hand traced through the air and formed a single door of light—a port.
+Crusch was the one to move past awe and voice the conclusion. Just as she said, the purple light extending from Beatrice’s outstretched hand traced through the air and formed a single door of light—a port.
 
 Beyond any possible doubt, it was a perfect entrance to a hidden dungeon.
 

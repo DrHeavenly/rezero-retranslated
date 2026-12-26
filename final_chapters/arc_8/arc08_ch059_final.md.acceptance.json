@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch059_jp.md",
   "source_sha256": "566c1231bb6798755f6a2a4e392ff5087085a77b48e17e438adf7621e18a3561",
   "final_path": "final_chapters/arc_8/arc08_ch059_final.md",
-  "output_sha256": "2f5b7e28ad8d1f54a9b95669be4dcf3f64206e23fc6c94a94addd663d1e096f1",
+  "output_sha256": "2b3d816aa1f2025a7796dee8191538cf03e62e4c248025fb4ab03b9227f9f1a2",
   "reference_sha256": "4c40663685a987e5c53767f7571b7e7026024ae7cd01adc3f74a8dc17c266ff0",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -313,6 +313,23 @@
         "はもちろん includes Yorna as a given (\"Yorna, of course, and Priscilla too\"), but the opening \"Never mind Yorna\" reads as dismissing her from consideration."
       ],
       "prior_receipt_sha256": "3c19611f5c554282ce16bb53f4235ab11da0610ea8e9c70103c9d70a13b4e272"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2f5b7e28ad8d1f54a9b95669be4dcf3f64206e23fc6c94a94addd663d1e096f1",
+      "output_sha256": "2b3d816aa1f2025a7796dee8191538cf03e62e4c248025fb4ab03b9227f9f1a2",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        97
+      ],
+      "findings": [
+        "魔都 is settled as \"Demon City\"."
+      ],
+      "prior_receipt_sha256": "be838c825516a767a587e427bec9c3c67d6d7278d8255576c3a32b2a0d46b5a2"
     }
   ]
 }

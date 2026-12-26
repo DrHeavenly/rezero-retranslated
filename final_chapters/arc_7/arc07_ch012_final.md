@@ -14,7 +14,7 @@ Perhaps it was a hideous curse that had slumbered deep within this body all alon
 
 A curse of *death*, never to be untangled, endlessly intertwined, knotted together, and bound fast.
 
-A greedy curse-mark declaring this life already spoken for, refusing to sell it off to anyone else.
+A greedy curse seal declaring this life already spoken for, refusing to sell it off to anyone else.
 
 Curses of malice that by rights ought to eat away at his life interfere with one another, hate one another, refuse to surrender their prize to one another, resist, and fight to claim it. —The result is a contradictory answer.
 

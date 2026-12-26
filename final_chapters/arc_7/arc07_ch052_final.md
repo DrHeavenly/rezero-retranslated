@@ -14,7 +14,7 @@ In the first place, the very act of handing mana over to someone else was fairly
 
 Indeed, Subaru, who regularly exchanged mana with Beatrice through their contractual relationship, knew in his bones just how taxing that was.
 
-Out on the sand sea on the way to the watchtower, even though it had been necessary, Beatrice had taken so much mana from him that he had been left completely wiped out.
+Out on the sea of sand on the way to the watchtower, even though it had been necessary, Beatrice had taken so much mana from him that he had been left completely wiped out.
 
 And that had been trouble caused by being connected via Od to Beatrice alone—that risk, in Yorna’s case, was at least a hundred times as high by simple math.
 

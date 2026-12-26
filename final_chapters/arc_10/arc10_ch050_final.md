@@ -246,7 +246,7 @@ Yet without touching on what his grandson was hiding, the grandfather simply pra
 
 At that, Dandon finally bowed his head; whatever spilled from his downcast eyes or parted lips needed no explanation.
 
-Just one man had, beyond any doubt, received the reward for a bitter, grueling battle. —And that was enough.
+One man had, beyond any doubt, received the reward for a bitter, grueling battle. —And that was enough.
 
 “…I have kept you all waiting.”
 
@@ -260,7 +260,7 @@ Before long, Dandon wiped his eyes, lifted his face, and gently returned his gra
 
 At Emilia’s question, Dandon lowered his tone and glanced this way. Keeping an eye on Reinhard, the subject of the remark, he continued,
 
-“At present, Mother is also heavily on guard against Reinhard-dono. So that neither the fact of this parley nor our collusion comes to light, we wish to keep up the appearance that Mother’s orders are being obeyed on the surface. For that reason, our arrangement is to leave Reinhard-dono’s shackles in place until right before we strike. You have my apologies.”
+“At present, Mother is also heavily on guard against Reinhard-dono. So that neither the fact of this parley nor our collusion comes to light, we wish to keep up the appearance that Mother’s orders are being obeyed. For that reason, our arrangement is to leave Reinhard-dono’s shackles in place until right before we strike. You have my apologies.”
 
 “—Reinhard, you…”
 
@@ -404,7 +404,7 @@ With a single shout, a cleanly swung blade flashed once, severing the flesh clin
 
 One beat behind the fastest responders, it was Heinkel who stepped in and swung his sword. Emilia caught Filore as she stumbled from suddenly being freed, while the wind of his blade fought desperately to shield the two of them.
 
-Yet the groan of straining ice and the slash of severed meat lacked a decisive blow.
+Yet for all the groaning of strained ice and the slashing of severed meat, a decisive blow was still missing.
 
 “Wh-whoa?!”
 
@@ -430,7 +430,7 @@ Even so, once triggered, the curse seal’s agony lingered, and Felt’s shrieks
 
 “What… what is it, why, what the hell is happening!!”
 
-Fiercely, desperately, Subaru screamed himself hoarse at the sudden vision of hell, his cry echoing across the Dagza Abandoned Mine, now drowned in pandemonium.
+Subaru screamed himself hoarse at the vision of hell that had erupted so furiously, so gruesomely, so suddenly, his cry echoing across the Dagza Abandoned Mine, now drowned in pandemonium.
 
 “You must not, Subaru! Do not stop moving, I suppose!!”
 

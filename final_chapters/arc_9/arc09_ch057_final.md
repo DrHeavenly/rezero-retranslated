@@ -294,7 +294,7 @@ Why? She asked her own stunned self. —Yae was terrified of Al, which was why s
 
 At the question rising in her, the image of Rem, who had declared that without hesitation, flashed through her mind, and Yae’s breath caught.
 
-No, absolutely not. They might both be maids trying to see their masters’ goals fulfilled, but Yae and Rem were driven by completely different things at their core. She wasn’t any kind of reference.
+No, absolutely not. They might both be maids trying to see their masters’ goals fulfilled, but Yae and Rem were driven by completely different things at their core. Rem’s example was no help to her.
 
 Still, remembering the oni who had seen her single-minded resolve through on the strength of a ridiculously enormous devotion, Yae suddenly realized a certain feeling of her own.
 

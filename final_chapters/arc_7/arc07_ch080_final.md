@@ -334,9 +334,9 @@ Yet to Emilia, that silence seemed to say Priscilla agreed with her that Abel di
 
 “Do you know the reason why, Priscilla? You were talking with Abel and the others right up until earlier, weren’t you?”
 
-“Unfortunately, what kept me behind had nothing to do with that dullard of yours. The dullard did not come up in our conversation in the slightest… No, since I heard the account of the Great Disaster that destroyed the demon city, I suppose it was not entirely unrelated to the dullard.”
+“Unfortunately, what kept me behind had nothing to do with that dullard of yours. The dullard did not come up in our conversation in the slightest… No, since I heard the account of the Great Disaster that destroyed the Demon City, I suppose it was not entirely unrelated to the dullard.”
 
-“The demon city… Ah, then were you talking with Yorna-san? Your mother, Priscilla?”
+“The Demon City… Ah, then were you talking with Yorna-san? Your mother, Priscilla?”
 
 During the meeting in the great hall, the parent-child relationship between Priscilla and Yorna had come up. While the topic had ultimately been swept aside by the dispute over how to handle Louis, for the two people directly involved, it surely couldn’t be left at that.
 
@@ -478,7 +478,7 @@ Up until a short while ago, a third person—Priscilla—had been present in thi
 
 Deeming that she had finished saying what needed to be said, however, she had promptly excused herself from the room. While Abel had accepted her departure without protest, Yorna’s shock still hadn’t faded away.
 
-Only natural. —Not even the mistress of the demon city could easily take in stride how drastically her own flesh-and-blood daughter had changed.
+Only natural. —Not even the mistress of the Demon City could easily take in stride how drastically her own flesh-and-blood daughter had changed.
 
 “Might we both frankly admit that our penchant for secrecy has worked against us?”
 

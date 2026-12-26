@@ -282,7 +282,7 @@ Meeting that amber eye, Subaru felt a surge of hope that his words had reached h
 
 The moment pressure slammed into his whole body and lifted his feet off the floor, Subaru intuited that it was a wind raised by Crusch—the result of her signature sword technique, Hundred-Man Slash, unleashed omnidirectionally without focusing it along a single line.
 
-Normally a mighty blade of wind condensed and loosed in one direction, the blast created by scattering it unfettered in every direction shook the battle-scarred office without mercy, flinging thick volumes, bundled documents, and even the deceased wise elder’s corpse into the air.
+It should have been a mighty blade of wind, condensed and loosed in one direction; instead, the blast created by scattering it unfettered in every direction shook the battle-scarred office without mercy, flinging thick volumes, bundled documents, and even the deceased wise elder’s corpse into the air.
 
 Yet that was as far as Subaru’s grasp of the situation went.
 
@@ -290,7 +290,7 @@ Yet that was as far as Subaru’s grasp of the situation went.
 
 His defenseless, airborne body slammed into the ceiling with ferocious force, knocking the breath from his lungs. On instinct he pulled his arms in, clutching Beatrice to his chest to shield her, and that was all he could manage.
 
-Still holding tight to Beatrice as she cried, “Subaru!” his body rode the gale straight into a wall and was flung unceremoniously onto the floor without a chance to break his fall.
+Beatrice cried, “Subaru!” and he held her tight as the gale carried him straight into a wall, then flung him unceremoniously onto the floor without a chance to break his fall.
 
 “—Ugh…”
 
@@ -302,7 +302,7 @@ It was not *death*. Yet his consciousness was slipping away. The price of puttin
 
 If he lost consciousness now, who would speak to Crusch?
 
-Tiga didn’t know. He didn’t know Crusch’s character, didn’t know she truly had a good heart. He had it all wrong. He had to stop him. Crusch was a good person. If they just talked, she would understand.
+Tiga didn’t know. He didn’t know Crusch’s character, didn’t know she truly had a good heart. He had it all wrong. Subaru had to stop him. Crusch was a good person. If they just talked, she would understand.
 
 Because if they just talked, she would understand.
 
@@ -356,7 +356,7 @@ He put a hand to his mouth, and a stifled whisper escaped him. An unstoppable sh
 
 Just before his consciousness had cut out, it was Crusch’s wind that had blown Subaru away, slamming him into the ceiling and wall, dropping him to the floor, and knocking him out. —For Subaru to have returned to this moment afterward meant he had undergone Return by Death without ever waking up.
 
-If his unconscious life had been taken in that situation, then the one who had dealt the blow was—
+If Subaru’s life had been taken while he lay unconscious in that situation, then the one who had dealt the blow was—
 
 “—Subaru! Pull yourself together, I suppose!”
 
@@ -470,7 +470,7 @@ The violet arrow drove right in front of her toes, crystallizing and cracking th
 
 “That’s the whole concept. Still, that’s how it is.”
 
-Seizing the initiative with that warning shot driving home their advantage, Beatrice made Crusch’s expression stiffen slightly. It was the reaction of someone who until now had not counted Subaru and Beatrice as a threat, now clearly marking them as targets to watch.
+Beatrice’s warning shot had driven home their advantage and seized the initiative, and Subaru saw Crusch’s expression stiffen slightly. It was the reaction of someone who until now had not counted Subaru and Beatrice as a threat, now clearly marking them as targets to watch.
 
 It hurt to be looked at that way. Still, being seen as a threat was a stroke of luck. Once she saw the odds were against her, she, too, ought to be capable of sound judgment—
 
@@ -496,11 +496,11 @@ Yet this time was not like the first. Without letting himself be swallowed by co
 
 It was a question delivered as gently and plainly as if explaining to a child.
 
-Even against that question, Subaru used every muscle in his face to hold his expression steady. He put everything he had into keeping not a trace of weakness or hesitation from showing through.
+Even against that question, Subaru used every muscle in his face to hold his expression steady. He put everything he had into keeping even the slightest trace of weakness or hesitation from showing through.
 
 What did Crusch see in that face into which Subaru had poured his entire soul?
 
-Just briefly, Crusch parted her lips a sliver.
+Crusch parted her lips a sliver, and her answer was brief.
 
 “I see.”
 

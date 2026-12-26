@@ -646,9 +646,9 @@ A sharp voice, taut with some feeling other than desperation, rang out through t
 
 To Zikr, who turned around with a “What is it?”, the soldier clapped palm to fist before his chest in salute,
 
-“Reporting, sir! Numerous carriages have arrived on the south side of the city, all from the demon city!”
+“Reporting, sir! Numerous carriages have arrived on the south side of the city, all from the Demon City!”
 
-“—! From the demon city. Then!”
+“—! From the Demon City. Then!”
 
 At the report delivered to Zikr, Frederica reflexively leaned forward. Ordinarily, embarrassment at losing her composure would have won out, yet at this moment she couldn’t bring herself to care.
 
@@ -678,6 +678,6 @@ Zikr seemed to share her unease. He looked at his subordinate, who had spoken in
 
 After a brief flicker of hesitation, the subordinate answered—
 
-“The carriages have returned from the demon city, but there was no sign of Miss Natsumi Schwarz… I am told she went missing in Chaos Flame.”
+“The carriages have returned from the Demon City, but there was no sign of Miss Natsumi Schwarz… I am told she went missing in Chaos Flame.”
 
 And so came the cruel pronouncement that fate would keep playing its tricks.

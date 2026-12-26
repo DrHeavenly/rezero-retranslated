@@ -436,7 +436,7 @@ And indeed, hearing that, Todd narrowed his eyes and weighed what Subaru was rea
 
 “————”
 
-That heavy silence tightened slowly around Subaru’s life, like silk floss.
+That silence was heavy, slowly strangling the life out of Subaru as if with silk floss.
 
 In truth, the pain and strain were so severe that he had no room to consider whether his statements were convincing, or whether his expression and way of speaking supported them.
 

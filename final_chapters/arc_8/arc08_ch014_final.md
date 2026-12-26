@@ -64,7 +64,7 @@ Like Subaru, she was firmly on the side that worried deeply for Priscilla and Yo
 
 “Around them… Yeah, that’s true. I don’t know about Priscilla, though.”
 
-Yorna, who ruled Chaos Flame, the demon city, used an ability called *Soul Marriage Art* to link her own soul to every resident through a path, boosting the strength of the entire city.
+Yorna, who ruled Chaos Flame, the Demon City, used an ability called *Soul Marriage Art* to link her own soul to every resident through a path, boosting the strength of the entire city.
 
 The same principle applied to Tanza. She might look like nothing more than an adorable deer girl, but the peerless strength she could muster came from a different source than the Pleiades Battalion’s group-wide boost.
 
@@ -72,7 +72,7 @@ It seemed to be an extraordinarily potent support effect, persisting even on the
 
 “…Could it be Tanza’s buff still hasn’t worn off?”
 
-“It’s more than just Tanza. The effect is still working on the lot who joined us from the demon city, I suppose.”
+“It’s more than just Tanza. The effect is still working on the lot who joined us from the Demon City, I suppose.”
 
 “That means First General Yorna, the one using that secret art, has to be alive. That is why worrywart Emily can stay calm without flailing around.”
 
@@ -118,7 +118,7 @@ Subaru had his answer about Al’s absence, but it left a deep furrow between hi
 
 For all his attitude, Al was sharp-witted and specialized in survival far beyond his raw combat strength. Even so, there was no denying his baseline power fell a step short compared to true heavy hitters.
 
-Fully aware of that himself, Al had still cooperated earnestly with Subaru. Even in the demon city, there had been plenty of moments where Subaru would have lost his life without him.
+Fully aware of that himself, Al had still cooperated earnestly with Subaru. Even in the Demon City, there had been plenty of moments where Subaru would have lost his life without him.
 
 “As for Priscilla-sama’s camp, Priscilla-sama herself at the top, her attendant Al-dono, and Heinkel-dono, who was accompanying them, are unaccounted for. Schult-kun is resting quietly in his room.”
 

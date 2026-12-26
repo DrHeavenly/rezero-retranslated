@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch033_jp.md",
   "source_sha256": "6eb595aa6cc03a6e9a4b44b4bbef82d9df3e50a009f865c82de488727ce50a50",
   "final_path": "final_chapters/arc_10/arc10_ch033_final.md",
-  "output_sha256": "961bc76ab5b4e6f3ee1040038b85220665fcf9ccb1152f0d044ef9c6fa0d650e",
+  "output_sha256": "ed16468d11be317867d6f03332e4868623fe47b741ada86da33f9a99d1d16958",
   "reference_sha256": "80c2a65de59699d8aa23de2a4d0e9c7c1865832024644e92ed7d395de3a4aec5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,25 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "ceef344308997d497e5fbbcf8a024973adb034ae77a52539b02c633e69de142c"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "961bc76ab5b4e6f3ee1040038b85220665fcf9ccb1152f0d044ef9c6fa0d650e",
+      "output_sha256": "ed16468d11be317867d6f03332e4868623fe47b741ada86da33f9a99d1d16958",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        14,
+        255
+      ],
+      "findings": [
+        "\"heard words from your mouth without clowning\" is a stumble: \"without clowning\" dangles and seems to attach to the speaker's hearing, whereas 道化ていない describes the words themselves.",
+        "The subject 回り続ける全てが (all the ever-spinning things that produced the distortion) is turned into a \"where\" clause and replaced by an \"it\" with no clear referent, and \"had ... kindly introduced a distortion\" reads awkwardly."
+      ],
+      "prior_receipt_sha256": "c97d0a2ce8587028a8d549c76e6bf8ddd0c8dd4bcd6614e0c9e20426c9a3ba15"
     }
   ]
 }

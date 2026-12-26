@@ -12,7 +12,7 @@ It was those gathered around Mizelda who harbored deep, unmistakable grief.
 
 The People of Shudraq had seen the strength of their Chieftain, Mizelda, up close all this time. Their frustration and sense of loss could never be wiped away so easily.
 
-Kuna’s face had frozen into an expressionless mask that doubled down on her usual aloofness, and even Holly, who ordinarily never lost her easygoing pace, wore a crestfallen look. A tearful Utakata bit her lip and stared at the floor, while the other Shudraq all wore uniformly somber expressions.
+Kuna’s usual aloofness had only intensified, leaving her face utterly expressionless, and even Holly, who ordinarily never lost her easygoing pace, wore a crestfallen look. A tearful Utakata bit her lip and stared at the floor, while the other Shudraq all wore uniformly somber expressions.
 
 Yet the one most deeply shaken of all was—
 
@@ -26,7 +26,7 @@ Shaking her head from side to side in refusal, Taritta pleaded desperately.
 
 Mizelda herself had named her younger sister the next Chieftain. From the little things Taritta said and did every day, it was easy to surmise how deeply she loved and revered her sister, almost to the point of worship.
 
-All the more for that, unable to come to terms with the fact that Mizelda had lost her leg, Taritta was terribly distraught. She even seemed to be more shaken than Mizelda herself, the one who had lost her leg.
+For that very reason, Taritta was unable to come to terms with the fact that Mizelda had lost her leg, and she was terribly distraught. She even seemed to be more shaken than Mizelda herself, the one it had actually happened to.
 
 “…It is due to my own lack of strength.”
 
@@ -236,7 +236,7 @@ Sitting with her knees folded and her back resting against the wall, Rem shifted
 
 Rem was utterly unapproachable, and her curt response made Subaru raise his voice. At that, Rem sharpened her gaze and said, “Please be quiet.”
 
-Then, jerking her chin toward the girl leaning against her left shoulder,
+Then she jerked her chin toward the girl leaning against her left shoulder.
 
 “Louis-chan is asleep. You will wake her. Please show some consideration.”
 

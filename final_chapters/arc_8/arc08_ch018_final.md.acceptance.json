@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch018_jp.md",
   "source_sha256": "3885c2551aa8a94d4ddd29de904f107a151960c0e91c0150bc8d4828fa63490a",
   "final_path": "final_chapters/arc_8/arc08_ch018_final.md",
-  "output_sha256": "2549339cada62610906b72c3caa80800f2ac47e4b59d1ec893a5932932bdf79e",
+  "output_sha256": "59df4c70fd9acb93805d1b601beb7b47376c6c00230683122a7c6070ecfb66c2",
   "reference_sha256": "ab01cee932ad0debd82ea8042f2cf1bf42ae9a1da71c1128bdec2f7a8f632cb9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -159,6 +159,40 @@
         "私じゃなくて is dropped, so Emilia's correction of Subaru's \"my Emilia-tan\" (she isn't his, he is hers) is lost and the line reads as if Subaru were being singled out from other people."
       ],
       "prior_receipt_sha256": "876c81d021889a4335873782486e2a58e17c855188af88398a7216587934fb68"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2549339cada62610906b72c3caa80800f2ac47e4b59d1ec893a5932932bdf79e",
+      "output_sha256": "4e7d83cf3faff552199c6a5b9765f23a2ca76f9ce5df9c1e1fae5f01cf298805",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        208
+      ],
+      "findings": [
+        "\"How about Katya-san?\" reads as suggesting her rather than asking after her, and it drops the hesitant その."
+      ],
+      "prior_receipt_sha256": "e38860db41ecef474a66b943b6948fa90712285a2a666c7e13383712532434d9"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4e7d83cf3faff552199c6a5b9765f23a2ca76f9ce5df9c1e1fae5f01cf298805",
+      "output_sha256": "59df4c70fd9acb93805d1b601beb7b47376c6c00230683122a7c6070ecfb66c2",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        133
+      ],
+      "findings": [
+        "砂海 is settled as \"sea of sand\"."
+      ],
+      "prior_receipt_sha256": "1495de8ec5fee84005187a386b050f5787bdb0191c22e5b3b45b45fcf24bc092"
     }
   ]
 }

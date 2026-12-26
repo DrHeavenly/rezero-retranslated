@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch032_jp.md",
   "source_sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2",
   "final_path": "final_chapters/arc_8/arc08_ch032_final.md",
-  "output_sha256": "c826e1cd1ac03e304110f0c912d2333e100f4d3fefd888aa876c6bf72d077e61",
+  "output_sha256": "1740a91c08d31b340d5921ffbf1988e8f98c0eb69e1fe5d70943f012d43bac58",
   "reference_sha256": "4b08e23a01230cf2b290dfaa7fc7155ecca666c7edbdff89d0b58f8936c2fac7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -130,6 +130,23 @@
         "\"opposite to the consensus cut into the room\" misreads as \"consensus cut into\", and an opinion \"cutting into the room\" is not idiomatic for 飛び出した; the contrastive だが is also lost."
       ],
       "prior_receipt_sha256": "a04163bfe197f13c4e87c62d3cf869ce05e19cfefa284c368b7a46454597e474"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c826e1cd1ac03e304110f0c912d2333e100f4d3fefd888aa876c6bf72d077e61",
+      "output_sha256": "1740a91c08d31b340d5921ffbf1988e8f98c0eb69e1fe5d70943f012d43bac58",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        180
+      ],
+      "findings": [
+        "他の誰に何があっても means he would use Return by Death if anything happened to any of the others too, but \"no matter what happened to anyone else\" reads as though their fates made no difference to him."
+      ],
+      "prior_receipt_sha256": "5f5dc5b93253b24c17606379776d848bbc0cb8627f5e420ec8fd289b7b6d643f"
     }
   ]
 }

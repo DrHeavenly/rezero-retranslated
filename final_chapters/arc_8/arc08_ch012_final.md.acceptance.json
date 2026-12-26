@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch012_jp.md",
   "source_sha256": "73f182ea1b1e8b55c7a41a2f0834bb5786cbd7aa12ec0aaf03c0d0306ba124d5",
   "final_path": "final_chapters/arc_8/arc08_ch012_final.md",
-  "output_sha256": "1aecfc8bdbe5160f99ed766622714e4aa897e9c5a5f83e2f36aaf47d9c833212",
+  "output_sha256": "be8c718627768397e5632d7362364f2d532e40c03452f838a0a9f88c347f4155",
   "reference_sha256": "c73281039a4b842d955ace2dd8944808824ccaf2080e601b0dd636b8c71452b1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -139,6 +139,41 @@
         "The Japanese is an unfinished conditional (\"if he had spent all his resolve for that, then Abel...\"), but the English makes it a full question, and \"poured... into that very end, this man Abel?\" makes the reader stumble."
       ],
       "prior_receipt_sha256": "6ff4ee6e68af9a8cd8c08a7e3d77c3de98cedcd8ea262ce91b65516541c9edd8"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1aecfc8bdbe5160f99ed766622714e4aa897e9c5a5f83e2f36aaf47d9c833212",
+      "output_sha256": "c3a2e159488e81df57564954034d43bda18e0d2c37eae3df403b68266e9179cc",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        164
+      ],
+      "findings": [
+        "相手 here means simply the person in front of him, but \"opponent\" casts Subaru as an adversary in a contest."
+      ],
+      "prior_receipt_sha256": "0b885ec93330182c1522443686acf77e2637fead80d9ad5cbeaece9de4150805"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c3a2e159488e81df57564954034d43bda18e0d2c37eae3df403b68266e9179cc",
+      "output_sha256": "be8c718627768397e5632d7362364f2d532e40c03452f838a0a9f88c347f4155",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        77,
+        208
+      ],
+      "findings": [
+        "魔都 is settled as \"Demon City\"."
+      ],
+      "prior_receipt_sha256": "f73c675b8ee0e790954544b07472d0abde7ee253d1cc6b5f77e3380fdf668607"
     }
   ]
 }

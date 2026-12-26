@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch015_jp.md",
   "source_sha256": "aca27db752c30bf6c7036bd0131e3afefd2a7cdad1ce5e36cdd07ee897b0372b",
   "final_path": "final_chapters/arc_9/arc09_ch015_final.md",
-  "output_sha256": "c24170d7d314c99f5b795da400ea28e9de32f64f79bc6f55379e649fb0e47587",
+  "output_sha256": "e5406a6e658b7daa554af871614d23f9efb41a65e6db9d8848c3b26942571a6f",
   "reference_sha256": "064dd43dd149838f30c26ef98f3f9f74ff72072ee412801d1f51b0a810c378fb",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -114,6 +114,23 @@
         "\"he should have given enough information\" reads as a regret that he failed to do so, while 与えたはずだ means he is confident he did give enough."
       ],
       "prior_receipt_sha256": "120370893bc1c0e66c6058f8896ac119c0e2db538102a359a846bac02def5d2d"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c24170d7d314c99f5b795da400ea28e9de32f64f79bc6f55379e649fb0e47587",
+      "output_sha256": "e5406a6e658b7daa554af871614d23f9efb41a65e6db9d8848c3b26942571a6f",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        137
+      ],
+      "findings": [
+        "\"Distasteful\" means causing distaste, so \"sounded half distasteful\" says the utterance was offensive, whereas 嫌そう means Meili sounded put off."
+      ],
+      "prior_receipt_sha256": "c4e0e06dc05e79f9d8f24f9118014a2a2117ce9cb52f26d7494ac6b742446936"
     }
   ]
 }

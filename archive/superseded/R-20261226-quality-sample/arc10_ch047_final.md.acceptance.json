@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T18:21:22.617089+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch047_jp.md",
+  "source_sha256": "92c4fec380343e2c2204fb617f3e366c84a004a90940eea6ebfdf30d0b2d88fd",
+  "final_path": "final_chapters/arc_10/arc10_ch047_final.md",
+  "output_sha256": "e634b8291145d784a873e7dcc0635439449aec3b44bc86aef18f7e90760597c4",
+  "reference_sha256": "989b4a3aa87ae00a1f195f0d6dec8834d9bb02eed91088c868d2bf8b3e2bc682",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch047",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "bd6f19cbe9d5961b87aa66a6f21d2596c8ada827c11b83aadcb5ff214a4fd139",
+    "writer": {
+      "role": "writer",
+      "agent": "antigravity-task-d21635ec",
+      "model": "gemini-4-hydrogen",
+      "effort": "high",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-11T02:51:28.251649+00:00",
+      "source_sha256": "92c4fec380343e2c2204fb617f3e366c84a004a90940eea6ebfdf30d0b2d88fd",
+      "reference_sha256": "6007b5c4974b638d4f399be5a6adc1190bdf4429e8260636f64ba5e1a2339ec1",
+      "output_sha256": "66023e9acdc3219815a37c0aef1339a1147e454ba8121bdf33e18dfa0d006a85",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-62cd6526",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T18:21:16.840976+00:00",
+      "source_sha256": "92c4fec380343e2c2204fb617f3e366c84a004a90940eea6ebfdf30d0b2d88fd",
+      "reference_sha256": "989b4a3aa87ae00a1f195f0d6dec8834d9bb02eed91088c868d2bf8b3e2bc682",
+      "draft_sha256": "8e9bb5b7bbdc2c7c62dd4b241ed1246859f65a8cb4a5e9d0e2ac7ea18d5e1a1b",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "76a836cd435e731868c069af9974305a37f484d8f5f4e645ed63aef81f82ef3b",
+      "report_sha256": "986bc25fec1aa2ba027551ca1d73964e2a2faa3a2ca04469e7134a051b529a52",
+      "changes_reported": 55,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "8e9bb5b7bbdc2c7c62dd4b241ed1246859f65a8cb4a5e9d0e2ac7ea18d5e1a1b",
+      "prior_receipt_sha256": "a80a59018510cdcb7cf00c18fabbc0b194dc09a1772ee5d5330b472f7c23a5fa",
+      "prior_run": "translations/work/arc10-ch047-hydrogen-agent-20261210",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "76a836cd435e731868c069af9974305a37f484d8f5f4e645ed63aef81f82ef3b",
+      "output_sha256": "cde13a82f1b6b5696236fc1b777903c528a7de49ea0a358a4ac981ec2005a4de",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        29,
+        30,
+        34,
+        37,
+        40,
+        152,
+        153,
+        157
+      ],
+      "findings": [
+        "organization takes the article: “the Six Tongues”"
+      ],
+      "prior_receipt_sha256": "7435c98cc3290d71b0ebd3392e97bb7e1b391d8668a38c67a39ee75251b95413"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "cde13a82f1b6b5696236fc1b777903c528a7de49ea0a358a4ac981ec2005a4de",
+      "output_sha256": "7b93e6d9674084f3bd4ec7e4b8684dd4769a663086caa1385735ab1a22d86938",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        12,
+        44,
+        77,
+        86,
+        92,
+        106,
+        107,
+        120,
+        138,
+        178,
+        205,
+        224,
+        228
+      ],
+      "findings": [
+        "name様 keeps “-sama” instead of Lady/Lord",
+        "review fix",
+        "嘘の風 is “wind of lies”"
+      ],
+      "prior_receipt_sha256": "a41c20aa8a3d568a70c4c57250ba0a2198feeae656a775b34205bf7f281b9b8c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7b93e6d9674084f3bd4ec7e4b8684dd4769a663086caa1385735ab1a22d86938",
+      "output_sha256": "e634b8291145d784a873e7dcc0635439449aec3b44bc86aef18f7e90760597c4",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        14
+      ],
+      "findings": [
+        "\"Even as he is, he is the Vice-Captain\" makes the reader stumble on the doubled \"he is\" and does not clearly convey あれでも (\"despite how he may seem\")."
+      ],
+      "prior_receipt_sha256": "0f106a0e1150ac807ce8fdc2269b75777a6e156d26aa4120d935e4031514f054"
+    }
+  ]
+}

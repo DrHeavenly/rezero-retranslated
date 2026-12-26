@@ -108,7 +108,7 @@ After that, Subaru had his help getting Rem back, but they parted ways for a tim
 
 And then he turned around and cooperated completely with Subaru’s plan to capture the fortified city of Guaral, marching straight into the enemy headquarters together disguised as the dancers Natsumi Schwarz, Bianca, and Flora.
 
-He’d made Subaru suspect some unusual connection with Priscilla, been hit on by Yorna of all people, and in the demon city had declared without hesitation that Louis couldn’t be left alive, leading to their split.
+He’d made Subaru suspect some unusual connection with Priscilla, been hit on by Yorna of all people, and in the Demon City had declared without hesitation that Louis couldn’t be left alive, leading to their split.
 
 Even so, after escaping the Gladiator Island and hearing about the situation engulfing the entire Empire, Subaru hadn’t doubted for a second that this man was pulling the strings—the deposed Emperor himself.
 
@@ -140,7 +140,7 @@ At any rate—
 
 “So there are things even you don’t know, huh. Color me surprised.”
 
-As the opening volley of their first back-and-forth, it was a bit anticlimactic, yet it didn’t feel like a bad start, so Subaru said as much.
+As the opening volley of their first back-and-forth, it was a bit anticlimactic, yet it didn’t feel like a bad start, and that was why Subaru had said it.
 
 At Subaru’s words, the man—Abel—reached toward the fruit basket and sliced an appa in half with the knife resting beside it. Naturally, the cut revealed a white cross-section.
 
@@ -158,7 +158,7 @@ What still glistened within those black eyes was unmistakable hostility.
 
 Focusing on that title again, Subaru frowned, drawing a complete blank.
 
-It wasn’t an unfamiliar term. If he remembered right, he’d heard that the fortunetellers glued to the Emperor’s side in this Empire were called something like that.
+It wasn’t an unfamiliar term. If he remembered right, he’d heard that the fortuneteller glued to the Emperor’s side in this Empire was called something like that.
 
 Like the Dragon Stone, the prophetic slab of the Kingdom of Lugunica, they were beings who revealed the future.
 
@@ -382,7 +382,7 @@ That was why, that was why.
 
 If he interpreted Subaru’s suggestions as the result of seeing the future and picking the optimal move, he couldn’t dismiss them out of hand no matter how ridiculous they sounded.
 
-Refusing to let the Shudraq settlement be burned, cross-dressing to take the fortified city, the trek to the demon city of Chaos Flame, the negotiations with Yorna—all of it.
+Refusing to let the Shudraq settlement be burned, cross-dressing to take the fortified city, the trek to the Demon City of Chaos Flame, the negotiations with Yorna—all of it.
 
 Abel had always weighed Subaru’s proposals seriously and looked for ways to make them work.
 

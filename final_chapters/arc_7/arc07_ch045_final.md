@@ -330,7 +330,7 @@ When Abel touched on the letter’s contents, Al and Medium spoke in quick succe
 
 According to yesterday’s discussion, what Yorna wanted was the *Emperor*, and that meant the *position of Emperor*, rather than Abel specifically.
 
-Which meant promising to give her what she desired should amount to that.
+So if he had written that he would give Yorna what she desired, that should be what it meant.
 
 “Is a letter really the way to tell someone something like that?”
 
@@ -354,7 +354,7 @@ Yet the certainty in Abel’s voice made his reasoning seem to have merit. —Be
 
 *“I am, after all, mistress of this Demon City. With my own attendants present, I shall speak no falsehood.”*
 
-Yes, those were the words Yorna had spoken with that alluring smile. She had specifically promised not to throw away the letter they had delivered without reading it.
+Yes, those were the words Yorna had spoken with that alluring smile. Specifically, she had promised that the letter they had delivered would not be thrown away unread.
 
 But afterward, Yorna’s attendant Tanza had come to the stables where Subaru and the others had fallen and told them, “Yorna has acknowledged you.”
 

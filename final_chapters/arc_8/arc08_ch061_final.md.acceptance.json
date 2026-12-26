@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch061_jp.md",
   "source_sha256": "a4062f52829b49500de6267809aeb5a9483109b33f955f26856cdf1d960c5b5b",
   "final_path": "final_chapters/arc_8/arc08_ch061_final.md",
-  "output_sha256": "e98ea8ae06e86a6ade779e04fd39910b55e555521be430b7a0539fd3553227cd",
+  "output_sha256": "8d8c214c3c8f938f47abb83caed4a59256710242790f6dac7095707e7c81a18c",
   "reference_sha256": "21f080c0a3a33e1a09eabed59751c3235908a267264998d81d22f26d80c4d996",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -103,6 +103,23 @@
         "鉄血の掟 is “iron-and-blood code”"
       ],
       "prior_receipt_sha256": "e6f4af12797f269e4425edf1f4efe5f2e2a600111af403469ebd9fc2352ec65f"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e98ea8ae06e86a6ade779e04fd39910b55e555521be430b7a0539fd3553227cd",
+      "output_sha256": "8d8c214c3c8f938f47abb83caed4a59256710242790f6dac7095707e7c81a18c",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        239
+      ],
+      "findings": [
+        "\"She named who she was\" is not idiomatic English; one names a person or gives a name, but does not \"name who\" one is."
+      ],
+      "prior_receipt_sha256": "4a6bbafc7e5997be59d5db745830065d66c910d67f4baabec87ca31abf42ea2e"
     }
   ]
 }

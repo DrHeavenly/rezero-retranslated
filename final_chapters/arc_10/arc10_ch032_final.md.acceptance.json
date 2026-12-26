@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch032_jp.md",
   "source_sha256": "625db27b93340b3d9d618ef13b712b5e728141a0487427e2bd86031ec0c1a2ff",
   "final_path": "final_chapters/arc_10/arc10_ch032_final.md",
-  "output_sha256": "a622a4d0d14144a940bcd91e62d5c10b0bcd45937e8dc047ab6f0eedc1e4486f",
+  "output_sha256": "d475a37d0a801078669af7651fd9ec9ae7cbd822a0577cfd961e19434cb3e9e8",
   "reference_sha256": "600e9174a312a783f736c56c0bc946becf266efb8dd97fd9e5bc344d11746a16",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -107,6 +107,23 @@
         "\"Reclaiming\" says Beatrice once had the gift and is getting it back, but 四百年越しのプレゼントを手に取る only says she is about to take hold of a present four hundred years in coming."
       ],
       "prior_receipt_sha256": "71fe46b8a1a9bfb833eb54d0564fce30dd07b23486d4680bd9bf68586e9df4b1"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a622a4d0d14144a940bcd91e62d5c10b0bcd45937e8dc047ab6f0eedc1e4486f",
+      "output_sha256": "d475a37d0a801078669af7651fd9ec9ae7cbd822a0577cfd961e19434cb3e9e8",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        80
+      ],
+      "findings": [
+        "やるものじゃない means tidying someone else's library is something one shouldn't do at all, not that it is a job only for the brave (\"no job for the faint of heart\")."
+      ],
+      "prior_receipt_sha256": "b80c40ed01d13c41c9a2c59c729343f60c88de1ea17ad8d3606bf50e90acdfc2"
     }
   ]
 }

@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T14:38:07.780849+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch026_jp.md",
+  "source_sha256": "d88949651594f47d088a58ea529e596dac535d3987a35804c6e6f8e9127a3ac2",
+  "final_path": "final_chapters/arc_9/arc09_ch026_final.md",
+  "output_sha256": "12a9ac4f968ef3bb47bf48a7b9db431cc0b7c2f75eeaaea25507e9bd079d40f6",
+  "reference_sha256": "3b5ceaf0266e9d94b01f79d938011e673e526dc700426079a778511b6525c667",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch026",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "138dab49aab7d1a6ec9f5700caef1ebd59ade60ef164bf34c32f80027167496c",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_6235296ca4f04c2b",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-22T18:05:01.174583+00:00",
+      "source_sha256": "d88949651594f47d088a58ea529e596dac535d3987a35804c6e6f8e9127a3ac2",
+      "reference_sha256": "3262c5ae5e8d64b92afcb1fc38a2753689482578282f2e2e40d6a5eafeb0f265",
+      "output_sha256": "d3ab5bffe61a29830c867f5a4f5249759ae9e374f3be69ce9dabb79874c9e8ad",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-c9fe33f2",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T14:38:05.853141+00:00",
+      "source_sha256": "d88949651594f47d088a58ea529e596dac535d3987a35804c6e6f8e9127a3ac2",
+      "reference_sha256": "3b5ceaf0266e9d94b01f79d938011e673e526dc700426079a778511b6525c667",
+      "draft_sha256": "84d8bfdb3395da347b83e73bcc192cc56765e58e857c366f3d52c5a921aa69a7",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "3d8f2f6fbda693a7468e10593de2948de946cedff008cae579c6494d59885b1a",
+      "report_sha256": "0c86dc3936faccfac53c944c82c34ecce5cbb780ee6180b4bed8d7219e490434",
+      "changes_reported": 87,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "84d8bfdb3395da347b83e73bcc192cc56765e58e857c366f3d52c5a921aa69a7",
+      "prior_receipt_sha256": "dcd48bf04e1fbaabda309e77516477b8e1d54c8fe2812b525e203a86d96ae667",
+      "prior_run": "translations/work/arc09-ch026-neon-tasks-cont-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3d8f2f6fbda693a7468e10593de2948de946cedff008cae579c6494d59885b1a",
+      "output_sha256": "8b122f1d7d2e5878858d154c9d15172a1e94c581f124b1d149d0fb42b8c7e821",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        110,
+        178
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "f073b594d4101d52fffefb46b25e1a7abdf3c546bb524bcabca3723bd8cfc181"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8b122f1d7d2e5878858d154c9d15172a1e94c581f124b1d149d0fb42b8c7e821",
+      "output_sha256": "af1292a60dea3fa541c406dcf8a1359ea721ef1e601460b6e8b01831fd03c17b",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        0,
+        9,
+        41,
+        51,
+        55,
+        57,
+        61,
+        66,
+        71,
+        105,
+        108,
+        117,
+        120,
+        143,
+        146,
+        150,
+        151,
+        160,
+        161,
+        165,
+        168,
+        169,
+        180,
+        185,
+        189,
+        196,
+        211,
+        216,
+        218
+      ],
+      "findings": [
+        "one-off term fix",
+        "review fix",
+        "『剣鬼』 is “Sword Devil”"
+      ],
+      "prior_receipt_sha256": "2299452589391e5a73604524dc09315a63f57a315cf8319fd8cf11f68e415dd9"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "af1292a60dea3fa541c406dcf8a1359ea721ef1e601460b6e8b01831fd03c17b",
+      "output_sha256": "f41ab7dd37df83c6888ba4e66795067d91f39346c1eff1a644114eb65a3c678a",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        1,
+        14,
+        39,
+        154
+      ],
+      "findings": [
+        "剣気 is sword aura"
+      ],
+      "prior_receipt_sha256": "d56842567243561b3b191584bf8e2d677bfc4492d03d8f0bfb11facfe0551142"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f41ab7dd37df83c6888ba4e66795067d91f39346c1eff1a644114eb65a3c678a",
+      "output_sha256": "12a9ac4f968ef3bb47bf48a7b9db431cc0b7c2f75eeaaea25507e9bd079d40f6",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        180
+      ],
+      "findings": [
+        "The Japanese ひらひらと舞いながら gives no upward direction, and 迎え means she meets his charge rather than just watching it."
+      ],
+      "prior_receipt_sha256": "812c4735dda0a12d3c661b1394311a8f80bc50ffcd97ea7daf07c6a990f3deca"
+    }
+  ]
+}

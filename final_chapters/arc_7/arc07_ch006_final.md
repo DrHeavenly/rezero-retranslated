@@ -198,7 +198,7 @@ Spitting the words down at Subaru, who could breathe again now that his broken f
 
 Once the footsteps had faded into the distance, the young man—Todd—scratched his head with a “Good grief.”
 
-“Sorry about that. Jamal’s nerves are on edge right now. See, it was Jamal’s squad that found you pals by the river, except…”
+“Sorry about that. Jamal’s nerves are on edge right now. See, it was Jamal’s squad that found you folks by the river, pal, except…”
 
 “Except… what?”
 

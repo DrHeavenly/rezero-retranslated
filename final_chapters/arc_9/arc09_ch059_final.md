@@ -364,7 +364,7 @@ And finally, to Al, with whom he hadn’t even been able to make a chance to tal
 
 A sudden, high, sharp voice cut off the apology he had been about to speak.
 
-It was the voice of Petra, peering up at Subaru from against the chest where he had swallowed those words. Her round eyes trembled with a great, great emotion, and then, her hands still on Subaru’s face as the tears trickled down it, she said,
+It was the voice of Petra, peering up at Subaru from against his chest, into which he had swallowed those words. Her round eyes trembled with a great, great emotion, and then, her hands still on Subaru’s face as the tears trickled down it, she said,
 
 “You finally told me. That you’re not okay.”
 

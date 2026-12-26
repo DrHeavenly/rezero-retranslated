@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch043_jp.md",
   "source_sha256": "04091aea2d20dfe93eee45bd0884c0c76219034bbcca06a1c0d0c2dc138de01c",
   "final_path": "final_chapters/arc_8/arc08_ch043_final.md",
-  "output_sha256": "03f80410ba4f08a136a09e20e8ffcdf0a96903db6e5d92a9ae09417af8572f8f",
+  "output_sha256": "02097e30c08d499b5a4ceb90e945c9fcf125f5eca50b6ae9144db4c8b10e23d5",
   "reference_sha256": "71c257dc232add1cb38fd9e610d354ec39de9a87f6d0961747510441ca80f979",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -131,6 +131,29 @@
         "\"Them\" has nothing to refer to, since the Japanese leaves what he never met unstated, and the bare opening \"Simply,\" for ただ makes the reader stumble."
       ],
       "prior_receipt_sha256": "7ceba5a7ea5a80e86bad1a84d7daa47c8f449d0977cbbc78471eab046e4cee93"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "03f80410ba4f08a136a09e20e8ffcdf0a96903db6e5d92a9ae09417af8572f8f",
+      "output_sha256": "02097e30c08d499b5a4ceb90e945c9fcf125f5eca50b6ae9144db4c8b10e23d5",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        130,
+        131,
+        133,
+        160
+      ],
+      "findings": [
+        "\"The strike he was meant to unleash\" suggests someone else intended him to make it, whereas 放つはずだった means the strike he was about to unleash but never did.",
+        "The Japanese says only ground (地, 地面), but the English adds \"stone\" and \"paving stones\".",
+        "でありんしょう？ presses him to concede what should already be obvious, but \"Have you understood by now, I wonder?\" turns it into idle uncertainty and reads as stilted English.",
+        "越えなければならないと己を奮い立たせる強敵 is a foe who rouses him to feel he must surpass that foe, not one who forces him past his own limits."
+      ],
+      "prior_receipt_sha256": "8cc2c4bb4250022b689867a02b3baf343bb218b9fdb11a2ed7c3f7091f7e0d71"
     }
   ]
 }

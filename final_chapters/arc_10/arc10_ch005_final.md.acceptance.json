@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch005_jp.md",
   "source_sha256": "55888f0325473facbcd100a1b39e5b6bd2c3b5d9da95c0485d3b923b57af8f39",
   "final_path": "final_chapters/arc_10/arc10_ch005_final.md",
-  "output_sha256": "6afecba04d2fc0b4cdd92c6d440639ca1053cb34dcb2996817ac4c263f25cdb7",
+  "output_sha256": "ac7c3f4e402fc465e6c5c64171448db41224c8d6bb05b05a5b77723b6e78c879",
   "reference_sha256": "16efe9af7119cae2a86c78689a186469e7339af3719544f70148df23dcc80cf9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -114,6 +114,23 @@
         "The stretched \"ooof\" reads as the interjection \"oof\" rather than a drawn-out \"of\", so the sentence trips the reader."
       ],
       "prior_receipt_sha256": "91717003eeb2ba344838083155aa7f248b4ba0a2d22bd66cc7717e86430875f1"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6afecba04d2fc0b4cdd92c6d440639ca1053cb34dcb2996817ac4c263f25cdb7",
+      "output_sha256": "ac7c3f4e402fc465e6c5c64171448db41224c8d6bb05b05a5b77723b6e78c879",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        9
+      ],
+      "findings": [
+        "\"the cloak of the old hand playing it cool\" reads as if Petra is clinging to some third person, when the Japanese says it is Meili's own cloak (経験者として余裕ぶる彼女のマント)."
+      ],
+      "prior_receipt_sha256": "2e91cc8f99886c00ae32efbeac2ac375968c34679302695553b919a06bb5a1b3"
     }
   ]
 }

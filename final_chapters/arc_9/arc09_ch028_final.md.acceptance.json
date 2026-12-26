@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch028_jp.md",
   "source_sha256": "59709e06e9fd9aaea06d5be04572cece8f903baf7580ae1a74976fab16b57454",
   "final_path": "final_chapters/arc_9/arc09_ch028_final.md",
-  "output_sha256": "1c893494fc0a7a53f6c1b626dc3e8d52766baaf79d2a4882133723ab8d2b48ae",
+  "output_sha256": "d21ba3d486713e6f9611245769aff461d7ce4f62f82a3296ca8785686bd1010e",
   "reference_sha256": "e7a341ed52cca64cb74f39e04f96709e37060ed1671e7636efda337004f9e1c1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -186,6 +186,29 @@
         "\"Blocked by the scales at its shoulder, a split-second reset\" is a dangling modifier that makes the reset, not the slashing gleam, the thing blocked."
       ],
       "prior_receipt_sha256": "dc4214f8a958a88fe52eca01b5e4f0ab8f24e9b9b7c1421c9b7b483e834c2803"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1c893494fc0a7a53f6c1b626dc3e8d52766baaf79d2a4882133723ab8d2b48ae",
+      "output_sha256": "d21ba3d486713e6f9611245769aff461d7ce4f62f82a3296ca8785686bd1010e",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        130,
+        136,
+        137,
+        138
+      ],
+      "findings": [
+        "\"Across disparity in size ... and the contest of finishing blows alike\" is ungrammatical and hard to parse.",
+        "\"By whatever great power governed fate continually preparing foes\" is a garden path that reads as \"governed fate continually\".",
+        "\"He\" is Reinhard but \"his heart\" is Wilhelm's, with no signal of the switch, so the sentence reads as Reinhard sharing his heart with himself.",
+        "The opening noun phrase \"A fight between human and dragon\" never gets a verb before \"—yet astonishingly... this was\", so the sentence breaks down grammatically."
+      ],
+      "prior_receipt_sha256": "5943f7a543e7911811fb967d540df2a6c745cb27189f3bfe192d5f487b900843"
     }
   ]
 }

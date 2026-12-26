@@ -414,7 +414,7 @@ Keeping Groovy Gamlet stationed at the border was an indispensable bulwark for t
 
 “I wish to avoid carelessly sending him away from the imperial capital and letting him make contact with the rebel army. It is vital that we keep him here in the imperial capital and deploy him at the decisive point. At least while he still feels like obeying us.”
 
-“There is also the matter of recuperating from the loss of his arm in the demon city affair. Finding a reason to keep him in the imperial capital should not be difficult. In that case, what of First General Moguro—”
+“There is also the matter of recuperating from the loss of his arm in the Demon City affair. Finding a reason to keep him in the imperial capital should not be difficult. In that case, what of First General Moguro—”
 
 “That one has a role that only that one can fulfill.”
 

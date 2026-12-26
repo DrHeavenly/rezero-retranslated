@@ -306,7 +306,7 @@ And drawing Schult and Utakata close to him where they sat on the curbstone, Flo
 
 ***
 
-—When that flock was spotted in the distant sky, Heinkel was inside City Hall.
+—When that flock was spotted in the distant sky, Heinkel was inside city hall.
 
 Present there were the de facto commanders of the military forces stationed in the fortified city.
 
@@ -314,7 +314,7 @@ Originally dispatched to the city, and having joined the banner of Priscilla—o
 
 Fewer in number than the Imperial soldiers, but with no one among them to be taken lightly, were the jungle hunters known as the People of Shudraq, and with them was their acting chieftain, Mizelda.
 
-When Heinkel had made his way over to City Hall, those two had already been sitting face-to-face right in the middle of discussing what lay ahead.
+When Heinkel had made his way over to city hall, those two had already been sitting face-to-face right in the middle of discussing what lay ahead.
 
 As for Priscilla’s prophecy-like talk of an omen, while Heinkel did not think she possessed the power to foresee the future, he knew better than to underestimate the insight possessed by transcendent beings like her.
 
@@ -326,7 +326,7 @@ Heinkel had learned that lesson the hard way over his forty-some years of life.
 
 Therefore, he did not reject what she said out of hand simply because he himself could not understand it.
 
-That was the reason he had not brushed Priscilla’s words aside and had made his way over to City Hall.
+That was the reason he had not brushed Priscilla’s words aside and had made his way over to city hall.
 
 And then—
 
@@ -346,7 +346,7 @@ And seeing the flock of black dots surging in from the distant sky, Zikr murmure
 
 “—Hk! Zikr! Alert the soldiers! I’ll mobilize the Shudraq!”
 
-Immediately after, grasping the danger of the situation, Mizelda slapped Zikr’s round shoulder aside and kicked hard off the floor with tremendous momentum, bolting from the rooftop of City Hall.
+Immediately after, grasping the danger of the situation, Mizelda slapped Zikr’s round shoulder aside and kicked hard off the floor with tremendous momentum, bolting from the rooftop of city hall.
 
 Even so, she had only recently lost one of her legs. Rather than leaping out the window, she bounded down the stairs in a great hurry to head outside.
 
@@ -424,7 +424,7 @@ So from the very beginning, there was only one thing Heinkel could do.
 
 “————”
 
-Immediately after making that decision, without waiting for Zikr’s reply, Heinkel dashed out onto the balcony of City Hall and leapt down into the city below.
+Immediately after making that decision, without waiting for Zikr’s reply, Heinkel dashed out onto the balcony of city hall and leapt down into the city below.
 
 Hooking the tips of his toes onto the roof of a tall building, he kicked off the rooftop and ran, leaping to the next building. He kept leaping from roof to roof with the wind whipping past him, heading for the top of the ramparts that ringed the city.
 
@@ -546,7 +546,7 @@ Squeezing his eyes shut, Flop thought of the benefactor who had saved him and hi
 
 For all that benefactor’s bluntness and rough manners, they’d repeated that principle until they were blue in the face and never once wavered from it. So Flop too wanted to be an *adult* worthy of that.
 
-They could not stay here forever, hiding and barely daring to breathe. Whichever way he sent them—toward City Hall or toward the mansion—some sort of countermeasure was needed.
+They could not stay here forever, hiding and barely daring to breathe. Whichever way he sent them—toward city hall or toward the mansion—some sort of countermeasure was needed.
 
 In order to let both Schult and Utakata escape safely—
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch009_jp.md",
   "source_sha256": "17006fb23a2fa4b07f9ca2354f05b6dcca13c611fbdf7d6f883e5230a1eb5c0b",
   "final_path": "final_chapters/arc_10/arc10_ch009_final.md",
-  "output_sha256": "b75ed8e5c66d73ca504705f5b0933d0e5dd789f4c863413a06cdce16d899cfba",
+  "output_sha256": "10fb915a655d557113798702d42c7c6dbdc50f283be90fce9669ca7bf2b114e5",
   "reference_sha256": "d0e320cc4230e5a9cc787469ac63d44d3250204da8208b836d27e6a93cdc00f0",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,32 @@
       "prior_run": "translations/work/arc10-ch009-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b75ed8e5c66d73ca504705f5b0933d0e5dd789f4c863413a06cdce16d899cfba",
+      "output_sha256": "10fb915a655d557113798702d42c7c6dbdc50f283be90fce9669ca7bf2b114e5",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        271,
+        275,
+        276,
+        278,
+        279
+      ],
+      "findings": [
+        "\"Borrowed his help\" is a literal calque of 力を借りた and is not idiomatic English; one enlists or receives help.",
+        "\"For our part, would Ferris-sama be acceptable?\" doesn't make clear that 私どもの方は is asking what Russell's side should call him.",
+        "The sentence opening \"At the man bowing… Ferris closed one eye\" makes the reader stumble, since one does not close an eye \"at\" someone in this construction.",
+        "破棄された says Ferris had the contract terminated on him, but \"You dissolved\" makes him the one who ended it.",
+        "耳が早い means being quick to hear news, not having sharp hearing."
+      ],
+      "prior_receipt_sha256": "027ce854d29d3b4dfa02382f9d668e02ddfff213f73e436b570f8a98abc2190b"
+    }
+  ]
 }

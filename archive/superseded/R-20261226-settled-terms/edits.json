@@ -1,0 +1,672 @@
+{
+ "agent": "Claude Opus 5.6",
+ "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+ "edits": [
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 15,
+   "findings": [
+    "砂海 is settled as \"sea of sand\"."
+   ],
+   "before": "Corridors of what should have been a sturdy stone tower had collapsed, and both ceiling and floor were smashed wide open. Beyond the breached wall lay the sky and sands of the sand sea, with a parched wind blowing straight inside.",
+   "after": "Corridors of what should have been a sturdy stone tower had collapsed, and both ceiling and floor were smashed wide open. Beyond the breached wall lay the sky and sands of the sea of sand, with a parched wind blowing straight inside."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 180,
+   "findings": [
+    "砂海 is settled as \"sea of sand\"."
+   ],
+   "before": "—In a distant land, at the exact moment Emilia’s prayer was swallowed into the parched sky above the sand sea.",
+   "after": "—In a distant land, at the exact moment Emilia’s prayer was swallowed into the parched sky above the sea of sand."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch012_final.md",
+   "block": 8,
+   "findings": [
+    "\"curse-mark\" departs from the settled term or the Japanese; \"curse seal\" is right."
+   ],
+   "before": "A greedy curse-mark declaring this life already spoken for, refusing to sell it off to anyone else.",
+   "after": "A greedy curse seal declaring this life already spoken for, refusing to sell it off to anyone else."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch017_final.md",
+   "block": 30,
+   "findings": [
+    "砂海 is settled as \"sea of sand\"."
+   ],
+   "before": "Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the *sand-wind* of the Augria Sand Dunes, they had been wiped out by a single strike from Shaula, who was defending the sand sea from the watchtower.",
+   "after": "Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the *sand-wind* of the Augria Sand Dunes, they had been wiped out by a single strike from Shaula, who was defending the sea of sand from the watchtower."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch017_final.md",
+   "block": 31,
+   "findings": [
+    "砂海 is settled as \"sea of sand\"."
+   ],
+   "before": "Their baptism in the sand sea had been a hellish battle, beginning with a strike that blew Subaru away in a flash of white light before he could even react.",
+   "after": "Their baptism in the sea of sand had been a hellish battle, beginning with a strike that blew Subaru away in a flash of white light before he could even react."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch052_final.md",
+   "block": 8,
+   "findings": [
+    "砂海 is settled as \"sea of sand\"."
+   ],
+   "before": "Out on the sand sea on the way to the watchtower, even though it had been necessary, Beatrice had taken so much mana from him that he had been left completely wiped out.",
+   "after": "Out on the sea of sand on the way to the watchtower, even though it had been necessary, Beatrice had taken so much mana from him that he had been left completely wiped out."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch054b_final.md",
+   "block": 33,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "At first, she heard there had been strong contempt toward Zikr and the Imperial soldiers for losing City Hall and being stripped of real authority with barely a fight.",
+   "after": "At first, she heard there had been strong contempt toward Zikr and the Imperial soldiers for losing city hall and being stripped of real authority with barely a fight."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch054b_final.md",
+   "block": 54,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "Currently staying in the fortified city, Priscilla had requisitioned the largest mansion in the city and was spending leisurely days using it as her residence. Excluding City Hall, the mansion was the largest building in the city, and she was letting a space that looked big enough to house twenty or thirty people go lavishly to waste.",
+   "after": "Currently staying in the fortified city, Priscilla had requisitioned the largest mansion in the city and was spending leisurely days using it as her residence. Excluding city hall, the mansion was the largest building in the city, and she was letting a space that looked big enough to house twenty or thirty people go lavishly to waste."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch054b_final.md",
+   "block": 161,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "“I ain’t in the mood to get blind drunk on liquor. I’ll go have a word with that mop-headed commander over at City Hall.”",
+   "after": "“I ain’t in the mood to get blind drunk on liquor. I’ll go have a word with that mop-headed commander over at city hall.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch055b_final.md",
+   "block": 154,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "—When that flock was spotted in the distant sky, Heinkel was inside City Hall.",
+   "after": "—When that flock was spotted in the distant sky, Heinkel was inside city hall."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch055b_final.md",
+   "block": 158,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "When Heinkel had made his way over to City Hall, those two had already been sitting face-to-face right in the middle of discussing what lay ahead.",
+   "after": "When Heinkel had made his way over to city hall, those two had already been sitting face-to-face right in the middle of discussing what lay ahead."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch055b_final.md",
+   "block": 164,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "That was the reason he had not brushed Priscilla’s words aside and had made his way over to City Hall.",
+   "after": "That was the reason he had not brushed Priscilla’s words aside and had made his way over to city hall."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch055b_final.md",
+   "block": 174,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "Immediately after, grasping the danger of the situation, Mizelda slapped Zikr’s round shoulder aside and kicked hard off the floor with tremendous momentum, bolting from the rooftop of City Hall.",
+   "after": "Immediately after, grasping the danger of the situation, Mizelda slapped Zikr’s round shoulder aside and kicked hard off the floor with tremendous momentum, bolting from the rooftop of city hall."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch055b_final.md",
+   "block": 213,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "Immediately after making that decision, without waiting for Zikr’s reply, Heinkel dashed out onto the balcony of City Hall and leapt down into the city below.",
+   "after": "Immediately after making that decision, without waiting for Zikr’s reply, Heinkel dashed out onto the balcony of city hall and leapt down into the city below."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch055b_final.md",
+   "block": 274,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "They could not stay here forever, hiding and barely daring to breathe. Whichever way he sent them—toward City Hall or toward the mansion—some sort of countermeasure was needed.",
+   "after": "They could not stay here forever, hiding and barely daring to breathe. Whichever way he sent them—toward city hall or toward the mansion—some sort of countermeasure was needed."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057_final.md",
+   "block": 36,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Outside the window, the enormous black shadow rampaged. It slowly ate into the demon city from its center, drew it inside itself, chewed it up, and turned it into something that had never existed in this world.",
+   "after": "Outside the window, the enormous black shadow rampaged. It slowly ate into the Demon City from its center, drew it inside itself, chewed it up, and turned it into something that had never existed in this world."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057_final.md",
+   "block": 87,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "The crashes and the rumbling of the earth, the battle cries of the demon city’s residents as they stood against the black shadow, all resounded like an accompaniment to hell on earth, shaking Al’s heart.",
+   "after": "The crashes and the rumbling of the earth, the battle cries of the Demon City’s residents as they stood against the black shadow, all resounded like an accompaniment to hell on earth, shaking Al’s heart."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057_final.md",
+   "block": 139,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "The rampaging Great Disaster was shaking the demon city, and roars like the rumbling of the earth could be heard without end. But none of that was the reason she felt the ground giving way beneath her.",
+   "after": "The rampaging Great Disaster was shaking the Demon City, and roars like the rumbling of the earth could be heard without end. But none of that was the reason she felt the ground giving way beneath her."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057_final.md",
+   "block": 182,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“After that, you accompanied me both in the capture of Guaral and on the journey to the demon city, yet you made no attempt whatsoever to obey the heavenly command. Why?”",
+   "after": "“After that, you accompanied me both in the capture of Guaral and on the journey to the Demon City, yet you made no attempt whatsoever to obey the heavenly command. Why?”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057_final.md",
+   "block": 273,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "That black shadow, gradually spreading from the center of the demon city—that hideous, terrifying thing that inspired such dread. What could it be called if not the Great Disaster?",
+   "after": "That black shadow, gradually spreading from the center of the Demon City—that hideous, terrifying thing that inspired such dread. What could it be called if not the Great Disaster?"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057_final.md",
+   "block": 295,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Resting his palm against his face, covered by its oni mask, Abel gazed at the Great Disaster still rampaging in the center of the demon city—no, at the pitch-black darkness swallowing everything.",
+   "after": "Resting his palm against his face, covered by its oni mask, Abel gazed at the Great Disaster still rampaging in the center of the Demon City—no, at the pitch-black darkness swallowing everything."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch057b_final.md",
+   "block": 139,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "The diminutive Madelline stepped forward, gloating as Emilia winced in pain. —Right above Madelline’s head, a block of ice larger than City Hall plummeted from the heavens.",
+   "after": "The diminutive Madelline stepped forward, gloating as Emilia winced in pain. —Right above Madelline’s head, a block of ice larger than city hall plummeted from the heavens."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch059b_final.md",
+   "block": 76,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "Although the reason was unknown, the flock of flying dragons had withdrawn. Since City Hall had not completely fallen, there were two possible reasons for their withdrawal—either they had achieved their operational objective, or they had judged achieving it too difficult.",
+   "after": "Although the reason was unknown, the flock of flying dragons had withdrawn. Since city hall had not completely fallen, there were two possible reasons for their withdrawal—either they had achieved their operational objective, or they had judged achieving it too difficult."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch059b_final.md",
+   "block": 120,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "The strength of the twin-sword wielder was considerably higher than that of an ordinary Imperial soldier. In fact, without his fierce, lionhearted efforts, there was no guarantee they could have repelled the flock of flying dragons that had assaulted City Hall.",
+   "after": "The strength of the twin-sword wielder was considerably higher than that of an ordinary Imperial soldier. In fact, without his fierce, lionhearted efforts, there was no guarantee they could have repelled the flock of flying dragons that had assaulted city hall."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch059b_final.md",
+   "block": 161,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "Just as Jamal surrendered and City Hall was freed from its ready-to-burst tension, a voice slipped in as though it had been waiting for the right moment to interject.",
+   "after": "Just as Jamal surrendered and city hall was freed from its ready-to-burst tension, a voice slipped in as though it had been waiting for the right moment to interject."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch072_final.md",
+   "block": 345,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Both the signs of rebellion that had broken out in the fortified city and the events in the demon city of Chaos Flame afterward were nothing more than irritating noise to Todd.",
+   "after": "Both the signs of rebellion that had broken out in the fortified city and the events in the Demon City of Chaos Flame afterward were nothing more than irritating noise to Todd."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch075_final.md",
+   "block": 255,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Yorna Mishigure, the mistress of the demon city where so many different races lived together—so far as Subaru knew, the kindest woman in the entire Empire.",
+   "after": "Yorna Mishigure, the mistress of the Demon City where so many different races lived together—so far as Subaru knew, the kindest woman in the entire Empire."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch077_final.md",
+   "block": 324,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“Reporting, sir! Numerous carriages have arrived on the south side of the city, all from the demon city!”",
+   "after": "“Reporting, sir! Numerous carriages have arrived on the south side of the city, all from the Demon City!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch077_final.md",
+   "block": 325,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“—! From the demon city. Then!”",
+   "after": "“—! From the Demon City. Then!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch077_final.md",
+   "block": 340,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“The carriages have returned from the demon city, but there was no sign of Miss Natsumi Schwarz… I am told she went missing in Chaos Flame.”",
+   "after": "“The carriages have returned from the Demon City, but there was no sign of Miss Natsumi Schwarz… I am told she went missing in Chaos Flame.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 2,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "The instant word reached her ears that a column of carriages had arrived on the south side of the city and a large crowd had come from the demon city of Chaos Flame, Emilia set her silver hair dancing as she raced toward their long-awaited reunion.",
+   "after": "The instant word reached her ears that a column of carriages had arrived on the south side of the city and a large crowd had come from the Demon City of Chaos Flame, Emilia set her silver hair dancing as she raced toward their long-awaited reunion."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 34,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "The name “Taritta,” which she had heard several times before, should have been the name of Mizelda’s younger sister. Taritta, of whom Mizelda was apparently so proud, had been part of the group that departed Guaral for the demon city to the southeast—",
+   "after": "The name “Taritta,” which she had heard several times before, should have been the name of Mizelda’s younger sister. Taritta, of whom Mizelda was apparently so proud, had been part of the group that departed Guaral for the Demon City to the southeast—"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 62,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“I am afraid Subaru-sama has gone missing again in the demon city of Chaos Flame. …There was no sign of Subaru-sama in any of the carriages that returned.”",
+   "after": "“I am afraid Subaru-sama has gone missing again in the Demon City of Chaos Flame. …There was no sign of Subaru-sama in any of the carriages that returned.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 106,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Holding the sleeping Beatrice in her arms, Emilia had been one of the hardest hit upon hearing that Subaru wasn’t among the group that had returned from the demon city.",
+   "after": "Holding the sleeping Beatrice in her arms, Emilia had been one of the hardest hit upon hearing that Subaru wasn’t among the group that had returned from the Demon City."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 137,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Of course, having only just returned from the demon city, Abel had no way of knowing those particulars—",
+   "after": "Of course, having only just returned from the Demon City, Abel had no way of knowing those particulars—"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 153,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "This woman possessing such overwhelming presence was the very reason Abel and Medium had departed the fortified city and traveled to the demon city of Chaos Flame.",
+   "after": "This woman possessing such overwhelming presence was the very reason Abel and Medium had departed the fortified city and traveled to the Demon City of Chaos Flame."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 158,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "She was the ruler of the demon city of Chaos Flame and one of the Nine Divine Generals, the Empire’s strongest military officers. She was also one of the indispensable figures who held the outcome of this upheaval in their hands.",
+   "after": "She was the ruler of the Demon City of Chaos Flame and one of the Nine Divine Generals, the Empire’s strongest military officers. She was also one of the indispensable figures who held the outcome of this upheaval in their hands."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 174,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "And right in the middle of that great disaster striking the demon city—",
+   "after": "And right in the middle of that great disaster striking the Demon City—"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 194,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“You lot cannot know the particulars of what transpired in the demon city. He vanished in the midst of it all, where one wrong move could cost him his life. How can you claim that fellow survived? —Are you saying you lot are certain that fellow would survive those circumstances?”",
+   "after": "“You lot cannot know the particulars of what transpired in the Demon City. He vanished in the midst of it all, where one wrong move could cost him his life. How can you claim that fellow survived? —Are you saying you lot are certain that fellow would survive those circumstances?”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 234,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Spoken in a near-whisper, that word sounded like a person’s name. And from the way she phrased it, someone who had lost their life. —Most likely, not unrelated to the collapse of the demon city, either.",
+   "after": "Spoken in a near-whisper, that word sounded like a person’s name. And from the way she phrased it, someone who had lost their life. —Most likely, not unrelated to the collapse of the Demon City, either."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch078_final.md",
+   "block": 366,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Since they had traveled to Guaral from the demon city together with Louis in the first place, Otto had known they had no intention of getting rid of her, but that in itself strained belief.",
+   "after": "Since they had traveled to Guaral from the Demon City together with Louis in the first place, Otto had known they had no intention of getting rid of her, but that in itself strained belief."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch079_final.md",
+   "block": 121,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Under Emilia’s steady gaze, Medium did her best to choose her words. As she chose them, she turned for agreement to the others who had come back from the demon city with her.",
+   "after": "Under Emilia’s steady gaze, Medium did her best to choose her words. As she chose them, she turned for agreement to the others who had come back from the Demon City with her."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch079_final.md",
+   "block": 179,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“I understand that First General Yorna’s cooperation was secured and that the demon city of Chaos Flame collapsed… and that Miss Natsumi was placed in peril as a result. With that established, what I wish to ask about is the rumor that has spread over the past several days—”",
+   "after": "“I understand that First General Yorna’s cooperation was secured and that the Demon City of Chaos Flame collapsed… and that Miss Natsumi was placed in peril as a result. With that established, what I wish to ask about is the rumor that has spread over the past several days—”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch079_final.md",
+   "block": 187,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“Just as you surmise, I had it spread from the demon city. —Threatening the throne requires strength. And strength gathers beneath a righteous cause.”",
+   "after": "“Just as you surmise, I had it spread from the Demon City. —Threatening the throne requires strength. And strength gathers beneath a righteous cause.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch080_final.md",
+   "block": 168,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“Unfortunately, what kept me behind had nothing to do with that dullard of yours. The dullard did not come up in our conversation in the slightest… No, since I heard the account of the Great Disaster that destroyed the demon city, I suppose it was not entirely unrelated to the dullard.”",
+   "after": "“Unfortunately, what kept me behind had nothing to do with that dullard of yours. The dullard did not come up in our conversation in the slightest… No, since I heard the account of the Great Disaster that destroyed the Demon City, I suppose it was not entirely unrelated to the dullard.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch080_final.md",
+   "block": 169,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“The demon city… Ah, then were you talking with Yorna-san? Your mother, Priscilla?”",
+   "after": "“The Demon City… Ah, then were you talking with Yorna-san? Your mother, Priscilla?”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch080_final.md",
+   "block": 240,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Only natural. —Not even the mistress of the demon city could easily take in stride how drastically her own flesh-and-blood daughter had changed.",
+   "after": "Only natural. —Not even the mistress of the Demon City could easily take in stride how drastically her own flesh-and-blood daughter had changed."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch081_final.md",
+   "block": 91,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“Fortunately, I’ve never once been dissatisfied with His Excellency, who judges people by merit. Even the doings of First General Yorna, who throws a tantrum now and then, are someone else’s problem for a landholder like me whose domain lies far from the demon city. However—”",
+   "after": "“Fortunately, I’ve never once been dissatisfied with His Excellency, who judges people by merit. Even the doings of First General Yorna, who throws a tantrum now and then, are someone else’s problem for a landholder like me whose domain lies far from the Demon City. However—”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch084_final.md",
+   "block": 208,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“There is also the matter of recuperating from the loss of his arm in the demon city affair. Finding a reason to keep him in the imperial capital should not be difficult. In that case, what of First General Moguro—”",
+   "after": "“There is also the matter of recuperating from the loss of his arm in the Demon City affair. Finding a reason to keep him in the imperial capital should not be difficult. In that case, what of First General Moguro—”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch085_final.md",
+   "block": 17,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Behind the unprecedented surge of the rebel uprising lay another reason besides the narrow victory at the fortified city. That reason was the ruler of the demon city of Chaos Flame, First General Yorna Mishigure, joining forces with the rebels.",
+   "after": "Behind the unprecedented surge of the rebel uprising lay another reason besides the narrow victory at the fortified city. That reason was the ruler of the Demon City of Chaos Flame, First General Yorna Mishigure, joining forces with the rebels."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch106_final.md",
+   "block": 97,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“You drove me from the throne, disposed of that wretch Goz when he learned what had happened, schemed to forestall and crush my measures after my escape, and even played a part in the annihilation of the demon city. The embers spread, setting the whole land ablaze, and you finally let insolent boots trample the imperial capital itself, the forbidden ground beyond the reach of any rebel’s treasonous intent.”",
+   "after": "“You drove me from the throne, disposed of that wretch Goz when he learned what had happened, schemed to forestall and crush my measures after my escape, and even played a part in the annihilation of the Demon City. The embers spread, setting the whole land ablaze, and you finally let insolent boots trample the imperial capital itself, the forbidden ground beyond the reach of any rebel’s treasonous intent.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch109_final.md",
+   "block": 363,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "A contradiction arose with Olbart’s attitude when they had encountered him in the demon city of Chaos Flame.",
+   "after": "A contradiction arose with Olbart’s attitude when they had encountered him in the Demon City of Chaos Flame."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch009_final.md",
+   "block": 90,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "This was not Chaos Flame, the demon city, but merely the land surrounding the imperial capital, the Emperor of Vollachia’s own seat of power.",
+   "after": "This was not Chaos Flame, the Demon City, but merely the land surrounding the imperial capital, the Emperor of Vollachia’s own seat of power."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch009_final.md",
+   "block": 98,
+   "findings": [
+    "\"wolf-people\" departs from the settled term or the Japanese; \"wolfmen\" is right."
+   ],
+   "before": "Yet that future lost its perfect ending through the betrayal of the molemen, duped by a treacherous minister skilled in honeyed words, and the wolf-people, whose hunger for glory and arrogance had been exploited.",
+   "after": "Yet that future lost its perfect ending through the betrayal of the molemen, duped by a treacherous minister skilled in honeyed words, and the wolfmen, whose hunger for glory and arrogance had been exploited."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch009_final.md",
+   "block": 107,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "It was no different with Yorna’s beloved children living in the demon city—sometimes her chest tightened with fondness for them, and other times their impudence made her angry.",
+   "after": "It was no different with Yorna’s beloved children living in the Demon City—sometimes her chest tightened with fondness for them, and other times their impudence made her angry."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch009_final.md",
+   "block": 148,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Yet all the gifts offered to her by the inhabitants of the demon city, her beloved children, were still there, from her hairpins and earrings down to her obi clasp. Even so, Yorna herself had taken the pain.",
+   "after": "Yet all the gifts offered to her by the inhabitants of the Demon City, her beloved children, were still there, from her hairpins and earrings down to her obi clasp. Even so, Yorna herself had taken the pain."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch011_final.md",
+   "block": 55,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "He’d made Subaru suspect some unusual connection with Priscilla, been hit on by Yorna of all people, and in the demon city had declared without hesitation that Louis couldn’t be left alive, leading to their split.",
+   "after": "He’d made Subaru suspect some unusual connection with Priscilla, been hit on by Yorna of all people, and in the Demon City had declared without hesitation that Louis couldn’t be left alive, leading to their split."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch011_final.md",
+   "block": 192,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Refusing to let the Shudraq settlement be burned, cross-dressing to take the fortified city, the trek to the demon city of Chaos Flame, the negotiations with Yorna—all of it.",
+   "after": "Refusing to let the Shudraq settlement be burned, cross-dressing to take the fortified city, the trek to the Demon City of Chaos Flame, the negotiations with Yorna—all of it."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch012_final.md",
+   "block": 77,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Come to think of it, this bastard hadn’t offered a single word of concern to Subaru after he came round, nor even a single remark about reuniting for the first time since the demon city.",
+   "after": "Come to think of it, this bastard hadn’t offered a single word of concern to Subaru after he came round, nor even a single remark about reuniting for the first time since the Demon City."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch012_final.md",
+   "block": 208,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Back in the demon city of Chaos Flame, what had triggered Subaru’s decision to split off from Abel and the others was Abel’s uncompromising stance toward Louis.",
+   "after": "Back in the Demon City of Chaos Flame, what had triggered Subaru’s decision to split off from Abel and the others was Abel’s uncompromising stance toward Louis."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch013_final.md",
+   "block": 377,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "By whatever turn of events, Priscilla and her merry band had made their way into the Vollachian Empire. Since Al had even accompanied them as far as Chaos Flame, the demon city, they had surely taken part in the battle for the imperial capital of Lupugana as well.",
+   "after": "By whatever turn of events, Priscilla and her merry band had made their way into the Vollachian Empire. Since Al had even accompanied them as far as Chaos Flame, the Demon City, they had surely taken part in the battle for the imperial capital of Lupugana as well."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch014_final.md",
+   "block": 33,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Yorna, who ruled Chaos Flame, the demon city, used an ability called *Soul Marriage Art* to link her own soul to every resident through a path, boosting the strength of the entire city.",
+   "after": "Yorna, who ruled Chaos Flame, the Demon City, used an ability called *Soul Marriage Art* to link her own soul to every resident through a path, boosting the strength of the entire city."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch014_final.md",
+   "block": 37,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“It’s more than just Tanza. The effect is still working on the lot who joined us from the demon city, I suppose.”",
+   "after": "“It’s more than just Tanza. The effect is still working on the lot who joined us from the Demon City, I suppose.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch014_final.md",
+   "block": 60,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "Fully aware of that himself, Al had still cooperated earnestly with Subaru. Even in the demon city, there had been plenty of moments where Subaru would have lost his life without him.",
+   "after": "Fully aware of that himself, Al had still cooperated earnestly with Subaru. Even in the Demon City, there had been plenty of moments where Subaru would have lost his life without him."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch018_final.md",
+   "block": 133,
+   "findings": [
+    "砂海 is settled as \"sea of sand\"."
+   ],
+   "before": "“Huh? Well, I mean, yeah, I guess? Used to be borderline, sure, but for now we crossed the sand sea together and all, so… yeah? Yeah, I think so.”",
+   "after": "“Huh? Well, I mean, yeah, I guess? Used to be borderline, sure, but for now we crossed the sea of sand together and all, so… yeah? Yeah, I think so.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch022_final.md",
+   "block": 142,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“I’m curious about what happened to you after you blacked out in the demon city, too, Natsuki-kun, though that’s not the main point right now so we’ll set it aside.”",
+   "after": "“I’m curious about what happened to you after you blacked out in the Demon City, too, Natsuki-kun, though that’s not the main point right now so we’ll set it aside.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch035_final.md",
+   "block": 112,
+   "findings": [
+    "大要塞 is settled as \"great fortress\"."
+   ],
+   "before": "Feeling the softness of Beatrice’s hand clasped in his, Subaru recalled the parting words Rem had called out to him from inside the Great Fortress when they set off.",
+   "after": "Feeling the softness of Beatrice’s hand clasped in his, Subaru recalled the parting words Rem had called out to him from inside the great fortress when they set off."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch057_final.md",
+   "block": 450,
+   "findings": [
+    "\"a single enchanted sword\" departs from the settled term or the Japanese; \"a single magic sword\" is right."
+   ],
+   "before": "Called by name, its blade-pattern rippling like waves, was a single enchanted sword. The mighty blade owned by Cecilus Segmunt—Dream Sword Masayume.",
+   "after": "Called by name, its blade-pattern rippling like waves, was a single magic sword. The mighty blade owned by Cecilus Segmunt—Dream Sword Masayume."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch059_final.md",
+   "block": 97,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "He had tasted a considerable number of *deaths* in that hellish game of tag with Olbart at Crimson Lapis Castle in Chaos Flame, the demon city, too, but unless you labeled the cause of death *Olbart*, the ways he died had been all over the place.",
+   "after": "He had tasted a considerable number of *deaths* in that hellish game of tag with Olbart at Crimson Lapis Castle in Chaos Flame, the Demon City, too, but unless you labeled the cause of death *Olbart*, the ways he died had been all over the place."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch067_final.md",
+   "block": 131,
+   "findings": [
+    "魔都 is settled as \"Demon City\"."
+   ],
+   "before": "“Ka-ka-kakka! That runt goes and pulls one here too, not just in the demon city! Seriously, not an ounce of respect for their elders, kids these days!”",
+   "after": "“Ka-ka-kakka! That runt goes and pulls one here too, not just in the Demon City! Seriously, not an ounce of respect for their elders, kids these days!”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch005_final.md",
+   "block": 1,
+   "findings": [
+    "大要塞 is settled as \"great fortress\"."
+   ],
+   "before": "—On the rooftop of the Great Fortress of Fortress City Garkla, a stronghold that towered with singular presence even in a city where the aftermath of the fierce battle against the Great Disaster still lingered heavily, an unusual atmosphere hung in the air.",
+   "after": "—On the rooftop of the great fortress of Fortress City Garkla, a stronghold that towered with singular presence even in a city where the aftermath of the fierce battle against the Great Disaster still lingered heavily, an unusual atmosphere hung in the air."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch005_final.md",
+   "block": 28,
+   "findings": [
+    "大要塞 is settled as \"great fortress\"."
+   ],
+   "before": "And so Subaru was struck again, and the blood from his nose spattered, further staining the floor of the Great Fortress’s rooftop.",
+   "after": "And so Subaru was struck again, and the blood from his nose spattered, further staining the floor of the great fortress’s rooftop."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch005_final.md",
+   "block": 34,
+   "findings": [
+    "大要塞 is settled as \"great fortress\"."
+   ],
+   "before": "All around them, more than a hundred people crowded the rooftop of the Great Fortress.",
+   "after": "All around them, more than a hundred people crowded the rooftop of the great fortress."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch021_final.md",
+   "block": 224,
+   "findings": [
+    "都市庁舎 is settled as \"city hall\"."
+   ],
+   "before": "He’d only crossed paths with her once, in the battle at the City Hall of the Water Gate City of Priestella, yet honestly, if he didn’t have to see her, she topped the list of people he never wanted to meet again.",
+   "after": "He’d only crossed paths with her once, in the battle at the city hall of the Water Gate City of Priestella, yet honestly, if he didn’t have to see her, she topped the list of people he never wanted to meet again."
+  }
+ ]
+}

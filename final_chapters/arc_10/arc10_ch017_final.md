@@ -304,7 +304,7 @@ Subaru’s good timing—the one thing even Ram acknowledged—had not been disp
 
 Therefore—
 
-“—I understand what Emilia-sama is saying. We, too, have no intention of tarnishing Knight Natsuki Subaru’s honor with what amounts to a false accusation.”
+“—I understand what you are saying, Emilia-sama. We, too, have no intention of tarnishing Knight Natsuki Subaru’s honor with what amounts to a false accusation.”
 
 “…Really? Well, if that’s true, then good. In that case—”
 
@@ -314,9 +314,9 @@ Everything up to this point had merely been the opening skirmish, Ram realized, 
 
 ***
 
-—Successor to the Sin Archbishop of Sloth. That was the true accusation leveled at Natsuki Subaru.
+—Successor to the Sin Archbishop of Sloth. That was the real accusation leveled at Natsuki Subaru.
 
-At that question coming from completely outside their expectations, Emilia’s amethyst eyes trembled violently. Behind her, hearing the same words, Ram’s pale-pink eyes deepened with bewilderment.
+At that question coming from completely outside their expectations, Emilia’s amethyst eyes trembled violently. Behind her, Ram heard the same words, and the bewilderment in her pale-pink eyes deepened.
 
 “I heard Barusu and Otto killed the Sin Archbishop of Sloth, though.”
 

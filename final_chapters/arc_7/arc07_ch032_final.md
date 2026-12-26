@@ -194,7 +194,7 @@ Subaru and the others would have neatly made enemies of both the One and the Two
 
 To Subaru’s question, however, Abel shook his head with a “No.”
 
-“That is not the case. Arakiya watches constantly for an opportunity to kill Cecilus. Yet it is intolerable for the surrounding area to suffer collateral damage every time she makes an attempt on his life. Therefore, I ordered Cecilus.”
+“That is not the case. Arakiya watches constantly for an opportunity to kill Cecilus. Yet it is intolerable for the surrounding area to suffer collateral damage every time she makes an attempt on his life. Therefore, I gave Cecilus an order.”
 
 “Ordered him to do what?”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch016_jp.md",
   "source_sha256": "81fbd8483665b1ad3782984c09959a5b1be2871e470aaa18e7a27be6cebda5b0",
   "final_path": "final_chapters/arc_9/arc09_ch016_final.md",
-  "output_sha256": "815415ab45215de4bfecc84d43533f1113296e33de86f5e0c41efc247ec8b9f3",
+  "output_sha256": "c551fcfa33f66a36297cca0e37b61d6b4ca35fb687fb0060eafea53f995ca2c0",
   "reference_sha256": "2d1e227ec872aaf611d14b94320e29df36cb205188a5e79fe6acada1d0ae3e39",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -117,6 +117,23 @@
         "\"Out-of-place bright and bubbly\" is ungrammatical, because \"out-of-place\" cannot modify \"bright\" as an adverb."
       ],
       "prior_receipt_sha256": "c39fa640fb7d93a70748832dd0495c74856637b677f918c006a9eb8b9ffdaf01"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "815415ab45215de4bfecc84d43533f1113296e33de86f5e0c41efc247ec8b9f3",
+      "output_sha256": "c551fcfa33f66a36297cca0e37b61d6b4ca35fb687fb0060eafea53f995ca2c0",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        266
+      ],
+      "findings": [
+        "掴まれた手首を外す means he freed his wrist, but \"pried the fingers off\" implies a second hand, and Aldebaran has only one arm (he says so in paragraph 268)."
+      ],
+      "prior_receipt_sha256": "17d6f870e0caa4627488ab4dce9a38180ec95cf1159c22902d721883b4fc8c13"
     }
   ]
 }

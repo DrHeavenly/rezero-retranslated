@@ -1040,7 +1040,7 @@ Major blood vessels severed, a tremendous torrent of blood sprayed out, and it�
 
 “Damn it, damn it, damn iiit…!”
 
-They got him. As far as he could think, this was the most terrifying, effective way to seal Aldebaran.
+They got him. Of every method he could think of, this was the most terrifying, effective way to seal Aldebaran.
 
 The way to seal Return by Death was simplicity itself. —Don’t let him die. That was all it took.
 
@@ -1048,7 +1048,7 @@ The gentlest hands in the world were the very way to kill Aldebaran and Natsuki 
 
 “This is the end, Al-san.”
 
-So the Witch of Melancholy quietly told Aldebaran as he lost his composure in unsightly panic.
+That was what the Witch of Melancholy quietly told Aldebaran as he lost his composure in unsightly panic.
 
 He couldn’t die. He couldn’t redo it. He looked at Ferris lying nearby and even considered just forcing him to undo the healing magic—
 
@@ -1072,7 +1072,7 @@ A tremendous, cataclysmic shockwave erupted in the distance, swallowing Aldebara
 
 —It was by no means an assist the Divine Dragon had intended to cause.
 
-When the battlefield had been shifted, as it battled the original owner of the dragon husk, and its dragon halo had been pierced by the miraculous super-magic realized by two mages, the Divine Dragon made a great choice.
+With the battlefield shifted, locked in combat with the original owner of the dragon husk, and its dragon halo pierced by the miraculous super-magic realized by two mages, the Divine Dragon made a great choice.
 
 It prioritized not its own immediate victory in that moment, but the fulfillment of the goal, the wish, the cherished longing begun by its other half, its other self—by the two of them.
 

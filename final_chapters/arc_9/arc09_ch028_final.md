@@ -258,7 +258,7 @@ And he knew no way to voice his objection to an implacable fate other than with 
 
 —Reinhard was the Sword Saint.
 
-So long as he continued to bear that calling as something unshakable, no chance would ever come to share his heart with the Reinhard who stood beyond the Sword Saint, nor to return color to that faded scene.
+So long as Reinhard continued to bear that calling as something unshakable, no chance would ever come for Wilhelm to share his heart with the Reinhard who stood beyond the Sword Saint, nor to return color to that faded scene.
 
 That was why Wilhelm van Astrea—no, the one who would strip the sword from the Sword Saint, Wilhelm Trias—had to drive his life blood-hot into the flash of his blades.
 
@@ -270,11 +270,11 @@ The battle between the Sword Devil and the Divine Dragon, though freighted with 
 
 In the Royal Capital, the swath of the noble quarter turned battlefield had been razed flat, its collapsed buildings and shattered streets bearing witness to the sheer ferocity of a clash between beings standing in a realm no ordinary mortal could reach.
 
-Across disparity in size, the presence or absence of footing, and the contest of finishing blows alike, sword-gleam and draconic aura stood dead even.
+Whether in the disparity of their sizes, in the presence or absence of footing, or in the clash of finishing blows, sword-gleam and draconic aura stood dead even.
 
-A fight between human and dragon—a duel to the death so rare in this age that one might pass a hundred years without seeing its like—yet astonishingly, for the Sword Devil, this was his second battle against a dragon.
+A fight between human and dragon was a duel to the death so rare in this age that one might pass a hundred years without seeing its like—yet astonishingly, for the Sword Devil, this was his second battle against a dragon.
 
-A karma that could only be explained by his having willingly stepped time and again onto the deadliest battlefields in the world, and by whatever great power governed fate continually preparing foes worthy of the Sword Devil.
+A karma that could only be explained by saying that he had willingly stepped time and again onto the deadliest battlefields in the world, and that whatever great power governed fate kept preparing foes worthy of the Sword Devil.
 
 Judging from the starting conditions alone, the Sword Devil was at an overwhelming disadvantage in this fight.
 

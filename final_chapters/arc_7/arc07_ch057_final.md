@@ -70,7 +70,7 @@ If that someone came with me, then surely an answer, too…
 
 A particularly loud and powerful crash rang out, its vibrations traveling through the ground to the two in the inn.
 
-Outside the window, the enormous black shadow rampaged. It slowly ate into the demon city from its center, drew it inside itself, chewed it up, and turned it into something that had never existed in this world.
+Outside the window, the enormous black shadow rampaged. It slowly ate into the Demon City from its center, drew it inside itself, chewed it up, and turned it into something that had never existed in this world.
 
 That was, that surely was, the vilest, most terrible nightmare, the kind that strikes fear into every being in this world.
 
@@ -172,7 +172,7 @@ Then arguing back and forth over his philosophy here really would gain nothing.
 
 Grinding his back teeth hard, so hard, Al lowered the arm he had been holding against his ear.
 
-The crashes and the rumbling of the earth, the battle cries of the demon city’s residents as they stood against the black shadow, all resounded like an accompaniment to hell on earth, shaking Al’s heart.
+The crashes and the rumbling of the earth, the battle cries of the Demon City’s residents as they stood against the black shadow, all resounded like an accompaniment to hell on earth, shaking Al’s heart.
 
 His heart felt about to crack. His head felt about to shatter. His soul felt about to scatter into mist.
 
@@ -276,7 +276,7 @@ And then—
 
 The moment he pointed that out, Taritta’s world lurched violently.
 
-The rampaging Great Disaster was shaking the demon city, and roars like the rumbling of the earth could be heard without end. But none of that was the reason she felt the ground giving way beneath her.
+The rampaging Great Disaster was shaking the Demon City, and roars like the rumbling of the earth could be heard without end. But none of that was the reason she felt the ground giving way beneath her.
 
 It was because the words of the man in the oni mask before her—Abel—had pierced deep into her heart.
 
@@ -362,7 +362,7 @@ How could she have imagined that two people with such unusual features would app
 
 “—Ah.”
 
-“After that, you accompanied me both in the capture of Guaral and on the journey to the demon city, yet you made no attempt whatsoever to obey the heavenly command. Why?”
+“After that, you accompanied me both in the capture of Guaral and on the journey to the Demon City, yet you made no attempt whatsoever to obey the heavenly command. Why?”
 
 “————”
 
@@ -544,7 +544,7 @@ But after confirming it, Abel went on, “Then—”
 
 At that question, Taritta’s thoughts raced as she tried to see what Abel was getting at.
 
-That black shadow, gradually spreading from the center of the demon city—that hideous, terrifying thing that inspired such dread. What could it be called if not the Great Disaster?
+That black shadow, gradually spreading from the center of the Demon City—that hideous, terrifying thing that inspired such dread. What could it be called if not the Great Disaster?
 
 The scenes in the nightmare she was made to see again and again and again.
 
@@ -588,7 +588,7 @@ Frowning at his behavior, Medium circled around in front of Abel and peered into
 
 The reason for her surprise was clear from Abel’s reaction a moment later.
 
-Resting his palm against his face, covered by its oni mask, Abel gazed at the Great Disaster still rampaging in the center of the demon city—no, at the pitch-black darkness swallowing everything.
+Resting his palm against his face, covered by its oni mask, Abel gazed at the Great Disaster still rampaging in the center of the Demon City—no, at the pitch-black darkness swallowing everything.
 
 “—The ruin of the Empire. So this is something distinct from that Great Disaster?”
 

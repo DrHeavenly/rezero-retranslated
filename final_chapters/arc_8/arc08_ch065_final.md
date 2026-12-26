@@ -540,7 +540,7 @@ Contrary to his dropping body temperature, his exhilaration shone ever brighter.
 
 Breaking free of the icy restraint on that momentum, Cecilus looked overhead and broke into a broad smile.
 
-It was not a smile exchanged with the Witch in midair. —It was upon beholding the starlight falling from high, high above, far beyond that Witch.
+It was not a smile exchanged with the Witch in midair. —It was a smile at beholding the starlight falling from high, high above, far beyond that Witch.
 
 “—Al Shario.”
 

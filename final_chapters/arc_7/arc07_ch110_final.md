@@ -702,7 +702,7 @@ The feeling that remaining there would be ungrateful and dishonest of her, and t
 
 “Even if I stay behind, there is nothing I can do besides lie in bed anyway. I am a traveling merchant, after all, so unless I move my body around a little, I cannot help feeling restless.”
 
-Perhaps to keep Rem from feeling burdened, Flop balled a fist with a bright laugh. Then, inserting a “Besides,” he continued,
+Perhaps to keep Rem from feeling burdened, Flop balled a fist with a bright laugh. “Besides,” he added, then continued,
 
 “Truth be told, I have been entrusted with a message to deliver. If I carelessly overslept here and missed my chance to pass it along, I would never be able to face the world or my little sister.”
 

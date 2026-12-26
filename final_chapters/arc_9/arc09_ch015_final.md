@@ -272,7 +272,7 @@ At Flam’s sudden interjection, Meili shut one eye and tilted her head. To Meil
 
 Perhaps it was Petra’s imagination, yet Flam seemed to puff out her chest with pride as she said it.
 
-Petra’s eyes went wide at the title of Sword Saint, while Meili, who had stepped up beside her, let out a “Yikes~” that sounded half distasteful and half sympathetic.
+Petra’s eyes went wide at the title of Sword Saint, while Meili, who had stepped up beside her, let out a “Yikes~” that sounded half disgusted and half sympathetic.
 
 “If Sword Saint-san is flying over here, it sounds like everything’ll be fine no matter what Helmet-san is plotting~. Honestly, I’m starting to feel sorry for Helmet-san~.”
 

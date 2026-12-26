@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch023_jp.md",
   "source_sha256": "ed18646f7a07f8f46e8211462cd43af4153917680159bd16069669933c4874f2",
   "final_path": "final_chapters/arc_9/arc09_ch023_final.md",
-  "output_sha256": "de3315eeb804e0c16d036e74542b0372ec3129dd31d3410ec26f5878f352b1c1",
+  "output_sha256": "7f4fa94d49a56b447ad0b3925589d27b7c754c35d716a74971e3f32fab271c35",
   "reference_sha256": "788b5e09036bda9ddf32d1ffd82d66289af6519dc1d4a8a623ea7918ff979cca",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -118,6 +118,27 @@
         "\"Different in nature\" contradicts \"of the same fabric\"; the Japanese says the quality (質) differs but it is the same thing (同じモノ)."
       ],
       "prior_receipt_sha256": "3111a67da9baf22c79b6b8e21e42e8e65cb3aad5ee44610d17f6f1ea115bd3eb"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "de3315eeb804e0c16d036e74542b0372ec3129dd31d3410ec26f5878f352b1c1",
+      "output_sha256": "7f4fa94d49a56b447ad0b3925589d27b7c754c35d716a74971e3f32fab271c35",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        1,
+        15,
+        170
+      ],
+      "findings": [
+        "だから here is an exasperated \"like I said\", repeating her demand, not a causal \"that's why\", so the English invents a reason that does not follow from Heinkel's plea.",
+        "包囲戦 is the encirclement battle Rom's side launched, but \"retreated from the encirclement\" reads as though they were the ones surrounded and slipped out.",
+        "都市の外にも存在する says the group itself also exists outside the city, but the English makes its \"checkered history\" the thing that extends beyond the borders."
+      ],
+      "prior_receipt_sha256": "3ace2f254f6546b001bd49375f2eb7eecd3dc32d33126fb2da4faea3a8d29629"
     }
   ]
 }

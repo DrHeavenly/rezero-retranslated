@@ -14,11 +14,11 @@ That seemed to be the general assessment of Subaru.
 
 Watching Subaru—a child who looked easy enough to snap with one hand if they felt like it—put up a good fight against the gladiator beast lion must have been thoroughly entertaining to them.
 
-Unlike Fake Cecilus, who was around the same age, the fact that Subaru acted like a normal child for his age might have helped that impression along as well. That was just how bad Fake Cecilus’s reputation was.
+Unlike Fake Cecilus, who was around the same age, Subaru acted like a normal child for his age, and that might have helped the impression along as well. That was just how bad Fake Cecilus’s reputation was.
 
 “I’m only living as myself, so I suppose the honest answer is that it makes no difference what people around me think. At the end of the day, once everyone sees the results, they won’t be able to complain anyway. Ah, by that I mean for emotional reasons rather than physical ones!”
 
-When Subaru casually brought up his reputation around the island, that was his reaction.
+When Subaru casually brought up what people around the island thought of him, this was Fake Cecilus’s reaction.
 
 Though Subaru had vaguely gotten that impression already, Fake Cecilus had zero intention of bending himself, nor the slightest consideration for getting along and going with the flow around others.
 
@@ -26,7 +26,7 @@ He had the iron will to stay true to himself and the strength to see it through�
 
 And under the rules of both the Gladiator Island and the Empire, that was deemed to be in the right.
 
-“However, being disliked because of that cannot be called a good trend. After all, as a *unit* shows, none of us can survive this island alone.”
+“However, being disliked because of that cannot be called a good trend. After all, just as the *unit* system shows, none of us can survive this island alone.”
 
 “Which just goes to show he’s got the strength to survive it alone… That brat’s arrogant behavior is built on the confidence that he can force it through…”
 

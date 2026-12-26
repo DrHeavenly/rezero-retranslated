@@ -200,7 +200,7 @@ While he had never laid eyes on the real thing, future events destined to befall
 
 Even so, despite foreseeing the deaths of the Lugunican royal family from illness, the countermeasure the stone tablet had presented had been the selection of the next monarch—namely, the Royal Selection in which Emilia and Priscilla were competing.
 
-Frankly, for a supposedly blessed tablet of prophecy, that track record made one tilt one’s head in doubt.
+Frankly, with a track record like that, even the talk of it being a blessed tablet of prophecy seemed dubious.
 
 “If it seriously wanted to give advice to save the Kingdom, it oughta have told them how to cure or stop the disease in the first place…”
 

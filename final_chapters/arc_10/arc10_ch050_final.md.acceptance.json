@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch050_jp.md",
   "source_sha256": "e35c69348e6495dedacfca3089ad5f83622cfe94f1ba2b64e88180841033cd29",
   "final_path": "final_chapters/arc_10/arc10_ch050_final.md",
-  "output_sha256": "55f6f98c5ca9fd8a3fc901a061f3a0debe2617da64d47cef19a0bedf3df343a3",
+  "output_sha256": "e96d2fcec56537ed4a66efa701a1daa52f59fddb28658352b9f73f76f3c8d378",
   "reference_sha256": "44e753f5b97301a6899744aa9ce571601962b1a29ddf7bb440206da8715cac97",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -159,6 +159,29 @@
         "\"Speaking a fact\" is not idiomatic, and the dashed aside directly after \"Dandon did not appear to know\" makes \"his years\" and \"treated him\" read as Dandon's, when the Japanese gives them as the reason Arbalest knows the fact."
       ],
       "prior_receipt_sha256": "18e990fea6b552012e4b6aae3c036fdae03493336f53e8c9c49829b56f7b304c"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "55f6f98c5ca9fd8a3fc901a061f3a0debe2617da64d47cef19a0bedf3df343a3",
+      "output_sha256": "e96d2fcec56537ed4a66efa701a1daa52f59fddb28658352b9f73f76f3c8d378",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        124,
+        131,
+        203,
+        216
+      ],
+      "findings": [
+        "\"Just one man had... received\" reads as a count (only one man out of several got the reward), while ただ一人の男が simply presents Dandon as a lone man who earned his reward.",
+        "\"keep up the appearance that Mother's orders are being obeyed on the surface\" is redundant and misattaches 表面上は, as if they were pretending to obey only superficially.",
+        "Saying that a groan and a slash \"lacked a decisive blow\" is a confusing mismatch; the Japanese means these efforts, heard as sounds, were not enough to decide matters.",
+        "猛然と、凄絶に、不意に all modify 生じた地獄絵図 (how the hellish scene erupted), but the English applies the first two to Subaru's screaming and turns 凄絶に (ghastly) into \"desperately\"."
+      ],
+      "prior_receipt_sha256": "16f6335bfc2b8593fd95241608caf47b64c2f691bb1811dd73d433c50d6da0d7"
     }
   ]
 }

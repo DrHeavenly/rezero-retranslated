@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch009_jp.md",
   "source_sha256": "f540dcfb174654fdf2aa95de5b386add2671f984d788739bc3ccb4b8f411e30c",
   "final_path": "final_chapters/arc_9/arc09_ch009_final.md",
-  "output_sha256": "ac91246feeb5024ff97d0eb8062a2c14500521102d572bb830ab89d10b2ef84a",
+  "output_sha256": "27e5709bea22f5dc5b5eed05ee0378940946c7dc4220dd10720bcbb96193c455",
   "reference_sha256": "d28e222f048de930c6eb85c75819e03092d82349be73c1866842b2a834abb8ce",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -112,6 +112,23 @@
         "The が after 聞けていなかった is a contrastive lead-in, but \"so\" makes Priscilla's fate read as a result of his not having heard the details."
       ],
       "prior_receipt_sha256": "4f58d40d15719794196c3a465215c52243fdab34e0cccbefd968a2cd978b4523"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ac91246feeb5024ff97d0eb8062a2c14500521102d572bb830ab89d10b2ef84a",
+      "output_sha256": "27e5709bea22f5dc5b5eed05ee0378940946c7dc4220dd10720bcbb96193c455",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        132
+      ],
+      "findings": [
+        "\"Before, naked onee-san or Emilia-onee-san\" lacks an article, so it stumbles, and \"or\" makes the list of people who opened the door read confusedly alongside the following \"and\"."
+      ],
+      "prior_receipt_sha256": "51d4f4e3aba7be66d71910321bd771e419904b6c3992069915a0cb911a97bdf6"
     }
   ]
 }

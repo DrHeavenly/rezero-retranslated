@@ -24,7 +24,7 @@ Broken down by individual field, there was no shortage of people who surpassed R
 
 Even so, Reinhard van Astrea’s seat as the strongest never wavered—and tearing down that citadel of the strongest was the absolute condition imposed on Aldebaran for victory.
 
-“Even I gotta admit, the spot I’m in here is way too bad.”
+“Even I gotta admit, the spot I’m in here is just plain awful.”
 
 *“Too late to whine about a lousy hand now, ain’t it? Just play your joker right—and that’s me.”*
 
@@ -462,7 +462,7 @@ Even Reinhard couldn’t outrun the true speed of lightning. Bolts reminiscent o
 
 Reinhard completely nullified this with the Divine Protection of Thunderclouds; the lightning failed to catch Reinhard, yet it caught the Dragonblade, and the blade took on a powerful magnetism.
 
-Turning that against him, Aldebaran advanced to the next prepared plan—using that magnetism, he pinned Reinhard’s movements with the iron sand sleeping abundantly in the sea of sand, driving an attack into the fatal opening.
+Turning that against him, Aldebaran advanced to the next prepared plan—using that magnetism to pin Reinhard’s movements with the iron sand sleeping abundantly in the sea of sand, then drive an attack into the fatal opening.
 
 Yet that too was evaded with the Divine Protection of Sand-Play and the Divine Protection of Mud-Escaping, ending in failure.
 
@@ -536,7 +536,7 @@ Receiving it, Aldebaran drew a breath, held it, and continued.
 
 At that declaration spoken almost on a whim, Reinhard came.
 
-The distance between them vanished in an instant; despite being in the worst possible condition in a sea of sand choked with Miasma, ignoring every bit of poor footing with the Divine Protection of Sand-Play, empowered by the night through the Divine Protection of the Night Sky, the Sword Saint—bearing the undrawable Dragonblade at his waist—closed in straight ahead.
+The distance between them vanished in an instant; despite being in the worst possible condition in a sea of sand choked with Miasma, ignoring every bit of poor footing with the Divine Protection of Sand-Play, empowered by the night through the Divine Protection of the Night Sky, the Sword Saint—bearing the undrawable Dragonblade at his waist—came straight at him.
 
 “—!!”
 
@@ -680,7 +680,7 @@ It was a rehash of the spell that hadn’t worked back in the eight-thousands—
 
 What manifested there was no mere force field exerting crushing weight.
 
-What appeared was a singularity of destructive mass akin to a black hole, warping space by concentrating enough mana to drop a star into a single point.
+What appeared was a singularity of destructive mass akin to a black hole, warping space by concentrating into a single point enough mana to bring down a star.
 
 It made contact with the flying Reinhard, shattering the Sword Saint’s life to pieces—
 

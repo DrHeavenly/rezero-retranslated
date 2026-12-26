@@ -508,7 +508,7 @@ Those were unfair, unfair words.
 
 Had this been solely about Subaru, he could have told Tanza flat-out that she was wrong. Yet Tanza had spoken of her own experience, of what she had received from Yorna.
 
-Yorna Mishigure, the mistress of the demon city where so many different races lived together—so far as Subaru knew, the kindest woman in the entire Empire.
+Yorna Mishigure, the mistress of the Demon City where so many different races lived together—so far as Subaru knew, the kindest woman in the entire Empire.
 
 Being compared to Yorna was unthinkable. He wasn’t remotely worthy of the comparison.
 

@@ -452,7 +452,7 @@ Overwhelmed by the sheer speed of it, Subaru still felt the wind unmistakably bl
 
 “Ow, ow, cute, cute!”
 
-Fuming with righteous indignation, Beatrice began pattering her foot down on the foot Rem hadn’t just tried to crush, though both her weight and her sulking were utterly adorable.
+Fuming with righteous indignation, Beatrice began pattering her foot down on his other foot, not the one Rem had nearly crushed, though both her weight and her sulking were utterly adorable.
 
 Glancing over, Subaru also saw Rem placing a hand over her chest in quiet relief at the bond forming between Emilia and Filore.
 

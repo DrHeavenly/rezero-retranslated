@@ -532,9 +532,9 @@ Therefore—
 
 “We’re rewriting that ending.”
 
-Taking the broadsword—a little large for his frame—Cecilus sublimated it in that single instant into a master’s stroke, swinging it through as though he had swung it thousands, tens of thousands, hundreds of millions of times before.
+In that single instant, Cecilus swung the broadsword—a little large for his frame—clean through, elevating the motion into the seasoned swordsmanship of one who had swung it thousands, tens of thousands, hundreds of millions of times before.
 
-Even if it was a weapon he was wielding for the very first time, inside Cecilus’s expanded imagined field of view, inside the theater of his mind, he already had the track record of swinging this broadsword morning, noon, and night, dripping sweat and coughing blood. Showing that training montage was a hard no for Cecilus, so he simply plucked the fruits of the effort.
+Even if it was a weapon he was wielding for the very first time, inside the expanding field of view of Cecilus’s imagination, inside the theater of his mind, he already had the track record of swinging this broadsword morning, noon, and night, dripping sweat and coughing blood. Showing that training montage was a hard no for Cecilus, so he simply plucked the fruits of the effort.
 
 —In a flash, a stroke of lightning far beyond the broadsword’s limits sliced the falling rain of light clean out of existence.
 
@@ -898,7 +898,7 @@ Already airborne, with no easy way to launch his next move, Cecilus couldn’t d
 
 “—Masayume.”
 
-Called by name, its blade-pattern rippling like waves, was a single enchanted sword. The mighty blade owned by Cecilus Segmunt—Dream Sword Masayume.
+Called by name, its blade-pattern rippling like waves, was a single magic sword. The mighty blade owned by Cecilus Segmunt—Dream Sword Masayume.
 
 An otherworldly sword whose whereabouts Rowan had lamented not knowing, permitted—alongside its twin, Fiend Sword Murasame—to sever things beyond the laws of this world.
 

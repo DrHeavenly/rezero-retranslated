@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch014_jp.md",
   "source_sha256": "c11b3a8ee3eaed0ccabe2480f80efbd3a86a4055b4ae0b02beb3d3f8c0b495cb",
   "final_path": "final_chapters/arc_8/arc08_ch014_final.md",
-  "output_sha256": "a31d8addb57f35f657b839892c5bb95f9828da1bbe4a98e7eb4b7f279f78ebf5",
+  "output_sha256": "c0afabc10f8170797ebd67507cf6754302e27f5e0560158c31c6d4b9c4ff7383",
   "reference_sha256": "9bfcfb6df957fe9e996a3877fde0c2e2c6b2afcc1f4ae34bd9b19956153322d9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -166,6 +166,25 @@
         "気持ちはわかる refers to Otto's feelings, as the next sentence explains (オットーからしたら), but \"how you feel\" makes Beatrice sympathize with Subaru."
       ],
       "prior_receipt_sha256": "89cc3dfb297c711248e9741f23a036a137063e3c65cd5d951ae0a75afc3fd5a7"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a31d8addb57f35f657b839892c5bb95f9828da1bbe4a98e7eb4b7f279f78ebf5",
+      "output_sha256": "c0afabc10f8170797ebd67507cf6754302e27f5e0560158c31c6d4b9c4ff7383",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        33,
+        37,
+        60
+      ],
+      "findings": [
+        "魔都 is settled as \"Demon City\"."
+      ],
+      "prior_receipt_sha256": "a2b16e811f17f46322d9da3d62592a7729e92a02a5d588898dd57cd99f8f9e24"
     }
   ]
 }

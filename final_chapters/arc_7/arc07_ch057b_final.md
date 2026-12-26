@@ -276,7 +276,7 @@ However, the ice hammer shattered to pieces under the blade’s unbelievable for
 
 “Of course, mind! The mistake is using the same yardstick for a dragon and a human—”
 
-The diminutive Madelline stepped forward, gloating as Emilia winced in pain. —Right above Madelline’s head, a block of ice larger than City Hall plummeted from the heavens.
+The diminutive Madelline stepped forward, gloating as Emilia winced in pain. —Right above Madelline’s head, a block of ice larger than city hall plummeted from the heavens.
 
 “—Hk!?”
 

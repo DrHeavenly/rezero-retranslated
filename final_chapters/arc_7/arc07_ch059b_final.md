@@ -150,7 +150,7 @@ He wept and wept, sobbing his heart out as he savored the salty taste of freedom
 
 Zikr kept his guard up until the receding silhouettes looked no bigger than beans, to be sure they were not preparing another attack. Only then did he let his body relax.
 
-Although the reason was unknown, the flock of flying dragons had withdrawn. Since City Hall had not completely fallen, there were two possible reasons for their withdrawal—either they had achieved their operational objective, or they had judged achieving it too difficult.
+Although the reason was unknown, the flock of flying dragons had withdrawn. Since city hall had not completely fallen, there were two possible reasons for their withdrawal—either they had achieved their operational objective, or they had judged achieving it too difficult.
 
 From Zikr’s perspective, the former was preferable.
 
@@ -238,7 +238,7 @@ Nodding at the staff officer’s report, Zikr spread a hand and ordered his subo
 
 Answering his tense subordinate thus, Zikr stepped forward toward the surrounded man.
 
-The strength of the twin-sword wielder was considerably higher than that of an ordinary Imperial soldier. In fact, without his fierce, lionhearted efforts, there was no guarantee they could have repelled the flock of flying dragons that had assaulted City Hall.
+The strength of the twin-sword wielder was considerably higher than that of an ordinary Imperial soldier. In fact, without his fierce, lionhearted efforts, there was no guarantee they could have repelled the flock of flying dragons that had assaulted city hall.
 
 If those swords were turned upon Zikr’s men, casualties would be more than considerable.
 
@@ -320,7 +320,7 @@ Right then—
 
 “—Excuse me, would I be right in thinking the city’s representative is here?”
 
-Just as Jamal surrendered and City Hall was freed from its ready-to-burst tension, a voice slipped in as though it had been waiting for the right moment to interject.
+Just as Jamal surrendered and city hall was freed from its ready-to-burst tension, a voice slipped in as though it had been waiting for the right moment to interject.
 
 The quiet, gentle voice reached their ears as if to put whoever heard it at ease.
 

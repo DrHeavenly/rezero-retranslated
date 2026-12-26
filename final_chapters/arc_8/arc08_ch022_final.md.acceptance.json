@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch022_jp.md",
   "source_sha256": "28f8e7b785a29e1ba3539c76d3c852515efa467774e439b6164a1c298053c9e2",
   "final_path": "final_chapters/arc_8/arc08_ch022_final.md",
-  "output_sha256": "ea8d7d8fb2aa768dc0bcc8f4efb40d0366871696c29a108e6f7d364329e565d5",
+  "output_sha256": "b94f7061cc28626e103a1adbd541f28137027d6e2c9e4875c5d928e6a0cf8085",
   "reference_sha256": "6fd7f8ccfb16c87edfbfce09d06b1a76b6e4d32081504fdc307f6daf1c617900",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -110,6 +110,46 @@
         "The closing tag \"isn't it?\" agrees with nothing in \"So you're sayin' there's a chance… and that one ate the other\", so the reader stumbles at the end."
       ],
       "prior_receipt_sha256": "f7ca4a2e7850a80ad7c2fe7a2923970514073f27af845731b16ad89077a87a3e"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ea8d7d8fb2aa768dc0bcc8f4efb40d0366871696c29a108e6f7d364329e565d5",
+      "output_sha256": "0fa7b6498dfa54b0fe0b9541973a3f9c2f9eda6468832d9ebed1db5be1c2b219",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        84,
+        165,
+        169,
+        178
+      ],
+      "findings": [
+        "\"All the more so when you consider…\" has nothing to attach to: it reads as if the group's own harm grows when one considers how hidden it is, whereas ましてや introduces the question of how many unseen victims there are.",
+        "\"Understanding that, the problem that remained was…\" is a dangling participle that makes the problem do the understanding, when it is Emilia and the others who understand (わかった上で).",
+        "Garfiel's retort plays on Roswaal's 光らせていた (\"shining\" his eyes, ears and nose), but the English in 83 says \"peeled\", so \"I ain't flashin' all over the place\" answers nothing and reads as a non sequitur.",
+        "被害に遭ったとわかっているもの means those known to have been victimized, by anyone, not only victims who themselves knew it."
+      ],
+      "prior_receipt_sha256": "c61d159ca4357fd7d45a165aca50d28b3c1986ec716ff4f03daa169011e1b8b5"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0fa7b6498dfa54b0fe0b9541973a3f9c2f9eda6468832d9ebed1db5be1c2b219",
+      "output_sha256": "b94f7061cc28626e103a1adbd541f28137027d6e2c9e4875c5d928e6a0cf8085",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        142
+      ],
+      "findings": [
+        "魔都 is settled as \"Demon City\"."
+      ],
+      "prior_receipt_sha256": "c943f5d8b62f66949229bd83ebdc8a9bd0b63a48825a892ca41783e1d565a4ae"
     }
   ]
 }

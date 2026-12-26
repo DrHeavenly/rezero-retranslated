@@ -48,7 +48,7 @@ Even though the boy had seen it all happen right before his eyes: how arguing wi
 
 “————”
 
-Unfazed even when pressed up close, Fake Cecilus kept up his usual tone, making Subaru draw back a step.
+Unfazed even with Subaru getting in his face, Fake Cecilus kept up his usual tone, making Subaru draw back.
 
 Honestly, while Subaru was well aware that he himself had been doing plenty to earn being called a creepy brat over and over by Hiain—
 

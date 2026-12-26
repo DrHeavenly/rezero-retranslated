@@ -654,7 +654,7 @@ Emilia gave a small nod at his answer and looked to Filore.
 
 “————”
 
-At Filore’s spirited words, Marcos silently narrowed his eyes. No matter how many words were strung together, there was a whole pile of deeds proving he wasn’t worth trusting.
+At Filore’s spirited words, Marcos silently narrowed his eyes. No matter how many words were strung together, there was a whole pile of deeds proving Heinkel wasn’t worth trusting.
 
 Ignoring Marcos’s reaction, Felt scratched her head, and Emilia smiled.
 

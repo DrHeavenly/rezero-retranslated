@@ -178,7 +178,7 @@ Amid a world dominated by crimson flames, Yorna kindled a flame in one eye and k
 
 The hem of her kimono swirled bewitchingly as Yorna, tall for a woman, touched down on her long legs. The next instant the earth surged upward, lending both speed and momentum to her sprint.
 
-This was not Chaos Flame, the demon city, but merely the land surrounding the imperial capital, the Emperor of Vollachia’s own seat of power.
+This was not Chaos Flame, the Demon City, but merely the land surrounding the imperial capital, the Emperor of Vollachia’s own seat of power.
 
 Far in the past, beyond memories that had grown distant to her both as Yorna Mishigure and as Sandra Benedict, she had once gazed upon the imperial capital, which seemed so far away.
 
@@ -194,7 +194,7 @@ The girl and the Emperor of Vollachia, known in those days as the “King of Tho
 
 For the sake of the Emperor driven from his throne, the girl resolved to shelter him, support him, and walk the path beside him; moved by her courage, wisdom, and devotion, many praised the “King of Thorns” and blessed the couple’s future.
 
-Yet that future lost its perfect ending through the betrayal of the molemen, duped by a treacherous minister skilled in honeyed words, and the wolf-people, whose hunger for glory and arrogance had been exploited.
+Yet that future lost its perfect ending through the betrayal of the molemen, duped by a treacherous minister skilled in honeyed words, and the wolfmen, whose hunger for glory and arrogance had been exploited.
 
 Plans for the paradise the “King of Thorns” was meant to build, for the promised world, were set aside; consumed by obsession, the Emperor used the blood of the traitors to bind the girl’s soul, which should have faded away, to the soil of the Empire.
 
@@ -212,7 +212,7 @@ It was not a question of whether she could love it—only of deciding to love it
 
 By no means was this an Empire filled solely with happy memories. Both when she had been Iris and across the many lives after she ceased to be her, happiness and misfortune had come as two sides of the same coin.
 
-It was no different with Yorna’s beloved children living in the demon city—sometimes her chest tightened with fondness for them, and other times their impudence made her angry.
+It was no different with Yorna’s beloved children living in the Demon City—sometimes her chest tightened with fondness for them, and other times their impudence made her angry.
 
 “—All of it is one and the same contentment, I daresay.”
 
@@ -294,7 +294,7 @@ The force of the branch came through the pipe and drew a groan from Yorna’s th
 
 Through her *Soul Marriage Art*, Yorna could transfer pain and wounds onto the cherished things she wore—a secret art that naturally required commensurate affection and a bond to bear it out.
 
-Yet all the gifts offered to her by the inhabitants of the demon city, her beloved children, were still there, from her hairpins and earrings down to her obi clasp. Even so, Yorna herself had taken the pain.
+Yet all the gifts offered to her by the inhabitants of the Demon City, her beloved children, were still there, from her hairpins and earrings down to her obi clasp. Even so, Yorna herself had taken the pain.
 
 The reason was simple and clear—love must never be a one-way street.
 

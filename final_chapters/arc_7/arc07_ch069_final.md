@@ -12,7 +12,7 @@ Even if they were called practice matches, however, the fact remained that letti
 
 And unlike with the Sparka, it looked like Subaru would have a hard time interfering in regular deathmatches even if he got himself punished. It was a relief that there hadn’t been any, if you could call it a relief.
 
-“Even the guards have been awfully on edge lately. Well, bet they’re scared shitless of my brother and us, eh?”
+“Even the guards have been awfully on edge lately. Well, bet they’re scared shitless of you and us, eh, brother?”
 
 Such were the words of Hiain, putting a rosy spin on the atmosphere of the Gladiator Island over the past few days.
 
@@ -24,7 +24,7 @@ While Subaru had been the one to call him “brother” first, Hiain was now tre
 
 Exasperated as he was by how opportunistic the guy was, personally, Subaru welcomed Hiain’s attitude with open arms.
 
-Anyone would find it more comfortable to get along amicably than to be on edge around each other. And while the softening of Hiain’s attitude stood out the most, there had been changes in how Weitz and Idra acted around him as well.
+Anyone would find it more comfortable to get along amicably than to be on edge around each other. And while the softening of Hiain’s attitude stood out the most, there had been changes in how Weitz and Idra acted around Subaru as well.
 
 Weitz treated Subaru with a solid trust, and Idra with a certain degree of respect.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch013_jp.md",
   "source_sha256": "3c2d25ca850db8bf4cdf62937d68238e9144c706a168b5344a4ad39fdfb5c0c1",
   "final_path": "final_chapters/arc_10/arc10_ch013_final.md",
-  "output_sha256": "90ad79bbfa3c98bd029e203862a0997f911abb991f5b71988f9951f8b4393234",
+  "output_sha256": "1d6f22d4469601118d407f0911029a2edf2564e52f7c27395418a8aac0302835",
   "reference_sha256": "261be35326ac9354f01f32f1a5c5c4d47472797b7f60b6cec32ee47b4993919c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -129,6 +129,35 @@
         "\"Acknowledged his deeds from her own lips\" is not idiomatic English, since one acknowledges something with one's own lips."
       ],
       "prior_receipt_sha256": "7ef7db183c833c901f45bd23c8d0c513cc1f6a1d64334e1b59352e9b0456abfb"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "90ad79bbfa3c98bd029e203862a0997f911abb991f5b71988f9951f8b4393234",
+      "output_sha256": "1d6f22d4469601118d407f0911029a2edf2564e52f7c27395418a8aac0302835",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        142,
+        146,
+        152,
+        179,
+        236,
+        249,
+        251
+      ],
+      "findings": [
+        "\"His unconscious life had been taken\" wrongly attaches \"unconscious\" to \"life\"; the Japanese says that the life of Subaru, who had fainted, was taken.",
+        "\"Keeping not a trace of weakness or hesitation from showing through\" is garbled negation that makes a reader stumble.",
+        "\"Seizing the initiative with that warning shot driving home their advantage, Beatrice made…\" stacks participles into a tangle that a reader would stumble on.",
+        "\"Still holding tight to Beatrice\" dangles onto \"his body\", and the quoted cry runs straight into the main clause.",
+        "In \"He had it all wrong. He had to stop him.\" the pronoun \"He\" switches from Tiga to Subaru without warning, so it reads as if Tiga had to stop someone.",
+        "The opening phrase \"Normally a mighty blade of wind condensed and loosed in one direction\" dangles onto \"the blast\" and reads at first like a broken sentence.",
+        "ただ短く describes how she speaks (it runs on to 「そうか」とだけ、呟いた), but \"Just briefly\" is attached to the parting of her lips, and the full stop cuts the sentence off from the line it introduces."
+      ],
+      "prior_receipt_sha256": "20d7a7de59e275e1100a8f91044aa676b89fb9a964ddc78a86f9fcf09e04071c"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch014_jp.md",
   "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
   "final_path": "final_chapters/arc_9/arc09_ch014_final.md",
-  "output_sha256": "53865aec9000ad5ce02a3eb7f7e6dce89082087de71ae65fadb2c80f4d458820",
+  "output_sha256": "98037a9a907ce3e1fbb29ed1dee77bc27dafd29a52288d2959d90046fde8675d",
   "reference_sha256": "5d9faab879b7ab93755c4c098b054cf29bb78094e9a71c1477c6cc541197d390",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -206,6 +206,29 @@
         "The opening noun phrase \"Divine Dragon Volcanica, possessing...\" never gets a verb, and \"his *Memories*\" then seems to mean Volcanica's, so the reader loses track of whose memories are in whose husk."
       ],
       "prior_receipt_sha256": "8a42f27082ddfa5d878769a73b9825aba5814f25e5e9280e24926d7a26b25666"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "53865aec9000ad5ce02a3eb7f7e6dce89082087de71ae65fadb2c80f4d458820",
+      "output_sha256": "98037a9a907ce3e1fbb29ed1dee77bc27dafd29a52288d2959d90046fde8675d",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        13,
+        232,
+        269,
+        341
+      ],
+      "findings": [
+        "\"Closed in straight ahead\" is unidiomatic and reads as a stumble where the Japanese means he came straight at his opponent.",
+        "\"enough mana to drop a star into a single point\" reads as dropping a star into a point, whereas the Japanese says the mana is concentrated into a single point.",
+        "\"the spot I'm in here is way too bad\" is a literal carry-over of 悪すぎる that no English speaker would say and that collides with the idiom \"too bad\".",
+        "The pinning and attack are the content of the next plan, but the English states that he actually pinned Reinhard, which clashes with the next paragraph saying this was evaded and failed."
+      ],
+      "prior_receipt_sha256": "e17047d4aa38a714fdba661656d085d295f0a21680c169f12d6b0f3f249c5287"
     }
   ]
 }

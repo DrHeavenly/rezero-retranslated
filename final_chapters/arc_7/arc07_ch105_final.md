@@ -286,7 +286,7 @@ To top it all off—
 
 The late-arriving hero was the one who made the biggest difference, and surely that was because the hero himself bitterly regretted being late.
 
-Because the hero felt all too keenly that while he was delayed, his comrades, the people he needed to protect, and the ones he could not bear to lose had been going through a painful, agonizing ordeal. That had to be why.
+While he was delayed, his comrades, the people he needed to protect, and the ones he could not bear to lose had been going through a painful, agonizing ordeal, and the hero, too, felt that all too keenly. That had to be why.
 
 For the very first time, Subaru understood why heroes who missed the start of a battle fought so fiercely once they arrived. —They were blaming themselves, too.
 
@@ -318,7 +318,7 @@ Shaking the earth, Gustav Morello rampaged with his extraordinary, massive frame
 
 Entrusted with the governorship of the Gladiator Island and serving as an indispensable adviser to the Pleiades Battalion as well, he swung his four thick, brawny arms, keeping the approaching Imperial soldiers at bay and demonstrating tremendous combat power.
 
-As soldiers sent flying with ease by Gustav’s mighty punches sailed over his head, Subaru took in the sight of the city wall looming before them—the fourth apex of the star-shaped wall ringing the metropolis.
+As soldiers sent flying with ease by Gustav’s mighty punches sailed over his head, Subaru took in the sight of the city wall looming before them—the Fourth Apex of the star-shaped wall ringing the metropolis.
 
 Capturing each of the apexes was the condition for winning the upper hand in this siege, and yet—
 

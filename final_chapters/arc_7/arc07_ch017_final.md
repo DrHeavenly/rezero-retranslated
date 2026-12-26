@@ -58,9 +58,9 @@ Which was precisely why he could never stop thinking and moving.
 
 “—This situation is a lot like the first time Shaula killed me.”
 
-Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the *sand-wind* of the Augria Sand Dunes, they had been wiped out by a single strike from Shaula, who was defending the sand sea from the watchtower.
+Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the *sand-wind* of the Augria Sand Dunes, they had been wiped out by a single strike from Shaula, who was defending the sea of sand from the watchtower.
 
-Their baptism in the sand sea had been a hellish battle, beginning with a strike that blew Subaru away in a flash of white light before he could even react.
+Their baptism in the sea of sand had been a hellish battle, beginning with a strike that blew Subaru away in a flash of white light before he could even react.
 
 A situation where he knew neither what had happened nor what had killed him—where the only certainty was the fact that he had died—was surely an exact refrain of that first death on the sands.
 

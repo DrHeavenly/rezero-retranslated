@@ -260,7 +260,7 @@ Had the Magic Crystal Cannon sealed the Empire’s doom, Olbart could have betra
 
 Yet it had not turned out that way.
 
-“Ka-ka-kakka! That runt goes and pulls one here too, not just in the demon city! Seriously, not an ounce of respect for their elders, kids these days!”
+“Ka-ka-kakka! That runt goes and pulls one here too, not just in the Demon City! Seriously, not an ounce of respect for their elders, kids these days!”
 
 At the sight of the black-haired boy and the little spirit girl visible in the distant sky, Olbart burst into roaring laughter.
 

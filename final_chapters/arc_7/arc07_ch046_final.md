@@ -332,7 +332,7 @@ Before it could turn into actual tears, Subaru turned his back and broke into a 
 
 “Subaru-chin!”
 
-At that sudden movement, Al and Medium let out scream-like cries.
+At that sudden movement, Al and Medium cried out, their voices close to screams.
 
 However, without stopping at their calls, Subaru threw himself out of the alleyway and onto the street.
 
@@ -340,7 +340,7 @@ He didn’t want to hurt anyone. He didn’t want to let anyone die.
 
 The strength and resourcefulness needed for that—Subaru lacked both. If something had to be traded away to fill that gap, it would be Subaru himself.
 
-He would make sure. He would bring back the information that could change the situation, back to a moment when he could still set things right.
+He would find out. He would bring back the information that could change the situation, back to a moment when he could still set things right.
 
 To do that—,
 
@@ -348,7 +348,7 @@ To do that—,
 
 Bursting out onto the street, Subaru spread both arms wide and shouted at the top of his lungs.
 
-The high-pitched child’s voice drowned out the noise of the street, drawing the attention of startled onlookers. Caught in the gaze of numerous wide-open eyes, Subaru tasted a pain that made his heart shrink.
+The high-pitched child’s voice drowned out the noise of the street, drawing the attention of startled onlookers. Caught in the gaze of numerous wide-open eyes, Subaru felt his heart shrink painfully.
 
 “—Ah.”
 

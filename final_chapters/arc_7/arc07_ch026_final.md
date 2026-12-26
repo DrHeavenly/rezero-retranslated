@@ -516,7 +516,7 @@ It was a thoroughly positive way of looking at it, though it was also true that 
 
 Staring only at the bleak side of things here would lead to zero progress.
 
-In point of fact, Subaru and the others had managed to claim this fortified city while keeping losses to an absolute minimum. They’d been isolated and on their own, and they’d even gained reinforcements in Priscilla and Al, though it was still hard to say for sure whether the pair were friend or foe.
+In point of fact, Subaru and the others had managed to claim this fortified city while keeping losses to an absolute minimum. And where they’d been isolated and on their own, they’d even gained reinforcements in Priscilla and Al, though it was still hard to say for sure whether the pair were friend or foe.
 
 As for the wounded Shudraq, Rem would surely do her utmost to heal them. Mizelda would be back on the front lines too, and surely they’d get to hear her disarmingly silly theory again, the one about handsome men being able to do anything.
 

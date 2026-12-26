@@ -336,9 +336,9 @@ In that case, how the situation developed would depend on Vincent’s actions. �
 
 “Eh…”
 
-Asked by name by Abel, Taritta widened her long, slitted eyes and fell speechless.
+Singled out by name in Abel’s question, Taritta widened her long, almond-shaped eyes and fell speechless.
 
-However, rather than surprise at having been told something she had no inkling of, it was the sort of reaction where she hadn’t expected it to be brought up right here.
+However, rather than surprise at having been told something she had no inkling of, hers was the reaction of someone who hadn’t expected it to be brought up right here.
 
 In other words, she knew what Abel was referring to.
 

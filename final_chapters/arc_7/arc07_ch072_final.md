@@ -688,7 +688,7 @@ Most likely, that too was either a safety valve prepared by the dead Gustav, or 
 
 “Both the bastards eager to start a war and the ones rising up to meet them are out of their minds. Please, just don’t disturb the peace and quiet Katya and I have…”
 
-Both the signs of rebellion that had broken out in the fortified city and the events in the demon city of Chaos Flame afterward were nothing more than irritating noise to Todd.
+Both the signs of rebellion that had broken out in the fortified city and the events in the Demon City of Chaos Flame afterward were nothing more than irritating noise to Todd.
 
 If it made the country easier to live in, the person sitting at the top of the Empire could change for all he cared, and if not, things could stay the way they were.
 

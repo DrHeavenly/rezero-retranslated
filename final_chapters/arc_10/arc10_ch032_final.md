@@ -158,7 +158,7 @@ Natsuki Subaru had no good memories of other people’s libraries in general, an
 
 Working together as a group of eight, they first had to right toppled bookshelves, gather fallen volumes, bundle scattered sheets of paper, and carefully salvage torn scrolls—one painstaking, heavy chore after another.
 
-And all that only got them to the starting line of actual sorting; cleaning up someone else’s library was no job for the faint of heart. It was a small mercy that, at the very least, Subaru and the others couldn’t possibly overlook what they actually needed.
+And all that only got them to the starting line of actual sorting; cleaning up someone else’s library was something you just shouldn’t do. It was a small mercy that, at the very least, Subaru and the others couldn’t possibly overlook what they actually needed.
 
 “—This one, and this one. Put these documents in the crate as well. We will take them back and examine them.”
 

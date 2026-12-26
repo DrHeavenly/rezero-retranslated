@@ -514,7 +514,7 @@ Having watched the conversation in silence, she tugged on Abel’s sleeve beside
 
 “If you run out of clothes, dress up like a girl again! It suits you great, Abel-chin!”
 
-Roughly pulling his sleeve hard once more, Medium then stuck her tongue out at Abel. She scampered around the strategy table to stand in front of Emilia and the others.
+After one more rough, hard yank on his sleeve, Medium stuck her tongue out at Abel. She scampered around the strategy table to stand in front of Emilia and the others.
 
 “I don’t get complicated things either. But if Rem-chan is in the imperial capital, then an-chan is surely there too… I want to see them both again. And Subaru-chin too! So, so…”
 

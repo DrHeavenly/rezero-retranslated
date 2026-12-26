@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch009_jp.md",
   "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
   "final_path": "final_chapters/arc_7/arc07_ch009_final.md",
-  "output_sha256": "6dbf655b4ba16b5dd6588c8d7be1bbac3b7432f076b4284a851e31e0e6b5d8cc",
+  "output_sha256": "bc8d6dd115ed6aa19063f8c6aaec708fd3b8a994aa77da03543105de282b9b6e",
   "reference_sha256": "2c4e1bfbad50a4386d4fed0d08ffe4df6689af6449c5a260bf6228020b1dfc3f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -152,6 +152,23 @@
         "The phrase \"a knife sprouting from his right shoulder\" attaches grammatically to Jamal, the subject, though the knife is in Subaru's shoulder, and the stacked \"as he… as though he…\" adds to the confusion."
       ],
       "prior_receipt_sha256": "ad31685a46565cbb841f101c7d0d36183fcafcdf9dacec6e94c1b04e26104306"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6dbf655b4ba16b5dd6588c8d7be1bbac3b7432f076b4284a851e31e0e6b5d8cc",
+      "output_sha256": "bc8d6dd115ed6aa19063f8c6aaec708fd3b8a994aa77da03543105de282b9b6e",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        219
+      ],
+      "findings": [
+        "\"Tightened slowly around Subaru's life, like silk floss\" renders the idiom 真綿で締め上げる (slow strangulation) word for word, so the reader stumbles on floss that tightens by itself around a \"life\"."
+      ],
+      "prior_receipt_sha256": "ef6628bf4780da910b5a98c241a529cc7cba6b71828156ff7c0db3d5525dd8ff"
     }
   ]
 }

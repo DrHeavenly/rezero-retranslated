@@ -342,7 +342,7 @@ To keep standing tall in that conviction—wasn’t that the one thing Natsuki S
 
 “…Got a little of your fight back?”
 
-Hearing Subaru’s resolve, the sharp edge faded from Al’s voice as well. Answering that question with a “Yeah,” Subaru looked up at Al from point-blank range,
+As Al heard Subaru’s resolve, the sharp edge faded from his voice as well. Answering that question with a “Yeah,” Subaru looked up at Al from point-blank range,
 
 “Feeling way better now. Still, back off and step away already. Who the heck is this *kabedon* supposed to be fan service for?”
 

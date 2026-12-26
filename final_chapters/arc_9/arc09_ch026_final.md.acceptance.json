@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch026_jp.md",
   "source_sha256": "d88949651594f47d088a58ea529e596dac535d3987a35804c6e6f8e9127a3ac2",
   "final_path": "final_chapters/arc_9/arc09_ch026_final.md",
-  "output_sha256": "12a9ac4f968ef3bb47bf48a7b9db431cc0b7c2f75eeaaea25507e9bd079d40f6",
+  "output_sha256": "5daabad17cec14e792ab83e095b2cd9fb1aa1e340ee0c2aa23b8001d542c8112",
   "reference_sha256": "3b5ceaf0266e9d94b01f79d938011e673e526dc700426079a778511b6525c667",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -158,6 +158,27 @@
         "The Japanese ひらひらと舞いながら gives no upward direction, and 迎え means she meets his charge rather than just watching it."
       ],
       "prior_receipt_sha256": "812c4735dda0a12d3c661b1394311a8f80bc50ffcd97ea7daf07c6a990f3deca"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "12a9ac4f968ef3bb47bf48a7b9db431cc0b7c2f75eeaaea25507e9bd079d40f6",
+      "output_sha256": "5daabad17cec14e792ab83e095b2cd9fb1aa1e340ee0c2aa23b8001d542c8112",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        105,
+        106,
+        112
+      ],
+      "findings": [
+        "\"Marveling at the sheer terror of\" bladework is a stumbling collocation, since 凄まじさ here means its tremendous force.",
+        "\"Sealing their feet\" is unidiomatic English for 足を封じ, which means stopping the enemy from moving.",
+        "The English makes driving the sword through the floor the fourth move, but the fourth move is cutting in while using the already-embedded sword as a decoy, and it also drops that Yae was the one who sent the floor back."
+      ],
+      "prior_receipt_sha256": "c79ab70ec9e58a61e8dc3f17a7fd4b8d43112812117dfa0c40df9c0e88d0e42d"
     }
   ]
 }

@@ -446,7 +446,7 @@ Sorry as Subaru felt for the crestfallen White Sheep, that little lecture actual
 
 Every Sin Archbishop of the Witch Cult could be summed up as “the worst,” yet the evil of Capella’s nature stood out as a special object of loathing for Subaru even compared to the others.
 
-He’d only crossed paths with her once, in the battle at the City Hall of the Water Gate City of Priestella, yet honestly, if he didn’t have to see her, she topped the list of people he never wanted to meet again.
+He’d only crossed paths with her once, in the battle at the city hall of the Water Gate City of Priestella, yet honestly, if he didn’t have to see her, she topped the list of people he never wanted to meet again.
 
 To think he’d end up hearing Capella’s name of all things at a moment like this.
 

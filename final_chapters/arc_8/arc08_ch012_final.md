@@ -152,7 +152,7 @@ Even as Subaru’s spit soiled his hand, the Emperor’s cheeks went taut for a 
 
 Talk about how the evacuation from the imperial capital was going, talk about his suspicion that Subaru was a *Stargazer*. Talk about what to do with Emilia and the others who had come from the Kingdom, and talk about the gulf between them because he couldn’t understand Subaru’s way of being.
 
-Come to think of it, this bastard hadn’t offered a single word of concern to Subaru after he came round, nor even a single remark about reuniting for the first time since the demon city.
+Come to think of it, this bastard hadn’t offered a single word of concern to Subaru after he came round, nor even a single remark about reuniting for the first time since the Demon City.
 
 Yet setting all of those aside, which subject had carried the greatest heat was obvious.
 
@@ -326,7 +326,7 @@ The Emperor, who never so much as closed both eyes in front of other people, cov
 
 With both hands still covering his face, his voice shaking, perhaps even tears welling in those black eyes, Vincent Vollachia sank to his knees.
 
-That man had lost someone precious, someone deeply precious, and probably hadn’t even had time to grieve. Facing an insolent, irreverent opponent he disliked, someone before whom he had no need to wear the Emperor’s mask, he sank to his knees.
+That man had lost someone precious, someone deeply precious, and probably hadn’t even had time to grieve. Facing an insolent, irreverent person he disliked, someone before whom he had no need to wear the Emperor’s mask, he sank to his knees.
 
 Watching him, Subaru, too, let out a long, long, deep, deep breath—
 
@@ -414,7 +414,7 @@ As Subaru waited to see how he would recover from that—
 
 “You haven’t done anything to Louis, have you?! Because I still haven’t forgiven you for saying you were gonna kill her!”
 
-Back in the demon city of Chaos Flame, what had triggered Subaru’s decision to split off from Abel and the others was Abel’s uncompromising stance toward Louis.
+Back in the Demon City of Chaos Flame, what had triggered Subaru’s decision to split off from Abel and the others was Abel’s uncompromising stance toward Louis.
 
 Once the truth came out that she was a Sin Archbishop, Abel had declared he would not spare her.
 

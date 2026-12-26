@@ -268,7 +268,7 @@ There were plenty of women, with tough, well-trained bodies and the sort of body
 
 The People of Shudraq were, without a doubt, what Subaru would call Amazons.
 
-“Casual reveal that Mask Man’s name is Abel aside, which is honestly a pretty surprising development…”
+“The way it just casually came out that Mask Man’s name is Abel is a pretty surprising development too, but…”
 
 “————”
 

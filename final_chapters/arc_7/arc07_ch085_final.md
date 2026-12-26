@@ -32,7 +32,7 @@ Nor about the other factor getting the rebels all fired up.
 
 “————”
 
-Behind the unprecedented surge of the rebel uprising lay another reason besides the narrow victory at the fortified city. That reason was the ruler of the demon city of Chaos Flame, First General Yorna Mishigure, joining forces with the rebels.
+Behind the unprecedented surge of the rebel uprising lay another reason besides the narrow victory at the fortified city. That reason was the ruler of the Demon City of Chaos Flame, First General Yorna Mishigure, joining forces with the rebels.
 
 The defection of a First General known for her great strength despite her fickle nature had lit a fire under the rebels’ momentum.
 

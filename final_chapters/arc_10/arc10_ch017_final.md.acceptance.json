@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch017_jp.md",
   "source_sha256": "a899893ad94702b3c563743fb4486a1903bfdcc19f6379b25b5122ea865bb249",
   "final_path": "final_chapters/arc_10/arc10_ch017_final.md",
-  "output_sha256": "b0b7ea4d911d4663a808de170040872b9c67dada3fdc6679487e50056d9eb818",
+  "output_sha256": "cfb276b27643905c39bb0b3a90f0813f3079c4e99e346401d40f7c59e2f75c99",
   "reference_sha256": "f5216814d4855f3aae933aadd4faa1f4e53a832fa665ecacc92105e96c1e5374",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -89,6 +89,27 @@
         "\"Left the Royal Guest Hall under watch\" reads as if they left while being watched or left the hall in that state, when 監視下に置かれた describes the hall they escaped from."
       ],
       "prior_receipt_sha256": "825556f79cf5564f7afa6f04397f86de5466843639cf8bc5012a7fcaa052cad9"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b0b7ea4d911d4663a808de170040872b9c67dada3fdc6679487e50056d9eb818",
+      "output_sha256": "cfb276b27643905c39bb0b3a90f0813f3079c4e99e346401d40f7c59e2f75c99",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        153,
+        158,
+        159
+      ],
+      "findings": [
+        "\"hearing the same words, Ram’s pale-pink eyes deepened with bewilderment\" is a dangling modifier that has Ram's eyes doing the hearing, and it is the bewilderment that deepens, not the eyes.",
+        "Bordeaux's side is answering Emilia directly, but \"what Emilia-sama is saying\" reads as if he were talking about her to someone else, and it clashes with \"your knight\" in his next line.",
+        "本命の疑惑 means the main suspicion they were really driving at, but \"the true accusation\" reads as saying the accusation is factually correct."
+      ],
+      "prior_receipt_sha256": "02246d5e2e45ce33736da4bab43f8139a1f90e7f764fd9412cd19bb0f8dd61b3"
     }
   ]
 }

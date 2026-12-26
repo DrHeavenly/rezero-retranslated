@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch021_jp.md",
   "source_sha256": "593b750ef75ac1135ad8be469d7b578b27f72f8fa2b6b7adea6dcaa7eb4f8af1",
   "final_path": "final_chapters/arc_10/arc10_ch021_final.md",
-  "output_sha256": "76412365f945a67c87b6e7ccd9dd52f7697cc899b8ea70b67e38ccf8742bc6aa",
+  "output_sha256": "c779a8d602cc8b9a1cac8d5326fc335b5691e1bb4ca5019b6805ce36237bc275",
   "reference_sha256": "728494fe2c19a3a5f5bc938693e7a9ce0c150a359a7713b2a3ca57ea19f8504f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -113,6 +113,23 @@
         "\"Show our stance in seeking your cooperation\" is a stiff calque of 協力を仰ぐ姿勢を見せる that a reader stumbles on."
       ],
       "prior_receipt_sha256": "b7bfd147273bec26142565529d57b1be65a70182b822cfa8779fd9114c14cee8"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "76412365f945a67c87b6e7ccd9dd52f7697cc899b8ea70b67e38ccf8742bc6aa",
+      "output_sha256": "c779a8d602cc8b9a1cac8d5326fc335b5691e1bb4ca5019b6805ce36237bc275",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        224
+      ],
+      "findings": [
+        "都市庁舎 is settled as \"city hall\"."
+      ],
+      "prior_receipt_sha256": "56efc8bb3a9ffceb432608f87d8020f176a4df3a67417e0ab8d2c2226698465e"
     }
   ]
 }

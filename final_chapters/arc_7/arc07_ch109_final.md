@@ -724,7 +724,7 @@ He looked about the age he had been when Abel first picked him up and took him i
 
 “Why are you so small? …I can only imagine it is the work of Olbart Dunkelken, yet if so…”
 
-A contradiction arose with Olbart’s attitude when they had encountered him in the demon city of Chaos Flame.
+A contradiction arose with Olbart’s attitude when they had encountered him in the Demon City of Chaos Flame.
 
 Olbart had evidently been unaware of the fact that Chisha was posing as the Emperor. Yet if Olbart had cast the same technique on Cecilus as he had on Natsuki Subaru, Medium, and the others, Olbart surely would have had to question that course of action.
 

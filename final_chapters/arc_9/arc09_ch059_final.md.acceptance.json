@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch059_jp.md",
   "source_sha256": "638cb1ab47ed47e89355cbd4642a95336335b27f314cf906f5e1e95fcbd1f638",
   "final_path": "final_chapters/arc_9/arc09_ch059_final.md",
-  "output_sha256": "27a03df7fa3731600c6e34c84984ae2274dd21cbb91efea6cd688cfe1de8df91",
+  "output_sha256": "194835652dd81739216f6045627131963a2eedc3873f773f4768179b8e98dd13",
   "reference_sha256": "43e39ff1fbb3c528896d51887b6a1d1cdc05d8f5d1a0dc3e6061a995c65a4bf2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -127,6 +127,23 @@
         "\"The small-folk who had witnessed everything\" reads as a group of people, so the reader stumbles when it turns out to be one man, Ezzo Cadner."
       ],
       "prior_receipt_sha256": "c0401ea1dbbe50ff42ba684f452871c9a0c35be7cc2f3b7f922fe4dbdaa4cfe9"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "27a03df7fa3731600c6e34c84984ae2274dd21cbb91efea6cd688cfe1de8df91",
+      "output_sha256": "194835652dd81739216f6045627131963a2eedc3873f773f4768179b8e98dd13",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        183
+      ],
+      "findings": [
+        "\"peering up at Subaru from against the chest where he had swallowed those words\" stacks two prepositions and reads as if the chest were a place where he did the swallowing, so the reader stumbles over where Petra is."
+      ],
+      "prior_receipt_sha256": "78c0a48efec003ac012d7c3bec391106b836ad8c33b7af6b719b2deb57d5dfbc"
     }
   ]
 }

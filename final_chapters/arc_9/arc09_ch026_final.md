@@ -208,9 +208,9 @@ Plunging into the gaping, pitch-black pit beneath them, Wilhelm caught sight of 
 
 Falling backward into the depths, Yae bound her left shoulder tightly with steel thread to stanch the bleeding.
 
-She had let the blade bite rather deeply into a maiden’s soft skin, yet her life’s virtue remained intact, so she called it safe out of pure sore-loser pride—while marveling all the same at the sheer terror of the Sword Devil’s bladework.
+She had let the blade bite rather deeply into a maiden’s soft skin, yet her life’s virtue remained intact, so she called it safe out of pure sore-loser pride—while marveling all the same at the terrifying might of the Sword Devil’s bladework.
 
-One move to turn aside her opening barrage; a second to kick the carved-up *floor* at her; a third to pin the rebounding *floor* in midair; and a fourth to drive his sword straight through it as a decoy and rush in for the kill—just as he had declared at the start, she had nearly been killed in four moves.
+One move to turn aside her opening barrage; a second to kick the carved-up *floor* at her; a third to stop the *floor* she knocked back, pinning it in place; and a fourth to rush in for the kill, using the sword he had run through it as a decoy—just as he had declared at the start, she had nearly been killed in four moves.
 
 “It’s just one nasty old person after another, isn’t it…!”
 
@@ -222,7 +222,7 @@ In the first place, it was the way of this world that the flame of one’s life 
 
 Recalling the booming laugh of the village chief, who had survived an especially brutal path, made Yae’s cheek twitch.
 
-Stealing past an enemy’s eyes, clouding their mind, sealing their feet, and claiming their life—that was the essence of the shinobi. Even Yae, an honor student in the arts of mind-clouding, knew she could not match the chief’s seasoned years on that front.
+Stealing past an enemy’s eyes, clouding their mind, pinning them in place, and claiming their life—that was the essence of the shinobi. Even Yae, an honor student in the arts of mind-clouding, knew she could not match the chief’s seasoned years on that front.
 
 Yae probably was not quite that twisted in temperament, nor did she expect to live long enough to become so. In fact, she had already come within a hair’s breadth of being killed by Al once.
 

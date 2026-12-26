@@ -240,7 +240,7 @@ And the two girls snuggled close together like sisters looked back to meet her g
 
 “Yep, she tried to protect us. Really, it’s not a lie. Abel-chin, Al-chin, Taritta-chan, and Yorna-chan all know it’s true, right?”
 
-Under Emilia’s steady gaze, Medium did her best to choose her words. As she chose them, she turned for agreement to the others who had come back from the demon city with her.
+Under Emilia’s steady gaze, Medium did her best to choose her words. As she chose them, she turned for agreement to the others who had come back from the Demon City with her.
 
 While Abel and Yorna—neither of whom had fully recovered from their exchange with Priscilla a moment ago—were slow to react, Al shrugged his shoulders and Taritta gave a firm nod.
 
@@ -356,7 +356,7 @@ With the discussion now turning to him, Abel, who had kept silent, gave a nod.
 
 Although he hadn’t interjected during the dispute over Louis, he seemed to have sorted out his previous shock for the time being. Looking toward Zikr at his call, his dark eyes prompted him to continue.
 
-“I understand that First General Yorna’s cooperation was secured and that the demon city of Chaos Flame collapsed… and that Miss Natsumi was placed in peril as a result. With that established, what I wish to ask about is the rumor that has spread over the past several days—”
+“I understand that First General Yorna’s cooperation was secured and that the Demon City of Chaos Flame collapsed… and that Miss Natsumi was placed in peril as a result. With that established, what I wish to ask about is the rumor that has spread over the past several days—”
 
 “—The rumor.”
 
@@ -372,7 +372,7 @@ Although Otto certainly didn’t recall spotting anyone fitting that description
 
 “According to reports, that rumor flowed out from the eastern lands. It has already spread to places all over the Empire, and as for its source…”
 
-“Just as you surmise, I had it spread from the demon city. —Threatening the throne requires strength. And strength gathers beneath a righteous cause.”
+“Just as you surmise, I had it spread from the Demon City. —Threatening the throne requires strength. And strength gathers beneath a righteous cause.”
 
 Slowly shaking his head, his arms folded, Abel answered matter-of-factly.
 

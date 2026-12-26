@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T22:37:11.666814+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch048_jp.md",
+  "source_sha256": "2d187543ca75f2206212fbe5f19626c3655b9f6d8f449c9fc1b669074e6447bb",
+  "final_path": "final_chapters/arc_9/arc09_ch048_final.md",
+  "output_sha256": "7ac1fbac771dd48f4a7dd7b8de3ee0357f5e54a18f69920f70dacafcfff020b2",
+  "reference_sha256": "1443c1939442a4e5963f09b6d47300717982c6974ce559c3a122c338f3f5a12d",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch048",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "30465ff8e3c04059a70ee7efc0923a6c670b98a0546a821308a1e1ec1b54b30f",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_89842df1a27a4618",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T04:52:43.626742+00:00",
+      "source_sha256": "2d187543ca75f2206212fbe5f19626c3655b9f6d8f449c9fc1b669074e6447bb",
+      "reference_sha256": "e81adc7429eecb23e2f0578b70a904f1f5af4c8bee0c28d2e1f25820a6adcddc",
+      "output_sha256": "a22309e6fddd98485b143bd99e0e0207561af23567936059ce4d9b118769c845",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-0d95904c",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T22:37:01.119923+00:00",
+      "source_sha256": "2d187543ca75f2206212fbe5f19626c3655b9f6d8f449c9fc1b669074e6447bb",
+      "reference_sha256": "1443c1939442a4e5963f09b6d47300717982c6974ce559c3a122c338f3f5a12d",
+      "draft_sha256": "4b6f3b5c9c608af282dca1bdc464cdf0419cf565abf0121b2944118dd3dbade0",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "ce3c698ab70620cedf3a7d5ec445935c3f9dc4c824071ca0f88f3df4c7afc2d2",
+      "report_sha256": "82a54e3566c343c74a72923b3b953a31c35026b191e3d7a790400bac8b199b0c",
+      "changes_reported": 51,
+      "unresolved_listed": 1
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "4b6f3b5c9c608af282dca1bdc464cdf0419cf565abf0121b2944118dd3dbade0",
+      "prior_receipt_sha256": "b4bfae9c8a44ac6ea281304dd0433be5ca00fb8b991c9310027c40a6050baf4e",
+      "prior_run": "translations/work/arc09-ch048-neon-tasks-cont-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ce3c698ab70620cedf3a7d5ec445935c3f9dc4c824071ca0f88f3df4c7afc2d2",
+      "output_sha256": "c7a946a7363956f2980b9b3b44279d822a04ffc8d484b1d3c138f901f5b9762a",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        37,
+        44,
+        49,
+        70,
+        160,
+        168,
+        173,
+        178,
+        187,
+        198,
+        206
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "239456666483b4da5876f328819f99911b4a3629bca16dbb9c59766ec0648ba0"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c7a946a7363956f2980b9b3b44279d822a04ffc8d484b1d3c138f901f5b9762a",
+      "output_sha256": "7ac1fbac771dd48f4a7dd7b8de3ee0357f5e54a18f69920f70dacafcfff020b2",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        82
+      ],
+      "findings": [
+        "『邪龍』 is “Wicked Dragon”"
+      ],
+      "prior_receipt_sha256": "4d886538fbb7e0d62fb1d33c2133c83f39e560653d3346cc2af2d6253f5614a2"
+    }
+  ]
+}

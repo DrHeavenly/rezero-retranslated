@@ -28,7 +28,7 @@ Seeing her like that, Ram finally recovered enough composure to take in the stat
 
 All around them, the fourth floor of the Pleiades Watchtower was in dreadful shape.
 
-Corridors of what should have been a sturdy stone tower had collapsed, and both ceiling and floor were smashed wide open. Beyond the breached wall lay the sky and sands of the sand sea, with a parched wind blowing straight inside.
+Corridors of what should have been a sturdy stone tower had collapsed, and both ceiling and floor were smashed wide open. Beyond the breached wall lay the sky and sands of the sea of sand, with a parched wind blowing straight inside.
 
 Yet the place that had borne the brunt of that devastating damage was the very room where Ram and Patrasche had been moments before—the chamber commonly called the Green Room.
 
@@ -358,7 +358,7 @@ Amid the sudden bustle inside the Pleiades Watchtower, Emilia peered out through
 
 ***
 
-—In a distant land, at the exact moment Emilia’s prayer was swallowed into the parched sky above the sand sea.
+—In a distant land, at the exact moment Emilia’s prayer was swallowed into the parched sky above the sea of sand.
 
 “————”
 

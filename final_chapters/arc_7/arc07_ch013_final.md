@@ -84,15 +84,15 @@ The girl he had to protect no matter what had been swept into this country right
 
 On top of that, Subaru had been separated from her, leaving Rem still in the hands of dangerous men—
 
-“Am I an idiot? No, I am an idiot…! This is no time to be lying around like this…”
+“Am I an idiot? No, scratch that, I *am* an idiot…! This is no time to be lying around like this…”
 
 “—What are you thrashing about and making such a racket for?”
 
 “—Ah.”
 
-Bolting upright and about to dash off in search of Rem on pure momentum, Subaru’s breath caught at the hard voice tossed at him from the side.
+Bolting upright and about to dash off in search of Rem on pure momentum, Subaru caught his breath at the hard voice tossed at him from the side.
 
-Sitting up on what appeared to be a bed every bit as crude as the ceiling overhead, Subaru’s eyes met a pair of blue eyes staring flatly at him from right beside his bed.
+He had apparently been laid in a bed every bit as crude as the ceiling overhead, and now that he was sitting up, his gaze met a pair of blue eyes staring flatly at him from right beside it.
 
 It was a girl with neatly cropped short blue hair, narrowing her lovely eyes sternly as she looked at Subaru.
 

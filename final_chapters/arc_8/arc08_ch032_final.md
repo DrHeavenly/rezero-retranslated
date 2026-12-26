@@ -358,7 +358,7 @@ And he was certain Subaru wouldn’t hesitate to play it for Emilia’s sake.
 
 Roswaal’s calculation was dead on.
 
-Subaru would use Return by Death no matter what happened to anyone else, yet with Emilia there he’d probably try every bit as hard and as desperately as Roswaal wanted him to, or harder still.
+Subaru would use Return by Death if anything happened to any of the others, too, yet with Emilia there he’d probably try every bit as hard and as desperately as Roswaal wanted him to, or harder still.
 
 Still, Roswaal was about the only person who could be swayed by that logic.
 

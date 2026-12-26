@@ -476,6 +476,6 @@ Yet if so, why did she side with them?
 
 To Palladio’s silent question, the woman bent deeply at the waist in a formal bow.
 
-And then she returned her answer. —She named who she was.
+And then she returned her answer. —She told him who she was.
 
 “I am in a rather difficult position when it comes to what name would be the correct one to give. So for now, if you would simply… call me the Witch of Greed,” she said.

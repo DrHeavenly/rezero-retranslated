@@ -222,7 +222,7 @@ At any rate, Abel’s reason for coming along and where he stood were clear, and
 
 “I’ll leave the whole Medium-san thing as something to look forward to when we get back. —Rem told me as much, too.”
 
-Feeling the softness of Beatrice’s hand clasped in his, Subaru recalled the parting words Rem had called out to him from inside the Great Fortress when they set off.
+Feeling the softness of Beatrice’s hand clasped in his, Subaru recalled the parting words Rem had called out to him from inside the great fortress when they set off.
 
 Taken in the most positive light possible, what she had said could be interpreted as wishing for Subaru’s return and praying for his safety.
 

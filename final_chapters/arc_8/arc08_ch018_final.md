@@ -264,7 +264,7 @@ At the very least, even though they had traded punches while baring their souls,
 
 “—. Subaru, may I take it that you consider me a friend?”
 
-“Huh? Well, I mean, yeah, I guess? Used to be borderline, sure, but for now we crossed the sand sea together and all, so… yeah? Yeah, I think so.”
+“Huh? Well, I mean, yeah, I guess? Used to be borderline, sure, but for now we crossed the sea of sand together and all, so… yeah? Yeah, I think so.”
 
 “I see. That is a relief. Second-best news I have heard, right after learning that you, Emilia-sama, and the others were safe.”
 
@@ -414,7 +414,7 @@ After clashing with Abel and telling Katya what he had to tell her, Subaru had l
 
 Now that those talks had reached a pause, they were finally getting a real reunion.
 
-“How about Katya-san? Has she calmed down?”
+“Um, how’s Katya-san? Has she calmed down?”
 
 “—. Given the circumstances, it will not be that simple. However, she wore herself out crying and fell asleep, so her older brother is at her side watching over her now.”
 

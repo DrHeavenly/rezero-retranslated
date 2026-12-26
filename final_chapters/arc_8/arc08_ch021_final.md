@@ -132,7 +132,7 @@ Battered as Groovy was, beating these two middle-aged men—red and blue—to a 
 
 “…Things are getting rather noisy outside, wouldn’t you say?”
 
-Just as the blue-haired middle-aged man muttered, the foul stench of earth was seeping into the settlement.
+It was just as the blue-haired middle-aged man had muttered: the foul stench of earth was seeping into the settlement.
 
 It seemed a considerable force had surrounded the hidden village to run him to ground after his escape. Sniffing out the tightening cordon closing in bit by bit, Groovy agonized over what to do.
 
@@ -210,7 +210,7 @@ Stamping the ground firmly with a *thud-thud*, Rowan noted the slight tightening
 
 Even so, getting out of here alive came first. Sensing the presence of earthen clods gathering around the tavern, he hoisted Groovy up over his shoulder with an effortless heave.
 
-And with Groovy still on his shoulder, he kicked his partner hanging upside down against the wall—Heinkel.
+And with Groovy still on his shoulder, he kicked his upside-down partner by the wall—Heinkel.
 
 “Come now, Redhead, up, up! Circumstances have changed!”
 

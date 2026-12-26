@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch057_jp.md",
   "source_sha256": "bad9271ba13faf5a4068e1faa5d0afa9d55553b2ed5ea3c079a3e264473deeed",
   "final_path": "final_chapters/arc_9/arc09_ch057_final.md",
-  "output_sha256": "64b4aa6741f68f60444849144fce12cd935a76b6e4aabe6fe0059533c79d6a98",
+  "output_sha256": "68e1a1303ec463abb1fda036784bef7c142f80fd853e1949b3d518c06d4e9ae2",
   "reference_sha256": "bbad9a3e3302bd88e6706f3666c14a21b852a8523128fcbd3b887ff97367d878",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -137,6 +137,23 @@
         "The paragraph opens on \"—would be proven by\" with no subject, stranded after a line of dialogue, and \"lunged in flight\" can be misread as being airborne."
       ],
       "prior_receipt_sha256": "6584a851812b215e8c0c0dcf9a0488b36f39e0a103513f245d3ca900e3399912"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "64b4aa6741f68f60444849144fce12cd935a76b6e4aabe6fe0059533c79d6a98",
+      "output_sha256": "68e1a1303ec463abb1fda036784bef7c142f80fd853e1949b3d518c06d4e9ae2",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        148
+      ],
+      "findings": [
+        "\"She wasn't any kind of reference\" is a stiff calque of 参考にならない that a reader stumbles on, since a person isn't called \"a reference\" in this sense and \"She\" could be either woman."
+      ],
+      "prior_receipt_sha256": "b41a0294c70362a3e0e0f0be45dab8797a8a144c4a0d0325db41c645544f9768"
     }
   ]
 }

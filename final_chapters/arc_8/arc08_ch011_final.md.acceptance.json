@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch011_jp.md",
   "source_sha256": "558579db6e07bda946603f9aa9c1b3299bd5ab36c67fbcac3e88ef53ca6bcc0f",
   "final_path": "final_chapters/arc_8/arc08_ch011_final.md",
-  "output_sha256": "ab3d930f98e0a0196e164ee1a7c359f97eb05fbe75479ac9cab4f280abbabb9e",
+  "output_sha256": "f7b7f343204f134da3bb908244fb9edba3467957280e950ab87501f2d79ca2f2",
   "reference_sha256": "50afa892f979f9e43f8963eb52e8e942e0bea84f49cf3ed0781c71c4c0b73076",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -126,6 +126,43 @@
         "竜歴石 is “Dragon Stone”"
       ],
       "prior_receipt_sha256": "87dbb3ca7a994fb6160d12f1919c95f0bb008a0520606f7b38e1275d465e01c3"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ab3d930f98e0a0196e164ee1a7c359f97eb05fbe75479ac9cab4f280abbabb9e",
+      "output_sha256": "c9f1035f602a4a0293c3af93deb2d0934a5df17eeab6591d06434bbb73530d3e",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        71,
+        80
+      ],
+      "findings": [
+        "\"so Subaru said as much\" reads as if he said aloud that it wasn't a bad start, whereas そう言った refers back to the line he has just spoken in [70].",
+        "The plural \"fortunetellers\" turns the one fortuneteller who sticks to the Emperor's side (皇帝の傍に張り付いている占い師) into a group."
+      ],
+      "prior_receipt_sha256": "80ddc1ff233c0beff7b745486cd6233001cea8f124a1d9bb1ad0cb689823f16c"
+    },
+    {
+      "run": "R-20261226-settled-terms",
+      "applied_utc": "2026-12-26T06:47:53.320129+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: add the settled-term check to the tests; variants it found are brought to the settled form",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c9f1035f602a4a0293c3af93deb2d0934a5df17eeab6591d06434bbb73530d3e",
+      "output_sha256": "f7b7f343204f134da3bb908244fb9edba3467957280e950ab87501f2d79ca2f2",
+      "edits_sha256": "142f2dfb0ebc876bb79e4cc59e4eab4ef7c01e0c3ae646819089115283016467",
+      "blocks": [
+        55,
+        192
+      ],
+      "findings": [
+        "魔都 is settled as \"Demon City\"."
+      ],
+      "prior_receipt_sha256": "a328415ed43817f2f962f70741075610cb31e8680a4201cb9a0ec19ff67f0967"
     }
   ]
 }

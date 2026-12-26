@@ -376,11 +376,11 @@ In that case, this place was—
 
 Assailed by a hideous chill, Subaru timidly voiced the possibility, and Cecilus laughed.
 
-At his flippant tone as he clapped his hands in front of his chest, Subaru even doubted his own ears. Yet no matter how long he waited, the words he wanted to hear did not spill from Cecilus’s lips.
+Cecilus had clapped his hands in front of his chest, and his tone was so flippant that Subaru even doubted his own ears. Yet no matter how long he waited, the words he wanted to hear did not spill from Cecilus’s lips.
 
 —No, words did spill out, yet they were not the words he wanted to hear.
 
-“Once again, welcome to the Gladiator Island. Youngsters around my age and yours rarely ever come in here, Subaru-san, and even when they do, they don’t live long, so I’ve got high hopes for you!”
+“Once again, welcome to Gladiator Island. Youngsters around my age and yours rarely ever come in here, Subaru-san, and even when they do, they don’t live long, so I’ve got high hopes for you!”
 
 “Ri… hk.”
 

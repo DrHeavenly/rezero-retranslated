@@ -406,9 +406,9 @@ With that, he forced open some distance and righted his posture—and in that ve
 
 “—!”
 
-Turning the impact of his lightning blast into rotational force, he took the Divine Dragon’s downward tail slam head-on.
+Turning the impact of the lightning blast into rotational force, the Divine Dragon brought its tail down and struck him squarely.
 
-Shielding his head with his arm at the last instant spared him a fatal blow, yet the sheer force sent them hurtling straight toward the ground. Even slamming into the earth as they were, inertia alone looked ready to dig their graves—
+Shielding his head with his arm at the last instant spared him a fatal blow, yet the sheer force sent them hurtling straight toward the ground. Even if they simply hit the earth like this, they were falling so fast that inertia alone looked ready to dig their graves—
 
 *“—Here’s the clincher.”*
 
@@ -450,7 +450,7 @@ The road that man had walked and the footprints he had carved—many might loath
 
 Yet Clind did not reject it. He did not scorn it either. Perhaps it deserved scorn, yet when confronted with something that went so far beyond all bounds, the shock that swept through the heart was no different for human or Dragon.
 
-He was simply overwhelmed. To think a human being could pile up this much.
+He was simply overwhelmed. To think a human being could build up this much.
 
 —Clind loved human potential.
 
@@ -472,7 +472,7 @@ Speaking that oath, Clind slowly laid Roswaal down upon the ground.
 
 Weeping tears of blood, his whole body convulsing from extreme overuse of his gate, this mage without peer deserved better than so bleak a bed of sand for his achievement—yet for now, he would have to endure it.
 
-—For high in the sky, having taken the absolute pinnacle of a mage’s art, the Divine Dragon remained unscathed and still standing.
+—For high in the sky, having taken the absolute pinnacle of a mage’s art, the Divine Dragon remained unscathed and as hale as ever.
 
 ***
 
@@ -542,7 +542,7 @@ Surely he didn’t mean to claim he hadn’t given up. Even though everything he
 
 “—What, you stood up? Here I was about to take the role off your hands.”
 
-So startled was he by his own actions that, when that voice caught him off guard, Roswaal was spared the shock of it.
+He was already so startled by his own actions that, though the voice came without warning, Roswaal was, if anything, spared the shock of it.
 
 “————”
 
@@ -558,6 +558,6 @@ Half joke, half earnest—Roswaal’s words drew full-blown fury from the other�
 
 A truly pointless waste of magic—Roswaal didn’t dislike it.
 
-Paying no mind to Roswaal’s private thoughts, the green-haired small-folk clad in black crossed his arms—
+Paying no mind to Roswaal’s private thoughts, the green-haired small-folk man clad in black crossed his arms—
 
 “I’ll carve who I am into your memory all over again so you can never forget it. —By overcoming the Divine Dragon ahead of you, as I, Ezzo Cadner the Gray, shall!”

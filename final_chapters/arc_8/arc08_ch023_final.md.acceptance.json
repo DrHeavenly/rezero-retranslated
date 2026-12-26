@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch023_jp.md",
   "source_sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713",
   "final_path": "final_chapters/arc_8/arc08_ch023_final.md",
-  "output_sha256": "99704668d0b2b137a5f172c3b5dc30b7b721bfa57a369e47e0e1d7d98d97bd05",
+  "output_sha256": "6f9553a684a2352a35041e10aeaee52614ae8a8a5ef785ccadbf9c8d259c1c72",
   "reference_sha256": "943cf4b1358dcd53043e999e23a147b434993927e32e8736e6c069aa43f1749d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -163,6 +163,25 @@
         "\"Squeeze the hand resting in Louis's\" sounds like Rem is squeezing her own hand, and it places that hand inside Louis's, when the Japanese has Rem's hand laid over Louis's and Rem avoiding tightening it."
       ],
       "prior_receipt_sha256": "94f3cf35d47466fc58dc0372869802815d93df272c8833898bdc190c9df81398"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "99704668d0b2b137a5f172c3b5dc30b7b721bfa57a369e47e0e1d7d98d97bd05",
+      "output_sha256": "6f9553a684a2352a35041e10aeaee52614ae8a8a5ef785ccadbf9c8d259c1c72",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        266,
+        267
+      ],
+      "findings": [
+        "\"Before coming here, before being granted this time\" dangles onto Emilia, as if she were the one who came and was granted the time, when it is Subaru.",
+        "\"Only… only, I can tell you\" is easily misread as \"only I can tell you\", when ただ here means \"it's just that\"."
+      ],
+      "prior_receipt_sha256": "653dd99a9ebe5da755c62c850cfd2209f055d30ba71d0cc1477d7a986eab20d2"
     }
   ]
 }

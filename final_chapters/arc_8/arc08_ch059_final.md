@@ -192,7 +192,7 @@ Days like that continued for all of a hundred and fifty years or so.
 
 If asked that question, Subaru could answer with absolute certainty: *suicide by poison*.
 
-He had tasted a considerable number of *deaths* in that hellish game of tag with Olbart at Crimson Lapis Castle in Chaos Flame, the demon city, too, but unless you labeled the cause of death *Olbart*, the ways he died had been all over the place.
+He had tasted a considerable number of *deaths* in that hellish game of tag with Olbart at Crimson Lapis Castle in Chaos Flame, the Demon City, too, but unless you labeled the cause of death *Olbart*, the ways he died had been all over the place.
 
 Setting aside those hopeless eleven seconds as an exception, the undisputed record holder was poison.
 

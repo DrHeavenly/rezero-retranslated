@@ -1,6 +1,6 @@
 # Chapter 23 — The Players Are All Here
 
-—By the time Old Man Rom woke up, several hours had already passed since they had retreated from the encirclement in the woods.
+—By the time Old Man Rom woke up, several hours had already passed since they had retreated from the battle of encirclement in the woods.
 
 “In the end, Felt’s the only one left in their hands, and they just left the rest of us alone. …We’re the ones who jumped ’em, and look how it turned out. Can’t get much more pathetic than this.”
 
@@ -28,7 +28,7 @@ The Divine Protection of Farsight in question was an extraordinarily useful sort
 
 The one who had been using it was Manfred Madison, head of the Scales within the Flanders Underworld Alliance cooperating with Felt’s group—though the Divine Protection of Farsight itself was not something he had been blessed with, but rather the result of stealing another’s gift.
 
-The Black Silver Coin and the Flower Prison Garden were also organizations deeply rooted throughout Flanders, yet unlike them, the Scales was a long-standing group with a checkered history that extended beyond the city’s borders.
+The Black Silver Coin and the Flower Prison Garden were also organizations deeply rooted throughout Flanders, yet unlike them, the Scales was a long-standing group with a checkered history, one that also existed beyond the city’s borders.
 
 What set them apart was the Scales’ technique for stealing Divine Protections—Rom surmised that they kept the blessed individual alive while having a proxy make use of the body part that served as the Divine Protection’s anchor.
 
@@ -338,7 +338,7 @@ Yet even if it meant bearing an infamy that would not fade for centuries to come
 
 “Then you ought to understand! I need it—I need the Dragon’s Blood! And Aldebaran promised it to me! That’s why I’m going along with his plan—”
 
-“That’s why I’m telling you not to make excuses to me.”
+“Like I said, don’t make excuses to me.”
 
 Cut off by that retort to his desperate plea, Heinkel choked on a strangled “Guh.”
 

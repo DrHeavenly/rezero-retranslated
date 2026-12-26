@@ -26,7 +26,7 @@ Into his ever-spinning consciousness, his ever-spinning everything, his ever-spi
 
 Deep within the ever-spinning world, the ever-spinning all things, the ever-spinning boundlessness, he understood that it was a desperate call, a frantic shaking, and a lovely face brimming with tears.
 
-And that within his ever-spinning vision, where everything spun on and on, it had, before he knew it, kindly introduced a distortion into the ever-spinning, endless rotational motion.
+And that within his ever-spinning vision, where everything spun on and on, they had, before he knew it, been good enough to put a distortion into the ever-spinning, endless rotational motion.
 
 “Get a hold of yourself, I suppose! Subaru!”
 
@@ -508,7 +508,7 @@ And so—
 
 “Damn youuuu!!”
 
-“That is the first time I have heard words from your mouth without clowning.”
+“That is the first time I have heard words from your mouth that were not clowning.”
 
 His spell sliced apart the instant before activation, the defenseless Black Hound took a kick to the ribs. Bent double, his tall frame caught a rising flash of steel from below and went flying down the corridor.
 

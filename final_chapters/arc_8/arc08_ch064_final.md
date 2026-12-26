@@ -404,7 +404,7 @@ Indeed, was there any safe spot anywhere other than right beside Cecilus himself
 
 Originally, this had been an unplanned battle sparked by running into Arakiya.
 
-Cecilus and Al had come here in search of Fiend Sword Murasame, which could sever curses, and unfortunately that goal remained unfulfilled. Right about now, Groovy, who had stayed behind to buy time, had to be fighting the troublesome user of the Curse of Thorns.
+Cecilus and Al had come here in search of the Fiend Sword Murasame, which could sever curses, and unfortunately that goal remained unfulfilled. Right about now, Groovy, who had stayed behind to buy time, had to be fighting the troublesome user of the Curse of Thorns.
 
 “For now, how about this, Al-san? You do your best to carry Anya while I cut a path ahead—we team up like that and…”
 
@@ -430,7 +430,7 @@ Lowering his voice, Al directed his gaze from behind the iron helm toward the Dr
 
 At the near certainty in Al’s tone, Cecilus gave a nod of agreement.
 
-Having traveled together this far, Cecilus had come to think Al possessed a trait much like Schwarz’s—something akin to a *lookout*. With a *lookout* like that seeing so uncannily far ahead, perhaps Al really would not die for nothing.
+Having traveled together this far, Cecilus had come to think Al possessed a trait much like Schwarz’s—something akin to a *lookout* ability. With a *lookout* ability like that, seeing so uncannily far ahead, perhaps Al really would not die for nothing.
 
 “Still, that’s not the only reason you want to get away from me, is it, Al-san?”
 

@@ -164,7 +164,7 @@ And alongside that guilt, a certain question kept crossing Subaru’s mind.
 
 Namely—
 
-“Still, man… At times like this, having a little healing magic on hand would patch up a busted hand in one go.”
+“Still, man… At times like this, a little healing magic would patch this injury right up in one go.”
 
 Testing how his left hand felt, Subaru muttered it as if it were nothing.
 
@@ -172,7 +172,7 @@ At once, Todd raised his eyebrows.
 
 “Oh? That’s a pretty extravagant thing to say. Healing magic isn’t something you just run across.”
 
-“—. So I was right?”
+“—. So it really is that rare?”
 
 “Course it is. If folks could mend wounds and sickness as easily as conjuring fire or wind, life would be a whole lot simpler. That left hand of yours would’ve been right as rain in no time, pal.”
 
@@ -184,17 +184,17 @@ Back before Roswaal’s schemes had come to light—when Subaru still thought of
 
 Magic depended on talent, and people who could use healing magic were prized.
 
-Then there was the camp’s medical tent, with its rows of medicinal herbs and bottles of draught and all sorts of equipment for medical treatment instead of magic.
+Then there was the camp’s medical tent, with its rows of medicinal herbs and bottles of liquid medicine, along with all sorts of equipment for medical treatment instead of magic.
 
 And Todd, who’d offered to dress his injuries, had used medicinal herbs and splints without relying on anything magical. So there could be no doubt.
 
 “Healing magic really is rare.”
 
-“At the very least, I’ve never seen it with my own eyes once. Word is they keep the healers who can use it corralled back in the imperial capital, though. Either way, it’s a world away for ordinary folks.”
+“At the very least, I’ve never once seen it with my own eyes. Word is they keep the healers who can use it corralled back in the imperial capital, though. Either way, it’s a world away for ordinary folks.”
 
 “————”
 
-“What surprised me more, pal, was hearing the words ‘healing magic’ come out of your mouth. Where I stand, that’s not something that even crosses a guy’s mind as an option, you know?”
+“What surprised me more, pal, was hearing the words ‘healing magic’ come out of your mouth. From where I stand, that’s not something that even crosses a guy’s mind as an option, you know?”
 
 Something you never encountered in daily life never even entered your head as a possibility.
 
@@ -632,9 +632,9 @@ All he had was the dreadful sense that something deeply uncanny—something unfa
 
 “—. That last remark only makes me more uneasy.”
 
-Sent off with one last frosty remark, Subaru picked up the bone platter stacked with bare skewers and ducked sheepishly out of the tent.
+Spoken to in a frosty voice yet again, Subaru picked up the platter stacked with bare skewers and ducked sheepishly out of the tent to put it away.
 
-Outside in the night dark, campfires flickered here and there across the grounds. Subaru and the others had not been ordered to do it, but presumably some people would be keeping watch all through the night.
+Outside in the dark of night, campfires flickered here and there across the grounds. Subaru and the others had not been ordered to do it, but presumably some people would be keeping watch all through the night.
 
 He only knew about preparing for war from manga and video games, but it certainly looked like a lot of work.
 

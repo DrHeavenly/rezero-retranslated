@@ -776,7 +776,7 @@ Unintentionally, having Medium step in between them had created a chain of comma
 
 This, too, was an arrangement that likely never would have held together without Medium.
 
-“Even if we managed it without her, things definitely would have been much more awkward, wouldn’t they?”
+“Even if we’d managed it without her, things definitely would have been much more awkward, wouldn’t they?”
 
 “I expect so. Especially since you and I, Petra-cha… Lady Petra, are on the side forced to take a firm stance toward Abel-san.”
 
@@ -796,7 +796,7 @@ Ordinarily, it would probably have been easier for Abel if Otto were at the main
 
 Medium had meant no harm and Petra had been teasing, but each had put it in a way that got under his skin. Since it was largely true, he could not deny it either.
 
-In any case, he handed over the map they had just finished marking up to the messengers, receiving a fresh map in exchange so as to keep pace with the battle situation shifting in real time.
+In any case, he handed the messengers the map they had just finished marking up, receiving a fresh map in exchange so as to keep pace with the battle situation shifting in real time.
 
 “Please make good use of this. While the handwriting is somewhat messy, the arrows and symbols Lady Petra added ought to make it clear at a glance.”
 

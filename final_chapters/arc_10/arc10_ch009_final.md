@@ -540,7 +540,7 @@ After all, the man was—
 
 “—Russell Fellow, right? From the Merchants’ Guild.”
 
-“Yes, indeed. I am greatly honored that you remember me. For our part, would Ferris-sama be acceptable? Or perhaps Felix-sama?”
+“Yes, indeed. I am greatly honored that you remember me. As for how we should address you, would Ferris-sama be acceptable? Or perhaps Felix-sama?”
 
 “…Either one, whichever you like.”
 
@@ -548,15 +548,15 @@ After all, the man was—
 
 “Huh.”
 
-At the man bowing with polished courtesy—Russell Fellow—Ferris closed one eye.
+Ferris closed one eye as he regarded the man bowing with polished courtesy—Russell Fellow.
 
-The man was the shrewd representative of the Royal Capital’s Merchants’ Guild, renowned for standing head and shoulders above even the seasoned old hands among the capital’s merchants. In fact, they had borrowed his help with supplying and transporting provisions during the White Whale subjugation, so he was hardly a stranger to the Crusch camp.
+The man was the shrewd representative of the Royal Capital’s Merchants’ Guild, renowned for standing head and shoulders above even the seasoned old hands among the capital’s merchants. In fact, they had enlisted his help with supplying and transporting provisions during the White Whale subjugation, so he was hardly a stranger to the Crusch camp.
 
 “That said, as I am now, I can’t get in on any moneymaking schemes, you know? Sorry to say…”
 
-“You dissolved your master-and-retainer contract with Duchess Karsten. Yes, I am aware.”
+“Your master-and-retainer contract with Duchess Karsten has been dissolved. Yes, I am aware.”
 
-“…Your ears are so sharp it’s scary.”
+“…It’s scary how fast you hear things.”
 
 Even as he said it, Ferris chided himself for having opened with such a foolish remark.
 

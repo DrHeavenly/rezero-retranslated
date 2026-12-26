@@ -260,7 +260,7 @@ Running out of patience as the old man dodged the question yet again, Subaru sha
 
 “Well, sure, it’s sophistry, all right. —But can you knock it down?”
 
-Arching a single white eyebrow as he grinned with wily malice, Olbart left Subaru choking on his own tongue.
+Arching a single eyebrow as he grinned with wily malice, Olbart left Subaru at a loss for words.
 
 Olbart’s argument was sophistry, just as he had admitted himself. But it was also a sound argument.
 
@@ -274,7 +274,7 @@ All the same, a wound and *infantilization* struck him as quite different matter
 
 “Ka-ka-kakka! Don’t go making such a sour face, kiddo. Ruins that cute little mug of yours… Wait, yesterday’s cute mug was a fake painted on with makeup anyway! Really had this old man fooled good and proper!”
 
-Deftly toying with his teacup in his fingers without spilling the tea inside, Olbart put on an acrobatic little display. Every word out of the old man’s mouth dripped with a slippery cunning that offered zero easy weak points to press.
+Deftly toying with his teacup in his fingers without spilling the tea inside, Olbart put on an acrobatic little display. Every word out of the old man’s mouth dripped with a seasoned cunning that would not be easily overcome.
 
 Even if Taritta, who was looking more dangerous by the second, and Al and the others trying to cut off Olbart’s escape fought with all they had, Subaru couldn’t picture them forcing the old man to submit.
 

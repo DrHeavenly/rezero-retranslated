@@ -64,7 +64,7 @@ Needless to say, those capable of fighting were not the only ones in the city.
 
 Rather, overwhelming them in sheer numbers were the townsfolk who had nothing to do with war. Even if they did not make their living by fighting, however, the townsfolk of Guaral were hot-blooded.
 
-At first, she heard there had been strong contempt toward Zikr and the Imperial soldiers for losing City Hall and being stripped of real authority with barely a fight.
+At first, she heard there had been strong contempt toward Zikr and the Imperial soldiers for losing city hall and being stripped of real authority with barely a fight.
 
 However, such dissatisfaction among the townsfolk had quickly vanished without a trace.
 
@@ -106,7 +106,7 @@ Although she occasionally committed absurdities for reasons beyond comprehension
 
 Seated in a luxurious chair with her cheek resting in her hand, Priscilla had a book spread open on her lap. Conducting herself like the mistress of a palace or a grand mansion suited her remarkably well, yet the place itself was only borrowed.
 
-Currently staying in the fortified city, Priscilla had requisitioned the largest mansion in the city and was spending leisurely days using it as her residence. Excluding City Hall, the mansion was the largest building in the city, and she was letting a space that looked big enough to house twenty or thirty people go lavishly to waste.
+Currently staying in the fortified city, Priscilla had requisitioned the largest mansion in the city and was spending leisurely days using it as her residence. Excluding city hall, the mansion was the largest building in the city, and she was letting a space that looked big enough to house twenty or thirty people go lavishly to waste.
 
 Of course, there had been pushback from the mansion’s original owner regarding the requisition, yet that had been settled with a small amount of bloodshed through the Imperial way—a barbaric way.
 
@@ -320,7 +320,7 @@ As Schult flapped his arms and legs and earnestly appealed to her, Rem’s eyes 
 
 “Do as you please. Whether you drown yourself in liquor or spend your time in idleness is your freedom.”
 
-“I ain’t in the mood to get blind drunk on liquor. I’ll go have a word with that mop-headed commander over at City Hall.”
+“I ain’t in the mood to get blind drunk on liquor. I’ll go have a word with that mop-headed commander over at city hall.”
 
 Replying thus with a serious face, Heinkel went out of the room with long strides. Watching him go, Rem turned back toward Priscilla,
 

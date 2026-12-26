@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch056_jp.md",
   "source_sha256": "8c3dbf86210ecd659a2bdede9bbe7bb73167e9a66250bc266349c336858a7ea6",
   "final_path": "final_chapters/arc_8/arc08_ch056_final.md",
-  "output_sha256": "542fcb8d6ce701ac7aeaca830a181831c4fa5fa2349eef46f497694c27d15b13",
+  "output_sha256": "9cbf56dc047ff573e4bcd95e65e835b4354faa3d84f49db75e40cda88d774212",
   "reference_sha256": "aee415037641d20cee28114af76d81dbff2e4ef3b7575da8f28301fcfe507acc",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -129,6 +129,23 @@
         "桃色 is pink, while “peach” in English names a pale orange shade."
       ],
       "prior_receipt_sha256": "5f2308d52625c61d7fc0cdcf412f55f63161f672eb8c398e74f9c89031699256"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "542fcb8d6ce701ac7aeaca830a181831c4fa5fa2349eef46f497694c27d15b13",
+      "output_sha256": "9cbf56dc047ff573e4bcd95e65e835b4354faa3d84f49db75e40cda88d774212",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        186
+      ],
+      "findings": [
+        "The unpunctuated phrase \"had through being taken into Arakiya learned\" wedges a long modifier between \"had\" and \"learned\", so the reader trips and has to reparse the sentence."
+      ],
+      "prior_receipt_sha256": "fad88ec05f174c74d32c73ef04ca1e2bc02bb851eabe260ad2903c79fff4fe07"
     }
   ]
 }

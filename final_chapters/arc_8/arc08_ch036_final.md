@@ -226,7 +226,7 @@ He was fixated on a trifling matter, and even the unprecedented calamity that ha
 
 In that case, forget one in ten thousand—it could easily be one in a hundred million or even one in a trillion.
 
-Still, so long as they weren’t zero.
+Still, so long as it wasn’t zero.
 
 “Just so you know… stop digging into my charms right there. Otherwise, you’re gonna get on the wrong person’s bad side, and you’ll regret it big-time.”
 

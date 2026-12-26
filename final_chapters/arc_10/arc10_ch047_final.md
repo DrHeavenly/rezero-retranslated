@@ -10,7 +10,7 @@ For better or worse, it looked like a lineup capable of a careful discussion, ye
 
 “…Jade Beauty, I believe I said you only needed to bring Gray Star?”
 
-“My apologies. The three of them—Lord Heinkel included—happened to be speaking together, so I thought, if it was something we would have to share later anyway… Was that a mistake?”
+“My apologies. The three of them—Heinkel-sama included—happened to be speaking together, so I thought, if it was something we would have to share later anyway… Was that a mistake?”
 
 “No, nothing so serious. Still—Heinkel Astrea, is it.”
 
@@ -82,7 +82,7 @@ Which meant—
 
 “A special… position?”
 
-At that unexpected explanation from Russell, Subaru’s eyes went wide. That his gaze then turned to Crusch in spite of himself was because the story was far too unconvincing.
+At that unexpected explanation from Russell, Subaru’s eyes went wide. His gaze then turned to Crusch in spite of himself, because the story was just too unconvincing.
 
 Reading the intent behind Subaru’s glance, however, Crusch gave a small shake of her head.
 
@@ -96,7 +96,7 @@ Reading the intent behind Subaru’s glance, however, Crusch gave a small shake 
 
 “Shut up, don’t dig into that!”
 
-Baring his fangs thunderously at Russell, Lachins barked at Felt in the same breath. Still, having spent the past two months together after a fashion, Subaru found himself agreeing with Lachins.
+Snapping thunderously at Russell, Lachins barked at Felt in the same breath. Still, having spent the past two months together after a fashion, Subaru found himself agreeing with Lachins.
 
 He couldn’t even imagine Russell loosening the collar around anyone’s neck out of sentiment or mercy. Though perhaps that very thing was whatever shred of human feeling Russell actually possessed.
 

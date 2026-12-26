@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch048_jp.md",
   "source_sha256": "2d187543ca75f2206212fbe5f19626c3655b9f6d8f449c9fc1b669074e6447bb",
   "final_path": "final_chapters/arc_9/arc09_ch048_final.md",
-  "output_sha256": "7ac1fbac771dd48f4a7dd7b8de3ee0357f5e54a18f69920f70dacafcfff020b2",
+  "output_sha256": "bf2e2dd8334129d788429b5ff27183c75549b247bda093c3efcc635b78ed8518",
   "reference_sha256": "1443c1939442a4e5963f09b6d47300717982c6974ce559c3a122c338f3f5a12d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -99,6 +99,33 @@
         "『邪龍』 is “Wicked Dragon”"
       ],
       "prior_receipt_sha256": "4d886538fbb7e0d62fb1d33c2133c83f39e560653d3346cc2af2d6253f5614a2"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7ac1fbac771dd48f4a7dd7b8de3ee0357f5e54a18f69920f70dacafcfff020b2",
+      "output_sha256": "bf2e2dd8334129d788429b5ff27183c75549b247bda093c3efcc635b78ed8518",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        204,
+        205,
+        226,
+        237,
+        272,
+        280
+      ],
+      "findings": [
+        "\"Even slamming into the earth as they were, inertia alone looked ready to dig their graves\" has a dangling modifier that makes inertia the thing slamming into the earth, and it blurs the conditional そのまま大地に落ちても (\"even if they simply fell to the ground like this\").",
+        "\"High in the sky ... still standing\" clashes, since the dragon is airborne; 健在 means alive and well, not standing.",
+        "\"Pile up this much\" has no object in English, so the reader stumbles over what is being piled up; 積み重ねる here means building up effort and study over time.",
+        "\"the green-haired small-folk … crossed his arms\" uses the collective plural \"small-folk\" as a noun for one man, so it clashes with \"his\".",
+        "Saying the voice \"caught him off guard\" and then that he \"was spared the shock of it\" reads as self-contradictory; the Japanese says that although the voice came out of nowhere, his surprise at himself actually kept him from being startled by it.",
+        "The English has Clind turn his own blast's impact into rotation and then take the hit, but the spin is what powers the Divine Dragon's downward tail slam, which strikes him."
+      ],
+      "prior_receipt_sha256": "37f83c9bb829b23d7a0a2c1217cdc2ad2e199f44f98f9890de5a1777ebc125e1"
     }
   ]
 }

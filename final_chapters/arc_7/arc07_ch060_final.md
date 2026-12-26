@@ -88,7 +88,7 @@ Right before her eyes, she could see the hideously writhing black ooze gathering
 
 A stubborn obsession, still unbroken even after the city Yorna loved had been hurled into it. Anyone would have wanted to look away from that murky darkness, yet Tanza did not flinch.
 
-If the reason to flinch was fear, what ruled Tanza’s chest was nothing of the sort.
+If the reason to flinch was fear, what ruled Tanza’s heart was nothing of the sort.
 
 Therefore, using the rubble as footholds, Tanza leapt forward, charging head-on toward the wavering Great Disaster.
 
@@ -114,7 +114,7 @@ Her lips moved.
 
 Whether the words that followed became sound, or ever reached Yorna, she did not know.
 
-Simply, just as she had prayed every night before sleeping, every morning upon waking, and whenever she had a spare moment, she prayed in this final instant too:
+But just as she had prayed every night before sleeping, every morning upon waking, and whenever she had a spare moment, she prayed in this final instant too:
 
 —*May the lady I hold so dear be in good health all her days.*
 
@@ -656,7 +656,7 @@ Holding the worked-up Louis tight in her arms, Medium looked Abel in the eye as 
 
 “Slow to catch on, but sharp on instinct, I see. You are the spitting image of that brother of yours.”
 
-“An-chan and I are brother and sister, so of course we are! More importantly, answer properly! Is there a way to find Subaru-chin? Or not? Is there!?”
+“An-chan and I are brother and sister, so of course I am! More importantly, answer properly! Is there a way to find Subaru-chin? Or not? Is there!?”
 
 Her expectations swelling, Medium threw the same question at him repeatedly. Sighing at Medium’s eager demeanor, Abel paused for a single beat before continuing,
 
@@ -680,9 +680,9 @@ However—
 
 The intent hidden within those words, at least, got across to the exact person it needed to reach.
 
-On the verge of thrashing about, Louis let the strength drain limply from her body inside Medium’s arms, staring fixedly at Abel as she posed a wordless question.
+Louis, who had been on the verge of thrashing about, let the strength drain from her body and went limp inside Medium’s arms, staring fixedly at Abel as she posed a wordless question.
 
-Receiving that, even though Abel probably could not make out her exact meaning, he nodded with an “Of course.”
+In response, though he probably could not make out her exact meaning, Abel nodded with an “Of course.”
 
 “So, what’re we gonna do? How do we put this plan to find bro into action?”
 
@@ -716,7 +716,7 @@ He went through it again and again, the moments piling up and twisting together.
 
 Coughing up the water he had swallowed, he forcibly hauled his body up onto the shore. It hurt, it was agonizing, his body was heavy. From the bottom of his heart, he wished he could use both hands to make it easier. Yet he couldn’t do that.
 
-Opposite his right hand gripping the shore, in his left arm he held something he must never let go of.
+His right hand gripped the shore, and in his left arm he held something he must never let go of.
 
 Before he had understood what it was, he had failed several times. He had let it go.
 

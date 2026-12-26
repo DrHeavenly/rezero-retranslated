@@ -258,13 +258,13 @@ The air was wrung from his lungs, and below his widened eyes, what had made his 
 
 Covered in soft fur, those fox tails delivered an unbelievable blow that sent his body hurtling backward, skipping across the ground.
 
-Watching heaven and earth flip upside down once, then twice, he drove his katana into the stone as he bid farewell to the sky a third time, braking his momentum. Digging his heels into the paving stones until they cracked, clenching his back teeth, he immediately slid the blade back into its scabbard and dropped into a draw-cut stance—
+Watching heaven and earth flip upside down once, then twice, he drove his katana into the ground as he bid farewell to the sky a third time, braking his momentum. Digging his heels in until the ground shattered beneath them, clenching his back teeth, he immediately slid the blade back into its scabbard and dropped into a draw-cut stance—
 
-“Have you understood by now, I wonder?”
+“You understand by now, do you not?”
 
 “——!?”
 
-A flash of steel—the opening motion of the strike he was meant to unleash alongside the rasp of the scabbard was halted by the woman’s hand resting lightly atop the hilt of the sheathed blade. In the instant he froze, right before his eyes, the woman lowered the outer corners of her long, narrow eyes in pity.
+A flash of steel—the opening motion of the strike he had been about to unleash alongside the rasp of the scabbard was halted by the woman’s hand resting lightly atop the hilt of the sheathed blade. In the instant he froze, right before his eyes, the woman lowered the outer corners of her long, narrow eyes in pity.
 
 “You are no match for me, good sir.”
 
@@ -318,7 +318,7 @@ Never once had he been insincere toward the sword and craft he sought to master,
 
 It was just that there were people Rowan Segmunt had never met.
 
-He had never met a worthy rival with whom to sharpen one another, never met a formidable foe who forced him to push beyond his limits, never met a beloved who could lift him to heights unattainable alone.
+He had never met a worthy rival with whom he could push to greater heights, each spurring on the other, never met a formidable foe who roused him with the need to surpass them, never met a beloved who could lift him to a level unattainable alone.
 
 He cut down everyone he met one after another; by some quirk of fate, he crossed blades only with opponents against whom his swordsmanship sufficed, missing every chance to clash with the countless transcendents existing in the world—until at last, just as he despaired that he could never reach the summit and was about to wish for death, he received a heavenly command and became a Stargazer.
 

@@ -11,6 +11,8 @@ A receipt keeps its writer and reviewer evidence and gains a `repairs` entry tha
 
 The older per-chapter route is below.
 
+`python3 tools/settled_terms.py` checks that every published paragraph of Arcs 7–10 whose Japanese has a settled name or term also has its settled English, and that no retired form is back. It runs with the tests. When it reports a paragraph, repair it; if the English leaves the term out on purpose (a pronoun, a different sense), read it against the Japanese and then run it with `--record`, which lists all current reports as reviewed exceptions in `tools/settled_terms.json`. When a new term is settled, or new chapters are published, add its Japanese and English patterns there. It cannot tell whether a name is attached to the right action.
+
 For explicitly requested repairs to saved finals lacking original writer provenance,
 prepare a new run and preserve the exact saved bytes in draft.md. The coordinator
 records the actual repair scope, authorization, finding IDs, source/reference

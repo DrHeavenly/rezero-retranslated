@@ -56,7 +56,7 @@ Her gaze had the same cutting edge as the fierce air she’d given off earlier, 
 
 Mizelda’s gaze grew sterner still, while Abel’s rhetoric only gained heat in reply.
 
-Seeing the expressions of not only Mizelda but also the other People of Shudraq around her stiffen at his high-handed manner of speaking, Subaru swallowed hard inwardly.
+Seeing the expressions of not only Mizelda but also the other People of Shudraq around her stiffen at his high-handed manner of speaking, Subaru gulped hard on the inside.
 
 As things stood, Subaru was the only one here who had no idea what this Rite of Blood and Life Abel spoke of actually entailed, leaving him completely behind in the conversation. Still, two things were certain: it was a vital ritual to Mizelda and her people, and with the way Abel was disregarding their feelings, he was hardly welcome.
 

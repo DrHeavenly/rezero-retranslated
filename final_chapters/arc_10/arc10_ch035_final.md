@@ -266,7 +266,7 @@ And to White Sheep, who looked bewildered by his grim expression, he said it.
 
 ***
 
-“If credibility’s lacking, we add credibility. I thought about a pattern where you beat me half to death and drag me in, too, but that wouldn’t fool Todd. Meaning, the cautious, paranoid type.”
+“If credibility’s lacking, we add credibility. I thought about a version where you beat me half to death and drag me in, too, but that wouldn’t fool Todd. Meaning, the cautious, paranoid type.”
 
 “————”
 

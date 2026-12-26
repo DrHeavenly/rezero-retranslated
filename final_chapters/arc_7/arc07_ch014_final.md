@@ -176,7 +176,7 @@ Even if he went back and did it all over again, what were the odds that things w
 
 Wishing for more than this was synonymous with throwing himself into an endless trial with no finish line in sight.
 
-Grinding down his own life for that sake—how far could he possibly—
+Grinding down his own life for the sake of that—how far could he possibly—
 
 “You are a foolish man burdened with inscrutable anguish.”
 
@@ -580,7 +580,7 @@ Feeling a tingling sensation as though a gust of wind had risen, Subaru at least
 
 “Thank you, everyone! Take care of yourselves!”
 
-Even as the words left his mouth, he felt how hollow and self-deceptive a farewell it was.
+Even as the words left his mouth, he felt how terribly deceitful a farewell it was.
 
 Thinking of the storm-tossed road awaiting these women from here on out, “take care of yourselves” sounded hopelessly empty and meaningless.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch021_jp.md",
   "source_sha256": "99392d48b7b6f5ff758a1bf631a17a602ccca1cb7259e203792b7d5a78e3b9c7",
   "final_path": "final_chapters/arc_8/arc08_ch021_final.md",
-  "output_sha256": "26edf10c6c0b576ad294ff2b00ef14daf9c710a2ef76530b6d059501f121581e",
+  "output_sha256": "db60c4a6120e35ea5ee24a9a5291e6cf6d546f98e70067282835419ef41e992c",
   "reference_sha256": "59c3f76f14956709df6874a7b6e232c570d274d2cdef9a9905fcfb243db62cd3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -161,6 +161,25 @@
         "\"Given the terms just offered\" makes the terms the reason for judging Groovy trustworthy, but in the Japanese the terms are the topic, the thing he would not go back on."
       ],
       "prior_receipt_sha256": "5c3b65c5221a80c35b9a8e79a84aca50011433fab1ad26efe00770f2e944f694"
+    },
+    {
+      "run": "R-20261226-quality-sample",
+      "applied_utc": "2026-12-26T06:44:11.424162+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-26: apply the fixes confirmed by the random-sample quality check of Arcs 7-10",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "26edf10c6c0b576ad294ff2b00ef14daf9c710a2ef76530b6d059501f121581e",
+      "output_sha256": "db60c4a6120e35ea5ee24a9a5291e6cf6d546f98e70067282835419ef41e992c",
+      "edits_sha256": "b42f917e60cba8ddd6414bfd2ebe5a828e3f13f50ce602a14fcf9c3fbc6675c1",
+      "blocks": [
+        67,
+        106
+      ],
+      "findings": [
+        "\"Just as the blue-haired middle-aged man muttered, the foul stench…\" reads as \"at the moment he muttered\", whereas の言う通り means it was as he said.",
+        "The Japanese says only that Heinkel is upside down by the wall (壁際でさかさま), not that he is hanging."
+      ],
+      "prior_receipt_sha256": "c4ce39ecd72d22ac8285b52ac505a9f050344a6de5ddb01a37d3c7bed3f3b8d9"
     }
   ]
 }
