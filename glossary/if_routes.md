@@ -24,6 +24,9 @@ Section-scoped reference records. Use relevant choices only; source meaning/with
 - **判官びいき → "favoritism for the underdog"** (Gluttony IF).
 - **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
 - **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6. The same labels hold when Rem speaks to Rigel or about Subaru to a child, and in Subaru's own speech to the children. Rigel's rougher 母ちゃん is **Mom**. Rem's spousal あなた is **dear**, which the story contrasts with *Papa* and *Subaru-kun* (L189–199) and brings back in her confession (L259).
+- **Mimagau IF cast** (the gender-swapped counterparts; settled 2026-12-26): Tinker Bell, "Tink" (Puck; ティンカーベル), Forte (Felt), Granny Rom (ロム婆), Ains Granhiert the Bowel Hunter (エインズ・グランヒルテ), Adelheid van Astrea the Sword Saint. The alley trio アンポンタン is **Dumb, Dumber and Dumbest**, in the order アン, ポン, タン — not the main story's Tom, Dick, and Harry.
+- **嫉妬の魔人** (Mimagau IF) → **the Devil of Envy**, the male counterpart of the Witch of Envy, following 魔人 → Devil in `glossary/arc_9.md`. First named at P1 L1081.
+- **Gluttony IF:** Shaula's hair is brown when she is introduced (L351) and black later (L1431, L2233); keep each as the raw has it. Garfiel's 『オズムンドの躊躇い』 (L1057) → *Osmund's Hesitation*.
 
 ## Withheld names — never resolve early
 - **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
