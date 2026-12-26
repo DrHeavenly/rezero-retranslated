@@ -76,7 +76,7 @@ It almost left him unsure whether his workplace was blessed or he had merely bra
 
 “Heh, staying positive is one of my strong suits. So, where should I start?”
 
-“Let’s see. First, the window sashes haven’t been wiped properly at all, so let’s redo those. For the top of the shelf, please don’t just reach up on tiptoe—use a stepstool and wipe it down thoroughly. As you just saw, behind the shelf doesn’t need doing every day, but if you neglect it too long it turns into a real mess. And then there are the bed legs and the underside of the mat…”
+“Let’s see. First, the window sashes haven’t been wiped properly at all, so let’s redo those. For the top of the shelf, please don’t just reach up on tiptoe—use a stepstool and wipe it down thoroughly. As you just saw, behind the shelf doesn’t need doing every day, but if you neglect it too long it turns into a real mess. And then there are the bed legs and the underside of the mattress…”
 
 “A barrage heavy enough to knock me flat on my face!”
 
@@ -98,7 +98,7 @@ Her reputation as an all-purpose maid was no exaggeration at all.
 
 “Wait, why’re you the one puffing your chest out, Nee-sama!?”
 
-“Because that brazen attitude suits Nee-sama so well, and that’s part of her charm.”
+“After all, it’s part of Nee-sama’s charm that such a brazen attitude suits her so well.”
 
 As Ram lounged imperiously on the bed, Subaru and Rem tossed these remarks her way.
 
@@ -202,11 +202,11 @@ How well Rem and Louis were getting along, he could not say, but it was clear en
 
 No matter how painstakingly Rem erased their footprints, Louis kept undoing her work.
 
-“Damn it… Hk.”
+“Damn it…!”
 
 Even as he seized on that welcome clue to aid his pursuit, Subaru’s mood remained dark.
 
-How could it not? The fact that Louis’s presence was inadvertently helping him was hardly something he could be glad about without reservation, given the connection to that vile Sin Archbishop.
+How could it not? The fact that Louis’s presence was inadvertently helping him was hardly something he could be glad about without reservation, given his history with that vile Sin Archbishop.
 
 Even if Louis had not been the one who directly took Rem’s *Name* and *Memories*, the three siblings who served as the Sin Archbishops of *Gluttony* shared the exact same guilt. Not one of them bore any less guilt than the others.
 
@@ -238,7 +238,7 @@ And yet here he was, in a forest with no one to rely on, chasing after a fleeing
 
 Why could things never just work out cleanly for once?
 
-Rem would wake up remembering everything, be surprised at how much time had passed, yet go on weaving the story of what came next together with them. That would have been enough.
+Rem would wake up remembering everything, be surprised at how much time had passed, yet go on weaving the story of what came next together with everyone. That would have been enough.
 
 Or even if Rem woke up in the exact state she was in now, having their friends right there beside them to work through it together would have spared them a disaster like this. Even that would have been enough.
 
@@ -248,7 +248,7 @@ And it turned that cruelty not only on Subaru, but on the people precious to him
 
 “—Done whining yet, Natsuki Subaru?”
 
-Subaru clenched his molars and slapped both cheeks hard with both hands.
+Gritting his teeth, Subaru slapped both cheeks hard with both hands.
 
 The sharp sting and impact snapped him to attention, pushing those feeble thoughts aside for a moment.
 
@@ -280,7 +280,7 @@ By contrast, Subaru’s strengths were his handling of his whip and knife, and t
 
 As the sheer number of traps proved, Rem was well aware of Subaru’s pursuit.
 
-Otherwise, there would have been no reason to lay this many traps. She would have rigged a few early on just in case and put everything else into putting distance between them.
+Otherwise, there would have been no reason to lay this many traps. She would have rigged a few early on just in case and then focused on getting away.
 
 The reason she kept setting traps instead was that she was certain Subaru was still on her heels. And the reason Rem could be so certain of Subaru’s pursuit was probably the Witch’s Lingering Scent.
 
@@ -288,9 +288,9 @@ The reason she kept setting traps instead was that she was certain Subaru was st
 
 He sniffed at his own arm, and while he caught the smell of sand and sweat, he could not smell anything foul enough to turn stomachs. People said it was hard to notice your own body odor, of course, but the real problem here was that the Witch’s Lingering Scent could only be sensed by those capable of sensing it.
 
-Rem and Beatrice had told him before that the scent faded day by day, yet swelled dramatically right after *Return by Death* and with how frequently he died.
+Rem and Beatrice had told him before that the scent faded day by day, yet swelled dramatically right after *Return by Death*, and all the more so when he died frequently.
 
-And over the past half-day, Subaru had stacked up count after count of *Natsuki Subaru × 2* inside the Watchtower before being flung straight out here.
+And over the past half-day, Subaru had racked up one *Natsuki Subaru × 2* after another inside the Watchtower before being flung straight out here.
 
 Which meant—
 
@@ -322,7 +322,7 @@ After a string of hard-to-spot clues, finding one this obvious was a relief.
 
 “Thank goodness it was still there. If Rem spots these and covers them up, my leads will…”
 
-Go cold—Subaru stopped mid-sentence.
+Go cold, Subaru was about to say, but he stopped himself there.
 
 Returning to the tree he had just passed, he took another look at the trunk with the stripped bark. It was a thick, sturdy tree, and the peeled patch sat in a conspicuously visible spot.
 
@@ -400,17 +400,17 @@ Letting out a strangled “Gwoah!”, Subaru was knocked flying by Rem’s arm a
 
 Honestly, both the fact that she could move like that with legs that would not obey her and the fact that his own body had reflexively tried to catch her were completely outside Subaru’s calculations.
 
-“No matter how far I go, no matter how far, you simply will not leave me alone!”
+“No matter how far I go, no matter where, you simply will not leave me alone!”
 
 “W-wait, Rem, just listen to me…”
 
-“You keep repeating yourself!”
+“Enough already!”
 
 Caught across the face by her swinging arm, Subaru felt blood trickle from his nose. But Rem was too furious to listen to his bloodied plea.
 
 Sprawled low on the forest floor, she glared up at Subaru with blazing blue eyes.
 
-“Had you simply given up on us back there, I had no intention of doing anything further to you. And yet you kept chasing after us… Please stop!”
+“If you had simply given up on us back there, I would not have done anything further to you. And yet you kept chasing after us… Please stop!”
 
 “Hearing you put it that bluntly really hurts, you know…”
 
@@ -432,7 +432,7 @@ Measuring the distance between them inch by inch, he had to clear up her misunde
 
 Raising both hands in the air, Subaru showed her he had no intention of fighting.
 
-Even as he pleaded his case, however, the wariness in Rem’s eyes did not fade an inch. That was how powerfully the Witch’s Lingering Scent was cornering her, empty as she was.
+Even as he pleaded his case, however, the wariness in Rem’s eyes did not fade in the least. That was how powerfully the Witch’s Lingering Scent was cornering her, empty as she was.
 
 Honestly, anything to do with the Witches always landed him in a rotten situation.
 
@@ -468,7 +468,7 @@ At the reply that came back from Rem, Subaru hesitantly raised his head.
 
 The emotion in her voice was not what Subaru had hoped for. Yet it was different from what he had feared, too, and that left him bewildered.
 
-Rem’s voice was colored by a quiet anger, a fury hard to bear.
+Rem’s voice was colored by a quiet anger, a fury she could barely contain.
 
 “R-Rem…?”
 
@@ -478,7 +478,7 @@ Breaking off there, Rem pressed her lips tightly together.
 
 Subaru still could not grasp what was coming next, but her blue eyes flashed at him with hostility, as though she saw him as a villain she could never forgive.
 
-“Whatever reasons you may give, I cannot overlook the fact that you tried to abandon such a little girl. How can you ask me to trust someone so heartless and despicable?”
+“More than any of those reasons, what I cannot overlook is the fact that you tried to abandon such a little girl. How can you ask me to trust someone so heartless and despicable?”
 
 “—Ah.”
 
@@ -510,7 +510,7 @@ Whichever he chose, he could not see any of them changing the distrust burning i
 
 And it was already the consequence of Subaru’s actions, fixed in place by *Return by Death*.
 
-“—You have stopped speaking, have you not.”
+“—You have gone quiet, I see.”
 
 Seeing Subaru’s eyes darting about, his cheeks stiff, and no words coming from his mouth, Rem lost patience with him.
 

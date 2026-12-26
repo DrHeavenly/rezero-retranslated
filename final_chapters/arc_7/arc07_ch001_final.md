@@ -116,7 +116,7 @@ In that respect, what surprised Anastasia more was that Beatrice, who ought to h
 
 “—Bringing Subaru and Rem back. That’s why we need to act, right?”
 
-Knitting her brows dubiously, Anastasia had been about to press Beatrice when the one who cut in was Emilia, who was supporting Ram by the shoulder.
+Knitting her brows dubiously, Anastasia had been about to press Beatrice when someone cut her off: Emilia, who was supporting Ram by the shoulder.
 
 Emilia’s violet-blue eyes looked straight through her. Taken aback by the force in that gaze, Anastasia widened her eyes slightly and wet her lips with her tongue.
 
@@ -138,7 +138,7 @@ Letting out a weary breath, she lightly touched her own forehead—the spot wher
 
 At a remark all too typical of Ram, Beatrice flushed red and shouted back. Even so, this was Beatrice, Subaru’s contracted spirit. Her words carried weight too.
 
-In short, the survival of the two who had vanished had each been confirmed from a different angle.
+In short, the two who had vanished had each been confirmed alive, from different angles.
 
 “Subaru through the bond of Beatrice-sama’s contract, and Miss Rem through Lady Ram’s Synesthesia… Both are well worth believing in. And I, too, wish to place my hopes in them.”
 
@@ -234,7 +234,7 @@ Their current location was the Augria Sand Dunes at the far eastern edge of the 
 
 Having evidently reached the same thought, Julius voiced what Anastasia was thinking.
 
-The way their minds kept pace with each other was another reason Anastasia found him everything she could ask for in a knight. She winked and said, “Right, then.”
+The way their minds kept pace with each other was another reason Anastasia found him everything she could ask for in a knight. She winked and said, “That’s right.”
 
 “There’s some distance to cover, but if we can pick ’em up around there we could call the damage minimal. And yet the two of ’em look grim because… it’s even further south, isn’t it?”
 
@@ -268,13 +268,13 @@ His fine features framed eyes of jewel-bright yellow, which he gently lowered as
 
 “Regrettably, yes.”
 
-After turning various possibilities over in his mind, Julius’s conclusion was a single regretful phrase.
+Julius had turned various possibilities over in his mind, but his conclusion was a single regretful phrase.
 
-Anastasia could only reach the same conclusion. Trying to enter the Vollachian Empire head-on was impossible.
+Anastasia could only reach the same conclusion. If they meant to enter the Vollachian Empire, forcing their way in head-on was impossible.
 
 They would have to look for a back route, and even that would take time and connections.
 
-There was no quick fix. Thinking of the two, with no word on whether they were safe, Anastasia expected Emilia to be frantic—
+There was no quick fix. Anastasia expected Emilia to be frantic at the thought of the two, with no word on whether they were safe—
 
 “—Then we need to get moving right away. We have to get some blood from Volcanica and take it back to Priestella, and… take the captured Gluttony to the Capital, right?”
 
@@ -294,7 +294,7 @@ As if she had no intention of sitting idle for even a single second when it came
 
 “I see. …Then I’m sure Subaru will do whatever it takes, no matter how reckless, to protect Rem. So we don’t need to worry about Rem. I’m a little scared for Subaru, though.”
 
-Her trust in Subaru ran deep, and Anastasia agreed wholeheartedly with the equal measure of worry that came with it.
+Her trust in Subaru ran deep, but her worry ran just as deep, and on that point Anastasia agreed with her.
 
 Left to his own devices, Natsuki Subaru had lost his memories once in this very tower. That self-punishing boy had a bad habit of neglecting himself to protect the people precious to him.
 
@@ -318,7 +318,7 @@ It could not take in mana properly, which for a mage, say, would have been a fat
 
 When Anastasia clapped her hands, Emilia and the others nodded back at the signal.
 
-Their goal was to search for the missing Subaru and Rem, and to put together a search party for that purpose, they needed to return from the Pleiades Watchtower as quickly as possible.
+Their goal was to search for the missing Subaru and Rem, and in order to put together a search party for that purpose, they needed to return from the Pleiades Watchtower as quickly as possible.
 
 And on top of that, they had to fulfill part of their original purpose in coming to the tower.
 
@@ -374,7 +374,7 @@ How long had he longed for this moment? Thinking of all the days his heart had a
 
 Supported upright in the boy’s arms, gazing back at him from inches away, was a girl with bright blue hair.
 
-She blinked her large round eyes, and her lovely face showed a faint glimmer of intent. Sleepy-eyed would have been the fitting word for how she looked, and that description was not wrong.
+She blinked her large round eyes, and her lovely face showed a faint glimmer of will. Sleepy-eyed would have been the fitting word for how she looked, and that description was not wrong.
 
 In fact, she had only just awakened from a long, long sleep. If her head was not working clearly yet and it took her a moment to register reality, that was only natural.
 
@@ -590,7 +590,7 @@ Once more, he called her by her name.
 
 “————”
 
-Told softly, as if the name were being draped gently over her, Rem fell silent in undisguised bewilderment. Yet behind her lips he caught a glimpse of her red tongue as she moved it to repeat “Rem,” as if to try the name out.
+Told this softly, as if the name were being draped gently over her, Rem fell silent in undisguised bewilderment. Yet behind her lips he caught a glimpse of her red tongue as she moved it to repeat “Rem,” as if to try the name out.
 
 As though letting it sink in anew that it was her own name.
 
@@ -620,7 +620,7 @@ Just having Rem awake, breathing, and speaking to him was enough.
 
 He hardly asked for much, but now that Rem was awake, all Subaru wanted was for her to be alive and well. That was the flat honest truth, no exaggeration.
 
-Of course, they still had to solve the problem of her missing *Memories*, and back at the tower Emilia, Beatrice, and Ram must have been beside themselves with worry over Subaru and Rem after they were separated.
+Of course, they still had to solve the problem of her missing *Memories*, and back at the tower Emilia, Beatrice, Ram, and the others must have been beside themselves with worry over Subaru and Rem after they were separated.
 
 He wanted to reunite with them as soon as possible. —He wanted to bring Rem and Ram back together.
 
@@ -650,7 +650,7 @@ Depending on the situation, there was also a chance Ram could pinpoint Rem’s l
 
 “Next, we need to secure a water source. Whatever else we do, getting water comes first. Best move is probably picking a base camp and expanding our search radius from there. As for edible plants and fruit… man, learning that stuff from Clind-san really paid off. Thank goodness for Master…”
 
-In the course of teaching him parkour and how to handle a whip, Clind had drilled all sorts of practical skills and survival knowledge into him. There had been plenty of times Subaru had nearly cried uncle during the all-purpose butler’s grueling lessons, but because those lessons had stuck with him, he was not left directionless even in a fix like this.
+In the course of teaching him parkour and how to handle a whip, Clind had drilled all sorts of skills and knowledge into him. There had been plenty of times Subaru had nearly cried uncle during the all-purpose butler’s grueling lessons, but because those lessons had stuck with him, he was not left directionless even in a fix like this.
 
 At any rate—
 
@@ -770,7 +770,7 @@ With that resolve, Subaru ignored Louis sprawled on the ground and started towar
 
 It was a terribly cold, parched voice.
 
-At that tone whispered right beside him—practically against his ear—Subaru let out a small “Eh.” Before he could react any further, however, slender arms locked tight around his throat.
+At that voice whispering right beside him—practically against his ear—Subaru let out a small “Eh.” Before he could react any further, however, slender arms locked tight around his throat.
 
 —Rem, riding on his back, was choking him from behind.
 
@@ -814,7 +814,7 @@ Slowly, ever so slowly, Subaru’s consciousness sank into the dark abyss.
 
 Anything but being killed by Rem like this. He screamed it with everything he had.
 
-The voice never became a voice.
+His scream never became a sound.
 
 ***
 
@@ -882,7 +882,7 @@ Picturing Rem fleeing desperately through the woods with legs that would not obe
 
 Pushing through the woods over soft soil and tall grass, Subaru called out at the top of his lungs. Of course, there was a real chance his shouting would only alarm Rem and Louis and drive them farther away.
 
-Even so, it beat wandering silently through the trees with no leads and nothing to go on.
+Even so, it beat wandering on and on through the trees with no leads and nothing to go on.
 
 Above all, unless he kept doing something he could tell himself was part of looking for Rem, he felt as though his chest would burst with guilt and self-loathing.
 

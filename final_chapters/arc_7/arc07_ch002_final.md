@@ -66,7 +66,7 @@ When she averted her eyes and fell awkwardly silent, Subaru’s voice pitched up
 
 “That’s way too scary! Isn’t there some way to deal with it!?”
 
-“That is where Betty comes in, in fact. Fortunately, Betty formed a contract with you… with Subaru, binding our very existences together soul to soul, I suppose. As told to you before, Betty is a little different from other spirits and needs to take mana from another person, in fact. Which means…”
+“That is where Betty comes in, in fact. Fortunately, Betty formed a contract with you… with Subaru, binding our very existences together soul to soul, I suppose. As already explained, Betty is a little different from other spirits and needs to take mana from another person, in fact. Which means…”
 
 “—You’ll take care of the mana building up inside me!”
 
@@ -104,7 +104,7 @@ Only natural. After all, that tremendous shot had punched clean through his ches
 
 “I d-died… didn’t I?”
 
-A cold shudder ran through Subaru’s blood as the ground beneath his feet felt ready to give way.
+A shudder ran through Subaru as the ground beneath his feet felt ready to give way, and his blood went cold.
 
 In terms of elapsed time, barely ten-odd minutes had passed since the black shadow had swallowed them in the Pleiades Watchtower and flung them out here—and in just that brief span, Subaru had lost his life.
 
@@ -130,7 +130,7 @@ Granted, some faint, fleeting hope had lingered that if he had been sent back to
 
 “Am I an idiot? No, I really am an idiot.”
 
-If he was going to cling to regrets like that, he should have made more time for her while they still had time to talk, room to touch, and a chance to hear everything she felt.
+If he was going to cling to regrets like that, he should have made more time for her while they still had time to talk, the freedom to be close, and a chance to hear everything she felt.
 
 Having failed to do that, Natsuki Subaru had no right to lament it now.
 
@@ -146,7 +146,7 @@ The odds were high that she would be even less willing to hear him out than befo
 
 “Besides, the one who killed me is out there. …Surely Rem wasn’t the one who fired that arrow.”
 
-While it was conceivable that Rem might attack Subaru at worst, he could not imagine her putting together the tools for it in so short a time.
+At worst, it was conceivable that Rem might attack Subaru, but he could not imagine her putting together the tools for it in so short a time.
 
 Much less a bow and arrows, which were hardly things one could get hold of easily or quickly.
 
@@ -214,13 +214,13 @@ Put simply, the ally radar was powered on, but nothing was showing up on the scr
 
 Now more than ever, he bitterly regretted how badly his exchange with Rem had gone.
 
-So long as Subaru was cloaked in the Witch’s Lingering Scent, he had no idea what words could possibly have won Rem’s trust. Even so, even as a lie, Subaru back there could never have brought himself to say he would protect Louis or bring her along.
+So long as Subaru was cloaked in the Witch’s Lingering Scent, he had no idea what words could possibly have won Rem’s trust. Still, at that moment he could never have brought himself to say, even as a lie, that he would protect Louis or bring her along.
 
 “Damn it, dammit… why does it have to be like this…! Rem finally, finally woke up, so why do Rem and I have to…”
 
 Why did they have to play a game of tag like this?
 
-He had longed for the day she would stand up and move freely on her own two feet, yet now that she was actually moving again, Subaru could not help cursing the way it had happened.
+He had longed for the day she would stand up and move freely on her own two feet, yet now that she was actually moving again, Subaru could not help but curse it.
 
 When he asked himself whom he ought to hate for bringing this about, nothing welled up inside him but fury toward the Sin Archbishops of Gluttony, Louis included.
 
@@ -312,7 +312,7 @@ Even so—
 
 Given how densely packed the trees of this jungle were, he badly wanted a tool to help him push through. Unfortunately, the only thing Subaru had on him was his trusty whip—the Guiltywhip, crafted from the materials of a formidable foe.
 
-His outfit geared for crossing the sand sea was proving modestly useful in the jungle too, yet having even one blade to cut a path through the trees would make a world of difference.
+His outfit geared for crossing the sea of sand was proving modestly useful in the jungle too, yet having even one blade to cut a path through the trees would make a world of difference.
 
 So if he could get his hands on even a single serviceable tool from this camp, it would change his prospects dramatically.
 
@@ -352,7 +352,7 @@ Even so,
 
 As Subaru cursed his own misfortune, the voice behind him was pitiless.
 
-Just as the man said, one false move would send Subaru’s head flying on the spot. Feeling the unmistakable pressure guaranteeing that it was no bluff, Subaru racked his brains for a way out.
+Just as the voice said, one false move would send Subaru’s head flying on the spot. Feeling the unmistakable pressure guaranteeing that it was no bluff, Subaru racked his brains for a way out.
 
 Judging by the voice, his captor was a man.
 
@@ -404,7 +404,7 @@ Then, taking a good look at the man who had gotten the drop on him—
 
 “…Seriously?”
 
-—He found himself face-to-face with the man who had wrapped rags around his face to hide it.
+—He found himself face-to-face with a man whose face was hidden behind a wrapping of rags.
 
 ***
 
@@ -462,7 +462,7 @@ Measured against Reinhard, Garfiel, Wilhelm, or Julius, whom Subaru knew firstha
 
 “Which rules out the theory that you zipped in from outside my perception. Meaning either you teleported right behind me, or else…”
 
-“Or else I used Concealment to render myself unseen.”
+“Or else I used Concealment to render myself unseen, is that it?”
 
 “—Hk!?”
 
@@ -596,7 +596,7 @@ It was a reference that would mean nothing to the masked man, but Subaru said it
 
 In point of fact, the masked man’s deduction made complete sense. Looking back on it now, the trail left across the grass had been far too, well, “obvious.”
 
-Among wild foxes and rabbits, there were animals that deliberately left tracks before leaping into a thicket partway along to throw predators off the scent.
+Some wild foxes and rabbits would deliberately leave tracks, then leap into a thicket partway along to throw predators off the scent.
 
 What if the trail Rem had left across the grass was the exact same trick—a cunning trap laid to deceive Subaru?
 
@@ -678,7 +678,7 @@ Which meant—
 
 “I’m finally on your tail, Rem…!”
 
-He’d just said exactly the sort of thing that put him on the fast track to villainy, just as he’d worried earlier, and now he went after the fresh tracks as hard as he could, using them to guide him. Just like before, the marks led intermittently to the forest’s edge—except here, a snapped branch at the entrance and footprints pressed into the mud could not be disguised.
+Having uttered exactly the sort of line he had worried about earlier, one that put him squarely on the fast track to villainy, Subaru went after the fresh tracks as hard as he could, using them as his new guide. Just like before, the marks led intermittently to the forest’s edge—except here, a snapped branch at the entrance and footprints pressed into the mud could not be disguised.
 
 “Found it! Now I can—”
 
@@ -694,7 +694,7 @@ Right beneath Subaru’s feet as he focused on the muddy tracks, a knotted vine 
 
 Struck broadside by a branch as thick as his own arm, Subaru was hurled through the air. He rolled through the mud with a groan, and for a while the impact left him unable to get back up.
 
-His vision flickered in and out. Blindsided by an ambush he had never seen coming, Subaru’s consciousness whirled and flashed with pain and shock like the rotating light on a patrol car.
+His vision flickered in and out. He had been blindsided by an ambush he had never seen coming, and his consciousness whirled and flashed with pain and shock like the rotating light on a patrol car.
 
 “Th-that just now… don’t tell me…”
 

@@ -1,0 +1,681 @@
+{
+ "agent": "Claude Opus 5.6",
+ "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+ "edits": [
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 59,
+   "findings": [
+    "The sentence splices 'had been about to press Beatrice when' onto a 'the one who... was' cleft, which makes a careful reader stumble."
+   ],
+   "before": "Knitting her brows dubiously, Anastasia had been about to press Beatrice when the one who cut in was Emilia, who was supporting Ram by the shoulder.",
+   "after": "Knitting her brows dubiously, Anastasia had been about to press Beatrice when someone cut her off: Emilia, who was supporting Ram by the shoulder."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 70,
+   "findings": [
+    "\"Each\" has no plural subject to attach to (\"the survival ... had each been confirmed\"), so the sentence is ungrammatical."
+   ],
+   "before": "In short, the survival of the two who had vanished had each been confirmed from a different angle.",
+   "after": "In short, the two who had vanished had each been confirmed alive, from different angles."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 118,
+   "findings": [
+    "そうやね is Anastasia agreeing that Julius has voiced her thought ('That's right'), whereas 'Right, then' sounds like moving on to new business."
+   ],
+   "before": "The way their minds kept pace with each other was another reason Anastasia found him everything she could ask for in a knight. She winked and said, “Right, then.”",
+   "after": "The way their minds kept pace with each other was another reason Anastasia found him everything she could ask for in a knight. She winked and said, “That’s right.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 135,
+   "findings": [
+    "Dangling modifier: the conclusion, not Julius, is made to do the thinking."
+   ],
+   "before": "After turning various possibilities over in his mind, Julius’s conclusion was a single regretful phrase.",
+   "after": "Julius had turned various possibilities over in his mind, but his conclusion was a single regretful phrase."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 136,
+   "findings": [
+    "Saying that 'trying' was impossible is illogical; the source says that if they meant to enter, breaking through from the front was impossible."
+   ],
+   "before": "Anastasia could only reach the same conclusion. Trying to enter the Vollachian Empire head-on was impossible.",
+   "after": "Anastasia could only reach the same conclusion. If they meant to enter the Vollachian Empire, forcing their way in head-on was impossible."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 138,
+   "findings": [
+    "In 安否不明の二人のことを思い、さぞエミリアは焦るだろうと it is Emilia who would be frantic from thinking of the two; the English makes Anastasia the one thinking of them."
+   ],
+   "before": "There was no quick fix. Thinking of the two, with no word on whether they were safe, Anastasia expected Emilia to be frantic—",
+   "after": "There was no quick fix. Anastasia expected Emilia to be frantic at the thought of the two, with no word on whether they were safe—"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 148,
+   "findings": [
+    "'Agreed wholeheartedly with the equal measure of worry' is translation-like, and 'wholeheartedly' is not in the source."
+   ],
+   "before": "Her trust in Subaru ran deep, and Anastasia agreed wholeheartedly with the equal measure of worry that came with it.",
+   "after": "Her trust in Subaru ran deep, but her worry ran just as deep, and on that point Anastasia agreed with her."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 160,
+   "findings": [
+    "The \"to search ..., and to put together ...\" sequence reads as two parallel goals until the main clause arrives, forcing the reader to back up."
+   ],
+   "before": "Their goal was to search for the missing Subaru and Rem, and to put together a search party for that purpose, they needed to return from the Pleiades Watchtower as quickly as possible.",
+   "after": "Their goal was to search for the missing Subaru and Rem, and in order to put together a search party for that purpose, they needed to return from the Pleiades Watchtower as quickly as possible."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 188,
+   "findings": [
+    "薄弱な意思の兆し is a faint sign of will or consciousness returning, while 'intent' reads as if she had a purpose in mind."
+   ],
+   "before": "She blinked her large round eyes, and her lovely face showed a faint glimmer of intent. Sleepy-eyed would have been the fitting word for how she looked, and that description was not wrong.",
+   "after": "She blinked her large round eyes, and her lovely face showed a faint glimmer of will. Sleepy-eyed would have been the fitting word for how she looked, and that description was not wrong."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 296,
+   "findings": [
+    "'Told softly' with no object is unidiomatic and makes the reader stumble."
+   ],
+   "before": "Told softly, as if the name were being draped gently over her, Rem fell silent in undisguised bewilderment. Yet behind her lips he caught a glimpse of her red tongue as she moved it to repeat “Rem,” as if to try the name out.",
+   "after": "Told this softly, as if the name were being draped gently over her, Rem fell silent in undisguised bewilderment. Yet behind her lips he caught a glimpse of her red tongue as she moved it to repeat “Rem,” as if to try the name out."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 311,
+   "findings": [
+    "The たち in エミリアやベアトリス、ラムたち (the others left at the tower) is dropped, limiting the worried party to three people."
+   ],
+   "before": "Of course, they still had to solve the problem of her missing *Memories*, and back at the tower Emilia, Beatrice, and Ram must have been beside themselves with worry over Subaru and Rem after they were separated.",
+   "after": "Of course, they still had to solve the problem of her missing *Memories*, and back at the tower Emilia, Beatrice, Ram, and the others must have been beside themselves with worry over Subaru and Rem after they were separated."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 326,
+   "findings": [
+    "The source says only various skills and knowledge; 'practical' and 'survival' are added."
+   ],
+   "before": "In the course of teaching him parkour and how to handle a whip, Clind had drilled all sorts of practical skills and survival knowledge into him. There had been plenty of times Subaru had nearly cried uncle during the all-purpose butler’s grueling lessons, but because those lessons had stuck with him, he was not left directionless even in a fix like this.",
+   "after": "In the course of teaching him parkour and how to handle a whip, Clind had drilled all sorts of skills and knowledge into him. There had been plenty of times Subaru had nearly cried uncle during the all-purpose butler’s grueling lessons, but because those lessons had stuck with him, he was not left directionless even in a fix like this."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 386,
+   "findings": [
+    "A tone is not whispered; 声音 here is the voice itself."
+   ],
+   "before": "At that tone whispered right beside him—practically against his ear—Subaru let out a small “Eh.” Before he could react any further, however, slender arms locked tight around his throat.",
+   "after": "At that voice whispering right beside him—practically against his ear—Subaru let out a small “Eh.” Before he could react any further, however, slender arms locked tight around his throat."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 408,
+   "findings": [
+    "'The voice never became a voice' is a literal calque that reads as nonsense on first pass."
+   ],
+   "before": "The voice never became a voice.",
+   "after": "His scream never became a sound."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch001_final.md",
+   "block": 442,
+   "findings": [
+    "\"Silently\" is not in the Japanese, which says only wandering on with no leads and nothing to rely on."
+   ],
+   "before": "Even so, it beat wandering silently through the trees with no leads and nothing to go on.",
+   "after": "Even so, it beat wandering on and on through the trees with no leads and nothing to go on."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 34,
+   "findings": [
+    "話した通り is Beatrice saying \"as I told you\"; the passive \"As told to you before\" is ungainly and translation-like."
+   ],
+   "before": "“That is where Betty comes in, in fact. Fortunately, Betty formed a contract with you… with Subaru, binding our very existences together soul to soul, I suppose. As told to you before, Betty is a little different from other spirits and needs to take mana from another person, in fact. Which means…”",
+   "after": "“That is where Betty comes in, in fact. Fortunately, Betty formed a contract with you… with Subaru, binding our very existences together soul to soul, I suppose. As already explained, Betty is a little different from other spirits and needs to take mana from another person, in fact. Which means…”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 53,
+   "findings": [
+    "A shudder does not run through blood; the Japanese has a shudder and then his blood running cold."
+   ],
+   "before": "A cold shudder ran through Subaru’s blood as the ground beneath his feet felt ready to give way.",
+   "after": "A shudder ran through Subaru as the ground beneath his feet felt ready to give way, and his blood went cold."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 66,
+   "findings": [
+    "“Room to touch” is a literal carry-over of 触れ合う余裕 (freedom to be close to each other) and reads as physically odd."
+   ],
+   "before": "If he was going to cling to regrets like that, he should have made more time for her while they still had time to talk, room to touch, and a chance to hear everything she felt.",
+   "after": "If he was going to cling to regrets like that, he should have made more time for her while they still had time to talk, the freedom to be close, and a chance to hear everything she felt."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 74,
+   "findings": [
+    "“At worst” (最悪) is stranded at the end of the clause, where it seems to modify the attack rather than the scenario."
+   ],
+   "before": "While it was conceivable that Rem might attack Subaru at worst, he could not imagine her putting together the tools for it in so short a time.",
+   "after": "At worst, it was conceivable that Rem might attack Subaru, but he could not imagine her putting together the tools for it in so short a time."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 108,
+   "findings": [
+    "The stacked “Even so, even” and “Subaru back there” (あのときのスバル) make the sentence stumble."
+   ],
+   "before": "So long as Subaru was cloaked in the Witch’s Lingering Scent, he had no idea what words could possibly have won Rem’s trust. Even so, even as a lie, Subaru back there could never have brought himself to say he would protect Louis or bring her along.",
+   "after": "So long as Subaru was cloaked in the Witch’s Lingering Scent, he had no idea what words could possibly have won Rem’s trust. Still, at that moment he could never have brought himself to say, even as a lie, that he would protect Louis or bring her along."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 111,
+   "findings": [
+    "それ refers to her actually being up and moving; the Japanese says he cannot help cursing that very thing, and “the way it had happened” softens the irony."
+   ],
+   "before": "He had longed for the day she would stand up and move freely on her own two feet, yet now that she was actually moving again, Subaru could not help cursing the way it had happened.",
+   "after": "He had longed for the day she would stand up and move freely on her own two feet, yet now that she was actually moving again, Subaru could not help but curse it."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 157,
+   "findings": [
+    "砂海 is settled as “sea of sand” for Arcs 7–10."
+   ],
+   "before": "His outfit geared for crossing the sand sea was proving modestly useful in the jungle too, yet having even one blade to cut a path through the trees would make a world of difference.",
+   "after": "His outfit geared for crossing the sea of sand was proving modestly useful in the jungle too, yet having even one blade to cut a path through the trees would make a world of difference."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 177,
+   "findings": [
+    "The next paragraph has Subaru deduce from the voice that his captor is a man; the Japanese says only 相手 here, so “the man” gives the deduction away early."
+   ],
+   "before": "Just as the man said, one false move would send Subaru’s head flying on the spot. Feeling the unmistakable pressure guaranteeing that it was no bluff, Subaru racked his brains for a way out.",
+   "after": "Just as the voice said, one false move would send Subaru’s head flying on the spot. Feeling the unmistakable pressure guaranteeing that it was no bluff, Subaru racked his brains for a way out."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 203,
+   "findings": [
+    "The definite article treats a newly seen stranger as already known, and \"wrapped rags around his face to hide it\" is clumsy."
+   ],
+   "before": "—He found himself face-to-face with the man who had wrapped rags around his face to hide it.",
+   "after": "—He found himself face-to-face with a man whose face was hidden behind a wrapping of rags."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 232,
+   "findings": [
+    "The masked man is completing Subaru's deduction as one of two alternatives (のどちらかというわけか, \"so it is one or the other\"), but the English drops that and turns it into a flat admission."
+   ],
+   "before": "“Or else I used Concealment to render myself unseen.”",
+   "after": "“Or else I used Concealment to render myself unseen, is that it?”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 299,
+   "findings": [
+    "“Among … there were animals that” copies the Japanese …には…ものがいる structure and reads as translated."
+   ],
+   "before": "Among wild foxes and rabbits, there were animals that deliberately left tracks before leaping into a thicket partway along to throw predators off the scent.",
+   "after": "Some wild foxes and rabbits would deliberately leave tracks, then leap into a thicket partway along to throw predators off the scent."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 340,
+   "findings": [
+    "The sentence is overloaded, with “just … just as … Just like” and narration contractions, and is hard to follow."
+   ],
+   "before": "He’d just said exactly the sort of thing that put him on the fast track to villainy, just as he’d worried earlier, and now he went after the fresh tracks as hard as he could, using them to guide him. Just like before, the marks led intermittently to the forest’s edge—except here, a snapped branch at the entrance and footprints pressed into the mud could not be disguised.",
+   "after": "Having uttered exactly the sort of line he had worried about earlier, one that put him squarely on the fast track to villainy, Subaru went after the fresh tracks as hard as he could, using them as his new guide. Just like before, the marks led intermittently to the forest’s edge—except here, a snapped branch at the entrance and footprints pressed into the mud could not be disguised."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch002_final.md",
+   "block": 348,
+   "findings": [
+    "Dangling modifier: it is Subaru, not his consciousness, who was blindsided."
+   ],
+   "before": "His vision flickered in and out. Blindsided by an ambush he had never seen coming, Subaru’s consciousness whirled and flashed with pain and shock like the rotating light on a patrol car.",
+   "after": "His vision flickered in and out. He had been blindsided by an ambush he had never seen coming, and his consciousness whirled and flashed with pain and shock like the rotating light on a patrol car."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 39,
+   "findings": [
+    "マットの裏 follows ベッドの足 and is the underside of the bed's mattress; \"mat\" suggests a floor mat."
+   ],
+   "before": "“Let’s see. First, the window sashes haven’t been wiped properly at all, so let’s redo those. For the top of the shelf, please don’t just reach up on tiptoe—use a stepstool and wipe it down thoroughly. As you just saw, behind the shelf doesn’t need doing every day, but if you neglect it too long it turns into a real mess. And then there are the bed legs and the underside of the mat…”",
+   "after": "“Let’s see. First, the window sashes haven’t been wiped properly at all, so let’s redo those. For the top of the shelf, please don’t just reach up on tiptoe—use a stepstool and wipe it down thoroughly. As you just saw, behind the shelf doesn’t need doing every day, but if you neglect it too long it turns into a real mess. And then there are the bed legs and the underside of the mattress…”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 50,
+   "findings": [
+    "\"Because X, and that's part of her charm\" is broken syntax; the Japanese says that the way the brazen attitude suits her is itself part of her charm."
+   ],
+   "before": "“Because that brazen attitude suits Nee-sama so well, and that’s part of her charm.”",
+   "after": "“After all, it’s part of Nee-sama’s charm that such a brazen attitude suits her so well.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 102,
+   "findings": [
+    "The trailing っ of クソ……っ has been turned into a separate spoken \"Hk.\", which reads as a stray word."
+   ],
+   "before": "“Damn it… Hk.”",
+   "after": "“Damn it…!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 104,
+   "findings": [
+    "\"given the connection to that vile Sin Archbishop\" does not say whose connection it is; 関係 here is Subaru's own hostile history with her."
+   ],
+   "before": "How could it not? The fact that Louis’s presence was inadvertently helping him was hardly something he could be glad about without reservation, given the connection to that vile Sin Archbishop.",
+   "after": "How could it not? The fact that Louis’s presence was inadvertently helping him was hardly something he could be glad about without reservation, given his history with that vile Sin Archbishop."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 120,
+   "findings": [
+    "\"Them\" has no antecedent in this paragraph or the one before; the Japanese just says they would weave the story together."
+   ],
+   "before": "Rem would wake up remembering everything, be surprised at how much time had passed, yet go on weaving the story of what came next together with them. That would have been enough.",
+   "after": "Rem would wake up remembering everything, be surprised at how much time had passed, yet go on weaving the story of what came next together with everyone. That would have been enough."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 125,
+   "findings": [
+    "\"Clenched his molars\" is a calque of 奥歯を噛みしめて; one does not clench molars in English."
+   ],
+   "before": "Subaru clenched his molars and slapped both cheeks hard with both hands.",
+   "after": "Gritting his teeth, Subaru slapped both cheeks hard with both hands."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 141,
+   "findings": [
+    "\"Put ... into putting\" is a clumsy repetition that makes the reader stumble."
+   ],
+   "before": "Otherwise, there would have been no reason to lay this many traps. She would have rigged a few early on just in case and put everything else into putting distance between them.",
+   "after": "Otherwise, there would have been no reason to lay this many traps. She would have rigged a few early on just in case and then focused on getting away."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 145,
+   "findings": [
+    "\"swelled dramatically right after Return by Death and with how frequently he died\" joins two clauses that do not fit together grammatically."
+   ],
+   "before": "Rem and Beatrice had told him before that the scent faded day by day, yet swelled dramatically right after *Return by Death* and with how frequently he died.",
+   "after": "Rem and Beatrice had told him before that the scent faded day by day, yet swelled dramatically right after *Return by Death*, and all the more so when he died frequently."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 146,
+   "findings": [
+    "\"Stacked up count after count of\" is a word-for-word rendering of 回数を重ね and reads oddly."
+   ],
+   "before": "And over the past half-day, Subaru had stacked up count after count of *Natsuki Subaru × 2* inside the Watchtower before being flung straight out here.",
+   "after": "And over the past half-day, Subaru had racked up one *Natsuki Subaru × 2* after another inside the Watchtower before being flung straight out here."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 162,
+   "findings": [
+    "The paragraph opens with a bare \"Go cold\" that reads as an imperative and does not connect to the narration."
+   ],
+   "before": "Go cold—Subaru stopped mid-sentence.",
+   "after": "Go cold, Subaru was about to say, but he stopped himself there."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 201,
+   "findings": [
+    "\"No matter how far I go, no matter how far\" is a word-by-word copy of どこまでもどこまでも and reads as broken English; しつこい人 (\"persistent person\") is also flattened."
+   ],
+   "before": "“No matter how far I go, no matter how far, you simply will not leave me alone!”",
+   "after": "“No matter how far I go, no matter where, you simply will not leave me alone!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 203,
+   "findings": [
+    "くどいです here is an angry \"enough already\"; Subaru has only just begun to ask her to listen, so \"You keep repeating yourself\" does not fit."
+   ],
+   "before": "“You keep repeating yourself!”",
+   "after": "“Enough already!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 206,
+   "findings": [
+    "The conditional \"Had you given up\" cannot govern \"I had no intention\", so the sentence is ungrammatical."
+   ],
+   "before": "“Had you simply given up on us back there, I had no intention of doing anything further to you. And yet you kept chasing after us… Please stop!”",
+   "after": "“If you had simply given up on us back there, I would not have done anything further to you. And yet you kept chasing after us… Please stop!”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 217,
+   "findings": [
+    "Wariness cannot \"fade an inch\"; the idiom goes with movement, not fading."
+   ],
+   "before": "Even as he pleaded his case, however, the wariness in Rem’s eyes did not fade an inch. That was how powerfully the Witch’s Lingering Scent was cornering her, empty as she was.",
+   "after": "Even as he pleaded his case, however, the wariness in Rem’s eyes did not fade in the least. That was how powerfully the Witch’s Lingering Scent was cornering her, empty as she was."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 235,
+   "findings": [
+    "\"a fury hard to bear\" is a literal copy of 堪え難い怒気 and leaves it unclear who is bearing it; it means anger Rem could hardly hold in."
+   ],
+   "before": "Rem’s voice was colored by a quiet anger, a fury hard to bear.",
+   "after": "Rem’s voice was colored by a quiet anger, a fury she could barely contain."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 240,
+   "findings": [
+    "その、どんな理由よりも compares with the reasons Rem has just listed (the pursuit and the stench): his abandoning the girl outweighs them all. \"Whatever reasons you may give\" turns it into excuses offered by Subaru."
+   ],
+   "before": "“Whatever reasons you may give, I cannot overlook the fact that you tried to abandon such a little girl. How can you ask me to trust someone so heartless and despicable?”",
+   "after": "“More than any of those reasons, what I cannot overlook is the fact that you tried to abandon such a little girl. How can you ask me to trust someone so heartless and despicable?”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch003_final.md",
+   "block": 256,
+   "findings": [
+    "\"You have stopped speaking, have you not.\" is stilted and puts a full stop on a tag question; 何も言わなくなりましたね is a plain observation that he has gone silent."
+   ],
+   "before": "“—You have stopped speaking, have you not.”",
+   "after": "“—You have gone quiet, I see.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 12,
+   "findings": [
+    "「そう、クリンドと呼ばれた」 means \"thus addressed as Clind\"; the English reads そう as a free-standing \"Yes,\" that answers nothing."
+   ],
+   "before": "Yes, the young man called Clind silently turned his gaze to the side. A tall woman came abruptly into view, walking toward them with heavy strides.",
+   "after": "Addressed as Clind, the young man silently turned his gaze to the side. A tall woman came abruptly into view, walking toward them with heavy strides."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 54,
+   "findings": [
+    "The conditional 果たせなくては ('unless you achieve this, it is meaningless') is lost, leaving 'Meaningless' dangling against a plain command."
+   ],
+   "before": "“Strike where you aim, snare what you aim for, and produce the result you aim for. Rather than relying on sword or spear, you must realize the true worth of having chosen the whip. Meaningless.”",
+   "after": "“Strike where you aim, snare what you aim for, and produce the result you aim for. You must realize the true worth of having chosen the whip rather than relying on sword or spear. Otherwise, meaningless.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 117,
+   "findings": [
+    "The inserted 'having pitched forward first' splits the two actions and garbles the sentence."
+   ],
+   "before": "Hauling her body up against his chest, he let himself fall backward this time, having pitched forward first, then rolled hard across the ground with Rem locked in his arms.",
+   "after": "Having pitched forward the first time, he now hauled her body up against his chest and threw himself backward, rolling hard across the ground with Rem locked in his arms."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 154,
+   "findings": [
+    "草原 is a grassland or meadow, not a clearing in a forest."
+   ],
+   "before": "The details were still hazy, and Subaru had no idea how they had been sent here from the Pleiades Watchtower. He couldn’t rule out the possibility that they’d streaked across the sky like a shooting star before crash-landing in that clearing.",
+   "after": "The details were still hazy, and Subaru had no idea how they had been sent here from the Pleiades Watchtower. He couldn’t rule out the possibility that they’d streaked across the sky like a shooting star before crash-landing in that grassland."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 156,
+   "findings": [
+    "あの場 refers back to the 草原 (grassland) of paragraph 154, not a clearing."
+   ],
+   "before": "“Maybe they’re targeting suspicious outsiders who dropped into that clearing…”",
+   "after": "“Maybe they’re targeting suspicious outsiders who dropped into that grassland…”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 166,
+   "findings": [
+    "The comparison is mismatched: it contrasts a rifle with an archer, where the Japanese contrasts the gun with the bow."
+   ],
+   "before": "Unlike a rifle where all you had to do was pull a trigger, an archer had to nock an arrow and keep the bowstring drawn. Even for the superhumanly strong denizens of this world, there had to be a limit.",
+   "after": "Unlike with a rifle, where all you had to do was pull a trigger, an archer had to nock an arrow and keep the bowstring drawn. Even for the superhumanly strong denizens of this world, there had to be a limit."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 180,
+   "findings": [
+    "話は早い means matters become simple to settle; \"made things much faster\" is a literal carry-over that does not say this in English."
+   ],
+   "before": "If she was willing to call a temporary truce and sheathe her hostility for the moment, that made things much faster.",
+   "after": "If she was willing to call a temporary truce and sheathe her hostility for the moment, that made things much simpler."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 185,
+   "findings": [
+    "The Japanese says 森 (forest), as everywhere else in the chapter; \"jungle\" changes the setting and is inconsistent with the surrounding text."
+   ],
+   "before": "When he weighed which of the two had better odds of succeeding, Subaru thought the latter was probably his best bet. No matter how masterly a bowman their foe was, this was a dense jungle packed with trees, and Subaru would account for incoming arrows as he moved. The archer would have a hard time putting an arrow through him.",
+   "after": "When he weighed which of the two had better odds of succeeding, Subaru thought the latter was probably his best bet. No matter how masterly a bowman their foe was, this was a forest thick with trees, and Subaru would account for incoming arrows as he moved. The archer would have a hard time putting an arrow through him."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 205,
+   "findings": [
+    "\"If I were to do that, I would sooner die\" is illogical; そんなことをするぐらいなら means \"rather than do something like that\"."
+   ],
+   "before": "“I do not even know who I am, yet if I were to do something like that, I would sooner bite through my own tongue and die.”",
+   "after": "“I do not even know who I am, yet I would sooner bite through my own tongue and die than do something like that.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 230,
+   "findings": [
+    "The comparison is mismatched: it contrasts a gun with an archer."
+   ],
+   "before": "No matter how confident the Hunter was in their marksmanship, there was a limit to how fast a bow could fire. Unlike a gun, an archer had to nock the next arrow, draw the string, and take aim.",
+   "after": "No matter how confident the Hunter was in their marksmanship, there was a limit to how fast a bow could fire. Unlike with a gun, an archer had to nock the next arrow, draw the string, and take aim."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 275,
+   "findings": [
+    "こんな ('a forest like this one') is dropped, turning the remark about their present surroundings into a generic statement."
+   ],
+   "before": "And a dark forest that few people passed through was the perfect place for Witchbeasts to live.",
+   "after": "And a dark, little-traveled forest like this one was the perfect place for Witchbeasts to live."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 280,
+   "findings": [
+    "The opening phrase dangles: grammatically it is the thought, not Subaru, that is watching."
+   ],
+   "before": "As if watching it happen to someone else, that detached thought floated across his mind.",
+   "after": "The thought floated across his mind with a strange detachment, as if all this were happening to someone else."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 69,
+   "findings": [
+    "当然だが applies to growing up (it is only natural, since time cannot be stopped) and is set against 尊い; the English attaches 'of course' to time not stopping and loses the 'natural, but still precious' contrast."
+   ],
+   "before": "You could not stop the passage of time, of course, and watching someone grow up was a precious thing.",
+   "after": "Growing up was only natural, since no one could stop the passage of time, but it was a precious thing all the same."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 79,
+   "findings": [
+    "今日の日記 names the diary, but the English drops it, so \"today’s entry\" has no referent when the next line asks about a diary."
+   ],
+   "before": "“…Yes, I understand. I’ll make sure to write it down in today’s entry.”",
+   "after": "“…Yes, I understand. I’ll make sure to write it down in today’s diary entry.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 163,
+   "findings": [
+    "Dangling participle: the grammatical subject doing the running is the feeling, not Subaru."
+   ],
+   "before": "Running through the forest with Rem in his arms like this, an oddly nostalgic feeling flashed across Subaru’s mind despite the crisis. He had run through a forest pursued by Witchbeasts once before, too.",
+   "after": "As Subaru ran through the forest with Rem in his arms like this, an oddly nostalgic feeling flashed across his mind despite the crisis. He had run through a forest pursued by Witchbeasts once before, too."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 183,
+   "findings": [
+    "The cliff has not been mentioned before, so the definite article makes the reader look back for one."
+   ],
+   "before": "And no wonder. The sound was coming from a great river. What was more, the river was flowing at the foot of the cliff, nearly ten meters below them.",
+   "after": "And no wonder. The sound was coming from a great river. What was more, the river was flowing at the foot of a cliff, nearly ten meters below them."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 191,
+   "findings": [
+    "The sentence is convoluted and unclear; the Japanese says it sounded like the serpent's cry, carrying some kind of emotion."
+   ],
+   "before": "There was some feeling in what sounded like the giant serpent’s cry. Whether it meant victory or defeat, whichever of the two had survived would come for Subaru and the others.",
+   "after": "It sounded like the giant serpent’s cry, charged with some emotion or other. Whether it meant victory or defeat, whichever of the two had survived would come for Subaru and the others."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 215,
+   "findings": [
+    "とかく means 'at any rate' or 'all too often', not 'more than anything'; the Japanese does not rank this annoyance above all others."
+   ],
+   "before": "More than anything, it galled him how Louis kept ending up wedged right in the middle of everything between him and Rem.",
+   "after": "At any rate, it galled him how Louis always ended up wedged right in the middle of everything between him and Rem."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 274,
+   "findings": [
+    "The Japanese only says he coughs; 'doubling over' is added and clashes with the scene, since he is still in the river hanging from a branch."
+   ],
+   "before": "Doubling over in a fit of coughing, he retched up a torrent of river water from his stomach.",
+   "after": "Coughing hard, he retched up a torrent of river water from his stomach."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 303,
+   "findings": [
+    "The same 靴 is a \"shoe\" here and a \"boot\" in paragraphs 305 and 308."
+   ],
+   "before": "There was the taste of dirt and grass and the feel of something big and hard against his teeth—he guessed at once that it was a shoe.",
+   "after": "There was the taste of dirt and grass and the feel of something big and hard against his teeth—he guessed at once that it was a boot."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 316,
+   "findings": [
+    "蹲る here is being curled up in pain after the kick; 'crouched' suggests he is up on his feet, though he is bound hand and foot and cannot stand."
+   ],
+   "before": "As Subaru crouched there drooling, two men argued in front of him. The one who’d stepped in talked the rough man down, and Subaru heard a click of the tongue and sensed that hostile presence moving away.",
+   "after": "As Subaru lay curled up there drooling, two men argued in front of him. The one who’d stepped in talked the rough man down, and Subaru heard a click of the tongue and sensed that hostile presence moving away."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch005_final.md",
+   "block": 317,
+   "findings": [
+    "\"Closer at hand\" is not in the Japanese, which only says a calm man's voice said \"Good grief.\""
+   ],
+   "before": "Then, with an easygoing “Good grief,” the calmer man spoke closer at hand.",
+   "after": "Then, with an easygoing “Good grief,” the calmer man spoke up."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 41,
+   "findings": [
+    "生温かい here is an oddly warm, indulgent reply (hence creepy and the bodhisattva calm), whereas 'lukewarm' in English means unenthusiastic."
+   ],
+   "before": "“——? What’s with that lukewarm answer? Creepy.”",
+   "after": "“——? What’s with that weirdly warm answer? Creepy.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 75,
+   "findings": [
+    "The sentence is circular and translation-like; ちょっと元気すぎるくらい元気 simply means they are almost too lively."
+   ],
+   "before": "“Stubborn, aren’t you. Can’t say I dislike it, though. …They’re safe, safe. Both of ’em are lively. Lively enough to be a little too lively.”",
+   "after": "“Stubborn, aren’t you. Can’t say I dislike it, though. …They’re safe, safe. Both of ’em are lively. Maybe even a little too lively.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 115,
+   "findings": [
+    "ないない尽くし means he lacks everything, and 'Nothing here, nothing there' does not convey that or read as English."
+   ],
+   "before": "He knew nothing about how to cross between worlds, and unfortunately he didn’t have the specialist know-how to pull off the classic otherworld-story trick of using knowledge from home as a cheat code. Nothing here, nothing there. The more he thought about it, the more he felt like crying.",
+   "after": "He knew nothing about how to cross between worlds, and unfortunately he didn’t have the specialist know-how to pull off the classic otherworld-story trick of using knowledge from home as a cheat code. He came up short on every front. The more he thought about it, the more he felt like crying."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 189,
+   "findings": [
+    "'Only at that exact moment' and 'for the first time' say the same thing twice."
+   ],
+   "before": "Only at that exact moment did Subaru realize for the first time that they had been flung clear across the border into another nation entirely.",
+   "after": "Only then did Subaru realize that they had been flung clear across the border into another nation entirely."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 217,
+   "findings": [
+    "The Japanese says only この世界の歴史書 (this world's history books); \"basic\" is added, and スバルにも attaches \"even\" to Subaru, not to the books."
+   ],
+   "before": "Even from the basic history books Subaru had read, he knew all too well how bitter relations were between the Kingdom of Lugunica and the Vollachian Empire.",
+   "after": "Having read this world’s history books, even Subaru knew all too well how bitter relations were between the Kingdom of Lugunica and the Vollachian Empire."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 259,
+   "findings": [
+    "'Only ever bold on her own ground' contradicts what is happening, since she is being defiant in enemy territory, so the 内弁慶 remark reads as nonsense."
+   ],
+   "before": "In its own way, you could say that too was like Rem, only ever bold on her own ground.",
+   "after": "In its own way, you could say that too was like Rem, who only ever came out of her shell among her own."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 261,
+   "findings": [
+    "Rem's line has to yield the idea that his body odor is itself rude (体臭だけじゃなく、失礼な人), or Subaru's next line, 'How is my body odor rude!?', answers something she never said."
+   ],
+   "before": "“Of all the things you could say, now you are calling me a dog? Your body odor is bad enough, and you are rude besides, are you not.”",
+   "after": "“Of all the things you could say, now you are calling me a dog? It is not only your body odor that is rude. You are a rude person as well.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch006_final.md",
+   "block": 280,
+   "findings": [
+    "大抵の輩 means most of the people on Todd's side; 'your men' wrongly makes Todd their commander."
+   ],
+   "before": "“So most of your men are as overbearing as that rude gentleman, I take it.”",
+   "after": "“So most of your comrades are as overbearing as that rude gentleman, I take it.”"
+  }
+ ]
+}

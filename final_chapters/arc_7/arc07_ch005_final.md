@@ -136,7 +136,7 @@ Answering Ryuzu’s unhurried remark, Subaru hauled a bucket of water up from th
 
 Personality aside, Garfiel’s combat strength and appearance didn’t quite fit the picture of a fourteen-year-old. And here was Petra, still looking young and adorable, yet steadily beginning to blossom from a bud into a flower.
 
-You could not stop the passage of time, of course, and watching someone grow up was a precious thing.
+Growing up was only natural, since no one could stop the passage of time, but it was a precious thing all the same.
 
 “I’m eighteen myself, and people like Emilia-tan and Beako look the same as ever. In that department, I sense tremendous potential in you, Petra…”
 
@@ -156,7 +156,7 @@ Ryuzu slowly shook her head, and Subaru gave a wry smile at her all-too-typical 
 
 “Everybody makes mistakes, and nobody got hurt. No problemo, no problemo.”
 
-“…Yes, I understand. I’ll make sure to write it down in today’s entry.”
+“…Yes, I understand. I’ll make sure to write it down in today’s diary entry.”
 
 “You keep a diary? Good for you. I’m actually pretty good at sticking with daily routines, but for whatever reason I’ve never been able to keep a diary going.”
 
@@ -324,7 +324,7 @@ Would the broken branch in one place and the scars in a different direction be e
 
 “————”
 
-Running through the forest with Rem in his arms like this, an oddly nostalgic feeling flashed across Subaru’s mind despite the crisis. He had run through a forest pursued by Witchbeasts once before, too.
+As Subaru ran through the forest with Rem in his arms like this, an oddly nostalgic feeling flashed across his mind despite the crisis. He had run through a forest pursued by Witchbeasts once before, too.
 
 Except back then, the sister he had been carrying in his arms had been Ram, not Rem.
 
@@ -364,7 +364,7 @@ Racing past a stand of trees and leaping over a patch of grass, he broke out int
 
 The instant the trees parted and the view opened up before them, Subaru finally heard the thunderous roar of water—yes, the thunderous roar of water—for himself.
 
-And no wonder. The sound was coming from a great river. What was more, the river was flowing at the foot of the cliff, nearly ten meters below them.
+And no wonder. The sound was coming from a great river. What was more, the river was flowing at the foot of a cliff, nearly ten meters below them.
 
 As if mocking him for thinking they could just cross the water and erase their tracks.
 
@@ -380,7 +380,7 @@ Yet there was no time to fault her for it, and no time to comfort her either.
 
 Somewhere far back in the forest behind them, a monstrous roar echoed into the sky.
 
-There was some feeling in what sounded like the giant serpent’s cry. Whether it meant victory or defeat, whichever of the two had survived would come for Subaru and the others.
+It sounded like the giant serpent’s cry, charged with some emotion or other. Whether it meant victory or defeat, whichever of the two had survived would come for Subaru and the others.
 
 “Before they get here, we’ve gotta…”
 
@@ -428,7 +428,7 @@ And even then—
 
 “I’d use her as a decoy if you’d let me, but then I’d have you putting up a fight about it, and I don’t need that. So for now, I’m hauling her out of here with us too.”
 
-More than anything, it galled him how Louis kept ending up wedged right in the middle of everything between him and Rem.
+At any rate, it galled him how Louis always ended up wedged right in the middle of everything between him and Rem.
 
 Yet if he left Louis behind here, his relationship with Rem would probably be broken beyond repair. That option did not exist. So however much he loathed her, he wouldn’t leave her behind.
 
@@ -546,7 +546,7 @@ Chilled to the marrow, his whole body felt distant and numb. For all he knew, al
 
 “Urgh, bwah!”
 
-Doubling over in a fit of coughing, he retched up a torrent of river water from his stomach.
+Coughing hard, he retched up a torrent of river water from his stomach.
 
 Even as he heaved, he managed to pull the weight in his right arm close and lift her face out of the water. Staring at her limp, unconscious profile, he clung desperately to the branch and crawled up onto the riverbank.
 
@@ -604,7 +604,7 @@ Something was forced into his wide-open mouth as someone shouted abuse at him.
 
 His eyes flew open in shock, but he couldn’t see a thing. Evidently something had been wrapped across his face, covering his eyes. All he could tell was that some rough stranger had shoved something into his mouth.
 
-There was the taste of dirt and grass and the feel of something big and hard against his teeth—he guessed at once that it was a shoe.
+There was the taste of dirt and grass and the feel of something big and hard against his teeth—he guessed at once that it was a boot.
 
 Someone was grinding the toe of their boot straight into Subaru’s open mouth.
 
@@ -630,9 +630,9 @@ To top it off, he couldn’t even rub his aching chest, with his arms tied behin
 
 “Tch.”
 
-As Subaru crouched there drooling, two men argued in front of him. The one who’d stepped in talked the rough man down, and Subaru heard a click of the tongue and sensed that hostile presence moving away.
+As Subaru lay curled up there drooling, two men argued in front of him. The one who’d stepped in talked the rough man down, and Subaru heard a click of the tongue and sensed that hostile presence moving away.
 
-Then, with an easygoing “Good grief,” the calmer man spoke closer at hand.
+Then, with an easygoing “Good grief,” the calmer man spoke up.
 
 “Sorry for the rough welcome. Bet your head’s spinning right now, so let’s get that blindfold off you first, yeah? Can’t untie your hands and feet, though, so bear with me there.”
 

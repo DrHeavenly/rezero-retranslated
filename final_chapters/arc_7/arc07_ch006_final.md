@@ -80,7 +80,7 @@ Bound hand and foot by bandits, stripped of his gear, with his very life in his 
 
 “—. Yes, quite.”
 
-“——? What’s with that lukewarm answer? Creepy.”
+“——? What’s with that weirdly warm answer? Creepy.”
 
 Otto’s reaction was so completely unexpected that Subaru pulled a face. Even at Subaru’s reply, Otto stayed as mystifyingly serene as a bodhisattva.
 
@@ -148,7 +148,7 @@ By that measure, the men gathered in this camp were warriors through and through
 
 “…I’ll ask you one more time. Where’s the girl who was with me?”
 
-“Stubborn, aren’t you. Can’t say I dislike it, though. …They’re safe, safe. Both of ’em are lively. Lively enough to be a little too lively.”
+“Stubborn, aren’t you. Can’t say I dislike it, though. …They’re safe, safe. Both of ’em are lively. Maybe even a little too lively.”
 
 “—Hk, really!?”
 
@@ -228,7 +228,7 @@ His fingers still throbbed insistently, but Subaru clenched his back teeth and s
 
 At the end of the day, Natsuki Subaru was just an unremarkable nobody from another world.
 
-He knew nothing about how to cross between worlds, and unfortunately he didn’t have the specialist know-how to pull off the classic otherworld-story trick of using knowledge from home as a cheat code. Nothing here, nothing there. The more he thought about it, the more he felt like crying.
+He knew nothing about how to cross between worlds, and unfortunately he didn’t have the specialist know-how to pull off the classic otherworld-story trick of using knowledge from home as a cheat code. He came up short on every front. The more he thought about it, the more he felt like crying.
 
 “Not sure how much a guy like me can tell you, but shoot.”
 
@@ -376,7 +376,7 @@ It was—
 
 South of the Dragonfriend Kingdom of Lugunica, across the national border, lay the empire whose crest he was looking at.
 
-Only at that exact moment did Subaru realize for the first time that they had been flung clear across the border into another nation entirely.
+Only then did Subaru realize that they had been flung clear across the border into another nation entirely.
 
 ***
 
@@ -432,7 +432,7 @@ If this was the Vollachian Empire, however, that plan went straight out the wind
 
 “————”
 
-Even from the basic history books Subaru had read, he knew all too well how bitter relations were between the Kingdom of Lugunica and the Vollachian Empire.
+Having read this world’s history books, even Subaru knew all too well how bitter relations were between the Kingdom of Lugunica and the Vollachian Empire.
 
 More than four centuries ago, the two nations had fought major war after major war over territory. They had stayed clear of major hostilities since the Kingdom of Lugunica forged its covenant with the Divine Dragon four hundred years ago.
 
@@ -516,11 +516,11 @@ Todd cut into their reunion with a grimace.
 
 Rem turned her face pointedly away. By the looks of it, she gave the rest of the camp the same cold shoulder she gave Subaru—that meant Todd and the other imperials too.
 
-In its own way, you could say that too was like Rem, only ever bold on her own ground.
+In its own way, you could say that too was like Rem, who only ever came out of her shell among her own.
 
 “Keep snapping at everybody who comes near you like that and they’re gonna start calling you a mad dog, you know.”
 
-“Of all the things you could say, now you are calling me a dog? Your body odor is bad enough, and you are rude besides, are you not.”
+“Of all the things you could say, now you are calling me a dog? It is not only your body odor that is rude. You are a rude person as well.”
 
 “How is my body odor rude!? You mean I don’t look clean enough? But I don’t even know what ‘looking clean’ actually means.”
 
@@ -558,7 +558,7 @@ Or worse—
 
 “Feels a little strange saying it myself, but I’m a pretty rare breed in the imperial army. I don’t like pain and all that, so I try to get things done by talking where I can.”
 
-“So most of your men are as overbearing as that rude gentleman, I take it.”
+“So most of your comrades are as overbearing as that rude gentleman, I take it.”
 
 “Well, that’s what earned him your wrath, so he brought it on himself.”
 

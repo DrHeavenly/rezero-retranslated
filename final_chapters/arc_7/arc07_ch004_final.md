@@ -22,7 +22,7 @@ His name was—
 
 “————”
 
-Yes, the young man called Clind silently turned his gaze to the side. A tall woman came abruptly into view, walking toward them with heavy strides.
+Addressed as Clind, the young man silently turned his gaze to the side. A tall woman came abruptly into view, walking toward them with heavy strides.
 
 With long golden hair swaying behind her and lovely emerald-green eyes, she was a striking beauty with a fine figure. Clad in a predominantly black maid uniform, she walked right past Clind, stepped up to Subaru on the ground, and gently held out a white hand towel.
 
@@ -106,7 +106,7 @@ With terrifying precision, Clind’s whip cracked out and knocked the tip of Sub
 
 Getting past Clind’s interference to snag the firewood and yank it back to his hand was the real condition of the test—and the true reason Subaru had not cleared the hurdle once.
 
-“Strike where you aim, snare what you aim for, and produce the result you aim for. Rather than relying on sword or spear, you must realize the true worth of having chosen the whip. Meaningless.”
+“Strike where you aim, snare what you aim for, and produce the result you aim for. You must realize the true worth of having chosen the whip rather than relying on sword or spear. Otherwise, meaningless.”
 
 “Ack! Agh! Gah! Damn it! Knocking every lash aside without even breaking a sweat! You don’t have to tell me that! This is the only way I’ve got to make my low cunning cou…ount?!”
 
@@ -232,7 +232,7 @@ His own arms and legs were still attached. Apparently, he had managed to dodge t
 
 Rem was slow to react to the sudden turn of events, but Subaru could not afford to listen to her protests.
 
-Hauling her body up against his chest, he let himself fall backward this time, having pitched forward first, then rolled hard across the ground with Rem locked in his arms.
+Having pitched forward the first time, he now hauled her body up against his chest and threw himself backward, rolling hard across the ground with Rem locked in his arms.
 
 In his arms, he felt Rem stifle a cry, but it was drowned out by a much louder sound—the roar of the great tree, snapped in two, crashing down.
 
@@ -306,11 +306,11 @@ True, Subaru and Rem had been facing off, and her rejection had left Subaru stan
 
 What was more, if the archer was actively hunting them, that raised the possibility that the Hunter had been following them.
 
-The details were still hazy, and Subaru had no idea how they had been sent here from the Pleiades Watchtower. He couldn’t rule out the possibility that they’d streaked across the sky like a shooting star before crash-landing in that clearing.
+The details were still hazy, and Subaru had no idea how they had been sent here from the Pleiades Watchtower. He couldn’t rule out the possibility that they’d streaked across the sky like a shooting star before crash-landing in that grassland.
 
 Granted, if they had fallen from the sky like that, leaving Rem aside, Subaru’s fragile body ought to have been smashed to pieces, so he could only assume something else had happened.
 
-“Maybe they’re targeting suspicious outsiders who dropped into that clearing…”
+“Maybe they’re targeting suspicious outsiders who dropped into that grassland…”
 
 Or else this forest was private territory, and the archer was using extreme force to drive off trespassers. Perhaps the Hunter, for all their accuracy with a bow, was simply bad at holding back.
 
@@ -330,7 +330,7 @@ The force of that shot was enough to blow their bickering clean away. That kind 
 
 In movies and manga, snipers with rifles often lay in wait for their quarry for hours without moving a muscle, but a bow and arrow worked differently.
 
-Unlike a rifle where all you had to do was pull a trigger, an archer had to nock an arrow and keep the bowstring drawn. Even for the superhumanly strong denizens of this world, there had to be a limit.
+Unlike with a rifle, where all you had to do was pull a trigger, an archer had to nock an arrow and keep the bowstring drawn. Even for the superhumanly strong denizens of this world, there had to be a limit.
 
 Which meant what the enemy Hunter wanted was—
 
@@ -358,7 +358,7 @@ Knitting her shapely brows, Rem—sitting on the dirt floor of the pit with her 
 
 Still, the fact that she did not attack him again right away suggested she understood, too, that there was no time to argue with Subaru.
 
-If she was willing to call a temporary truce and sheathe her hostility for the moment, that made things much faster.
+If she was willing to call a temporary truce and sheathe her hostility for the moment, that made things much simpler.
 
 “Rem, listen to me. I’m gonna jump out of the pit and draw the archer’s eyes. While I keep ’em busy, you climb up the far side of the hole and get to safety.”
 
@@ -368,7 +368,7 @@ If she was willing to call a temporary truce and sheathe her hostility for the m
 
 Taking Rem with him when he fled, or having Rem get away first.
 
-When he weighed which of the two had better odds of succeeding, Subaru thought the latter was probably his best bet. No matter how masterly a bowman their foe was, this was a dense jungle packed with trees, and Subaru would account for incoming arrows as he moved. The archer would have a hard time putting an arrow through him.
+When he weighed which of the two had better odds of succeeding, Subaru thought the latter was probably his best bet. No matter how masterly a bowman their foe was, this was a forest thick with trees, and Subaru would account for incoming arrows as he moved. The archer would have a hard time putting an arrow through him.
 
 “Once I’ve bought enough time, I’ll bolt too. I don’t wanna get separated from you after you get away, though, so leave a trail marker for me if you can. This might be a little hard to follow, but back home we have a symbol called an arrow, so you could use it to show the general direction…”
 
@@ -408,7 +408,7 @@ Slightly extreme and carried out without a second’s hesitation—there was no 
 
 “No, under the circumstances, that was probably a clever move. —I’ve gotta ask. You won’t leave her there and run away with me, will you?”
 
-“I do not even know who I am, yet if I were to do something like that, I would sooner bite through my own tongue and die.”
+“I do not even know who I am, yet I would sooner bite through my own tongue and die than do something like that.”
 
 Part of Subaru doubted whether Rem would actually die from something like that, yet even as a test, he had zero desire to let her try.
 
@@ -458,7 +458,7 @@ The very next instant, an arrow hurtling in at terrifying speed buried itself in
 
 Paying the flying log no heed, Subaru scrambled up out of the pit and planted his feet on the torn earth.
 
-No matter how confident the Hunter was in their marksmanship, there was a limit to how fast a bow could fire. Unlike a gun, an archer had to nock the next arrow, draw the string, and take aim.
+No matter how confident the Hunter was in their marksmanship, there was a limit to how fast a bow could fire. Unlike with a gun, an archer had to nock the next arrow, draw the string, and take aim.
 
 That brief window between shots would give Subaru his slim margin for survival—
 
@@ -548,7 +548,7 @@ Subaru should have noticed the signs in himself. Right now he was giving off a s
 
 Which meant, just as in the Augria Sand Dunes and so many times before, Witchbeasts were guaranteed to be drawn straight to him.
 
-And a dark forest that few people passed through was the perfect place for Witchbeasts to live.
+And a dark, little-traveled forest like this one was the perfect place for Witchbeasts to live.
 
 “————Hkk”
 
@@ -558,7 +558,7 @@ That maw looked big enough to swallow Subaru along with Louis in his arms and st
 
 —Ah, this is bad.
 
-As if watching it happen to someone else, that detached thought floated across his mind.
+The thought floated across his mind with a strange detachment, as if all this were happening to someone else.
 
 The way the world seemed to sway in slow motion felt much like watching one’s life flash before one’s eyes. According to one theory, that phenomenon was the brain searching through a lifetime of memories in the face of death for a way to survive.
 
