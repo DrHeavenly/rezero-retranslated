@@ -95,6 +95,7 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border: 0; border-radius: var(--r-md); background: var(--ink); color: var(--paper); font-size: 16px; font-weight: 500; white-space: nowrap; transition: background-color .15s; }
 .btn:hover { background: color-mix(in srgb, var(--ink) 84%, var(--fuji)); }
+.btn:disabled { opacity: .55; pointer-events: none; }
 .text-link { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, var(--ink) 35%, transparent); text-underline-offset: .22em; }
 .text-link:hover { text-decoration-color: currentColor; }
 

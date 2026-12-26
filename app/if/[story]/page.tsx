@@ -10,6 +10,7 @@ import ReaderChrome from "@/components/ReaderChrome";
 import { ChapterCompletion, VisitRecorder } from "@/components/ReadingProgress";
 import ReadingPositionRecorder from "@/components/ReadingPosition";
 import PassageReport from "@/components/PassageReport";
+import { fileVersion } from "@/lib/fileVersion";
 
 // Every page is built ahead; any other address is a 404.
 export const dynamicParams = false;
@@ -56,7 +57,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
             <ChapterCompletion key={href} href={href} />
             <Link href="/if">All IF routes</Link>
             <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
-            <PassageReport key={`report:${href}`} href={href} title={story.title} kindLabel={story.label} context="IF routes" />
+            <PassageReport key={`report:${href}`} href={href} title={story.title} kindLabel={story.label} context="IF routes" version={fileVersion(story.filePath)} />
           </div>
         </footer>
       </div>

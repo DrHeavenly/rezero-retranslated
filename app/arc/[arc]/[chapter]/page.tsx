@@ -13,6 +13,7 @@ import ReadingPositionRecorder from "@/components/ReadingPosition";
 import IntentLink from "@/components/IntentLink";
 import JapaneseTitle from "@/components/JapaneseTitle";
 import PassageReport from "@/components/PassageReport";
+import { fileVersion } from "@/lib/fileVersion";
 import ArcScene from "@/components/ArcScene";
 import { tocAnchor } from "@/components/ChapterToc";
 import { arcGround } from "@/lib/palette";
@@ -98,7 +99,7 @@ export default async function ChapterPage({
             {prev && <IntentLink href={`/arc/${prev.arcSlug}/${prev.slug}`} rel="prev">Previous chapter</IntentLink>}
             <Link href={inList}>All chapters</Link>
             <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
-            <PassageReport key={`report:${href}`} href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
+            <PassageReport key={`report:${href}`} href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} version={fileVersion(entry.filePath)} />
           </div>
         </footer>
       </div>
