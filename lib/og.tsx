@@ -1,5 +1,5 @@
 /**
- * Shared pieces for the Open Graph images (`app/opengraph-image.tsx` and `app/arc/[arc]/opengraph-image.tsx`): the
+ * Shared pieces for the Open Graph images (`app/opengraph-image.tsx` and `app/arc/[arc]/opengraph-image.tsx`) and the EPUB covers: the
  * fonts, fetched from Google Fonts at build time and subset to the text drawn,
  * and an arc's cover redrawn for Satori (flexbox only).
  */
@@ -36,12 +36,12 @@ export async function ogFonts(latin: string, ja: string): Promise<Font[]> {
 const TURNED = new Set(["ー", "〜", "～", "…", "―", "─", "「", "」", "『", "』", "（", "）", "(", ")"]);
 
 /** An arc's volume at `width`, matching components/ArcCover.tsx. Satori has no vertical text, so characters are stacked. */
-export function OgCover({ arc, nameJa, width }: { arc: number; nameJa: string; width: number }) {
+export function OgCover({ arc, nameJa, width, square }: { arc: number; nameJa: string; width: number; square?: boolean }) {
   const { ground, low, on } = arcGround(arc);
   const columns = nameJa.split("・");
   const size = 0.125 * width;
   return (
-    <div style={{ display: "flex", position: "relative", width, height: width * 1.5, background: `linear-gradient(${ground} 35%, ${low})`, borderRadius: 4, overflow: "hidden" }}>
+    <div style={{ display: "flex", position: "relative", width, height: width * 1.5, background: `linear-gradient(${ground} 35%, ${low})`, borderRadius: square ? 0 : 4, overflow: "hidden" }}>
       <div style={{ display: "flex", position: "absolute", left: 0, top: 0 }}><ArcScene arc={arc} width={width} /></div>
       <div style={{ display: "flex", flexDirection: "row-reverse", position: "absolute", top: width * 0.11, right: width * 0.13 }}>
         {columns.map((column, c) => (

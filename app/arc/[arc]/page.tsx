@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getArcs, getArcBySlug } from "@/lib/chapters";
 import { arcBlurb } from "@/lib/arcs";
+import { epubFile } from "@/lib/epub";
 import ArcCover from "@/components/ArcCover";
 import ArcDetails from "@/components/ArcDetails";
 import ChapterToc, { tenths, tocAnchor } from "@/components/ChapterToc";
@@ -79,7 +80,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
           {rows.length > 0 && <ArcDetails blurb={arcBlurb(arc.arc)} stats={stats} chapters={rows} />}
         </header>
 
-        {rows.length > 0 && <div className="arc-action"><ArcAction rows={rows} /></div>}
+        {rows.length > 0 && <div className="arc-action"><ArcAction rows={rows} /><a className="text-link" href={`/download/${epubFile(arc)}`} download>Download EPUB</a></div>}
 
         <div className="arc-chapters">
           {rows.length
