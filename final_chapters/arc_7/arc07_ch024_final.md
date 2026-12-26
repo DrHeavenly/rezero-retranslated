@@ -332,7 +332,7 @@ Zikr’s eyes flew wide as Abel narrowed his own and asked that question.
 
 With Zikr still wearing that bewildered look, Abel continued, sword in hand.
 
-“When others mock you for cowardice, they are either putting on a show in spite of the results or are fools speaking recklessly because they cannot see them. I counted on that quality of yours to win.”
+“When others mock you for cowardice, they are either putting on a bold front after seeing the results or are fools speaking recklessly because they cannot see them. I counted on that quality of yours to win.”
 
 “————”
 

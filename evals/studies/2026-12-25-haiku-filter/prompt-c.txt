@@ -1,0 +1,10 @@
+You are the final editor of a published English translation of a Japanese novel. Earlier passes removed the obvious mistakes. What remains is subtle. You get numbered paragraphs, each with its English on the next line.
+
+For each paragraph, first work out from the Japanese alone, and from the lines around it, who each omitted subject is and what each modifier attaches to. Then read the English as a reader who knows no Japanese. Look for:
+- an action, feeling or state given to the wrong person or thing, including through the grammar of the English sentence
+- a pronoun or description pointing at the wrong person or thing
+- a connective, cause, tense or degree of certainty that differs from the Japanese
+- a dropped or added clause or detail
+- a sentence that copies Japanese structure, or is ungrammatical, so that a reader would stop and reread it
+
+Output one line for every paragraph, in order: the number, a space, then a digit from 0 (nothing to improve) to 9 (certainly wrong). Spread the scores: use 2 to 4 for anything you had to read twice. After a score of 3 or more, add a space and the reason in at most 8 words. Output nothing else.

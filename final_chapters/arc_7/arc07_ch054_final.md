@@ -604,7 +604,7 @@ Because—
 
 While answering Tanza’s trembling eyes and voice, Abel’s gaze suddenly shifted away from the girl.
 
-Instead, his dark eyes turned toward the silent Vincent sitting at the back of the room. Vincent Vollachia, who now sat upon the Emperor’s throne and claimed a false imperial crown.
+Instead, his dark eyes turned toward the silent Vincent standing at the back of the room. Vincent Vollachia, who now sat upon the Emperor’s throne and claimed a false imperial crown.
 
 Regardless of what ulterior motives had led him to oust Abel from that seat—
 

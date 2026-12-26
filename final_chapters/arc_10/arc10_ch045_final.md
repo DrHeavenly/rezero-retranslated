@@ -268,7 +268,7 @@ Though when it came to this, it might not be a matter of whether someone had exp
 
 Once they had talked that far, it was, surprisingly, Heinkel who pressed for specifics. —No, he was Filore’s knight now, so it wasn’t really surprising at all. Wanting to discuss in detail whether his lady’s power could be of use in this situation was only natural.
 
-And in fact, prompted by him, Beatrice, Ferris, and Russell exchanged glances—
+And in fact, prompted by him, Beatrice, Ferris, and the others exchanged glances—
 
 “—It is not a plan I can readily endorse.”
 

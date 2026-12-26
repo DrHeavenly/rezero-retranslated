@@ -950,7 +950,7 @@ Jamal went head over heels and Medium made it back onto the farrow cart. She tos
 
 Medium was back in the cart bed, with Flop cheering her return.
 
-Yet the siblings’ thanks were misplaced. From the moment they arrived at the gates of Guaral to this very second, the O’Connell siblings had been saving their skins nonstop.
+Yet the siblings’ thanks were misplaced. In this city, from start to finish, it was the O’Connell siblings who had been helping Subaru and the others nonstop.
 
 And on top of that, he’d dragged them into his group’s troubles. How was he supposed to apologize for that?
 

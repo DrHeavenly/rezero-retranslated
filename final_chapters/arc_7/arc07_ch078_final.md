@@ -456,7 +456,7 @@ Whether that managed to salvage their cover story or not, Beatrice’s words had
 
 Even without a detailed explanation, Abel and Yorna grasped the situation right away.
 
-While having the fact that Beatrice was a spirit exposed was inconvenient for Otto and his group after entering the Empire under false identities, at the very least, those two seemed to have already figured it out.
+It was inconvenient for Otto and his group, who had entered the Empire under false identities, to have it exposed that Beatrice was a spirit, but at the very least, those two seemed to have already figured it out.
 
 That said, since Abel’s group was here for the express purpose of defying the Emperor in the imperial capital, it was hard to imagine them taking any action against Otto’s party for breaking the Empire’s rules.
 

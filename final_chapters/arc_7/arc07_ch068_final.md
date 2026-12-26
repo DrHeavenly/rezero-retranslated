@@ -36,7 +36,7 @@ Even without their argument, Subaru figured he would have participated in the �
 
 When Fake Cecilus stuck out his tongue and blurted that out without a care in the world, Subaru’s jaw dropped open. Almost immediately, however, what welled up inside him was a surge of *Why, you little—!* anger.
 
-Even though the boy had watched right before his eyes as his argument fired Subaru up and sent Subaru charging off to overturn his claims.
+Even though the boy had seen it all happen right before his eyes: how arguing with him had fired Subaru up, and how Subaru had gone charging off to overturn his claims.
 
 “Y-you little bastard… hk.”
 

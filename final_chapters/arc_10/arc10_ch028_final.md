@@ -272,7 +272,7 @@ Embedded in the wall, he was seized by the scruff of his neck and yanked backwar
 
 “Guh, aaah—!!”
 
-Marcos caught the wrist of the arm he flailed out while spilling blood, drove an impact from the outside into the locked elbow, and from the snapped arm, white bone poked through skin and flesh.
+He flailed out an arm, spilling blood, only for Marcos to catch it by the wrist and slam a blow from the outside into the locked elbow, and from the snapped arm, white bone poked through skin and flesh.
 
 “Ugh, ah… gkh.”
 

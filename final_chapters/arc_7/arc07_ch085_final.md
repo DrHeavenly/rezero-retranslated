@@ -130,7 +130,7 @@ And knowing that full well, when it came to the very first person who had reache
 
 “I said you’re good at doing hair! Did you do this kind of work before you forgot everything, or… no, that can’t be it. There’s no job where all you do is style people’s hair, right? I-I said something stupid. Forget it. Forget it, forget it!”
 
-As Rem looked away from her reflection in the mirror after absently finishing up the braids, Katya flushed bright red. Apparently, she was praising Rem’s handiwork now that her hair was done.
+Katya flushed bright red at Rem, who had averted her eyes from her own reflection in the mirror and been absently braiding away. Before she knew it, Rem had finished the braids, and Katya, apparently, had been praising her handiwork.
 
 As she gently held the braids hanging down on either side of her head with both hands, Katya glared at Rem, her lips trembling.
 

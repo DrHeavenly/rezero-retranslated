@@ -398,7 +398,7 @@ The reason he would not was that he had already made up his mind never to let th
 
 Placing a hand over her own chest, Emilia told the small boy so, straight out.
 
-It was a decision Emilia made after tossing aside every such reason, whether it was the question of having kept her promise to bring Priscilla back or pity for the forlorn position he was in after losing someone precious to him.
+It was a decision Emilia made after tossing aside every such reason, whether it was the rights and wrongs of her promise to bring Priscilla back or pity for the forlorn position he was in after losing someone precious to him.
 
 It was the expression of her wish to cheer on the stance Schult had taken and his way of being.
 

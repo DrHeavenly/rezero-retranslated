@@ -536,7 +536,7 @@ Was that what Flop wished for?
 
 Did he wish for the man involved in the death of his treasured *family member*, Balleroy Temeglyph, to be robbed of everything he had and lose his life?
 
-“Up until now, a time when I didn’t know what I myself wanted…”
+“A time before now when I didn’t know what I myself wanted…”
 
 Starting to wonder if there had ever been such a time, Flop immediately reconsidered.
 

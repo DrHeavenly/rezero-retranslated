@@ -306,7 +306,7 @@ Subaru looked around at his companions, each wearing a grimace at that answer.
 
 “————”
 
-At the voice catching them half off guard, they whipped around as if jolted. By this point, he’d really had enough of new intruders popping up, yet his panic and unease turned out to be unnecessary.
+At the voice catching him half off guard, he whipped around as if jolted. By this point, he’d really had enough of new intruders popping up, yet his panic and unease turned out to be unnecessary.
 
 Peeking out from the stairwell connecting the basement to the upper floors was a familiar face—
 

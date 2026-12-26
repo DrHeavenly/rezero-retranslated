@@ -380,7 +380,7 @@ They wanted information on Crusch. They wouldn’t kill him on the spot. So with
 
 Not many words passed between them. Yet for the two of them, that alone was plenty.
 
-For two people who knew each other’s abilities even better than their own, that alone was enough.
+For two people who each knew the other’s abilities even better than the other did, that alone was enough.
 
 “————”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch005_jp.md",
   "source_sha256": "d850269ea84d19936c722f12bb935a3748e4d5f0b75be49eb811f4fe06f8440a",
   "final_path": "final_chapters/arc_9/arc09_ch005_final.md",
-  "output_sha256": "c7fd94ded98d0562fc58ebc29af65bf120e67ffd77098d1041fdda4fd275d43b",
+  "output_sha256": "3d5e7078c4d80c607bec7298490fe40e26ffc4ea20fe849f160354578887793f",
   "reference_sha256": "e34fd0532bad04a932ddb86d5b9b067681bfc13444143431d6260d4a07ed91d9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "09688408e5064ec3f40d8f3705caaac5aac7c2a43ca5df85b9b4eae25767a5c1"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c7fd94ded98d0562fc58ebc29af65bf120e67ffd77098d1041fdda4fd275d43b",
+      "output_sha256": "3d5e7078c4d80c607bec7298490fe40e26ffc4ea20fe849f160354578887793f",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        156
+      ],
+      "findings": [
+        "“Gustav too slowly departed” reads as if he left “too slowly” instead of “he also slowly left.”"
+      ],
+      "prior_receipt_sha256": "3a7822a7a9a6702f001d537080ba266ea6608f5f9c59de8b234bd87ea334e205"
     }
   ]
 }

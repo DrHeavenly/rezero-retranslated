@@ -112,7 +112,7 @@ The few who could not quite get swept up in the fever stared at the scene with v
 
 “Eh?!”
 
-Back inside the assembly hall to reconvene the war council, Natsumi—or rather, Subaru—was met with a gaze and tone from Rem sitting right at absolute zero.
+Back inside the assembly hall, Natsumi—or rather, Subaru—had reconvened the war council, only for Rem to answer his words with a gaze and tone of absolute zero.
 
 Faced with Rem’s refusal to budge an inch even after seeing the result, Subaru pointed to his own face:
 
@@ -382,7 +382,7 @@ Looking up, Subaru saw a burly, bald-headed guard beckoning them forward. The pa
 
 “Hoh, traveling performers, eh…”
 
-Raising a bushy eyebrow in interest, the gate guard swept his gaze past Subaru across the four women standing behind her.
+Raising an eyebrow at the novelty, the gate guard turned his gaze to the party behind Subaru as well.
 
 Flora, carrying a stringed instrument slung over her shoulder, gave a sunny wave; Taritta, carrying their travel packs, offered a quiet bow; and Kuna held a sun parasol open over the figure at the center of their formation—whose face remained hidden behind a sheer silk veil.
 
@@ -610,7 +610,7 @@ Which meant—
 
 Beneath the parasol, a sharp look from behind Bianca’s veil pierced the side of Subaru’s face.
 
-“Yees,” Subaru answered sulkily at the silent warning to stop making stupid jokes. Still, he agreed completely with Abel’s tactical call.
+“Yees,” Subaru answered sulkily at the silent warning to stop making stupid jokes. Still, he agreed with the dancer that this was their chance.
 
 And so—
 
@@ -868,7 +868,7 @@ With that murmur, Abel rose from the chair, went over to the bed and swiftly put
 
 But he soon understood why Abel had done it.
 
-Heavy, unhurried military boots came clomping loudly up the wooden stairs of the inn, stopping directly outside their door with a rough, hammering pound of a fist.
+Loud, brazen footsteps came clomping up the stairs from below, and then a fist pounded roughly on the door of their room.
 
 “Is this the room where the traveling troupe is staying?! Open up! Messengers from city hall!”
 
@@ -964,7 +964,7 @@ Second General Zikr Osman had swallowed the bait hook, line, and sinker.
 
 “Hah, now that’s the spirit! I like it!”
 
-Before Subaru could answer, Flora stepped smoothly forward and drowned out his reflexive response.
+Subaru’s reflexive response was drowned out by Flop, who answered even more quickly.
 
 Flop’s charm could win over anyone, and here it worked on Jamal too.
 
@@ -1262,7 +1262,7 @@ But as he stomped closer, he spotted Subaru beside Todd, and his scowl turned to
 
 “Alright, alright, knock it off already, Jamal.”
 
-Before Jamal’s reaching hand could land on Natsumi’s shoulder, none other than Todd stopped him.
+A lecherous look in his eyes, Jamal reached out to grab Natsumi’s shoulder, but before his hand could land, none other than Todd stopped him.
 
 Catching Jamal by the wrist, Todd repeated “Knock it off” at his scowl:
 

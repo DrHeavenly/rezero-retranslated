@@ -310,7 +310,7 @@ Last of all, Gustav gave a nod to Beatrice and the others remaining behind.
 
 “—You have my gratitude.”
 
-With a deep nod, Gustav too slowly departed.
+With a deep nod, Gustav, too, slowly departed.
 
 Once the gladiators who had witnessed the Sparka all withdrew together, Beatrice let out a sigh on the suddenly empty rooftop. Then she glanced up at the kimono-clad girl standing beside her.
 

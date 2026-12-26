@@ -244,7 +244,7 @@ Either way—
 
 “We still haven’t heard your answer, Olbart-san.”
 
-“——. Well now, getting called ‘Olbart-san’ sure sounds a lot more respectful than ‘old geezer.’ Just for that, I’ll let you pretending to be a girl slide.”
+“——. Well now, getting called ‘Olbart-san’ sure sounds a lot more respectful than ‘old geezer.’ Just for that, I’ll let it slide that you were pretending to be a girl.”
 
 “Olbart-san!”
 

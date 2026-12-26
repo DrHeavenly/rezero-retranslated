@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch048_jp.md",
   "source_sha256": "43837ed30b5de78e1e0c6c6a9d6803056ddb941ca80c0ab686b94e4b5336ddee",
   "final_path": "final_chapters/arc_10/arc10_ch048_final.md",
-  "output_sha256": "f6073d2e164f8a9517c04a903f0445a7f70c73d9478057a2cabe7ed6ffff687d",
+  "output_sha256": "1a63684f58b9c16626d517c4e168b57df34c5cc7e983fc44ac2835b564eeaff7",
   "reference_sha256": "15d9ee363262ffaf08365715460c74e82f4bef761bec10461e84c1474ff6e1c2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,25 @@
         "嘘の風 is “wind of lies”"
       ],
       "prior_receipt_sha256": "4fb70da0446ba6a6bd2e5b40e9cf65ef191c6863fb813048041a7b2f18259718"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f6073d2e164f8a9517c04a903f0445a7f70c73d9478057a2cabe7ed6ffff687d",
+      "output_sha256": "1a63684f58b9c16626d517c4e168b57df34c5cc7e983fc44ac2835b564eeaff7",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        21,
+        292
+      ],
+      "findings": [
+        "\"Already\" is not in the Japanese and adds a false time sense; Beatrice only says it feels like they are exploiting that very perception (悪用してる感).",
+        "The opening \"After enduring… and shattering\" dangles because the subject is \"there was something\", and past \"was\" clashes with the general \"your chest\" where the Japanese states a general truth (溢れるものがある)."
+      ],
+      "prior_receipt_sha256": "b50bc3d68b4dfa3a65ff21fd69cfcdc558001f870210802daeaa9b1f28f0714f"
     }
   ]
 }

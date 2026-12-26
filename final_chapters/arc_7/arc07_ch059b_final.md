@@ -908,7 +908,7 @@ Therefore, he had no hesitation in cornering Madelline and drawing out the thoug
 
 —Balleroy Temeglyph.
 
-One of the Nine Divine Generals of the Vollachian Empire, a sworn brother to Flop and Medium, a rebel who had raised the banner of revolt against the Emperor and lost his life, and that kind, beloved man who had loved with all his heart both Kariyon, his dear dragon, and Miles, who had been Flop’s benefactor too.
+One of the Nine Divine Generals of the Vollachian Empire, a sworn brother to Flop and Medium, a rebel who had raised the banner of revolt against the Emperor and lost his life, and that kind, beloved man who had loved with all his heart both Kariyon, his dear dragon, and Miles, who had been his own benefactor too.
 
 What sort of relationship had existed between him and Madelline?
 

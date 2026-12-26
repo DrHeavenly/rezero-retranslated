@@ -302,7 +302,7 @@ Shifting from the vertical strike meant to cleave the house in two, the axe angl
 
 “—oh”
 
-A hair’s breadth before Izmail could bring all his might crashing down onto his hated foe, the imperial soldier abruptly vanished from Izmail’s sight as the warrior put his fighting spirit into his roar.
+Izmail poured his fighting spirit into his roar. But a hair’s breadth before he could bring all his might crashing down onto his hated foe, the imperial soldier abruptly vanished from his sight.
 
 Moving at blinding speed didn’t even begin to explain it.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch044_jp.md",
   "source_sha256": "1d776d956e8728af93dd4aada1fa5807043628cb53b6f5e00fe9b24f34b747f6",
   "final_path": "final_chapters/arc_10/arc10_ch044_final.md",
-  "output_sha256": "77d4e4af566d0fa8c2ff9694c940c1508c98965c0d699f8a183a22d643f49c66",
+  "output_sha256": "4efd61becbf00daa47316747707d34d452fb42c1ddfab80ac78f04c68ebe24be",
   "reference_sha256": "e8bf74e330be44d2095d7f77aa81aa6819b7ef27eda750fabfa44cc7ae32fe8b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc10-ch044-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "77d4e4af566d0fa8c2ff9694c940c1508c98965c0d699f8a183a22d643f49c66",
+      "output_sha256": "4efd61becbf00daa47316747707d34d452fb42c1ddfab80ac78f04c68ebe24be",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        117
+      ],
+      "findings": [
+        "\"Carved into her forbidding contact\" misreads at first as \"her forbidding contact\", so the reader has to backtrack."
+      ],
+      "prior_receipt_sha256": "25aaa4f9d3e03d6c927a15d9da21dcd24744a31c72552f7583188b749450d071"
+    }
+  ]
 }

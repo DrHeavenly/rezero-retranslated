@@ -232,7 +232,7 @@ At Ferris taking on the thankless role of saying it out loud, Subaru buried his 
 
 Given Emilia’s personality, there was no way she’d make a mistake like that, and Ferris had probably only brought it up to rule out the possibility, not out of seriousness. The real answer was the very first one—no contact with Subaru.
 
-Emilia had a curse seal carved into her forbidding contact with her First Knight, Natsuki Subaru.
+Emilia had a curse seal carved into her that forbade contact with her First Knight, Natsuki Subaru.
 
 “…We finally manage to regroup, and *this* is what we get?”
 

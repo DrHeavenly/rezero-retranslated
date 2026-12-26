@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch008_jp.md",
   "source_sha256": "6fa585fa7d1ca828835a7fc6e4a4e4937acb1b4b0815551c6bad50faa82d42e9",
   "final_path": "final_chapters/arc_9/arc09_ch008_final.md",
-  "output_sha256": "f3d8545d158a511bb8a2bd9f74e9fd1a6f4c04df7d6c44e00c4b5735f26f2128",
+  "output_sha256": "00a5caa07cb035dd2ae6cde72d739b0eec4fa2ce1bd018ce72d60ea7c079d38a",
   "reference_sha256": "5ae9de7208b808187affe7adf741edac0f6d0be65d78b1e3b6b7fd9dccb105e5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -92,6 +92,23 @@
         "review fix"
       ],
       "prior_receipt_sha256": "3ffb1030628ad02be118870f80e241fc668e1950468fc8e5ea2d4ddd08ec6106"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f3d8545d158a511bb8a2bd9f74e9fd1a6f4c04df7d6c44e00c4b5735f26f2128",
+      "output_sha256": "00a5caa07cb035dd2ae6cde72d739b0eec4fa2ce1bd018ce72d60ea7c079d38a",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        118
+      ],
+      "findings": [
+        "“From what Garfiel had heard” invents Garfiel as the source, since なんでも is only hearsay and he appears only as someone who did not know; the Japanese also has Emilia as the one who came into contact with Heinkel."
+      ],
+      "prior_receipt_sha256": "3cb77264a9c1326fb438a5faaa25d6448884f7c97c97c42fd4298e81185011cc"
     }
   ]
 }

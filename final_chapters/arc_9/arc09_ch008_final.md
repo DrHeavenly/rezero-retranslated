@@ -234,7 +234,7 @@ Garfiel had joined the search too, but in a city where thousands of people came 
 
 Emilia felt terribly responsible for Heinkel’s disappearance.
 
-From what Garfiel had heard, Heinkel had made contact with her without Garfiel and the others knowing, and had clung to her quite desperately. A third party had stepped in to defuse the moment, apparently, yet before they could ever sit down and talk again, Heinkel had disappeared.
+By all accounts, she had come into contact with Heinkel without Garfiel and the others knowing, and he had clung to her quite desperately. A third party had stepped in to defuse the moment, apparently, yet before they could ever sit down and talk again, Heinkel had disappeared.
 
 Garfiel figured he was just about as down about it as Emilia was. —He’d crossed paths with Heinkel more often than you’d expect, and they’d even held the same ground together in the battle against the Great Disaster.
 

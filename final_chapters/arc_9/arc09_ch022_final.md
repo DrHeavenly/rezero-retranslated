@@ -566,7 +566,7 @@ For her part, Felt emerged from behind *Aldebaran* muttering under her breath. W
 
 It was tricky deciding how much to let her in on, yet Felt’s confusion about *Aldebaran* was only natural if she knew the Divine Dragon before the Tome of the Dead was installed. Ignoring her and letting her raise a racket would only make the road ahead harder, though—
 
-“You talk just like Big Bro over at Big Sis Emilia’s… or like you, Helmet Bastard.”
+“That thing talks just like Big Bro over at Big Sis Emilia’s… or like you, Helmet Bastard.”
 
 “…The agency decided the old act wasn’t sellin’, so he’s in the middle of a character crisis right now. Also, quit callin’ me ‘Helmet Bastard,’ all right? It’s Aldebaran.”
 

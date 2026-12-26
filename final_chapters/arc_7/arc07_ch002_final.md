@@ -666,7 +666,7 @@ Ordinarily, he would expect a knife this size to chip badly under such heavy use
 
 “The clothes he had on looked expensive too… Just who was that guy?”
 
-Wondering about that as he ran, Subaru hurried back out into the original clearing. Then, deliberately searching around the spot where Rem had flipped him over—
+Wondering about that as he ran, Subaru hurried back out into the original grassland. Then, deliberately searching around the spot where Rem had flipped him over—
 
 “—Found it. This has gotta be the real trail.”
 

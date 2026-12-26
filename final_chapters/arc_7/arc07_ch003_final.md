@@ -130,7 +130,7 @@ Laid out across the ground, the snare was rigged so that stepping into the loop 
 
 Nor did he have the leisure to stand around studying it.
 
-“Even without her memories, all of Rem’s practical know-how and dexterity are still right there, huh… Being the one chasing her like this, I can really see that Rem’s Nee-sama’s little sister.”
+“Even without her memories, all of Rem’s practical know-how and dexterity are still right there, huh… Being the one chasing her like this, I can really see that Rem is Nee-sama’s little sister.”
 
 It was an obvious thing to say, yet he was being made to feel it in his bones all over again. Needless to say, this was the last way he had ever wanted to be reminded of it, which left a bitter taste in his mouth.
 
@@ -180,7 +180,7 @@ He had to catch up to Rem and secure her before that gap became decisive—
 
 “————”
 
-Having sprung the large trap in front of him, Subaru held his breath for a moment.
+Having disarmed the large trap in front of him, Subaru held his breath for a moment.
 
 Looking this way and that, he searched for the next path Rem had taken after rigging this trap. To find it, he had to pick up the scant traces she had tried to avoid leaving.
 

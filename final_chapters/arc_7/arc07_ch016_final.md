@@ -156,7 +156,7 @@ Her acting like one of the gang gave him mixed feelings, yet for the moment, the
 
 Galling as it was to admit, the fact remained that Louis’s presence had genuinely helped them get past the checkpoint.
 
-“Still, it really does have a totally different feel from Lugunica. The Royal Capital and Priestella each had their own distinct quirks, except…”
+“Still, it really does have a totally different feel from Lugunica. The Royal Capital and Priestella each had their own little differences here and there too, but…”
 
 Taking in the atmosphere of the streets, Subaru compared it against the towns of the Kingdom of Lugunica in his head.
 

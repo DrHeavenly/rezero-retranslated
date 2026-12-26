@@ -120,7 +120,7 @@ To spin out a time of light, the mismatched gears of the world engaging and begi
 
 Even if it’s an auditory hallucination, it doesn’t matter. In fact, that’s how it should turn out.
 
-Natsuki Subaru thought, and played this as the best move to break through the situation. Then he can trust it. —No, he has no choice but to trust it.
+Natsuki Subaru thought, and played this as the best move to break through the situation. Then it can be trusted. —No, there is no choice but to trust it.
 
 That was the last-ditch best move left to Al—Aldebaran—who had called out to Subaru that the Witch hadn’t run out of tricks yet.
 

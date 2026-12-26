@@ -324,7 +324,7 @@ If there was one thing that was certain—
 
 Chuckling to herself, Serina looked as though she had an ace up her sleeve that Roswaal didn’t know about.
 
-Roswaal, too, had a singularity in mind. How much power he could bring to bear in this unfamiliar land was unclear, but left to his own devices, he was likely to stir up something out of the ordinary.
+Roswaal, too, had a singularity in mind: someone who, left to his own devices, was likely to stir up something out of the ordinary, though how much power he could bring to bear in this unfamiliar land was unclear.
 
 Where that boy was concerned, no matter how dire a predicament he fell into, he would find a way to break through it. The only question was whom he met amid that predicament, how many people he wished to save, and how far the ripples of that wish spread.
 

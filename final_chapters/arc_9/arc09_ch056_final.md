@@ -600,7 +600,7 @@ Why, how did this happen? Somebody, please, explain it to me properly.
 
 What am I supposed to do? I did everything, didn’t I? I did it over and over, didn’t I?
 
-I did everything I could think of. I fought and won, didn’t I? I fought and lost, didn’t I? I fought and let them die, didn’t I? I fought and died, didn’t I? I didn’t fight and died, didn’t I? I ran away, didn’t I? I cried, didn’t I?
+I did everything I could think of. I fought and won, didn’t I? I fought and lost, didn’t I? I fought and let them die, didn’t I? I fought and died, didn’t I? I died without fighting, didn’t I? I ran away, didn’t I? I cried, didn’t I?
 
 “The stars. —Your stars were bad.”
 
@@ -896,7 +896,7 @@ As he had proven up to this point, numbers and raw strength couldn’t corner Al
 
 It was none of those, Aldebaran intuited from the Witch of Melancholy’s eyes.
 
-To begin with, his opponent could apply *compression* to her own thought process and arrive at conclusions while ignoring the concept of time. Any idea Aldebaran could think of and immediately discard, the Witch of Melancholy would have discarded too during her deliberation before acting. —In other words, he was wrong.
+To begin with, his opponent could apply *compression* to her own thought process and arrive at conclusions while ignoring the concept of time. Any idea Aldebaran could think of and immediately discard, the Witch of Melancholy would have discarded too during her deliberation before acting. —In other words, that wasn’t it.
 
 Shift your thinking from the ground up and catch up to her.
 

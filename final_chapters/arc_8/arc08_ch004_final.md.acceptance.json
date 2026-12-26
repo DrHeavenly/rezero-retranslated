@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch004_jp.md",
   "source_sha256": "c1f02072c66e863455d0c36d4d4b2d27151f9e342fddf99a23d8d11bfc505b72",
   "final_path": "final_chapters/arc_8/arc08_ch004_final.md",
-  "output_sha256": "672e8bf275a712f950b60da2699dc43b383456bf1faf54c0cf430a3569d7cf3a",
+  "output_sha256": "735449340fb76963504ea1bdb3ee23e1693cf4e267ee4c5a9e72f041c69ea57d",
   "reference_sha256": "30b98e3e9a84296cb1f909567c5ba0074d51c41f66ab4c5adebc7355529cbe9c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -100,6 +100,23 @@
         "カチュア is “Katya”"
       ],
       "prior_receipt_sha256": "8ace09d10ecfaa2fb8980054c077ee64717d63e4d08a482fd1966ceee489695d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "672e8bf275a712f950b60da2699dc43b383456bf1faf54c0cf430a3569d7cf3a",
+      "output_sha256": "735449340fb76963504ea1bdb3ee23e1693cf4e267ee4c5a9e72f041c69ea57d",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        152
+      ],
+      "findings": [
+        "\"As the warrior put his fighting spirit into his roar\" trails after \"the imperial soldier abruptly vanished from Izmail's sight\", so \"the warrior\" reads as the soldier or a third person, when it is Izmail who is roaring."
+      ],
+      "prior_receipt_sha256": "30ea008fada84c2070bebfd5b3e9b45d9cca263dfba918ea0e26f658414cd2da"
     }
   ]
 }

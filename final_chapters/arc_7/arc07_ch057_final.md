@@ -472,7 +472,7 @@ The power of a transcendent, worthy of a place among the Nine Divine Generals.
 
 It was easy to see why Abel had wanted someone like her on his side. Someone with strength like hers could surely accept with ease even a destiny that would sway the course of the world.
 
-Without hesitating when the moment came, as Taritta did.
+And she would not have hesitated the way Taritta had when the moment came.
 
 “You have saved me again, Taritta.”
 

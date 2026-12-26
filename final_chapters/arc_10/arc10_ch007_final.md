@@ -456,7 +456,7 @@ Fuming with righteous indignation, Beatrice began pattering her foot down on the
 
 Glancing over, Subaru also saw Rem placing a hand over her chest in quiet relief at the bond forming between Emilia and Filore.
 
-Even though it had been something that needed to be addressed, she could have triggered a fallout between them. It wasn’t hard to imagine how Rem felt.
+Even though it had been something that needed to be addressed, she could have caused a falling-out between them. It wasn’t hard to imagine how Rem felt.
 
 “Wanna become friends with her too, Rem?”
 
@@ -488,7 +488,7 @@ It was probably because all her longing for friendship was focused on one person
 
 “Oh man, no wonder this Saint couldn’t make any friends!”
 
-Filore tugged on the arm of Emilia’s she was holding and spun neatly into her embrace, and at that attitude, Subaru pressed a hand to his forehead, thinking this friendship might be trickier than he’d bargained for.
+Holding Emilia’s arm, Filore tugged on it and spun neatly into her embrace. Seeing her act like that, Subaru pressed a hand to his forehead, thinking this friendship might be trickier than he’d bargained for.
 
 Watching their back-and-forth, Emilia gave a wry smile as she ended up hugging Filore from behind.
 

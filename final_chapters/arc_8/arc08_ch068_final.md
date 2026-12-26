@@ -220,7 +220,7 @@ Having understood that much, Vincent felt something snag for a moment in the bac
 
 “The Witch was present here? Before she was set ablaze?”
 
-“No. The Witch, has not burned. Attacked Olbart and herself, together.”
+“No. The Witch, has not burned. Olbart and I, attacked together.”
 
 “————”
 

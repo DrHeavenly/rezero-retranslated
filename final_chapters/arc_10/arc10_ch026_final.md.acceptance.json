@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch026_jp.md",
   "source_sha256": "ccad37ca3e1610eb8984be7b0fd16198300cb8c2adb1677a28a9bafc102e8a28",
   "final_path": "final_chapters/arc_10/arc10_ch026_final.md",
-  "output_sha256": "30b5e37bf97441b92451d891acd721acf13a62fdee844aebeefb8670adebe021",
+  "output_sha256": "74d269a5594c60bb504f47521545fe3eb891858af49c92d493db5b3761294757",
   "reference_sha256": "fb24ac6c3016eae76132c547af3da5aba91d1a5c01a187f26ab153bea7dfc772",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -102,6 +102,23 @@
         "水門都市 is “Water Gate City”"
       ],
       "prior_receipt_sha256": "a7fbc9d460b6d78e3104a0fbdccbd97077b86b6c650e0cec3c736988dbc53947"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "30b5e37bf97441b92451d891acd721acf13a62fdee844aebeefb8670adebe021",
+      "output_sha256": "74d269a5594c60bb504f47521545fe3eb891858af49c92d493db5b3761294757",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        403
+      ],
+      "findings": [
+        "エミリアたち means \"Emilia and the others\"; the Japanese does not name Felt or limit the group to two people."
+      ],
+      "prior_receipt_sha256": "05db154f57761df9d52d61067c32e0a638beebbf6f7842a0d5f1c252688cacb1"
     }
   ]
 }

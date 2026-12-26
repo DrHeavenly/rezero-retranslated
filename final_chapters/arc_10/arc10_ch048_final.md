@@ -40,7 +40,7 @@ Not that he expected ownership of a flying castle to be decided on paper, but he
 
 “Gotcha. So as long as he’s just flying around, he’s the same as a bird.”
 
-“Somehow, it feels like that very way of thinking is already being abused, in fact…”
+“Somehow, it feels like that very way of thinking is being abused, in fact…”
 
 That, at least, was Beatrice reading too much into it, though Subaru did get the feeling that if he threw this same question at Roswaal, he’d get the exact same argument as Russell’s right back.
 
@@ -582,7 +582,7 @@ Saying that, Dandon let out a breath laden with countless emotions.
 
 It was the relief of someone who, after endless agony and toil, had finally reached the scene he’d pictured in his mind. How did Subaru know? Simple. —Because Subaru knew that feeling himself.
 
-After enduring Return by Death over and over and shattering a cruel fate, there was something that welled up inside your chest.
+When you’ve endured Return by Death over and over and shattered a cruel fate, something wells up from inside your chest.
 
 Dandon let out a breath much like that.
 

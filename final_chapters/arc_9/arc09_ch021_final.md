@@ -352,7 +352,7 @@ He was now convinced that the Helmet Bastard, in all likelihood, wielded an Auth
 
 Worse still, reluctant as he was to admit it, he had narrowed the Helmet Bastard’s Authority down to either *reading his opponent’s mind* or *glimpsing the immediate future*. For the moment, though, he judged precognition more likely than mind-reading.
 
-Given how relentlessly the man kept dodging their attacks, if he were reading anyone’s mind, it would unquestionably have to be his own—so Old Man Rom had set a test to verify it.
+Given how relentlessly the man kept dodging their attacks, if he were reading anyone’s mind, it would unquestionably have to be Old Man Rom’s own—so Rom had reasoned, and he had set a test to verify it.
 
 He had issued different orders to two squads, commanding the first to pass straight by without attacking and the second to strike with everything they had; yet the Helmet Bastard had moved to intercept the first squad he could have ignored for the moment, walking straight into a pincer with the second. Had he been reading Old Man Rom’s mind, or the mind of anyone in the first squad, he would never have saddled himself with such needless trouble.
 

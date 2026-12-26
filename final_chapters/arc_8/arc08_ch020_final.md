@@ -518,7 +518,7 @@ Namely—
 
 As Ubilluk’s gaze flicked toward him and those words spilled out, Subaru’s eyes went wide and frozen in shock.
 
-Just moments ago, he had been questioning whether he should swallow Ubilluk’s claims whole—yet what followed gave him no choice but to see a reason to believe.
+Just moments ago, he had been questioning whether he should swallow Ubilluk’s claims whole—and as for what followed, he really couldn’t see any reason to believe it.
 
 Because there was only one person who fit the exact description Ubilluk had just given.
 

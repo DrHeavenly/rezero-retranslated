@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch071_jp.md",
   "source_sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3",
   "final_path": "final_chapters/arc_8/arc08_ch071_final.md",
-  "output_sha256": "dba2323ce115f5fe87b05b41a105e03dadd2c483621627fbf3889554a776bdc9",
+  "output_sha256": "3e48e71325b952c74cf56c68413de70c2a597cd217c80c2832f0022d14840d97",
   "reference_sha256": "86e31ef528484cfc84617a6d6b8247e8bdcb291ae16c7f8014a44707bd635e4f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -126,6 +126,23 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "24612e53cbc527150a30a289c6423e60faa530a091bfcc65729a08eee056af9f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "dba2323ce115f5fe87b05b41a105e03dadd2c483621627fbf3889554a776bdc9",
+      "output_sha256": "3e48e71325b952c74cf56c68413de70c2a597cd217c80c2832f0022d14840d97",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        61
+      ],
+      "findings": [
+        "“Then he can trust it” follows a sentence whose only subject is Natsuki Subaru, so it reads as Subaru trusting his own move, when the Japanese has someone else trusting Subaru's move."
+      ],
+      "prior_receipt_sha256": "bc6f9bd782aca0d155baf16d35b84434fd8b0bac1f9cacaad9d8586c8363c412"
     }
   ]
 }

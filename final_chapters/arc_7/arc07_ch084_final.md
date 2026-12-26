@@ -302,7 +302,7 @@ By all accounts, constructing this single “Tearoom” alone had cost enough go
 
 Rather than hinting between the lines, Berstetz moved to strip away the mask with blunt, direct words.
 
-Told that to his face, Vincent closed one eye. He was taking a moment to think, or so it might seem. His answer was already decided. This silence, too, was simply a way to let the moment stretch.
+Told that to his face, Vincent closed one eye. Not to think it over. His answer was already decided. This silence, too, was simply a way to let the moment stretch.
 
 Even knowing that trick didn’t work on the old man sitting across from him, he never cut corners.
 

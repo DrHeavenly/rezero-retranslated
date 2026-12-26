@@ -198,7 +198,7 @@ At Priscilla’s question, Abel nodded without hesitation.
 
 Hearing her mention the method used to drive off Arakiya, Subaru frowned as something clicked in his mind too. —In the middle of Al and Arakiya’s clash of blades, there had been a moment when Arakiya’s condition had suddenly turned strange.
 
-“Wait, wasn’t that something you did, Al…?”
+“Wait, so that wasn’t something you did, Al…?”
 
 “Hm? Wasn’t me. For starters, if that had been my doing, I would’ve handled what came right after a little more smoothly, don’tcha think? I got knocked away and sent flying over the edge, remember?”
 

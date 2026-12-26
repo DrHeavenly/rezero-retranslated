@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch067_jp.md",
   "source_sha256": "d7b0e1faf529fb71d303897fdebbb83847abaa69db8f26fb84c0353f37b2551f",
   "final_path": "final_chapters/arc_8/arc08_ch067_final.md",
-  "output_sha256": "6ed0e6930bab83c716595b1c6af6f2e6b399d392bbbb61af26424d9ac6dc213e",
+  "output_sha256": "037c1d61b0d9449e7c2f055dbb527b5949f111bfc5405cc37fab927e7bdc341b",
   "reference_sha256": "808a494e15043b1cb582d289dae4a77a6e1f2df47253e0bc0ca31458b3e7fff9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -133,6 +133,23 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "d715880fc04ce378edfc08863d5e6e8c38b62cdf70d0f34c8fd9267b0ba57466"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6ed0e6930bab83c716595b1c6af6f2e6b399d392bbbb61af26424d9ac6dc213e",
+      "output_sha256": "037c1d61b0d9449e7c2f055dbb527b5949f111bfc5405cc37fab927e7bdc341b",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        240
+      ],
+      "findings": [
+        "The Japanese says only ユーガルドたちの戦い and does not name Vincent, and \"Eugard and Vincent’s fight\" can be misread as the two fighting each other."
+      ],
+      "prior_receipt_sha256": "713f98209c679089a06196b977780cf5a2d35c2fe8162b4bb2d164d187b06f93"
     }
   ]
 }

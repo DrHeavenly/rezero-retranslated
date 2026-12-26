@@ -474,7 +474,7 @@ Countless times Yae had killed him, and more times than she ever wanted to count
 
 There was no one else like him. She did not want one. She did not even want to think about it.
 
-Even now, freed from that endless cycle by the monster’s whim, sworn to obedience, following his objective with body and soul, it remained carved into the very depths of her soul.
+Even now, when the monster’s whim had freed her from that endless cycle, even now, when she had been made to swear obedience and was serving his objective with body and soul, it remained carved into the very depths of her soul.
 
 “—Your stars were bad.”
 
@@ -546,7 +546,7 @@ A wish that had to be fulfilled and a prayer she desperately wanted to see throu
 
 And Rem knew where that sense of mission welled up from.
 
-“Because I… Rem, too, am the same.”
+“Because I… because Rem is the same, too.”
 
 Even as she plummeted headlong from five thousand meters in the sky, a horn sprouting from her brow and wounds all over her body, the reason Rem could still stand here like this was also a sense of mission.
 
@@ -738,7 +738,7 @@ To reach her, Yae drew her trump card.
 
 “————”
 
-All twenty fingers and toes of both hands and feet—the enemy had slipped past the full mobilization of her steel threads.
+The enemy had slipped through the full mobilization of her steel threads, wielded with all twenty fingers and toes of both hands and feet.
 
 Yet there was one. One still left. The trump card of Yae Tenzen’s steel-thread arts: her red tongue, stuck out toward her opponent like a taunt—
 

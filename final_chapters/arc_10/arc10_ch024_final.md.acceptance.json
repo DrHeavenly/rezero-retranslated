@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch024_jp.md",
   "source_sha256": "90d5ecf72ee932872acb599890551c5fab64ac1739ff203b67ce5c50089f162b",
   "final_path": "final_chapters/arc_10/arc10_ch024_final.md",
-  "output_sha256": "247c8064ee76b51899d679efebebbefa0f2ebc419c9153756d45d0a8596a5c8f",
+  "output_sha256": "a6522586faaa0baeb241d302d1da68bcdb5004b43998ddfd3b63b0d49a84ae07",
   "reference_sha256": "f26976dade617514fa12ef2ab7f6ad61a7d7208f2fd77fffec9ee5abf5118e7c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc10-ch024-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "247c8064ee76b51899d679efebebbefa0f2ebc419c9153756d45d0a8596a5c8f",
+      "output_sha256": "a6522586faaa0baeb241d302d1da68bcdb5004b43998ddfd3b63b0d49a84ae07",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        191
+      ],
+      "findings": [
+        "相手以上に means each knows the other's abilities better than the other does, not better than they know their own abilities."
+      ],
+      "prior_receipt_sha256": "e8a7d399ab911caf6ec33ff4c04ea2f9bf9009611664c6e42f02c14d0df1bb6c"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch051_jp.md",
   "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
   "final_path": "final_chapters/arc_9/arc09_ch051_final.md",
-  "output_sha256": "ebaf0e8c9bb01a2eabfa4094893e1be6ff115bdd9b19f8d1cc9d0926b06f0b64",
+  "output_sha256": "92a53f55db4e157cdcdfb4b411aa9837a52824ad5962e036bf1380b37ea17f4a",
   "reference_sha256": "645d4783e8e03bc0f0d2e125d5209a41ad7df6917d90dfd304422fdc39166136",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -89,6 +89,27 @@
         "鉄血の掟 is “iron-and-blood code”"
       ],
       "prior_receipt_sha256": "ac08b19d7156c97b4c5bb133261a6a8a818cb6983ed155d8f2ee60c89ea4ddc0"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ebaf0e8c9bb01a2eabfa4094893e1be6ff115bdd9b19f8d1cc9d0926b06f0b64",
+      "output_sha256": "92a53f55db4e157cdcdfb4b411aa9837a52824ad5962e036bf1380b37ea17f4a",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        238,
+        274,
+        370
+      ],
+      "findings": [
+        "\"Rem, too, am the same\" is broken English: the third-person name clashes with \"am\", though the Japanese is a natural self-correction from \"I\" to \"Rem\".",
+        "The opening \"All twenty fingers and toes of both hands and feet—\" is left dangling, so the reader cannot tell that she was using them to wield the threads (用い).",
+        "服従を誓わされ is causative-passive (she was made to swear obedience), but \"sworn to obedience\" loses the coercion, and the string of modifiers about her dangles onto \"it remained carved\"."
+      ],
+      "prior_receipt_sha256": "62d236e1f39bab46ac27165771ccf6e9fbbefb2e1c2708a3a27bfe2de5bf98d3"
     }
   ]
 }

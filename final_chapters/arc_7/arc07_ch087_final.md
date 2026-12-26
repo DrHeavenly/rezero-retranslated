@@ -326,7 +326,7 @@ And then, when the distance between them closed to just a few meters—
 
 Kafma had begun to fall back. Now he discarded his mid-range briar attacks and came back at Garfiel.
 
-For an instant, Garfiel was on guard against the shockwave that had swept away the centaurs being unleashed, yet Kafma did not open his chest; instead, he detached the briars from both swinging arms and made the wings on his back thrum.
+For an instant, Garfiel was on guard, expecting Kafma to unleash the shockwave that had swept away the centaurs, yet Kafma did not open his chest; instead, he detached the briars from both swinging arms and made the wings on his back thrum.
 
 In a fraction of a second, at the same time those wings beat at a speed difficult for the eye to register, Kafma kicked off the rampart and appeared right beside Garfiel. It was not his speed but the shift in tempo.
 

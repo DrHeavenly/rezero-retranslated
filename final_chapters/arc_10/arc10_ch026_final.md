@@ -804,7 +804,7 @@ Filore cut Tiga off sharply.
 
 Tiga caught his breath at her vehemence, and Sakura lowered her eyes. Seeing their reaction, Filore let out a hoarse “I’m sorry.”
 
-“I know… I’m sorry. Still, knowing makes me even angrier. If I don’t obey what the people at the castle decide, they’ll stop treating me as a Royal Selection candidate. And if they stop treating me as a Royal Selection candidate, I won’t be able to help Emilia and Felt. So I have to wait, just like they tell me to.”
+“I know… I’m sorry. Still, knowing makes me even angrier. If I don’t obey what the people at the castle decide, they’ll stop treating me as a Royal Selection candidate. And if they stop treating me as a Royal Selection candidate, I won’t be able to help Emilia and the others. So I have to wait, just like they tell me to.”
 
 “Filore…”
 

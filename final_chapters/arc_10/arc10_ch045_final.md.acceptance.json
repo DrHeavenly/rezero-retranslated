@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch045_jp.md",
   "source_sha256": "2afc7f5ed0052abce33d23593c5535f6e88d659adf0b3f513483d995f8558293",
   "final_path": "final_chapters/arc_10/arc10_ch045_final.md",
-  "output_sha256": "e6b9164b0588450e8c521a9322212c7ba139f2803e13e2ff001c0a1ae1e6a888",
+  "output_sha256": "069a4118a73e9ed50b0f087450684197254837a87be70e9929429a010953de13",
   "reference_sha256": "5f59c1e5bc7171efea7469e99f32fe78cbf21b87c64e79d1c43da778e24cea73",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -91,6 +91,23 @@
         "repeated line matches its earlier wording"
       ],
       "prior_receipt_sha256": "6a754dc947b0be661bb4528d998ef01daeb7ac8633843c023c7ad330fa660746"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e6b9164b0588450e8c521a9322212c7ba139f2803e13e2ff001c0a1ae1e6a888",
+      "output_sha256": "069a4118a73e9ed50b0f087450684197254837a87be70e9929429a010953de13",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        135
+      ],
+      "findings": [
+        "The Japanese names only Beatrice and Ferris followed by たち (\"and the others\"), so naming Russell is an addition."
+      ],
+      "prior_receipt_sha256": "683921e16c79287a0f352ffda5ba7a120d4f57def8fe300204ee75fdd21c7df3"
     }
   ]
 }

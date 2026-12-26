@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch007_jp.md",
   "source_sha256": "ff012863b0b8a28617148a6ada1f20c8f9ed0f98c00f9a11878a98fa538c1686",
   "final_path": "final_chapters/arc_10/arc10_ch007_final.md",
-  "output_sha256": "33abe34859678b2697a5f4e5960b3eb21b26d27150c80968a0706e71d0946b21",
+  "output_sha256": "34d2e52fc20531d2e4c0bb6d115e7758c4e3c5dc93935d119217e78aa76fe1ff",
   "reference_sha256": "ca798a51bd23c52c98318cc40b0f8bb9bbc05c6196abbeb5f563f91a3c5c2661",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,25 @@
         "repeated line matches its earlier wording"
       ],
       "prior_receipt_sha256": "5f9ac0eb7428adfd6cb841abe45dd7246fffef0c006981c79322a76bbeb235d3"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "33abe34859678b2697a5f4e5960b3eb21b26d27150c80968a0706e71d0946b21",
+      "output_sha256": "34d2e52fc20531d2e4c0bb6d115e7758c4e3c5dc93935d119217e78aa76fe1ff",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        229,
+        245
+      ],
+      "findings": [
+        "\"The arm of Emilia’s she was holding\" and the dangling \"and at that attitude, Subaru\" are clumsy and make the reader stop to parse the sentence.",
+        "\"Triggered a fallout between them\" misuses \"fallout\" (aftereffects) where 破談 means a break in the relationship, so a careful reader stumbles."
+      ],
+      "prior_receipt_sha256": "48c08f11746d645446b5d141b3756c6f2a25d5189d46b248d252208007d5dc7f"
     }
   ]
 }

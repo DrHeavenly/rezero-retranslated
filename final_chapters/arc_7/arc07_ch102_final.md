@@ -100,7 +100,7 @@ All of them were targets he ought to kill while he had the chance—that was Tod
 
 —Otto Suwen frequently found himself cursing his own carelessness.
 
-The fact that Natsuki Subaru and Rem had vanished without a trace, landing them in the predicament of coming all the way to the Vollachian Empire like this, was the prime example, yet there were plenty of other points for self-reflection besides.
+The fact that Natsuki Subaru and Rem had vanished without a trace, landing Otto and the others in the predicament of coming all the way to the Vollachian Empire like this, was the prime example, yet there were plenty of other points for self-reflection besides.
 
 What Petra had chided him for just moments ago was also a matter demanding deep reflection.
 

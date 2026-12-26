@@ -880,7 +880,7 @@ The instant everything on the battlefield was held captive by the white Dragon t
 
 Raising a shriek, Petra tumbled into the chest of Otto as he forcibly threw himself backward onto the ground. At the bottom of his field of vision, Medium landed flat on her backside from the shove.
 
-That much was the absolute most evasive action Otto could manage in that split second.
+That much was the best Otto could manage by way of evasive action in that split second.
 
 —Right above the heads of the falling Otto and Petra, and of Medium sitting flat on her backside, a mass of bright red burning flame tore past, scorching the atmosphere as it went.
 

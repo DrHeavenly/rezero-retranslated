@@ -38,7 +38,7 @@ Otto, the camp’s internal affairs officer, gave off a gentle, mild-mannered im
 
 Perhaps people truly couldn’t be judged by appearances, though she wondered if it could really be summed up that simply.
 
-“It is not only him, either, but are Emilia-san’s allies all people of that sort? Garfiel, and Roswaal-san too…”
+“He is like that as well, but are Emilia-san’s allies all people of that sort? Garfiel, and Roswaal-san too…”
 
 “Roswaal-sama.”
 

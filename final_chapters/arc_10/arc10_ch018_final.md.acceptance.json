@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch018_jp.md",
   "source_sha256": "72ce19f60cb60f326b0094ae288a97c8be2121b2a2830009c598f9dc02a6419b",
   "final_path": "final_chapters/arc_10/arc10_ch018_final.md",
-  "output_sha256": "0d08cb927e4b601df63ea090fc26ae3cbe944764f219da1b54437cae1a6cb6fe",
+  "output_sha256": "12872d61f773b9f543290ca1c4603bb5f9ae652feb0e33bdc5055ef5180827ee",
   "reference_sha256": "7900d15b8daba1f55707f8c438c3e2b12f1f158e9ea0764223729ca365b3f01e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -125,6 +125,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "8040e941e7c10854d0140ef09f4dfaf8ec8a048953da9ecb3673cccf347db727"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0d08cb927e4b601df63ea090fc26ae3cbe944764f219da1b54437cae1a6cb6fe",
+      "output_sha256": "12872d61f773b9f543290ca1c4603bb5f9ae652feb0e33bdc5055ef5180827ee",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        27
+      ],
+      "findings": [
+        "The trailing 「されては……」 is a worried, unfinished question about whether the two are being mistreated, but the English reads as a flat assertion that they are not."
+      ],
+      "prior_receipt_sha256": "aca1517da97360811f9da3542991aedf04764bf141caf7a6229e17b5d1566c51"
     }
   ]
 }

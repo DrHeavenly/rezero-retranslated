@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch038_jp.md",
   "source_sha256": "ed87915246f631d463f2304c53de6052b7e01a59196a812bfe0dc6dd60b91242",
   "final_path": "final_chapters/arc_10/arc10_ch038_final.md",
-  "output_sha256": "e2bc62be752b6ca21192c003c0d975bbe5fa527f605fbf43837eee97d536cc32",
+  "output_sha256": "338279ee6bc2fc8587f566b081fd834dc9d1636e51ea599f9b3e6de9d224c36e",
   "reference_sha256": "607089003b208495edab4402f40cf78e967ceb20bd2d6fc8895aa5bd49e9a37c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc10-ch038-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e2bc62be752b6ca21192c003c0d975bbe5fa527f605fbf43837eee97d536cc32",
+      "output_sha256": "338279ee6bc2fc8587f566b081fd834dc9d1636e51ea599f9b3e6de9d224c36e",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        154
+      ],
+      "findings": [
+        "The English opens with \"them\" and \"they\" but switches to an unexplained \"he\" in the next sentence, although the Japanese keeps one viewpoint character throughout."
+      ],
+      "prior_receipt_sha256": "09b76f2ea55f301596a47f2c6a34d611adae941b6d0e7166233d039e90a628c0"
+    }
+  ]
 }

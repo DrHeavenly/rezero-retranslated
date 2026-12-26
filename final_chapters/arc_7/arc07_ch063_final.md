@@ -854,7 +854,7 @@ Yes, that was right. If Subaru were the lion, he would aim for the *dangerous on
 
 Facing the roaring, charging lion head-on, Subaru gritted his back teeth. Though a terror that made his insides tremble gripped him, he wouldn’t lose, wouldn’t run, and wouldn’t cry.
 
-He’d been killed twice already, and he meant it, however many more times he had to go through something this terrifying.
+Even though he’d been killed twice already, and no matter how many more times he had to go through something this terrifying.
 
 “Don’t think I’m gonna cry and give up right away just ’cause I’m a kid!!”
 

@@ -430,7 +430,7 @@ Subaru was half-tempted to ask Todd if he wanted to adopt her on the spot, befor
 
 “I can tell. A child is watching you, so please try to conduct yourself with a little more sense.”
 
-That was the greeting Subaru received from Rem as they sat down around a small table at lunchtime.
+That was the admonition Subaru received from Rem as they sat around the same table at lunchtime.
 
 Much as he wanted to protest that today’s injuries had hardly been his fault, arguing the point would get him nowhere, so he nodded meekly. Right beside him, mimicking his motion, Louis bobbed her head up and down too.
 
@@ -808,7 +808,7 @@ With that, Rem stepped past the frozen Subaru, leaning on her wooden cane as she
 
 Watching her move a little farther away with each step, Subaru found himself at a loss for words.
 
-He had no counterargument to ease the wariness in Rem’s heart.
+Unfortunately, he had no means of softening Rem’s obstinate heart.
 
 As the Witchbeast incident had just made clear, Subaru knew far too little about this world’s common sense. He barely understood the Kingdom’s, let alone the Empire, a completely unfamiliar land.
 

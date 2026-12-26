@@ -478,7 +478,7 @@ Clenching her teeth tight, Tanza honed her nerves to a razor’s edge.
 
 Perhaps scarred at heart by the battle against that terrifying Rowan, Yorna was not in top form, and Tanza had been entrusted with the duty of protecting her. She could not rely on Eugard, of course, who was fighting, nor on Emilia, who had split off from them along the way here.
 
-Therefore, since she could not carelessly wade into Eugard and Vincent’s fight, what Tanza could do was be the first to notice if anything went amiss around them—
+Therefore, since she could not carelessly wade into the fight Eugard and the others were waging, what Tanza could do was be the first to notice if anything went amiss around them—
 
 “—Yorna-sama! Look there!”
 

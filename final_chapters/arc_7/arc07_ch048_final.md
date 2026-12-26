@@ -402,7 +402,7 @@ Since that *oni mask* had the effect of *recognition inhibition*, the very idea 
 
 “Changed how?”
 
-“If that wretch Olbart and Tanza orchestrated this from the very beginning, they will soon realize that we might recruit more hands as well. Were it Olbart alone, he would hold no influence in the Demon City, but with Tanza added in, it is a different story. That girl holds the position of Yorna Mishigure’s attendant.”
+“If that wretch Olbart and Tanza orchestrated this from the very beginning, they will soon arrive at the option of recruiting more hands as well. Were it Olbart alone, he would hold no influence in the Demon City, but with Tanza added in, it is a different story. That girl holds the position of Yorna Mishigure’s attendant.”
 
 Being the attendant to Yorna, who held the highest position in Chaos Flame, was like being her secretary. In other words, Tanza was roughly second only to Yorna in authority in this city.
 

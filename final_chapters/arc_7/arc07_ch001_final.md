@@ -262,7 +262,7 @@ His fine features framed eyes of jewel-bright yellow, which he gently lowered as
 
 “For several months now, the Empire has had a temporary ban on travel to and from the Kingdom. Something similar occurred with the Holy Kingdom of Gusteko to the north in connection with the Royal Selection, though that restriction has already been lifted…”
 
-“Meaning the Empire’s restriction has not been lifted, mhm? Because of our journey to the Watchtower, even that is not the latest word, but… assuming the situation has not changed.”
+“Meaning the Empire’s restriction has not been lifted, yes? Because of our journey to the Watchtower, even that is not the latest word, but… assuming the situation has not changed.”
 
 “Does that mean going to rescue Subaru and Rem is going to be hard?”
 

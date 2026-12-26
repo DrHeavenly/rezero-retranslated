@@ -52,7 +52,7 @@ Garfiel wanted the answer to Rem’s question too. —Though Otto, who had made 
 
 “Regrettably, I did not meet either of them inside the castle. However, I know the circumstances under which they were summoned there. They are most likely being held in custody.”
 
-“They are not being treated roughly…”
+“They are not being treated roughly, are they…?”
 
 “They are not. At the very least, I can state with certainty that the Kingdom’s soldiers would never behave in such a manner. And I expect that neither Emilia-sama nor Ram-san would make the rash choice to escalate the disturbance.”
 
