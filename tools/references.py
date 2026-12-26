@@ -42,6 +42,8 @@ def library(source=None):
             paths += [ROOT/'glossary'/f'arc_{n}.md' for n in range(7, int(arc[1]))]
         if section.exists(): paths.append(section)
         if arc and int(arc[1]) >= 7: paths.append(ROOT/'glossary/if_routes.md')
+        # Arc 8 holds the settled Arc 7-10 renderings, which the IF routes share.
+        if not arc: paths.append(ROOT/'glossary/arc_8.md')
     else:
         paths += list((ROOT/'glossary').glob('*.md'))
     for path in dict.fromkeys(paths):

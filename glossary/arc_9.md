@@ -12,7 +12,7 @@
 - **ナツキ・シュバルツ → Natsuki Schwarz** and **シュバルツ → Schwarz** (Arc 7 spelling; Schwartz retired 2026-11-24). Follow the source's use of the full or short name.
 - **エッゾ・カドナー → Ezzo Cadner**, **エッゾ → Ezzo**, and **フラム → Flam**. Preserve an address suffix when supplied, as in **エッゾ殿 → Ezzo-dono**.
 - **親竜王国 → the Dragonfriend Kingdom**, as in Arcs 7, 8 and 10. **獅子王国 → the Lion Kingdom**.
-- **カチュア → Katya**, matching the Arc 10 main story (*Kachua* belongs to the IF routes).
+- **カチュア → Katya** everywhere, the IF routes included.
 - **バーリエル領 → Barielle Domain**.
 - **『神龍アルデバラン』 → Divine Dragon Aldebaran**. Preserve the source-marked **『アルデバラン』 → *Aldebaran*** where it distinguishes that referent. **『神龍』ボルカニカ → Divine Dragon Volcanica**.
 - **後追い星 → the Following Star** for Aldebaran's self-epithet in Chapter 14.

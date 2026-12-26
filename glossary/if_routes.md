@@ -1,6 +1,6 @@
 # glossary/if_routes.md — IF routes section glossary
 
-Section-scoped reference records. Use relevant choices only; source meaning/withholding govern. Shared ownership: docs/translation/05_style_sheet.md.
+Section-scoped reference records. Use relevant choices only; source meaning/withholding govern. The settled Arc 7–10 renderings in `glossary/arc_8.md` also hold here unless an entry below says otherwise (2026-12-26). Shared ownership: docs/translation/05_style_sheet.md.
 
 ## Names
 - **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
@@ -16,14 +16,14 @@ Section-scoped reference records. Use relevant choices only; source meaning/with
 - **Beako** (not "Bea-ko"). Azamuku drifted; normalized.
 - **Kafma Irulux** — the established English fan spelling, adopted 2026-11-24 in place of the untraceable "Cufman Iluluks". **A brief never overrides the glossaries or the KB.**
 - **Lolimancer** for 幼女使い holds outside Arc 6, including Azamuku IF.
-- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+- **Katya** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once. The same woman as in the main story, so the same spelling (settled 2026-12-26; formerly *Kachua*).
 - **犬人 → dogkin**; **超越者 → transcendent(s)** (Azamuku IF).
 - **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
 - **Wrath IF:** global 薄紅 → **pale pink** is a fixed wording choice; its bracketed callback is italic and its first unbracketed use roman, with identical wording.
 - **メィリィ嬢 / 嬢 → "Lady Meili"** (Gluttony IF), distinct from the settled 女史 → Lady.
 - **判官びいき → "favoritism for the underdog"** (Gluttony IF).
 - **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
-- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6. The same labels hold when Rem speaks to Rigel or about Subaru to a child, and in Subaru's own speech to the children. Rigel's rougher 母ちゃん is **Mom**. Rem's spousal あなた is **dear**, which the story contrasts with *Papa* and *Subaru-kun* (L189–199) and brings back in her confession (L259).
 
 ## Withheld names — never resolve early
 - **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
@@ -31,9 +31,9 @@ Section-scoped reference records. Use relevant choices only; source meaning/with
 - **Mimagau IF:** 「ルナ」 is a false name; its meaning lands at P1 1081, the narration calls him **the false Luna** exactly **14** times (P1 1477–1623), and "Emilio" appears only from P1 1713.
 
 ## Terminology
-- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragonblade Reid (『龍剣』, as in the main story; 一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
 - **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
-- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachian Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachian Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; the Demon City Chaos Flame (魔都 → Demon City); Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
 - **Sasageru IF:** the Agzad Frozen Glacier/Canyon, the Mogorade Great Vent, the Witch of Melancholy (a later, different Witch from the KB's Hector; neither altered), Compress Agony / Compression, the Cursed Blade Aion, Divine Protection of Adaptation / Solitude / Repetition / Indomitability, spiritkin (lowercase, formed on "dragonkin"), Kostuul, the Hoshin Sayings.
 - **Gluttony IF:** patchwork (lowercase; the 32-repetition run reproduced at exactly 32).
 

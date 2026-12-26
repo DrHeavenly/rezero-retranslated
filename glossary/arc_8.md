@@ -1,6 +1,6 @@
 # Arc 8 glossary
 
-Settled 2026-12-25 against the source and applied to the published Arc 7–10 finals (`archive/superseded/R-20261225-wording*/` and `R-20261225-consistency*/`). Entries hold for Arcs 7–10 unless scoped.
+Settled 2026-12-25 against the source and applied to the published Arc 7–10 finals (`archive/superseded/R-20261225-wording*/` and `R-20261225-consistency*/`). Entries hold for Arcs 7–10 and the IF routes unless scoped.
 
 ## Corpse soldiers and flying dragons
 
@@ -10,7 +10,7 @@ Settled 2026-12-25 against the source and applied to the published Arc 7–10 fi
 
 ## Names and address
 
-- **カチュア → Katya** in the main story (*Kachua* belongs to the IF routes).
+- **カチュア → Katya** in the main story and the IF routes.
 - **バル兄ぃ → Bal-nii**, **マイルズ兄ぃ → Miles-nii**. **セッシー → Ceci**.
 - **運命様 → Lady Fate** in Subaru's challenge to fate: 運命様、上等だ → **Bring it on, Lady Fate**. (*Fate-sama* is Arc 6 ch. 78 only.)
 - **皇妃 / 正妃 → consort**. **女帝 → Empress**.
