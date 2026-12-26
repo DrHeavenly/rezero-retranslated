@@ -60,7 +60,8 @@ function scoreItem(item: SearchItem, query: string): number {
     if (haystack === q) return 90;
   }
   for (const haystack of haystacks) {
-    const idx = haystack.indexOf(q);
+    // From the start of a word, so "lion" doesn't find "Battalion".
+    const idx = ` ${haystack.replace(/[^\p{L}\p{N}]/gu, " ")}`.indexOf(` ${q.replace(/[^\p{L}\p{N}]/gu, " ")}`);
     if (idx !== -1) return 50 - idx;
   }
   return -1;
@@ -75,6 +76,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
   const [activeIdx, setActiveIdx] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
+  const opener = useRef<HTMLElement | null>(null);
   const trimmed = query.trim();
   const typed = trimmed.length > 0;
   // Where the reader is in the library, or -1 for a first visit.
@@ -120,6 +122,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
   ], [titles, hits]);
 
   useEffect(() => {
+    opener.current ??= document.activeElement as HTMLElement | null;
     inputRef.current?.focus();
     const previous = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -130,6 +133,11 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
     listRef.current?.querySelector(`#search-option-${activeIdx}`)?.scrollIntoView({ block: "nearest" });
   }, [activeIdx]);
 
+  function dismiss() {
+    onClose();
+    opener.current?.focus({ preventScroll: true });
+  }
+
   function goTo(option: Option) {
     onClose();
     router.push(optionHref(option));
@@ -138,7 +146,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
   const empty = typed && options.length === 0 && !searching;
 
   return (
-    <div className="palette-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+    <div className="palette-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget) { e.preventDefault(); dismiss(); } }}>
       <div className="palette" role="dialog" aria-modal="true" aria-label="Search chapters">
         <div className="palette-field">
           <SearchIcon />
@@ -157,7 +165,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
               } else if (e.key === "Enter" && options[activeIdx]) {
                 goTo(options[activeIdx]);
               } else if (e.key === "Escape") {
-                onClose();
+                dismiss();
               } else if (e.key === "Tab") {
                 e.preventDefault();
               }
@@ -172,7 +180,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
             autoComplete="off"
             spellCheck={false}
           />
-          <button type="button" className="icon-btn" tabIndex={-1} aria-label="Close search" onClick={onClose}><CloseIcon /></button>
+          <button type="button" className="icon-btn" tabIndex={-1} aria-label="Close search" onClick={dismiss}><CloseIcon /></button>
         </div>
         <div className="palette-list" ref={listRef}>
           {empty ? (

@@ -52,7 +52,8 @@ export async function searchText(query: string, limit = 8): Promise<TextHit[]> {
   const search = await engine?.search(query);
   if (!search) return [];
   const pages = await Promise.all(search.results.slice(0, limit).map((result) => result.data()));
-  return pages.map((page) => {
+  // A page can match by its title alone, which the palette already lists.
+  return pages.filter((page) => page.excerpt.includes("<mark>")).map((page) => {
     // Link to the paragraph holding the most matched words, which is usually
     // the passage the excerpt shows; ties go to the earliest.
     const paragraphs = page.anchors.filter((a) => /^p-\d+$/.test(a.id)).sort((a, b) => a.location - b.location);

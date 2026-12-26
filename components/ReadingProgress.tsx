@@ -73,10 +73,19 @@ function ContinueButton({ href, place }: { href: string; place: string }) {
   return <Link href={`${href}${position ? "#resume" : ""}`} className="btn">Continue {place}</Link>;
 }
 
-/** The homepage's one action: start the library, or pick up where the reader left off. */
-export function StartOrContinue({ href, label }: { href: string; label: string }) {
+/**
+ * The homepage's one action: start the library, or pick up where the reader left
+ * off. `chapters` is every chapter in order, so a finished one leads to the next.
+ */
+export function StartOrContinue({ href, label, chapters }: { href: string; label: string; chapters: [href: string, place: string][] }) {
   const last = useLastRead();
+  const read = useReadSet();
   if (!last) return <Link className="btn start-first" href={href}>{label}</Link>;
+  if (read.has(last.href)) {
+    const at = chapters.findIndex(([chapter]) => chapter === last.href);
+    const next = at < 0 ? undefined : chapters.slice(at + 1).find(([chapter]) => !read.has(chapter));
+    if (next) return <ContinueButton href={next[0]} place={next[1]} />;
+  }
   return <ContinueButton href={last.href} place={last.href.startsWith("/if/") ? last.kindLabel : `${last.context}, ${last.kindLabel}`} />;
 }
 
@@ -85,15 +94,18 @@ export interface ArcRow { href: string; kindLabel: string }
 /**
  * An arc's one action. The reader's place is the last chapter they opened, if it
  * is in this arc, or else the furthest one here they have finished; once that
- * chapter is read, the action moves on to the next.
+ * chapter is read, the action moves on to the next unread one.
  */
 export function ArcAction({ rows }: { rows: ArcRow[] }) {
   const last = useLastRead();
   const read = useReadSet();
   let at = rows.findIndex((row) => row.href === last?.href);
   if (at < 0) at = rows.findLastIndex((row) => read.has(row.href));
-  if (at >= 0 && read.has(rows[at].href)) at = at + 1;
-  if (at < 0 || at >= rows.length) return <Link className="btn" href={rows[0].href}>Start reading</Link>;
+  if (at >= 0 && read.has(rows[at].href)) {
+    at = rows.findIndex((row, i) => i > at && !read.has(row.href));
+    if (at < 0) return <Link className="btn" href={rows[0].href}>Read again</Link>;
+  }
+  if (at < 0) return <Link className="btn" href={rows[0].href}>Start reading</Link>;
   return <ContinueButton href={rows[at].href} place={rows[at].kindLabel} />;
 }
 

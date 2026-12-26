@@ -37,7 +37,7 @@ export default function ReaderChrome({ title, backHref, backLabel, minutes, hasS
       lastY = y;
       const proseTop = prose.getBoundingClientRect().top + y;
       const past = y > proseTop - header.offsetHeight;
-      const held = header.contains(document.activeElement) || header.querySelector('[aria-expanded="true"]') !== null;
+      const held = header.querySelector(":focus-visible") !== null || header.querySelector('[aria-expanded="true"]') !== null;
       if (!past || held) html.removeAttribute("data-header-hidden");
       else if (dy > 2) html.setAttribute("data-header-hidden", "");
       else if (dy < -2) html.removeAttribute("data-header-hidden");

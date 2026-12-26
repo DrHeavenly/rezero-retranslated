@@ -71,7 +71,10 @@ export default function ReadingPositionRecorder(entry: LastRead) {
     const onHide = () => { if (document.visibilityState === "hidden") flush(); };
     const restore = () => {
       if (!active || interacted || !saved || window.location.pathname !== href || window.location.hash !== "#resume") return;
-      const paragraph = paragraphs.find((p) => p.id === saved.paragraph);
+      // Ids count characters into the chapter, so an edit shifts the ones after it:
+      // the nearest is then within a line or two of the saved place.
+      const at = (id: string) => Number(id.slice(2));
+      const paragraph = paragraphs.reduce<HTMLElement | undefined>((best, p) => (best && Math.abs(at(best.id) - at(saved.paragraph)) <= Math.abs(at(p.id) - at(saved.paragraph)) ? best : p), undefined);
       if (!paragraph?.getClientRects().length) return;
       reader.setAttribute("data-resuming", "");
       const rect = paragraph.getBoundingClientRect();

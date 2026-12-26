@@ -226,6 +226,7 @@ html[data-returning] .start-first { visibility: hidden; }
 .details-panel dd::first-letter { text-transform: uppercase; }
 .arc-head h1 { font-size: clamp(38px, 4.8vw, 60px); line-height: 1.05; letter-spacing: -.028em; }
 .arc-facts { margin-top: 16px; font-size: 17px; color: var(--soft); }
+.arc-action > .text-link { padding-block: 10px; }
 .arc-action { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; min-height: 48px; margin-top: 28px; }
 .arc-head, .arc-action, .arc-chapters { grid-column: 2; }
 .arc-read { margin-top: 24px; font-size: 16px; color: var(--soft); }
@@ -291,7 +292,8 @@ html[data-dialogue-attribution] .speaker { display: inline; }
 .next-chapter > span { position: relative; display: block; }
 .next-where { opacity: .82; }
 .next-chapter strong { position: relative; display: block; margin-top: 4px; font-family: var(--font-serif); font-size: 30px; font-weight: 500; line-height: 1.18; letter-spacing: -.02em; text-wrap: balance; }
-.next-chapter svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* The land keeps its size at the foot of the card; a long title adds sky above it. */
+.next-chapter svg { position: absolute; inset: auto 0 0; width: 100%; height: 172px; overflow: visible; }
 .next-chapter:hover .scene-light { transform: translateY(-6px); }
 .newest { font-size: 17px; line-height: 1.6; color: var(--soft); text-align: center; }
 .after-links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 20px; font-size: 16px; color: var(--soft); }
@@ -332,6 +334,7 @@ html[data-dialogue-attribution] .speaker { display: inline; }
 .site-footer { margin-top: 128px; padding: 0 0 48px; font-size: 16px; color: var(--soft); }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 48px; }
 .footer-inner ul { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.footer-inner a { display: inline-block; padding-block: 10px; margin-block: -10px; }
 .footer-inner a:hover { color: var(--ink); }
 
 /* ---------- Small screens ---------- */
@@ -340,13 +343,13 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .hero { grid-template-columns: minmax(0, 1fr); padding: 40px 0 48px; }
   .shelf { gap: 40px 20px; }
   .volume h2 { font-size: 19px; }
-  .arc-layout { grid-template-columns: 168px minmax(0, 1fr); gap: 0 36px; padding-top: 24px; }
+  .arc-layout { grid-template-columns: 168px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 36px; padding-top: 24px; }
   /* The cover sits beside the title; the rest of the side column runs full width under it. */
   .arc-side, .arc-stick { display: contents; }
   .arc-stick > .cover { grid-area: 1 / 1 / span 2; }
   .arc-head { grid-row: 1; }
   .arc-read, .toc-ranges, .arc-chapters { grid-column: 1 / -1; }
-  .arc-action { grid-row: 2; min-height: 0; }
+  .arc-action { grid-row: 2; align-self: start; min-height: 0; }
   .arc-read { grid-row: 3; }
   .toc-ranges { grid-row: 4; }
   .toc-ranges ul { grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); }
@@ -382,6 +385,7 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .place-left { display: none; }
   .prose-body { font-size: calc(1.125rem * var(--text-zoom) * var(--face-scale)); }
   .chapter-end { margin-top: 72px; }
+  .next-chapter svg { height: 160px; }
   .next-chapter { min-height: 160px; padding: 22px 96px 64px 24px; }
   .next-chapter strong { font-size: 24px; }
   .after-links { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
@@ -397,5 +401,7 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 @media print {
+  /* Black on white, whatever the reader's theme. */
+  :root, :root[data-theme] { color-scheme: light; --paper: #fff; --ink: #000; --body: #000; --soft: #444; }
   .site-header, .site-footer, .chapter-end { display: none; }
 }
