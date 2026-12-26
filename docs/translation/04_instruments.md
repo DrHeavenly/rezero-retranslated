@@ -41,7 +41,7 @@ Check verifies heading identity, paragraph/divider sequence, wordless beats, sup
 
 `revoke <final> --reason <reason>` records explicit invalidation. Existing finals never gain acceptance just by existing. Publication checks run when content is built/loaded; rebuild after accepting new chapters.
 
-`tools/batch_status.py` is a short batch view of the same acceptance predicate. `tools/references.py <query>` performs targeted whole-record lookup. `tools/dialogue_speaker_map.py` remains optional presentation work after user editing, on explicit request. Fetching uses `tools/scrape/scrape_syosetu_raws.py`.
+`tools/batch_status.py` is a short batch view of the same acceptance predicate. `tools/references.py <query>` performs targeted whole-record lookup. `tools/dialogue_speaker_map.py` remains optional presentation work after user editing, on explicit request; `tools/label_speakers.py <arc>` drafts its labels privately in `translations/work/speaker-labels/run/`. Fetching uses `tools/scrape/scrape_syosetu_raws.py`.
 
 After changing tools, run `python3 tools/test_instruments.py`. Tests cover supported mechanics, identity, receipt parity and invalidation; historical instrument implementations are archived.
 

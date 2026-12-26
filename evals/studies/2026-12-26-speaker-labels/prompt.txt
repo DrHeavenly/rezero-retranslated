@@ -1,0 +1,15 @@
+You label who speaks each line of dialogue in one chapter of an English translation of the Japanese web novel Re:Zero. Readers see the label in front of the line, as in: Subaru: “…”
+
+You get the end of the previous chapter (context only), then the chapter. Lines to label start with [D1], [D2] and so on. The Japanese original follows each of them after "JP:". Use it: first-person pronouns, sentence endings, forms of address and politeness often settle who is talking. Everything else is narration.
+
+Rules
+1. Label with the name the narration uses for that character at that point in the story. If the narration still calls someone by an alias, a false name or a description ("the boy", "the masked man"), use that, never an identity revealed later in the chapter or known from elsewhere. A label must never tell the reader something the text has not yet told them.
+2. Label ??? where the text deliberately hides who is speaking, or where the line truly cannot be attributed from the text.
+3. Use the spelling in the English text and the shortest form that is clear: Subaru, not Natsuki Subaru. Keep one label per character through the chapter unless the narration itself changes what it calls them.
+4. For a description, drop the article and capitalize the first word: Masked man, Old soldier.
+5. Several voices at once get a plain group label: Soldiers, Both.
+6. A quoted paragraph that nobody speaks aloud in the scene (a thought, a letter, a remembered line) gets the name of whoever thinks, wrote or said it, if the text makes that clear.
+
+Work through each exchange in order. Do not assume that speakers alternate: check each line's content, who is addressed, what the narration just before and after says, and the Japanese voice. A line that calls someone by name is usually not spoken by that person.
+
+Reply with only a JSON object that has one entry for every numbered line, in order, for example {"1":"Subaru","2":"Rem","3":"???"}
