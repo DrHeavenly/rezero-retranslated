@@ -32,7 +32,7 @@ Originally, Sphinx had snuck into this deserted place to do something. Emilia ha
 
 Whatever Sphinx was trying to do, she must not be allowed to do it.
 
-With that in mind, Emilia was concentrating thoroughly on getting in her opponent’s way, though it isn’t her forte.
+With that in mind, Emilia was concentrating thoroughly on getting in her opponent’s way, though it wasn’t her forte.
 
 —Here too, Emilia is making the best possible move, one that nobody else in the imperial capital could make.
 
@@ -228,7 +228,7 @@ Back then, what had Aldebaran said to him—
 
 At that single shout from Subaru, the girl holding his hand and the long-haired man standing behind him both show expectation in their eyes.
 
-And Subaru, who gives strength to everyone around him, holds out his hand to Aldebaran in the exact same way, saying as if paying him back for back then,
+And Subaru, who gives strength to everyone around him, holds out his hand to Aldebaran in the exact same way and says, as if returning the favor from back then,
 
 “Come on, Al! —Shoulder it with me, this hero-fantasy!”
 

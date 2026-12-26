@@ -170,7 +170,7 @@ Step after step, taking impossible steps—
 
 Witnessing that advance, Madelline’s breathing fell into disarray.
 
-Roar or breath, call it what one would, it was nothing other than a Dragon’s destructive cry. If the mind faltered and the breath broke, the ruin cut off.
+Roar or breath, call it what one would, it was nothing other than a Dragon’s destructive cry. If the mind faltered and the breath broke, the ruin would cease.
 
 Garfiel’s advance and resistance were enough to overcome the Cloud Dragon’s breath.
 
@@ -624,7 +624,7 @@ Yet the black clouds of destruction threatening to swallow the heavens held more
 
 It was a hidden trump card he had not noticed until Mezoreia stirred it up and shifted its nature.
 
-Yet facing the Cloud Dragon’s outrageously concealed ace as it bared its fangs, what made Garfiel’s heart tremble was not the ruin that colossal mass of power promised, but the state of the Cloud Dragon trying to wield it.
+Yet facing the Cloud Dragon’s outrageously concealed ace as it prepared to bare its fangs, what made Garfiel’s heart tremble was not the ruin that colossal mass of power promised, but the state of the Cloud Dragon trying to wield it.
 
 The Cloud Dragon Mezoreia—no, he could tell somehow that someone else was inside.
 
@@ -638,7 +638,7 @@ And at the same time, Garfiel felt the true brilliance of Subaru’s judgment hi
 
 Being given that push in the back to go toe-to-toe with the strongest creature in the world, a Dragon, and being trusted to be equal to the task meant an immense amount to him.
 
-The strength that gave him had even supplied the vitality to pull a dying Garfiel back to reality from that incomprehensible theater he had seen.
+The strength it gave him had even supplied the vitality to pull a dying Garfiel back to reality from that incomprehensible theater he had seen.
 
 Yet the true meaning of Garfiel’s being sent here lay elsewhere.
 
@@ -798,7 +798,7 @@ Beyond the falling end, his eyes met those of the Dragon as he shot up into the 
 
 He saw those eyes waver as if in utter terror, and a smile rose to his lips.
 
-An out-of-place, almost troubled smile.
+A smile so out of place it was almost vexing.
 
 It was immediately painted over by the aggressive, forceful, ferocious grin of a fierce tiger.
 

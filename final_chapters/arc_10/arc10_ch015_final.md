@@ -264,7 +264,7 @@ Then was cutting down Miklotov—and the thirteen people in the mansion—also t
 
 Lowering her eyes slightly, Crusch carved a self-mocking smile across her lips.
 
-Through her Divine Protection, Crusch’s eyes as she smiled weakly must have seen it—Subaru’s helplessness, unable to deny her words and unable to come up with a single dependable way out.
+Crusch smiled weakly, and through her Divine Protection, her eyes must have seen it—Subaru’s helplessness, unable to deny her words and unable to come up with a single dependable way out.
 
 Being called honest for that was hardly something he could be glad about.
 

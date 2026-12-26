@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch020_jp.md",
   "source_sha256": "d64b2b5508fc204482f17b7eccaeafb79b04ec2f0917078931d994c652961cff",
   "final_path": "final_chapters/arc_9/arc09_ch020_final.md",
-  "output_sha256": "ef7b56d93e4dc95d4331ac893ea83c4fdfb78f36e139a857ed01a297372d495c",
+  "output_sha256": "3c0bed3a93b189eebdf42fd21b4da14048850af695a17ee58678ecee3aeb4d61",
   "reference_sha256": "dba6fb4267a2bf6d2a095f1e409c8fb0330303e3a8f621dbe83927526b60383a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -143,6 +143,23 @@
         "引っ掛け means a trick or feint, so \"had worked as a hook\" misrenders it, and the \"His… letting him… only for Lachins to realize in undisguised shock\" chain makes the reader stumble over who is meant."
       ],
       "prior_receipt_sha256": "712e2b92df2c9d49decfdfcd8a219c852c9c219190543777cb8c103f66767e1f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ef7b56d93e4dc95d4331ac893ea83c4fdfb78f36e139a857ed01a297372d495c",
+      "output_sha256": "3c0bed3a93b189eebdf42fd21b4da14048850af695a17ee58678ecee3aeb4d61",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        378
+      ],
+      "findings": [
+        "\"Speaking all at once into\" reads as \"suddenly\" or \"in one burst\", but 一斉に means he addresses all the open mirrors simultaneously."
+      ],
+      "prior_receipt_sha256": "93cc05682e33c288a955bc723658bae968acd85e1d6df77333a5c43addd2447b"
     }
   ]
 }

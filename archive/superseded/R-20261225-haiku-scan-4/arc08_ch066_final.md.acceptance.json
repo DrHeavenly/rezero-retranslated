@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T20:02:37.089487+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch066_jp.md",
+  "source_sha256": "f8447458599ace7961e0beb7969e2b348190e3a288c91118bc10f9eb6acca320",
+  "final_path": "final_chapters/arc_8/arc08_ch066_final.md",
+  "output_sha256": "d14d7f1b96eaa76c12fb364dd943dec70f30cbca4169d5f45cc9c3316aa3a03f",
+  "reference_sha256": "8499da4469bff61c95d2037375dd8ace817755fdf98a401247e18f9fbd940b93",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch066",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "24c2c1b117be5e8be804cae76658ada4fc80aa18c3e149f8841340e7d2fee053",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch066-writer-20261121T164534615Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T16:52:56.115566+00:00",
+      "source_sha256": "f8447458599ace7961e0beb7969e2b348190e3a288c91118bc10f9eb6acca320",
+      "reference_sha256": "9512b4fc50c05785dbf13aca3762ec6ecf36a6f6425f312916bb416e255746c3",
+      "output_sha256": "be1312f0c48ce40902ab45911712114fb183e51d8cd6d3fc753f72d9352fd565",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-0d4b3d4b",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T20:02:29.468770+00:00",
+      "source_sha256": "f8447458599ace7961e0beb7969e2b348190e3a288c91118bc10f9eb6acca320",
+      "reference_sha256": "8499da4469bff61c95d2037375dd8ace817755fdf98a401247e18f9fbd940b93",
+      "draft_sha256": "52c8a8838482858aa44b1fefc5e64fbd844408d86bf5c655191d464903e05ed0",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "a3bd5a080f548bdfdb571d4b9277a225ceda3768345be60cab9794c7a4a9c2d6",
+      "report_sha256": "50bf706164d7fe35c4aea0a527a838371aedc9359a8eaf10c4dfeaa598e379bd",
+      "changes_reported": 63,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "52c8a8838482858aa44b1fefc5e64fbd844408d86bf5c655191d464903e05ed0",
+      "prior_receipt_sha256": "f20a380227ad820174c1237682e018b49d0b2c7c27dd2d2b337a27e3fa6662d0",
+      "prior_run": "translations/work/arc08-ch066-neon-tasks-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a3bd5a080f548bdfdb571d4b9277a225ceda3768345be60cab9794c7a4a9c2d6",
+      "output_sha256": "97a8299259efd39df1b299d2c0f62e3d1a53442fd2f592343a9eb5d1280104ed",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        84
+      ],
+      "findings": [
+        "『石塊』 is “the Boulder”"
+      ],
+      "prior_receipt_sha256": "659349a067704dc621c6e6e46b4bf1791c51b76eefbb6ba3703829044e22d53e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "97a8299259efd39df1b299d2c0f62e3d1a53442fd2f592343a9eb5d1280104ed",
+      "output_sha256": "d14d7f1b96eaa76c12fb364dd943dec70f30cbca4169d5f45cc9c3316aa3a03f",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        76
+      ],
+      "findings": [
+        "言って is dropped, so \"Looking even more displeased… Beatrice then smiled\" has her displeased and smiling at once, instead of speaking with displeasure and then smiling."
+      ],
+      "prior_receipt_sha256": "87f0b86e388fc011ce8b5423b071d522f1d5288396ca6af27a667309e0e1cc65"
+    }
+  ]
+}

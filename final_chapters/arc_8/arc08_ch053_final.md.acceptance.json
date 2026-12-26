@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch053_jp.md",
   "source_sha256": "4c99ffb55619680468fe20e42ce8ba0e9319b387ae61dbcbf3979a0484788efe",
   "final_path": "final_chapters/arc_8/arc08_ch053_final.md",
-  "output_sha256": "81be02d3e234a2760ccb053af4bd173b0c41f534bcdfee4ed4f462259a90c89b",
+  "output_sha256": "242d832787a374a89443831aff34bbe655f1a254a5de3179f16681d88d2dccde",
   "reference_sha256": "3ff251e9fc00e3526cd3447d5d8ad3e7ef7808ae5d1b5e1e01ad12911232ed70",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -147,6 +147,25 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "2460813a27d68ec60afd4f96f94442671af2027044cd840c257ff0caf4d50984"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "81be02d3e234a2760ccb053af4bd173b0c41f534bcdfee4ed4f462259a90c89b",
+      "output_sha256": "242d832787a374a89443831aff34bbe655f1a254a5de3179f16681d88d2dccde",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        33,
+        326
+      ],
+      "findings": [
+        "\"All the more reason Balleroy had thought about it\" misuses an idiom that points to something one should do, so the sentence reads as a broken fragment instead of それだけに (\"for that very reason\").",
+        "The Japanese denies this whole explanation (それは…から、ではない), but the English states it as plain fact and then adds a dangling \"That was not why\" that makes the reader backtrack."
+      ],
+      "prior_receipt_sha256": "1d26f38ddc6ce56a164fefdefdd5182ef5a14e89c99f5511aa27124d54249f96"
     }
   ]
 }

@@ -514,7 +514,7 @@ And it was already the consequence of Subaru’s actions, fixed in place by *Ret
 
 Seeing Subaru’s eyes darting about, his cheeks stiff, and no words coming from his mouth, Rem lost patience with him.
 
-She strained to lift her upper body, trying to put distance between herself and Subaru. —It seemed she had no intention of striking him down here to leave nothing behind her to worry about.
+She strained to lift her upper body, trying to put distance between herself and Subaru. —It seemed she had no intention of striking him down here and ridding herself of any future threat.
 
 Perhaps she thought Subaru was too crushed to come after them.
 

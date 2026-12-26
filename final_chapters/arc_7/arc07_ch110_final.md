@@ -8,7 +8,7 @@ Outstripping the wind, the beautiful golden-furred panther woman continued fulfi
 
 Against regular Imperial soldiers who overwhelmingly surpassed them in quality, the fact that the rebels—who were, so to speak, a disorderly mob—had managed after a fashion to bring the battle to a stalemate owed much to Otto Suwen, who gathered the intelligence, to Abel, who put it to use, and to Frederica, who could relay it so swiftly.
 
-Whether or not she was conscious of the scale of her own contribution, at this moment too Frederica was kicking off the earth with crucial intelligence in hand, intelligence that would have an unexpectedly great impact.
+Whether or not she was conscious of the scale of her own contribution, at this moment too Frederica was racing across the ground with crucial intelligence in hand, intelligence that would have an unexpectedly great impact.
 
 And that was—
 
@@ -272,7 +272,7 @@ He was responding to the Imperial soldier’s attacks, his movements so precario
 
 Yet he did not look as though he were hiding his true strength either, which made the whole thing feel terribly disjointed.
 
-And because of that, the Imperial soldier could not land a decisive blow to cut his losses.
+And because of that, the Imperial soldier could not find the deciding factor that would let him cut his losses.
 
 “For a guy who’s supposed to be like me, you don’t seem to have set anything up. Feels like you’re making it up as you go. In that sense, the fellow back there’s more my kind.”
 
@@ -608,7 +608,7 @@ Feeling the wheels of the wheelchair lift slightly off the floorboards from the 
 
 “Yes. Let us hurry.”
 
-Even Rem figured that colossal stride just now was an extreme exception amid all this chaos, yet pointing that out only to sour Katya’s mood again would be foolish.
+Rem did think that the colossal stride just now had to be an exception even amid all this chaos, yet going out of her way to point that out and earn Katya’s displeasure would be foolish.
 
 With Katya now going along quietly, Rem pushed her wheelchair to their next stop:
 
@@ -640,7 +640,7 @@ Even so, using a hand mirror as a countermeasure was quite a stretch.
 
 “Unfortunately, this was just about the only thing in the room! Still, since I have never fought using a mirror before, for all I know I might have a hidden talent for it! What do you think, missus?”
 
-“Let us see, shall we? I would like to stop the idle chatter and discuss what is necessary.”
+“Let me see. I would like to stop the idle chatter and discuss what is necessary.”
 
 To the flat-eyed Katya, Flop replied in his usual breezy cadence. While seeing him act like his usual self was genuinely reassuring, in a pressing situation like this she needed to set his banter aside.
 

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-22T22:51:43.464714+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch045_jp.md",
+  "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
+  "final_path": "final_chapters/arc_8/arc08_ch045_final.md",
+  "output_sha256": "273bff008ef912238a6739521b123d0bdc0e1ba7dbb1e4fc52dfa782468ac9fa",
+  "reference_sha256": "c5ca7898804e6f50752d7cc34b790d5a774f0ed1805ba8824d58bba6c8defde2",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch045",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "10fa957eea0ff5ca5dfa851231c0cb9f0617c4d3d0df99dbdb7c452988dac3ae",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch045-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-16T05:11:35.695882+00:00",
+      "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
+      "reference_sha256": "6db78198840af7a65114b16e7ccd722461cce630dc83f5962ae91a98331520ac",
+      "output_sha256": "844b4a4654f6799eeaea4665da4d6070c9aaf3418f360b270988a9e19c21d9e1",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-ddda32a6",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:51:15.139251+00:00",
+      "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
+      "reference_sha256": "c5ca7898804e6f50752d7cc34b790d5a774f0ed1805ba8824d58bba6c8defde2",
+      "draft_sha256": "ed4f2664f102f0c7faab1d85d834aac0bd08b8069cd12e3414947f4e048012c8",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "b6680b125ea77862bb31e27ec293c53867b6f6d929fb7d4f3b538cb015d103c3",
+      "report_sha256": "ba14d279de0ebc22fb44de9b48a28694d5734da4227fc227d80b828ee180f0a8",
+      "changes_reported": 64,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "ed4f2664f102f0c7faab1d85d834aac0bd08b8069cd12e3414947f4e048012c8",
+      "prior_receipt_sha256": "ee23da1cc079f3522413042f7a565e066b172e58f07c83fa3889d722cfcc2585",
+      "prior_run": "translations/work/arc08-ch045-chat-20261114",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b6680b125ea77862bb31e27ec293c53867b6f6d929fb7d4f3b538cb015d103c3",
+      "output_sha256": "026b36f1d56fbc39f364c4c68c34a29c326e1328ad3f159c5e9c1c72c7b01208",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        27,
+        53
+      ],
+      "findings": [
+        "Spica’s いああいあう is spelled one way"
+      ],
+      "prior_receipt_sha256": "267a6fa88f074547ee742d25ea1bd12cc3957a6e8144a3bd6049240534d62ca3"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "026b36f1d56fbc39f364c4c68c34a29c326e1328ad3f159c5e9c1c72c7b01208",
+      "output_sha256": "352460309f62e88bfe5ae835a68092708f296eaed3616240ba2b4bdc6a17f626",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        7,
+        36,
+        111,
+        178,
+        180
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "the squad has one name"
+      ],
+      "prior_receipt_sha256": "fcdf0ae2436bcb5bdac57f0e1fb4f5e6070f6774b4ad8f468c04324b7e2037a8"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "352460309f62e88bfe5ae835a68092708f296eaed3616240ba2b4bdc6a17f626",
+      "output_sha256": "b6614cf037b9b99baa0524f617ae9c9d6ed86062375fa4fb8ded0bfbd7796d2d",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        2,
+        107,
+        109,
+        174,
+        187
+      ],
+      "findings": [
+        "頂点 (star wall) is apex"
+      ],
+      "prior_receipt_sha256": "166adde21b82b1764d8330e5064c8ec14c028e70a8c699846e1ef7f20515c561"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b6614cf037b9b99baa0524f617ae9c9d6ed86062375fa4fb8ded0bfbd7796d2d",
+      "output_sha256": "137bad2bb9dbcd0d282e1e784ee32a1db46d4bb3c0b213bf3ee979ead9cd81d2",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        28
+      ],
+      "findings": [
+        "\"The role that had him driven hard as a corpse\" is a stumbling phrase: \"him\" clashes with \"that once-living being\" and \"it\", and 屍人 standing alone should be \"corpse soldier\"."
+      ],
+      "prior_receipt_sha256": "7c69a337a7af7239ac39e85bbac420e433ca19c08d91732b4ce4d41d072cec24"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "137bad2bb9dbcd0d282e1e784ee32a1db46d4bb3c0b213bf3ee979ead9cd81d2",
+      "output_sha256": "273bff008ef912238a6739521b123d0bdc0e1ba7dbb1e4fc52dfa782468ac9fa",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        183
+      ],
+      "findings": [
+        "The sentence breaks down grammatically: \"the young woman resolved to face a cruel reunion, with a mage lending her a hand, locked eyes\" has two unjoined main verbs, where the Japanese makes the resolve a modifier of the young woman."
+      ],
+      "prior_receipt_sha256": "a6191d0a1679fbd836f54700d4dd452603c0b9091aa4ed71b46d1fef2ac05032"
+    }
+  ]
+}

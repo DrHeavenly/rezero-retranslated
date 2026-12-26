@@ -372,7 +372,7 @@ However—
 
 Slowly shaking her head from side to side, Rem reported that the synesthesia had failed to connect.
 
-For an instant, a spike of unease pricked at Subaru wondering if something had happened to Ram on the other end, before he concluded that the sheer distance—both physical and mental—lying between them was simply too vast right now.
+For an instant, a spike of unease pricked at Subaru as he wondered if something had happened to Ram on the other end, before he concluded that the sheer distance—both physical and mental—lying between them was simply too vast.
 
 Honestly, had their synesthesia connected cleanly here, he felt like a whole lot of things would have taken a dramatic turn for the better all at once, making the miss sting keenly—though he couldn’t let any of that disappointment show.
 

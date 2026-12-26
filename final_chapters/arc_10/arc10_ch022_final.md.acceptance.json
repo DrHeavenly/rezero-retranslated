@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch022_jp.md",
   "source_sha256": "89d673f9cfac9ceb7157dcb0efdfa77bd880a900ab1fc1ddaa8aa9c408b30458",
   "final_path": "final_chapters/arc_10/arc10_ch022_final.md",
-  "output_sha256": "560dccf397b634158227fdbc3ad23a3fbd7e7f9646be8da2b34dacf757755071",
+  "output_sha256": "57f7ccad0258e8ed718ea16a728b3a41c2e4d0af4d03a09f944cfc951b2e6e44",
   "reference_sha256": "18e8bc3ce59fbc0e4fa3692c4aeae7863c35cdf13d4f0412a8ac55854b4544ac",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -95,6 +95,25 @@
         "ヴォラキア帝国 is Vollachian Empire"
       ],
       "prior_receipt_sha256": "637e969a9a242f1fbba52e13479861bd96c44537d5f461c9dcb5db6c7aa2f2cf"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "560dccf397b634158227fdbc3ad23a3fbd7e7f9646be8da2b34dacf757755071",
+      "output_sha256": "57f7ccad0258e8ed718ea16a728b3a41c2e4d0af4d03a09f944cfc951b2e6e44",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        169,
+        252
+      ],
+      "findings": [
+        "\"The entire camp's sole hope of serving as a safety net\" reads as if the camp hoped to serve as the net, when Beatrice is the hope and the net; \"quiet\" is also not in the Japanese.",
+        "The clause \"for someone to heal a burn that even Beatrice's power had barely managed first aid on meant\" is tangled, with a stranded \"on\" running straight into \"meant\", and これだけ (\"this much\") is lost."
+      ],
+      "prior_receipt_sha256": "f0ec594d2a29c09474cb3847f256671daab475f901c6babb2a6c78607c24ae9b"
     }
   ]
 }

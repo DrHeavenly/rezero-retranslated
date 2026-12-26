@@ -286,7 +286,7 @@ Having spat out that he was a fool, Vincent readied the Yang Sword in both hands
 
 Facing the pedestal where the magic core’s glow steadily intensified, he beseeched the radiance of the Yang Sword—the crimson treasure blade of the Vollachian Empire—to unleash its power for him as the reigning Emperor of Vollachia.
 
-The next instant, the air around Vincent—no, around the Yang Sword—took on heat, and the world began to shimmer and warp like a mirage. Dust caught fire, the air seared, and the mana in the atmosphere was forcibly repainted with the fire attribute, bolstering the Yang Sword’s brilliance.
+The next instant, the air around Vincent—no, around the Yang Sword—took on heat, and the world began to shimmer and warp like a mirage. Dust caught fire, the air seared, and the mana in the atmosphere was forcibly repainted with the fire affinity, bolstering the Yang Sword’s brilliance.
 
 The crimson blade began to pale toward white beneath the heat it radiated and the portent of rising flame.
 

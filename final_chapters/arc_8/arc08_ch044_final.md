@@ -372,7 +372,7 @@ Chuckling low in his throat at the exchange, Halibel looked thoroughly entertain
 
 “Well, since we are traveling together, of couuurse I’d show up. Honestly, I wish you’d finally recognize that here in the Empire, I am entirely on your side, thooough.”
 
-Shrugging with an *oh dear*, Roswaal smiled wryly at Beatrice’s reception.
+Shrugging with an *oh dear*, Roswaal smiled wryly at Beatrice’s attitude.
 
 As he poked his head in at the edge of the camp where the dragon carriages were parked, Emilia tilted her head and asked, “Is it okay for you to be here?”
 

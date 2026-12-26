@@ -72,7 +72,7 @@ And then—
 
 At this denial of the fact that she had escaped a desperate crisis in which her soul was being burned away, Sphinx tilted her head.
 
-Even the height of her gaze differed from that of the vessel she had worn until only moments ago, incomplete as that of the Witch of Greed. Her face, the nape of her neck, and her exposed skin were no longer drained of blood and pale, and her eyes were no longer those of a corpse, gold floating upon black; black irises had been reproduced in their place.
+Even the height of her gaze differed from that of the incomplete Witch of Greed vessel she had worn until only moments ago. Her face, the nape of her neck, and her exposed skin were no longer drained of blood and pale, and her eyes were no longer those of a corpse, gold floating upon black; black irises had been reproduced in their place.
 
 Yet even so, Sphinx was unmistakably a corpse.
 
@@ -334,7 +334,7 @@ And that didn’t apply only to the Witch of Greed. —Being a Witch wasn’t so
 
 Apparently the Witch found that unpleasant, though Al was no less irritated himself.
 
-When he wanted to rush to Priscilla’s side at the Crystal Palace as soon as humanly possible, getting stalled by a Witch with an infuriating face was no laughing matter.
+When he wanted to rush to Priscilla’s side at the Crystal Palace as soon as humanly possible, getting stalled by a Witch with an infuriating face was out of the question.
 
 “—Thought experiment restarted. Territory redefined.”
 

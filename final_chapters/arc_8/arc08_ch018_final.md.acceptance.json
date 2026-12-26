@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch018_jp.md",
   "source_sha256": "3885c2551aa8a94d4ddd29de904f107a151960c0e91c0150bc8d4828fa63490a",
   "final_path": "final_chapters/arc_8/arc08_ch018_final.md",
-  "output_sha256": "777ab2ca3e4829bd7956a87dd6ca378f5ff9006d4f0cd47705457b320708fb4a",
+  "output_sha256": "2549339cada62610906b72c3caa80800f2ac47e4b59d1ec893a5932932bdf79e",
   "reference_sha256": "ab01cee932ad0debd82ea8042f2cf1bf42ae9a1da71c1128bdec2f7a8f632cb9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -140,6 +140,25 @@
         "The Japanese says only エミリアたち (\"Emilia and the others\"); it does not name Julius or limit the listeners to two people."
       ],
       "prior_receipt_sha256": "1a7d29edb57fa902cbc77b9dd1a021073c111063e6488e2e22dd3ec8aad53d09"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "777ab2ca3e4829bd7956a87dd6ca378f5ff9006d4f0cd47705457b320708fb4a",
+      "output_sha256": "2549339cada62610906b72c3caa80800f2ac47e4b59d1ec893a5932932bdf79e",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        206,
+        262
+      ],
+      "findings": [
+        "\"passing along what needed to be told to Katya\" is garbled and leaves unclear that Subaru told Katya herself what he had to tell her.",
+        "私じゃなくて is dropped, so Emilia's correction of Subaru's \"my Emilia-tan\" (she isn't his, he is hers) is lost and the line reads as if Subaru were being singled out from other people."
+      ],
+      "prior_receipt_sha256": "876c81d021889a4335873782486e2a58e17c855188af88398a7216587934fb68"
     }
   ]
 }

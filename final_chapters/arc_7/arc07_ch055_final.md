@@ -74,7 +74,7 @@ The man who held the office of Emperor of the Vollachian Empire narrowed his eye
 
 “My retinue is as you see. Kafma Irulux, and the absent Olbart Dunkelken. There is one other, but even if he is here, he will be of little use.”
 
-“No hidden pieces in reserve, then. Traveling light has backfired on us.”
+“No hidden pieces in reserve, then. Traveling light has backfired on you.”
 
 “It would be unreasonable in the extreme to hold me responsible for that.”
 
@@ -390,7 +390,7 @@ Yet above all, the biggest reason was the final words he had left behind—
 
 She wished she had no idea what he meant. Yet she did have an idea.
 
-And that idea was what had been tormenting Taritta endlessly for the past several days, endlessly.
+And that idea was what had been tormenting Taritta endlessly, on and on, for the past several days.
 
 She didn’t want to agonize before taking action.
 

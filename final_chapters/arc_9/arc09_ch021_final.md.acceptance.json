@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch021_jp.md",
   "source_sha256": "4ae5554fff91f7ac0bb5825237e46e8a2ee715e6d3e416041224e110661e0c38",
   "final_path": "final_chapters/arc_9/arc09_ch021_final.md",
-  "output_sha256": "0f87fe7066b39a467b04573eb8904f187a831639abbcb40cccd4e4d596a06ef0",
+  "output_sha256": "d72d6ff3742d96599a577062ea46f58b5ae3a34c1d78e4c6dd8f4b7914bf83d0",
   "reference_sha256": "4ba212dd1e8e854392dd8b73fe026e29051b68cba9a155f72c078ad956a8ef99",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -170,6 +170,29 @@
         "\"Rising to his feet in his place, the giant's frame\" is a dangling modifier with two clashing \"his\"es, and \"seemed to swell\" shows the growth happening when the Japanese says he looked already enlarged."
       ],
       "prior_receipt_sha256": "d3e7e97ff73e7b6738bcb0a4cf402f5b93fcd6c2a781a53eefa5cba93b288875"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0f87fe7066b39a467b04573eb8904f187a831639abbcb40cccd4e4d596a06ef0",
+      "output_sha256": "d72d6ff3742d96599a577062ea46f58b5ae3a34c1d78e4c6dd8f4b7914bf83d0",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        6,
+        304,
+        427,
+        476
+      ],
+      "findings": [
+        "\"He had already ruled out reading minds\" reads as if Old Man Rom had decided against reading minds himself, when the Japanese means he eliminated the theory that the Helmet Bastard was doing so.",
+        "\"built all of this inside time that never stopped moving forward\" makes the reader stumble, since \"inside time\" is not natural English.",
+        "The run-on \"giving him *that* reaction when he actually said it made it hardly worth the breath\" misreads as \"said it made it\", and its opening \"for someone who…\" attaches to nothing.",
+        "The sentence strings together participles (\"Shattering… roaring… tears welling up…\") and then hits \"—was his darling granddaughter\" with no grammatical subject."
+      ],
+      "prior_receipt_sha256": "5a05285e39ba6d20c1791fac270e82a3dc6e5b56c9fb6e2e34a766707275a4e0"
     }
   ]
 }

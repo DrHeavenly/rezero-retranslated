@@ -66,7 +66,7 @@ Diminished as he was, it still took one of the Nine Divine Generals to stop anot
 
 “Why do you look like… you’re having fun…?”
 
-At the end of agonizing pain that literally felt like wringing out his own soul, what slipped from his mouth was misplaced spite.
+At the end of a painstaking struggle that literally felt like wringing out his own soul, what slipped from his mouth was misplaced spite.
 
 Yes, nothing more than misplaced spite. In this hellish nightmare, on this island where Weitz, Tanza, Idra, and Hiain had died, where everyone, everyone had died, Subaru hated the sight of Cecilus smiling.
 

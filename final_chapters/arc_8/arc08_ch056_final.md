@@ -166,7 +166,7 @@ Yet even under such brutal conditions—
 
 Charging furiously straight across bubbling, boiling magma, a marquee actor moving at speeds easily mistaken for lightning put on a grand spectacle of a fight.
 
-His tousled hair of deep, rich blue bouncing as he ran, his vivid peach kimono whipping in the wind, it was Cecilus Segmunt, styling himself the star actor of this world.
+His tousled hair of deep, rich blue bouncing as he ran, his vivid pink kimono whipping in the wind, it was Cecilus Segmunt, styling himself the star actor of this world.
 
 The sprinting speed to race across magma, unbelievable leg strength unthinkable for a child’s slender limbs, seemingly bottomless stamina, and the nerve and sheer weight of destiny to trade blows with an enemy who could reshape the world in the blink of an eye—every single piece of him was first-rate.
 
@@ -210,7 +210,7 @@ Her form had mutated even further from what it had been just a few dozen seconds
 
 Growing from Arakiya’s arms and back, they looked from a distance almost like an angel’s wings.
 
-In reality, however, they were nothing other than the far too massive existence Arakiya had taken in chewing its way through the girl’s body that confined it, on the verge of spilling out.
+In reality, however, they were nothing other than the far too massive existence Arakiya had taken in, chewing its way through the girl’s body that confined it, on the verge of spilling out.
 
 “Son of a bitch.”
 

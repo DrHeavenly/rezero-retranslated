@@ -64,7 +64,7 @@ Those lacking aptitude stumbled right here at memory processing. Either the memo
 
 And Yae forgot her past so cleanly and effortlessly that even she thought herself heartless.
 
-It dropped away so smoothly and without resistance that Fujiro Tenzen, who had been in charge of the memory processing, was left dumbfounded—or so he himself told her later. —Incidentally, this Fujiro was the man who would later name Yae and the previous Tenzen from whom she inherited her family name.
+It dropped away so smoothly and without resistance that Fujiro Tenzen, who had been in charge of the memory processing, was left dumbfounded—or so he himself told her later. —Incidentally, this Fujiro was the man who would later give Yae her name, and he was also the previous Tenzen, from whom she inherited her family name.
 
 That said, namer or not, what lay between them was too dutiful to be called a parent-child bond, and closer to the loveless relationship between a drill instructor and his pupil. To Yae as well, Fujiro left little more impression than someone who had simply given her a name and whom she happened to interact with more frequently than most in the village.
 

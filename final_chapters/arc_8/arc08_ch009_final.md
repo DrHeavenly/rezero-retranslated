@@ -540,7 +540,7 @@ Yet at the very end, she heard it.
 
 “My Yang Sword cuts what it wishes to cut, and burns what it wishes to burn. —And it strikes what it wishes to strike.”
 
-As she spoke, Priska had swung the “Yang Sword” through—the falling Arakiya never realized that it was not the blade Priska had turned toward her, but the hilt.
+As she spoke, Priska swung the “Yang Sword” clean through—and the falling Arakiya never realized that it was not the blade Priska had turned toward her, but the hilt.
 
 ***
 

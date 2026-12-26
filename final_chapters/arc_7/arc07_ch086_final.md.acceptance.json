@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch086_jp.md",
   "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
   "final_path": "final_chapters/arc_7/arc07_ch086_final.md",
-  "output_sha256": "aeb229d74eeef75701a6182fadda28a1b2470b475ff0c7d6e4170d2e1b34a4dd",
+  "output_sha256": "d506a96de5f0e999021f829df1bb7ef87d4f83c088961acd4fddfdb15e03f9ed",
   "reference_sha256": "f7e1aaa275b745440ae2d8d27ae9c164a53e672e1d0455202366f4df29d1e337",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -165,6 +165,23 @@
         "In \"every last soldier so cowardly he wanted to cover his eye\", \"he\" reads as the soldier, when it is Izmail who wants to cover his eye at the sight."
       ],
       "prior_receipt_sha256": "9891b209eab30e50862c0e32c758df50926fb621ffb09af8f92c49d2838a2626"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "aeb229d74eeef75701a6182fadda28a1b2470b475ff0c7d6e4170d2e1b34a4dd",
+      "output_sha256": "d506a96de5f0e999021f829df1bb7ef87d4f83c088961acd4fddfdb15e03f9ed",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        119
+      ],
+      "findings": [
+        "悪い奴だな continues 運の悪い (\"an unlucky one, aren't you\"), but \"You've got it bad\" is an idiom for being infatuated or badly off, so the luck wordplay is lost and the line misreads."
+      ],
+      "prior_receipt_sha256": "c8271191f165e782b5916367779879f69cec5bb0497bc09b6369082d6dcc0004"
     }
   ]
 }

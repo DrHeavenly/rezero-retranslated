@@ -226,7 +226,7 @@ Though doing so would mean colliding head-on with Yorna, who commanded respect i
 
 “A masked… youngster…”
 
-Scratching his chin with a finger, Olbart gave a wry grimace as though caught in a bind. Catching the specific way Olbart had just addressed Abel, however, Subaru stole a tense sideways glance toward the sofa.
+Scratching his chin with a finger, Olbart gave a wry grimace as though caught in a bind. Part of what the old man had said caught Subaru’s ear, and he stole a sideways glance at Abel.
 
 While Abel’s posture showed zero change, watching the two of them trade words directly was giving Subaru heart palpitations with every passing second. —After all, Olbart was one of the Nine Divine Generals.
 
@@ -346,7 +346,7 @@ In all honesty, they had no information that would carry more weight with Olbart
 
 Feeling Subaru’s gaze on his profile, the masked Abel did not budge an inch.
 
-With his face hidden behind the *oni mask*, not a trace of his thoughts showed from the outside. Yet there was no way a mind as razor-sharp as Abel’s had not already arrived at the exact same crossroads Subaru was staring at.
+With his face hidden behind the *oni mask*, not a trace of his emotions showed from the outside. Yet there was no way a mind as razor-sharp as Abel’s had not already arrived at the same realization Subaru had.
 
 Just how far could they afford to open up to Olbart right here?
 
@@ -620,7 +620,7 @@ The reality Subaru had ended up in after making the wrong choice.
 
 As a cry finally tore from Subaru’s throat far too late, Olbart, who had already been moving toward wrapping things up, glanced back at him.
 
-Cracking his neck at the frozen boy’s attempt to stop him, the old man pointed a bloodstained finger one by one at the fallen bodies of Al, Medium, and Taritta,
+Cracking his neck at the frozen boy’s attempt to stop him, the old man pointed a bloodstained finger one by one at the fallen bodies of Al and the others,
 
 “Look at it this way: those three lunged at me first, so I cut ’em down in return, but there’s really no reason for you to die here too, is there? I ain’t planning on making excuses afterward, so I don’t even need to silence witnesses.”
 

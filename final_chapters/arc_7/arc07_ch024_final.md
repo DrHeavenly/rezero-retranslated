@@ -52,9 +52,9 @@ And just as Subaru’s own anxiety kept her from taking that first step—
 
 It was a voice breathtakingly arrogant, imperious, yet full of absolute self-confidence.
 
-In terms of raw content, it was no different from the groundless reassurance Subaru had just hesitated to offer. Yet the effect those few words produced was instantaneous and overwhelming.
+In terms of raw content, it was groundless reassurance, no different from what had come to Subaru’s mind just before. Yet the effect those easy words of comfort produced was overwhelming.
 
-Letting out a small, shuddering breath, Taritta blinked her eyes back into focus.
+Letting out a faint breath, Taritta blinked.
 
 A single phrase had snapped a warrior who had forgotten to breathe and whose eyes were growing dangerously unfocused straight back to her senses—such was the sheer gravitational pull of the man’s voice.
 
@@ -80,7 +80,7 @@ And calling out to them from the chair at the far end, amid that gathering of Ge
 
 Murmuring the question barely above a breath, Subaru cut a sidelong glance toward Abel; from behind her sheer veil, the troupe’s dancing princess gave the faintest dip of her chin in confirmation.
 
-With that nod confirming the man’s identity, Subaru looked back toward the head of the hall and furrowed her carefully penciled brows in surprise.
+With that nod confirming the man’s identity, Subaru looked him over once more and furrowed her carefully shaped brows.
 
 Overall commander of the imperial forces garrisoning the fortified city of Guaral: Zikr Osman.
 
@@ -112,9 +112,9 @@ Right on cue, one of the soldiers set his goblet at his feet and stood, glaring 
 
 “Mm… If the General says so…”
 
-The one who raised a hand to wave the angry officer back into his seat was none other than Zikr himself.
+However, the one who chided the soldier for lashing out at Abel was none other than Zikr himself.
 
-Even while the officer sat back down with a grumble, Abel had not twitched so much as a millimeter behind her veil.
+At his show of magnanimity, the soldier grudgingly sat back down. All the while, Abel kept her face hidden behind her veil and did not so much as stir.
 
 “Not even flinching before the wrath of an imperial officer, eh? You must have immense confidence in your dancing indeed. Mind you, your opening manners have left a poor impression—I shall look forward to seeing whether your art can overturn it.”
 
@@ -674,7 +674,7 @@ If he told Rem about his jealousy, she would only find him creepy. He could hard
 
 “Whoa—Medium-san!”
 
-Bounding across the banquet hall with heavy, joyous strides came Medium. Subaru leaned away from her looming approach, yet it did no good—Medium leaned forward to close that distance again.
+Calling out in a loud voice, Medium came bounding in with heavy, thudding strides. Subaru leaned away from her looming approach, yet it did no good—Medium leaned forward to close that distance again.
 
 Beaming, Medium looked around the hall at the soldiers, carrying two girls—Utakata and Louis—perched on her shoulders.
 

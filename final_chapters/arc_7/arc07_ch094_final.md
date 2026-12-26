@@ -242,7 +242,7 @@ As a result, she had ended up being treated to a display of Zikr’s eccentricit
 
 “——. Do you have a family, in fact?”
 
-“A mother and numerous sisters. Then again, the moment I sided with this camp like this, their position must have worsened considerably. Some dutiful son and brother I am.”
+“A mother and numerous sisters. Then again, the moment I sided with this camp as I have, their position must have worsened considerably. Some dutiful son and brother I am.”
 
 Zikr had originally been one of the Empire’s Generals, holding the rank of Second General. Now that he had defected, it was only natural that blame would fall upon his family as well.
 
@@ -450,7 +450,7 @@ Spinning at tremendous speed, the winged blade looked like nothing so much as a 
 
 “Please!”
 
-Before it could catch up, the ice soldiers who received Emilia’s voice leaped out one after another.
+Before it could catch up, the ice soldiers leaped out one after another in answer to Emilia’s call.
 
 Lining up in single file, they wedged themselves between the flying disc and the flying Emilia, all of them confronting the winged blade with the ice weapons in their hands.
 
@@ -512,7 +512,7 @@ However—
 
 Reaching out her hand, Emilia created a wall of ice right in the path where Madelline had tried to advance.
 
-The wall of ice rising up from the ground was thick, and she made it extra long from side to side as well. Neither circling around it nor leaping over it was something she would let her pull off easily.
+The wall of ice rising up from the ground was thick, and she made it extra long from side to side as well. She wasn’t going to let Madelline circle around it or leap over it all that easily.
 
 While Emilia had failed to use the winged blade properly, letting Madelline swing it around wildly would be dangerous.
 

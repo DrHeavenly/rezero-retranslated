@@ -494,7 +494,7 @@ Someone approached from behind, trampling the charred black grass, and their voi
 
 Arakiya gasped, eyes wide. So did Yorna. Yorna knitted her brows. That voice had no business being here, yet its owner had appeared as boldly as could be.
 
-The footsteps came right up beside Yorna before she even had to turn around.
+The footsteps came right up beside Yorna, without her even needing to turn around.
 
 “What is it, Mother? Even after dying once, are you still unable to let go of your child?”
 

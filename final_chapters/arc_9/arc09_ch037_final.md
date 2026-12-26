@@ -430,7 +430,7 @@ Unlike the obvious intimidation from earlier when she had been able to punch him
 
 She knew the source of that killer intent wasn’t hatred or fury, but a kind of defensive instinct—which only meant she had dragged out a far too troublesome emotion.
 
-Before Felt as she tensed her body, Heinkel’s blue eyes shook violently.
+In front of Felt, who had tensed her body, Heinkel’s blue eyes shook violently.
 
 “This is our family’s problem. Like hell I’ll let an outsider barge in and trample over it. Especially not a brat like you, finding out any more—”
 

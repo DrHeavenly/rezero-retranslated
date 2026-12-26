@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch066_jp.md",
   "source_sha256": "f8447458599ace7961e0beb7969e2b348190e3a288c91118bc10f9eb6acca320",
   "final_path": "final_chapters/arc_8/arc08_ch066_final.md",
-  "output_sha256": "d14d7f1b96eaa76c12fb364dd943dec70f30cbca4169d5f45cc9c3316aa3a03f",
+  "output_sha256": "b8d47b29edbf557f50efc7c1bfc1320bb5c82640803722fe1c3d8fd6e45cebf7",
   "reference_sha256": "8499da4469bff61c95d2037375dd8ace817755fdf98a401247e18f9fbd940b93",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -89,6 +89,23 @@
         "言って is dropped, so \"Looking even more displeased… Beatrice then smiled\" has her displeased and smiling at once, instead of speaking with displeasure and then smiling."
       ],
       "prior_receipt_sha256": "87f0b86e388fc011ce8b5423b071d522f1d5288396ca6af27a667309e0e1cc65"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d14d7f1b96eaa76c12fb364dd943dec70f30cbca4169d5f45cc9c3316aa3a03f",
+      "output_sha256": "b8d47b29edbf557f50efc7c1bfc1320bb5c82640803722fe1c3d8fd6e45cebf7",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        46
+      ],
+      "findings": [
+        "The tenses clash in \"it is far too late for that once you became\"; 時点で今さら means it was already too late from the moment he became those things."
+      ],
+      "prior_receipt_sha256": "f4e77db185d1488d30e4a6d09482d0f04b8acb63ac9972b76a2926d671e06cf8"
     }
   ]
 }

@@ -46,7 +46,7 @@ Filling that newly cleared sight was Flop, pressing a finger to the space betwee
 
 Remembering how the handsome, narrow-faced young man with the long bangs had had his head split open a dozen-odd seconds ago, Subaru clapped a hand over his mouth and dropped to his knees on the spot.
 
-Nausea surged up his throat alongside the chain of nightmarish horrors that had just befallen him—his heart hammering as if about to burst, his guts twisting into knots, and a deafening ringing in his ears tormenting him from within.
+The nausea surging up his throat, the chain of nightmarish horrors that had just befallen him—his heart hammered as if about to burst, and his clenching guts and the deafening ringing in his ears tormented him.
 
 Even Flop’s worried voice sounded far away. No sound registered at all.
 
@@ -326,7 +326,7 @@ There was reason for Todd to hold a grudge against Subaru.
 
 Hard as it was to call that grudge justified, what had happened between Subaru and Todd made it only natural.
 
-So coming after Subaru’s life was understandable. Yet dragging bystanders into it broke every rule. It was cowardly. A far cry from fighting fair. That was wrong. Wasn’t it evil?
+So it was inevitable that he would come after Subaru. Yet dragging bystanders into it broke every rule. It was cowardly. A far cry from fighting fair. That was wrong. Wasn’t it evil?
 
 By now, even Subaru’s accusations were starting to lose all logic.
 
@@ -372,7 +372,7 @@ And so Todd went about trying to kill Subaru, calmly and without getting worked 
 
 “You and I are two of a kind, pal. —I’m not giving you any time.”
 
-Even as he spoke, Todd planted the sole of his boot squarely against Subaru’s chest and kicked him flat onto his back. Stepping astride the helpless, supine Subaru, Todd raised his battle-axe overhead with both hands.
+Even as he spoke, Todd planted the sole of his boot against Subaru’s chest and kicked him flat onto his back. Stepping astride the helpless, supine Subaru, Todd raised his axe overhead.
 
 Eyes wide, Subaru searched for the right words.
 
@@ -668,7 +668,7 @@ He could not afford to waste a single second of the precious window his once-in-
 
 “Ooooh! You’re a genius, an-chan! A footwear prodigy!”
 
-Completely won over by Flop’s passionate reasoning, Medium scrambled to pull her boots back on in record time.
+Completely won over by Flop’s passionate reasoning, Medium scrambled to pull her boots back on.
 
 It was between brother and sister, so Subaru kept out of it, though he seriously doubted the point had gotten across. He lifted Rem up into his arms.
 
@@ -710,7 +710,7 @@ All that remained—
 
 “Right! Leave it to me! Run, Botecliff!!”
 
-Even as a flat-eyed Rem tugged pointedly on his sleeve once he scrambled into the cart bed, Subaru ignored the question and shouted forward to Flop’s back.
+Once Subaru had climbed into the cart bed, Rem tugged on his sleeve with a reproachful stare, but he left her question unanswered and called out to Flop’s back.
 
 Snapping the reins, Flop brought them down hard across the back of the farrow—Botecliff.
 
@@ -730,7 +730,7 @@ And as Subaru grew more and more desperate—
 
 “—Hkk!!”
 
-Drawing both machetes overhead and scraping their flat blades together with a ringing metallic screech, Medium shouted that threat at the top of her lungs.
+Holding her drawn machetes overhead and scraping the blades together with a ringing metallic screech, Medium shouted at the top of her lungs.
 
 Perhaps Botecliff sensed that Medium meant every word of it, beaming smile and all. The next instant she let out a loud, deep bellow and took off down the road at a gallop.
 
@@ -748,7 +748,7 @@ Botecliff burst out of the stables and onto the main thoroughfare, taking the tu
 
 Subaru blurted out the needless remark, Rem let go, and he banged his head on the cart bed. Luckily, he hadn’t been thrown clear. Everyone was still aboard the speeding farrow cart.
 
-Careening down the center of the main avenue at breakneck speed, the runaway farrow cart drew gasps and shouts from pedestrians on both sides as it swerved left and right around dragon carriages, ox-carts, and liger wagons, barreling straight toward the main gate.
+The farrow cart raced on down the street at full tilt, drawing the eyes of everyone around as it swerved left and right around dragon carriages, ox-carts, and liger wagons, heading for the main gate.
 
 “If we keep going down the main road, we’ll reach the main gate, where the checkpoint was…”
 
@@ -858,7 +858,7 @@ As long as Jamal was there, they did not seem likely to escape.
 
 “—Sister of mine!”
 
-At that critical juncture, Flop cupped his hands and shouted at the top of his lungs.
+At that moment, Flop shouted.
 
 Hard-pressed, Medium glanced toward the sound of her brother’s ringing voice. Maybe he was about to offer some advice that would turn this whole thing around, but—
 
@@ -1018,7 +1018,7 @@ Todd shook her off and drove his elbow mercilessly into the girl’s face. Louis
 
 “—Hk, you piece of shiiiit!”
 
-Seeing Louis struck down, Subaru ground his molars together and shoved upward with every ounce of strength in his body.
+Seeing that, Subaru ground his molars together and shoved Todd back with every ounce of strength in his body.
 
 Caught off guard, Todd staggered, opening a gap between their locked blades. Yet that distance favored Todd’s reach. He raised the long haft for another blow.
 

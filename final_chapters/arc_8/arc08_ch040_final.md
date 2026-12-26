@@ -306,7 +306,7 @@ Both in producing the result of once again impressing the might of Mezoreia, the
 
 Abruptly, a voice rang out as if cursing this world, and the Cloud Dragon’s movements halted.
 
-Beating its wings, the dragon had turned its back on the street it had swept clean and was about to return to the ramparts, so as to demonstrate the outcome that no malice approaching that place could ever break through.
+Beating its wings, the dragon had turned its back on the street it had swept clean and was about to return to the ramparts, so as to demonstrate by the result that no malice, whatever its kind, could ever break through there.
 
 The motion to do so stopped. Because a voice that must not be heard had sounded.
 

@@ -30,7 +30,7 @@ None of them feared death itself. What they feared was dying for nothing.
 
 Meeting an end unworthy of a warrior of Vollachia—that was what they dreaded.
 
-And so, the generals and officials alike looked with respect upon the white-haired wise elder who had stepped forward to deliver that counsel, Chancellor Berstetz Fondalfon. And they awaited the reply of the man to whom the Chancellor’s report was addressed, Vincent.
+And so, the generals looked with respect upon the white-haired wise elder who had stepped forward to deliver that counsel, Chancellor Berstetz Fondalfon. And they awaited the reply of the man to whom the Chancellor’s report was addressed, Vincent.
 
 “————”
 
@@ -130,7 +130,7 @@ And then—,
 
 “Or do you doubt my word?”
 
-Yes, at that question from the Emperor, a man of unfathomable strategic brilliance, Berstetz’s brows quivered.
+At that question from the Emperor, a man of unfathomable strategic brilliance, Berstetz’s brows quivered.
 
 No one present could tell just how the feelings hidden deep behind those thread-thin eyes had wavered.
 

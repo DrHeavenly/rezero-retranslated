@@ -400,7 +400,7 @@ Even if, because of that, Priscilla were to write her off as an uninteresting gi
 
 “I neither expect you to become the same as me, nor to wish for the same things. Do as you please.”
 
-Rem had all but braced herself for the worst before speaking. Yet Priscilla’s response was unexpectedly gentle.
+Rem had even braced herself for the worst before speaking. Yet Priscilla’s response was unexpectedly gentle.
 
 As Rem’s eyes widened, Priscilla regarded her as one might a dog that was a handful.
 

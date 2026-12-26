@@ -12,7 +12,7 @@ Strange, inexplicable, bizarre beyond belief, swirling doubt, suspicion, questio
 
 “—Die.”
 
-Ram, who had somehow broken Roy’s opening stride, did not let him slip away while he was consumed by those questions.
+Ram, who had somehow thwarted Roy’s opening move, did not miss her chance while he was consumed by those questions.
 
 Her white fingers shot forward, slamming a throat-hold into Roy’s upturned neck. With the surging nausea and his breath both dammed up in his throat, pain and suffocation assailed Roy’s small frame.
 
@@ -154,7 +154,7 @@ The full measure of Clind’s strength was unknown, but as an Authority user he 
 
 In any event, if he had vanished from the field, there wouldn’t be another chance for that appearing-and-disappearing parlor trick to be used here.
 
-Then rather than worrying about the heartless folks who had left, savoring the hospitality of the ladies right in front of him came first.
+Then rather than worrying about the heartless fellow who had vanished, savoring the hospitality of the ladies right in front of him came first.
 
 “Nice, nice—humans really are niiice.”
 

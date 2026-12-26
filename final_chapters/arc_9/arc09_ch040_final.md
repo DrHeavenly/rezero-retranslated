@@ -116,7 +116,7 @@ Aldebaran’s Authority was invincible, yes—but only inside his designated *te
 
 “————”
 
-Swallowing the hand he had been dealt, Aldebaran pulled his awareness back into reality.
+Accepting the conditions he had been placed under, Aldebaran pulled his awareness back into reality.
 
 Now that he had been forced to update his matrix, everything from this point onward was his treasure and his curse, his tailwind and his headwind, his good and his evil.
 
@@ -316,7 +316,7 @@ Kicking off the ice foothold she had conjured in midair, Rem hurtled ferociously
 
 By forming a Huma locked to fixed coordinates, she got an instant foothold sturdy enough not to shatter even when she braced herself with all her might. The power of a morning star swung after gaining even a split second of footing could not be compared to a blow thrown merely by twisting in midair.
 
-She held nothing back in the iron ball screaming down at Al in a thunderous spin.
+There was no mercy in the iron ball screaming down at Al in a thunderous spin.
 
 More than capable of pulverizing a human body on direct impact, it surged from Rem’s hand brimming with delight, eager to answer the affectionate care Subaru had shown by polishing it every single day, closing in on Al, closing in, closing in—
 
@@ -370,7 +370,7 @@ That was the vast difference within the very same Huma: Emilia’s style, where 
 
 “To put it simply, Rem is the more aggressive one.”
 
-Right before Rem’s eyes, having lost the anchor for the force she meant to put in, the shinobi lost her balance.
+Right before Rem’s eyes, the shinobi lost her balance, the force she had meant to exert left with nowhere to go.
 
 Al, holding her, nearly tumbled off-kilter with her, yet he still reinforced his cracked stone arm with an extra layer of armor and blocked Rem’s rapid-fire iron ball a second time, then a third.
 

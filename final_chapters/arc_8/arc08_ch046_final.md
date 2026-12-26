@@ -328,7 +328,7 @@ It was not Iris, whom he had recognized as a mighty foe, a formidable opponent, 
 
 “—Yorna-sama.”
 
-So a young voice called out, speaking a name that was no one’s, and cut off Rowan’s sword strike.
+So called a young voice, speaking a name that was no one’s and cutting off Rowan’s sword strike.
 
 Forcibly thrusting her whole body between them had warded off his mighty blade, yet even so, to Rowan’s eyes, that was something that should never have worked.
 

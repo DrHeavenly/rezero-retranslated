@@ -614,7 +614,7 @@ Deep distrust showed in the tough guy’s face and voice as he spoke and glanced
 
 And the tough guy speaking directly to him wasn’t the only one with that look in his eyes.
 
-Everyone there had that same look, except for the others in Subaru’s *unit*, who didn’t know him.
+Everyone there had that same look, except for the others in Subaru’s *unit*, who didn’t know Fake Cecilus.
 
 Here was someone who’d been friendly to Subaru and shown off his baffling story-brain until Subaru was sick of it, then calmly tried to get the dying Subaru’s last words, and on top of all that, inspired fierce revulsion in gladiators who lived side by side with death every day.
 

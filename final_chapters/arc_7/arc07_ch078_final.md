@@ -442,7 +442,7 @@ Before Emilia could get any further, however, a girl stirred. The girl who’d b
 
 Within the arms cradling her, the girl—Beatrice—opened eyes marked with distinctive patterns. Her own eyes flying wide, Emilia called her name, and Frederica hurriedly tacked an honorific onto the end of it.
 
-Whether that managed to salvage their cover story or not, Beatrice’s words had the immediate effect of drawing the attention of Abel and everyone else who didn’t know their circumstances.
+Whether that managed to salvage their cover story or not, Beatrice’s words did have a certain effect in drawing the attention of Abel and everyone else who didn’t know their circumstances.
 
 “Why do you claim to possess certainty regarding whether Natsuki Subaru is alive or dead?”
 
@@ -776,7 +776,7 @@ At Taritta’s firm answer, Mizelda relaxed her lips and nodded.
 
 Although Otto didn’t know all the details of the sisters’ relationship, Mizelda looked faintly pleased to hear Taritta stand her ground like that.
 
-Needless to say, Otto and his group had no room to find that heartwarming right now.
+That said, Otto and his group had no room to find that heartwarming right now.
 
 “Overlooking a Sin Archbishop, and *Gluttony* of all things, is out of the question, in fact. The lot of you need to cool your heads, I suppose.”
 

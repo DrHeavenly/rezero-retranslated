@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch056_jp.md",
   "source_sha256": "8c3dbf86210ecd659a2bdede9bbe7bb73167e9a66250bc266349c336858a7ea6",
   "final_path": "final_chapters/arc_8/arc08_ch056_final.md",
-  "output_sha256": "85fb857426451ad5b67da8207d40b9f8b8a9f8d4d51ffa931812480b19c88a6b",
+  "output_sha256": "542fcb8d6ce701ac7aeaca830a181831c4fa5fa2349eef46f497694c27d15b13",
   "reference_sha256": "aee415037641d20cee28114af76d81dbff2e4ef3b7575da8f28301fcfe507acc",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -110,6 +110,25 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "e2ecb35b2571706189bb1336db08a58c35db695a0343801b7594901827473ec6"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "85fb857426451ad5b67da8207d40b9f8b8a9f8d4d51ffa931812480b19c88a6b",
+      "output_sha256": "542fcb8d6ce701ac7aeaca830a181831c4fa5fa2349eef46f497694c27d15b13",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        84,
+        106
+      ],
+      "findings": [
+        "“Arakiya had taken in chewing its way through” runs two verbs together, so it misreads as “taken in chewing”.",
+        "桃色 is pink, while “peach” in English names a pale orange shade."
+      ],
+      "prior_receipt_sha256": "5f2308d52625c61d7fc0cdcf412f55f63161f672eb8c398e74f9c89031699256"
     }
   ]
 }

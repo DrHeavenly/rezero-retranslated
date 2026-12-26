@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch013_jp.md",
   "source_sha256": "3c2d25ca850db8bf4cdf62937d68238e9144c706a168b5344a4ad39fdfb5c0c1",
   "final_path": "final_chapters/arc_10/arc10_ch013_final.md",
-  "output_sha256": "5e790d93c87afda05d37acd8ffc0445cb55e38b1991bab7e1b118873e849e9e7",
+  "output_sha256": "90ad79bbfa3c98bd029e203862a0997f911abb991f5b71988f9951f8b4393234",
   "reference_sha256": "261be35326ac9354f01f32f1a5c5c4d47472797b7f60b6cec32ee47b4993919c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -112,6 +112,23 @@
         "誤解 is a noun echo"
       ],
       "prior_receipt_sha256": "d56413bfe55da4e75c991f25d14bc3dec2a6dd33c1f007dbfa916eb9f65c38d7"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5e790d93c87afda05d37acd8ffc0445cb55e38b1991bab7e1b118873e849e9e7",
+      "output_sha256": "90ad79bbfa3c98bd029e203862a0997f911abb991f5b71988f9951f8b4393234",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        108
+      ],
+      "findings": [
+        "\"Acknowledged his deeds from her own lips\" is not idiomatic English, since one acknowledges something with one's own lips."
+      ],
+      "prior_receipt_sha256": "7ef7db183c833c901f45bd23c8d0c513cc1f6a1d64334e1b59352e9b0456abfb"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch051_jp.md",
   "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
   "final_path": "final_chapters/arc_9/arc09_ch051_final.md",
-  "output_sha256": "92a53f55db4e157cdcdfb4b411aa9837a52824ad5962e036bf1380b37ea17f4a",
+  "output_sha256": "709ae2ace4456f18d03616dc9e5de545680a42d5cfdf104acb74d82a4e527119",
   "reference_sha256": "645d4783e8e03bc0f0d2e125d5209a41ad7df6917d90dfd304422fdc39166136",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -110,6 +110,23 @@
         "服従を誓わされ is causative-passive (she was made to swear obedience), but \"sworn to obedience\" loses the coercion, and the string of modifiers about her dangles onto \"it remained carved\"."
       ],
       "prior_receipt_sha256": "62d236e1f39bab46ac27165771ccf6e9fbbefb2e1c2708a3a27bfe2de5bf98d3"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "92a53f55db4e157cdcdfb4b411aa9837a52824ad5962e036bf1380b37ea17f4a",
+      "output_sha256": "709ae2ace4456f18d03616dc9e5de545680a42d5cfdf104acb74d82a4e527119",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        33
+      ],
+      "findings": [
+        "\"Would later name Yae and the previous Tenzen\" first reads as if Fujiro named both Yae and the previous Tenzen, when he is himself the previous Tenzen."
+      ],
+      "prior_receipt_sha256": "63cd7b7a562d2ad2c5da1d3449d3fba57308611dc6fd72abe8cbe2af02efde30"
     }
   ]
 }

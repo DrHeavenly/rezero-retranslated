@@ -47,6 +47,7 @@ else:
 OUT=W+STEP+'.jsonl'; done={r['h'] for r in rd(OUT)}; H=lambda j:hashlib.sha256((SYS+j[2]).encode()).hexdigest()[:16]
 todo=[j for j in jobs if H(j) not in done]; print(STEP,'calls',len(jobs),'to do',len(todo),flush=True)
 if DRY: sys.exit()
+if os.environ.get("SHUFFLE"): __import__("random").Random(1).shuffle(todo)
 if LIMIT: todo=todo[:LIMIT]
 lock=threading.Lock(); st=dict(stop=None,u=0,w=0,n=0,bad=0,row=0,cost=0,f=0); out=open(OUT,'a'); t0=time.time()
 def run(j):

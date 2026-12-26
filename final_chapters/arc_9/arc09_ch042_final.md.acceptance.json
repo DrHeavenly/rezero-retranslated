@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch042_jp.md",
   "source_sha256": "facdbd5b764dc43a94241f3e6a8b27374ca5abd867a7b241667575d34de57ca9",
   "final_path": "final_chapters/arc_9/arc09_ch042_final.md",
-  "output_sha256": "86c0fc4288d1822942178d667e37f523c9f17aff307163c242b0cb1434255c0d",
+  "output_sha256": "18f15bf78e42627a22c9aa56dbc6aac98401f10bf7837cb0dd59b34d3a6a76a2",
   "reference_sha256": "284009f7377db9f336f43ea53e4ddfcbbeaecf615607c233e2407ef5cc18cf1b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -94,6 +94,25 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "beb5c46c4e9fc0568c75639a95a14525a623440d66be79614c81b4dbbcc35630"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "86c0fc4288d1822942178d667e37f523c9f17aff307163c242b0cb1434255c0d",
+      "output_sha256": "18f15bf78e42627a22c9aa56dbc6aac98401f10bf7837cb0dd59b34d3a6a76a2",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        7,
+        78
+      ],
+      "findings": [
+        "消えた薄情者 refers to the one person who just vanished from the field (\"he\" in the preceding line), but the English makes it plural \"folks\".",
+        "見逃さない here means Ram did not miss the opening left by Roy's confusion, but \"did not let him slip away\" suggests he was trying to escape."
+      ],
+      "prior_receipt_sha256": "abd2ece73f13e69f9b3b0edd9e1b81c739b8f3fd4d93badc2e961fec7c6b5f72"
     }
   ]
 }

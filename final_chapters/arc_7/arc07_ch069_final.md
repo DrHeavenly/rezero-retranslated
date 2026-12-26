@@ -366,7 +366,7 @@ While Subaru and the others had watched the arriving carriage from the high look
 
 “That woman noticed me and looked straight up this way…”
 
-Beside Subaru, who’d ducked on instinct, Weitz had watched the carriage finish crossing the drawbridge for him. His voice shook as he told them about the unbelievable thing he’d seen.
+Beside Subaru, who’d ducked on instinct, Weitz had watched in his place as the carriage finished crossing the drawbridge. His voice shook as he told them about the unbelievable thing he’d seen.
 
 Subaru figured they’d been about a hundred meters away. To sense a gaze from that far off, she had to be a monster. Since Weitz said she had looked right at him, Subaru ducking down immediately had been the absolute right call.
 

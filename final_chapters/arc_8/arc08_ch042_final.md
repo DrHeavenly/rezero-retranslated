@@ -82,7 +82,7 @@ There the young corpse soldier broke off and took a single step closer to Prisci
 
 Even so, she remained out of reach. No matter how slender and artistically long Priscilla’s legs might be, even if she raised a foot, she could not so much as straighten the other’s bangs.
 
-“Did it stave it off? Your boredom.”
+“Have you staved it off? Your boredom.”
 
 “————”
 
@@ -372,7 +372,7 @@ And yet—
 
 “Well now, let me see—how about this? My intuition was not mistaken at all. Why? Because right here lies the very thing I truly desire! How does that sound?”
 
-Beside him, holding the charred remnants of a leather cloak that could no longer serve as camouflage, Al spoke reproachfully, only for Cecilus to answer in high spirits.
+Such was Cecilus’s high-spirited answer to the reproachful words of Al, who was beside him, holding the charred remnants of a leather cloak that could no longer serve as camouflage.
 
 In truth, whether that was accurate or not lay in a realm beyond Cecilus’s knowing, yet believing in oneself was far, far more positive than doubting oneself, was it not?
 

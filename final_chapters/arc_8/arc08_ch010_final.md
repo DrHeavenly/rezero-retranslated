@@ -278,7 +278,7 @@ A beat passed before he could react to the voice, before he could turn toward it
 
 It wasn’t out of awkwardness over having caused worry, or embarrassment at being unable to face her, or any petty pride like that.
 
-Purely and simply, Subaru’s very existence needed a moment to brace his heart.
+Purely and simply, Subaru’s whole being had needed a moment to brace itself.
 
 Because—
 

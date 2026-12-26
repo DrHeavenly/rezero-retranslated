@@ -40,7 +40,7 @@ Even with that scar, however, she struck those who looked upon her as beautiful�
 
 —The “Scorching Lord,” High Countess Serina Dracroy.
 
-That was the name and title of the heroine sitting before him, one of the foremost great nobles in the entire Vollachian Empire.
+That was the name and title of the formidable woman sitting before him, one of the foremost great nobles in the entire Vollachian Empire.
 
 And to Roswaal sitting across from her, she could be called a friend he had kept in touch with across national borders since before the current upheaval began.
 
@@ -162,7 +162,7 @@ And that cause was—
 
 To Serina, who had called him overly suspicious, Ram spoke up in a quiet voice with her hands resting on her knees.
 
-Meeting the heroine’s sidelong glance head-on with her pale pink eyes, Ram continued,
+Meeting the formidable woman’s sidelong glance head-on with her pale pink eyes, Ram continued,
 
 “Now that the reign of Emperor Vincent Vollachia has been threatened, it is clear there were those who did not desire the peace he built. And if so, after destroying that peace, what will those people desire next? It is only natural to suspect the answer is the Kingdom of Lugunica.”
 
@@ -432,7 +432,7 @@ Ram was quite unabashed about serving their purpose and gaining something on the
 
 And to Roswaal’s bitter regret, Ram and Serina were exceptionally well suited to each other. Their talk over drinks was bound to be lively, and they were sure to hit it off.
 
-What a headache, what a headache the next stretch of time was going to be for Roswaal.
+And so a truly, truly headache-inducing stretch of time was about to begin for Roswaal.
 
 “In a sense, I suppose I must write this off as another necessary price to pay.”
 

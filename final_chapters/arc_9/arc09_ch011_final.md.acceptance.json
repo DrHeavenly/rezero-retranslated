@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch011_jp.md",
   "source_sha256": "c89a566932359b26c9da340f29a1eaa52c0bc4e8c827bba16ff86388dca5652e",
   "final_path": "final_chapters/arc_9/arc09_ch011_final.md",
-  "output_sha256": "64abc657e61791cbd26770d053879bb336f037a8487f446cde7dc52065ea4d7d",
+  "output_sha256": "9fb35285472d7a275715f239dc60be2d759b2a4c43388c431cc520bea0bf8c1d",
   "reference_sha256": "e6fe8bbd984f0cb230da00b61d7ca8bafe07a720ba2f04f5c5f96cce8d552226",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -136,6 +136,23 @@
         "期待 here means hoping for the reaction, so \"expecting\" makes the \"too coldhearted\" aside puzzling, and \"he'd been doing something of the sort\" is a clumsy literal carryover."
       ],
       "prior_receipt_sha256": "8f68f74ca3ac815c898860b83f8e59e2b08ec635a72c2bc533a718b752cba57e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "64abc657e61791cbd26770d053879bb336f037a8487f446cde7dc52065ea4d7d",
+      "output_sha256": "9fb35285472d7a275715f239dc60be2d759b2a4c43388c431cc520bea0bf8c1d",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        204
+      ],
+      "findings": [
+        "The passage is in Subaru's point of view, so \"he had no idea whether Subaru could read it\" wrongly makes \"he\" and \"Subaru\" sound like two different people."
+      ],
+      "prior_receipt_sha256": "83a00e0093de7ef512b65a9bd17a386f25f05bc6ef387c2789db67aed02e2d40"
     }
   ]
 }

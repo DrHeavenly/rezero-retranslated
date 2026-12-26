@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch041_jp.md",
   "source_sha256": "73b9dd71ba3e93dfcde40be44745666a01b7c688f38f7bd1b1c5287aeeee5564",
   "final_path": "final_chapters/arc_9/arc09_ch041_final.md",
-  "output_sha256": "947f81c1f637fea727370ae93331706ae6e00f9536ae07f3290234853ce1db2b",
+  "output_sha256": "c88a9aa76971303889e5d9f6e2bbe6321b6b482b79e40d3d65815def5f2a57ef",
   "reference_sha256": "fb067a7b4eda5f3880665f8209e3c760dc452c7733d3b858b7bf3aaf550630d3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -130,6 +130,29 @@
         "\"There were all the people who were here with them—there because\" piles up there/here/there, so the reader stumbles over where the people are and what \"there because\" refers to."
       ],
       "prior_receipt_sha256": "d7cc93b5f4ffd54496105df215ef760685f36daa3d034a0959ad326b719eeade"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "947f81c1f637fea727370ae93331706ae6e00f9536ae07f3290234853ce1db2b",
+      "output_sha256": "c88a9aa76971303889e5d9f6e2bbe6321b6b482b79e40d3d65815def5f2a57ef",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        28,
+        36,
+        167,
+        175
+      ],
+      "findings": [
+        "\"It\" has no clear antecedent after the plural \"flames\", and \"subdued by sheer force the freezing the Divine Dragon had aimed for\" makes the reader stumble.",
+        "\"No less than even Garfiel’s\" is a garbled comparison for ガーフィールにも引けを取らない.",
+        "\"Those who knew four hundred years began\" is unidiomatic and misreads at first, since one does not \"know four hundred years\" in English.",
+        "なおも言葉を尽くそうとする means he was still trying to argue his case at length, not that he was trying to \"put the rest into words\"."
+      ],
+      "prior_receipt_sha256": "dbceaf964a0cec9b7a8965acd7f3a9432d2a168cd11bce0985e8a66591195e39"
     }
   ]
 }

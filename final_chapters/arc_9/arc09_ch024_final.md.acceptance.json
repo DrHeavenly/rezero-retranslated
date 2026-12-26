@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch024_jp.md",
   "source_sha256": "65868220db55833134e8c7ba8888fced501187bface45677505fecf2d3a80e01",
   "final_path": "final_chapters/arc_9/arc09_ch024_final.md",
-  "output_sha256": "0704b3cf4374df27d29f93b1c92281209081ba2815d8c8eb188233f1903de168",
+  "output_sha256": "2962ca620a6e36eb742bc3771667a67a7fab9fb9ad5f92ff26d8c1cd7b91d37d",
   "reference_sha256": "b7278948aad1aeaea26442f93c40228dd5312789475adcc4863da7ab964bd2ef",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -145,6 +145,25 @@
         "The opening \"Having lost...\" dangles onto \"it wouldn't be strange\", and \"or rather than mere respect, someone toward whom\" does not parse against \"master\"."
       ],
       "prior_receipt_sha256": "e047df81d5fe5841da4afd2a7ca5d42676bc59d4cefad5778370255bd2bc6a5e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0704b3cf4374df27d29f93b1c92281209081ba2815d8c8eb188233f1903de168",
+      "output_sha256": "2962ca620a6e36eb742bc3771667a67a7fab9fb9ad5f92ff26d8c1cd7b91d37d",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        209,
+        314
+      ],
+      "findings": [
+        "\"a hunger that outstripped even the pain of his broken limbs driving him\" misreads as the limbs or the pain driving him, when it is the hunger that drives him.",
+        "The Japanese says Felt has counted up scores to settle against these people, but \"each had their own tallied scores to settle\" makes them the ones seeking payback, and \"Helmet Bastard—Aldebaran—the Divine Dragon, and Heinkel\" is a muddled list."
+      ],
+      "prior_receipt_sha256": "0a6aecf6d5b77afbdd586a9d6f3db06b0e94b950e512b2698b381a0bc47ae75f"
     }
   ]
 }

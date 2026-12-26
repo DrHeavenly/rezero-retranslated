@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch034_jp.md",
   "source_sha256": "71098c05c577d9eba7f50e395eefde20b9903b5ed36f266d880a7aa675baf241",
   "final_path": "final_chapters/arc_9/arc09_ch034_final.md",
-  "output_sha256": "cbdd6dd9ae3a5404c55e4fee559473601dc1674a2237fea5740b4ffd89006dca",
+  "output_sha256": "14c872c96033567bec42d2f9f3fc88dc8b4be99915d38c607a6c66478dad2394",
   "reference_sha256": "f81e1cd85760d274a07fab20abb87f4674d58760c4c469de1b617df7410eaaa2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,23 @@
         "砂海 is “sea of sand”"
       ],
       "prior_receipt_sha256": "3c43a7a673e9288ed98ae477f093da79129608f3b72faaa856721e1bf367da5b"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "cbdd6dd9ae3a5404c55e4fee559473601dc1674a2237fea5740b4ffd89006dca",
+      "output_sha256": "14c872c96033567bec42d2f9f3fc88dc8b4be99915d38c607a6c66478dad2394",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        155
+      ],
+      "findings": [
+        "\"Firmed her cheeks\" is a literal calque of 頬を引き締めた that is not idiomatic English and makes the reader stumble; the Japanese means her expression tightened with resolve."
+      ],
+      "prior_receipt_sha256": "18002dcaffb41c10fa1dd35dcba1abbf867757338ce33ca3b1556183f13d7451"
     }
   ]
 }

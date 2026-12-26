@@ -23,3 +23,16 @@ Haiku ran through `claude -p` with no tools, about 25 paragraphs a call, one 0�
 `scan.py` scored 90,601 of 90,641 paragraphs in all 299 chapters: 7,298 of 7,300 calls, 78 minutes, about $19.70 at list price, roughly 50–55 points of one five-hour window. Summed scores: 436 paragraphs at 8 or more, 1,274 at 6 or more, 2,777 at 5 or more, 6,462 at 4 or more.
 
 `check.py find` (Opus low, 19 paragraphs a call from mixed chapters) read the 436 at 8 or more and proposed 66 fixes, counting 3 from a trial. `check.py judge` rejected 4. The coordinator read the rest in context and dropped 4 more: three would have broken arc07_ch024's use of "she" for the disguised Subaru, and one reversed a correct line (arc08_ch059 139). 58 were applied in run `R-20261225-haiku-scan-1`. The judge sees only one line either side, so its approvals still need a contextual read.
+
+### Lower scores (2026-12-25, same evening)
+
+| Summed score | Paragraphs | Fixes proposed | Judge rejected | Dropped on contextual read | Applied |
+|---|---|---|---|---|---|
+| 8 or more | 436 | 66 | 4 | 4 | 58 |
+| 6–7 | 838 | 164 | 5 | 1 | 158 |
+| 5 | 1,503 | 222 | 11 | 0 | 211 |
+| 4 | 3,685 | 398 | 33 | 4 | 361 |
+
+The proposal rate stayed between 11% and 20% of the paragraphs read and did not collapse at the bottom, so the score orders suspicion only loosely. About half of the lower-score fixes are awkward or misleading English; the rest are wrong meaning, wrong actor, additions or omissions. Paragraphs scoring 0–3 were not read by Opus. Additions cluster in arc07 ch. 8, 17–18, 20, 22–24, 39 and 41, whose original drafts invented props, positions and gestures.
+
+The contextual read dropped a fix that would have destroyed the *yuujin* misunderstanding in arc07_ch085, one that would have broken the list in arc07_ch107 515, one that changed who is speaking about what in arc08_ch022 261, and one against arc07_ch023's pronoun pattern: “she” while Subaru is performing as Natsumi, “he” in his private thoughts. Thirteen further paragraphs were moved from *attribute* to the settled *affinity* (属性). Runs: `R-20261225-haiku-scan-2` to `-4`.

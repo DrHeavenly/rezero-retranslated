@@ -506,7 +506,7 @@ In a split second, Yorna raked together the earth that had been swept away into 
 
 Though called wrapping, rather than pasting it onto their bodies as garments, it was a small trick of circulating it around them at high speed to deflect incoming attacks.
 
-Thinking that if Arakiya’s buckshot carried only firepower commensurate with its appearance, that would suffice to reduce its force.
+Thinking that if Arakiya’s buckshot carried only firepower commensurate with its appearance, they could reduce its force well enough.
 
 However—
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch045_jp.md",
   "source_sha256": "2afc7f5ed0052abce33d23593c5535f6e88d659adf0b3f513483d995f8558293",
   "final_path": "final_chapters/arc_10/arc10_ch045_final.md",
-  "output_sha256": "4e01c9b2f0bfba9bdb60cf471ad050af8dfddae920280f0e9d01b30c906b688b",
+  "output_sha256": "05e0133c229989ec791b897f0750b6ccfc883ecb894f24a9dca31cfaad2bff0a",
   "reference_sha256": "5f59c1e5bc7171efea7469e99f32fe78cbf21b87c64e79d1c43da778e24cea73",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -125,6 +125,29 @@
         "それに adds a further observation (\"besides\"), but \"Even so\" turns it into a contrast that the Japanese does not make, and it then clashes with the real contrast in \"Still\"."
       ],
       "prior_receipt_sha256": "f22d63ac7f88e36e000ed3b5bfff5a4480460888a282fee1fd0523ace866824b"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4e01c9b2f0bfba9bdb60cf471ad050af8dfddae920280f0e9d01b30c906b688b",
+      "output_sha256": "05e0133c229989ec791b897f0750b6ccfc883ecb894f24a9dca31cfaad2bff0a",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        57,
+        58,
+        85,
+        86
+      ],
+      "findings": [
+        "\"Facing them\" has no clear antecedent and clashes with the second \"them\"; Emilia is facing Subaru, with Marcos between the two.",
+        "\"Never do a damn thing worth a lick of good\" jams two idioms together into a phrase that does not parse.",
+        "\"Spoke the flat honest consensus\" is a stumbling phrase, with an unidiomatic verb and stacked modifiers for 掛け値なしの総意.",
+        "The Japanese places Emilia beyond the frustrated Subaru (スバルの向こう), but the English puts in Marcos, who is not in this sentence, and \"Beyond Marcos, the frustrated Subaru\" misreads as Subaru being beyond Marcos."
+      ],
+      "prior_receipt_sha256": "69b8ed368a675fdfe916556d5c42d11664d0b837a7860c219e74341a388c7ebd"
     }
   ]
 }

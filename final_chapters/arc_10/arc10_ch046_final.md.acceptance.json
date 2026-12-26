@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch046_jp.md",
   "source_sha256": "1cda3beb94b4ed3d6a04dadb40d06493dc9db615966509100fbcd93d76adc552",
   "final_path": "final_chapters/arc_10/arc10_ch046_final.md",
-  "output_sha256": "3144307437749c228fb00a7bb3185986cc01410dd6375c18615f036fd52ac411",
+  "output_sha256": "9654ef9f1b05e197ab461ddd8e62addc342e610a1072ccdd3322309d53b8a6cf",
   "reference_sha256": "d1aac1aba27b4762802efc066fdf35bc71a2cf33d4182efa4fe9c96388c32173",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -126,6 +126,23 @@
         "剣気 is sword aura"
       ],
       "prior_receipt_sha256": "38cb70a6375fed5392f844dde954273c9b6a64133d744cca91e01ec8f5f8dc07"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3144307437749c228fb00a7bb3185986cc01410dd6375c18615f036fd52ac411",
+      "output_sha256": "9654ef9f1b05e197ab461ddd8e62addc342e610a1072ccdd3322309d53b8a6cf",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        303
+      ],
+      "findings": [
+        "「水に流すって言ったけど」 means he said he would let this go and is taking it back, but \"the other stuff\" is not in the Japanese and turns it into a promise about different matters, losing the self-contradiction the next line builds on."
+      ],
+      "prior_receipt_sha256": "f2374c2cc27c39a6788221049f6863c40c5b109efbdc5f059ddaa27d892d1d0e"
     }
   ]
 }

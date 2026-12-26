@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch012_jp.md",
   "source_sha256": "73f182ea1b1e8b55c7a41a2f0834bb5786cbd7aa12ec0aaf03c0d0306ba124d5",
   "final_path": "final_chapters/arc_8/arc08_ch012_final.md",
-  "output_sha256": "e6194b1dddb67be12cd7ffe904ca70c21b9e7ff66385be8351f9c3bfdd440048",
+  "output_sha256": "1aecfc8bdbe5160f99ed766622714e4aa897e9c5a5f83e2f36aaf47d9c833212",
   "reference_sha256": "c73281039a4b842d955ace2dd8944808824ccaf2080e601b0dd636b8c71452b1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -122,6 +122,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "07c8f727c142445aa66927cfe37bb1188cb8fc0257f59ab9aa9c366611ccd487"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e6194b1dddb67be12cd7ffe904ca70c21b9e7ff66385be8351f9c3bfdd440048",
+      "output_sha256": "1aecfc8bdbe5160f99ed766622714e4aa897e9c5a5f83e2f36aaf47d9c833212",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        110
+      ],
+      "findings": [
+        "The Japanese is an unfinished conditional (\"if he had spent all his resolve for that, then Abel...\"), but the English makes it a full question, and \"poured... into that very end, this man Abel?\" makes the reader stumble."
+      ],
+      "prior_receipt_sha256": "6ff4ee6e68af9a8cd8c08a7e3d77c3de98cedcd8ea262ce91b65516541c9edd8"
     }
   ]
 }

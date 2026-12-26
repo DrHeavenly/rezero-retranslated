@@ -334,7 +334,7 @@ If the opponent was Balleroy Temeglyph, come winging back from death.
 
 *“You! Get away from this dragon’s husband, miiind—!!”*
 
-Swiping dragon claws effortlessly tore through Moguro’s city-wall body, and a tail strike slammed home with a roar and demolished an entire section in a single blow, shaving away Moguro’s mass before their very eyes.
+Swiping dragon claws effortlessly tore through Moguro’s city-wall body, and a tail strike slammed home with a roar and demolished an entire section in a single blow, rapidly shaving away Moguro’s mass.
 
 It was almost too easy, but that was only natural. —Moguro was up against the strongest creature in this world.
 

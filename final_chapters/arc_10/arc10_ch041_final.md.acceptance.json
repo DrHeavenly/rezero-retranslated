@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch041_jp.md",
   "source_sha256": "53506857e98633d36c7fa3c7300c0d53e4ac2a58010a88233a471fd4349bb06f",
   "final_path": "final_chapters/arc_10/arc10_ch041_final.md",
-  "output_sha256": "580e79d426b58be38ae91551dd444d1fc7b88b4bbb778f45d964a10827773882",
+  "output_sha256": "a39eca82ef3ff3e9efada8c6ebe4a3ed7b306255a2d61ec7edd1851b45824835",
   "reference_sha256": "aee5048ee83aa41b3a1a4b70a3ec15b1578bbd8e093e9808c38f96557ff76a16",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -94,6 +94,25 @@
         "甘んじて here means putting up with an unwelcome judgment (he will \"swallow\" it), but \"gladly accept\" says he welcomes it."
       ],
       "prior_receipt_sha256": "5d5c0478ec83291e17efa8b7ae956e1e9b2b7bb0fd0b01efe68cf4a38fc74787"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "580e79d426b58be38ae91551dd444d1fc7b88b4bbb778f45d964a10827773882",
+      "output_sha256": "a39eca82ef3ff3e9efada8c6ebe4a3ed7b306255a2d61ec7edd1851b45824835",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        60,
+        72
+      ],
+      "findings": [
+        "\"to Russell, who found no value in that, it plainly didn't reach\" is broken phrasing, because \"reach\" is left without an object and the fronted \"to Russell\" does not fit the verb.",
+        "“weigh its values” makes the values belong to the world, but 価値観 means the person’s own sense of values, and the phrase reads oddly."
+      ],
+      "prior_receipt_sha256": "7cf5081e6943594ae75aa280519a3da10e5b9dff559cefa4d0e7b94854ee459c"
     }
   ]
 }

@@ -74,7 +74,7 @@ Those had been the secret orders handed down to Zikr in strict confidence prior 
 
 Word straight from the imperial capital of Lupugana had flatly decreed that the true objective of this campaign was either winning over or annihilating the People of Shudraq. Suspecting some error, Zikr had sent back an inquiry to confirm, only for the imperial capital to reiterate the order without change, leaving Zikr no choice but to accept it…
 
-Even so, he had heard there was some sort of trouble in the imperial capital, and he could see how it might be connected to the purpose of this expedition.
+Even so, he had heard there was some sort of trouble in the imperial capital, and he could guess that it was connected to the purpose of this expedition.
 
 The order to carry out the expedition while keeping its purpose from the officers and men made that much clear. —What His Excellency the Emperor was thinking, Zikr could not fathom.
 
@@ -404,7 +404,7 @@ That was the sensibility of a beast incapable of appreciating the dance.
 
 And while the soldiers of the Empire were a pack of wolves, they were not beasts devoid of intelligence or speech.
 
-One and all, the Generals held their breath, forgot to breathe, and sat utterly spellbound by the dancing princess’s beautiful dance.
+And so the Generals, too, held their breath, forgot to breathe, and sat utterly spellbound by the dancing princess’s beautiful dance.
 
 Everyone was struck speechless, gazing at the dancing princess’s dance in rapture.
 

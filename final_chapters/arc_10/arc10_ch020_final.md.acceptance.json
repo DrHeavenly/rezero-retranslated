@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch020_jp.md",
   "source_sha256": "2c2a654db3c14b53c16e7c3db05d94bed390f80484a09bfba67a08a13cc730d0",
   "final_path": "final_chapters/arc_10/arc10_ch020_final.md",
-  "output_sha256": "0ed4101e72f836e538e99f7f83de7fe1e4e8a8dea1915ce87e816c9b3ae791f5",
+  "output_sha256": "49812647d19eacd867016ce818e63ee00a05137a49bda8dd868a53b2b466ffdc",
   "reference_sha256": "c61e4b69b2f974ca1e7ce1c8d0c2c7b8298330c0799ded1e2737d024fe1cedac",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -135,6 +135,23 @@
         "あるいは gives two alternative motives, the anomaly or the Dragon Eye, but the English dash treats them as the same thing."
       ],
       "prior_receipt_sha256": "a572f836332c8894ebc7b6d0d47472108641575dd7b8615a61d16318a33c6dc5"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0ed4101e72f836e538e99f7f83de7fe1e4e8a8dea1915ce87e816c9b3ae791f5",
+      "output_sha256": "49812647d19eacd867016ce818e63ee00a05137a49bda8dd868a53b2b466ffdc",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        121
+      ],
+      "findings": [
+        "勝手で独りよがりなこと describes what is being said to him (White Sheep's presumptuous claim about his motives), not him being called a selfish jerk."
+      ],
+      "prior_receipt_sha256": "beb1fdd39dfe3e375e76393872bfee2f152dec9ac0e739c4b85bf9fe39ab4207"
     }
   ]
 }

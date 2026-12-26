@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch071_jp.md",
   "source_sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3",
   "final_path": "final_chapters/arc_8/arc08_ch071_final.md",
-  "output_sha256": "3112c3a4b21ba63fd05eebbcc6499355f65743df48afd18d928d9d11cc6b755e",
+  "output_sha256": "ec361d3e0f7cea0bc2c1d9a9c2e188c3e138117ec027999f1a242b0ae72c3e7b",
   "reference_sha256": "86e31ef528484cfc84617a6d6b8247e8bdcb291ae16c7f8014a44707bd635e4f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -179,6 +179,25 @@
         "\"Keep figuring out how to beat that in view\" misreads as \"keep figuring out\", so the reader stumbles when \"in view\" arrives."
       ],
       "prior_receipt_sha256": "061af9ac33099ebf2d85546cd2b02c655d5ed3270b7db2185634cc24a5ebf9b8"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3112c3a4b21ba63fd05eebbcc6499355f65743df48afd18d928d9d11cc6b755e",
+      "output_sha256": "ec361d3e0f7cea0bc2c1d9a9c2e188c3e138117ec027999f1a242b0ae72c3e7b",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        17,
+        115
+      ],
+      "findings": [
+        "\"paying him back for back then\" repeats \"back\" in two senses and trips the reader.",
+        "The present-tense \"isn't her forte\" clashes with the past-tense \"was concentrating\" in the same sentence."
+      ],
+      "prior_receipt_sha256": "d2a5e7d74246274eb71d2f52fad4115b04cef02705bea2077e0d954be72b7cca"
     }
   ]
 }

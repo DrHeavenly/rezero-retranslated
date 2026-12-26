@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch049_jp.md",
   "source_sha256": "7f50ee9486d51452fb7bc7ebf57e2034c7a346b3840785b17304094376a167e4",
   "final_path": "final_chapters/arc_10/arc10_ch049_final.md",
-  "output_sha256": "ccdcff20f597440f179635c374b40b57fa1f7849b9be3543f9b7372cfab75e31",
+  "output_sha256": "ccaebaf3ef280070cf0df4f20b6326535a8158b67c6ec99a22433e112e22aadc",
   "reference_sha256": "42d62c73abded75da77ef0d02eb4cfe20300cebb2c0f0a5402fdbecc84cd2ff6",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,23 @@
         "review fix"
       ],
       "prior_receipt_sha256": "83222d9b2d8d79cea92b23a4ee00cb986f6dca70c2c78129377624d1948e2abe"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ccdcff20f597440f179635c374b40b57fa1f7849b9be3543f9b7372cfab75e31",
+      "output_sha256": "ccaebaf3ef280070cf0df4f20b6326535a8158b67c6ec99a22433e112e22aadc",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        184
+      ],
+      "findings": [
+        "\"Lost his voice\" reads as physically losing the ability to speak, whereas 言葉を失う means being lost for words."
+      ],
+      "prior_receipt_sha256": "28d24d33ee99e71c403f2a3f927cb5f0bd9208f98bb371fb4c5a0434254b8356"
     }
   ]
 }

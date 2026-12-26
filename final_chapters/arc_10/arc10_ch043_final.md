@@ -734,7 +734,7 @@ Seeing no trace of pain or grief on Subaru’s face, Emilia felt a flash of reli
 
 She tried to say *I’m fine*, yet the words wouldn’t come.
 
-When they had finally met again, when she hadn’t wanted to make him look like that, a voiceless groan of agony slipped from Emilia’s lips, and her knees buckled beneath her.
+Even though they had finally met again, even though she hadn’t wanted to make him look like that, a voiceless groan of agony slipped from Emilia’s lips, and her knees buckled beneath her.
 
 Instantly, Subaru’s outstretched arms caught Emilia. —At that moment, the creaking deep in her chest surged into a searing shriek, and at last Emilia’s consciousness was dyed white—pure white.
 

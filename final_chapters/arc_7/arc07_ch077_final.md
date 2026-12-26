@@ -352,7 +352,7 @@ The instant he heard those words, Garfiel felt his vision flash bright red, and 
 
 A light crack came from beneath their feet as the liquor bottle shattered.
 
-Because when Garfiel had grabbed Heinkel by the collar and yanked him up, the liquor bottle with booze still left inside had slipped from Heinkel’s hand and fallen off the rampart below.
+Because when Garfiel had grabbed Heinkel by the collar and yanked him up, the liquor bottle with booze still left inside had slipped from Heinkel’s hand and fallen to the foot of the rampart.
 
 Following the fallen bottle with his eyes, Heinkel let out a sigh.
 

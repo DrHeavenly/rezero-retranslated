@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch027_jp.md",
   "source_sha256": "0b3c74a8601b230fcb8f45a47fb658cf51992c80f8b2c0f43a1e8405dcb99898",
   "final_path": "final_chapters/arc_10/arc10_ch027_final.md",
-  "output_sha256": "4eb7aeff17be1385b86f7d4cbc735b3569565edba11f91318c962a4a9119a0e1",
+  "output_sha256": "52cdf044a86ce71a7ff1015daa63a2467788f06e27acadf3904f7b2affab33d5",
   "reference_sha256": "b3efff3f27ff9a7726488cb0a3b1b72eb176ceb179ed2ab9c239434ee8c7e97c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -123,6 +123,23 @@
         "\"Sketched from her own eyes and footsteps across the sections\" is unidiomatic; 自分の足と目で書き留めた means she walked the areas and recorded what she saw herself."
       ],
       "prior_receipt_sha256": "39160bbeb0997a53105a7b353990d1c86f0b8ee9ea48ea4a1ec43c20f6927de9"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4eb7aeff17be1385b86f7d4cbc735b3569565edba11f91318c962a4a9119a0e1",
+      "output_sha256": "52cdf044a86ce71a7ff1015daa63a2467788f06e27acadf3904f7b2affab33d5",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        266
+      ],
+      "findings": [
+        "\"The reason that fate was on one's side\" reads as \"the reason why fate sided with one\", but the Japanese (運命に味方されるという理由) says that having fate on one's side is itself the reason."
+      ],
+      "prior_receipt_sha256": "0de665375dfd5710abc089911b1d52592f4bc60418eca93a18e7bf18b353a679"
     }
   ]
 }

@@ -92,7 +92,7 @@ Thinking that, Subaru felt a real sense of alarm toward the Dragon Stone’s pro
 
 Having shared his misgivings, Subaru found both Garfiel and Petra staring at him wide-eyed.
 
-They might be the youngest members of the camp, yet as an instinct-driven type and a logic-driven type they were both dependable sounding boards—and it was rare for the two of them to react identically to a single question. Even if one tilted their head in confusion, the other usually came back with something useful. That was what he’d expected, anyway.
+They might be the youngest members of the camp, yet as an instinct-driven type and a logic-driven type they were both dependable sounding boards—and it was rare for the two of them to react identically to a single question. Even if one tilted their head in confusion, the other usually came back with something useful. He’d been counting on that, which made it all the more surprising.
 
 Facing a puzzled Subaru, the two of them spoke one right after the other.
 
@@ -320,7 +320,7 @@ Taking a step closer to Meili as she spoke, Rem hesitated for a brief moment, th
 
 And then—
 
-“I do not think it is healthy for someone who is still a child like you to live in fear of payback… so I will surely fight back against that payback for you, you know.”
+“I do not think it is healthy for someone who is still a child like you to live in fear of payback… so I will surely stand against that payback for you.”
 
 “—Ah.”
 

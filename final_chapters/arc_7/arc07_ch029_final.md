@@ -262,7 +262,7 @@ Once his understanding caught up a beat later, however, a great, great sigh esca
 
 As Flop laughed cheerfully, Subaru lowered his head in front of him, his shoulders trembling.
 
-No exaggeration, no joke. He meant every word of that agreement. Had Medium—no, had any single one of them not been there, he would never have been able to hear this report.
+No exaggeration, no joke. He agreed wholeheartedly. Had Medium—no, had any single one of them not been there, he would never have been able to hear this report.
 
 There were lives that had been lost. Yet there were also lives that had not been lost.
 

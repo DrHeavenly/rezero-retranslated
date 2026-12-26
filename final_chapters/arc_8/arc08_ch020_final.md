@@ -332,7 +332,7 @@ Leaning in for a closer look, Subaru realized it was a small, plump insect resem
 
 “A bug is their core, so that means…”
 
-“—I see. In other words, what Garfiel sensed was off came down to how many arrows it took before one killed the core bug inside each zombie.”
+“—I see. In other words, the reason Garfiel felt something was off came down to how many arrows it took before one killed the core bug inside each zombie.”
 
 While Subaru was still reeling from the sheer shock of the bug reveal, Julius nodded in understanding.
 
@@ -430,7 +430,7 @@ Namely—
 
 ***
 
-“Myyy, my, are you finally ready to hear me out? If you are, myself, I am delighted, Your Excellency.”
+“Myyy, my, are you finally ready to hear me out? If you are, I myself am delighted, Your Excellency.”
 
 The door to one of the dragon carriage’s compartments had been securely locked. The man held on the other side, under what amounted to house arrest, gave an affable smile when Abel appeared.
 

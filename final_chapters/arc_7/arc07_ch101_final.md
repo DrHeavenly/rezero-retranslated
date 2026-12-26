@@ -156,7 +156,7 @@ Priscilla had just remarked on the number of ornaments Yorna had left, and many 
 
 There was a limit to how much longer Priscilla could hold out, too.
 
-“Even if it means tearing off my arms and legs, is it? —She has been captivated by a hideous hope indeed.”
+“Even if it means tearing off my arms and legs, is it? —You have been captivated by a hideous hope indeed.”
 
 A strike pierced Priscilla squarely through the center of her ample chest, and the gem in her necklace burst apart.
 

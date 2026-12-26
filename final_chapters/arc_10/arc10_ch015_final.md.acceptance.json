@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch015_jp.md",
   "source_sha256": "6794105b7c971b6c2f5d7e93a986130e18e2b5c4abb5d890de1cfe751e77d976",
   "final_path": "final_chapters/arc_10/arc10_ch015_final.md",
-  "output_sha256": "d158e0082dcf1e86ca50743bc59b218297f774d1857d0a1f34322915dd52db2f",
+  "output_sha256": "f5542ea010dd60756b2dd932a8c6ce4e16f8cc71853b6317911f35c7d292c2bd",
   "reference_sha256": "a77b7198b71a8391dc923901415645ccce0dbc260e7f3f05f606f0454db01bc7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -91,6 +91,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "793777ec039d54ac8ed131e5b68c2c1e821f55ba339c0ff825b4205504f330d6"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d158e0082dcf1e86ca50743bc59b218297f774d1857d0a1f34322915dd52db2f",
+      "output_sha256": "f5542ea010dd60756b2dd932a8c6ce4e16f8cc71853b6317911f35c7d292c2bd",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        133
+      ],
+      "findings": [
+        "\"Crusch's eyes as she smiled weakly must have seen it\" wedges a clause between subject and verb, so the reader stumbles over what the eyes are doing."
+      ],
+      "prior_receipt_sha256": "4cc2b72fa2d78e846f22c3d31bc813be2a3c839aa3427c1e15cbd5088dc7196e"
     }
   ]
 }

@@ -74,7 +74,7 @@ If imprinting wasn’t affection, just a survival instinct seeking a protector t
 
 If all she wanted was to survive, Louis would have had a much easier time staying away from Subaru and the others.
 
-“On that point, Ram agrees with Barusu. I have only heard bits and pieces of the situation from Rem, but the fact that the child is here, separated from both Rem and Barusu, must be the result of her own choice.”
+“On that point, Ram agrees with Barusu. I have only heard bits and pieces of the situation from Rem, but the fact that the child is here, even after being separated from both Rem and Barusu, must be the result of her own choice.”
 
 “Nee-sama…”
 
@@ -190,7 +190,7 @@ It was Rem. Rem was the one whose hand Louis was holding—he could see that.
 
 Shaking her head weakly in refusal, Rem rejected Subaru’s words.
 
-Careful not to squeeze the hand resting in Louis’s, Rem instead clenched her other hand so tightly her knuckles creaked, trying to shut out whatever came next.
+Careful not to tighten the hand she had laid over Louis’s, Rem instead clenched her other hand so tightly her knuckles creaked, trying to shut out whatever came next.
 
 He wanted to respect Rem’s feelings. He wanted to grant whatever Rem wished for.
 

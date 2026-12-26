@@ -518,7 +518,7 @@ They recognized every single figure that had risen, and—
 
 “—Because watching you people cling to an Empire that is going to end anyway makes me feel nothing but pity for youuu.”
 
-All around Lamia as she raised the Yang Sword with those words, all twenty or more figures likewise reached into the air and drew treasured swords that shone crimson. Every one of them was a member of the imperial family with the right to wield the blade without being burned.
+It was because all around Lamia, as she raised the Yang Sword with those words, twenty or more figures had likewise reached into the air and drawn treasured swords that shone crimson, every one of them a member of the imperial family with the right to wield the blade without being burned.
 
 ***
 
@@ -730,7 +730,7 @@ Olbart had evidently been unaware of the fact that Chisha was posing as the Empe
 
 Why had the Emperor told him to make Cecilus younger?
 
-Abel could not imagine any rational explanation satisfying Olbart on that score. Cecilus had been left to do as he pleased without a shred of correction for over ten years; there was no collar that could be fitted onto him this late in the game.
+Abel did not think any rational explanation could be given for that. Cecilus had been left to do as he pleased without a shred of correction for over ten years; there was no collar that could be fitted onto him this late in the game.
 
 Which meant—
 

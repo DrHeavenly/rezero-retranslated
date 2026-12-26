@@ -504,7 +504,7 @@ Yet—
 
 As Felt held out her hand, Reinhard—as though he had known she would—gently placed it into her palm.
 
-The instant Felt felt it against her hand, she flicked it straight ahead with her fingers—toward Filore.
+The instant she had confirmed the feel of it in her hand, Felt flicked it straight ahead with her fingers—toward Filore.
 
 “Wh-whoa, whoa, what is this?!”
 

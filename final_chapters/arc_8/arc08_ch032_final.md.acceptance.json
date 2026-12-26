@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch032_jp.md",
   "source_sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2",
   "final_path": "final_chapters/arc_8/arc08_ch032_final.md",
-  "output_sha256": "84c154d9cb8c1e0737e1602fa6d404fd76c39cf6f71f1fd2a974bdcf48e4a893",
+  "output_sha256": "c826e1cd1ac03e304110f0c912d2333e100f4d3fefd888aa876c6bf72d077e61",
   "reference_sha256": "4b08e23a01230cf2b290dfaa7fc7155ecca666c7edbdff89d0b58f8936c2fac7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -113,6 +113,23 @@
         "The Japanese says the scene itself evoked the word 'sealing' that Beatrice had used, and it was the sight of her hand that brought it to mind; the English makes her mention of sealing the trigger."
       ],
       "prior_receipt_sha256": "9a5a9fd760a39555c5fedcfd5596cfa4b8c74820e92ddde0a393100e68ce87e0"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "84c154d9cb8c1e0737e1602fa6d404fd76c39cf6f71f1fd2a974bdcf48e4a893",
+      "output_sha256": "c826e1cd1ac03e304110f0c912d2333e100f4d3fefd888aa876c6bf72d077e61",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        154
+      ],
+      "findings": [
+        "\"opposite to the consensus cut into the room\" misreads as \"consensus cut into\", and an opinion \"cutting into the room\" is not idiomatic for 飛び出した; the contrastive だが is also lost."
+      ],
+      "prior_receipt_sha256": "a04163bfe197f13c4e87c62d3cf869ce05e19cfefa284c368b7a46454597e474"
     }
   ]
 }

@@ -468,7 +468,7 @@ What purpose did the tower serve, hoarding the memories of the dead in the form 
 
 At Ezzo’s explanation, Garfiel—who had watched the way Flam stood—understood at once.
 
-He hadn’t seen her move at speed, yet the way Flam stood was outstandingly beautiful—with a centered balance that rivaled Ram’s. Her strength might not be on Ram’s level, but working for House Astrea, you could safely count on her being formidable.
+He hadn’t seen her move at speed, yet the way Flam stood was outstandingly beautiful—with a centered balance that rivaled Ram’s. Her strength might not be on Ram’s level, but since she worked for House Astrea, you could safely count on her being formidable.
 
 “In all likelihood, Al-dono will search for the book without sparing time to eat or sleep. I intend to propose that we split up and assist him, though… what is the time limit on our stay at the tower?”
 

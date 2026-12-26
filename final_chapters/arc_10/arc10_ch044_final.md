@@ -242,7 +242,7 @@ Before he could hold it in, a voice thick with bitter frustration slipped out. H
 
 The sheer deflation brought on by this blindsiding turn weighed heavily even on Subaru.
 
-“…I can’t blame Subaru-kun for feeling down. Not after you went so far as to threaten Silver Fox just to arrange this reunion with Emilia-sama and the others.”
+“…I can’t blame you for feeling down, Subaru-kun. Not after you went so far as to threaten Silver Fox just to arrange this reunion with Emilia-sama and the others.”
 
 “—Saying we ‘threatened’ him makes it sound bad, in fact. Betty and the others merely explained the meaning of unity properly, I suppose. And also to whom this castle belongs, in fact.”
 

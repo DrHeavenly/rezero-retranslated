@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch017_jp.md",
   "source_sha256": "a8173077b3ef39ed655c34129690e25743c0f4ff9e52bfd8bde1e6d84dd85fa8",
   "final_path": "final_chapters/arc_8/arc08_ch017_final.md",
-  "output_sha256": "0210fdd76e6813bb25bd279161cf4ecdaf8419f994bb9e754ab9bea96c158e10",
+  "output_sha256": "6b8aa3183e621b934c7292d91a48817c8608239069fc536ab51fdc2f5e5cbb4d",
   "reference_sha256": "cd914b863594fa941d2ac34a582c7b044801cf9525e6d32dcc9623a80757ed58",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -130,6 +130,23 @@
         "大体 here opens a retort to Garfiel ('in the first place'), not a hedge, so 'For the most part' misreads it and clashes with 'about the same'."
       ],
       "prior_receipt_sha256": "d1186780fe22ec5615ea76ecc98c06a403c66f9a07731e2dda516840787f18b3"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0210fdd76e6813bb25bd279161cf4ecdaf8419f994bb9e754ab9bea96c158e10",
+      "output_sha256": "6b8aa3183e621b934c7292d91a48817c8608239069fc536ab51fdc2f5e5cbb4d",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        148
+      ],
+      "findings": [
+        "Settled term: 属性 is affinity"
+      ],
+      "prior_receipt_sha256": "2c210e786edf8b2617078b11e8cbe72d05f10c421ab7bba7ea983d4eacba423c"
     }
   ]
 }

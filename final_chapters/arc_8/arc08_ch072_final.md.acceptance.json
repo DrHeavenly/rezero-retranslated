@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch072_jp.md",
   "source_sha256": "e6e8e67d1d54b182f2b5377d46a8fb405e7ed8a8de42d7b03671a44d681f3ef7",
   "final_path": "final_chapters/arc_8/arc08_ch072_final.md",
-  "output_sha256": "0a4aaafe98e407acba01ab6bc383bb869ae88fd0f8dce7fde3d763f6b3678b92",
+  "output_sha256": "96f4c055e2e4608f56c1ad3e6a6ab028b449420c8a55e05910fe9632a4868000",
   "reference_sha256": "a609c007d63117de8c05dcbf8e8aa07dd6f9f3078a0ffe582d65b2d16dd39394",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -111,6 +111,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "bbff9cced913e47d8848220bd4e2d5abeb595aa83c5e08e8974d082cd3ae3f08"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0a4aaafe98e407acba01ab6bc383bb869ae88fd0f8dce7fde3d763f6b3678b92",
+      "output_sha256": "96f4c055e2e4608f56c1ad3e6a6ab028b449420c8a55e05910fe9632a4868000",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        13
+      ],
+      "findings": [
+        "\"someone whose disposition or whose relation to one was anything but welcome\" is tangled, and \"relation to one\" is easily misread."
+      ],
+      "prior_receipt_sha256": "7e2337a6cbb54088365ba240d91f8ae60b0e2c8cff0fb4183bb51d91d5bdd571"
     }
   ]
 }

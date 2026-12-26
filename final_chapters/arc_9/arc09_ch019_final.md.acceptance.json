@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch019_jp.md",
   "source_sha256": "02153972fa63b7e3eafb400b8956671b4d088ce44aa1b9915349bf90da9d19fa",
   "final_path": "final_chapters/arc_9/arc09_ch019_final.md",
-  "output_sha256": "bed19c888aa3143ee486ed690444824a2e159c87acb91fdd2231d908bcd040ca",
+  "output_sha256": "32d18e3dbfaf884aa14641bdc71d844fcb19c3a117998d9fa71ed3a084c7162f",
   "reference_sha256": "3af9940b7858c38a3617488d811be7691e838fb13c3153529e976a6e323f3bb7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -90,6 +90,25 @@
         "clumsy sentence"
       ],
       "prior_receipt_sha256": "e084ad5475d9528b10ff3d718b5a4fc906323a2a9322878f623af9d5f135f6eb"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bed19c888aa3143ee486ed690444824a2e159c87acb91fdd2231d908bcd040ca",
+      "output_sha256": "32d18e3dbfaf884aa14641bdc71d844fcb19c3a117998d9fa71ed3a084c7162f",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        222,
+        314
+      ],
+      "findings": [
+        "“Before he could even explain” reads as if Heinkel were the one about to explain, when Heinkel is the one who cuts in with the question before Aldebaran's explanation.",
+        "“The ones he missed” grammatically points to the flowers of fire rather than the shots that got past him, and 吹き飛ばした means blew the formation apart, not “tore straight through” it."
+      ],
+      "prior_receipt_sha256": "e2ad516e285c01eec6b84dcb442766c4ab3d097e703fa8a1051803e857b35105"
     }
   ]
 }

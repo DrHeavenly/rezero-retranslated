@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch059_jp.md",
   "source_sha256": "566c1231bb6798755f6a2a4e392ff5087085a77b48e17e438adf7621e18a3561",
   "final_path": "final_chapters/arc_8/arc08_ch059_final.md",
-  "output_sha256": "db01563a60449ad49a7a9aa34243fe243d91742d1e88aed9de667ba9873b0bf0",
+  "output_sha256": "2f5b7e28ad8d1f54a9b95669be4dcf3f64206e23fc6c94a94addd663d1e096f1",
   "reference_sha256": "4c40663685a987e5c53767f7571b7e7026024ae7cd01adc3f74a8dc17c266ff0",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -294,6 +294,25 @@
         "The Japanese uses 手 for both limbs (左手, 右手), but the English makes the second one an \"arm\", creating a contrast that is not there."
       ],
       "prior_receipt_sha256": "fd46de2c148de36e1d808a145ee65924cb25a578b596b4d97f739e956676e2bb"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "db01563a60449ad49a7a9aa34243fe243d91742d1e88aed9de667ba9873b0bf0",
+      "output_sha256": "2f5b7e28ad8d1f54a9b95669be4dcf3f64206e23fc6c94a94addd663d1e096f1",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        230,
+        532
+      ],
+      "findings": [
+        "The hypothetical \"if Spica's Star-Eating were at full strength\" is followed by the indicative \"was nothing more than,\" so the conditional breaks mid-sentence.",
+        "はもちろん includes Yorna as a given (\"Yorna, of course, and Priscilla too\"), but the opening \"Never mind Yorna\" reads as dismissing her from consideration."
+      ],
+      "prior_receipt_sha256": "3c19611f5c554282ce16bb53f4235ab11da0610ea8e9c70103c9d70a13b4e272"
     }
   ]
 }

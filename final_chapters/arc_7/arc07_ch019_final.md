@@ -472,7 +472,7 @@ It was a small sound from Abel’s throat.
 
 Every word he said was infuriating, but Subaru could not talk back.
 
-Natsuki Subaru was far too isolated and helpless to break off the discussion, turn his back, and walk away. And so, infuriating as it was, he thought.
+Natsuki Subaru was far too isolated and helpless to break off the discussion, turn his back, and walk away. And so, infuriating as it was, he thought it over.
 
 —No, even without thinking, he had a fair idea of what Abel intended.
 

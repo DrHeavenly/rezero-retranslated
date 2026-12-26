@@ -136,7 +136,7 @@ Apparently displeased with that exchange between Subaru and the rust-haired man,
 
 However, neither the lizardkin nor the tattooed man listened to a word the rust-haired man said as he stepped between them.
 
-On top of that, talked back to by the pair, the rust-haired man turned bright red in the face and began losing his temper. While Subaru didn’t know what awaited them ahead, this was definitely not a good situation.
+On top of that, the pair talked back, and the rust-haired man turned bright red in the face and began losing his temper. While Subaru didn’t know what awaited them ahead, this was definitely not a good situation.
 
 “G-Gustav-san…”
 
@@ -248,7 +248,7 @@ The rust-haired man answered with an air of confidence, and the tattooed man clo
 
 “G-got it…”
 
-Snapped back at forcefully by the rust-haired man, Subaru obediently nodded.
+The rust-haired man snapped back at him forcefully, and Subaru obediently nodded.
 
 While it was a pretty terrifying and reckless plan, no other method came to mind. Besides, if the rust-haired man was as skilled with a sword as his confidence suggested, he could defeat the lion.
 
@@ -368,7 +368,7 @@ And then—
 
 Shaking his head after witnessing the deaths of the two men, the rust-haired man let the words slip out feebly.
 
-In his own way, he must have been desperate to join forces and overcome this situation. And yet, outmaneuvered by one comrade and abandoned by the other, that possibility had vanished completely.
+In his own way, he must have been desperate to join forces and overcome this situation. And yet, one of his comrades had outmaneuvered him and run off, and that possibility had vanished completely.
 
 The rust-haired man surely didn’t think Subaru could pull off what he had expected of the tattooed man and the lizardkin, either.
 

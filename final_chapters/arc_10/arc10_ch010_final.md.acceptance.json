@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch010_jp.md",
   "source_sha256": "a34d7f03bacea00e36542fd121b6ad465e680d05e318d4fd3a6ea7080d7c17d5",
   "final_path": "final_chapters/arc_10/arc10_ch010_final.md",
-  "output_sha256": "e0d7bb596251206f58e323760e402ea89f99b78fd1e102cf124a4f8f33e33c54",
+  "output_sha256": "8385307fb5e9a88f819a133d2d428b7def352c20880336b7f3cf9d4844c5b02b",
   "reference_sha256": "34121639417272a58472e744bf008036fbd4d327a7a0adc5ad94d3b7cd33571c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -89,6 +89,25 @@
         "The Japanese says she is surprised but does not remember it, so it does not weigh on her (覚えていないことなので); the English drops the trailing \"so\" and turns her reason into a mere concession."
       ],
       "prior_receipt_sha256": "44e05894d43e029808348f233f5729746977e820ee6836d2687091991742375d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e0d7bb596251206f58e323760e402ea89f99b78fd1e102cf124a4f8f33e33c54",
+      "output_sha256": "8385307fb5e9a88f819a133d2d428b7def352c20880336b7f3cf9d4844c5b02b",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        47,
+        161
+      ],
+      "findings": [
+        "The ending \"fight back against that payback for you, you know\" stumbles, with \"back/payback\" and \"you, you\" colliding.",
+        "そう期待していただけに gives his expectation as the reason their identical reaction struck him, but \"That was what he'd expected, anyway\" drops the causal link and turns it into a hedge."
+      ],
+      "prior_receipt_sha256": "b9e084366c37e0550b03258e3bc0d79352770cfbbbd711237b854d6b8b1b27f0"
     }
   ]
 }

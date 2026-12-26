@@ -440,7 +440,7 @@ So she repeated the very same question.
 
 Driven to the brink all on his own, clinging to the companions in his heart.
 
-As Garfiel tried fiercely to shake off that weakness, Frederica cut him off cleanly.
+As Garfiel tried fiercely to shake off that weakness, Frederica spoke plainly.
 
 Her emerald eyes still narrowed, Frederica sighed at the frozen Garfiel.
 

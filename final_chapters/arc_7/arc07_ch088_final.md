@@ -254,7 +254,7 @@ In front of Otto and Garfiel, Emilia and Petra, having joined forces, shared a h
 
 Otto’s eyes softened at the sight of the two of them, yet he then said, “Abel-san,” and faced the oni-masked man across the strategy table.
 
-“I can largely imagine what you were discussing with Emily and Petra. If Rem-san was carried off by one of the Nine Divine Generals and her destination is the imperial capital Lupugana, then we have already been placed in a position hostile to the Empire—was that not the talk?”
+“I can largely imagine what you were discussing with Emily and Petra. If Rem-san was carried off by one of the Nine Divine Generals and her destination is the imperial capital Lupugana, then we have already been placed in a position hostile to the Empire—was that not what you were talking about?”
 
 “—! Amazing! Otto-kun, were you secretly listening?”
 
@@ -508,7 +508,7 @@ After the long silence, Abel moved to end the conversation. Emilia’s eyes wide
 
 Having watched the conversation in silence, she tugged on Abel’s sleeve beside her.
 
-“That just now was super uncool! Even to me, that’s your loss, Abel-chin!”
+“That just now was super uncool! Even I can see you lost that one, Abel-chin!”
 
 “I have no recollection of making this a venue to compete over victory and defeat. Do not pull my sleeve. I have no spare.”
 
@@ -608,7 +608,7 @@ Yet she had long since steeled herself to see her own selfish ideas through.
 
 “Emily… no, Emilia-sama. That is quite a thorny path.”
 
-To Emilia’s words as she placed a hand over her chest, Otto changed how he addressed her and replied thus.
+Emilia had placed a hand over her chest as she spoke, and Otto changed how he addressed her as he gave that reply.
 
 Precisely because Otto had stubbornly stuck to their aliases even in places where no one outside their circle was present so as not to slip up, the change gave her a glimpse of just how serious he was.
 

@@ -266,7 +266,7 @@ Neither high-class furnishings, nor artworks to delight the eye, nor fine wines 
 
 In that respect, too, the inn was an oddity in Chaos Flame.
 
-Called a lawless zone, the Demon City stood as a symbol of *freedom*. Contrary to that chaotic state of being, beneath Yorna, the ruler of the Demon City, the residents of Chaos Flame were surprisingly unified in will.
+Called a lawless zone, the Demon City stood as a symbol of *freedom*. Yet for all its chaos, under Yorna, the ruler of the Demon City, the residents of Chaos Flame were surprisingly unified in will.
 
 Among these people who held up a kind of shared illusion, the spirit of showing no mercy to enemies from outside and compassion for troubles within was alive and well. That was precisely why they had no need for provisions like this inn.
 
@@ -358,7 +358,7 @@ Aside from those to whom the wearer intended to reveal their identity, and those
 
 In other words—
 
-“I can play along with this farce of yours with children in tow no longer! Regardless of what happened yesterday…”
+“I can no longer play along with this farce of yours, children in tow and all! Regardless of what happened yesterday…”
 
 “—Calm yourself, Kafma Irulux.”
 

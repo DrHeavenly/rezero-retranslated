@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch019_jp.md",
   "source_sha256": "39b28861695e4bc25a5aa243742459f0e64d734562f4027efd555411cc17728b",
   "final_path": "final_chapters/arc_8/arc08_ch019_final.md",
-  "output_sha256": "6b8efbe066666630bf7ed5f5630a939769343f037a6130a723ecc17961e350dd",
+  "output_sha256": "56b43a62fefc5f9e2b15098adf71a84b7153df01a08f5d4204359ce2f9ade448",
   "reference_sha256": "33cf598c2048788fa5cfe2b8bd29adc8abe2358149645d73c0b495eb633c29c2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -135,6 +135,23 @@
         "陰魔法 is “Yin magic”"
       ],
       "prior_receipt_sha256": "687d5ea547b2fa2c51a6ca7186e668297f788b6c1543ecfc8b7c2a431e5b65ee"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6b8efbe066666630bf7ed5f5630a939769343f037a6130a723ecc17961e350dd",
+      "output_sha256": "56b43a62fefc5f9e2b15098adf71a84b7153df01a08f5d4204359ce2f9ade448",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        182
+      ],
+      "findings": [
+        "Settled term: 属性 is affinity"
+      ],
+      "prior_receipt_sha256": "0aa05f104a917e4013719853a8f3602fa72737b6863a3d5ede92781ad2a66b63"
     }
   ]
 }

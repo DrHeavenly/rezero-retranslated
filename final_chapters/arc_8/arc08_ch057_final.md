@@ -494,7 +494,7 @@ Naturally, no ordinary sword could withstand such a stroke; the blade crumbled t
 
 Yet was that broken sword unfortunate?
 
-No one could presume to guess the feelings of a tool, yet between gathering dust in a corner of the Loot House to rust for decades before being discarded, and that moment—which better fulfilled the purpose for which a sword is forged?
+No one could presume to guess the feelings of a tool, yet between gathering dust in a corner of the Loot House to rust for decades before being discarded, and breaking as it had—which better fulfilled the purpose for which a sword is forged?
 
 Could one not say that in that single swing, the blade fulfilled the entire measure that an ordinary wielder would need a thousand, ten thousand swings to reach?
 
@@ -760,7 +760,7 @@ Once again, no denial. Silence—wordlessness—was proof of assent.
 
 “Yes, this one is well aware you would answer so, such is the case. Moreover, if you stand at His Excellency’s side, this one’s odds of victory are next to nil. Even if I brought Arakiya and First General Olbart… no, even if I rallied every one of the Nine Divine Generals save you to my side, they would not match you alone.”
 
-“Oh-ho, ho, ho, now that sounds like a fascinating proposition! Actually, I’ve been thinking for a long time myself—for the Empire’s strongest corps, isn’t nine a bit crowded for the Nine Divine Generals?”
+“Oh-ho, ho, ho, now that sounds like a fascinating proposition! Actually, I’ve been thinking for a long time myself—the Nine Divine Generals may be the Empire’s strongest corps, but isn’t nine a few too many?”
 
 *I think so too.*
 

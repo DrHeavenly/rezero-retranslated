@@ -888,7 +888,7 @@ And squeezing Louis’s hand tighter and tighter—in an instant, the world chan
 
 As the target he had meant to kill with his shuriken vanished, Olbart let out a cry of astonishment.
 
-A move that broke the rules, beyond Olbart’s understanding, that the cautious shinobi had no way of seeing coming. Only the very first use of this teleportation, which he adapted to from the second time onward, was the sole way to outwit Olbart.
+A move that broke the rules, beyond Olbart’s understanding, that the cautious shinobi had no way of seeing coming. The very first use of this teleportation, which he adapted to from the second time onward, was the sole way to outwit Olbart.
 
 And Subaru, who had made the jump with Louis’s teleportation—
 

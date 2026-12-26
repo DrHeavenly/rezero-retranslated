@@ -18,7 +18,7 @@ Ironically enough, what had sparked that simultaneous uprising of rebels across 
 
 The rebel army—to Rem, who knew that the man leading it, Abel himself, was the real Emperor, it was a confusing name. But she had heard that the resistance movement had kept right on growing.
 
-Rumors were praising the city’s impregnable defenses for beating back the Flying Dragon General’s merciless assault so handily, proclaiming that an imperial army driven back so empty-handedly was nothing to fear.
+Rumors were praising the city’s impregnable defenses for beating back the Flying Dragon General’s merciless assault so handily, proclaiming that an imperial army that had let itself be driven back so tamely was nothing to fear.
 
 “One could say they are not lying, perhaps, but…”
 

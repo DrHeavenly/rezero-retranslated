@@ -48,7 +48,7 @@ However, that scheme of Flop’s was abruptly smashed to pieces one night.
 
 Appearing astride a flying dragon, that person couldn’t have been called handsome even to flatter him.
 
-Making no effort to hide his rough, ill-bred upbringing and irritably scratching at his gray hair, he was the sort of person a child’s heart wanted little to do with. Features vaguely reminiscent of a servile rat only reinforced that impression, making him someone toward whom one would ordinarily keep one’s head low so as not to get beaten.
+Making no effort to hide his roughness and poor upbringing, and irritably scratching at his gray hair, he was the sort of person Flop, even as a child, wanted little to do with. Features vaguely reminiscent of a servile rat only reinforced that impression, making him someone toward whom one would ordinarily keep one’s head low so as not to get beaten.
 
 The man—Miles—upended that uncharitable first impression of Flop’s, all while looking as if he couldn’t be bothered.
 
@@ -334,7 +334,7 @@ From among those clad in the exact same red uniform, he had unhesitatingly singl
 
 Needless to say, with the cloak draped over his shoulders and the rank insignia on his shoulder, spotting Zikr as the highest-ranking person here was simple enough. —The question was the nerve it took to point him out.
 
-It took pluck to show his face in a command post where fighting had raged until moments ago and single out an unfamiliar commander by name. Modest in bearing yet unafraid, the young man made Zikr wonder at his affiliation.
+It took pluck to show his face in a command post where fighting had raged until moments ago and single out a commander he had never met. Modest in bearing yet unafraid, the young man made Zikr wonder about his affiliation.
 
 Since he had not been among the residents of the city, it stood to reason that he had slipped in during the middle of the battle.
 
@@ -582,7 +582,7 @@ She remembered hearing both that name and that office before.
 
 He stated it flatly and without the slightest hesitation, and once again Rem found herself unable to go on.
 
-Although it was an affirmation of what she had already surmised, she had not expected him to state it so plainly. At the same time, having stepped into the place closest to the heart of the great conflict she had been dragged into against her will felt terribly out of place and ironic to her.
+Although it was an affirmation of what she had already surmised, she had not expected him to state it so plainly. At the same time, it felt terribly out of place and ironic to her that she had stepped into the place closest to the heart of the great conflict she had been dragged into against her will.
 
 Ordinarily, the ones who ought to be in this place were not herself, but Abel, Priscilla, and Subaru.
 
@@ -684,7 +684,7 @@ Quietly, Berstetz rested his hands atop the table between the two of them. Overf
 
 “The Empire must be mighty. Unless it is, this nation—”
 
-Before Rem as she let out a raspy breath, Berstetz cut his words off right there, unclenching the fists resting on the table and exhaling a breath.
+In front of Rem, who had let out a raspy breath, Berstetz broke off there, unclenched the fists resting on the table, and exhaled.
 
 Then, hiding his pupils back behind his eyelids once more, the old man looked at Rem.
 
@@ -784,7 +784,7 @@ Trying to make up for it, Flop struggled to sit up despite his ragged breathing.
 
 His arms had no strength in them, of course, and the plush bed swallowed up his weight. His whole body sank into that softness, yet if anyone had said the thing served as a cage instead of a bed, he’d have believed them.
 
-Even so, wriggling his body in a desperate struggle to escape somehow,
+Even so, he wriggled his body in a desperate struggle to escape somehow, but—
 
 “Come on, come on…! This is quite a tough opponent!”
 

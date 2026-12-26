@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch008_jp.md",
   "source_sha256": "490d898c025f08e18f5c9d6c57ac9b8acc31b857a33614a32a657ae585e7c10c",
   "final_path": "final_chapters/arc_10/arc10_ch008_final.md",
-  "output_sha256": "6a241d0b1b24421ed7a727394a661cee1dfdcee62d38513f4219a7c38f24c4b9",
+  "output_sha256": "0a24e571d23dac156adc1a17fcef480f5eb234a6419e85b7574d72e1bd77ef54",
   "reference_sha256": "4ca181e467c32ed4ae4c51ce85a158625c48644619820efb62446cd1c8f93aeb",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -96,6 +96,23 @@
         "『剣鬼』 is “Sword Devil”"
       ],
       "prior_receipt_sha256": "7e3c86f818c0c7d86a4033e301591b006275e60b3cf4666b9142a96e5864fa2c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6a241d0b1b24421ed7a727394a661cee1dfdcee62d38513f4219a7c38f24c4b9",
+      "output_sha256": "0a24e571d23dac156adc1a17fcef480f5eb234a6419e85b7574d72e1bd77ef54",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        268
+      ],
+      "findings": [
+        "Dangling modifier: \"as a cemetery in the Noble District\" grammatically attaches to \"most of the dead\", so the dead are described as a cemetery."
+      ],
+      "prior_receipt_sha256": "ae9de502865c57b42283c0e2bd4a7108b5971ee3cb17740b0d67a89b75c40653"
     }
   ]
 }

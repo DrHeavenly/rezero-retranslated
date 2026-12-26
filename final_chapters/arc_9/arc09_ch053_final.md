@@ -356,7 +356,7 @@ Of course, if you couldn’t handle whoever came dashing over, all that awaited 
 
 “Cease at once! It is sacrilege! Satella! Of any other than Satella! To speak of any Witch other than the Witch of Envy! It is the height of sacrilege! The sole being worthy of descending once more into this world is she, and she alone, who bestows her favor upon me!!”
 
-How much stock one could put in the words of a Sin Archbishop who piled deranged behavior and unhinged ranting upon itself without end, Aldebaran didn’t know.
+How much stock one could put in the words of a Sin Archbishop who piled up deranged behavior and unhinged ranting without end, Aldebaran didn’t know.
 
 Yet even if that madman’s outburst held no meaning for anyone else, it did for Aldebaran.
 
@@ -464,7 +464,7 @@ At any rate—
 
 So that she wouldn’t drown if the great river happened to swell and rise, Aldebaran laid Emilia not on the canyon floor itself, but in a slightly elevated hollow in the rock wall.
 
-Then, for his last words before leaving her behind, he hesitated briefly over what to call her. After hesitating, he ended up addressing her the usual way, as Aldebaran—right now, in this wrong relationship between them, he lacked the courage to call her by the name that belonged to their rightful one.
+Then, for his last words before leaving her behind, he hesitated briefly over what to call her. After hesitating, he ended up calling her what he, as Aldebaran, always did—right now, in this wrong relationship between them, he lacked the courage to call her by the name that belonged to their rightful one.
 
 “—!”
 

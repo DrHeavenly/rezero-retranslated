@@ -612,7 +612,7 @@ A shrill clang of steel against steel rang out, and even as a fierce shock rever
 
 “————”
 
-Catching her breath ever so faintly at that fact, Yae still stayed crouched and readied the next.
+Catching her breath ever so faintly at that fact, Yae, crouched low, nonetheless readied her next attack.
 
 A raging storm of countless silver flashes—sensing them race through the air as killing intent the split second before they were unleashed, Rem moved first, tracing those lines with her iron ball, her chain, and her magic.
 
@@ -646,7 +646,7 @@ Just like Emilia moments before, it was the figure of Al gliding away at ferocio
 
 In an instant, what flashed through Rem’s mind was the kick she and Emilia had landed on the ice disk. It had sent the footing spinning vertically, shifting the fight with Yae into the next dimension—and he had turned it to his own use.
 
-“He timed it with when Emilia-sama and I kicked the footing—”
+“He timed it to the moment Emilia-sama and I kicked the footing—”
 
 At that moment, Al had clung to the back of the ice disk and used the momentum of its spin from Rem’s and Emilia’s kicks to gain the thrust to launch himself straight into the distant sky.
 

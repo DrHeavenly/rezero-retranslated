@@ -74,7 +74,7 @@ This was the completed form of the *female military advisor*, Natsumi Schwarz.
 
 “You dressing up as a woman who’s dressing up as a man—just looking at the words lined up like that is making the chaos in my head spiral even deeper, bro.”
 
-“We want to avoid standing out in a bad way too, so I pulled it together in the Imperial style. And since it’s a women-in-menswear look, I borrowed a little inspiration from Crusch-san’s style too.”
+“We want to avoid standing out in a bad way, so I pulled it together in the Imperial style. And since it’s a woman-in-menswear look, I borrowed a little inspiration from Crusch-san’s style too.”
 
 “That whole ‘borrowing inspiration from people you’ve met along the way’ phrasing—whether the Duchess in question would actually be happy hearing that is way too much of an unknown for me to call… Wait, am I seriously the only one here who thinks this is nuts? What’s your take on this, Mr. Emperor?”
 
@@ -226,7 +226,7 @@ Abel’s answer to the question more or less matched the impression one got from
 
 Answering matter-of-factly, Abel quietly folded his arms.
 
-The stone tablet and the *Stargazer*—two things that served much the same purpose, each standing by while those who should have held the highest place in its own country fell into peril. That was one way to read it.
+The stone tablet and the *Stargazer*—two things that served much the same purpose, each standing by while those in what should have been the most exalted position in its own country fell into peril. That was one way to read it.
 
 It almost made one want to suspect some deeper connection between what had happened in the Kingdom and the Empire, and yet—
 
@@ -506,7 +506,7 @@ And leaving the women aside, the single biggest magnet for suspicion was the sha
 
 “I know, I know, man. I know my place loud and clear, believe you me.”
 
-Al, too, pulled off the routine of a disrespectful loudmouth begging to be looked down upon by Imperial soldiers without missing a beat.
+Al, too, flawlessly pulled off the routine of a disrespectful loudmouth begging to be looked down upon by Imperial soldiers.
 
 Whether it was pure acting or just his natural self was hard to tell, yet the man knew how to handle himself. As for the unnaturalness of hiring the one-armed Al as a bodyguard, Subaru had preemptively smoothed that over as well.
 
@@ -514,7 +514,7 @@ Whether it was pure acting or just his natural self was hard to tell, yet the ma
 
 “…If he left the service on account of an injury, it is not our place to say anything. Even so, there is no guarantee he harbors no ill intent, so see that you stay on your guard.”
 
-Treating Al’s missing arm not as a liability, but as proof of a veteran’s past service, reinforced the cover for his flippant attitude.
+Treating Al’s missing arm not as a liability, but as an asset, reinforced the cover for his flippant attitude.
 
 Even among Imperial soldiers who despised weakness and revered strength above all else, there was a measure of respect accorded to those who had stepped back from the front lines due to unhealable wounds.
 
@@ -788,7 +788,7 @@ Seeing Subaru’s cheeks stiffen like that, Taritta and Al looked at him with pu
 
 In the end, this entire mess had been invited by Subaru’s own half-baked indecisiveness.
 
-If he wanted them to understand the wariness he harbored toward Louis, his only option was to come clean about the fact that Louis was a Sin Archbishop of *Gluttony*. Unlike Rem, who had lost her wariness toward the Witch Cult along with her *memories*, explaining that to the people in this carriage would immediately convey the threat she posed.
+If he wanted them to understand the wariness he harbored toward Louis, his only option was to come clean about the fact that Louis was a Sin Archbishop of *Gluttony*. Unlike Rem, who had lost her wariness toward the Witch Cult along with her *memories*, the people in this carriage should understand from that alone the threat she posed.
 
 And once they knew the gravity of the situation, they would probably stop treating Louis like the ordinary child she appeared to be. And then, in order to eliminate this unstable element—
 

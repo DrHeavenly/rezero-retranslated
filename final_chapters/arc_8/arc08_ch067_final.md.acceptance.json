@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch067_jp.md",
   "source_sha256": "d7b0e1faf529fb71d303897fdebbb83847abaa69db8f26fb84c0353f37b2551f",
   "final_path": "final_chapters/arc_8/arc08_ch067_final.md",
-  "output_sha256": "be0491306aaa7d47b768412b8c845a44d74644265fb7c472e931333a2cbe5801",
+  "output_sha256": "eed7b7728b0273ea0ffa6fddb17c3f4acc0e084b489f0671ee13d27795ddb57a",
   "reference_sha256": "808a494e15043b1cb582d289dae4a77a6e1f2df47253e0bc0ca31458b3e7fff9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -167,6 +167,23 @@
         "\"Years beside which Tanza could do no more than stay close\" doubles \"beside\" with \"stay close\" and does not parse cleanly."
       ],
       "prior_receipt_sha256": "370242b06ad12bc013f673276f88fa8fe223ea25feebea9bd10eef872988b615"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "be0491306aaa7d47b768412b8c845a44d74644265fb7c472e931333a2cbe5801",
+      "output_sha256": "eed7b7728b0273ea0ffa6fddb17c3f4acc0e084b489f0671ee13d27795ddb57a",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        48
+      ],
+      "findings": [
+        "立ちはだかる, which says the old warriors are standing in the way, is left out."
+      ],
+      "prior_receipt_sha256": "21cdba58381865942892bf2c0779786820d7c1c34836527615a1ee3a7fc8de54"
     }
   ]
 }

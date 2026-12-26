@@ -214,7 +214,7 @@ He could not comprehend reality.
 
 He could not accept what his own eyes were seeing.
 
-Of course he couldn’t. Standing right there was Crusch Karsten. Subaru respected her. Even if their camps stood on opposite sides of the Royal Selection, her virtue was beyond question. Crusch was lofty and noble-minded, a person of outstanding character who never slackened in her efforts and devotion as a ruler—in terms of royal caliber, she was surely the very first person who had ever captivated Subaru. When they had subjugated the White Whale and she had acknowledged his deeds from her own lips, no one could deny how much that had meant in Natsuki Subaru’s life, and he would never let anyone deny it.
+Of course he couldn’t. Standing right there was Crusch Karsten. Subaru respected her. Even if their camps stood on opposite sides of the Royal Selection, her virtue was beyond question. Crusch was lofty and noble-minded, a person of outstanding character who never slackened in her efforts and devotion as a ruler—in terms of royal caliber, she was surely the very first person who had ever captivated Subaru. When they had subjugated the White Whale and she had acknowledged his deeds with her own lips, no one could deny how much that had meant in Natsuki Subaru’s life, and he would never let anyone deny it.
 
 He had put his love for Emilia first. Still, back then, Subaru had genuinely thought it.
 

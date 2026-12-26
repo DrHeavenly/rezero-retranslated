@@ -348,7 +348,7 @@ Wearing an expression of surprise—one that mingled two distinct kinds of aston
 
 Vincent narrowed his eyes at Flop, whose voice carried genuine surprise.
 
-Setting aside the answer Flop had elicited to test him, there was nothing remarkable about hearing Miles’s name. He knew of Superior Private Miles, who had been deeply connected to Balleroy. —No, it was not only Miles.
+Setting aside the answer Flop had elicited to test him, the fact that Vincent knew Miles’s name was nothing to be surprised at. He knew of Superior Private Miles, who had been deeply connected to Balleroy. —No, it was not only Miles.
 
 “It is only natural to know the names, faces, and stations of those who serve me. Under whose command do you imagine soldiers and officers give their all?”
 

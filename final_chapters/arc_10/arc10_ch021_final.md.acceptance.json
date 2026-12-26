@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch021_jp.md",
   "source_sha256": "593b750ef75ac1135ad8be469d7b578b27f72f8fa2b6b7adea6dcaa7eb4f8af1",
   "final_path": "final_chapters/arc_10/arc10_ch021_final.md",
-  "output_sha256": "5596c08780995b6494b2a4410168cbbf1b58d54788ff71dfc7e8953eb76b1e9e",
+  "output_sha256": "76412365f945a67c87b6e7ccd9dd52f7697cc899b8ea70b67e38ccf8742bc6aa",
   "reference_sha256": "728494fe2c19a3a5f5bc938693e7a9ce0c150a359a7713b2a3ca57ea19f8504f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -96,6 +96,23 @@
         "\"The reason we were able to break free… is all thanks to you\" is a mismatched construction, because a reason cannot be \"thanks to\" someone."
       ],
       "prior_receipt_sha256": "08c7c28414792b35492c96600b53dea345e86e086165db25329b489fc337c3d0"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5596c08780995b6494b2a4410168cbbf1b58d54788ff71dfc7e8953eb76b1e9e",
+      "output_sha256": "76412365f945a67c87b6e7ccd9dd52f7697cc899b8ea70b67e38ccf8742bc6aa",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        31
+      ],
+      "findings": [
+        "\"Show our stance in seeking your cooperation\" is a stiff calque of 協力を仰ぐ姿勢を見せる that a reader stumbles on."
+      ],
+      "prior_receipt_sha256": "b7bfd147273bec26142565529d57b1be65a70182b822cfa8779fd9114c14cee8"
     }
   ]
 }

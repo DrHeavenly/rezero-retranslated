@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch019_jp.md",
   "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
   "final_path": "final_chapters/arc_7/arc07_ch019_final.md",
-  "output_sha256": "c76459735a6cc4138f1e6d268c9ed819de351a0ada2ead1b8eb46430ce8ec3d0",
+  "output_sha256": "64398c1b37c7c8058116b312afe18bed08cb895a35507b0a5ea7e4c4a6acae10",
   "reference_sha256": "64106af9446e3b85ba22952e9b8fbcb52fe9468b709409f73178ec4f2456176f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,23 @@
         "\"Had kept telling Subaru.\" stops without saying what was told, so the sentence reads as unfinished."
       ],
       "prior_receipt_sha256": "dac64a214f6e57422e6bc1da84ed304b37ba10007e069b7b828cf4817a3c7fcc"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c76459735a6cc4138f1e6d268c9ed819de351a0ada2ead1b8eb46430ce8ec3d0",
+      "output_sha256": "64398c1b37c7c8058116b312afe18bed08cb895a35507b0a5ea7e4c4a6acae10",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        237
+      ],
+      "findings": [
+        "The closing \"infuriating as it was, he thought\" reads as a thought tag rather than as the action 思案する, that he considered the matter."
+      ],
+      "prior_receipt_sha256": "dbe22196030ba8dd5f52b8c0544b2d632bccc57814de4f02f099907497f7b37a"
     }
   ]
 }

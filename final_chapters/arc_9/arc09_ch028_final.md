@@ -62,7 +62,7 @@ That was, beyond doubt, the right granted to the Divine Dragon by Od Laguna: to 
 
 Its roar split the sky; its claws tore up the earth. Its scales deflected the Sword Devil’s all-out strikes a hundred times over, and the draconic aura radiating from its entire frame dyed the air of the Royal Capital in the colors of the Divine Dragon.
 
-Its tail whipped around, striking the aged Sword Devil head-on. —No, the Sword Devil planted his blade-tip into the tail to vault aside, sprinting straight up its length to close on the throat. A roar met him. Light was cleaved straight down the middle, a slashing gleam racing forward. Blocked by the scales at its shoulder, a split-second reset—and the clash resumed.
+Its tail whipped around, striking the aged Sword Devil head-on. —No, the Sword Devil planted his blade-tip into the tail to vault aside, sprinting straight up its length to close on the throat. A roar met him. Light was cleaved straight down the middle, a slashing gleam racing forward. The scales at its shoulder blocked it; a split-second reset—and the clash resumed.
 
 “————”
 

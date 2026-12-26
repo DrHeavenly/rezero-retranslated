@@ -306,7 +306,7 @@ In that sense, keeping everyone he knew right by his side would have been ideal�
 
 “My Lord?!”
 
-Out of nowhere, an opinion a full hundred and eighty degrees opposite to the consensus cut into the room.
+But then, out of nowhere, someone voiced an opinion a full hundred and eighty degrees opposite to everything said so far.
 
 Startled beyond belief, Frederica cried out with a look as though she couldn’t trust her ears. She was simply the first to speak up. Almost everyone there couldn’t hide their surprise at that opinion—at Roswaal’s words.
 

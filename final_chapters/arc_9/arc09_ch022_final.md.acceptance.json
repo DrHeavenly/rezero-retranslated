@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch022_jp.md",
   "source_sha256": "0e510bea842b0f9eb09ea1659c05585a13deb37547d763ca15811003dbaccd99",
   "final_path": "final_chapters/arc_9/arc09_ch022_final.md",
-  "output_sha256": "513a8a9381cc82d6f1ee15a171b0cee2ab30090f79e866ae90dbbd7c1ce40b31",
+  "output_sha256": "0b9a16d7872e2da459ab11a61b470280750d456881e2f1b9822f8c75eb3a92e9",
   "reference_sha256": "a7faa3e72480a0948cadff507c3f5abe6f27d152e6fe64f3646b5e1b717c7426",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -153,6 +153,23 @@
         "The opening \"You\" means the dragon but the later \"you\" means the Helmet Bastard, so the line reads as \"You talk just like… you\"; the Japanese addresses only the Helmet Bastard as テメー."
       ],
       "prior_receipt_sha256": "b47a56d1b29e8c1972fea30d16aaf546fbaf2ea609b9562b70ef82e2731655a8"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "513a8a9381cc82d6f1ee15a171b0cee2ab30090f79e866ae90dbbd7c1ce40b31",
+      "output_sha256": "0b9a16d7872e2da459ab11a61b470280750d456881e2f1b9822f8c75eb3a92e9",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        230
+      ],
+      "findings": [
+        "口を挟んだ says Yae did cut in; only the Divine Dragon's refusal (拒もうとした) was merely attempted, so \"had tried to cut in\" is wrong."
+      ],
+      "prior_receipt_sha256": "ea587b04bcbad8fa72dde1697d040f78bd617746d20d044a6b36be88176f67ee"
     }
   ]
 }

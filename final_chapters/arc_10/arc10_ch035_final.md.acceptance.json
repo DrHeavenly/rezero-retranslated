@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch035_jp.md",
   "source_sha256": "cf7ff747cc108b4fc8f103dcac3ccab2e66f4cda6f671329b07d155b43c75197",
   "final_path": "final_chapters/arc_10/arc10_ch035_final.md",
-  "output_sha256": "219dd993ad16ed520791e1edbb732dd88f4d626898ee88becb75d01609e5db63",
+  "output_sha256": "524d8c64167101bb893091ad3a3e57ab125b821f95e7eb4fbf5144401bf142eb",
   "reference_sha256": "a944626e43db4476ce9070ae6b34d136ff6037380ac5d8097eef1a22d0769097",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -158,6 +158,23 @@
         "うまくやれると語っていた本領 is the true ability she said she could use better than Subaru thought, but \"the very thing she’d said might go even better\" weakens her claim to a \"might\", loses 本領, and is hard to parse."
       ],
       "prior_receipt_sha256": "338e883752cee32a30569a96b3d235d1b01a967833ed02b92f2cb2ac04fd6e86"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "219dd993ad16ed520791e1edbb732dd88f4d626898ee88becb75d01609e5db63",
+      "output_sha256": "524d8c64167101bb893091ad3a3e57ab125b821f95e7eb4fbf5144401bf142eb",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        222
+      ],
+      "findings": [
+        "酷使の苦しみでも、今は変化がありがたい says the change itself is welcome, even if it comes as agony, because it keeps him conscious; \"as a sign of change\" wrongly makes the pain an omen of some other change."
+      ],
+      "prior_receipt_sha256": "5b04debc5a23d429d771612dd158c40cd84acc93a8490a63147fffa505008f39"
     }
   ]
 }

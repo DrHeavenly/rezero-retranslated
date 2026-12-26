@@ -406,7 +406,7 @@ A single name brushed across his mind, and Subaru shut his eyes to shake off the
 
 He’d said he had no interest in four hundred years ago, yet there was one name that lingered with him. Still, the person with that name wasn’t dead—she was sealed away, or so they said.
 
-Therefore, her book didn’t exist in this archive, and even if it did, he had no idea whether Subaru could read it. —To be exact, he had no way to verify it, and the truth was he didn’t want to.
+Therefore, her book didn’t exist in this archive, and even if it did, Subaru had no idea whether he could read it. —To be exact, he had no way to verify it, and the truth was he didn’t want to.
 
 “Still, even knowing the method, twelve books sounds like suicide. How do you even pull that off?”
 

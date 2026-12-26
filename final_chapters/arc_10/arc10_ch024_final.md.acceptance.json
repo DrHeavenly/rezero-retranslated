@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch024_jp.md",
   "source_sha256": "90d5ecf72ee932872acb599890551c5fab64ac1739ff203b67ce5c50089f162b",
   "final_path": "final_chapters/arc_10/arc10_ch024_final.md",
-  "output_sha256": "a6522586faaa0baeb241d302d1da68bcdb5004b43998ddfd3b63b0d49a84ae07",
+  "output_sha256": "8d82d89663a11db3fe3e4a252afe5b3bdee0cfafc8824fafbf90c90b0816e658",
   "reference_sha256": "f26976dade617514fa12ef2ab7f6ad61a7d7208f2fd77fffec9ee5abf5118e7c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,23 @@
         "相手以上に means each knows the other's abilities better than the other does, not better than they know their own abilities."
       ],
       "prior_receipt_sha256": "e8a7d399ab911caf6ec33ff4c04ea2f9bf9009611664c6e42f02c14d0df1bb6c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a6522586faaa0baeb241d302d1da68bcdb5004b43998ddfd3b63b0d49a84ae07",
+      "output_sha256": "8d82d89663a11db3fe3e4a252afe5b3bdee0cfafc8824fafbf90c90b0816e658",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        312
+      ],
+      "findings": [
+        "\"surely second to none they'd faced so far\" jams the idiom \"second to none\" into a comparison and does not parse cleanly; これまでに負けない means no less harsh than the earlier battles."
+      ],
+      "prior_receipt_sha256": "fb87249f9f8a8c4379b2d625fd72441a20db396c3f939513c710bd430617e3fd"
     }
   ]
 }

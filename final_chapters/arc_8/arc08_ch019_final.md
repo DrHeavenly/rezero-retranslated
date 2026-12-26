@@ -362,7 +362,7 @@ Having thus neutralized their opponent, Julius gave a nod to Subaru, who had wat
 
 His style of weaving quasi-spirit support into his swordplay had grown cleaner and more refined than before.
 
-Maybe this was the Spirit Knight showing what he was really capable of, with quasi-spirits of all six attributes under contract. The way he fought was a hybrid of magic and swordsmanship.
+Maybe this was the Spirit Knight showing what he was really capable of, with quasi-spirits of all six affinities under contract. The way he fought was a hybrid of magic and swordsmanship.
 
 “Whoa, amazing! You beat her in no time at all!”
 

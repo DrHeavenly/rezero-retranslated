@@ -204,7 +204,7 @@ Having been put through the wringer by Otto, a specialist in harassment, she mig
 
 Correcting Aldebaran’s misunderstanding, Yae tacked that on at the end.
 
-Changing how he used his *territory*, and pinpointing the pursuer’s position through it. With that done, the means of rushing in at top speed before the enemy could see through their intent—had been to have the airborne *Aldebaran* hurl Yae all the way to the target’s position.
+Changing how he used his *territory*, and pinpointing the pursuer’s position through it. With that done, the means of rushing in at top speed before the enemy could see through their intent—that had been to have the airborne *Aldebaran* hurl Yae all the way to the target’s position.
 
 It was a rough plan, and one that put Yae’s life in massive danger besides, but on the grounds that the target was in a mountain area full of natural cushioning, Yae—who could fashion a cushion with her steel-thread arts—had been deemed the best fit for the job.
 

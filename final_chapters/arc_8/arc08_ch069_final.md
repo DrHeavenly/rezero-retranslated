@@ -274,7 +274,7 @@ The words Moguro chose as he broke down his reason were, ironically, the very sa
 
 To fulfill their purposes of creation, Sphinx sought to destroy the Empire, and Moguro to protect it. And then there was himself, throwing his lot in with both, wandering unsteadily back and forth between them.
 
-“Why did you betray, Balleroy.”
+“Why did you turn traitor, Balleroy?”
 
 “Hah.”
 

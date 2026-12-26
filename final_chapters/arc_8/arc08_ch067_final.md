@@ -94,7 +94,7 @@ Whatever additional conditions, great or small, were imposed to raise them, prep
 
 The Witch had apparently grasped as much before her soul was burned away by flame.
 
-Which meant there was no way to strike down these unfamiliar warriors of old other than Vincent’s Yang Sword. —No, if one spoke only of the Yang Sword, there was one other blade besides Vincent’s own.
+Which meant there was no way other than Vincent’s Yang Sword to strike down these unfamiliar warriors of old who stood in the way. —No, if one spoke only of the Yang Sword, there was one other blade besides Vincent’s own.
 
 “—Priscilla.”
 

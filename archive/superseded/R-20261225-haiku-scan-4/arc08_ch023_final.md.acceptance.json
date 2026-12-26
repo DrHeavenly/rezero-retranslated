@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-22T22:28:44.160016+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch023_jp.md",
+  "source_sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713",
+  "final_path": "final_chapters/arc_8/arc08_ch023_final.md",
+  "output_sha256": "eb4574f50d5ff2ea7e7f7b1051b8655e8b841a4c424761b8d9f6fc7bd9704598",
+  "reference_sha256": "943cf4b1358dcd53043e999e23a147b434993927e32e8736e6c069aa43f1749d",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch023",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "c7a80d31b768880d3aeea5da5179c7be4549cf475343bc382738001687c10867",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch023-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-15T19:21:37.086864+00:00",
+      "source_sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713",
+      "reference_sha256": "659e599a9c4dc6d7a0a35c4e00adb2feeb4329e778c633265400626f35df2305",
+      "output_sha256": "e5b7458130045446564b24bf94cdeb78abba6790c83448e84d333a82a0f178ce",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-39f369eb",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-22T22:23:58.628318+00:00",
+      "source_sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713",
+      "reference_sha256": "943cf4b1358dcd53043e999e23a147b434993927e32e8736e6c069aa43f1749d",
+      "draft_sha256": "08962ef70949449c859f7fe8ce1522016993d93bbf09b10264027212e0766eb7",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "bef121cf3b5a4051658bd64f107b9e9179fb39898e8e92a4295ee60556f1419f",
+      "report_sha256": "fa11e48fde7b017115495b014b92ebfdf4972b0a8d6f5ca2fdbe1382795e4e5b",
+      "changes_reported": 124,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-8dec8da6",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-22T22:28:39.462634+00:00",
+      "source_sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713",
+      "reference_sha256": "943cf4b1358dcd53043e999e23a147b434993927e32e8736e6c069aa43f1749d",
+      "draft_sha256": "08962ef70949449c859f7fe8ce1522016993d93bbf09b10264027212e0766eb7",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "bef121cf3b5a4051658bd64f107b9e9179fb39898e8e92a4295ee60556f1419f",
+      "output_sha256": "096042a5d9e6a65af557fa47789f5e6207731fdbd1e151503a22b74bdeac4441",
+      "report_sha256": "47fe352d1fe2d85662d0ade044cccfeaa261104f2902658e664d43de26b5aa2e",
+      "changed_blocks": 117,
+      "decisions": {
+        "keep": 73,
+        "amend": 44,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "08962ef70949449c859f7fe8ce1522016993d93bbf09b10264027212e0766eb7",
+      "prior_receipt_sha256": "89b605cb4231096878e4393a94813f4f02afaee95c0951d8f41983b33b2994e6",
+      "prior_run": "translations/work/arc08-ch023-chat-20261114"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "096042a5d9e6a65af557fa47789f5e6207731fdbd1e151503a22b74bdeac4441",
+      "output_sha256": "9240d918bff42cf84e9a58736248f26cb6f500e1bce59a65f37f26ee9b7d2e40",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        209
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "7c4c464f5c1e436a203b311d00a92feb433bf095994e3e144927bc42fd9435ea"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9240d918bff42cf84e9a58736248f26cb6f500e1bce59a65f37f26ee9b7d2e40",
+      "output_sha256": "eae1583e48681ff02f6d100fe36e5e4e329770adceef0811af0cbf5858dea6dd",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        209
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "00fe98d12cbc3fc7cb7529f5ab6c1d5e671eac78e499155b2f227813818f124d"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "eae1583e48681ff02f6d100fe36e5e4e329770adceef0811af0cbf5858dea6dd",
+      "output_sha256": "291b3e57f53245720d799c39da964220006712a00db7bd36345523fe66fbc836",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        123
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "51d69b98e78efb5d24896ec80400eb9b17882ba050de0aceb336a88521905eca"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "291b3e57f53245720d799c39da964220006712a00db7bd36345523fe66fbc836",
+      "output_sha256": "eb4574f50d5ff2ea7e7f7b1051b8655e8b841a4c424761b8d9f6fc7bd9704598",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        144,
+        193
+      ],
+      "findings": [
+        "\"Of course she had\" has no clear verb to refer back to, so the reader stumbles; 当然のことだった simply says that it was only natural.",
+        "\"right now\" is not in the Japanese; でも、無理なんだ is a flat statement that he can't, with no time limit."
+      ],
+      "prior_receipt_sha256": "be35efd64e24545b9249147a9658ae626f325d123a4f6259f894f96cb1fc27fa"
+    }
+  ]
+}

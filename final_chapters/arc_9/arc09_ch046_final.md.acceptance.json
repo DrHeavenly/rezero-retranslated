@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch046_jp.md",
   "source_sha256": "b897e506c3591e42bd1e9e400481f3e12c4d173c8ea709081c9299fb075e8c53",
   "final_path": "final_chapters/arc_9/arc09_ch046_final.md",
-  "output_sha256": "7fe720ebc18d71c0bc13c86a3f8e61acbf9a8632fd653baca66a097d6a30aa8c",
+  "output_sha256": "caff1cde85f73f7dd475baf7592031c68ca229fd6dec28e2a5957f31191572d9",
   "reference_sha256": "3125e2c2882a41cea136101ffb207c507400145740622547488fb3139108e83d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -155,6 +155,27 @@
         "お互い様 means that each was using the other, but \"the feeling was mutual\" refers to a shared feeling, which the sentence has just denied."
       ],
       "prior_receipt_sha256": "b49bc3bccdb46e4c123f0cc43cb0e3c5836089ce7aafbe524fed293820cc4752"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7fe720ebc18d71c0bc13c86a3f8e61acbf9a8632fd653baca66a097d6a30aa8c",
+      "output_sha256": "caff1cde85f73f7dd475baf7592031c68ca229fd6dec28e2a5957f31191572d9",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        58,
+        328,
+        340
+      ],
+      "findings": [
+        "\"Inside stretched-out perception\" lacks a determiner, and \"gave a gulp of the mind\" is a stumbling rendering of 息を呑む, which is a breath caught in the throat, not a gulp.",
+        "The Japanese makes the Witch of Melancholy the one countering Gluttony's Authority (活路を与え、…対抗している), but \"for Felt and all the rest to counter\" gives that action to Felt's group.",
+        "The bare verbs \"dig up\" and \"carve\" read as commands, which clashes with \"himself\" and leaves the sentence without a subject."
+      ],
+      "prior_receipt_sha256": "379eca98ee92c34f3ea38527fbc3d9fe83a0a40b6e761be49be3fd703bb8767e"
     }
   ]
 }

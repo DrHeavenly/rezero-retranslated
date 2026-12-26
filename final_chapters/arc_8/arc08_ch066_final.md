@@ -90,7 +90,7 @@ Just as always, Subaru was only struggling desperately against the problems righ
 
 “Uuh-ah-uh…?”
 
-“Spica seems to be saying it is far too late for that once you became Betty’s partner and Emilia’s knight, in fact.”
+“Spica seems to be saying it was already far too late for that the moment you became Betty’s partner and Emilia’s knight, in fact.”
 
 “There’s no way Spica knows world affairs in that much detail!”
 

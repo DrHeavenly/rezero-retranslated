@@ -166,7 +166,7 @@ For this gentle King of Thorns, feared by all, always kept his heart rippling in
 
 Even if their time was limited, she could touch Eugard and exchange words with him.
 
-At the end of those days long ago, that was what she—what Iris—had failed to achieve. And because she had failed, so many sacrifices had been made.
+At the end of those days long ago, that was what she—what Iris—had failed to achieve. And because she had failed, so very many lives had been lost.
 
 To atone for that regret, for that mistake, Iris had remained in the Empire as Yorna—
 
@@ -246,7 +246,7 @@ The brute audacity of a mediocre man gathering first-rate swordsmanship into a b
 
 Yet Iris-Yorna did not harbor a shred of doubt.
 
-Twenty incoming slashes—yet the exchange was decided in truly a single clash.
+Twenty incoming slashes—yet the exchange was decided in exactly one clash.
 
 A tempest of Corpse Swordmasters shaped like blades aimed for Eugard from every direction.
 
@@ -332,7 +332,7 @@ Which meant that Eugard had been freed from the *Curse of Thorns*.
 
 “Has the curse been lifted?”
 
-“—It has not. The *Curse of Thorns* remains unbroken. Rather than residing within me, the curse was transferred unto another.”
+“—It has not. The *Curse of Thorns* remains unbroken. Rather than residing within me, the curse was transferred unto something else.”
 
 “Transferred…? Can such… can such a thing be done?”
 

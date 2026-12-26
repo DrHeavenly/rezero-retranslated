@@ -106,7 +106,7 @@ Their attention was fixed on Gustav’s office with its wall blown out, and on t
 
 Arakiya too turned toward the newcomers, tilting her slender neck with a pondering look.
 
-From her perspective, she was probably wondering whether these newly arrived men were comrades of Subaru and Hiain whom she was chasing. By all means, Subaru was more than happy to let her suspect them.
+From her perspective, she was probably wondering whether these newly arrived men were comrades of Subaru and Hiain, the pair she was chasing. By all means, Subaru was more than happy to let her suspect them.
 
 Their appearance had taken Subaru completely by surprise. They were intruders brought here by pure chance.
 
@@ -888,4 +888,4 @@ Aimed straight at those who hadn’t yet grasped what that act meant—
 
 “————Hkk!!”
 
-The next instant, the giant black eagle hurtled straight into the corridor from the side, its massive body engulfing the guard’s flying head along with the boy and his companions around it in destruction.
+The next instant, the massive body of the giant black eagle hurtled straight into the corridor from the side, its destruction engulfing the guard’s flying head along with the boy and his companions around it.

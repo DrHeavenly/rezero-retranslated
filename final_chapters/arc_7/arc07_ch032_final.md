@@ -54,7 +54,7 @@ As for the discussion they had apparently been unable to bring to a conclusion w
 
 They had been talking about someone who would be impossible to handle if they failed to pick him up and he came after them as an assassin, yet who would not contribute much to the overall balance of power even if recruited. If this were a strategy simulation game, he would be a royal pain of a unit.
 
-An opponent offering little reward as an ally, yet becoming lethal poison if left to the enemy.
+Someone offering little reward as an ally, yet becoming lethal poison if left to the enemy.
 
 “Still, that’s about our ultimate path to victory. That’s not about the support from Priscilla and her backers, right?”
 

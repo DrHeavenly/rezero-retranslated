@@ -308,7 +308,7 @@ Hearing that Al and Volcanica had been involved in the devastation that had stru
 
 “—Yes, I think you’re both right. Al’s the one who did something awful, and Al’s the one who has to answer for it. We can’t afford to waste time moping either!”
 
-Spurred by Meili’s and Old Man Rom’s words, Emilia firmed her cheeks and pulled herself together. Letting out a small breath at her reaction, Petra put fresh strength into her own belly as well.
+Spurred by Meili’s and Old Man Rom’s words, Emilia set her face firmly and pulled herself together. Letting out a small breath at her reaction, Petra put fresh strength into her own belly as well.
 
 Just as everyone said, faintheartedness dressed up as reflection was a bad habit. The path only ever lay forward.
 

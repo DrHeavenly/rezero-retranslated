@@ -210,7 +210,7 @@ That truth—
 
 “—Al-sama.”
 
-—would be proven by the act of the figure who caught Aldebaran’s body head-on in her arms as he lunged in flight toward the shadow beyond the dust: Yae Tenzen, who was supposed to be his ally.
+—would be proven by the act of the figure who caught Aldebaran’s body head-on in her arms as he tried to throw himself, seeking escape, at the shadow he saw beyond the dust: Yae Tenzen, who was supposed to be his ally.
 
 ***
 

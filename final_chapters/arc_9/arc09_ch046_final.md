@@ -114,7 +114,7 @@ The deep reserves of strength in the Aldebusters—no, in the group that deserve
 
 Ultimately, Roy did not know what the Witch of Melancholy was doing.
 
-Only that she was squeezing every last drop out of the Authority she held, opening a path of survival for Felt and all the rest to counter the Authority of Gluttony—that much was crystal clear.
+Only that she was squeezing every last drop out of the Authority she held, opening a path of survival for Felt and all the rest and countering the Authority of Gluttony—that much was crystal clear.
 
 In the fighting itself, Felt and the others were not achieving results beyond their actual abilities.
 
@@ -654,7 +654,7 @@ In the span before direct impact, what could he still do? He thought, and a spar
 
 Four coins’ width left.
 
-At the very least, dig up the price she surely wanted to hide, and carve himself into her with that pain.
+At the very least, he would dig up the price she surely wanted to hide, and carve himself into her with that pain.
 
 At Roy’s vicious feasting, Petra blinked and wore a blank look. Surely she couldn’t have paid the price without knowing it—so why that reaction?
 
@@ -678,7 +678,7 @@ Considering Aldebaran’s deeds and the damage he had wrought, it had been a fai
 
 Two coins’ width left.
 
-Inside stretched-out perception, he could not afford the luxury of a gulp, yet with the throat of his mind Roy gave a gulp of the mind and stared at her smiling softly, just like a *Witch*.
+Within his stretched-out perception, he could not afford the luxury of a gasp, yet with the throat of his mind Roy gave a mental gasp and stared at her smiling softly, just like a *Witch*.
 
 The girl who should not have been compatible with the Witch Factor was, without a shadow of a doubt, the Witch of Melancholy.
 

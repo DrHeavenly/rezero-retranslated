@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch010_jp.md",
   "source_sha256": "541be9203f5ba29b95540fefafda6b480f460ed94feb8d033285a7bf340b5dad",
   "final_path": "final_chapters/arc_8/arc08_ch010_final.md",
-  "output_sha256": "fc5e843856297e23339c7e27403b07bb13032bd5f0df6421386e1858bfe414d5",
+  "output_sha256": "540afd1baf2d1a9d6459e177a5ad331031650d73ff0edae80f570bdedafdc354",
   "reference_sha256": "b57abf90a3f989c606942f35b4cca6702c2321d0afb82541a1b4d05690f46e7a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -127,6 +127,23 @@
         "\"neesama\" lacks the hyphen of the settled rendering of 姉様, \"nee-sama\"."
       ],
       "prior_receipt_sha256": "882de32ed2160a00ef7ebf7a908ae009dd36d822fb2017b76e6f2a6d5e3e5d01"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "fc5e843856297e23339c7e27403b07bb13032bd5f0df6421386e1858bfe414d5",
+      "output_sha256": "540afd1baf2d1a9d6459e177a5ad331031650d73ff0edae80f570bdedafdc354",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        140
+      ],
+      "findings": [
+        "\"Subaru's very existence needed a moment to brace his heart\" makes an \"existence\" the thing that braces a heart, a literal calque that makes the reader stumble; the Japanese means only that Subaru himself needed to prepare emotionally."
+      ],
+      "prior_receipt_sha256": "68b995f18cfc9aa97830290036424dfed5c78c3b62f1af9bc8b0a146c1a3f8ec"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 An insolent, arrogant smile—even through the mask, it was aimed at Subaru, and he quietly caught his breath.
 
-Surely this insolent man was the very same one who had pointed Subaru the way and given him that knife back when he had been separated from Rem in the grasslands. Because of the mask, he could not be entirely certain, yet the voice and the bearing were both familiar. That the man knew Subaru’s name was proof enough of it.
+Surely this insolent man was the very same one who, when Subaru had been separated from Rem in the grasslands, had pointed him the way and given him that knife. Because of the mask, he could not be entirely certain, yet the voice and the bearing were both familiar. That the man knew Subaru’s name was proof enough of it.
 
 “————”
 

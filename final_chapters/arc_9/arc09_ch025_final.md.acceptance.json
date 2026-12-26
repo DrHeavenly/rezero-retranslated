@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch025_jp.md",
   "source_sha256": "b44ec93a75fa0af2e5d7700ad44f90e335dbdaf83ca21b2b958f9d92cbb85ad3",
   "final_path": "final_chapters/arc_9/arc09_ch025_final.md",
-  "output_sha256": "ec72cfce8b5283c25463f8fee18735aa8b810ea7106783550688890ae2be8d70",
+  "output_sha256": "38b8c802a3f5091489e6c2bad85094bbbd824ac5846bd4838c4a5f4f5c88c2c1",
   "reference_sha256": "37ed6dbbf32e33ad2c7e2bd465d811f1f6f362c68c120003b981bedeed14ef1e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -90,6 +90,23 @@
         "one-off term fix"
       ],
       "prior_receipt_sha256": "04c4ccb65a8e9bcc062af4025f9fb3cc1d8fa990476243d132c3559eb50d814e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ec72cfce8b5283c25463f8fee18735aa8b810ea7106783550688890ae2be8d70",
+      "output_sha256": "38b8c802a3f5091489e6c2bad85094bbbd824ac5846bd4838c4a5f4f5c88c2c1",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        242
+      ],
+      "findings": [
+        "\"As Al gasped, the ones grappling onto his body were the owners of arms of ice\" stumbles: the \"As\" clause has no action to attach to, and \"the owners of arms of ice\" is a stiff calque."
+      ],
+      "prior_receipt_sha256": "99e69e29e99de54e7285a0be932dd9cd2ba41643c5c5c94bc0b8d9409415f697"
     }
   ]
 }

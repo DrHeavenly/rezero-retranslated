@@ -80,7 +80,7 @@ With that, a single life born from an empty self stepped forward to choose.
 
 ***
 
-—On the day Subaru and the rest of the Emilia camp departed the Vollachian Empire, rain was falling from morning, rare for a Vollachia where absurdly clear skies had stretched on without end.
+—On the day Subaru and the rest of the Emilia camp departed the Vollachian Empire, rain had been falling since morning, rare for a Vollachia where absurdly clear skies had stretched on without end.
 
 “I really, truly hate the Vollachian Empire…”
 
@@ -314,7 +314,7 @@ Ahead of the graceless Subaru, she had firmly made up her mind to see Spica off.
 
 Even if people called him graceless, a man who didn’t know when to give up, overprotective, meddlesome, and creepy, it still hurt.
 
-Spica’s decision was amazing, of course, yet to speak his honest feelings, while he wanted the souls of the dead exploited by the Great Disaster to return in peace, his desire not to let Spica do anything dangerous outweighed it.
+Spica’s decision was amazing, of course, but if Subaru was being honest, while he wanted the souls of the dead exploited by the Great Disaster to return in peace, his desire not to let Spica do anything dangerous outweighed it.
 
 In his currently bruised heart, Subaru honestly felt like putting everyone dear to him in a box and carrying them around on his person at all times.
 
@@ -596,9 +596,9 @@ Instead, she lightly slapped her hand against the one Subaru held out—joining 
 
 “I shall not say it. Please go home.”
 
-Let go by the coolly aloof Tanza, Subaru gave a wry smile and stroked her head with that same hand.
+Tanza coolly let go of his hand, and Subaru gave a wry smile and stroked her head with that same hand.
 
-The fact that she didn’t shake it off, along with that attitude leaving behind a little mystery, Subaru accepted as a parting gift from her.
+She hadn’t shaken it off, and that attitude of hers had left behind a little mystery; Subaru accepted both as a parting gift from her.
 
 And then—
 

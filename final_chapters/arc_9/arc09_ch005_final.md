@@ -164,7 +164,7 @@ Taking every last one of them, as Weitz dealt them out on the battalion’s beha
 
 Hearing the count from Tanza, Cecilus blurted that out without a shred of malice.
 
-Beatrice wanted to snap back at his flippancy, yet he was the sort of person for whom such words meant nothing. Abandoning the thought, Beatrice squeezed Spica’s hand again and focused her attention on worrying over Subaru.
+Beatrice wanted to snap back at his flippancy, yet he was the sort of person for whom such words meant nothing. Abandoning the thought, Beatrice squeezed Spica’s hand in return and focused her attention on worrying over Subaru.
 
 During this Sparka, Subaru had forbidden Beatrice from casting healing magic on him.
 
@@ -608,7 +608,7 @@ Having slid his rear off the desk, Cecilus stepped squarely in front of Subaru a
 
 “—Hk.”
 
-Both back to their proper heights, both no longer in the bodies of children, the two glared at each other.
+Both back to their proper heights, neither in the position of a child any longer, the two glared at each other.
 
 Yet during this standoff between Subaru and Cecilus, Beatrice did not feel her usual urge to side with Subaru. Rather, she found herself siding with Cecilus—no, with Vincent, who was hurling his words straight at Subaru.
 
@@ -624,7 +624,7 @@ It was the women—Beatrice, Spica, and Medium alike—whose faces went rigid at
 
 “Priscilla was your… she was your little sister, wasn’t she. Even so, you…”
 
-“Indeed. She was my younger sister. Clever and impudent from childhood, and she lost her life before I ever succeeded in correcting that nature of hers. …Just as when I lost Chisha, losing Priscilla has indeed left a wound within me. I will not hide that.”
+“Indeed. She was my younger sister. Clever and impudent from childhood, she lost her life before I ever succeeded in correcting that nature of hers. …Just as when I lost Chisha, losing Priscilla has indeed left a wound within me. I will not hide that.”
 
 Shaking his head slowly, Vincent laid a hand over his own chest as he let those words fall.
 
@@ -668,7 +668,7 @@ And Vincent declared outright that the very starting point of that root was a bu
 
 “Priscilla, she…”
 
-“What did she say?”
+“What of her?”
 
 “…She told me… that I’m a true knight.”
 

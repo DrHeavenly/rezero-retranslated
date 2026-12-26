@@ -196,7 +196,7 @@ Regardless of how funny Abel’s joke actually was, the clash that could have er
 
 Tanza had apparently felt the same tension as Subaru. At her question, spoken with a slight stiffness in her voice, Olbart narrowed his eyes beneath his bushy brows.
 
-“It’s a request from Your Excellency, and lettin’ the boy talk smack without an answer rubs me the wrong way. A country that won’t even play its hand when its own neck’s on the line ain’t even worth laughin’ at. Besides…”
+“It’s a request from His Excellency, and lettin’ the boy talk smack without an answer rubs me the wrong way. A country that won’t even play its hand when its own neck’s on the line ain’t even worth laughin’ at. Besides…”
 
 “Besides?”
 
@@ -244,7 +244,7 @@ Just as Subaru finished putting his mental armor back on, the carriage’s small
 
 Keeping watch over the surroundings of the moving carriage, Jamal gave a start when he spotted Olbart, who wasn’t supposed to be there, beside Abel as the Emperor nodded at his report. Olbart waved back in high spirits at that reaction, displaying the worst possible taste.
 
-In any case, once they reached the relay point he had just reported, Subaru—now that his questions were settled—intended to return to the Kingdom’s carriage where Emilia and the others were. Thinking this was as good a chance as any before he did, however, Subaru called out, “Hey,” to Jamal beyond the little window.
+In any case, once they reached the relay point Jamal had just reported, Subaru—now that his questions were settled—intended to return to the Kingdom’s carriage where Emilia and the others were. Thinking this was as good a chance as any before he did, however, Subaru called out, “Hey,” to Jamal beyond the little window.
 
 “I happened to hear a little something. Is it true you’ve been saying you’re gonna die for Katya-san?”
 

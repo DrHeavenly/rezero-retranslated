@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch065_jp.md",
   "source_sha256": "b7b487f9405294b625d49172f83fbcdc04b1f34cd26d13ad3ba6401d85e69e17",
   "final_path": "final_chapters/arc_8/arc08_ch065_final.md",
-  "output_sha256": "461b46e2f4e9311359744b711724abeef8c4ad783b110a64e40d17ab5231656a",
+  "output_sha256": "f7d3c5a287f4a98d91f53157b7d450b3eed4d94deee8f87670d0830753e6e379",
   "reference_sha256": "f14277b2cc5f356d026e02a8a805b7d3f2f516687b342619ebe204e1a8a2e23c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -106,6 +106,25 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "637129af56ef4f017e1813c2ef89532e71a3cd19e2df391afa6f0b231a04d354"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "461b46e2f4e9311359744b711724abeef8c4ad783b110a64e40d17ab5231656a",
+      "output_sha256": "f7d3c5a287f4a98d91f53157b7d450b3eed4d94deee8f87670d0830753e6e379",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        37,
+        168
+      ],
+      "findings": [
+        "\"incomplete as that of the Witch of Greed\" reads as a comparison ('as incomplete as the Witch's'), when the Japanese says the earlier vessel was incomplete as a vessel for the Witch of Greed.",
+        "冗談ではない here is Al's indignant refusal ('like hell', 'out of the question'), not a remark that the delay is a serious matter, as \"was no laughing matter\" says."
+      ],
+      "prior_receipt_sha256": "220490dd9c09c6820aa4996b159482b8f5fac342e87fad8e1f7c0d6d6efd4afd"
     }
   ]
 }

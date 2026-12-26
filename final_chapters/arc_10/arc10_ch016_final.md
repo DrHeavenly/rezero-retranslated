@@ -230,7 +230,7 @@ Disliking the deadlock and the threat of everything boiling over, Emilia chose t
 
 As Otto and Marcos locked gazes, Emilia knit her finely shaped brows. Keeping his tall posture straight, Marcos answered her question.
 
-“Regarding Emilia-sama’s summons to the castle, we cannot permit the full camp to accompany her. At present, the suspicions surrounding Knight Natsuki Subaru could extend to Emilia-sama’s entire camp. To preserve the independence of testimony, we must limit her escort to a single attendant responsible for her personal care.”
+“Regarding your summons to the castle, Emilia-sama, we cannot permit your full camp to accompany you. At present, the suspicions surrounding Knight Natsuki Subaru could extend to your entire camp. To preserve the independence of testimony, we must limit your escort to a single attendant responsible for your personal care.”
 
 “Just one attendant…?!”
 
@@ -626,7 +626,7 @@ And then—
 
 “It could! We were lured here! At this rate we’ll have nowhere to run! We have to get out of here right—”
 
-With the ground he had naturally assumed to be safe violated, even Otto, the very one it had happened to, seemed unable to believe it, yet he pressed the worst possibility on his allies.
+The ground he had naturally assumed to be safe had been violated, and even Otto, the very one it had happened to, seemed unable to believe it, yet he pressed the worst possibility on his allies.
 
 Hearing that, Garfiel, too, slapped awake a mind on the verge of going blank and moved to do as Otto said at once—
 

@@ -160,7 +160,7 @@ The raised forepaw came down without mercy, snapping the neck of the rust-haired
 
 A sound like cracking ice echoed out, cutting off the rust-haired man’s scream right there. Unable to cross the grating behind it, the lion turned its gaze toward Subaru.
 
-Seeing it crouch slightly low, goosebumps prickled across his skin as he knew it was about to charge.
+When he saw it crouch down slightly, goosebumps prickled across his skin as he knew it was about to charge.
 
 The sword was with Weitz on the far side of the grating, but if no attack could reach the lion, it apparently saw the sword as harmless.
 
@@ -424,7 +424,7 @@ Even supposing Gustav’s instructions had not existed, no one would have been a
 
 Letting out ferocious growls, the gladiator beast Guiltylowe bounded savagely around the gladiator arena.
 
-The beast’s horns had been broken off, and it had been trained for the “Sparka,” losing its wild abandon and having it hammered home instead just how dangerous the humans called gladiators could be.
+The beast’s horns had been broken off, and it had been trained for the “Sparka.” In exchange for losing its wild abandon, it had been thoroughly taught just how dangerous the humans called gladiators could be.
 
 Because of that, it went straight for opponents holding weapons, moving to take out the ones that posed a threat first.
 

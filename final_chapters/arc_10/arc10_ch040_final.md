@@ -172,7 +172,7 @@ Naturally, intercepting or peeking at a Six Tongues bird-letter had to be among 
 
 “Come on, obviously. It’s not like you stumbled across something someone dropped. Finding out about Emilia and the others was just a side bonus for you—you must’ve had some other intel you wanted, which is why you decided to snoop on his bird-letters in the first place. Which means…”
 
-“—Quick on the uptake, nice tempo. That’s why you two are the right people and just the fit.”
+“—Quick on the uptake, nice tempo. That’s why you two are the right people and just the right fit.”
 
 In an instant, Black Hound’s hand seized Subaru’s shoulder and pinned his back against the hallway wall. Subaru’s breath caught, and Beatrice’s voice cracked as she cried, “Subaru!”
 
@@ -196,7 +196,7 @@ Answering Beatrice’s stunned cry with laughter, Black Hound brought his right 
 
 The moment he did, his palm popped free of it, bare, and Black Hound thrust it out for Subaru and Beatrice to see.
 
-There, set in the middle—
+There—
 
 “…An eye on your palm?”
 

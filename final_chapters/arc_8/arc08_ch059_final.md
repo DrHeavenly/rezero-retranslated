@@ -458,7 +458,7 @@ Priscilla had joined the decisive battle at the imperial capital and gone missin
 
 The Soul Marriage Art Yorna had cast on Tanza and the residents of Chaos Flame, and the one Priscilla had cast on Schult, served as proof that they were still alive.
 
-Never mind Yorna of the Nine Divine Generals—this was *Priscilla* they were talking about.
+That went without saying for Yorna of the Nine Divine Generals, and this was *Priscilla* they were talking about.
 
 With Al having stayed behind in the imperial capital to rescue her as well, Subaru had naturally figured she was stubbornly surviving somewhere, yet hearing her name from Sphinx’s mouth—and framed as a question to Abel, no less—was completely unexpected.
 
@@ -1062,7 +1062,7 @@ That wasn’t thanks to some extraordinary swordsmanship blossoming in Abel at t
 
 The Sphinxes strung their words together, and their trick of having multiple identical corpse soldiers appear at once was an abuse of the Sacrament of the Immortal King, used by Abel’s sister—Lamia Godwin, who had attacked the linked dragon carriages.
 
-Honestly, if Spica’s Star-Eating were at full strength, multiplying corpse soldiers was nothing more than multiplying targets. Knowing that, Sphinx had separated and restrained Subaru and Spica.
+Honestly, if Spica’s Star-Eating were at full strength, multiplying corpse soldiers would be nothing more than multiplying targets. Knowing that, Sphinx had separated and restrained Subaru and Spica.
 
 And the reason the Sphinxes were keeping Abel alone alive was——,
 

@@ -264,7 +264,7 @@ Narrowing his emerald eyes, Garfiel tested the sharpness of his fangs with the t
 
 Everyone had been shocked by Priscilla’s passing, yet the wounds those two had suffered were, after all, the deepest, and the way they faced those wounds set them apart from the rest as well.
 
-Subaru, who had called it making things right and a Sparka, and had a crowd of comrades he’d met in the Empire punch him.
+Subaru, who had gotten a crowd of comrades he’d met in the Empire to punch him, calling it a Sparka and a way to make things right.
 
 He had been made to call off that painful, reckless attempt by the support and help of those around him, but the one who needed *something* equal to that—or even greater—was Al.
 

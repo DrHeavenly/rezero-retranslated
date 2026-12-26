@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch042_jp.md",
   "source_sha256": "c62e98f1dc6fc9f8a7537b7654c8fa82672890e6adcac067bc851e9bf676fca3",
   "final_path": "final_chapters/arc_7/arc07_ch042_final.md",
-  "output_sha256": "481ad98e5e86e0d3ce6fef42fdd1490f26d8edd1711862fd6819e35661fe1058",
+  "output_sha256": "b1d406c0f1eb801f5e64c9d2f8bfe42f82eae9b000bf3ff7bdcf818ad139e623",
   "reference_sha256": "9c568a6dab455c9f47d3c617219a2e187f57b1526b7a20bb1b0e0a83b02af568",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -125,6 +125,23 @@
         "偽皇帝 is “fake Emperor”"
       ],
       "prior_receipt_sha256": "7c81a7beae12146cda43d45dd3b084401570e3795ddae95f049612d41a1c9599"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "481ad98e5e86e0d3ce6fef42fdd1490f26d8edd1711862fd6819e35661fe1058",
+      "output_sha256": "b1d406c0f1eb801f5e64c9d2f8bfe42f82eae9b000bf3ff7bdcf818ad139e623",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        249
+      ],
+      "findings": [
+        "The one tilting her head is Medium, puzzled by the reaction to her “-chan” (the wordless “——?” is hers), while Subaru is only the one taken aback; the English gives the head tilt to Subaru."
+      ],
+      "prior_receipt_sha256": "ab673ab6427fff1e359a22676cba1997140cd8167caffd1e4e98872fa077c958"
     }
   ]
 }

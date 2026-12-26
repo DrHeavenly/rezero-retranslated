@@ -342,7 +342,7 @@ Since the other party had no intention of talking, a fight was unavoidable. And 
 
 “Just like Master taught me, running away is our only move.”
 
-Fortunately, because they had tumbled deep into the pitfall, the archer did not have direct eyes on them right now. If they climbed out the far side of the pit and kept low, they might be able to slip away into the thickets.
+Fortunately, because they had dived into the large pit, the archer did not have direct eyes on them right now. If they climbed out the far side of the pit and kept low, they might be able to slip away into the thickets.
 
 Or else—
 

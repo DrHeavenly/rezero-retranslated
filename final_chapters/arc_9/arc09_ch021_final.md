@@ -10,7 +10,7 @@ For Aldebaran’s Authority, which could not rewind time very far, this was a ga
 
 Step by step, move by move, action by action, he tested each one, locked it in, and closed out the board.
 
-That top-tier warriors built all of this inside time that never stopped moving forward, in a one-shot world that never came to a halt—truly, it was beyond imagination.
+That top-tier warriors built all of this up while time kept moving ever forward, in a one-shot world that never came to a halt—truly, it was beyond imagination.
 
 “—Territory expansion, matrix redefinition.”
 
@@ -606,7 +606,7 @@ The one who had done it, Yae, walked up beside the fallen Toto and picked up the
 
 It wasn’t flattery—Toto genuinely hadn’t blindsided him even once.
 
-Hearing Aldebaran’s reply, Yae went “Hmph” and fell silent with a complicated look on her face. It had been Aldebaran’s way of thanking her, yet for someone who constantly complained he didn’t appreciate her enough, giving him *that* reaction when he actually said it made it hardly worth the breath.
+Hearing Aldebaran’s reply, Yae went “Hmph” and fell silent with a complicated look on her face. It had been Aldebaran’s way of thanking her, yet for all her constant complaints that he didn’t appreciate her enough, *that* was the reaction he got when he actually told her. She was hardly worth the breath.
 
 “Anyway, that wraps up the crew here. …And Pops?”
 
@@ -852,7 +852,7 @@ On the contrary, it sounded as though Valga, too, had been waiting for this exac
 
 “Neither mind-reading nor precognition quite squares with the Helmet Bastard’s actions.”
 
-He had already ruled out reading minds to counter their plans.
+He had already ruled out the possibility that the man was reading their minds to counter their plans.
 
 He had thought, then, that the man might be dodging by reading the future ahead of time—yet that, too, didn’t quite add up.
 
@@ -950,6 +950,6 @@ And yet—
 
 “I had a bad feeling, and sure enough, look what you pull! Bein’ ready to die and wantin’ to die at the drop of a hat are two totally different things! You damn idiot, Old Man Rom!!”
 
-Shattering Valga Cromwell’s scheme to smithereens, roaring with her red eyes even redder, tears welling up as she clutched the Star Staff—was his darling granddaughter.
+The one who had shattered Valga Cromwell’s scheme to smithereens and roared those words, her red eyes even redder, was his darling granddaughter—tears welling up as she clutched the Star Staff.
 
 —By his darling granddaughter, Valga Cromwell had been defeated.

@@ -574,7 +574,7 @@ Charge straight ahead, evade, knock aside, step in, leap, sweep away, carve open
 
 Miraculously, he made it through that deadly straight run and reached the end of the street he’d been told to follow.
 
-His sense of time had blurred; the sword dance that had felt like hours had surely lasted only a few seconds. Yet he had only just broken through the first barrier. Refusing to let his focus slacken, Jamal turned right at the dead end just as he had been told, and there—
+His sense of time had blurred; the sword dance that had felt like hours had surely lasted only a few seconds. Yet he had only just broken through the first barrier. Refusing to let his focus slacken, Jamal turned right at the end of the street just as he had been told, and there—
 
 —Ahead on the road he had turned down, a band of Shudraq stood blocking the way with their spears leveled straight at him.
 

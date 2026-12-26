@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch023_jp.md",
   "source_sha256": "58b0880397ba350474a22eea05853e5b997027782b44867630102569fd28ba5c",
   "final_path": "final_chapters/arc_10/arc10_ch023_final.md",
-  "output_sha256": "dd69988d43fb1e6684d3e16419a035b0a4fff57de06aa4dc311be09436c61652",
+  "output_sha256": "afb3f4a4ad646589660a79d269583b81450490c29c071557b36a150d2ab624a1",
   "reference_sha256": "29335225f37f87765d10813f26fd94ef219e2b4b09917b18b3fcf49afc896e46",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -91,6 +91,25 @@
         "王都どころか contrasts the plain carriages with the capital's standard, but \"never mind merchants in the capital\" reads as if capital merchants used them too, or even more so."
       ],
       "prior_receipt_sha256": "76da516b813195471da26755e80409b200f75252063fb44fc0ecac92a3177a79"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "dd69988d43fb1e6684d3e16419a035b0a4fff57de06aa4dc311be09436c61652",
+      "output_sha256": "afb3f4a4ad646589660a79d269583b81450490c29c071557b36a150d2ab624a1",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        81,
+        167
+      ],
+      "findings": [
+        "\"A mass exodus of imperial citizens had evacuated the imperial capital\" makes the exodus itself do the evacuating.",
+        "\"That makes me happier than just me\" is a broken comparison; the Japanese says he is happier with her praying for all of them than for him alone."
+      ],
+      "prior_receipt_sha256": "fa5043a9bc92da55b43bc2e1a112e44f4a2fd9e7e56df293945f948d3c1b297f"
     }
   ]
 }

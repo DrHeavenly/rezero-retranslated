@@ -112,9 +112,9 @@ Still, seeing the sheer enforcement power of the curse seal’s prohibition all 
 
 “…A curse seal? And that’s why my chest squeezes so tight it hurts whenever I try to talk to Subaru?”
 
-Beyond Marcos, the frustrated Subaru could sense Emilia—the pain still lingering in her breath—hearing what had happened to her and slowly rising to her feet.
+Across from the frustrated Subaru, Emilia—the pain still lingering in her breath—heard what had happened to her, and he sensed her slowly rising to her feet.
 
-She stepped forward until she stood facing them across several meters, with Marcos between them.
+She stepped forward until she stood facing Subaru across several meters, with Marcos between them.
 
 “…Subaru, you don’t have to answer, since I’d only make you worry. Is your body all right?”
 
@@ -168,9 +168,9 @@ With that, she gave the final stamp of approval to satisfy the ever-suspicious R
 
 There, they shared the existence of the Beloved Children, whom the Six Tongues had been fighting in the shadows, along with how they had acquired Castle Kugelschreiber. Meanwhile, the escapees from the castle recounted how the Royal Castle was being controlled and the state of affairs inside the Royal Capital, until—
 
-“—The Sin Archbishop of Lust, huh. Makes sense once you hear it, I guess, but as usual, those Witch Cult bastards seriously never do a damn thing worth a lick of good…”
+“—The Sin Archbishop of Lust, huh. Makes sense once you hear it, I guess, but as usual, those Witch Cult bastards seriously never do a damn lick of good…”
 
-The sigh Felt let out once the story wrapped up spoke the flat honest consensus of everyone present.
+The sigh Felt let out once the story wrapped up voiced the honest, unvarnished consensus of everyone present.
 
 Emilia and Felt in particular—who knew the nightmare of Priestella firsthand—had gone pale. Subaru understood how they felt. He’d thought he knew well enough how vile the Authority of Lust was, yet the rampage she was orchestrating with the Beloved Children blew straight past that understanding in sheer malice.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch039_jp.md",
   "source_sha256": "ff61acf8df6b8ace4cb19cb4d46dc67d3eca6825bedecf84b1cc9b0e23bf5085",
   "final_path": "final_chapters/arc_10/arc10_ch039_final.md",
-  "output_sha256": "4bba5b3f528e08b75bab55c24b4172ff02678f049593493d32cfad64f3e5705a",
+  "output_sha256": "376630a37db0747ac8023135a7214568c50c124097dcfe7122a79750bb42f4fe",
   "reference_sha256": "87e2508b50397ae520767a80833f9c1e4e62f85a80972363875a5460a9858021",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc10-ch039-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4bba5b3f528e08b75bab55c24b4172ff02678f049593493d32cfad64f3e5705a",
+      "output_sha256": "376630a37db0747ac8023135a7214568c50c124097dcfe7122a79750bb42f4fe",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        61
+      ],
+      "findings": [
+        "“Down there” has no basis in 何があったかの事情説明, which only says “what happened”, and it wrongly suggests the events took place somewhere below."
+      ],
+      "prior_receipt_sha256": "6a59175f53f3d23cfaec9a6618f5093884309a1646c19c575881b80c98cb3e94"
+    }
+  ]
 }

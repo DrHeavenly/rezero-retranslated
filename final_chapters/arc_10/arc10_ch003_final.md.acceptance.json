@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch003_jp.md",
   "source_sha256": "afe8f5f6550b0624112669aee9b31e036d04fb9268a6c29a5e5286e147f1da0e",
   "final_path": "final_chapters/arc_10/arc10_ch003_final.md",
-  "output_sha256": "10f3e1ab351523963b46f0ec154d797f2e5035c93368705c36db80374d5c4426",
+  "output_sha256": "0a5830e87e5ef943fa30856f453632cd0b34b108c2b3c8057763be2d954ab16e",
   "reference_sha256": "0988c12bfe6a6fab551a057a5505baa2324bb81827e58d1e547659e6ee3f44fd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,23 @@
         "\"her having made the insignia set with a dragon jewel shine, the qualification to participate\" is a garden path, and the trailing appositive is cut off from the insignia it describes."
       ],
       "prior_receipt_sha256": "e5f938e01d1f6fc5656bdceff4b99ae22369d2028105641a92d496d46900a78e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "10f3e1ab351523963b46f0ec154d797f2e5035c93368705c36db80374d5c4426",
+      "output_sha256": "0a5830e87e5ef943fa30856f453632cd0b34b108c2b3c8057763be2d954ab16e",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        253
+      ],
+      "findings": [
+        "\"The instant Felt felt it\" puts the name Felt directly beside the verb \"felt\", which makes the reader stumble, and it blurs 感触を確かめた, her deliberately checking the feel of the object."
+      ],
+      "prior_receipt_sha256": "d8e878b0cdbc25ef1a15d9f7da2e5a8c7d0caa3cc5b381590d62f24341bef373"
     }
   ]
 }

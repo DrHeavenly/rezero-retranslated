@@ -214,7 +214,7 @@ The real reason the Witch had crammed Aldebaran full of magical knowledge was—
 
 The incantation of the Dragon hurled into the sky dragged a star down toward the nocturnal sea of sand.
 
-Divine Dragon Volcanica, possessing tremendous power yet hollowed out when its soul was severed—with his *Memories* now inhabiting that dragon husk, *Aldebaran* was the being who had finally satisfied the requirements to let the treasure the Witch had given him shine, after it had gone to waste for so long.
+The Divine Dragon Volcanica possessed tremendous power, yet had been left hollow when its soul was severed—and *Aldebaran*, whose *Memories* now inhabited that dragon husk, was the being who had finally satisfied the requirements to let the treasure the Witch had given him shine, after it had gone to waste for so long.
 
 In other words, *this* was the reason the Witch had filled Aldebaran with knowledge.
 
@@ -548,7 +548,7 @@ A single shot capable of gouging out the vast sea of sand forever, radiating out
 
 “Ha—”
 
-In a split second, a single flash rivaling the Dragon’s breath split the white light cleanly in two from head-on.
+In that instant, a single flash rivaling the Dragon’s breath met the white light head-on and split it cleanly in two.
 
 What did it was Dragonblade Reid, swung all the way from bottom to top while still resting in its sheath. Without the legendary blade ever touching the air, Reinhard severed the Dragon’s breath through the indestructible strength of the sheath and his own sheer sword-might.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch057_jp.md",
   "source_sha256": "bad9271ba13faf5a4068e1faa5d0afa9d55553b2ed5ea3c079a3e264473deeed",
   "final_path": "final_chapters/arc_9/arc09_ch057_final.md",
-  "output_sha256": "908499355408ecd6952e79eaeb293368754a4649387940be54dddd28d56d5017",
+  "output_sha256": "64b4aa6741f68f60444849144fce12cd935a76b6e4aabe6fe0059533c79d6a98",
   "reference_sha256": "bbad9a3e3302bd88e6706f3666c14a21b852a8523128fcbd3b887ff97367d878",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -120,6 +120,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "1762ab7526268ab72df993cf45fa845f10f0894413ba55b4ca899bdc2cc0d49c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "908499355408ecd6952e79eaeb293368754a4649387940be54dddd28d56d5017",
+      "output_sha256": "64b4aa6741f68f60444849144fce12cd935a76b6e4aabe6fe0059533c79d6a98",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        106
+      ],
+      "findings": [
+        "The paragraph opens on \"—would be proven by\" with no subject, stranded after a line of dialogue, and \"lunged in flight\" can be misread as being airborne."
+      ],
+      "prior_receipt_sha256": "6584a851812b215e8c0c0dcf9a0488b36f39e0a103513f245d3ca900e3399912"
     }
   ]
 }

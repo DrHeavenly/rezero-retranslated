@@ -428,7 +428,7 @@ An instant later, seeing the exact same sight Flop had spotted, Subaru froze spe
 
 “Husband-kun, watch—”
 
-Before Flop could even finish shouting *out!*, a cataclysmic impact swallowed Subaru’s entire body whole. Blasted high into the air, his body bounced and tumbled over and over across the hard-packed earth.
+Before Flop could even finish shouting *out!*, a cataclysmic impact swallowed Subaru’s entire body. Sent flying, he bounced and tumbled over and over across the hard-packed earth.
 
 Unchecked, his momentum slammed him straight into a wall. Nor did it end there. —Right on its heels, another impact came crashing into Subaru as he fell, sending him flying all over again.
 
@@ -576,7 +576,7 @@ To escape this hopeless string of *deaths*, to get the help he needed right this
 
 Inside the tavern they had finally burst into, the proprietor raised an eyebrow at a breathless, urgent Subaru.
 
-A middle-aged man with streaks of gray showing in his hair, the barkeep looked the panting Subaru up and down with eyes that clearly suspected a dubious customer.
+A middle-aged man with streaks of gray showing in his hair, the barkeep eyed the panting Subaru up and down, his gaze faintly wary, as if sizing up a dubious customer.
 
 Subaru was well aware that his age and appearance hardly inspired confidence in a place like this. All the more so when he had barreled through the doors out of breath and immediately blurted out a request like that.
 
@@ -838,7 +838,7 @@ On top of that, for a man to come stumbling through the door under these exact c
 
 Sprawled face-down on the floor, the man grabbed the crouching Flop’s arm and tried to pull himself up.
 
-In that split second, a screaming premonition of dread made Subaru pull Flop over backward, away from the man.
+In that split second, a bad feeling came over Subaru, and he pulled Flop over backward, away from the man.
 
 —It happened the very next instant.
 
@@ -1006,7 +1006,7 @@ However—
 
 As Flop stood tall to denounce the atrocity, the head of the man’s axe slammed squarely into his skull.
 
-No half-measure like striking with the flat or the blunt spine of the blade. Leading with the keen cutting edge, the man split Flop’s forehead right through his long golden bangs, spilling the contents of his skull out across the floor.
+The man did nothing so pointless as turning the edge away and striking with the blunt spine. Leading with the cutting edge, he split Flop’s forehead right through his long bangs, spilling out the contents of his skull.
 
 Spraying brain matter and mingling the red of his blood with the red of the flames, Flop died.
 

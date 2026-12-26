@@ -60,7 +60,7 @@ Glancing up at Russell with a considerate look, she seemed to be trying to steer
 
 “—Silver Fox, huh. Can I assume you’ll tell me all about that in detail?”
 
-“Of course. Now that we have been able to welcome you here, Natsuki-dono, we must open our hearts first and show our stance in seeking your cooperation. However, before that…”
+“Of course. Now that we have been able to welcome you here, Natsuki-dono, we must be the first to open our hearts and show that we are seeking your cooperation. However, before that…”
 
 “…Before that?”
 

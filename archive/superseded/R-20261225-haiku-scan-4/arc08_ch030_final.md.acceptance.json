@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T06:51:21.402454+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch030_jp.md",
+  "source_sha256": "e2e856ee1066fef9f06d3e1b3dd9ce46cc695d3678e7c844fdf52307ab3a1efb",
+  "final_path": "final_chapters/arc_8/arc08_ch030_final.md",
+  "output_sha256": "2504fc938f93ef0e0ee1eadd3eb9c34a1370b10de4502bd143e4c7dcaf3e368a",
+  "reference_sha256": "8e9785d0cbfc23adb93efd6e1f989902399826b0b9bd873048e63f7234b5e5b6",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F2-arc08_ch030",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "d5d338d5d2026ea6cb48f8ac7483ec16f311ae37d52b2c1594cb0a58e8c7a386",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch030-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-16T00:24:36.511573+00:00",
+      "source_sha256": "e2e856ee1066fef9f06d3e1b3dd9ce46cc695d3678e7c844fdf52307ab3a1efb",
+      "reference_sha256": "5daf174b5df28c707ebbe33d0013deb38f7ec9a4aab78feb835a940ae1fddc9a",
+      "output_sha256": "5acd77769b511fb0ca93e49a0e4be67f98284f06a041ff9568c94f10e5502a5c",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-b29a3dff",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T06:51:14.655391+00:00",
+      "source_sha256": "e2e856ee1066fef9f06d3e1b3dd9ce46cc695d3678e7c844fdf52307ab3a1efb",
+      "reference_sha256": "8e9785d0cbfc23adb93efd6e1f989902399826b0b9bd873048e63f7234b5e5b6",
+      "draft_sha256": "debe97dda89535c1b931a552479bce1e0f2a03869ed1d41b5eb7b236b62eec46",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "5339b4760552e73ec1b4a109f8f51fae8438eec2ac5cab4d2da93302eb93941a",
+      "report_sha256": "60fb3f5c11e08fb0076a2ce7c91c57bc3c4da1b052fbf01e6ef6a21dac353621",
+      "changes_reported": 27,
+      "unresolved_listed": 1
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "debe97dda89535c1b931a552479bce1e0f2a03869ed1d41b5eb7b236b62eec46",
+      "prior_receipt_sha256": "43fdf29d3aa1ab0c6cab6c6e757c36cfe2f023244862cee5a48873cfe39169f3",
+      "prior_run": "translations/work/F-arc08_ch030",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5339b4760552e73ec1b4a109f8f51fae8438eec2ac5cab4d2da93302eb93941a",
+      "output_sha256": "d1ec8374247fef9feccfae01fe7937f554ea37f699483a068811e6dfe08ecd39",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        199,
+        201
+      ],
+      "findings": [
+        "大たわけ is “utter fool”"
+      ],
+      "prior_receipt_sha256": "899162ca0ea66f8742d0c447605fad8123cfc0d327075410b0fdbd59ae9c2219"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d1ec8374247fef9feccfae01fe7937f554ea37f699483a068811e6dfe08ecd39",
+      "output_sha256": "04be63600a95de2b0921d6a35ee3493d04600c1d806588ef8af67ec1b253ae8a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        7,
+        63,
+        115,
+        209,
+        238
+      ],
+      "findings": [
+        "one-off term fix",
+        "大要塞 is “great fortress”",
+        "神域 is “sacred ground”",
+        "飛竜乗り is “flying dragon rider”"
+      ],
+      "prior_receipt_sha256": "6c89add2a313dd90a690bd7a5f0fd373d4ac3e13644ce4522e6eaa8935421e9e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "04be63600a95de2b0921d6a35ee3493d04600c1d806588ef8af67ec1b253ae8a",
+      "output_sha256": "2504fc938f93ef0e0ee1eadd3eb9c34a1370b10de4502bd143e4c7dcaf3e368a",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        56
+      ],
+      "findings": [
+        "\"When we are in peril unless we stand as one\" stacks a 'when' and an 'unless' clause on a flat statement of peril, so the conditional sense of 一丸とならなければ危うい状況 trips the reader."
+      ],
+      "prior_receipt_sha256": "9f5eddbbf6f36acaffa60a9e939efcef40334570f00a652a03bb1e630c57b9c6"
+    }
+  ]
+}

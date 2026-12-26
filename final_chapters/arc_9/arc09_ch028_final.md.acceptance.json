@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch028_jp.md",
   "source_sha256": "59709e06e9fd9aaea06d5be04572cece8f903baf7580ae1a74976fab16b57454",
   "final_path": "final_chapters/arc_9/arc09_ch028_final.md",
-  "output_sha256": "c6625928c8ddc92df78081298b836e437314d490d2a6fccec4905c08e28a3b57",
+  "output_sha256": "1c893494fc0a7a53f6c1b626dc3e8d52766baaf79d2a4882133723ab8d2b48ae",
   "reference_sha256": "e7a341ed52cca64cb74f39e04f96709e37060ed1671e7636efda337004f9e1c1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -169,6 +169,23 @@
         "“To coat it” comes before anything “it” can refer to, so the reader stumbles until “the murmur” appears in a later clause."
       ],
       "prior_receipt_sha256": "db59c7e6ba5043b0b6e2ada35e3ee87625b98999b4cda7125d74680a4d2e4f76"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c6625928c8ddc92df78081298b836e437314d490d2a6fccec4905c08e28a3b57",
+      "output_sha256": "1c893494fc0a7a53f6c1b626dc3e8d52766baaf79d2a4882133723ab8d2b48ae",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        32
+      ],
+      "findings": [
+        "\"Blocked by the scales at its shoulder, a split-second reset\" is a dangling modifier that makes the reset, not the slashing gleam, the thing blocked."
+      ],
+      "prior_receipt_sha256": "dc4214f8a958a88fe52eca01b5e4f0ab8f24e9b9b7c1421c9b7b483e834c2803"
     }
   ]
 }

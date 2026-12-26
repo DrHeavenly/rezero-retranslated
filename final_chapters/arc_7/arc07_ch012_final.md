@@ -492,7 +492,7 @@ Softening her bellicose expression into an approachable grin, Mizelda spoke.
 
 “Mizelda-san…”
 
-“*Ahem*… Subaru, it is good that you are awake as well. Had you died without waking, even as your kin we would have felt heavy at heart.”
+“*Ahem*… Subaru, it is good that you are awake as well. Had you died without waking, we, as your kin, could not have rested easy.”
 
 Briefly charmed by Abel’s bare face, Mizelda cleared her throat and turned gentle eyes upon Subaru.
 

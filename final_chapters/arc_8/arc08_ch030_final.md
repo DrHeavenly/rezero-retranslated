@@ -100,7 +100,7 @@ At Berstetz’s words, Serina raised an eyebrow and murmured with interest. Unde
 
 “I do not believe Her Excellency Lamia would have approved of such a state. Her Excellency must have been well aware that she had been defeated. …That was an opportunity she never wished for.”
 
-“Then you mean being struck down was her true desire as well? For that, multiplying as she did to attack us feels rather inconsistent.”
+“Then you mean being struck down was her true desire as well? If so, her going so far as to multiply like that to attack us strikes me as rather inconsistent.”
 
 “…Even so, this servant believes Her Excellency’s true intent lay elsewhere.”
 

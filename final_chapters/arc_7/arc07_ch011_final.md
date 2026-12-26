@@ -194,7 +194,7 @@ She had a soft way of speaking, gentle features, and a plump, rounded build. Amo
 
 “How are your wounds holdin’ uuup~? I’m the one who patched you uuup~.”
 
-“Oh, you’re the one who did this for me? Yeah, I’m okay. It still hurts a little—no, quite a bit, or honestly a whole lot—except it’s way better than before.”
+“Oh, you’re the one who did this for me? Yeah, I’m okay. It still hurts a little—no, quite a bit, or honestly a whole lot—but it’s better than before.”
 
 “Ahahaha, what an honest guy you aaare~.”
 
@@ -214,7 +214,7 @@ Munching away on her bone-in meat, gentle features or not, she was every inch a 
 
 In any case, the People of Shudraq guiding Subaru and Abel along showed no trace of hostility toward them.
 
-Just like Mizelda, once Subaru and Abel had resolved to undergo the Rite of Blood and Life, none of them seemed to be holding onto the bad blood from his initial failed negotiation.
+Just like Mizelda, once Subaru and Abel had resolved to undergo the Rite of Blood and Life, none of them seemed to be holding onto the bad blood from the initial failed negotiation.
 
 Which meant that regardless of how the ritual turned out, he’d managed to win back their good opinion.
 
@@ -464,7 +464,7 @@ From the way he put it, Subaru understood what he had been banking on all too pa
 
 The contents of the Rite of Blood and Life apparently differed each time it was held.
 
-There must surely have been ways to clear it other than fighting a Witchbeast head-on. Yet what Subaru and Abel had been thrown into was the path of battling a giant snake to raise the proof of the warrior.
+There must surely have been ways to clear it other than fighting a Witchbeast head-on. Yet what Subaru and Abel had been thrown into was the path of battling a giant snake to prove themselves warriors.
 
 “Both of my hands are out of commission, and Abel’s swordsmanship is second-rate… what a shit situation.”
 

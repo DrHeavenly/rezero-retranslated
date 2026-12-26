@@ -296,7 +296,7 @@ Crusch raised her brow slightly, and before her gaze, the old man in the wheelch
 
 It was a hitherto unknown piece of information about Capella’s past.
 
-Speaking a fact that even Dandon did not appear to know—perhaps owing to his years, or to how long Capella had treated him as one of her Beloved Children—Arbalest let out a deep breath.
+Perhaps owing to his years, or to how long Capella had treated him as one of her Beloved Children, Arbalest gave voice to a fact that even Dandon did not appear to have known, then let out a deep breath.
 
 Crusch caught her breath slightly at the revelation, yet—
 

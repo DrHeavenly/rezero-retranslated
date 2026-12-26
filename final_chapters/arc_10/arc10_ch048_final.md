@@ -66,7 +66,7 @@ Fine gravel remained scattered about, but the area where Subaru and the others s
 
 “I’m a ‘do everything humanly possible and leave the rest to fate’ kind of guy too, okay, but there’s nothing wrong with a lucky charm or a superstition to pull fate over that final inch. —After all, this is a gamble, right?”
 
-As Subaru lowered his voice, the sound of a water droplet falling echoed from somewhere in the dark.
+As Subaru lowered his voice, the sound of a water droplet falling echoed from somewhere.
 
 The air was chilly. Subaru tugged up the collar of his tracksuit, scooped up Beatrice beside him in one arm, and followed behind Russell as he walked ahead. —Further along beyond Russell’s back stood a long table and chairs that looked completely out of place against the cavern’s scenery.
 

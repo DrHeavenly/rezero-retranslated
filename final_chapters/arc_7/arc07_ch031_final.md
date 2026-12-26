@@ -350,7 +350,7 @@ Hearing Subaru’s resolve, the sharp edge faded from Al’s voice as well. Answ
 
 Clearly delighted, Al laughed as he pulled his hand back from the wall and stepped away.
 
-As the view opened up in front of him again, Subaru felt as though his whole outlook had opened up far wider.
+With his view clear again, Subaru felt as though more than just what lay in front of him had opened up, as though his whole outlook had grown far wider.
 
 —Truth be told, Al’s words were only first aid, and the mortal wound hadn’t closed completely.
 

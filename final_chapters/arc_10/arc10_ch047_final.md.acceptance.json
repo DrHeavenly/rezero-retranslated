@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch047_jp.md",
   "source_sha256": "92c4fec380343e2c2204fb617f3e366c84a004a90940eea6ebfdf30d0b2d88fd",
   "final_path": "final_chapters/arc_10/arc10_ch047_final.md",
-  "output_sha256": "7b93e6d9674084f3bd4ec7e4b8684dd4769a663086caa1385735ab1a22d86938",
+  "output_sha256": "e634b8291145d784a873e7dcc0635439449aec3b44bc86aef18f7e90760597c4",
   "reference_sha256": "989b4a3aa87ae00a1f195f0d6dec8834d9bb02eed91088c868d2bf8b3e2bc682",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -110,6 +110,23 @@
         "嘘の風 is “wind of lies”"
       ],
       "prior_receipt_sha256": "a41c20aa8a3d568a70c4c57250ba0a2198feeae656a775b34205bf7f281b9b8c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7b93e6d9674084f3bd4ec7e4b8684dd4769a663086caa1385735ab1a22d86938",
+      "output_sha256": "e634b8291145d784a873e7dcc0635439449aec3b44bc86aef18f7e90760597c4",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        14
+      ],
+      "findings": [
+        "\"Even as he is, he is the Vice-Captain\" makes the reader stumble on the doubled \"he is\" and does not clearly convey あれでも (\"despite how he may seem\")."
+      ],
+      "prior_receipt_sha256": "0f106a0e1150ac807ce8fdc2269b75777a6e156d26aa4120d935e4031514f054"
     }
   ]
 }

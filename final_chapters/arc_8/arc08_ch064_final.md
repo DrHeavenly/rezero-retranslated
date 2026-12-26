@@ -34,7 +34,7 @@ Drawn from a scabbard of dreams, a single flash of the Dream Sword tore across t
 
 It clove straight through the burst of light that had threatened to trigger the very collapse of the world, bringing its point home to the beautiful girl who bore a blue flame in one eye and wept tears of blood.
 
-That transcendent stroke bathed the girl—Arakiya—and yet her slender frame was not severed in two, life and all.
+The girl—Arakiya—took that transcendent stroke, and yet her slender frame was not severed in two, life and all.
 
 Because a magic sword forged by laws not of this world does not bend even the outcome of its slash to common sense.
 

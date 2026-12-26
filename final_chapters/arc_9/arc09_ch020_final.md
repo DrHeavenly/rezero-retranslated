@@ -754,7 +754,7 @@ And he could never allow someone he loved to meet that wretched end.
 
 “—There’s something I want to test. All units, new orders.”
 
-Speaking all at once into the open Conversation Mirrors, Old Man Rom narrowed his eyes and set his next move in motion.
+Speaking into all the open Conversation Mirrors at once, Old Man Rom narrowed his eyes and set his next move in motion.
 
 The Helmet Bastard had to know it too.
 

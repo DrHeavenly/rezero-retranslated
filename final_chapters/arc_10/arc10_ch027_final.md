@@ -530,7 +530,7 @@ Fortunately, persuading Felt had gone well, defying his gloomier fears. They sti
 
 Glancing back over his shoulder, he looked at Filore and Felt trailing behind him.
 
-Golden hair and red eyes—the two girls who shared the same features also shared the same title of Royal Selection candidate. Being chosen and backed for a position like that required a reason. —The reason that fate was on one’s side. Perhaps these girls had it.
+Golden hair and red eyes—the two girls who shared the same features also shared the same title of Royal Selection candidate. Being chosen and backed for a position like that required a reason. —And that reason was having fate on one’s side. Perhaps these girls had it.
 
 “Watch your footsteps and stay close.”
 

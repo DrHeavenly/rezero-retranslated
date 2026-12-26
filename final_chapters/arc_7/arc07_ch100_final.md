@@ -406,7 +406,7 @@ She had seen right through why the “People of Shudraq” had been placed at a 
 
 Having seen through it, and fully aware that such consideration lay behind it, she spoke:
 
-“Men go on with their ‘I’m woooorried about you’ and ‘Do stand baaack for me,’ but let’s teach them a lesson. —It’s none of their business.”
+“Men go on with their ‘I’m woooorried about you’ and ‘Do stand baaack for me,’ but let’s teach them a lesson. —‘Mind your own business.’”
 
 “I agree completely.”
 

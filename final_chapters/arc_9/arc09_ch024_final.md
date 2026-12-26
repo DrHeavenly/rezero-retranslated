@@ -416,7 +416,7 @@ If Felt could slip past Yae’s eyes, or take Yae down on her own, she could esc
 
 “When I get the chance to pay you back, I’m kickin’ your ass that many times.”
 
-For the record, in Felt’s ledger, Yae was already slated for three kicks to the rear. Helmet Bastard—Aldebaran—the Divine Dragon, and Heinkel each had their own tallied scores to settle as well.
+For the record, in Felt’s ledger, Yae was already slated for three kicks to the rear. She had tallied up scores to settle with Helmet Bastard—Aldebaran, that is—and with the Divine Dragon and Heinkel as well.
 
 Felt always squared her debts in full. Whether a favor or a grudge, she made no distinction.
 
@@ -626,7 +626,7 @@ Fortunately, Aldebaran already had over a hundred and thirty thousand runs of ex
 
 Snickering with a mouth full of fangs, Roy rolled his bulging eyes up at Aldebaran.
 
-The hues in that gaze were a full course of interest, appetite, curiosity, appetite, sadism, and appetite—enough to send chills racing down Aldebaran’s spine. It was probably a hunger that outstripped even the pain of his broken limbs driving him, yet it was a thoroughly warped way of being.
+The hues in that gaze were a full course of interest, appetite, curiosity, appetite, sadism, and appetite—enough to send chills racing down Aldebaran’s spine. What drove him was probably a hunger that outstripped even the pain of his broken limbs, yet it was a thoroughly warped way of being.
 
 He had no desire to feel sympathy for it. Just like the Witches, the Sin Archbishops chosen by Witch Factors were loathsome strays derailed from the tracks of normality from birth.
 

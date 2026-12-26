@@ -368,7 +368,7 @@ If he had simply been keeping a step back, interacting with Petra and the rest o
 
 Yet Clind was different. He was the same with everyone.
 
-The same with Annerose, whom he cherished as his mistress; the same with Roswaal, with whom he kept company like an old partner in crime; and the same with Frederica, who could not shut Clind out of her life.
+The same with Annerose, to whom he was devoted as the lady he served; the same with Roswaal, with whom he kept company like an old partner in crime; and the same with Frederica, who could not shut Clind out of her life.
 
 “That way of living won’t be allowed in Emilia nee-sama’s ideal kingdom.”
 

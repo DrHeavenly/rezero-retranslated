@@ -238,7 +238,7 @@ Stepping in for the Emperor, who was constitutionally incapable of basic reporti
 
 Which boiled down to—
 
-“I was under the impression that she was the woman of the two biggest lunatics in the Empire, one man and one woman…?”
+“I was under the impression that the two biggest lunatics in the Empire were a man and a woman, and that she was the woman…?”
 
 Saying that out loud and thinking about what lay ahead made Subaru’s padded chest feel heavy as lead.
 

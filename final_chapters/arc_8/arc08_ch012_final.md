@@ -218,7 +218,7 @@ If Subaru didn’t die, Emilia, Rem, and Beatrice would die.
 
 Otto and the others, Tanza and the others, everyone in Shudraq, Flop and the others—so many people would die. What if trading his own life meant letting everyone else live?
 
-What if he’d poured every ounce of his resolve into that very end, this man Abel?
+And if he’d been spending every ounce of his resolve to that end, then Abel…
 
 “I was done with every last preparation for my own end. And yet—”
 

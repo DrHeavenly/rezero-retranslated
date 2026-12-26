@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch009_jp.md",
   "source_sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0",
   "final_path": "final_chapters/arc_7/arc07_ch009_final.md",
-  "output_sha256": "63cddea6931b5a5aaecff26b02766c4c85c0621fddb244699da74c0835a1704e",
+  "output_sha256": "6dbf655b4ba16b5dd6588c8d7be1bbac3b7432f076b4284a851e31e0e6b5d8cc",
   "reference_sha256": "2c4e1bfbad50a4386d4fed0d08ffe4df6689af6449c5a260bf6228020b1dfc3f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -135,6 +135,23 @@
         "repeated line matches its earlier wording"
       ],
       "prior_receipt_sha256": "8312594578f4ce7499eaa1578ce14b4af62292ee96470ec1e617528cc52cefdc"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "63cddea6931b5a5aaecff26b02766c4c85c0621fddb244699da74c0835a1704e",
+      "output_sha256": "6dbf655b4ba16b5dd6588c8d7be1bbac3b7432f076b4284a851e31e0e6b5d8cc",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        112
+      ],
+      "findings": [
+        "The phrase \"a knife sprouting from his right shoulder\" attaches grammatically to Jamal, the subject, though the knife is in Subaru's shoulder, and the stacked \"as he… as though he…\" adds to the confusion."
+      ],
+      "prior_receipt_sha256": "ad31685a46565cbb841f101c7d0d36183fcafcdf9dacec6e94c1b04e26104306"
     }
   ]
 }

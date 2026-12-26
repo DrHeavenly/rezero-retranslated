@@ -270,7 +270,7 @@ Matching the spin of that winged blade, Emilia timed an upward swing of her ice 
 
 Fierce recoil slammed into both hands as Emilia stepped in deep and strained to drive the ice hammer upward. The blow only just knocked the winged blade off course, and it sailed over Emilia and Priscilla’s heads.
 
-From its unbelievable destructive power, however, the ice hammer shattered to pieces, and Emilia looked down at her own hands,
+However, the ice hammer shattered to pieces under the blade’s unbelievable force, and Emilia looked down at her own hands,
 
 “What amazing strength… She might be way stronger than I am… hk.”
 
@@ -344,7 +344,7 @@ Just like that, Madelline reached out toward the approaching Priscilla, but…
 
 Refusing to allow that outrage, Emilia dropped straight down from overhead and struck Madelline with both feet.
 
-Clad in ice greaves on both legs as she spun and brought her heels crashing down, Emilia’s merciless attack smashing both of the girl’s shoulders made the sturdy Madelline stagger a step.
+Emilia, both legs clad in ice greaves, spun and brought her heels crashing down in a merciless attack that smashed into both of the girl’s shoulders and made even the sturdy Madelline stagger a step.
 
 In a split second—
 

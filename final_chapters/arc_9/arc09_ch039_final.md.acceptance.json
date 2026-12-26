@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch039_jp.md",
   "source_sha256": "ee943a695e77e0917ffece949881a52bc8a270dd413c91a094ca40e575a9b147",
   "final_path": "final_chapters/arc_9/arc09_ch039_final.md",
-  "output_sha256": "e3b265db42533017787dde9146830c10b5b4c038be6bea0b5b031911cd426752",
+  "output_sha256": "11323f7901e00f672d094723c178f7a6e8aa2b0b03711aede074914ca6da1db0",
   "reference_sha256": "37f51c0f1a097ef4ad66b8768b1018cf04836d68eb7c5f9a7d471d331dc4b3fd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -147,6 +147,23 @@
         "今喰った (\"you just ate\") is dropped from the description of 兄さん, leaving a bare \"what bro was plotting\" that does not say who is meant and reads as a stumble."
       ],
       "prior_receipt_sha256": "0d0f313d606912e7510a4af25da61ba8e3a2dee5786646917c7f28140e0ad9f1"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e3b265db42533017787dde9146830c10b5b4c038be6bea0b5b031911cd426752",
+      "output_sha256": "11323f7901e00f672d094723c178f7a6e8aa2b0b03711aede074914ca6da1db0",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        103
+      ],
+      "findings": [
+        "In \"the means of rushing in… —had been to have\", a lone dash cuts the subject off from its verb, dropping the resumptive それが and making the sentence stumble."
+      ],
+      "prior_receipt_sha256": "e8bdf62bf8e9941392b2b666dc4072c11428badf7106e478e85dada41ec8ac12"
     }
   ]
 }

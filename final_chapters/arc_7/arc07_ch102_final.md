@@ -6,7 +6,7 @@ As a result of single-mindedly pursuing what was *natural*, he closed every loop
 
 Even after doing all that, if an opponent had prepared a strategy, action, or trump card beyond the reach of his imagination, he would probably be utterly helpless and be taken out just like that.
 
-He understood that much was the compromise between his innate abilities and reality.
+He understood that this was the extent of the compromise between his innate abilities and reality.
 
 Fortunately, he either hadn’t run into anyone like that or, when he had, he’d managed to avoid becoming outright enemies with them. That was how he’d lived this long.
 

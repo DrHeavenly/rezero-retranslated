@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T22:28:28.600215+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch032_jp.md",
+  "source_sha256": "ebbe6eb8d9138f5a49da75d6ab4a0544661873eddfe2f38b18e30a54f69ec008",
+  "final_path": "final_chapters/arc_9/arc09_ch032_final.md",
+  "output_sha256": "5d4accdcef37b66134dc5eb1e7a7ba3a205a9174c2a26f56117e23c4f8ea9e62",
+  "reference_sha256": "e1cfb63a06cdd3f7d7c5fdfa9c1fd4217a5e4af14ad733a564ad4f2e44e11952",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch032",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "49b9a5e75f676ed0ffb5ec2282d419e0e8f308a59cd41366d72fca9cf1f912e6",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_fab4797d2794f732",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-22T18:06:37.856146+00:00",
+      "source_sha256": "ebbe6eb8d9138f5a49da75d6ab4a0544661873eddfe2f38b18e30a54f69ec008",
+      "reference_sha256": "1d9ed990d83517b1898eb5c191e58ddf70d8112adbc7518d98b773bed2a56c57",
+      "output_sha256": "918e6e9ae6de3f5370bcb43ae085069d42aa034478ead86b8bfaacdfbc519177",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-3edd4e4e",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T22:28:22.379212+00:00",
+      "source_sha256": "ebbe6eb8d9138f5a49da75d6ab4a0544661873eddfe2f38b18e30a54f69ec008",
+      "reference_sha256": "e1cfb63a06cdd3f7d7c5fdfa9c1fd4217a5e4af14ad733a564ad4f2e44e11952",
+      "draft_sha256": "df42cd62f2510d5e9dc458edaecd2410b55999b0b38f77973eb12b8bed3ab567",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "5ed8f254c5868ba294dbffa488eccbbab9df81b99a1285464a776eb6db4c5b46",
+      "report_sha256": "e023c271c08f7e32336c9ebcd19a71d7f39af3f309e1a5248aa3e1447b4c5bc7",
+      "changes_reported": 167,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "df42cd62f2510d5e9dc458edaecd2410b55999b0b38f77973eb12b8bed3ab567",
+      "prior_receipt_sha256": "8d9dd4af69f8a3d80fc1648e5b34a53f9c69a2d8089d83b7d96497d6bb993d79",
+      "prior_run": "translations/work/arc09-ch032-neon-tasks-cont-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5ed8f254c5868ba294dbffa488eccbbab9df81b99a1285464a776eb6db4c5b46",
+      "output_sha256": "93960b89582a40312ab43590a38661ef94e441268381653e9d7200382e61ce11",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        14,
+        17,
+        20,
+        40,
+        42,
+        45,
+        46,
+        52,
+        60,
+        62,
+        80,
+        82,
+        93,
+        95,
+        102,
+        115,
+        118,
+        120,
+        123,
+        125,
+        129,
+        133,
+        137,
+        139,
+        147,
+        158,
+        161,
+        169,
+        178,
+        193,
+        200,
+        212,
+        219,
+        222,
+        229,
+        238,
+        243,
+        259,
+        274
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "f78bca2d7a738f5b19543455389f723bd506eb72abde02db9c002d48084e759c"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "93960b89582a40312ab43590a38661ef94e441268381653e9d7200382e61ce11",
+      "output_sha256": "5d4accdcef37b66134dc5eb1e7a7ba3a205a9174c2a26f56117e23c4f8ea9e62",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        131
+      ],
+      "findings": [
+        "review fix"
+      ],
+      "prior_receipt_sha256": "0ef705bbd3f748cae67edcac3b470fa04823e750efd07720293bd7bc7c9fd90f"
+    }
+  ]
+}

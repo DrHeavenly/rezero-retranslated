@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch040_jp.md",
   "source_sha256": "082d3a822a7509daf872e1c853bf952a4c99436d63260bc713e91f3455c7b657",
   "final_path": "final_chapters/arc_8/arc08_ch040_final.md",
-  "output_sha256": "28b53817c0de741a1c0fa68ff0b1cfe75e35220d1ed6bfc7f05df764f4fc6d1d",
+  "output_sha256": "5d17b040ba2ffa5c0b2a405ae01c662343d33b8006de7b95ca548756b2cba89b",
   "reference_sha256": "a4ba771e48b998a17a89b95af2ec0e4bfa657bfd3f6ee092a5442c7432987d8e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -151,6 +151,23 @@
         "\"Who had returned her consciousness\" is not idiomatic and reads like a slip for \"regained consciousness\", when 意識を戻した means she sent her mind back to where it belongs."
       ],
       "prior_receipt_sha256": "f860a91b0b5e82df25daa09dace0960a2ce1a6feb27d09ed247e563105f3795e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "28b53817c0de741a1c0fa68ff0b1cfe75e35220d1ed6bfc7f05df764f4fc6d1d",
+      "output_sha256": "5d17b040ba2ffa5c0b2a405ae01c662343d33b8006de7b95ca548756b2cba89b",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        154
+      ],
+      "findings": [
+        "\"Demonstrate the outcome that no malice approaching that place could ever break through\" is not idiomatic and garbles 結果を示す, which means showing by the result that nothing can get past."
+      ],
+      "prior_receipt_sha256": "bf70d30447181aafdebcc151dc45fb12141c498fe336cc77a85cc737b505a27b"
     }
   ]
 }

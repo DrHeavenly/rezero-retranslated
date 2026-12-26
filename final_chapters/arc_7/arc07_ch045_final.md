@@ -148,7 +148,7 @@ Instead—
 
 “Uuh—!”
 
-Growling fiercely as she wedged her small body directly between Subaru and Abel, Louis shielded Subaru behind her back and glared straight up into the oni mask.
+Growling fiercely as she wedged herself between Subaru and Abel, Louis shielded Subaru behind her back and glared head-on at Abel for his heavy-handedness.
 
 Having his grip shaken off Subaru’s shoulders, Abel turned an annoyed look on Louis. But a stalwart ally, Medium, immediately stepped up beside her.
 
@@ -546,7 +546,7 @@ Her arrows raged like a storm, and the impact sent the people they struck flying
 
 Following Abel’s warning, she mercilessly targeted vital points, aiming for chests and necks—and eyes or mouths where she could—to inflict fatal wounds on roughly thirty enemies.
 
-With that opening aerial blitz, however, her quiver had been emptied to the last shaft.
+With that opening engagement, however, her quiver had been emptied to the last shaft.
 
 Now she could only recover as many of her arrows as possible and keep serving as the decoy—
 

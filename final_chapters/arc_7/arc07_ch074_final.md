@@ -294,7 +294,7 @@ The way of life of a warrior who valued his own strength and honor, who would ne
 
 The man visited the village every few months, and he and Idra grew close over the drinks they shared each time.
 
-And on one of the nights they spent drinking together, the man had confided in Idra with an earnest look on his face. His cousin was of marriageable age and still unwed, and Idra liked the man well enough.
+And on one of the nights they spent drinking together, the man had confided in Idra with an earnest look on his face. Idra’s cousin was of marriageable age and still unwed, and Idra liked the man well enough.
 
 So without a second’s hesitation, Idra had introduced him to his cousin, arranged everything so the two of them would be properly wed, and celebrated the birth of a new family with drinks on their wedding night.
 
@@ -424,7 +424,7 @@ He saw a battered, bloodstained, black-haired boy crawling along the ground.
 
 Idra saw the crawling boy and realized this wasn’t the upper-level corridor he’d been in a moment ago, and what had happened just before his mind went white came back to him.
 
-Weitz had been killed, Tanza had been thrown off, and right before Idra—who had been shouting incoherent nonsense because he couldn’t comprehend the thinking of a man who had jumped straight to cold-blooded murder—was about to be killed too, Schwarz had moved.
+Weitz had been killed, Tanza had been thrown off, and just as Idra—who had been shouting incoherent nonsense because he couldn’t comprehend the thinking of a man who had jumped straight to cold-blooded murder—was about to be killed too, Schwarz had moved.
 
 Shouting at the top of his lungs, Schwarz had tackled the frozen Idra and Hiain around the waist and plunged straight out through the hole in the wall opposite the side Tanza had been thrown from.
 

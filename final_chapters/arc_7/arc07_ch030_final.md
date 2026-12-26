@@ -234,7 +234,7 @@ Sitting with her knees folded and her back resting against the wall, Rem shifted
 
 “You can’t just brush me off like that!”
 
-Given the cold shoulder with zero room to gain a foothold, Subaru raised his voice. At that, Rem sharpened her gaze and said, “Please be quiet.”
+Rem was utterly unapproachable, and her curt response made Subaru raise his voice. At that, Rem sharpened her gaze and said, “Please be quiet.”
 
 Then, jerking her chin toward the girl leaning against her left shoulder,
 

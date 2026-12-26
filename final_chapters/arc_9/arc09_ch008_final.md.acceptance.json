@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch008_jp.md",
   "source_sha256": "6fa585fa7d1ca828835a7fc6e4a4e4937acb1b4b0815551c6bad50faa82d42e9",
   "final_path": "final_chapters/arc_9/arc09_ch008_final.md",
-  "output_sha256": "4ca52bfcecd43c720b0c7e31e12b0570d3a2530d035bf481b93877f652b8072b",
+  "output_sha256": "90a97df8b27da3e48855df1528e76fc3800c20274f2c68c4c5690f56ba8b51c6",
   "reference_sha256": "5ae9de7208b808187affe7adf741edac0f6d0be65d78b1e3b6b7fd9dccb105e5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -126,6 +126,23 @@
         "The trailing \"giving up on the crossing\" dangles after \"had never managed to reach\", reversing the order of giving up and failing to arrive, and \"getting all too easily through the journey\" is clumsy."
       ],
       "prior_receipt_sha256": "2df51c5168a8aaa9a349d662b836c36b1b1ecf397497b428a2a07d082fff8a6a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4ca52bfcecd43c720b0c7e31e12b0570d3a2530d035bf481b93877f652b8072b",
+      "output_sha256": "90a97df8b27da3e48855df1528e76fc3800c20274f2c68c4c5690f56ba8b51c6",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        133
+      ],
+      "findings": [
+        "\"had called it making things right and a Sparka, and had a crowd of comrades ... punch him\" gives \"it\" no antecedent and joins mismatched phrases, so the sentence is hard to parse."
+      ],
+      "prior_receipt_sha256": "ebf37bda544f6b8ab9e7b9f99c14819f5af577e1ce30b139e3916394b7db6e97"
     }
   ]
 }

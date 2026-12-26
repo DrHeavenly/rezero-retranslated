@@ -252,7 +252,7 @@ Without the slightest inkling that the real Emperor was standing right beside he
 
 —From the rear, the main camp could overlook the entirety of the battlefield and keep watch over anomalies across every sector.
 
-Serina Dracroy had arrived there to reinforce them, and it was the flying dragons she had set herself against. The one commanding them was a dragonkin who numbered among the Nine Divine Generals, Madelline Eschart.
+Serina Dracroy had arrived there to reinforce the camp, and she regarded these flying dragons as her sworn enemies. The one commanding them was a dragonkin who numbered among the Nine Divine Generals, Madelline Eschart.
 
 Ferocious and never warming up to human beings without special secret arts, the flying dragons displayed their innate savagery and dangerousness to the fullest, rampaging wildly as a grave menace to humans in this siege of the imperial capital as well.
 

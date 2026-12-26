@@ -206,7 +206,7 @@ Maybe his standards for happiness and an ordinary day had sunk, but as long as h
 
 It wasn’t much to admit, but Subaru was used to people keeping their distance or treating him like a nuisance.
 
-You did not botch your high-school debut and spend nearly two years out of place without getting used to it. Nobody had actively bullied him back then, sure, but when it came to being treated like unwelcome air, he was an old hand at it.
+It was not for nothing that he had botched his high-school debut and spent the nearly two years after it as the odd one out. Nobody had actively bullied him back then, sure, but when it came to being treated like unwelcome air, he was an old hand.
 
 Looking back on it now, his high-school classmates really had been a decent bunch of kids.
 
@@ -216,7 +216,7 @@ Even if they had treated Subaru like thin air, they never thought to go out of t
 
 Calling to mind the classmate whose face was little more than a blur by now, Subaru got the tent back to about the same state as yesterday, and in less time.
 
-Of course, since all he had done was dig a hole again after someone else had filled it overnight, his net progress for the day was deep in the red.
+Of course, since it was like having a hole he had dug filled in and then digging it all over again, his net progress for the day was deep in the red.
 
 Emilia had once told him that someone would see him working hard, even if that someone was only himself. Subaru wanted to take heart from that, but…
 
@@ -412,7 +412,7 @@ Self-centered and lacking in empathy—he was the textbook picture of an incompe
 
 Shrugging at Subaru’s single-minded insistence on checking on Rem before tending to his own crushed fingers, Todd gestured toward the dirt in front of the supply tent, where Louis was sitting curled up.
 
-Twirling the locks of blonde hair Jamal had yanked around her fingers, she was letting out a low, animal-like growl in the back of her throat.
+Twirling around her fingers the locks of blonde hair that Jamal had yanked, she was letting out a low, animal-like growl in the back of her throat.
 
 “Now that’s the face of a kid who doesn’t like taking a beating lying down. Gotta say, I like a kid with spine.”
 
@@ -464,7 +464,7 @@ Wincing inwardly that he had pried too hard, Subaru braced for a rebuke—only f
 
 “Rem…”
 
-“I thought that if I tried my hand at various tasks, something might feel familiar to my fingers. It seems that was overly wishful thinking on my part, was it not.”
+“I thought that if I tried my hand at various tasks, something might feel familiar to my fingers. But that was overly wishful thinking on my part, was it not?”
 
 Looking down at her own hands resting in her lap, Rem murmured the admission almost as if ashamed of her own hope.
 
@@ -500,7 +500,7 @@ Todd breezily cut in on the three of them at their meal, taking a seat beside Su
 
 His timing could not have been better. Grateful for the rescue from the awkward silence, Subaru looked over at the orange-haired soldier with a relieved “Oh, Todd-san.”
 
-Between pulling Jamal off him earlier and checking in on them now, Subaru felt like he owed Todd at every turn.
+Between the business with Jamal earlier and now this, Subaru was forever being rescued by this good-natured man.
 
 “Appreciate you checking up on us, really, but don’t you need to eat with your own squad?”
 
@@ -912,7 +912,7 @@ Rem sat up in her bedding and gave both men an ill-tempered glare.
 
 It probably wasn’t just that she’d woken up in a bad mood. She was upset because the two men had interrupted her dreams with their dance steps.
 
-Giving a small shake of her head with an exasperated “Honestly…”, Rem paused—and then twitched her nose.
+Then Rem gave her head a small shake and muttered an exasperated “Honestly…”
 
 “——? Do you not smell something strange?”
 
@@ -1016,7 +1016,7 @@ Her words were probably sincere: Rem understood that Subaru had not deliberately
 
 Faced with what had actually happened before their eyes, that comfort was far too slight—
 
-“…It seems that child has woken up, you know.”
+“…It seems that child has woken up.”
 
 Rem looked away from Subaru, looked away from the burning forest, then turned to Louis inside the tent as though looking away from everything she didn’t want to see.
 
@@ -1046,7 +1046,7 @@ The Sin Archbishop started making a racket the instant she woke, but Subaru had 
 
 “—Hk, shut up already! Things are bad enough right now! I don’t have time to deal with”
 
-*You,* he was about to yell at Louis over her screams. Then he frowned.
+*—you,* he was about to yell at Louis over her screams. Then he frowned.
 
 Rem was sitting on the ground, holding the thrashing Louis from behind. Her expression had changed completely once again.
 

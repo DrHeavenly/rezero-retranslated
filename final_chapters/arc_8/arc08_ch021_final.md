@@ -200,7 +200,7 @@ The small beastman collapsed limply onto the floor and immediately began letting
 
 Looking down at Groovy Gamlet of the Nine Divine Generals, one of the pinnacles of martial might in the Vollachian Empire, the flushed-faced Rowan Segmunt tilted his head.
 
-Given the terms just offered, Groovy didn’t seem the sort of man to go back on his word by claiming it was merely a verbal promise.
+As for the terms just offered, Groovy didn’t seem the sort of man to go back on them by claiming they were merely a verbal promise.
 
 They were terms well worth considering. Of course, if he were thinking of staying on the run, all he had to do was pierce the sleeping Groovy’s heart right here and continue his life as a fugitive.
 

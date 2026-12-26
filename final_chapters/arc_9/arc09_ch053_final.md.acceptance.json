@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch053_jp.md",
   "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
   "final_path": "final_chapters/arc_9/arc09_ch053_final.md",
-  "output_sha256": "52f0361a88e1004cf06410b1016500a280de0e32dfb82356466bd59491cf3f8d",
+  "output_sha256": "f6bea72fd4fa72a09affe19433126023523c4747416b16b40ae8c20ad6d1c2c5",
   "reference_sha256": "274dda486eff51b67dda70e326407114ad102a878f8bf05996062d674320df50",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -135,6 +135,25 @@
         "The fronted object makes \"the boulder drop Emilia evaded too\" misread as a relative clause, and \"second rehash\" miscounts 二番煎じ, which means this barrage is itself the rehash of the boulder drop."
       ],
       "prior_receipt_sha256": "50fe6360bb00d64bf40fe869201425e7f3f6647cec7fd1b02cc36e1bb25a0cc1"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "52f0361a88e1004cf06410b1016500a280de0e32dfb82356466bd59491cf3f8d",
+      "output_sha256": "f6bea72fd4fa72a09affe19433126023523c4747416b16b40ae8c20ad6d1c2c5",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        179,
+        233
+      ],
+      "findings": [
+        "\"Addressing her the usual way, as Aldebaran\" reads as if he called her \"Aldebaran\", when アルデバランとして means he spoke in his role as Aldebaran.",
+        "\"Piled deranged behavior and unhinged ranting upon itself\" stumbles, because the singular \"itself\" has no clear referent and seems to point at the Archbishop."
+      ],
+      "prior_receipt_sha256": "f57a8c7a1218c1a2efa617a1d97756dd12e928b5ec2e8ab62b0c9afcf6748ebe"
     }
   ]
 }

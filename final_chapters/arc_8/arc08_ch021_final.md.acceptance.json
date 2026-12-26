@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch021_jp.md",
   "source_sha256": "99392d48b7b6f5ff758a1bf631a17a602ccca1cb7259e203792b7d5a78e3b9c7",
   "final_path": "final_chapters/arc_8/arc08_ch021_final.md",
-  "output_sha256": "70a0f6cedc0329d1409b17ede2198c1344845a0f25d513e880c77732b7e90965",
+  "output_sha256": "26edf10c6c0b576ad294ff2b00ef14daf9c710a2ef76530b6d059501f121581e",
   "reference_sha256": "59c3f76f14956709df6874a7b6e232c570d274d2cdef9a9905fcfb243db62cd3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -144,6 +144,23 @@
         "Abel states as fact that Groovy is one of the lights Ubilluk spoke of (光の一つ、グルービー・ガムレット), with なら only marking the topic, but the English \"If one of the lights … is\" makes that identification doubtful."
       ],
       "prior_receipt_sha256": "01c16d585d4b545ab4a70b943b1f746f93f170f4e39015c110cb2f3afa726b7e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "70a0f6cedc0329d1409b17ede2198c1344845a0f25d513e880c77732b7e90965",
+      "output_sha256": "26edf10c6c0b576ad294ff2b00ef14daf9c710a2ef76530b6d059501f121581e",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        101
+      ],
+      "findings": [
+        "\"Given the terms just offered\" makes the terms the reason for judging Groovy trustworthy, but in the Japanese the terms are the topic, the thing he would not go back on."
+      ],
+      "prior_receipt_sha256": "5c3b65c5221a80c35b9a8e79a84aca50011433fab1ad26efe00770f2e944f694"
     }
   ]
 }

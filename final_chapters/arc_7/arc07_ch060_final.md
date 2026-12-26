@@ -232,7 +232,7 @@ Looking at Medium as she bowed her head with a pained expression, Al fiddled wit
 
 “Nah, that road didn’t exist. —I tried it every which way, and it still didn’t work.”
 
-Al’s dejected words truly didn’t make any sense to Medium. Yet if asked whether they offered no comfort, that would be a lie.
+Al’s dejected words truly didn’t make any sense to Medium. Yet to say they offered no comfort would be a lie.
 
 She could tell Al had said it for her sake, trying to make her feel better. And that really did comfort her.
 

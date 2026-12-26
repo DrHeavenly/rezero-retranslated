@@ -180,7 +180,7 @@ Seeing Subaru and the others recognize as much, Todd raised both hands and gave 
 
 “See? No hostility. Besides, neither of us has time to waste glaring each other down, right?”
 
-“…The missus, I think we ought to have a constructive conversation here too. What do you say?”
+“…Missus, I too think we ought to have a constructive conversation here. What do you say?”
 
 “————”
 

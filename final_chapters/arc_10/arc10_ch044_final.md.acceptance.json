@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch044_jp.md",
   "source_sha256": "1d776d956e8728af93dd4aada1fa5807043628cb53b6f5e00fe9b24f34b747f6",
   "final_path": "final_chapters/arc_10/arc10_ch044_final.md",
-  "output_sha256": "4efd61becbf00daa47316747707d34d452fb42c1ddfab80ac78f04c68ebe24be",
+  "output_sha256": "7073055471c40c301dbdc019ae03874d1466c407c1896a67a5de2e502b4b7a14",
   "reference_sha256": "e8bf74e330be44d2095d7f77aa81aa6819b7ef27eda750fabfa44cc7ae32fe8b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,23 @@
         "\"Carved into her forbidding contact\" misreads at first as \"her forbidding contact\", so the reader has to backtrack."
       ],
       "prior_receipt_sha256": "25aaa4f9d3e03d6c927a15d9da21dcd24744a31c72552f7583188b749450d071"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4efd61becbf00daa47316747707d34d452fb42c1ddfab80ac78f04c68ebe24be",
+      "output_sha256": "7073055471c40c301dbdc019ae03874d1466c407c1896a67a5de2e502b4b7a14",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        122
+      ],
+      "findings": [
+        "The speaker is addressing Subaru, but the English calls him \"Subaru-kun\" in the third person and then switches to \"you\", so \"you\" seems to be someone else."
+      ],
+      "prior_receipt_sha256": "22e8aebebdad53e8a94c8afdb76c06524dfcc8238b8af48ae9885dd43031c0ef"
     }
   ]
 }

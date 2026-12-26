@@ -310,13 +310,13 @@ Rowan Segmunt, by contrast, was a man who had been chosen over and over for thin
 
 Rowan had a cherished dream. He had something he had never stopped seeking. He had a prayer he had never stopped thirsting for.
 
-To reach the Heavenly Sword, he had endured every hardship, carried out every necessary deed, and burned with a starvation to achieve it no matter what demon or monster people called him.
+He had a hunger: to reach the Heavenly Sword, he would endure every hardship, carry out every necessary deed, and see it through, no matter what demon or monster people reviled him as.
 
 There was not a shred of falsehood or deceit in that wish. Compromise and resignation were wholly foreign to him.
 
 Never once had he been insincere toward the sword and craft he sought to master, nor had he ever neglected his training.
 
-Simply, Rowan Segmunt had never met them.
+It was just that there were people Rowan Segmunt had never met.
 
 He had never met a worthy rival with whom to sharpen one another, never met a formidable foe who forced him to push beyond his limits, never met a beloved who could lift him to heights unattainable alone.
 

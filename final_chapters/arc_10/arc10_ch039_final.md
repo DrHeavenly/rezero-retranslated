@@ -120,7 +120,7 @@ In any case, both how the castle had taken flight and the worries about flying i
 
 Now, for the rest—
 
-“If we’ve got a bit of time right now, I want to explain what happened down there, and… Beako, is there a room where Crusch-san can rest?”
+“If we’ve got a bit of time right now, I want to explain what happened, and… Beako, is there a room where Crusch-san can rest?”
 
 “There should probably be a guest room that hasn’t been ransacked, in fact. I shall show you the way, I suppose.”
 

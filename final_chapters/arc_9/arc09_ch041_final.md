@@ -54,7 +54,7 @@ The sound of creaking air struck their eardrums, and their reflexive move to bra
 
 In the next instant, crimson flames washed back over the forest that had just begun to mist over in white.
 
-With an expansion of flame that seemed to blanket their entire field of vision, it subdued by sheer force the freezing the Divine Dragon had aimed for with his dense fog, melting the ice at once and even drying their soaked bodies in an instant.
+With an expansion that seemed to blanket everyone’s entire field of vision, the flames forcibly crushed the Divine Dragon’s attempt to freeze the group with his dense fog, melting the ice at once and even drying their soaked bodies in an instant.
 
 The one who had done it—standing at the center of the group with a single finger raised, thwarting the Divine Dragon’s ploy with one incantation—was an extraordinary mage with the worst of personalities but the finest skill in the kingdom: Roswaal L. Mathers.
 
@@ -70,7 +70,7 @@ And into that opening—
 
 That quiet, impeccably proper voice was accompanied by an unimaginable blow.
 
-Leaping with a light spring off the ground, Clind swung his long leg and delivered a ferocious kick straight across the side of the motionless Dragon’s face. The force of that kick was like a cannonball’s, no less than even Garfiel’s, and the Dragon, knocked off balance, planted a hand on the ground as a cloud of dust billowed up.
+Leaping with a light spring off the ground, Clind swung his long leg and delivered a ferocious kick straight across the side of the motionless Dragon’s face. The force of that kick was like a cannonball’s, a match even for Garfiel’s, and the Dragon, knocked off balance, planted a hand on the ground as a cloud of dust billowed up.
 
 The Divine Dragon’s opening move had been shut down head-on by the duo of Roswaal and Clind.
 
@@ -332,7 +332,7 @@ Because—
 
 “Any further words would be uncouth. Unnecessary.”
 
-As the usurper tried to put the rest into words, Clind cut him off head-on.
+Even as the usurper tried to go on explaining himself, Clind cut him off head-on.
 
 No matter who else it might be, no one held more right to silence the usurper than Clind. None was more fitting than the true owner of the dragon husk the usurper had stolen.
 
@@ -348,4 +348,4 @@ How long had it been since he last followed that custom and stepped onto the sta
 
 In that instant, the two bound to the Divine Dragon lunged into motion, and the arrayed magic unleashed its might.
 
-With a cataclysmic shockwave and destruction as its cue, the battle of those who knew four hundred years began.
+With a cataclysmic shockwave and destruction as its cue, the battle of those who knew the past four hundred years began.

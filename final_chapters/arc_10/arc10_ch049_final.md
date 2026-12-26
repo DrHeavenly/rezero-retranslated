@@ -366,7 +366,7 @@ Wiping his liege’s tears away, Heinkel wore an awkward look as he spoke.
 
 “I was the one who cut down that girl rampaging on the bridge. …Buried her body at the foot of the bridge.”
 
-Dandon’s eyes dropped toward Heinkel’s waist. Realizing he was looking at the sword belted there, Subaru lost his voice as well.
+Dandon’s eyes dropped toward Heinkel’s waist. Realizing he was looking at the sword belted there, Subaru, too, was lost for words.
 
 Dandon stared once, long and hard, at the blade that showed no sign of being drawn, before finally lifting his face.
 

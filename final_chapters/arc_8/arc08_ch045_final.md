@@ -360,7 +360,7 @@ Affecting a sing-song cadence, wearing a feigned smile, dancing along the border
 
 “—At last. At last, I have been granted the chance to see you once more.”
 
-Her voice carrying a joy she could not fully hide, the deer-antlered girl in a kimono arrived bringing snow in her wake, rushing to the crisis of the precious person she had longed to reunite with.
+Her voice carrying a joy she could not fully hide, the deer-antlered girl in a kimono arrived bringing snow in her wake, just when the precious person she had longed to reunite with was in dire straits.
 
 “I’m not letting you go off anywhere on your own anymore. Talk to me properly, Bal-nii.”
 

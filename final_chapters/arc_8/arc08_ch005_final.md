@@ -634,7 +634,7 @@ Those sacks had been torn open, sending massive clouds of dust billowing through
 
 The powder-covered monster took in the state of the room just as the voice came from behind it. It turned and saw a small, bright-red figure.
 
-It was one of the two fleeing targets—no, at some point, there had only been one target running. The smaller one, who had separated from the larger and vanished from sight, was standing right there.
+It was one of the two fleeing targets—no, at some point, the fleeing targets had dwindled to just one. The smaller one, who had separated from the larger and vanished from sight, was standing right there.
 
 And then—
 

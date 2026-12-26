@@ -68,7 +68,7 @@ But just before that hand hid his expression completely, Emilia saw it quite cle
 
 “Just as the half-devil says, it is an unpleasant tale. Opportunists jumping aboard the bandwagon to suit themselves.”
 
-Watching Abel hide his expression, Emilia murmured that, and Priscilla nodded in agreement.
+Priscilla nodded in agreement with Emilia, who had murmured her remark while watching Abel hide his expression.
 
 Shrugging the pale shoulders she had declared she would never cover with a coat no matter how cold it got, Priscilla went on,
 

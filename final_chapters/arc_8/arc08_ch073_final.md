@@ -404,7 +404,7 @@ Before Vincent and the others, grinding their teeth at the jolt of it, a new cha
 
 “————”
 
-Moguro Hagane was a Metia—the very symbol of the Vollachian Empire known as the Crystal Palace.
+Moguro Hagane was the Metia known as the Crystal Palace, the very symbol of the Vollachian Empire.
 
 The magic core, which served as both the Metia’s control unit and its power source, had been dismantled, and the runaway core’s detonation had run its course far off in the sky to which it had been carried.
 

@@ -240,7 +240,7 @@ And judging by her next words, she knew it herself from facing the mirror every 
 
 *“—. Once again, I’m truly sorry. Black Hound meddling with you like that was because of our own misstep, and because he was looking out for me.”*
 
-“Feels like I’m getting painted as some selfish, self-centered jerk here, kuhahahaha!”
+“Kinda feels like somebody’s saying some pretty presumptuous, self-centered stuff about me here, kuhahahaha!”
 
 While White Sheep apologized for her comrade’s blunder, the masked Black Hound turned a blank face to it all, in the most literal sense.
 

@@ -442,7 +442,7 @@ One after another, more giant-tree cannonballs—just as big as the last one, or
 
 “You son of a bitch!!”
 
-Right after his curse, several more flowers of fire bloomed in the sky—and the ones he missed tore straight through their formation.
+Right after his curse, several more flowers of fire bloomed in the sky—and what got past him blew their formation apart.
 
 Watching several roughnecks get blown back by the shockwave out of the corner of his eye, Lachins clicked his tongue with a “Tch” and pointed his knife back at the woods.
 
@@ -626,7 +626,7 @@ And Yae’s technique was a blessing in another way, too.
 
 “Hey, what’re we doin’ with these guys? …We killin’ ’em all?”
 
-Before he could even explain that other perk, Heinkel voiced the question.
+Before Aldebaran could even explain that other perk, Heinkel voiced the question.
 
 Unlike Aldebaran and Yae, who had taken to the air on the threads, Heinkel had remained on the ground, wearing a grimace as he looked over Lachins and the others trapped in the steel threads.
 

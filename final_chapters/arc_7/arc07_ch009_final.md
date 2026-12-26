@@ -222,7 +222,7 @@ He wanted to writhe, rub his gouged shoulder, hold it—do something, anything, 
 
 Subaru writhed in agony, screaming again and again. Hearing those extraordinary cries, a rough-looking man with an eyepatch came hurrying over in alarm: Jamal.
 
-Jamal, who had been the one kicking and beating Subaru only moments earlier, stared wide-eyed at him, a knife sprouting from his right shoulder as he kept screaming as though he were coughing up blood.
+Jamal, who had been the one kicking and beating Subaru only moments earlier, stared wide-eyed at the sight of Subaru with a knife sprouting from his right shoulder, screaming on and on as though he were coughing up blood.
 
 And—
 

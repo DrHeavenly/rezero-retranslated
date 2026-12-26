@@ -94,7 +94,7 @@ There was no need to overpraise those deeds, nor any need to turn away from the 
 
 “Well, for an old geezer without much time left, watching decent youngsters keel over one after another hits pretty hard, so I’m glad you lot pulled through.”
 
-“…Never mind me, whether you can even say that guy pulled through is shitty doubtful.”
+“…Never mind me, whether you can even say that guy pulled through is doubtful as shit.”
 
 “By ‘that guy,’ ya mean…”
 

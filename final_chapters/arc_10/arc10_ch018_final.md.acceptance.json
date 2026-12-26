@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch018_jp.md",
   "source_sha256": "72ce19f60cb60f326b0094ae288a97c8be2121b2a2830009c598f9dc02a6419b",
   "final_path": "final_chapters/arc_10/arc10_ch018_final.md",
-  "output_sha256": "bf7434c38e50da379c77bf5799b7595999ad7c3ec6ff07bd65396e9e8af79d8e",
+  "output_sha256": "dfa77a662164ad17e454b977ab818ec3577bbd3f0ec52fdd9490a40a4aeb1adc",
   "reference_sha256": "7900d15b8daba1f55707f8c438c3e2b12f1f158e9ea0764223729ca365b3f01e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -176,6 +176,25 @@
         "\"Eyes… declared it\" makes the eyes declare the astonishment, but 告げる means Wilhelm speaks to the astonished man, and \"it\" has no sensible referent."
       ],
       "prior_receipt_sha256": "f5f0534edcf65ebbab2e102e71b9dcdfdccd74086fa7b7160c0695144456670c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bf7434c38e50da379c77bf5799b7595999ad7c3ec6ff07bd65396e9e8af79d8e",
+      "output_sha256": "dfa77a662164ad17e454b977ab818ec3577bbd3f0ec52fdd9490a40a4aeb1adc",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        50,
+        205
+      ],
+      "findings": [
+        "\"Batting the light aside from directly across its path\" is garbled; 真横から means the scabbard struck the light squarely from the side.",
+        "\"If it is me, I can manage that\" is a stilted literal calque of 僕ならば、それができる and does not read as natural English."
+      ],
+      "prior_receipt_sha256": "9a053d0e3215aeaa57f50a4fe3daf88a07e462dfce688f0e5b74cd5c8862ad15"
     }
   ]
 }

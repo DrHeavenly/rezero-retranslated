@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch040_jp.md",
   "source_sha256": "b1bc56b9ecb5e69a0f7ee22ac2ec1c931663ac154ca6728c6421ecc18b5b9b47",
   "final_path": "final_chapters/arc_10/arc10_ch040_final.md",
-  "output_sha256": "abcdca0574bbdd52d108bc9a075fc748651da04e26e80c76350f345fa6b6a1de",
+  "output_sha256": "80ac7495b061464b9453bfb00f40b2c83d968c60725d11cf2d536421be5f1efb",
   "reference_sha256": "7069e2483a427e41e5b9223de15a7497e8d80600e4da3b2d3bd14ca5b7418fe7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,25 @@
         "\"Aboard\" treats the castle as a vehicle; 乗り込んでない here means the other Six Tongues haven't come into the castle."
       ],
       "prior_receipt_sha256": "938c4d7e8cba1612da740b319dad6d670f98329ee358cdb67280766b713d4534"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "abcdca0574bbdd52d108bc9a075fc748651da04e26e80c76350f345fa6b6a1de",
+      "output_sha256": "80ac7495b061464b9453bfb00f40b2c83d968c60725d11cf2d536421be5f1efb",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        87,
+        99
+      ],
+      "findings": [
+        "The Japanese is only そこには――、 (“There—”), so “set in the middle” is added.",
+        "“just the fit” is not idiomatic English, so the reader stumbles on the rendering of ちょうどいい."
+      ],
+      "prior_receipt_sha256": "6db170adbd4c6c30b863abe1357ece80a9a1752c9c08dd3a3bde82014ddc3054"
     }
   ]
 }

@@ -482,7 +482,7 @@ And besides—
 
 Raising her voice, Emilia swung a greatsword of ice down from high above her; Al held a stone sword over his head to catch it—and someone clung tight to both of Al’s legs and his waist.
 
-As Al gasped, the ones grappling onto his body were the owners of arms of ice—her ice soldiers.
+Al gasped. The arms locked around his body were made of ice—they belonged to her ice soldiers.
 
 Seeing the ice soldiers Emilia relied on, modeled after Subaru, Al gritted his teeth. “The absolute worst…!”
 

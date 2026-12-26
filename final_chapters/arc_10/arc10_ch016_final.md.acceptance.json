@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch016_jp.md",
   "source_sha256": "1dd89eec42c668c772b051690aee955d2880a28fdb8ab1ebab24322216396d61",
   "final_path": "final_chapters/arc_10/arc10_ch016_final.md",
-  "output_sha256": "2cc90cd41e6697649b00f047c7f351f1e32d2f92ecdc996fc955567f6fe807ed",
+  "output_sha256": "68b25554e2894aaf20c49d774303b553e01bcfa43791e844ae2b0ef7c40d2ec5",
   "reference_sha256": "a01b1e759515fcd2fd7a24219080d65f728af98a053558369732b1576a20a675",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,26 @@
       "prior_run": "translations/work/arc10-ch016-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2cc90cd41e6697649b00f047c7f351f1e32d2f92ecdc996fc955567f6fe807ed",
+      "output_sha256": "68b25554e2894aaf20c49d774303b553e01bcfa43791e844ae2b0ef7c40d2ec5",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        116,
+        314
+      ],
+      "findings": [
+        "Marcos is answering Emilia directly, and エミリア様 is polite address to her, but \"accompany her,\" \"her escort\" and \"her personal care\" speak of her as if she were someone else.",
+        "The opening \"With the ground he had naturally assumed to be safe violated\" runs \"safe violated\" together, so the reader has to go back and reparse it."
+      ],
+      "prior_receipt_sha256": "1f9b5b7d3072663524baa0fafb9635e09eae3223b28bb09a7861b13880958351"
+    }
+  ]
 }

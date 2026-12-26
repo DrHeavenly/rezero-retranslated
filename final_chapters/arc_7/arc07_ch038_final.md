@@ -382,7 +382,7 @@ As Olbart kept taking the story off on tangents, Vincent steered him briskly bac
 
 Hearing Olbart’s account, Vincent’s interest turned squarely toward Al for the very first time.
 
-While it was hard to tell whether the needle had swung toward favor or hostility, at the very least it sounded like a past service substantial enough to keep them from being cut down on the spot for insolence.
+While it was hard to tell whether the needle had swung toward favor or hostility, at the very least Al’s work back then seemed to have been good enough to keep them from being cut down on the spot for insolence.
 
 Seizing upon that opening, Al took a step forward to line up shoulder to shoulder with Subaru,
 
@@ -400,7 +400,7 @@ With brazen fearlessness, Al was demanding a reward eight years after the fact f
 
 The fake Emperor—Vincent—had heard Subaru’s declaration of war and chosen to spare them immediate execution. He had both a reason and the resolve to conduct himself as the Emperor of Vollachia.
 
-And if the real Abel’s words were true, part of the Emperor’s creed was that *merit must be rewarded and wrongdoing must be punished*.
+And if Abel’s words were true, part of the Emperor’s creed was that *merit must be rewarded and wrongdoing must be punished*.
 
 In which case—
 

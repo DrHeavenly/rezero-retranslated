@@ -112,7 +112,7 @@ At any rate—
 
 “This is the first I have heard of anchoring the Boulder, and of the term *sacred ground*. I imagine it is a turn of phrase unique to Vollachia, but what does it mean?”
 
-“Put simply, the Boulder is the Great Spirit governing the earth attribute. Consequently, whatever land it makes its bed naturally comes under the protection of that trait. In addition to yielding richly fertile soil, it also aids in the convalescence of those who live upon that land.”
+“Put simply, the Boulder is the Great Spirit governing the earth affinity. Consequently, whatever land it makes its bed naturally comes under the protection of that trait. In addition to yielding richly fertile soil, it also aids in the convalescence of those who live upon that land.”
 
 “…I see. That is a far more vital role than I thought.”
 

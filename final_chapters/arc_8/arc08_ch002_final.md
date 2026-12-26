@@ -74,7 +74,7 @@ Charging straight at the wall ahead of her, the girl, Tanza, continued.
 
 “I am not a tool for Schwarz-sama to break down walls with.”
 
-The instant she made that declaration, Tanza’s platform sole slammed squarely into the mansion wall—caving in, punching through, and collapsing a barrier that had likely been inscribed with earth-attribute Divine Protection and should have been stronger for it.
+The instant she made that declaration, Tanza’s platform sole slammed squarely into the mansion wall—caving in, punching through, and collapsing a barrier that had likely been inscribed with earth-affinity Divine Protection and should have been stronger for it.
 
 Trailing a thunderous roar and a blast of wind, the girl’s small silhouette shot through to the other side of the wall. Diving headlong into the billowing plume of dust, the windhorse carrying Beatrice and the others bounded onto the estate grounds.
 
@@ -162,7 +162,7 @@ What an outrageous misunderstanding! Lying about sleeping Rem’s personality wo
 
 At Subaru’s defense, Beatrice turned silently back toward Rem.
 
-“You do not remember Betty either, you know?”
+“You do not remember Betty either, do you?”
 
 “…No, I believe this is the first time we have met.”
 

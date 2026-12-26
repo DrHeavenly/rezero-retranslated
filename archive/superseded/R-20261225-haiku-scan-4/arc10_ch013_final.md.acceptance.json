@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:32:16.862469+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch013_jp.md",
+  "source_sha256": "3c2d25ca850db8bf4cdf62937d68238e9144c706a168b5344a4ad39fdfb5c0c1",
+  "final_path": "final_chapters/arc_10/arc10_ch013_final.md",
+  "output_sha256": "5e790d93c87afda05d37acd8ffc0445cb55e38b1991bab7e1b118873e849e9e7",
+  "reference_sha256": "261be35326ac9354f01f32f1a5c5c4d47472797b7f60b6cec32ee47b4993919c",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch013",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "d10bb14e419a350a36d2de00936a2c607f71a7416c5ab2b9c69227a3ea8521c5",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_b2f6e6146cd8afb5",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T19:09:19.734582+00:00",
+      "source_sha256": "3c2d25ca850db8bf4cdf62937d68238e9144c706a168b5344a4ad39fdfb5c0c1",
+      "reference_sha256": "5868935ccceb9eb8bf12523a67c6889d08bb99c6754f86bfb3db71e7728ab807",
+      "output_sha256": "b0e59460f283f5e43446b3e5b9a888ecf4722ac058f3288d4544ef0efa5d477b",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-bf9991af",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:32:08.354370+00:00",
+      "source_sha256": "3c2d25ca850db8bf4cdf62937d68238e9144c706a168b5344a4ad39fdfb5c0c1",
+      "reference_sha256": "261be35326ac9354f01f32f1a5c5c4d47472797b7f60b6cec32ee47b4993919c",
+      "draft_sha256": "34e5c8121deb05cc1ff8ba467097e06edfeac46e6db18ea302cf8e80763bb953",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "b42bede33ec7c8025065b50028f67741b0f4c66511b97c1ec7f2070031dac69b",
+      "report_sha256": "470997e15eefd95940b88798cc0be8ad89c7e59a5426f2a8c90b02f18a6e407d",
+      "changes_reported": 55,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "34e5c8121deb05cc1ff8ba467097e06edfeac46e6db18ea302cf8e80763bb953",
+      "prior_receipt_sha256": "7030930423b090882ef64c80ea8fd4f72362cc8213ed4198207b356a5f967451",
+      "prior_run": "translations/work/arc10-ch013-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b42bede33ec7c8025065b50028f67741b0f4c66511b97c1ec7f2070031dac69b",
+      "output_sha256": "00151b375738d687d3cc15ed005a4593fd326dbab2382653ea56bd011222f19b",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        3,
+        10,
+        18,
+        22,
+        35,
+        51,
+        82,
+        117,
+        119,
+        129,
+        149,
+        155,
+        165,
+        178,
+        187,
+        210,
+        215,
+        227,
+        260,
+        263
+      ],
+      "findings": [
+        "space before a dash that opens a sentence"
+      ],
+      "prior_receipt_sha256": "6dd5645affb734acf94ab99b38e70b710880483e90925a0d9e88a826f34c44e8"
+    },
+    {
+      "run": "R-20261225-reader-test",
+      "applied_utc": "2026-12-25T19:50:13.172467+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: six-chapter reader test; confirmed findings applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "00151b375738d687d3cc15ed005a4593fd326dbab2382653ea56bd011222f19b",
+      "output_sha256": "5e790d93c87afda05d37acd8ffc0445cb55e38b1991bab7e1b118873e849e9e7",
+      "edits_sha256": "394c5c053723aa49012857c14a613fbef0ec6e58faeda9cacb589b8d73b186a8",
+      "blocks": [
+        34,
+        35,
+        126,
+        224
+      ],
+      "findings": [
+        "clumsy sentence",
+        "誤解 is a noun echo"
+      ],
+      "prior_receipt_sha256": "d56413bfe55da4e75c991f25d14bc3dec2a6dd33c1f007dbfa916eb9f65c38d7"
+    }
+  ]
+}

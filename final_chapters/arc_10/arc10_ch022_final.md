@@ -336,7 +336,7 @@ Surely it was because everyone in this room had crossed paths with Subaru in one
 
 “…We’re putting a heavy burden on Beatrice-chan.”
 
-Now that Beatrice was likely the only one at Subaru’s side, she was the entire camp’s sole hope of serving as a safety net for him—or so Otto and the others were thinking when Wilhelm stepped forward with a quiet, “No.”
+Now that Beatrice was likely the only one at Subaru’s side, she was the entire camp’s sole hope, the one person who could serve as a safety net for him—or so Otto and the others were thinking when Wilhelm stepped forward with a “No.”
 
 Stopping before the downcast Rem, he set a gentle hand upon her shoulder.
 
@@ -502,7 +502,7 @@ Looking down, he saw that the handkerchief wrapped around the burn he’d taken 
 
 Lightly rolling his wrist and giving his arm a swing, he felt completely back in top form.
 
-Even accounting for their mana shortage, for someone to heal a burn that even Beatrice’s power had barely managed first aid on meant Russell’s subordinates were a seriously capable bunch.
+Granted, they had been short on mana, but even Beatrice’s power had barely managed first aid on that burn. For them to heal it this well, Russell’s subordinates had to be a seriously capable bunch.
 
 If Crusch or Lachins had any injuries, those had surely been healed as well.
 

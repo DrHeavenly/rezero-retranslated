@@ -118,7 +118,7 @@ Faced with Rem’s refusal to budge an inch even after seeing the result, Subaru
 
 “I knew it. I really do need false eyelashes, don’t I…? I managed to put together a wig by borrowing some black hair from the ladies of Shudraq, but still…”
 
-“I am not critiquing your makeup. I think the cosmetics and the wig are remarkably well done. However, there is no reason whatsoever for you to keep speaking like a lady while we are in here.”
+“I am not critiquing your makeup. I think the cosmetics and the wig are remarkably well done. However, there is no reason whatsoever for you to keep speaking like a lady forever.”
 
 “That’s true, but… it’s the mindset that matters, is it not? If I don’t pay attention to it all the time, who knows where the disguise might fall apart? Besides…”
 
@@ -152,7 +152,7 @@ Once Subaru had set that direction for the troupe’s visual concept, doing Tari
 
 “Indeed—what a darling little sister she is.”
 
-As Subaru leaned in close to whisper behind his hand, Mizelda’s cheeks relaxed into a fond grin. Flustered beyond measure by the two of them ganging up on her, Taritta could only duck her head as a blush crept across her cheeks.
+As Subaru leaned in close to whisper to Mizelda, her cheeks relaxed into a fond grin. Flustered beyond measure by the two of them, Taritta could only duck her head as a faint blush crept across her cheeks.
 
 While a blush was normally hard to spot against brown skin, the makeup around her eyes and lips made the faint pink in her cheeks stand out, so the lovely change was plain to see—
 
@@ -246,7 +246,7 @@ Subaru’s very sense of self as Natsumi Schwarz would not have allowed it.
 
 “Indeed. In my position it is prudent to have many ways of protecting oneself.”
 
-Watching the stunning beauty fold her arms across her chest in a distinctly un-ladylike pose, Subaru pursed his lips.
+Subaru pursed his lips at the stunning beauty folding her arms across her chest without a trace of charm—the manner not of Bianca, but of Abel.
 
 What Abel casually referred to as his boyhood was probably the cutthroat struggle he had survived as an imperial candidate before ascending the throne.
 
@@ -384,7 +384,7 @@ Looking up, Subaru saw a burly, bald-headed guard beckoning them forward. The pa
 
 Raising an eyebrow at the novelty, the gate guard turned his gaze to the party behind Subaru as well.
 
-Flora, carrying a stringed instrument slung over her shoulder, gave a sunny wave; Taritta, carrying their travel packs, offered a quiet bow; and Kuna held a sun parasol open over the figure at the center of their formation—whose face remained hidden behind a sheer silk veil.
+Flora, carrying an instrument slung over her shoulder, gave a wave; Taritta, carrying their packs, offered a bow; and Kuna held a parasol over the person beside her—whose face was covered by a veil that let not even a hint of expression show.
 
 The guard seemed impressed by the striking air the group presented.
 
@@ -418,7 +418,7 @@ Well then, Subaru couldn’t pass up the chance to make use of that.
 
 “You said it, miss!”
 
-Evidently having plenty of pent-up frustration of his own on the subject, the municipal guard leaned forward across the table.
+Evidently having plenty of pent-up frustration on the subject, the guard leaned forward at Subaru’s words.
 
 To an outsider, a city guard and an army soldier might be hard to tell apart, but their positions were different. City guards served the city itself. Soldiers served the country—in this case, the Empire. Their chains of command were fundamentally different.
 
@@ -494,7 +494,7 @@ And even that finishing touch was enough to sharpen its fatal allure still furth
 
 “…Ah! Y-yeah, of course! You ladies ain’t carrying any suspicious baggage anyway…”
 
-Lightly tapped on the shoulder by Subaru’s fingertip, the guard snapped out of his trance and stammered his approval. Pressing a hand to his breastplate as if to check that his heart was still beating, he breathed and surveyed the troupe.
+Lightly tapped on the shoulder by Subaru’s fingertip, the guard snapped out of his trance and stammered his approval. Then he pressed a hand to his chest and looked over the troupe, breathing as if to check that his heart was still beating.
 
 Then, looking away with a conscious effort to avoid being spellbound by that beauty—
 
@@ -572,7 +572,7 @@ Beside the flustered Taritta, Kuna muttered her commentary in her usual flat dea
 
 “Because we’re beautiful, of course!”
 
-Subaru and Flop nodded in synchronized confidence.
+Flop and Subaru both nodded deeply in agreement.
 
 Taritta stared back at that answer in utter bewilderment: “Beau… tiful…?”
 
@@ -790,7 +790,7 @@ To keep Bianca’s mystique, she hardly appeared in public except to dance, natu
 
 Since Bianca—Abel—could not produce a woman’s voice, that had been the plan for Natsumi—Subaru—and Flora—Flop—from the start.
 
-“Though I have to say, it’s a minor miracle nobody’s suspected Flora yet when you haven’t changed the pitch of your voice at all.”
+“Though I have to say, it’s a minor miracle nobody’s suspected you yet, Flora, when you haven’t changed the pitch of your voice at all.”
 
 “Hahaha, I don’t have any special skills like yours, Miss Natsumi! Still, my little sister and I have been traveling together all this time, just the two of us. Maybe some of her habits rubbed off on me and made me come across as more feminine.”
 
@@ -836,7 +836,7 @@ As ever, he wouldn’t even blink both eyes at once. It was not as though anyone
 
 “——. You, of all people, ask *me* that?”
 
-When Abel shot that frank question back with a furrowed brow, Subaru blinked.
+Abel furrowed his brow as he shot that back at Subaru, who had frankly told him what he thought.
 
 He could not follow what Abel meant. Surely Abel’s way of life was suffocating, and Subaru’s simply was not.
 
@@ -950,7 +950,7 @@ Then, still gripping Abel’s chin, Jamal turned back toward the room:
 
 “Damn right—quite the honor for a pack of wandering performers to be summoned by an Imperial Second General, eh?”
 
-*—Got him!* Subaru pumped a silent fist inside her chest.
+*—Got him!* Subaru mentally clenched a fist.
 
 Jamal’s self-important announcement cut right through the irreverence of the scene, sending a jolt of surprise and delight through Subaru.
 
@@ -990,7 +990,7 @@ Taritta and Kuna, who had been closest to danger, were actual women, so their la
 
 “Take your time, ladies!”
 
-The humiliation of having to pack their gear and change under Jamal’s openly leering gaze was not easy to swallow.
+The humiliation of having to tidy up the room while Jamal openly watched them pack their clothes and belongings was not easy to swallow.
 
 Still—
 
@@ -1026,7 +1026,7 @@ Which was precisely why—
 
 Even to an amateur’s eye, there was nothing that looked like military equipment at city hall.
 
-Designed as a municipal administrative building in peacetime, it naturally had no defense installations. Still, with what were thought to be at least three hundred imperial soldiers in the city and at least five hundred troops counting the guards, its defensive force was ample.
+In peacetime the building was used for running the city, so it naturally had no defense installations. Still, with what were thought to be at least three hundred imperial soldiers in the city and at least five hundred troops counting the guards, its defensive force was ample.
 
 Even so—
 
@@ -1134,7 +1134,7 @@ After searching every corner of the lavatory, he had found nothing useful. He wo
 
 He also wanted to avoid arousing the suspicion of the sentry waiting outside to keep him from wandering around city hall.
 
-Time to start over. If things became more urgent, perhaps Abel would meet him halfway a little.
+Time to start over. If things became more urgent, perhaps Abel would show a little more willingness to meet him halfway.
 
 “Do forgive me for keeping you waiting. My nerves got the better of me for a moment.”
 
@@ -1316,7 +1316,7 @@ And so he introduced himself.
 
 There was no other option he could think of. All he could do was pray, beseech, and implore that it was the right answer, and wait for Todd’s reaction.
 
-Rubbing his chin with a thoughtful “Hmm,” Todd nodded once—and then turned toward Jamal with a grin:
+Hearing that answer, Todd rubbed his chin with a thoughtful “Hmm” and nodded:
 
 “There you are, Jamal. Good thing you got her name, huh?”
 

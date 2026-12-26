@@ -744,7 +744,7 @@ The repeating world had been agonizing. Pulling a heart that had nearly died bac
 
 “There’s not a single thing bad about my stars.”
 
-Amazing. Having to try so hard was exhausting. Even though I’m supposed to be the dexterous type. Even though I can usually pick up anything right away, living up to this person’s expectations was really tough. Still, even in a hell so awful that anyone’s heart would be crushed and they wouldn’t be able to stand—being forced to do the same thing hundreds of times, thousands of times, tens of thousands of times—this person believed without a shred of proof, “Petra won’t lose!” So what else could she do?
+Amazing. Having to try so hard was exhausting. Even though I’m supposed to be the dexterous type. Even though I can usually pick up anything right away, living up to this person’s expectations was really tough. Still, even in a hell so awful that anyone’s heart would be crushed and they wouldn’t be able to stand—being forced to do the same thing hundreds of times, thousands of times, tens of thousands of times—this person believed without a shred of proof, “Petra won’t lose!” So what else could I do?
 
 If Natsuki Subaru believed Petra Leyte was a girl tough enough that her heart wouldn’t break even through tens of thousands of loops, then fine—she would be.
 
@@ -824,7 +824,7 @@ Arriving at that certainty, the Witch of Melancholy laced her fingers through th
 
 *“You’re way too cool, Petra.”*
 
-Weakly, yet proudly, she heard the one she loved tell her so.
+She heard the one she loved tell her so, weakly, yet proudly.
 
 Her chest filled with those words, the Witch of Melancholy still looked straight ahead.
 
@@ -838,7 +838,7 @@ Having offered up her vulnerable heart, her weakness that wanted to end it all, 
 
 It was an admission of inevitable defeat in the imposition of his *territory*, which was supposed to guarantee inevitable victory.
 
-Yet it couldn’t be helped. There was a precedent. The *territory* could not kill a Witch made its aggressor.
+Yet it couldn’t be helped. There was a precedent. The *territory* could not kill a Witch who had been made its aggressor.
 
 Of course, “kill” was merely a figure of speech, the aim strictly limited to the mind—
 
@@ -1050,7 +1050,7 @@ The gentlest hands in the world were the very way to kill Aldebaran and Natsuki 
 
 So the Witch of Melancholy quietly told Aldebaran as he lost his composure in unsightly panic.
 
-He couldn’t die. He couldn’t redo it. For a split second he looked at Ferris lying nearby, wondering if he could force him to undo the healing magic—
+He couldn’t die. He couldn’t redo it. He looked at Ferris lying nearby and even considered just forcing him to undo the healing magic—
 
 “No can do. Or would you like to try a pointless battle of endurance with Ferri-chan?”
 

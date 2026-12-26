@@ -314,9 +314,9 @@ It had been an attack meant to slow her down even a little by forcing her to dod
 
 The Witch had taught him that casting multiple spells simultaneously was difficult even for a seasoned mage.
 
-Even within the same attribute, it required the skill to pull off an impossible demand like holding a pen in each hand and writing prose with the right while drawing an illustration with the left. When it came to different attributes, it was apparently an insane feat akin to installing extra brains for the job—and Aldebaran had once seen the Witch wield five attributes at the same time. Honestly, he’d seriously wondered if that head of hers, smaller than an ordinary person’s, had five tiny brains crammed inside it.
+Even within the same affinity, it required the skill to pull off an impossible demand like holding a pen in each hand and writing prose with the right while drawing an illustration with the left. When it came to different affinities, it was apparently an insane feat akin to installing extra brains for the job—and Aldebaran had once seen the Witch wield five affinities at the same time. Honestly, he’d seriously wondered if that head of hers, smaller than an ordinary person’s, had five tiny brains crammed inside it.
 
-Setting aside an anomaly like her, even if they were all fire-attribute magic, maintaining wings, ice pillars, ice stakes, and twin swords—four distinct spells at once—was already an extraordinary feat.
+Setting aside an anomaly like her, even if they were all fire-affinity magic, maintaining wings, ice pillars, ice stakes, and twin swords—four distinct spells at once—was already an extraordinary feat.
 
 And on top of that, she was displaying athletic prowess beyond an Olympic athlete to pull off her absurd pursuit technique, leaving him feeling like he’d already burned through his entire quota of surprise points for the day.
 

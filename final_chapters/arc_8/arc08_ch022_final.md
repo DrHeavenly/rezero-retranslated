@@ -190,7 +190,7 @@ Because the meeting concerned *Gluttony*, he had worn a troubled expression from
 
 “As Emilia-sama and Lady Ram are surely aware, *Gluttony* has been known to alter its own form into that of a person it devoured in order to reproduce that victim’s abilities. Which is to say…”
 
-“So you’re sayin’ there’s a chance the Sin Archbishop of *Gluttony* and this girl Louis that Emilia-san and the others are talkin’ about aren’t the same person, and that one ate the other, isn’t it?”
+“So you’re sayin’ there’s a chance the Sin Archbishop of *Gluttony* and this girl Louis that Emilia-san and the others are talkin’ about aren’t the same person, and that one ate the other, is that it?”
 
 At Julius’s hypothesis, Emilia and the others let out an “Ah” of surprise.
 
@@ -702,7 +702,7 @@ Her clever-looking sister simply murmured a quiet “I see” before continuing.
 
 Smiling faintly, her sister was breathtakingly lovely, yet the words coming out of her mouth were terrifying in the extreme. Hearing Ram’s remark, Tanza quite literally bristled, her antlers perking up in indignation.
 
-She had just taken a sip of her own poured tea and let out a soft “Fwah” of surprise at the taste, yet she spoke up at once.
+She had taken a sip of the tea poured for her, too, and let out a soft “Fwah” of surprise at the taste, but now she spoke up.
 
 “Is that not a little reckless to say? I take it ‘Barusu’… refers to Schwarz-sama, and if you lay a hand on Schwarz-sama, neither I nor anyone in the battalion will show mercy.”
 

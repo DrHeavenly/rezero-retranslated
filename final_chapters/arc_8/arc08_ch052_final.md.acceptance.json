@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch052_jp.md",
   "source_sha256": "f4fcc4519b4fc5b1cace17df7a8ab8b2ddc91ab9045003a1f314a877cc7890d7",
   "final_path": "final_chapters/arc_8/arc08_ch052_final.md",
-  "output_sha256": "1824a6f622a29dbedd90df9aa30532e3907a0c17335a767b36cc4876af780217",
+  "output_sha256": "1fdf4631f4c7be34fae00a805f7a049704074331c9e4b8ebc592941514e89a82",
   "reference_sha256": "0bff21d2809625aee9f8af5de14e6cf27635f67073ac99b368a9ce70763b5194",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -101,6 +101,23 @@
         "\"declared it brimming with confidence\" first reads as though \"it\" (love or the finger) is what brims with confidence, not Flop."
       ],
       "prior_receipt_sha256": "8f31d199780fb592eda925ece6002fe4412dff945fa804b05aea7ec1be9d9114"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1824a6f622a29dbedd90df9aa30532e3907a0c17335a767b36cc4876af780217",
+      "output_sha256": "1fdf4631f4c7be34fae00a805f7a049704074331c9e4b8ebc592941514e89a82",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        106
+      ],
+      "findings": [
+        "\"Was supposed to have already regretted that very thing to death\" makes the regret sound like an obligation and garbles 死ぬほど後悔したはずなのに, which means she surely had regretted it bitterly once."
+      ],
+      "prior_receipt_sha256": "5ff0937d7d5647a9ff6b620f6914d1eef675b6d14151459f2eb0688b95f660bc"
     }
   ]
 }

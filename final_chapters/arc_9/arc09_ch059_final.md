@@ -252,7 +252,7 @@ He saw the triumphant smile, never to be reclaimed, of the woman he cherished, a
 
 “—Natsuki-dono, it may offer no consolation, yet your apprehension was right on the mark. He was kneading mana and weaving a spell formula. Had we been a single move off, our positions would have been reversed. I stand wholly on your side in saying your judgment was the best possible choice.”
 
-The words of the small-folk who had witnessed everything from start to finish—Ezzo Cadner—did indeed, just as he said, do nothing to console Subaru’s heart.
+The words of the small-folk man who had witnessed everything from start to finish—Ezzo Cadner—did indeed, just as he said, do nothing to console Subaru’s heart.
 
 Wasn’t there some other way—some resolution where nobody had to get hurt?
 

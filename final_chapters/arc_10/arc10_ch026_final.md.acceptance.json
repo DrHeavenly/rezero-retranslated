@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch026_jp.md",
   "source_sha256": "ccad37ca3e1610eb8984be7b0fd16198300cb8c2adb1677a28a9bafc102e8a28",
   "final_path": "final_chapters/arc_10/arc10_ch026_final.md",
-  "output_sha256": "5264c3513da62be4efb0f3ce62dff84cdaf3aa0fcdf2974df1773fb6ded54c3e",
+  "output_sha256": "44a08e053f300c79bf2d42c8d3ce39f5b4c6ce8749880ff899901fe1903740f4",
   "reference_sha256": "fb24ac6c3016eae76132c547af3da5aba91d1a5c01a187f26ab153bea7dfc772",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -138,6 +138,27 @@
         "さっきの話 means the earlier conversation, but \"what just happened\" points to the palm slap that has just taken place."
       ],
       "prior_receipt_sha256": "4845225efcd3c9a860302347d4989513f0dfe8efaaba857e023ebdd19593296c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5264c3513da62be4efb0f3ce62dff84cdaf3aa0fcdf2974df1773fb6ded54c3e",
+      "output_sha256": "44a08e053f300c79bf2d42c8d3ce39f5b4c6ce8749880ff899901fe1903740f4",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        185,
+        238,
+        262
+      ],
+      "findings": [
+        "The clause そうでなくても『聖女』という形で is dropped, losing the point that even apart from her candidacy she must serve as the church's symbol in her capacity as the Saint.",
+        "The opening participle dangles: \"Having been appointed her knight and watched Filore up close\" attaches to \"what had been drilled into him\" instead of to Heinkel.",
+        "板についてきた means he has begun to look natural in the role, not that he is growing fond of it, which is what \"grow on you\" says."
+      ],
+      "prior_receipt_sha256": "95af033288f2f6e1b31a0a03045d7a956f894122d7c063fd9464906d9dae66c6"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch036_jp.md",
   "source_sha256": "d431a94d7136593576fa69529c58d6d27a36c28fc781cadaf1939c1c1fb7ec19",
   "final_path": "final_chapters/arc_9/arc09_ch036_final.md",
-  "output_sha256": "849bd632aa9aad55c9ff33e1a04692cc0c340520124e70b2f048a686fea7b040",
+  "output_sha256": "b259b3b79b9546446c1e545cb5afbc472361d293cbea9e958e85e63895f68638",
   "reference_sha256": "3e204dc6cc0f699d991ee8cea4489fc253e09f1284b0b338725ae7525e10603e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -129,6 +129,23 @@
         "\"Clear out the sabotage\" is unidiomatic and misleading, since 妨害の排除 means removing anything that might interfere with them."
       ],
       "prior_receipt_sha256": "8afa80a73204219a40e2b373f7f0016d00837e4f84c7ad8adf264bfb9e1617c7"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "849bd632aa9aad55c9ff33e1a04692cc0c340520124e70b2f048a686fea7b040",
+      "output_sha256": "b259b3b79b9546446c1e545cb5afbc472361d293cbea9e958e85e63895f68638",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        134
+      ],
+      "findings": [
+        "“Got mad about ‘right person for the right job’” reads as if Flam and the others object to that principle, when it is the reason they give for scolding."
+      ],
+      "prior_receipt_sha256": "46607d9d575858e94630c58e3e53ed7601556ec872e6da30ff843eb7d0e07f5a"
     }
   ]
 }

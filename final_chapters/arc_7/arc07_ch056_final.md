@@ -286,7 +286,7 @@ Grinding his back teeth, Abel recalled the slender face of the man who had fores
 
 A self-serving being who foresaw the coming threat, yet refused to have anything further asked of him. Or perhaps one ought to call him the spectator’s lackey.
 
-In any case, resentment toward that fellow served no purpose right here. If pressed to say, there might be some value in turning his thoughts toward an existence in the same position, however.
+In any case, resentment toward that fellow served no purpose here. If anything, though, there might be some value in turning his thoughts toward another being in the same position.
 
 “—Natsuki Subaru, you…”
 

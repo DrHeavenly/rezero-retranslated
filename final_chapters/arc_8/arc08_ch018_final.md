@@ -410,7 +410,7 @@ The moment Rem appeared, what had happened seconds ago popped clean out of Subar
 
 Having passed out alongside Emilia, Beatrice, and the rest after the commotion in the imperial capital, Subaru hadn’t had the time to sit down and talk with Rem properly yet.
 
-Right after clashing with Abel and passing along what needed to be told to Katya, Subaru had left her in Rem’s care and gone straight into the strategy meeting.
+After clashing with Abel and telling Katya what he had to tell her, Subaru had left her in Rem’s care and gone straight into the strategy meeting.
 
 Now that those talks had reached a pause, they were finally getting a real reunion.
 
@@ -522,7 +522,7 @@ Ideally, that was the sort of thing they ought to do once everyone was gathered 
 
 “Yep, I’m giving it everything I’ve got to make my Emilia-tan’s dream come true.”
 
-“Yes, he’s working so hard for me. Though it’s Subaru who’s mine.”
+“Yes, he’s working so hard for me. Though it’s not me who’s his, it’s Subaru who’s mine.”
 
 At Subaru’s puffed-out declaration, Emilia answered with a shy smile. Hearing the two of them answer like that, Rem pressed a hand to her forehead.
 

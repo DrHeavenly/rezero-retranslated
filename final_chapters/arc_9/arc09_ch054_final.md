@@ -54,7 +54,7 @@ For Aldebaran, and for the Witch alike.
 
 Flawed, insufficient, incomplete—was that, to the Witch, a past to be ashamed of?
 
-Was it a curse to think that it was thanks to her being so that he had his days with the Witch?
+Was it a curse to think that he had his days with the Witch thanks to her having been that way?
 
 If there was just one thing he could say—
 
@@ -94,7 +94,7 @@ Indeed, that policy had been thoroughly shared among all their allies.
 
 Still, not even someone with a heart of iron could show no reaction at all to an unexpected stab.
 
-At Aldebaran’s question, everyone put on a front over their faces and feelings, but if a gaze or a mind stirred even slightly, all he had to do was test and trace where it pointed, over and over. And at the end of that trail of tiny reactions, the answer Aldebaran wanted was standing there bravely—though he had been plenty shocked that it turned out to be Petra, with a Witch Factor taken into herself.
+At Aldebaran’s question, everyone put on a front over their faces and feelings, but if a gaze or a mind stirred even slightly, all he had to do was test and trace where it pointed, over and over. And at the end of that trail of tiny reactions, the answer Aldebaran wanted was standing there bravely—though he had been plenty shocked that it turned out to be Petra, who had taken a Witch Factor into herself.
 
 “The way I had it figured to begin with, whichever one of you read that thing, little Miss Petra or little Miss Meili, was never supposed to be able to make it back to the front lines.”
 

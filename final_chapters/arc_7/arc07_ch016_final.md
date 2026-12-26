@@ -354,7 +354,7 @@ Watching that exchange between Subaru and Rem, Flop shrugged his shoulders with 
 
 Flop slapped a hand to his forehead while Medium held her sides, the two of them roaring with laughter.
 
-Letting out a strained smile alongside the siblings’ boisterous laughter, Subaru sneaked a sideways glance at Rem’s profile. Not smiling in the slightest, Rem stood with Louis clinging to one hand.
+Smiling along with the siblings’ boisterous laughter, Subaru sneaked a sideways glance at Rem’s profile. Not smiling in the slightest, Rem stood with Louis clinging to one hand.
 
 Still looking at her in profile, Subaru ventured a timid “Umm.”
 
@@ -370,7 +370,7 @@ In Flop and Medium’s eyes, Subaru and Rem were a married couple.
 
 That cover story had been born when the siblings asked about their relationship while discussing how to clear the checkpoint, and Subaru had been at a loss for an answer on the spot. —No, he hadn’t been at a loss for an answer.
 
-He *had* prepared a cover story in advance, only for it to get shot down immediately.
+He *had* prepared an answer in advance, but it had been met with suspicion, leaving him no other choice.
 
 “I never dreamed our cover story as traveling brother and sister wouldn’t be believed…”
 
@@ -400,7 +400,7 @@ Subaru and his mean-looking eyes aside, there was Rem, who had trouble walking, 
 
 “Hmm?”
 
-“Why did you freeze up for an answer back there? Normally, you rattle off all sorts of glib nonsense without a moment’s hesitation, do you not.”
+“Why did you freeze up for an answer back there? Normally, you rattle off all sorts of glib nonsense without a moment’s hesitation, don’t you?”
 
 “That sounds an awful lot like a complaint disguised as a compliment…”
 
@@ -412,7 +412,7 @@ Without Rem’s quick thinking on the spot, the three of them would very likely 
 
 There was a limit to how much he could brush off with light banter.
 
-Not wanting to erode Rem’s hard-won trust any further, Subaru met Rem’s steady gaze, let out a quiet “Uh,” and answered honestly.
+Not wanting to erode Rem’s trust any further, Subaru let out a quiet “Uh” under her steady gaze, then said:
 
 “It caught me off guard too, but the second they saw through my lie, my whole body went rigid. Maybe I’m still traumatized from having a blade driven into my shoulder for saying something careless back at the field camp.”
 
@@ -634,7 +634,7 @@ He had almost begun to fear that here in the Empire, that way of thinking had no
 
 Subaru felt he could make some sense of it. Beside him, Flop made sure to warn him against getting overconfident.
 
-And right on the heels of that warning, he continued with a “Which is precisely why”:
+But having given that warning, he went on, “Which is precisely why—”
 
 “It makes sense to put a price on fighting skill, too. The people I’m about to introduce you to are a case in point, husband-kun!”
 
@@ -708,7 +708,7 @@ And if that was so, something still snagged in Subaru’s mind.
 
 —No, the timing seemed off.
 
-Of course, even without the Emperor himself present, perhaps a minister could issue a proclamation in his name, in a sort of “My secretary did it” arrangement. First and foremost, if Abel’s story was true, the ones still in the imperial palace were the very conspirators who had ousted him.
+Of course, even without the Emperor himself present, perhaps a minister could issue a proclamation in his name, in a sort of “My secretary did it” arrangement. Besides, if Abel’s story was true, the ones still in the imperial palace were the very conspirators who had ousted him.
 
 Trampling over any respect for the Emperor, they would use his name or do whatever else they wanted.
 

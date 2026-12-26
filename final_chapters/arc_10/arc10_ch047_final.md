@@ -26,7 +26,7 @@ It was a rather loaded tone, and what he really meant by it was—
 
 “I see. His first feat of merit, then?”
 
-“You go too far. Even as he is, he is the Vice-Captain of the Royal Guard. It is not as though he has no achievements in battle.”
+“You go too far. Whatever he may seem, he is the Vice-Captain of the Royal Guard. It is not as though he has no achievements in battle.”
 
 “Neither you nor he is Captain or Vice-Captain any longer. Do not forget that.”
 

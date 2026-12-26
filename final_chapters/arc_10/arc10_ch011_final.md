@@ -512,7 +512,7 @@ An Astrea, yes, but not the one he’d been thinking of—the wrong Astrea.
 
 “Honestly, I’d rather not have to repeat myself… Heinkel Astrea-sama.”
 
-Filore tilted her head as she spoke the name that refused to sound like any other no matter how many times he heard it.
+Filore tilted her head as she spoke the name that refused to sound like any other no matter how many times Subaru heard it.
 
 From her perspective, it was Subaru and the others’ reaction that made no sense. Which figured. After all, in her mind, the man known as Heinkel Astrea was—
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch014_jp.md",
   "source_sha256": "c11b3a8ee3eaed0ccabe2480f80efbd3a86a4055b4ae0b02beb3d3f8c0b495cb",
   "final_path": "final_chapters/arc_8/arc08_ch014_final.md",
-  "output_sha256": "63ebdc8cf0d43ddb6c147c344d2c75f6451a3deaffa15ed3baf70f3978f9b0c9",
+  "output_sha256": "a31d8addb57f35f657b839892c5bb95f9828da1bbe4a98e7eb4b7f279f78ebf5",
   "reference_sha256": "9bfcfb6df957fe9e996a3877fde0c2e2c6b2afcc1f4ae34bd9b19956153322d9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -147,6 +147,25 @@
         "“Ram seeing right through Subaru and making her guess” first reads as if Ram is forcing some woman to guess, when the Japanese means Ram's own conjecture, based on having seen through Subaru's personality."
       ],
       "prior_receipt_sha256": "62523d6ce27c5a9817035eaee2de10371de388b330ca2f393cc4835c6be3dc53"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "63ebdc8cf0d43ddb6c147c344d2c75f6451a3deaffa15ed3baf70f3978f9b0c9",
+      "output_sha256": "a31d8addb57f35f657b839892c5bb95f9828da1bbe4a98e7eb4b7f279f78ebf5",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        274,
+        345
+      ],
+      "findings": [
+        "\"Unlike Subaru's casual banter, Otto turned...\" compares banter with Otto himself instead of with his glare, and \"back onto\" loses 振り返る (Otto turning around) by suggesting he had already been glaring at the emperor.",
+        "気持ちはわかる refers to Otto's feelings, as the next sentence explains (オットーからしたら), but \"how you feel\" makes Beatrice sympathize with Subaru."
+      ],
+      "prior_receipt_sha256": "89cc3dfb297c711248e9741f23a036a137063e3c65cd5d951ae0a75afc3fd5a7"
     }
   ]
 }

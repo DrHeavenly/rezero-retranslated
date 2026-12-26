@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch057_jp.md",
   "source_sha256": "8ce46ff8ab113fceef85435fd3cca7d7910616b5ad575f45fb50977db0765bf0",
   "final_path": "final_chapters/arc_8/arc08_ch057_final.md",
-  "output_sha256": "9bf1a929a3b1e41d896bd678c99349fc9e4eaef686e41e1ff40863c3252de638",
+  "output_sha256": "56bc7e7bf97915ee8c5bda59de291d5c0b9a2f6c8d5d53b3f2978c9d7bf5ec19",
   "reference_sha256": "8a5fbb5b1e7c157298d68b8ec2e91bbf763fa247df0222cad297fb7e555f7d33",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -136,6 +136,25 @@
         "Without a comma, \"reduced to ash feelings and all\" misreads as \"ash feelings\"."
       ],
       "prior_receipt_sha256": "fe8d83cd36e6865c55f1079ca55224949b451b520f1827bfb6d10059d2352eec"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9bf1a929a3b1e41d896bd678c99349fc9e4eaef686e41e1ff40863c3252de638",
+      "output_sha256": "56bc7e7bf97915ee8c5bda59de291d5c0b9a2f6c8d5d53b3f2978c9d7bf5ec19",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        248,
+        381
+      ],
+      "findings": [
+        "\"And that moment\" has no clear referent and is not in the Japanese, so the comparison with the sword being broken in use is hard to follow.",
+        "The doubled \"for\" phrases in \"for the Empire’s strongest corps, isn’t nine a bit crowded for the Nine Divine Generals\" tangle the sentence and blur the simple point that nine is too many."
+      ],
+      "prior_receipt_sha256": "6f80cde207d08c6a7e6645c3d932e2aa91797c037a0557dd1fd2d58e590d585e"
     }
   ]
 }

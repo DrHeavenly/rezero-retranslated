@@ -110,7 +110,7 @@ Medium had no inkling of what he meant, while Taritta felt a faint sense of some
 
 From that fearsome pitch blackness, something like a faint attachment.
 
-“In all likelihood, the will of the one struggling inside its belly is being reflected. It keeps reaching out from one to the next, seeking salvation. Look.”
+“In all likelihood, the will of the one struggling inside its belly is being reflected. It keeps reaching out to one thing after another, seeking salvation. Look.”
 
 Taritta caught her breath. This time, Abel reached out his own hand in front of her, pointing to the Great Disaster.
 
@@ -486,7 +486,7 @@ In any case, as the pair burst in, sparking only bewilderment, the air of the ba
 
 However, that freeze affected only the defenders, who were giving some of their attention to the melee. —Possessing no real will to speak of, the Great Disaster felt no surprise at the intrusion.
 
-Even so, perhaps because even the Great Disaster felt annoyance, it was a strange turn of events when the majority of the unleashed shadows headed not toward Yorna or Louis, but toward the charging girl.
+Even so, perhaps because even the Great Disaster could feel annoyance, the majority of the unleashed shadows headed not toward Yorna or Louis, but toward the charging girl, which was a strange turn of events.
 
 Thinking she had to protect her, Yorna moved to act in a split second, however—
 

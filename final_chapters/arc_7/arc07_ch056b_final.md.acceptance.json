@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch056b_jp.md",
   "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
   "final_path": "final_chapters/arc_7/arc07_ch056b_final.md",
-  "output_sha256": "a4f273a2e16b01286a19761b77fdd4634fb81f5b815d5170495a2e272940d8b4",
+  "output_sha256": "1e3cde096df9437ddd2994da00f69b2af38d3d51dfb18dd927d771141cc39b3b",
   "reference_sha256": "b25312ed9fbab13998a619ed3084597d7c116f3b5b34a7f283852fc4b29bad8a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -129,6 +129,25 @@
         "\"Kicked the ground hard before him\" reads as if she struck the dirt, or did so earlier than he did, when 地面を蹴った means she launched herself off the ground in front of the boy."
       ],
       "prior_receipt_sha256": "2bb860806485000f5939a348d7b4ae573615a2f3de6c68e5be21caa8706f050d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a4f273a2e16b01286a19761b77fdd4634fb81f5b815d5170495a2e272940d8b4",
+      "output_sha256": "1e3cde096df9437ddd2994da00f69b2af38d3d51dfb18dd927d771141cc39b3b",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        75,
+        504
+      ],
+      "findings": [
+        "\"That was needed\" is not in the Japanese, which only asks whether it could become a great move (大いなる一手となり得るか).",
+        "流した血の重さの分だけ sets the measure of the beating (as much as the blood spilled weighs), not the force behind it, as \"With all the weight of\" says."
+      ],
+      "prior_receipt_sha256": "f826d83743da959d4ffe937c1a0d4d8eef9cd46bb72fd13152a924892f4c72cb"
     }
   ]
 }

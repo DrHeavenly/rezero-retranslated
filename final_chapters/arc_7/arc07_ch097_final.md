@@ -334,7 +334,7 @@ Though Tanza had ended up accompanying Subaru as things turned out, she was orig
 
 Even while holding back the urge to get back to Yorna as soon as she could, Tanza had stayed with Subaru throughout his journey, and now that reunion was finally right before her eyes.
 
-When she was that eager to see Yorna and Subaru had gone and beaten her to the punch, savoring his own reunion first, it was easy enough to understand why she would want to speak up.
+Given how eager she was to see Yorna, it was easy enough to understand why she would want to speak up when Subaru had gone and beaten her to the punch, savoring his own reunion first.
 
 However—
 

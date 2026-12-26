@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch054_jp.md",
   "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
   "final_path": "final_chapters/arc_9/arc09_ch054_final.md",
-  "output_sha256": "72786d1aee03947dad745515ed09cd8b33da508c64c63d5522fd544d035024c0",
+  "output_sha256": "6087138f4efb6807cb92a440eae349608d8b75cf1c73372d28dc7af4e7a9e321",
   "reference_sha256": "30e2ea182b371fae4486c8d239594e00473965d86b438df6783d0007a50aa826",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -142,6 +142,25 @@
         "\"fierce enough to scorch the world bleaching even his consciousness white\" makes the reader stumble, because \"the world bleaching\" first reads as one unit and the participle's real subject, the glare, is lost."
       ],
       "prior_receipt_sha256": "5b8d988473dd1836ee3817b1e0f8e2d55ff3c11e5968bcbf15fad8b46452803b"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "72786d1aee03947dad745515ed09cd8b33da508c64c63d5522fd544d035024c0",
+      "output_sha256": "6087138f4efb6807cb92a440eae349608d8b75cf1c73372d28dc7af4e7a9e321",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        28,
+        48
+      ],
+      "findings": [
+        "\"Petra, with a Witch Factor taken into herself\" is a contorted rendering of the simple modifier 魔女因子を取り込んだペトラ and makes the reader stumble.",
+        "\"Thanks to her being so that he had his days with the Witch\" misreads as \"so that he had\", and \"her\" and \"the Witch\" look like two different people."
+      ],
+      "prior_receipt_sha256": "00c8ca5ddfae278a476f3517e71482f593de1e36206cc98aad72bf0e82ce5b15"
     }
   ]
 }

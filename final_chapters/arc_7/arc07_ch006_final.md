@@ -64,7 +64,7 @@ If you polled the entire camp on who was the most formidable, everyone would pro
 
 Hearing Otto murmur with a distant look in his eyes, Subaru and Garfiel exchanged a look.
 
-He must have been through something genuinely terrifying. Even so, there was more weight in Otto’s words than the story seemed to warrant.
+He must have been through something genuinely terrifying. There was more weight in Otto’s words than the story seemed to warrant.
 
 “Ain’t that about as screwed as it gets? Regular *stranded-and-friendless on the Dekuu Heights*, right there.”
 
@@ -196,7 +196,7 @@ Hearing that tone, Jamal held his breath for a beat, then grudgingly pulled his 
 
 Spitting the words down at Subaru, who could breathe again now that his broken fingers were free, Jamal turned on his heel and stalked out of the tent in irritation.
 
-Once the heavy footsteps faded into the camp outside, the young man—Todd—scratched his head with an easygoing “Good grief.”
+Once the footsteps had faded into the distance, the young man—Todd—scratched his head with a “Good grief.”
 
 “Sorry about that. Jamal’s nerves are on edge right now. See, it was Jamal’s squad that found you pals by the river, except…”
 
@@ -236,7 +236,7 @@ He knew nothing about how to cross between worlds, and unfortunately he didn’t
 
 “…Shudraq?”
 
-Todd had asked the question with quiet gravity, yet the word meant nothing at all to Subaru.
+Todd had made quite a show of leading up to the question, yet the word meant nothing at all to Subaru.
 
 And the moment Subaru echoed the unfamiliar name back at him, Todd clapped a hand to his own forehead with a “See, I knew it.”
 

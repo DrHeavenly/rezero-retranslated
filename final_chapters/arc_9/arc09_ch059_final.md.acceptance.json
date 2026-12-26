@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch059_jp.md",
   "source_sha256": "638cb1ab47ed47e89355cbd4642a95336335b27f314cf906f5e1e95fcbd1f638",
   "final_path": "final_chapters/arc_9/arc09_ch059_final.md",
-  "output_sha256": "8f5eabb4064133e8761535d428166f2a2868bac3a2b84bf290625744b60fff25",
+  "output_sha256": "27a03df7fa3731600c6e34c84984ae2274dd21cbb91efea6cd688cfe1de8df91",
   "reference_sha256": "43e39ff1fbb3c528896d51887b6a1d1cdc05d8f5d1a0dc3e6061a995c65a4bf2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -110,6 +110,23 @@
         "\"He would go on the next one; so he had decided\" makes the reader stumble: \"go on the next one\" does not read as acting on the next try (次でいく), and \"so he had decided\" can be misread as a consequence."
       ],
       "prior_receipt_sha256": "18ffe9c609b1530a05d156540fa950b5c56f3ec0fef48178959311b83df8270d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8f5eabb4064133e8761535d428166f2a2868bac3a2b84bf290625744b60fff25",
+      "output_sha256": "27a03df7fa3731600c6e34c84984ae2274dd21cbb91efea6cd688cfe1de8df91",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        127
+      ],
+      "findings": [
+        "\"The small-folk who had witnessed everything\" reads as a group of people, so the reader stumbles when it turns out to be one man, Ezzo Cadner."
+      ],
+      "prior_receipt_sha256": "c0401ea1dbbe50ff42ba684f452871c9a0c35be7cc2f3b7f922fe4dbdaa4cfe9"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch038_jp.md",
   "source_sha256": "0e07f0412ae5bc509f1b9bbc2c03c1ad65ff872e9de663135a0d240accadff8c",
   "final_path": "final_chapters/arc_9/arc09_ch038_final.md",
-  "output_sha256": "b196d220b62c339dfc9a3f70bf5f1df4ad170e2411a675a41eb44a5e8ac905b5",
+  "output_sha256": "2d3d96633dfacb9db1bdb681bc90528bbc7d733c3ef8c99dc8a79f1402af8cc3",
   "reference_sha256": "402e9e372ebf425c94f303b3f0bc5cb192108f647f015e7e5ab77c9748626f2a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -149,6 +149,25 @@
         "The stacked opening modifiers dangle, making Aldebaran's throat the thing that is about to bite the poison and that hears Yae's words."
       ],
       "prior_receipt_sha256": "b04754f540de5b6c64a966def0b88f6fa1e2cd74c32a14dbbfc1458cb13f70c7"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b196d220b62c339dfc9a3f70bf5f1df4ad170e2411a675a41eb44a5e8ac905b5",
+      "output_sha256": "2d3d96633dfacb9db1bdb681bc90528bbc7d733c3ef8c99dc8a79f1402af8cc3",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        93,
+        125
+      ],
+      "findings": [
+        "\"Beside their exchange\" is a literal rendering of やり取りの傍ら (while they talked) that reads as a physical location, and it clashes with Petra being part of that exchange.",
+        "\"Things left that Rem could do to be Subaru's strength\" renders the idiom 力になる (to be of help) word for word and reads unnaturally."
+      ],
+      "prior_receipt_sha256": "4f660b42b66a305a5c1322a1e32a18d11bc6c9a347d085cd3dbf13388bd3e6f3"
     }
   ]
 }

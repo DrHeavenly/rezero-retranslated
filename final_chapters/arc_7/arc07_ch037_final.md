@@ -218,7 +218,7 @@ Right now, what Subaru could not make out was why Vincent and his party had come
 
 Reacting to the encounter and to Yorna’s arrival had come first, but what was the purpose of Vincent’s visit—why had he come to see one of the Nine Divine Generals who had rebelled time and again?
 
-As long as he had to play the part of the real Emperor, he must have had some legitimate reason for coming. And why, in turn, had Yorna welcomed him into her castle when she and the Emperor were supposed to be on bad terms?
+Since he had to play the part of the real Emperor, he must have had some legitimate reason for coming. And why, in turn, had Yorna welcomed him into her castle when she and the Emperor were supposed to be on bad terms?
 
 Though if one simply chalked it up to her official rank making it impossible to refuse an imperial visit, that would settle the question.
 
@@ -266,7 +266,7 @@ If their unpleasant suspicion proved right, what they had to say could hardly ha
 
 And seated them in the exact same room as none other than Vincent’s party, at that.
 
-“First General Yorna, is that posture of yours not downright disrespectful? What are you thinking?”
+“First General Yorna, is that attitude of yours not downright disrespectful? What are you thinking?”
 
 “Hm?”
 

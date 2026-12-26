@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch054_jp.md",
   "source_sha256": "ccc8d395f886903d74c08f64271421620ffa013fcd9e849114a432e2b763bd4b",
   "final_path": "final_chapters/arc_8/arc08_ch054_final.md",
-  "output_sha256": "0bdf92e1153dd45db82c028452a0bfb1b0a91c56317affaf1f9131a85d3e67e4",
+  "output_sha256": "91a496498a3901e6e4e4f33fd51a1beff0471c8c1d129cb88316157b4ef419b9",
   "reference_sha256": "9ea5b05e0e2ae43af1f8c90450c4ecfd159a4bcc3deca35e37a5342bc446a9a3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -109,6 +109,23 @@
         "\"Having placed them only to have no clue what it signified\" makes the reader stumble: \"placed them\" sounds like physical placement, and \"them\" clashes with \"it\"."
       ],
       "prior_receipt_sha256": "34353cba7f7538892439cdc287ae9ef4eca4bda29613f8337ee51d0ed9691cca"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0bdf92e1153dd45db82c028452a0bfb1b0a91c56317affaf1f9131a85d3e67e4",
+      "output_sha256": "91a496498a3901e6e4e4f33fd51a1beff0471c8c1d129cb88316157b4ef419b9",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        221
+      ],
+      "findings": [
+        "はっきり言った means Frederica told him plainly; \"cut him off cleanly\" wrongly says she interrupted him."
+      ],
+      "prior_receipt_sha256": "b10175ec6c4094c67f5c3a35539341449fc1636a887b19746afc41e820605fc5"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch068_jp.md",
   "source_sha256": "4b97085dfb8d39a4565877a3bd7d4b98db2f85160c7821379f19a29906956662",
   "final_path": "final_chapters/arc_8/arc08_ch068_final.md",
-  "output_sha256": "12e37c43a348688c9f14a695b0319b97cf75baf00c9abd1f273fd368a0ceae1d",
+  "output_sha256": "b0709d509dfffbed066c29fd67c03ec6e7d5b8bd402476585aad10eb0aa37916",
   "reference_sha256": "f1a991ac67cf01725e9135aef144204adb1e2a8c65eccb118ba3e8b6d1069ffc",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -130,6 +130,23 @@
         "自分 is the speaker's first person and オルバルトと自分 is the subject, so Olbart and the speaker attacked together; the English has the Witch attacking Olbart and herself."
       ],
       "prior_receipt_sha256": "49a9f83c562845f1b08ad6d7c6559740854283e8dc63637f6826a2c1323c275e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "12e37c43a348688c9f14a695b0319b97cf75baf00c9abd1f273fd368a0ceae1d",
+      "output_sha256": "b0709d509dfffbed066c29fd67c03ec6e7d5b8bd402476585aad10eb0aa37916",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        144
+      ],
+      "findings": [
+        "Settled term: 属性 is affinity"
+      ],
+      "prior_receipt_sha256": "7f710cfa4d3868e93a79d12cfa6fe6835d6b72b67bd3daad45f9850651ba2e7d"
     }
   ]
 }

@@ -184,7 +184,7 @@ Even so, none of it diminished Subaru’s heroism in the slightest.
 
 Above all, the very fact that he had fallen into his current predicament proved that even if Subaru possessed an Authority, he was not omnipotent—and therefore the truth that he had marshaled his wits and courage, taking the hands of others to press forward, remained unshaken.
 
-Even now, there were still things left that Rem could do to be Subaru’s strength.
+Even now, there were still things left that Rem could do to help Subaru.
 
 “Now that I know that… Nee-sama!”
 
@@ -248,7 +248,7 @@ Before she could, however, someone gave a quick tug on her sleeve from behind—
 
 When Petra frowned on learning that Frederica hadn’t returned with them, Clind serenely vowed to rise to the occasion.
 
-Beside their exchange, Rem gazed at the profile of Petra, who had tugged her sleeve, and couldn’t help tilting her head with a “Petra-san?”
+As the two of them talked, Rem gazed at the profile of Petra, who had tugged her sleeve, and couldn’t help tilting her head with a “Petra-san?”
 
 Petra had clearly interrupted Rem just now to bring up a different topic. Frederica’s whereabouts were certainly worth asking about, of course, but the gesture had been pointed.
 

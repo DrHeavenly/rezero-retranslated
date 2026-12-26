@@ -258,7 +258,7 @@ Hearing Flop’s answer, even the slow-witted Schult finally understood what he 
 
 The sight of Flop laughing exaggeratedly like that looked slightly different to Schult now.
 
-Rather than merely bright, he looked proud. Surely, from the bottom of his heart, Flop was proud of his younger sister. Schult envied that terribly much.
+Rather than merely bright, he looked proud. Surely, from the bottom of his heart, Flop was proud of his younger sister. Schult found that terribly enviable.
 
 “I want to become strong like your younger sister too, Flop-sama…!”
 
@@ -444,7 +444,7 @@ If Zikr’s conjecture was correct, the one attacking was one of the Nine Divine
 
 They and their enemy were supposed to rally under the same banner. Didn’t that strike them as strange? Or was simply being able to fight good enough for them? If they could fight and die, were they satisfied with that?
 
-“Fuck, fuck, fuck, every last fucking one of you…Hk.”
+“Fuck, fuck, fuck, every last fucking one of you… Hk.”
 
 Simmering up from deep within his chest, a thick, murky-black heat flowed throughout his entire body.
 

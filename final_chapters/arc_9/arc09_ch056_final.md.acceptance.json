@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch056_jp.md",
   "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
   "final_path": "final_chapters/arc_9/arc09_ch056_final.md",
-  "output_sha256": "921594bbbcf637e07468f23de76862443e21f3793aa8268030b0fe2202b2589b",
+  "output_sha256": "7d742aedcf7ba4e209040d0029cd82edb2cc66a8fc05fef51de349e4007ad62f",
   "reference_sha256": "0f0a999fc8de518658d7535a27481e37a8a3ff1a50312c207a93ba0d57e79d61",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -192,6 +192,29 @@
         "思わず (reflexively, in spite of himself), which modifies the clenching of his fist, is left out."
       ],
       "prior_receipt_sha256": "a137d1c13d2f5a1f86c097b0e8b76fa6a212649d5b10fe9fcab36cc48b670393"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "921594bbbcf637e07468f23de76862443e21f3793aa8268030b0fe2202b2589b",
+      "output_sha256": "7d742aedcf7ba4e209040d0029cd82edb2cc66a8fc05fef51de349e4007ad62f",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        373,
+        413,
+        420,
+        526
+      ],
+      "findings": [
+        "\"a Witch made its aggressor\" is a garden path that reads as if the Witch made something, obscuring that she is the one who was turned into the aggressor (加害者にした『魔女』).",
+        "The paragraph is in Petra's first person (わたし) throughout, but the last sentence switches to \"she,\" so it is unclear who is meant.",
+        "いっそと expresses a desperate \"might as well\" impulse, but the English drops it and substitutes \"For a split second\", which is not in the Japanese.",
+        "力なく、でも誇らしげに describes how Subaru spoke, but the English attaches \"Weakly, yet proudly\" to Petra's hearing."
+      ],
+      "prior_receipt_sha256": "9330879e8e2144422bac05a1c7e98d4403ba222c0e7a5f0e6293665066931133"
     }
   ]
 }

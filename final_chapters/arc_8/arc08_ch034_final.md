@@ -188,7 +188,7 @@ Idra cast his eyes down in frustration.
 
 “Man, every time I think about it, the Vollachian Empire is just awful…”
 
-The fact that Idra and Hiain weren’t overthinking things with ideas like these was the Empire’s national character for you.
+That Idra and Hiain weren’t overthinking things by coming up with ideas like these just went to show what the Empire’s national character was like.
 
 Subaru hoped Abel’s rule would soften at least a little going forward, though completely changing Idra and the others’ perception of him would probably be difficult at this point.
 

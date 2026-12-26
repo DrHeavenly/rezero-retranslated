@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch043_jp.md",
   "source_sha256": "f30885d2c6bad7af60a3d345e32e6020b3da02b696a63493439c1cedd8a1c2f4",
   "final_path": "final_chapters/arc_10/arc10_ch043_final.md",
-  "output_sha256": "778fd9329ebe27d4f1c4d9b5500229cfc0c6e2c99e1bf8d89d8c1b41179e2734",
+  "output_sha256": "e8043fef3b2301d3ea6df9d264de70577d0cdc15926c3475d23162430840cbc4",
   "reference_sha256": "85024964ca284ab1a340950d96baf2fbbe4e5d0ed7cb8ad88e235310ad2aae36",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,23 @@
         "\"Just a little more—…—and at this rate she wouldn’t\" loses the contrast of なのに and misleads the reader, and \"had been so close\" wrongly puts her closeness in the past."
       ],
       "prior_receipt_sha256": "63f380c9350618c79c6f84db040b646f587ebc62594be523c1311ec3767b744f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "778fd9329ebe27d4f1c4d9b5500229cfc0c6e2c99e1bf8d89d8c1b41179e2734",
+      "output_sha256": "e8043fef3b2301d3ea6df9d264de70577d0cdc15926c3475d23162430840cbc4",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        368
+      ],
+      "findings": [
+        "The two のに clauses are concessive (\"even though\"), but the stacked \"When… when she hadn't wanted to…\" reads as time clauses, so the contrast with her collapse is lost and the sentence stumbles."
+      ],
+      "prior_receipt_sha256": "eb467758f16385432fbadc9ec45a42302649f82673686258232a84f296ca5de5"
     }
   ]
 }

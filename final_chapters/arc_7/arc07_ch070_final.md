@@ -160,7 +160,7 @@ Those were the words Weitz had offered him at that very moment. Even though his 
 
 “Long as you get it… So, what do you want me to do…?”
 
-Naturally, Weitz must have figured Subaru would suggest going up to watch the next batch of gladiator candidates cross the drawbridge.
+Naturally, the thing to do would be to go and watch the next batch of gladiator candidates come across the drawbridge.
 
 Weitz must have expected Subaru to suggest just that, but he switched gears without missing a beat, his arms folded. That strong sense of loyalty and stubborn adherence to a personal rule once he decided on it was a massive help.
 
@@ -568,7 +568,7 @@ And feeling as though he had walked into someone waiting in ambush for him must 
 
 But Subaru had known that if he waited right here, Todd would come.
 
-Had he been able to get away with not meeting him, he never would have wanted to, yet this was a confrontation he simply could not avoid.
+He would rather not have met him if he could have helped it, yet this was a confrontation he simply could not avoid.
 
 With no one else left alive, in the time remaining before Subaru himself died, the only person he had any chance of talking to was this Grim Reaper right here.
 

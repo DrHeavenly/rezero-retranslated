@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch030_jp.md",
   "source_sha256": "e2e856ee1066fef9f06d3e1b3dd9ce46cc695d3678e7c844fdf52307ab3a1efb",
   "final_path": "final_chapters/arc_8/arc08_ch030_final.md",
-  "output_sha256": "2504fc938f93ef0e0ee1eadd3eb9c34a1370b10de4502bd143e4c7dcaf3e368a",
+  "output_sha256": "beef44defc256e0af617eb7941e2a9b12eda723dbb2fad4bd3694d8e49882215",
   "reference_sha256": "8e9785d0cbfc23adb93efd6e1f989902399826b0b9bd873048e63f7234b5e5b6",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -114,6 +114,23 @@
         "\"When we are in peril unless we stand as one\" stacks a 'when' and an 'unless' clause on a flat statement of peril, so the conditional sense of 一丸とならなければ危うい状況 trips the reader."
       ],
       "prior_receipt_sha256": "9f5eddbbf6f36acaffa60a9e939efcef40334570f00a652a03bb1e630c57b9c6"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2504fc938f93ef0e0ee1eadd3eb9c34a1370b10de4502bd143e4c7dcaf3e368a",
+      "output_sha256": "beef44defc256e0af617eb7941e2a9b12eda723dbb2fad4bd3694d8e49882215",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        51
+      ],
+      "findings": [
+        "\"For that, multiplying as she did to attack us\" makes the reader stumble: \"For that\" does not convey そのわりには (\"considering that\"), and the までの sense of going so far as to multiply is lost."
+      ],
+      "prior_receipt_sha256": "f39892d017e87b64277c5ffd3877d92e27c8ba085eff5adb63f9baf94ffa4b52"
     }
   ]
 }

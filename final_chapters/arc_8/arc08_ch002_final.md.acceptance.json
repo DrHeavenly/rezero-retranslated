@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch002_jp.md",
   "source_sha256": "97908f8f76f8d20cb35e72c4dc4996f8dcd77ca9770b1e57fb2b860f38e76e98",
   "final_path": "final_chapters/arc_8/arc08_ch002_final.md",
-  "output_sha256": "63789955f391410dbfb6585573d777908872f82c20a6514f1ffbd171ca5a2764",
+  "output_sha256": "691dedfe5573c81ee508e6c56a96a335a7236dec454772bc26006e30c45259e1",
   "reference_sha256": "4ca24a4eb28d2c8c35e936944caaadaa5b288150d4e420306989519ba3bd209d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -140,6 +140,25 @@
         "巨人と龍 refers to the single giant Moguro and the single Cloud Dragon fighting over the capital, but the English makes them plural \"giants and dragons\"."
       ],
       "prior_receipt_sha256": "4e3304b7090b1a67ed0dd72a9bb0261394a8e92f6ecba46a5aedef0fa3f4338d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "63789955f391410dbfb6585573d777908872f82c20a6514f1ffbd171ca5a2764",
+      "output_sha256": "691dedfe5573c81ee508e6c56a96a335a7236dec454772bc26006e30c45259e1",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        38,
+        82
+      ],
+      "findings": [
+        "Beatrice is asking Rem to confirm that she doesn't remember her, but the tag \"you know?\" makes it sound as if she is informing Rem of Rem's own memory loss.",
+        "Settled term: 属性 is affinity"
+      ],
+      "prior_receipt_sha256": "515f9c0aa363d51214631b2475a7af26715db1ee00e2c65dd4fc0e69e1410a8b"
     }
   ]
 }

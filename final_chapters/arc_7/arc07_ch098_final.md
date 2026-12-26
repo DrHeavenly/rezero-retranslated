@@ -12,7 +12,7 @@ Even across national borders, people were still people, and aptitudes such as th
 
 Then again, the Empire did not particularly mind that fact.
 
-Needless to say, falling behind other countries in any field was hardly something to welcome, yet the fact that the path of magic had not been opened was proof of nothing other than that a different path had been opened instead.
+Needless to say, falling behind other countries in any field was hardly something to welcome, yet the fact that the path of magic had not been opened was simply proof that a different path had been opened instead.
 
 The Kararagi City-States had their technological prowess, the Holy Kingdom of Gusteko its spirit arts and curse arts, and the Kingdom of Lugunica its magic. Where the Vollachian Empire excelled was in its mastery of martial arts.
 
@@ -34,7 +34,7 @@ However—
 
 A single step, a light *tap* of toes against earth, and in the very next instant ten-odd meters vanished.
 
-Were someone to follow that figure with their eyes from the side, it was extraordinary footwork that created the illusion time itself had been stolen away, yet it was neither an illusion nor a trick of the eyes.
+Were an onlooker to follow that figure with their eyes, the extraordinary footwork would give them the illusion that time itself had been stolen away, yet it was neither an illusion nor a trick of the eyes.
 
 What was abnormal was none other than the blue-haired boy racing flat-out across the battlefield like that.
 
@@ -180,19 +180,19 @@ Here, one very unfortunate fact regarding *magic* must be told.
 
 We’ve already seen how the Vollachian Empire developed only physical martial arts and techniques like the *Flow Method*, while its magic went undeveloped. This is a separate matter.
 
-In this world’s magic system, which is divided into six attributes, few people practice *Yang magic* or *Yin magic*. Advancing research on those two schools is difficult, and the issue here is what else has led people to look down on them.
+In this world’s magic system, which is divided into six affinities, few people practice *Yang magic* or *Yin magic*. Advancing research on those two schools is difficult, and the issue here is what else has led people to look down on them.
 
-The Fire attribute, which manipulates heat to create flames or ice.
+The Fire affinity, which manipulates heat to create flames or ice.
 
-The Water attribute, which interferes with the life force of living creatures to promote the healing of wounds and illness, saving lives.
+The Water affinity, which interferes with the life force of living creatures to promote the healing of wounds and illness, saving lives.
 
-The Wind attribute, which adjusts the environment by interfering with the atmosphere, at times even securing a habitable zone within dangerous regions.
+The Wind affinity, which adjusts the environment by interfering with the atmosphere, at times even securing a habitable zone within dangerous regions.
 
-The Earth attribute, which manipulates the power of the earth, making it possible to either enrich the land or starve it.
+The Earth affinity, which manipulates the power of the earth, making it possible to either enrich the land or starve it.
 
-Each of those four attributes has a clear purpose that makes it easy to picture how it might be used. By comparison, the two attributes of Yin and Yang are understood to have the basic effect of enhancing or impairing the functions of the human body.
+Each of those four affinities has a clear purpose that makes it easy to picture how it might be used. By comparison, the two affinities of Yin and Yang are understood to have the basic effect of enhancing or impairing the functions of the human body.
 
-While strictly speaking a mistaken understanding, the fact that such an image has taken root is also a major factor in why the magic of both attributes has seen so little development to this day.
+While strictly speaking a mistaken understanding, the fact that such an image has taken root is also a major factor in why the magic of both affinities has seen so little development to this day.
 
 And surprising though it may sound, the one that keeps getting written off as a dud, as useless, more than any other is the *Yang affinity*—that very power to enhance abilities.
 

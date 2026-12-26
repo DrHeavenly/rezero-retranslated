@@ -368,7 +368,7 @@ Sadly, Heinkel’s prayers had borne no fruit, and on top of that, he had commit
 
 Once his time spent lamenting his own folly was over, however, Heinkel had to confront it. The distrust of the Church of the Divine Dragon sprouting within him—the question of Filore’s existence. Or, to put it more precisely, the church’s ulterior motives in entering Filore into the Royal Selection.
 
-Having been appointed her knight and watched Filore up close, what had been drilled into him time and again was her almost terrifyingly transparent goodness.
+Now that he had been appointed her knight and was watching Filore up close, what was drilled into him time and again was her almost terrifyingly transparent goodness.
 
 Giving her all in every single thing before anyone and everyone, Filore—setting aside the dubious judgment that led her to name Heinkel her knight—didn’t dither when faced with a choice; she made decisions on her own responsibility and had the drive to see them through.
 
@@ -474,7 +474,7 @@ Told so flatly, Heinkel was taken slightly aback.
 
 He couldn’t argue with that last part, though the explanation before it rubbed him the wrong way.
 
-It sounded all too much like an unspoken statement that Filore—already saddled with the role of Royal Selection candidate—was expected to play the part of a symbol for the Church of the Divine Dragon, or to put it less kindly, a figurehead.
+It sounded all too much like an unspoken statement that Filore—currently saddled with the role of Royal Selection candidate—was, even apart from that, expected to play the part of a symbol for the Church of the Divine Dragon as its Saint, or to put it less kindly, a figurehead.
 
 “Personally, I think Filore-chan’s surprisingly well suited to be king, you knooow. Your attitude right now is probably the result of being charmed by her royal bearing tooo, Heinkel-chan.”
 
@@ -522,7 +522,7 @@ And the fact that Crusch, who had received the sacrament’s healing at such cos
 
 “————”
 
-“Or maybe playing Filore-chan’s knight is starting to grow on you?”
+“Or maybe it’s because you’re really starting to settle into the role of Filore-chan’s knight?”
 
 At her teasing gaze and voice, Heinkel let out a loud snort.
 

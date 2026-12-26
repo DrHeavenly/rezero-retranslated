@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch073_jp.md",
   "source_sha256": "ff3b37ba37793edaa1bfb55863cbb8418083d11712caf88f5648f86adac3f0bb",
   "final_path": "final_chapters/arc_8/arc08_ch073_final.md",
-  "output_sha256": "3cac6b9b4201cb041c5e7af4d1d0a9d93987f238e954b9136c08becc63bf196d",
+  "output_sha256": "f2d60e5a8868fd28f41e6c1b976fa72f9507b985ff290e32f62ffa73478ec8df",
   "reference_sha256": "b0aed7aaa3bff6f40dd6bc8f45b03b70e30db1ef4c9edece3c8cafe1c53219a5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -137,6 +137,23 @@
         "\"Her current self as Sphinx overwritten, into the Witch of Greed\" makes the reader stumble: the passive participle leaves \"into\" with nothing to attach to, while the Japanese has her actively overwriting her present self to become Echidna."
       ],
       "prior_receipt_sha256": "c3f9ad714f1de093256ffb5bc82024e0535f155598b4b068fd3500cb36801923"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3cac6b9b4201cb041c5e7af4d1d0a9d93987f238e954b9136c08becc63bf196d",
+      "output_sha256": "f2d60e5a8868fd28f41e6c1b976fa72f9507b985ff290e32f62ffa73478ec8df",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        203
+      ],
+      "findings": [
+        "“the Vollachian Empire known as the Crystal Palace” reads as if the Empire is what is called the Crystal Palace, when the Japanese says Moguro is the Metia that is the Crystal Palace, symbol of the Empire."
+      ],
+      "prior_receipt_sha256": "476b75bac993f2169af7fca5096a3efa28b3770ee6353dbbd36b7c768c88e215"
     }
   ]
 }

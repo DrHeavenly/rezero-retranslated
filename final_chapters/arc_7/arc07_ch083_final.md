@@ -156,7 +156,7 @@ What had set it all in motion was the symbol of the righteous cause claimed by t
 
 “————”
 
-“Which is why a hard worker like you is getting run ragged all over the country. Along with me for the ride.”
+“Which is why a hard worker like you is getting run ragged all over the country. With me dragged along for the ride.”
 
 As one of the “Nine Divine Generals” handpicked by the Emperor himself, Arakiya was naturally on speaking terms with Emperor Vincent Vollachia, who sat high above the clouds to ordinary soldiers.
 

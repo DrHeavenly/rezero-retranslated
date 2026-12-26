@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch055_jp.md",
   "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
   "final_path": "final_chapters/arc_8/arc08_ch055_final.md",
-  "output_sha256": "9bc59888a3550c8e8665e7f8ffb4471a96f51c39d18e141bdef3ebc607d19cbb",
+  "output_sha256": "312702b8edbfa0c72c0a85b9df810e70838395a84cbc0e86430c8f23c5a6d5df",
   "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -163,6 +163,29 @@
         "\"All that mattered to her was that\" is not in the Japanese, where ただ only turns from what she failed to appreciate to how irreplaceable Balleroy became."
       ],
       "prior_receipt_sha256": "57a670062851b1fded0092dea04b87d9633534805cd0da1fb870bfdce5b6c23e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9bc59888a3550c8e8665e7f8ffb4471a96f51c39d18e141bdef3ebc607d19cbb",
+      "output_sha256": "312702b8edbfa0c72c0a85b9df810e70838395a84cbc0e86430c8f23c5a6d5df",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        86,
+        313,
+        320,
+        400
+      ],
+      "findings": [
+        "\"the ruin cut off\" is unidiomatic and misreads as an unfinished passive; 破滅は途絶える means the destruction would cease.",
+        "“The strength that gave him had even supplied” misreads at first as a relative clause (“strength that gave him…”), so the reader has to backtrack.",
+        "悩ましいぐらい says the smile is out of place to a vexing degree, not that the smile itself looks troubled.",
+        "牙を剥かんとしている means the ace is about to bare its fangs, but the English has it already doing so."
+      ],
+      "prior_receipt_sha256": "7852b1c0cb2c6502c9e29a889d1caf80365ed39902ddd79d16f6315b0b4c976b"
     }
   ]
 }

@@ -118,7 +118,7 @@ Of course, if it were a case like Subaru’s, sprouting an Authority after the f
 
 The role played by Hoshin of the Wastes, wielder of that Divine Protection of Appraisal, had been monumental—a staggering achievement passed down across hundreds of years.
 
-Anyone capable of pulling off a feat like that was bound to see the world and weigh its values differently from ordinary people, and the same held true for Russell. Which was exactly why he didn’t ask to be understood.
+Anyone capable of pulling off a feat like that was bound to have an eye for things and a sense of values different from other people’s, and the same held true for Russell. Which was exactly why he didn’t ask to be understood.
 
 Because—
 
@@ -142,7 +142,7 @@ If he’d relied on his Divine Protection to judge even his success or failure a
 
 Hearing Russell’s conclusion, Beatrice, who had lived through long ages herself, spoke with a bitter frown.
 
-Yet Beatrice’s point only carried weight because she herself had the will to change; to Russell, who found no value in that, it plainly didn’t reach.
+Yet Beatrice’s point only carried weight because she herself had the will to change; it plainly didn’t get through to Russell, who found no value in that.
 
 Feeling that gulf acutely, Subaru let out a long breath.
 

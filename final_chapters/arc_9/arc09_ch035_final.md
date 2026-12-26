@@ -456,7 +456,7 @@ Savoring the fragrance rising through her nose and the flavor on her tongue, Rem
 
 Ram didn’t say it aloud. Yet surely, hope had been placed in the taste of this tea as well.
 
-Tea this exquisite, brewed as only Ram could brew it—it wasn’t hard to imagine that the Rem before losing her memories had savored it too. Indeed, the masterly brew, so moving it nearly brought tears to her eyes, seemed to seep with tenderness into every corner of Rem’s body.
+Tea this exquisite, brewed as only Ram could brew it—it wasn’t hard to imagine that Rem, before she lost her memories, had savored it too. Indeed, the masterly brew, so moving it nearly brought tears to her eyes, seemed to seep with tenderness into every corner of Rem’s body.
 
 And yet, it did not stir Rem’s memories or bring the hoped-for result.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch020_jp.md",
   "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
   "final_path": "final_chapters/arc_8/arc08_ch020_final.md",
-  "output_sha256": "b36e49b8fd7b2b7e09a6e16d8360b2796172edeb0a358586861dd61e5cc74a04",
+  "output_sha256": "c7425f7ed3c4b8af87c965b74a260c0c88d426ce3ca3dbf16f19aa48582a7538",
   "reference_sha256": "9fc7a84ce18d3559310fd064cbe535e4bd1ec219e1e7beb123c44a532be42462",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -155,6 +155,25 @@
         "The useful thing is あれら, the people kept at his side, but the English calls it \"it\" and then switches to \"them\", so \"it\" has no clear referent."
       ],
       "prior_receipt_sha256": "f0e46a64e9070673de6cc06268b46ac5741928aac98df908d66be2041b02ef4f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b36e49b8fd7b2b7e09a6e16d8360b2796172edeb0a358586861dd61e5cc74a04",
+      "output_sha256": "c7425f7ed3c4b8af87c965b74a260c0c88d426ce3ca3dbf16f19aa48582a7538",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        167,
+        216
+      ],
+      "findings": [
+        "\"If you are, myself, I am delighted\" strands \"myself\" between commas, so the sentence trips the reader.",
+        "\"what Garfiel sensed was off came down to\" is a garden-path sentence with stacked verbs, so the reader has to reparse it to find the subject (ガーフィールの違和感の正体は)."
+      ],
+      "prior_receipt_sha256": "b55400e10add1d583a7692b75001c023715f499430b9b753f5e4add1af8db561"
     }
   ]
 }

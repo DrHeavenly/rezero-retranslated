@@ -256,7 +256,7 @@ Even arriving at the same practical conclusion as Otto and Beatrice, Emilia shap
 
 “So,” Emilia said, turning her eyes toward Louis,
 
-“You were worrying about Subaru. I can’t believe that was a lie. So just like this girl who’s putting her whole heart into believing in you, I want to believe in you, too.”
+“You were worrying about Subaru. I don’t think that was a lie. So just like this girl who’s putting her whole heart into believing in you, I want to believe in you, too.”
 
 “—Hk, Emilia-sama, that’s—”
 
@@ -336,7 +336,7 @@ Whether Natsuki Subaru had gone and pulled off something outrageous yet again.
 
 “What a headache…”
 
-Thinking about how the people around them would evaluate Subaru if that actually turned out to be true left Otto with a heavy heart.
+Thinking about how the people around them would evaluate Subaru when that actually happened left Otto with a heavy heart.
 
 He thought it was high time other people learned what Subaru was really like as a person, but—
 

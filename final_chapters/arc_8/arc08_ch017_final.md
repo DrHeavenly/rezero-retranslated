@@ -294,7 +294,7 @@ One corpse burst into flames; another froze solid in ice. One had its limbs seve
 
 Every single hit was lethal, carrying destructive force that made them shatter to pieces with an audible crack a second later. At that display, both Garfiel and even Mizelda raised their brows slightly in surprise.
 
-“Just as reported, the fire attribute is the most effectiiive. Wind penetrates poorly, and earth behaves no differently from blunt force. Freezing them solid looks rather wasteful of mana.”
+“Just as reported, the fire affinity is the most effectiiive. Wind penetrates poorly, and earth behaves no differently from blunt force. Freezing them solid looks rather wasteful of mana.”
 
 Yet Roswaal, the one who had cast the spells, was gauging their resilience not by the mere fact that he had killed them, but by how cleanly each attack took effect.
 

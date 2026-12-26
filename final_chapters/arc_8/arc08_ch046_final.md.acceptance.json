@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch046_jp.md",
   "source_sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
   "final_path": "final_chapters/arc_8/arc08_ch046_final.md",
-  "output_sha256": "26747793a20ed2172469c00a2f9762b30f1006be146c6cf199632f8294505713",
+  "output_sha256": "1652e1bb790a4c871bd1eb4f9778a538a4f675f74a236b1831f73fcdebd2e369",
   "reference_sha256": "9cc25e9a4ce6880944d558cd8935232e9f6f0dfe651474dd02d689f0c3e834d0",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,23 @@
         "The Japanese has one Rowan whose sword strokes are all knocked down, not several Rowans being struck down, and \"had struck\" also breaks the tense."
       ],
       "prior_receipt_sha256": "a4f9187a9636a2d3059f074877b7eaa49edbda810f5a988b31fb7f1e28e87842"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "26747793a20ed2172469c00a2f9762b30f1006be146c6cf199632f8294505713",
+      "output_sha256": "1652e1bb790a4c871bd1eb4f9778a538a4f675f74a236b1831f73fcdebd2e369",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        165
+      ],
+      "findings": [
+        "Sentence-initial \"So\" reads as \"therefore\", but そう only points back to the line just spoken (\"thus\", \"with those words\"), so it suggests a cause that is not in the Japanese."
+      ],
+      "prior_receipt_sha256": "581a24c5e784cc2c7a359f4d1bb645e411748fce3de10c39a96499306f17359f"
     }
   ]
 }

@@ -452,7 +452,7 @@ A dragon with its wings severed, falling to the earth.
 
 Emilia had no wings and was no dragon, so she could not begin to imagine how unbearable that would be. Even so, she could tell that it would wipe out Mezoreia’s chances of winning.
 
-Because she could never imagine Mezoreia keeping up on the ground with a Cecilus it could not even keep up with in the sky.
+Because if Mezoreia could not keep up with Cecilus even from the sky, she could not imagine it ever managing to do so on the ground.
 
 *“—This dragon!!”*
 
@@ -606,7 +606,7 @@ This split-second speculation fell away as soon as his sight returned. Then what
 
 His lips moved faster than hand or foot and let slip a sound as he glared into the black eyes before him.
 
-At those words from Abel, the snatched *oni mask* now back on his face, the fake Emperor before his eyes—no, Chisha Gold—twisted his lips upon a face that was not his own.
+At those words from Abel, who now had the snatched *oni mask* back on his face, the fake Emperor before his eyes—no, Chisha Gold—twisted the lips of a face that was not his own.
 
 Abel saw just how decadent that smile was on his own face, and his eyes went wide.
 

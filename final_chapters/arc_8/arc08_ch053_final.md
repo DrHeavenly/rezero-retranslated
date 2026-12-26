@@ -64,7 +64,7 @@ Anastasia’s First Knight—the Finest of Knights, whose steadfast sense of dut
 
 —Originally, whether the battlefield turned out to be the imperial capital or the fortress city, it had been a foregone conclusion that Roswaal would be the one matched against Balleroy Temeglyph.
 
-As an old acquaintance of Serina Dracroy’s, Roswaal had been entrusted with putting to rest Balleroy, whom she had looked after since he was a child. That was not why.
+That was not because Roswaal was an old acquaintance of Serina Dracroy’s and had been entrusted with the role of putting to rest Balleroy, whom she had looked after since he was a child.
 
 Roswaal was not devoid of sentiment, yet his habit was always to exclude decisions swayed by feeling.
 
@@ -650,7 +650,7 @@ In any event, Balleroy had been unable to recall the moment of his death.
 
 However, from what he heard of the other corpse soldiers, aside from those who had died without ever knowing what hit them, there didn’t seem to be a single one who had forgotten the events leading up to their end.
 
-All the more reason Balleroy had thought about it—searching for an answer that wouldn’t come, wondering why he had died.
+That was precisely why Balleroy had thought about it—searching for an answer that wouldn’t come, wondering why he had died.
 
 And he had pondered as thoroughly as he could how he might have died.
 

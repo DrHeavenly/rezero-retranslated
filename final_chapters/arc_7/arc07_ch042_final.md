@@ -496,7 +496,7 @@ But Medium immediately nodded with a “That’s riiight.” With her shrunken b
 
 “——?”
 
-Subaru tilted his head, taken aback by Medium’s nerve in adding “-chan” even to Yorna’s name as if it were nothing.
+Medium tilted her head, and Subaru was taken aback by her nerve in adding “-chan” even to Yorna’s name as if it were nothing.
 
 Olbart, meanwhile, seemed similarly disarmed. Turning his gaze toward Crimson Lapis Castle, where Medium was pointing, he murmured, “Well, now.”
 

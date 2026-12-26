@@ -8,7 +8,7 @@ Led by the guard, Subaru had been brought to the topmost level of Ginunhive. Bey
 
 Inside the spacious room sat only a work desk, a work bookshelf, and a work supply cabinet. The room was practically too big for what little was in it, so there was probably more in here originally.
 
-A Governor’s office stripped of everything unnecessary for work—the remarkably tidy, no-nonsense impression of the place reflected Gustav’s humorless personality so well that it conversely put Subaru at ease.
+A Governor’s office stripped of everything unnecessary for work—the remarkably tidy, no-nonsense impression of the place reflected Gustav’s humorless personality so well that it actually put Subaru at ease.
 
 “You tell me to wait till you get to a good stopping point, but there ain’t even a chair.”
 
@@ -264,7 +264,7 @@ Deciding everything about someone based on a first impression was a ridiculous w
 
 Regretting the words that had slipped out on reflex, Subaru met Gustav’s glare with one of his own.
 
-From Gustav’s perspective, Subaru must have been an impossibly difficult child to handle. Even when sent into the “Sparka” under the pretext of disciplinary punishment, it hadn’t fazed Subaru in the slightest.
+From Gustav’s perspective, Subaru must have been an impossibly difficult child to handle. Even being sent into the “Sparka” under the pretext of disciplinary punishment hadn’t fazed Subaru in the slightest.
 
 Gustav must have realized by now that such measures didn’t work as punishment on Subaru.
 
@@ -458,7 +458,7 @@ Defying the will of His Excellency the Emperor, Subaru had openly declared his i
 
 Even if, to verify that fact, Subaru had been handed the disciplinary punishment of participating in the next “Sparka.”
 
-“Which means for Bassu, who was planning to participate in the next ‘Sparka’ either way, it’s no skin off your back!”
+“Which means it’s no skin off your back, Bassu, since you were planning to participate in the next ‘Sparka’ either way!”
 
 “Saying I was eager to do it either way is going a bit too far, I think. Even I don’t wanna participate in a terrifying event like the ‘Sparka’ if I can get away with not doing it.”
 

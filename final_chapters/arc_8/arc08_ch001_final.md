@@ -10,7 +10,7 @@ Yet in the battle as it stood now, the seed that had sprouted most vigorously wa
 
 Standing atop a mountain of rubble, a man raises his voice on an improvised stage.
 
-He is a handsome man, a fire in the reasoned gaze of his sharp black eyes and dried blood stuck to his black hair, his voice carrying clearly even across a battlefield echoing with thunderous roars.
+He is a handsome man, his sharp black eyes alight with fervent reason and dried blood stuck to his black hair, his voice carrying clearly even across a battlefield echoing with thunderous roars.
 
 On a battlefield ruled by violence—no, in the Vollachian Empire ruled by violence—what on earth could there be to draw anyone to the figure he cuts, standing there looking so physically weak?
 

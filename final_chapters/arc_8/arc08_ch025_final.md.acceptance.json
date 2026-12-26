@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch025_jp.md",
   "source_sha256": "8259de3b2d832fe0f695c9d17963ccd6c4e8751db310a257e57be3c14ab993d9",
   "final_path": "final_chapters/arc_8/arc08_ch025_final.md",
-  "output_sha256": "3de11fb6189fbd1b296e1a84f16b1a37b9cde6721f6b47b94b7c86a5499cafe1",
+  "output_sha256": "a388fc611664602c5d03e729a9f3b152ad2db2e8ab2bfde702ade643b821d3b2",
   "reference_sha256": "824fe3a572387b19a9460a9f4b96ae2b2f8ed342d26d7da1cae42d96dac6f2c3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -125,6 +125,23 @@
         "竜船 is “dragonship”"
       ],
       "prior_receipt_sha256": "d31bda4954d3960206ded200151f636e1aab9be7b6ca9bd4d477df37e5057a3d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3de11fb6189fbd1b296e1a84f16b1a37b9cde6721f6b47b94b7c86a5499cafe1",
+      "output_sha256": "a388fc611664602c5d03e729a9f3b152ad2db2e8ab2bfde702ade643b821d3b2",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        175
+      ],
+      "findings": [
+        "後者の方は驚くに値しない says Vincent's knowing of Miles should not surprise Flop, who has just reacted with surprise, but \"nothing remarkable about hearing Miles's name\" reads as Vincent being unimpressed at hearing the name."
+      ],
+      "prior_receipt_sha256": "75206ffc30e8a382734e660c36d13d621026eb3fb8c727dab848d97dbfe1f687"
     }
   ]
 }

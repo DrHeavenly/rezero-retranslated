@@ -16,7 +16,7 @@ Facing that thrill squarely, Frederica murmured with a feeling she held apart fr
 
 Whether one ought to call it fortunate or unfortunate, though as a member of the camp she had stood by at the edge of a great maelstrom, Frederica had not been struck by any conspicuous calamity.
 
-There was probably only the burning old Roswaal Manor where she had reunited with Garfiel after more than ten years, that fight with Meili and her female partner. The only battlefield so desperate that her own life had truly been in danger.
+The one exception was probably the burning old Roswaal Manor where she had reunited with Garfiel after more than ten years, and that fight there with Meili and her female partner. That was the only battlefield so desperate that her own life had truly been in danger.
 
 Because she had spent time that was, in a sense, so peaceful, she was forced to realize it whether she liked it or not.
 

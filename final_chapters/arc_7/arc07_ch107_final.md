@@ -178,7 +178,7 @@ Naturally, once word of that deed spread, Vincent Abellux had come to be perceiv
 
 “Well, well, my word…”
 
-The more he heard, the more Vincent’s thinking left him nothing to do but marvel. It was hard to believe he was twelve.
+The more he heard, the more he marveled at Vincent’s thinking. It was hard to believe he was twelve.
 
 At the same time, Chesha felt that even if Vincent forgave his rudeness, he himself would probably be unable to fulfill the role the boy desired of him.
 
@@ -498,7 +498,7 @@ Remaining at Vincent’s side without being able to find an answer to that inner
 
 Told that so bluntly, and clapped on the shoulder to boot, Chisha was left speechless.
 
-Partly because of the shameless familiarity with which the boy closed the distance between them, yet the biggest reason was looking back at his own life and realizing the fact that he had never had anyone he could call a friend.
+The shameless familiarity with which the boy closed the distance between them was part of it, but the biggest reason was that, looking back at his own life, he realized he had never had anyone he could call a friend.
 
 Over the several years since abandoning his home village, being picked up straightaway by Vincent, and frantically studying, working, and struggling under him, he had never made a single close friend.
 
@@ -1136,7 +1136,7 @@ How much of that suggestion did he really mean? Once again, Chisha could not rea
 
 He had caught himself thinking for an instant that it might be worth trying, which must have been proof of how shaky the ground under his feet had become.
 
-Just as Ubilluk suggested, if he confided this truth to Cecilus and guided the boy—who would likely be completely baffled by the details—he might very well be able to mow down the citizens of the Empire.
+Just as Ubilluk suggested, if he confided this truth to Cecilus and guided the man—who would likely be completely baffled by the details—he might very well be able to mow down the citizens of the Empire.
 
 —No, that too was impossible.
 
@@ -1250,7 +1250,7 @@ It has to steer clear of Vincent Vollachia, and it calls itself ruin? The Great 
 
 “His Excellency *is* the Vollachian Empire. Trampling across the land after His Excellency is gone and calling that ruin is a side-splitting farce of the highest order.”
 
-In a manner of speaking almost like Cecilus’s, he mocked the yet-unseen Great Disaster.
+Sounding almost like Cecilus, he mocked the yet-unseen Great Disaster.
 
 Mocking the Great Disaster that he himself would likely never lay eyes upon, he stuck out his tongue at it.
 
@@ -1282,7 +1282,7 @@ Something had pierced the body from behind, right through its unguarded chest. I
 
 With no arm to support its listing frame, the body collapsed helplessly onto the carpet.
 
-Lying there, the fallen body did not twitch an inch; let alone parting words, not even a final breath escaped its lips.
+Lying there, the fallen body did not so much as twitch; not even a breath escaped its lips, let alone any parting words.
 
 With one’s heart pierced through, no living creature could survive.
 

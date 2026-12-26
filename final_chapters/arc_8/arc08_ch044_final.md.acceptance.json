@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch044_jp.md",
   "source_sha256": "83b8fbb8e6725fb5c16467a2d0cd893b03bc1894e4ad7fe624b21dfde8677892",
   "final_path": "final_chapters/arc_8/arc08_ch044_final.md",
-  "output_sha256": "1d521db4c7921a29fd631a85420c9d895f6d0d57730cde431a512f138e0b2451",
+  "output_sha256": "f6060c69dc18f6f2dcc5276e73a58b4eee5a2a2cb3ef13d45036da0c0ce8fd4d",
   "reference_sha256": "afd6d4ec5b32cdd34240b40389a3eb25aa3bfc151621b527ff5c1ab2ccd42c8a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,23 @@
         "言ったんだよ only says that the captain said it, but \"told me to\" turns this into an order to act that the Japanese does not contain."
       ],
       "prior_receipt_sha256": "3501e20d110c41bb918144001c3b09649193412f782cbe812932d52c1d32523d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1d521db4c7921a29fd631a85420c9d895f6d0d57730cde431a512f138e0b2451",
+      "output_sha256": "f6060c69dc18f6f2dcc5276e73a58b4eee5a2a2cb3ef13d45036da0c0ce8fd4d",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        187
+      ],
+      "findings": [
+        "\"Beatrice's reception\" misreads as a reception given to Beatrice, whereas ベアトリスの態度 is her attitude toward Roswaal."
+      ],
+      "prior_receipt_sha256": "7f25825111fbd165ec657147d263ba520649bae92deac473d44d0e0504221ab1"
     }
   ]
 }

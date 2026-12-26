@@ -534,7 +534,7 @@ Only, he knew that if he simply slunk back to his companions now, he’d be stuc
 
 While he was lost in thought, Subaru and the others had, before he knew it, made a full circuit of the cemetery.
 
-The grounds were hardly small, yet as a cemetery in the Noble District, most of the dead resting here seemed to have borne heavy responsibilities for the Kingdom, and they were treated in death with a courtesy that more than matched it. The deeper into the cemetery they went, the larger and more painstakingly kept each grave marker became, which in turn made the faces of the few mourners easier to pick out—so it was hard to imagine they’d simply walked right past Ferris.
+The grounds were hardly small, yet since this was a cemetery in the Noble District, most of the dead resting here seemed to have borne heavy responsibilities for the Kingdom, and they were treated in death with a courtesy that more than matched it. The deeper into the cemetery they went, the larger and more painstakingly kept each grave marker became, which in turn made the faces of the few mourners easier to pick out—so it was hard to imagine they’d simply walked right past Ferris.
 
 If they at least knew *whose* grave he’d come to visit, that would be another story.
 

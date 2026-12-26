@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch001_jp.md",
   "source_sha256": "e7565ac1e64a430cc8b696a244e23216e32efc9c6c6a9d080775c8492de44cbf",
   "final_path": "final_chapters/arc_8/arc08_ch001_final.md",
-  "output_sha256": "03fb588aad9f9ae48525e2ef4eb45af0fe3a2b51ed1905c36e8b084bbd802e48",
+  "output_sha256": "0bab4b4d0163df1b207c84c9a59505c8ccb1fc8505bab2a6b84ab959e1955e28",
   "reference_sha256": "eba9e806b32dcf956c8bbc6c5925930aa20fd5763dccc321a8d41601a2e2814d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -96,6 +96,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "697cd5aeb26aa230040f4f41e58ca62e0b878994ace943675fdfbc2fc08f7f90"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "03fb588aad9f9ae48525e2ef4eb45af0fe3a2b51ed1905c36e8b084bbd802e48",
+      "output_sha256": "0bab4b4d0163df1b207c84c9a59505c8ccb1fc8505bab2a6b84ab959e1955e28",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        6
+      ],
+      "findings": [
+        "\"A fire in the reasoned gaze\" makes the reader stumble, since \"reasoned\" describes arguments rather than a gaze, and it blurs 熱を帯びた理性 (reason tinged with heat) dwelling in his eyes."
+      ],
+      "prior_receipt_sha256": "9f162eeefd81f3da5f0fedc794040f874e4d9af5424f6e9839c95f7f33a06568"
     }
   ]
 }

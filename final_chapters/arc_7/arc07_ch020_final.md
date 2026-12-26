@@ -598,7 +598,7 @@ He did not want to imagine that enemies like Todd existed besides Todd himself. 
 
 The thought that this might be the standard in the Vollachian Empire—
 
-“—It seems the negotiations are dragging on, are they not.”
+“—It seems the negotiations are dragging on.”
 
 “————”
 
@@ -1050,7 +1050,7 @@ In answer to Subaru’s question, Abel cruelly twisted his chillingly beautiful 
 
 “What?”
 
-Subaru looked down with immense satisfaction as Abel knitted his shapely brows at the insult.
+Subaru looked down with immense satisfaction at Abel’s face as he knitted his shapely brows and muttered the word.
 
 Then he turned to face Flop.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch069_jp.md",
   "source_sha256": "386ad419d9d59ccf75de8fc90dbe199862ddae31dbd99791990cda7bc0e54113",
   "final_path": "final_chapters/arc_8/arc08_ch069_final.md",
-  "output_sha256": "ee14612965e077a9e49657b27678301183f92aa2e8e920281722edc27e518656",
+  "output_sha256": "9756fa38b5a297c708884336b206b8b12c6e4126aa54ff375e59132fb389637b",
   "reference_sha256": "13f87f251928bbde91e55ad4b7a2dd306ea283e851b55bb962f78c4f2fbb62f1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -127,6 +127,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "d59ebc1b45d85316a201205fce2809b89f9d56e0394e912d80ff2abcc673be2f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ee14612965e077a9e49657b27678301183f92aa2e8e920281722edc27e518656",
+      "output_sha256": "9756fa38b5a297c708884336b206b8b12c6e4126aa54ff375e59132fb389637b",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        138
+      ],
+      "findings": [
+        "“Why did you betray” leaves a transitive verb with no object, and the question ends in a period, so the line reads as broken English where 「なんで裏切った」 is a complete, natural question."
+      ],
+      "prior_receipt_sha256": "d3b15d5e9e6997e51e8a3cf65927be30e14f5a7a3c965003745dcb8135b6b342"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch017_jp.md",
   "source_sha256": "a899893ad94702b3c563743fb4486a1903bfdcc19f6379b25b5122ea865bb249",
   "final_path": "final_chapters/arc_10/arc10_ch017_final.md",
-  "output_sha256": "90fc0a632a4c7a300b42dab75db26f4fb1309c0a106e32edfdc1dc1f8b30466b",
+  "output_sha256": "b0b7ea4d911d4663a808de170040872b9c67dada3fdc6679487e50056d9eb818",
   "reference_sha256": "f5216814d4855f3aae933aadd4faa1f4e53a832fa665ecacc92105e96c1e5374",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,23 @@
         "水門都市 is “Water Gate City”"
       ],
       "prior_receipt_sha256": "f13ee0a4d8b481d007794395f12d6fd4226b33346e681ef5af291d67a9f7df5b"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "90fc0a632a4c7a300b42dab75db26f4fb1309c0a106e32edfdc1dc1f8b30466b",
+      "output_sha256": "b0b7ea4d911d4663a808de170040872b9c67dada3fdc6679487e50056d9eb818",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        369
+      ],
+      "findings": [
+        "\"Left the Royal Guest Hall under watch\" reads as if they left while being watched or left the hall in that state, when 監視下に置かれた describes the hall they escaped from."
+      ],
+      "prior_receipt_sha256": "825556f79cf5564f7afa6f04397f86de5466843639cf8bc5012a7fcaa052cad9"
     }
   ]
 }

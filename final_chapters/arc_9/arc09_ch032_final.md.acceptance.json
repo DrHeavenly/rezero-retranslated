@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch032_jp.md",
   "source_sha256": "ebbe6eb8d9138f5a49da75d6ab4a0544661873eddfe2f38b18e30a54f69ec008",
   "final_path": "final_chapters/arc_9/arc09_ch032_final.md",
-  "output_sha256": "5d4accdcef37b66134dc5eb1e7a7ba3a205a9174c2a26f56117e23c4f8ea9e62",
+  "output_sha256": "efeefe6925489a61d051ef0b8ea9caf3d079317a9628c1d3c87b0e9d484f5938",
   "reference_sha256": "e1cfb63a06cdd3f7d7c5fdfa9c1fd4217a5e4af14ad733a564ad4f2e44e11952",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -128,6 +128,23 @@
         "review fix"
       ],
       "prior_receipt_sha256": "0ef705bbd3f748cae67edcac3b470fa04823e750efd07720293bd7bc7c9fd90f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5d4accdcef37b66134dc5eb1e7a7ba3a205a9174c2a26f56117e23c4f8ea9e62",
+      "output_sha256": "efeefe6925489a61d051ef0b8ea9caf3d079317a9628c1d3c87b0e9d484f5938",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        185
+      ],
+      "findings": [
+        "“Whom he cherished as his mistress” makes a reader stumble because it suggests a lover, whereas 主として慕う means he is devoted to Annerose as the master he serves."
+      ],
+      "prior_receipt_sha256": "043cc16dc5072bf49f163588c30a32f1204f791a99ffa8fde7a64ce7eab8bc03"
     }
   ]
 }

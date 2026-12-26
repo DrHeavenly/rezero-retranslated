@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch031_jp.md",
   "source_sha256": "7f33d611a179756f3f04bdb16235add1bd4dfb91822f28fbb50956d24ca7e677",
   "final_path": "final_chapters/arc_8/arc08_ch031_final.md",
-  "output_sha256": "0ac537aeb75c80a4ad74ab539ac354d16481dc36272853b888d37485f0664b92",
+  "output_sha256": "adc9e574c4d23f290dab25713f33b81be1ba854748da806fce06e9ff943a9089",
   "reference_sha256": "b9f307e63b6704c346e83dc31d0e5c9fee152f2de7976220a0a3d9e82a89c0ac",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -78,6 +78,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "af278e8b33015888dfba95d1d57e4d237912a499a3afd85263173e9d5417f372"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0ac537aeb75c80a4ad74ab539ac354d16481dc36272853b888d37485f0664b92",
+      "output_sha256": "adc9e574c4d23f290dab25713f33b81be1ba854748da806fce06e9ff943a9089",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        57
+      ],
+      "findings": [
+        "Settled term: 属性 is affinity"
+      ],
+      "prior_receipt_sha256": "b236a183b3b16515d89e6a9ca00151055a3958c89a9a8fcc2146a1300ee71e9d"
     }
   ]
 }

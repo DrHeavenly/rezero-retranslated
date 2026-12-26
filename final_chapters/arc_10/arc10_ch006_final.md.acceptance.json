@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch006_jp.md",
   "source_sha256": "bef521945e58dd7ddf55b83e3cc21483350c0127d24a733f653491c9ee99eedc",
   "final_path": "final_chapters/arc_10/arc10_ch006_final.md",
-  "output_sha256": "752fb3dd61f70a4e66c886e76d120f4f7bd187c042404d7af77d8e329e62cba4",
+  "output_sha256": "420e89109853625cc8e880d1f7388080ec074a1ec4b71cac1bed52c19f255978",
   "reference_sha256": "e9f2f7f29b886e9385c39a48b19e09413cce8aac36f48f061638e89e522bfb08",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -90,6 +90,23 @@
         "\"marks that had been where I could see seemed to be gone\" stacks two verb phrases, so the reader stumbles at \"see seemed\" and has to reparse the sentence."
       ],
       "prior_receipt_sha256": "532163e8e745cb754ac50b2de3246df5eab7a30bbfe6a2931b2a1adcebd6c678"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "752fb3dd61f70a4e66c886e76d120f4f7bd187c042404d7af77d8e329e62cba4",
+      "output_sha256": "420e89109853625cc8e880d1f7388080ec074a1ec4b71cac1bed52c19f255978",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        221
+      ],
+      "findings": [
+        "“Regulus and I were almost forced to hold a wedding” makes Regulus a victim of coercion, but 私とレグルスの結婚式が開かれそうなところ only says their wedding was about to be held there, and Regulus was the one who wanted it."
+      ],
+      "prior_receipt_sha256": "db950db08a6928f5f04ae0095d4e4b2dbd1d6ab649ef537a9e58a4e9af6cd09b"
     }
   ]
 }

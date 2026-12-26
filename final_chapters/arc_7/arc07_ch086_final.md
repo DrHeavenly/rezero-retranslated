@@ -236,7 +236,7 @@ Since he alone had survived that suffering, their deaths must have been cruel in
 
 And cruelest of all was—
 
-“—Huh, someone survived? Lucky… No, bad luck? You’ve got it bad, huh.”
+“—Huh, someone survived? Lucky… No, unlucky? You’re an unlucky one, huh.”
 
 Amid the devastation and the thick stench of scorched plants and human flesh, a man appeared, treading across ground littered with charcoal.
 

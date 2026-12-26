@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch014_jp.md",
   "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
   "final_path": "final_chapters/arc_9/arc09_ch014_final.md",
-  "output_sha256": "ff4fa061c9105edb01e4c563940e5803900e1ede491f83730417ea6395599df6",
+  "output_sha256": "53865aec9000ad5ce02a3eb7f7e6dce89082087de71ae65fadb2c80f4d458820",
   "reference_sha256": "5d9faab879b7ab93755c4c098b054cf29bb78094e9a71c1477c6cc541197d390",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -187,6 +187,25 @@
         "\"trample that respect of his opponent’s viciously into the dirt\" makes the reader stumble, because the possessive \"opponent’s\" runs straight into the adverb \"viciously\"."
       ],
       "prior_receipt_sha256": "151b71f0f53198e34a4cef29ecdaab37c030787de855c69e270eac7de9a69f88"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ff4fa061c9105edb01e4c563940e5803900e1ede491f83730417ea6395599df6",
+      "output_sha256": "53865aec9000ad5ce02a3eb7f7e6dce89082087de71ae65fadb2c80f4d458820",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        108,
+        275
+      ],
+      "findings": [
+        "\"In a split second ... split the white light cleanly in two from head-on\" repeats \"split\" clumsily and ends on the unidiomatic \"from head-on\", while 刹那 marks the moment (\"in that instant\") rather than a duration.",
+        "The opening noun phrase \"Divine Dragon Volcanica, possessing...\" never gets a verb, and \"his *Memories*\" then seems to mean Volcanica's, so the reader loses track of whose memories are in whose husk."
+      ],
+      "prior_receipt_sha256": "8a42f27082ddfa5d878769a73b9825aba5814f25e5e9280e24926d7a26b25666"
     }
   ]
 }

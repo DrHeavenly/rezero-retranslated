@@ -266,7 +266,7 @@ Clicking her tongue, Felt sank her teeth into the dried meat she’d been handed
 
 It had only been two and a half days since she’d been separated from them, and already she missed Flam and Grassis’s cooking.
 
-Even the heavily seasoned guy-food Ezzo, Lachins, and the others occasionally put on the table beat trail rations by a mile. Flam and the rest got mad about “right person for the right job” whenever anyone suggested letting Reinhard cook, so she didn’t make him do it, though when she secretly had him bake sweets on the side, he wasn’t half bad at it.
+Even the heavily seasoned guy-food Ezzo, Lachins, and the others occasionally put on the table beat trail rations by a mile. Flam and the rest got mad and insisted on “the right person for the right job” whenever anyone suggested letting Reinhard cook, so she didn’t make him do it, though when she secretly had him bake sweets on the side, he wasn’t half bad at it.
 
 Unfortunately, Felt’s and Old Man Rom’s own cooking skills were catastrophic—it was a miracle they’d spent nearly ten years hanging around the Loot House without dying of food poisoning. Come to think of it, maybe that was why Felt hadn’t grown as much as other kids her age.
 

@@ -442,7 +442,7 @@ The role of the stabbed, fallen offering—and the role of holding down the fall
 
 With a raspy mutter, the Authority of Greed—Cor Leonis—was driven hard once again.
 
-He didn’t need to speak the name to use it, yet right now he wanted to keep his brain working even a little. If he let his guard down, his consciousness would black out the next instant and he’d die. Even the agony of overusing it was welcome right now as a sign of change.
+He didn’t need to speak the name to use it, yet right now he wanted to keep his brain working even a little. If he let his guard down, his consciousness would black out the next instant and he’d die. Even the agony of overusing it was welcome right now, simply for being a change.
 
 Within that shift, Subaru sensed his allies scattered across Castle Kugelschreiber. Every single one of them was fuel keeping Subaru tethered here, yet the real aim of activating Cor Leonis wasn’t pinpointing his allies’ locations. —It was the restoration of the Little King.
 

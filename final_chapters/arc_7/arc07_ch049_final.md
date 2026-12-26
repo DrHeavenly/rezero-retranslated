@@ -464,7 +464,7 @@ Depending on how things went, Louis might leap out as if she had Subaru’s back
 
 “Ubilluk-san, is your body on the flexible side?”
 
-“Me? Well, from my experience in my old line of work, being flexible let me handle all sorts of things, so I made a point of staying flexible. Myself, I have to ask, what on earth are you asking me?”
+“Me? Well, from my experience in my old line of work, being flexible let me handle all sorts of things, so I made a point of staying flexible. But what on earth am I being asked here?”
 
 “N-no, nothing… By helping each other out, do you have something you want us to help you with?”
 
@@ -522,7 +522,7 @@ Tilting his head, Ubilluk looked back and forth between the unresponsive Subaru 
 
 Louis might simply not have understood the content of what he said, but Subaru was different. Having heard Ubilluk’s answer, Subaru was simply at a loss for words.
 
-Just when he had wondered if some grand, far-reaching reason was hidden behind it.
+And here he had been wondering if some grand, far-reaching reason was hidden behind it.
 
 “You just felt like taking a walk, went outside, and we showed up where you were resting?”
 

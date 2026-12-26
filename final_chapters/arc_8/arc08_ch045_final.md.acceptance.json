@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch045_jp.md",
   "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
   "final_path": "final_chapters/arc_8/arc08_ch045_final.md",
-  "output_sha256": "273bff008ef912238a6739521b123d0bdc0e1ba7dbb1e4fc52dfa782468ac9fa",
+  "output_sha256": "6155efacbc027b432e29e32ef126a0e76fb83d4d729826d94aabb011afe4aece",
   "reference_sha256": "c5ca7898804e6f50752d7cc34b790d5a774f0ed1805ba8824d58bba6c8defde2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -150,6 +150,23 @@
         "The sentence breaks down grammatically: \"the young woman resolved to face a cruel reunion, with a mage lending her a hand, locked eyes\" has two unjoined main verbs, where the Japanese makes the resolve a modifier of the young woman."
       ],
       "prior_receipt_sha256": "a6191d0a1679fbd836f54700d4dd452603c0b9091aa4ed71b46d1fef2ac05032"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "273bff008ef912238a6739521b123d0bdc0e1ba7dbb1e4fc52dfa782468ac9fa",
+      "output_sha256": "6155efacbc027b432e29e32ef126a0e76fb83d4d729826d94aabb011afe4aece",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        181
+      ],
+      "findings": [
+        "\"Rushing to the crisis of the precious person\" is unidiomatic English for 大切な相手の窮地に参上する, which means coming to that person in their hour of need."
+      ],
+      "prior_receipt_sha256": "3410078ac2a0e8dc93e682cb91513b66dace572cc2a931656c120a332d7a2ba0"
     }
   ]
 }

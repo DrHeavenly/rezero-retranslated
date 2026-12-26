@@ -546,7 +546,7 @@ Into that standoff—
 
 The one who cut in was neither Subaru nor Emilia. It was Abel.
 
-At the emperor’s interruption, Otto’s gaze sharpened. Unlike Subaru’s casual banter, Otto turned a genuinely disrespectful glare back onto the emperor.
+At the emperor’s interruption, Otto’s gaze sharpened. He turned around and fixed the emperor with a glare that, unlike Subaru’s casual banter, was genuinely disrespectful.
 
 “If there were a benefit, yes. Precisely what do you intend to do? Allow me to say upfront that no amount of reward could possibly make this worth the risk…”
 
@@ -688,7 +688,7 @@ Too scared to look Otto in the face, Subaru panicked at receiving silence for an
 
 “W-What do I do, Beako… Otto won’t even speak to me…”
 
-“I understand how you feel, I suppose. From Otto’s side, he must feel like he’s been made a complete fool of, in fact. His whole plan got smashed to pieces. He’s been made to look like a complete clown, I suppose.”
+“I understand how he feels, I suppose. From Otto’s side, he must feel like he’s been made a complete fool of, in fact. His whole plan got smashed to pieces. He’s been made to look like a complete clown, I suppose.”
 
 “A clown? He doesn’t have to take after Roswaal quite that much…”
 

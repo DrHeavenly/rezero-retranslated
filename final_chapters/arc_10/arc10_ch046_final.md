@@ -604,7 +604,7 @@ Even if he’d never learned Heinkel’s circumstances and kept his first-impres
 
 “Don’t think my opinion of you’s gone up, old man. Whatever your angle was, the way you treated Reinhard was garbage. I’m never forgivin’ you for that.”
 
-“And personally, I’m gonna hold a grudge forever over you ruining that historic moment of reconciliation between Reinhard and Wilhelm-san. Even if I said I’d let the other stuff go.”
+“And personally, I’m gonna hold a grudge forever over you ruining that historic moment of reconciliation between Reinhard and Wilhelm-san. Even if I did say I’d let it go.”
 
 Even when trying to wash things away, some things were simply too big to wash clean.
 

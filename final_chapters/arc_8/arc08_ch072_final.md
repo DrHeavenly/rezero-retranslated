@@ -24,7 +24,7 @@ Leip always chewed over that decades-old humiliation as though it had happened y
 
 According to what she knew, humans possessed a thing called affection.
 
-The sort of thing by which, for instance, even with someone whose disposition or whose relation to one was anything but welcome, ten or twenty years spent together would soften one’s attitude and melt away the thorns in one’s manner.
+The sort of thing by which, for instance, even with someone whose personality or relationship to oneself was anything but welcome, ten or twenty years spent together would soften one’s attitude and melt away the thorns in one’s manner.
 
 Leip, however, had none of that. From him, she always felt a fresh hostility.
 

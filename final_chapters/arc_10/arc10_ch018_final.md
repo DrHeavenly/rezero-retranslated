@@ -98,7 +98,7 @@ Now that Reinhard had caught up to them, the royal castle knew they were here. I
 
 “So that we do not injure the soldiers, is that it?”
 
-“And to prevent any situation in which you are injured as well. If it is me, I can manage that.”
+“And to prevent any situation in which you are injured as well. For me, that is possible.”
 
 Taking over for Otto, who had closed his end of the conversation, Rem drew that answer from Reinhard. The instant it was spoken, a crackling shudder raced through the Royal Capital as if the world itself had broken out in goosebumps.
 
@@ -408,7 +408,7 @@ With scarcely a sound, those two streaks of light closed in faster than arrows o
 
 “I am surprised.”
 
-Yet red used the elbow of the left arm that had just felled green to spin the white-scabbarded sword at his hip half a turn, cleanly batting the light aside from directly across its path.
+Yet red used the elbow of the left arm that had just felled green to spin the white-scabbarded sword at his hip half a turn, catching the light squarely from the side and cleanly batting it away.
 
 With a sound like splashing water, the light burst apart, thwarting the attack meant to reach the red Reinhard—Petra and Meili’s combined strike.
 

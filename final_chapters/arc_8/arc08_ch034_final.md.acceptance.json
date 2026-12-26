@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch034_jp.md",
   "source_sha256": "0b8cee6b9462101cd4eecfdd2294d15092b2bf64edce22bbd8acc3be5fed91d3",
   "final_path": "final_chapters/arc_8/arc08_ch034_final.md",
-  "output_sha256": "753fbfe3c4d49bbec88a981fb4d665a1ac39ae894d32dd1e994627422cc73d71",
+  "output_sha256": "636b77e4deed10331dab047272a5a58a5dd2e04feb0f28f92b8b90f9b95a4cb9",
   "reference_sha256": "40b004e3bdff6c445ff525d3e7c9edcb26bef25084e112841606d99343c5df8f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -115,6 +115,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "50ed0e3e72546110c558c5bd4eacb5d2911409c13aba7d05ab57aaac002303dd"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "753fbfe3c4d49bbec88a981fb4d665a1ac39ae894d32dd1e994627422cc73d71",
+      "output_sha256": "636b77e4deed10331dab047272a5a58a5dd2e04feb0f28f92b8b90f9b95a4cb9",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        95
+      ],
+      "findings": [
+        "\"The fact that Idra and Hiain weren’t overthinking things with ideas like these was the Empire’s national character for you\" equates a fact with a national character and jams the \"for you\" idiom onto a long clause, so the sentence trips the reader."
+      ],
+      "prior_receipt_sha256": "f5a945e0fd722cf1a9351b2a3c3b4112cc47b67e8affdc8b0cba68fb906c4b17"
     }
   ]
 }

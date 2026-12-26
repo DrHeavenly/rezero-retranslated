@@ -310,7 +310,7 @@ At times that gave courage to others, yet it was an equal source of anxiety.
 
 Anastasia’s own gate had a congenital defect.
 
-Unable to take in mana properly, it was a fatal flaw for a mage. Granted, it had nothing to do with the business sense and luck required of a merchant, so it had never given her much trouble.
+It could not take in mana properly, which for a mage, say, would have been a fatal flaw. Granted, it had nothing to do with the business sense and luck required of a merchant, so it had never given her much trouble.
 
 “Ana…”
 
@@ -782,7 +782,7 @@ Her legs wouldn’t obey her, but the arms wrapped around his throat had the ful
 
 He couldn’t pry her arms loose, and his air was cut off completely. He arched backward and, without meaning to, fell onto the grass on his back.
 
-Even pinned beneath Subaru’s back, however, Rem did not release her hold. With Rem on his back, he couldn’t swing his arms to shake her off.
+Even pinned beneath Subaru’s back, however, Rem did not release her hold. With her behind him, he couldn’t swing his arms to shake her off.
 
 Why—the question filled his head.
 

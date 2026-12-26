@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch037_jp.md",
   "source_sha256": "959aa3dfbcc95208dd253d08015ad89af8987176ddd50bed31b3be524575da96",
   "final_path": "final_chapters/arc_9/arc09_ch037_final.md",
-  "output_sha256": "8797e7318677fe30eb4eddb6be97fa9b5c748f4d5b81ef3c422fcdeaf5df87b6",
+  "output_sha256": "2be93996a1cd837cd6dd17f67cd618ae319769154f873f67be1bf9acc76a21c1",
   "reference_sha256": "10a0364c3c09188614816c0d3b7bcc3bde3e17c5c065297ba8b46a1a3a733bc2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -112,6 +112,23 @@
         "The list breaks its parallel structure, so the sentence reads as \"He was… something else Heinkel was still hiding\"."
       ],
       "prior_receipt_sha256": "7e81a512d14740039c4a36ebc3ab93cbf5364e60c413a35ebacaf9b1305db471"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8797e7318677fe30eb4eddb6be97fa9b5c748f4d5b81ef3c422fcdeaf5df87b6",
+      "output_sha256": "2be93996a1cd837cd6dd17f67cd618ae319769154f873f67be1bf9acc76a21c1",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        216
+      ],
+      "findings": [
+        "“Before Felt as she tensed her body, Heinkel’s blue eyes” is a tangled opening that makes the reader stop and re-parse who is where."
+      ],
+      "prior_receipt_sha256": "9181ab0cdbe220626620b198a8e32c9ba3d5da8396fec0e4a92e14ccfe473621"
     }
   ]
 }

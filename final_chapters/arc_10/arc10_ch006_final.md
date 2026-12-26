@@ -440,7 +440,7 @@ So the chapel of the Church of the Divine Dragon, tucked quietly into a corner o
 
 “I can’t believe there was such an obvious church right here…”
 
-“You’re reaaally surprised, aren’t you? Still, as for churches… remember, we saw one in Priestella too, where Regulus and I were almost forced to hold a wedding?”
+“You’re reaaally surprised, aren’t you? Still, as for churches… remember, we saw one in Priestella too, where my wedding to Regulus was about to be held?”
 
 “Oh, the place where I smashed the door in! Wait, that was a Church of the Divine Dragon chapel too?”
 

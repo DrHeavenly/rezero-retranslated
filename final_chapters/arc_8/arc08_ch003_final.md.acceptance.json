@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch003_jp.md",
   "source_sha256": "1275e3a31d4ec4acaacaa9301c569fb0c7c5feb8e521f1e78e2619ab1c1ef762",
   "final_path": "final_chapters/arc_8/arc08_ch003_final.md",
-  "output_sha256": "43dbfebd9f682d38d08029d8373c1ac678adcf57527ed27c5c379fd21abe45f3",
+  "output_sha256": "e05864a5ff7ae3d319a16b23cebf7dd3a7a0fa832a951ce0bcfc1701648ee912",
   "reference_sha256": "ad108e101f9e3d6d3f27a1f7294e58dc0ae65c67edbafacd320630284cb18047",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -147,6 +147,23 @@
         "城郭都市 is “fortified city”"
       ],
       "prior_receipt_sha256": "632f3df4f93f9c720c2cda7b2652d8383d22b383734c1c31de8f2ad2d464cd6e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "43dbfebd9f682d38d08029d8373c1ac678adcf57527ed27c5c379fd21abe45f3",
+      "output_sha256": "e05864a5ff7ae3d319a16b23cebf7dd3a7a0fa832a951ce0bcfc1701648ee912",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        91
+      ],
+      "findings": [
+        "奥さん is Flop addressing Rem directly, but \"The missus\" cannot be used as a form of address in English, and \"here too\" misplaces the も of 僕も (\"I, too, think\")."
+      ],
+      "prior_receipt_sha256": "90e9b748037ccc6bc4f451c20a8f31dd8851428ae6b2a622ead46ba37302c676"
     }
   ]
 }

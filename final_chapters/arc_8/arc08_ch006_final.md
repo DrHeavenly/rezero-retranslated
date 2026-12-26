@@ -18,7 +18,7 @@ Ever since the very first time they met, Todd had put him through hell. Time and
 
 Each time, Subaru used Return by Death, countered the ambushes Todd sprang, and as a result kept erasing the tragedies Todd set in motion.
 
-Todd had burned the forest where the People of Shudraq lived and brought about their annihilation; in the surprise raid on the fortified city of Guaral, he had killed Flop over and over; and during the operation to retake that same city’s hall, he had made Subaru feel like someone was setting fire to the tightrope beneath his feet.
+Todd had burned the forest where the People of Shudraq lived and brought about their annihilation; in his ambush in the fortified city of Guaral, he had killed Flop over and over; and during the operation to capture that same city’s hall, he had made Subaru feel like someone was setting fire to the tightrope beneath his feet.
 
 Worst of all was the slaughter on Gladiator Island Ginunhive. Tanza, Idra, Hiain, Weitz, Gustav, Old Man Null, and so many of his other comrades on that isolated island had all been butchered—yet Subaru had overturned even that.
 
@@ -338,7 +338,7 @@ White-hot pain from the knife lodged in his leg tore through his body at breakne
 
 “Shut up! Why—why are you always like this?!”
 
-Nothing ever went the way Subaru wanted. Whenever Subaru felt a plus, Todd did something on the minus side. Whenever Subaru felt positive, Todd went and caused a problem on the negative side.
+Nothing ever went the way Subaru wanted. Whenever Subaru’s feelings tipped to the plus side, Todd did something on the minus side. Whenever Subaru was feeling positive, Todd went and caused some negative problem.
 
 First he saves Katya, lends a hand rescuing Rem and the others, and teams up to take down a powerhouse zombie, and the next thing Subaru knows, Todd’s trying to kill him and tearing into him for the way he thinks, and on top of everything else, he’s a werewolf.
 
@@ -560,7 +560,7 @@ With a loud splash and a towering plume of water, this time the werewolf—Todd 
 
 Her shoulders heaving with ragged breaths, the girl who had swung the axe pulled Subaru’s head against her chest. Then, letting the axe slip from her trembling hands into the water below, she sank to her knees right there.
 
-And so, the girl—Rem’s—pale-blue eyes and Subaru’s dark ones met straight on.
+And so, the pale-blue eyes of the girl—of Rem—and Subaru’s dark ones met straight on.
 
 “You are safe, it seems.”
 

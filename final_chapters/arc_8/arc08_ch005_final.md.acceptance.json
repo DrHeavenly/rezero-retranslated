@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch005_jp.md",
   "source_sha256": "62c3053d5553fc632233fbe2d708d70213678f5b0922e25f21f8c05cf968d817",
   "final_path": "final_chapters/arc_8/arc08_ch005_final.md",
-  "output_sha256": "c0ddf94193caa66b6b9a8b28d66538b56e92a0e555024f07e4b8ff19aace4dd2",
+  "output_sha256": "82b85084c977e99fd9ad5bbbfa447fdac6b06c7cb41667701176ca992ed6879e",
   "reference_sha256": "0fabc4fbda157a4dc147f01796fe8d192d8262a8f9d3c013fe4a916564deef49",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -134,6 +134,23 @@
         "The sentence's subject is Todd, so \"before letting out a soft, deflated breath\" reads as Todd's action, but it is Subaru who exhales."
       ],
       "prior_receipt_sha256": "cc92d64771bbe258102d64bf879096bfc9d16293ec3960ac8f443cc578bbe460"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c0ddf94193caa66b6b9a8b28d66538b56e92a0e555024f07e4b8ff19aace4dd2",
+      "output_sha256": "82b85084c977e99fd9ad5bbbfa447fdac6b06c7cb41667701176ca992ed6879e",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        318
+      ],
+      "findings": [
+        "\"at some point, there had only been one target running\" garbles いつの間にか…一人になっていた, which says the fleeing targets had dwindled to one without the monster noticing."
+      ],
+      "prior_receipt_sha256": "9e0d5aa42a1eb080d46c680ca86435c2b8af6ae5c19c6cbdbdcd4eda9f86713c"
     }
   ]
 }

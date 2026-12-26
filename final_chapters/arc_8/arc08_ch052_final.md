@@ -210,7 +210,7 @@ Flop, who said he hadn’t been able to say it aloud, had kept silent, yet he ha
 
 That wasn’t because Medium wasn’t smart; it was because she had been looking away.
 
-Even though she loved her family, even though they were her beloved family, she hadn’t noticed because she had looked away. —Even though Medium was supposed to have already regretted that very thing to death once before.
+Even though she loved her family, even though they were her beloved family, she hadn’t noticed because she had looked away. —Even though Medium had surely regretted that very thing once before, so bitterly she could have died.
 
 “When Miles-nii died, and then Bal-nii did what he did and ended up dying too, I regretted it so, so much.”
 

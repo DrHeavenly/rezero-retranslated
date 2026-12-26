@@ -300,7 +300,7 @@ However—
 
 Serina tilted her head, baffled and unable to make sense of it.
 
-However, Abel was under no obligation to explain every last detail to her. For now, he should have given her the answer she wanted and laid her concerns about what would happen after the war to rest.
+However, Abel was under no obligation to explain every last detail to her. For now, he had presumably given her the answer she wanted and laid her concerns about what would happen after the war to rest.
 
 Depending on the circumstances, Serina could have lopped off Abel’s head right here and carried it to the Crystal Palace to bring this rebellion to an end.
 

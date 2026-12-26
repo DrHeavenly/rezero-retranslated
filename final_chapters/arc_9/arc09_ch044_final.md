@@ -332,7 +332,7 @@ It was a cry that tossed aside the ladylike grace of royalty she had worn until 
 
 ***
 
-—Of course, Felt’s ability to warn her allies of the danger was not due to anything as storybook-convenient as the miracle of heartfelt bonds Heinkel had imagined.
+—Of course, Felt’s ability to let her allies know of her plight was not due to anything as storybook-convenient as the miracle of heartfelt bonds Heinkel had imagined.
 
 The mercilessness of the Authority of Gluttony had been amply attested not just by Felt, but by the tragedies of its victims and of everyone around them. For the breeding ground of all those tragedies to be settled by a mere matter of the feelings surrounding Felt—surely nothing could be that ridiculous.
 

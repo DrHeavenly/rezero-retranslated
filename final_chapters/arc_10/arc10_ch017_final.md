@@ -736,7 +736,7 @@ To the envoy’s expressionless face and tone, thorough in carrying out his assi
 
 “————”
 
-“Their objective is believed to be linking up with Knight Natsuki Subaru, or preparing to rescue Emilia-sama, who remains inside the castle. Naturally, that is merely conjecture at this stage, yet the fact that they left the Royal Guest Hall under watch by taking advantage of a fire commotion is grave.”
+“Their objective is believed to be linking up with Knight Natsuki Subaru, or preparing to rescue Emilia-sama, who remains inside the castle. Naturally, that is merely conjecture at this stage, yet the fact that they took advantage of a fire commotion to slip out of the Royal Guest Hall, which had been placed under watch, is grave.”
 
 “A fire?”
 

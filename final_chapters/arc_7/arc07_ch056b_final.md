@@ -148,7 +148,7 @@ Then her finger turned toward the last of them, Heinkel—
 
 “Gh… Hk.”
 
-“Draw your sword. This dragon will give you a beating. With all the weight of the blood you spilled.”
+“Draw your sword. This dragon will give you a beating. One to match the weight of the blood you spilled.”
 
 As she spoke, Madelline slowly took one step toward them.
 
@@ -1006,7 +1006,7 @@ It rang like a silver bell, beautiful yet firm at its core.
 
 —If a third natural cataclysm were added, would that be a nightmare?
 
-—Or could it be the great move that was needed?
+—Or could it prove to be a great move?
 
 “I’m in a huge hurry, but I can’t overlook this. —Because I’m reaaally angry.”
 

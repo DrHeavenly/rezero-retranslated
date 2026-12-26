@@ -160,7 +160,7 @@ Chiding White Sheep for taking Lachins’s foul mouth seriously, Subaru looked o
 
 “Emilia is praying the same thing for Subaru, I suppose.”
 
-“For all of us. That makes me happier than just me—and it’s more like Emilia.”
+“For all of us. I’m happier with that than if it were just for me—and it’s more like Emilia.”
 
 Answering Beatrice, who had read his heart from a single glance, Subaru turned his back on the castle as if shaking off his lingering attachment and began to walk.
 
@@ -332,7 +332,7 @@ At his reaction, however, Russell smiled from across the cabin and said, “Plea
 
 Nodding at Beatrice’s words, Subaru recalled Lupugana, the imperial capital of Vollachia.
 
-It was still fresh in his memory how, under Abel’s orders, a mass exodus of imperial citizens had evacuated the imperial capital after Sphinx, leading the Great Disaster, turned it into a city of corpses. That had only worked because Vollachia operated under ironclad top-down rule; asking the same of Lugunica would be difficult.
+It was still fresh in his memory how, under Abel’s orders, the imperial citizens had evacuated the imperial capital en masse after Sphinx, leading the Great Disaster, turned it into a city of corpses. That had only worked because Vollachia operated under ironclad top-down rule; asking the same of Lugunica would be difficult.
 
 All the more so because, unlike the dead, there was no way to tell Capella’s Beloved Children apart from anyone else.
 

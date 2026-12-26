@@ -622,7 +622,7 @@ Having both Crusch and Ferris lined up among the dependable allies fighting to s
 
 Slumping his shoulders with a heavy sigh, he rested his chin on the head of Beatrice, who sat on his lap. Even feeling the weight, Beatrice reached up from below and gently patted Subaru’s head.
 
-—The battle to save Emilia, their companions acting separately, and the Kingdom of Lugunica—all of them together—was about to begin. A harsh battle, surely second to none they’d faced so far.
+—The battle to save Emilia, their companions acting separately, and the Kingdom of Lugunica—all of them together—was about to begin. A harsh battle, surely no less grueling than any they’d faced so far.
 
 While Natsuki Subaru gazed out at the receding Royal Capital with firm resolve and determination, beside him,
 

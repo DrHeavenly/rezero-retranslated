@@ -128,7 +128,7 @@ Without anyone understanding what had happened, Valga Cromwell had fallen.
 
 “————”
 
-Naturally, even without knowing the method, there was only one candidate for who had done it. As a result, aside from those rushing to the fallen Valga, all the remaining hostility converged on Aldebaran. Exposed to that hostility, inside the helmet the Aldebusters could not see behind, Aldebaran’s eyes were fixed wide open in the exact same astonishment as theirs.
+Naturally, even without knowing the method, there was only one candidate for who had done it. As a result, aside from those rushing to the fallen Valga, all the remaining hostility converged on Aldebaran. Exposed to that hostility, deep inside his helmet where the Aldebusters could not see, Aldebaran had his eyes fixed wide open in the exact same astonishment as theirs.
 
 “—You’ve become the *territory*’s aggressor.”
 
@@ -330,7 +330,7 @@ So this time, too, just the same—
 
 “—!”
 
-A surging storm of abuse and contempt slammed into Aldebaran. He tried to let it wash past him as usual—only for his thoughts to be *compressed*, forcing him to process every word. Processing circuits shortened to a speed beyond anything normal processed the unnecessary thoughts, the emotions, whether he wanted them to or not.
+A surging storm of abuse and contempt slammed into Aldebaran. He tried to let it wash past him as usual—only for his thoughts to be *compressed*, forcing him to process every word. His processing circuits, shortened to a speed beyond anything normal, processed the unnecessary thoughts, the emotions, whether he wanted them to or not.
 
 “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*” “*—No one can beat the you I created.*”
 

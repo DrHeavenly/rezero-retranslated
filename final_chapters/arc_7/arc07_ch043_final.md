@@ -584,7 +584,7 @@ Because locking in the hiding spot and giving a matching hint beforehand was the
 
 Having the old man claim the first round didn’t count because the result was anticlimactic would be a disaster.
 
-At Subaru’s pointed confirmation, however, Olbart closed one eye with an “Of course it counts!”
+When Subaru, worried about exactly that, checked with him, Olbart closed one eye with an “Of course it counts!”
 
 “Getting caught that fast was my own blunder. Making you folks clean up my mess wouldn’t be quite right, y’know. Just like we agreed, you’ve only gotta find me two more times now!”
 
@@ -688,7 +688,7 @@ At that, however, Al waved a hand with an “Aaah, nah, that’s not what I mean
 
 Strangely enough, Al himself did not sound certain as he said it.
 
-Leaving the puzzled Al aside, standing around puzzling over his weird remark wouldn’t get them any closer to finding Olbart. Cracking the riddle of *an abyss with a fine view* had to come first.
+Al was still tilting his head, but that aside, this topic wasn’t likely to go anywhere more constructive. Cracking the riddle of *an abyss with a fine view* that Olbart had left them had to come first.
 
 “*Behind the eyelids* meant the room we started in. I’m guessing *an abyss with a fine view* is another roundabout way to describe a place…”
 

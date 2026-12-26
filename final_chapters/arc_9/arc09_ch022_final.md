@@ -458,7 +458,7 @@ Felt caught the faint intake of breath, and sensed from Helmet Bastard’s movem
 
 “I ain’t Farsale.”
 
-Yae, who had tried to cut in, and the Divine Dragon, who had tried to refuse, both went quiet, weighing Felt’s words.
+Yae, who had cut in, and the Divine Dragon, who had tried to refuse, both went quiet, weighing Felt’s words.
 
 While they did, Felt fixed her eyes squarely on Helmet Bastard, the one who—just like her—held the deciding voice here.
 

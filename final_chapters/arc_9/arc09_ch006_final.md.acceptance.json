@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch006_jp.md",
   "source_sha256": "d9a9a2710518436a761e5696ca177c3bb26a878d5c38031c8ee128cb37ed4a7e",
   "final_path": "final_chapters/arc_9/arc09_ch006_final.md",
-  "output_sha256": "9486aec81b7e42b7c66bfdf2740002018faa3a914421df7807d9765c52be0e08",
+  "output_sha256": "229b646bf2f619b7816c9a84ed2c15e27fb5757a62361b68dce1ab99e273cbe3",
   "reference_sha256": "c0dfeb9f6d0de3f269b56c06d087ab286e17e36d72f3ad3960e021bc0deecd1c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -122,6 +122,29 @@
         "だな is Subaru agreeing with what Rem just said, but \"Right?\" reads as him asking her for confirmation (だろ？)."
       ],
       "prior_receipt_sha256": "b8887dbeba768e1ccde6c45755210ca749605ab0f54f02df16fa23f2d6d9beff"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9486aec81b7e42b7c66bfdf2740002018faa3a914421df7807d9765c52be0e08",
+      "output_sha256": "229b646bf2f619b7816c9a84ed2c15e27fb5757a62361b68dce1ab99e273cbe3",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        41,
+        158,
+        299,
+        300
+      ],
+      "findings": [
+        "\"Let go by the coolly aloof Tanza\" is a stumbling passive that reads as if Subaru himself were released or dismissed, when the Japanese says she let go of his hand.",
+        "\"rain was falling from morning\" is unidiomatic English for 朝から雨が降っていた.",
+        "\"yet to speak his honest feelings\" first reads as \"has yet to speak\", and \"his\" has no antecedent because the Japanese names Subaru here and the English drops him.",
+        "The long fronted object (\"The fact that she didn’t shake it off, along with that attitude leaving behind a little mystery, Subaru accepted\") makes the reader take it as the subject and stumble at \"Subaru accepted\"."
+      ],
+      "prior_receipt_sha256": "98935687e94af0141adc5c2b741c52ff7c3679420cd012276f69997750b7a0b1"
     }
   ]
 }

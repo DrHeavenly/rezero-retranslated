@@ -70,7 +70,7 @@ At a drinking session, word had slipped out that this very man, now shrieking an
 
 Spitting out the severed ear held in his mouth, Weitz had been seized by the guards and thrown into prison.
 
-In the Iron-Blood City, Weitz was a notorious repeat offender. Offered no path to salvation, his sentence was quickly decided: to be shipped off as a criminal slave to the infamous Gladiator Island.
+In the Iron-Blood City, Weitz was a notorious repeat offender. He was offered no path to salvation, and his sentence was quickly decided: to be shipped off as a criminal slave to the infamous Gladiator Island.
 
 Without the energy to resist, he had accepted it. Without the will to defy it, he had crossed the lake.
 

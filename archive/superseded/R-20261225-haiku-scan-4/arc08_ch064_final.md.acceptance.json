@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T20:00:43.588879+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch064_jp.md",
+  "source_sha256": "fc9fc88de8ad34552d23b660792a69fa6cba897bd6303150905452d1d16bb5ec",
+  "final_path": "final_chapters/arc_8/arc08_ch064_final.md",
+  "output_sha256": "4c9fbb79307f4624f4c1c5f5a834ca9ac239d2f5fd4e44bdb7330f99e5188e76",
+  "reference_sha256": "49fbc623203adc3200f1bcca030793c909f76c34edc9f59d6baaef0d36f80c82",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch064",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "50ededd1deff5f253b1d814ffa711899abf98e42a5a6bfe0dfec16947df92ca1",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch064-writer-20261121T110939981Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T11:15:22.771854+00:00",
+      "source_sha256": "fc9fc88de8ad34552d23b660792a69fa6cba897bd6303150905452d1d16bb5ec",
+      "reference_sha256": "aad07d073b9119faa840c8c71359a6b0a49217d88ceaf354317d454425461d9b",
+      "output_sha256": "b1485a28dbf88022dedf6f0c90322ab05baa40ec338b01d94e74dad3b2bcedd3",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-320599b1",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T20:00:38.295733+00:00",
+      "source_sha256": "fc9fc88de8ad34552d23b660792a69fa6cba897bd6303150905452d1d16bb5ec",
+      "reference_sha256": "49fbc623203adc3200f1bcca030793c909f76c34edc9f59d6baaef0d36f80c82",
+      "draft_sha256": "4a3e025d0a480bd2342b7adc87e89dd3849a22c1ef6fe732731c073b79168c29",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "4cb3472062a164ff4a996a92a6eb89e1e6baf13d8db4aa75f6db61c95312ca31",
+      "report_sha256": "d82590e7eb0b8eb7cade69bded6123951b4543725de861672eea382d49db43a7",
+      "changes_reported": 84,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "4a3e025d0a480bd2342b7adc87e89dd3849a22c1ef6fe732731c073b79168c29",
+      "prior_receipt_sha256": "34faa307d614dcf85a1538a5ea55c7874ff6142660e5de2bffeffac934425497",
+      "prior_run": "translations/work/arc08-ch064-neon-tasks-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4cb3472062a164ff4a996a92a6eb89e1e6baf13d8db4aa75f6db61c95312ca31",
+      "output_sha256": "0863e8dc6981dba4e5f03c38becf8b29d50de3485c21a337fc58363b9359a40e",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        67,
+        74,
+        118
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "83de7d649fc5a5f11f62bbdb273bf018582fedc92611c23490e7b7f88ad7a31c"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0863e8dc6981dba4e5f03c38becf8b29d50de3485c21a337fc58363b9359a40e",
+      "output_sha256": "4c9fbb79307f4624f4c1c5f5a834ca9ac239d2f5fd4e44bdb7330f99e5188e76",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        124
+      ],
+      "findings": [
+        "剣気 is sword aura"
+      ],
+      "prior_receipt_sha256": "1df566dbfdd4baffd08f42e3490c7e5e215c3937afb1d0d658695b8e2608d93e"
+    }
+  ]
+}
