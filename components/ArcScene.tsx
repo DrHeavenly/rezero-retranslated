@@ -116,12 +116,15 @@ const SCENES: Record<number, Scene> = {
     body: <g><path d={STARS} stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" opacity=".32" /><circle cx="70" cy="112" r="2.6" /></g>,
     layers: (left) => [
       [dunes(left, 226, 13, 118, 30), "#46558f", "#5463a0", 212],
-      ["M67 246L68.2 170H67.2V166H72.8V170H71.8L73 246Z", "#93a0d6", "#5463a0", 176],
+      // The panorama has less sky, so there the tower stands lower to keep the star above it.
+      left < -100
+        ? ["M67 272L68.2 196H67.2V192H72.8V196H71.8L73 272Z", "#93a0d6", "#5463a0", 196]
+        : ["M67 246L68.2 170H67.2V166H72.8V170H71.8L73 246Z", "#93a0d6", "#5463a0", 176],
       [dunes(left, 246, 16, 150, 84), "#34427a", "#435189", 224],
       [dunes(left, 270, 22, 190, 20), "#222d5a", "#2f3b6e", 246],
       [dunes(left, 298, 20, 230, 150), "#131a3a", "#18204a", 276],
     ],
-    settle: "-36 54",
+    settle: "0 54",
   },
   // Morning over the royal capital.
   10: {
