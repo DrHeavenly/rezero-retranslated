@@ -336,7 +336,7 @@ He must not make that mistake. To Aldebaran, both Yae and Roy were equally tools
 
 And that meant—
 
-“Roy, don’t push your luck. Hurry up and tell me what bro was plotting. That’s the whole reason I let you eat him.”
+“Roy, don’t push your luck. Hurry up and tell me what the bro you just ate was plotting. That’s the whole reason I let you eat him.”
 
 Keeping Roy squarely within striking range, Aldebaran delivered that cold warning.
 

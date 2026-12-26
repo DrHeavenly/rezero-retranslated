@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch026_jp.md",
   "source_sha256": "85df5763b6ddf8d5297317ef2f352572207bda092256d71bdd05a61e69a280db",
   "final_path": "final_chapters/arc_8/arc08_ch026_final.md",
-  "output_sha256": "3c250da226c9bd99a7d21aa82db3d57120417ddd4db9e2ec98fe1f41f37aaaef",
+  "output_sha256": "02c016c84c800cc9bc52285d3ae621d75b1ad9897ebe036fc33220f68bddee35",
   "reference_sha256": "077ab81464ea99e3691ad18939a4567aa4cf3035fa9e1c168b7bdb2910e39b8a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -146,6 +146,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "dbbd450c4cb73ac6a1853fe0cfd167d1d5ce23179c349e41f60c41f2e2e2b114"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3c250da226c9bd99a7d21aa82db3d57120417ddd4db9e2ec98fe1f41f37aaaef",
+      "output_sha256": "02c016c84c800cc9bc52285d3ae621d75b1ad9897ebe036fc33220f68bddee35",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        114
+      ],
+      "findings": [
+        "The closing から gives the reason for Roswaal's wry smile, but the English drops that causal link, and \"showing their innate goodness, which went without saying\" contradicts itself where 言わずもがな means \"to say nothing of\"."
+      ],
+      "prior_receipt_sha256": "91061a26247474a869b4d4c3a07d7778414d5e8fcf4d30c269183a767fc0e64b"
     }
   ]
 }

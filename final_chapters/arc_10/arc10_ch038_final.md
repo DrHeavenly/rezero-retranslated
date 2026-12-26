@@ -226,7 +226,7 @@ When it came to her own connection with Tiga, however, that had to be a differen
 
 Snapping back in a high-pitched voice, Ferris had retrieved both of his arms that had been pinned to the wall—everything severed from the elbows down—and was right in the middle of reattaching them with healing magic.
 
-Even Subaru hadn’t anticipated things going so far as getting his arms lopped off, so if Ferris’s arms didn’t come back, he would have to spend his whole life taking responsibility for it. Though when he’d said something to that effect, he’d earned another look of utter revulsion.
+Even Subaru hadn’t anticipated things going so far as Ferris getting his arms lopped off, so if they didn’t come back, he would have to spend his whole life taking responsibility for it. Though when he’d said something to that effect, he’d earned another look of utter revulsion.
 
 “Besides, if anyone is to spend a lifetime atoning for it, I believe that would be me, as the one who actually severed them.”
 

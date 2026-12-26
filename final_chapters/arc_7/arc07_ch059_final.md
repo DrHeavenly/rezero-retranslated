@@ -486,7 +486,7 @@ The only thing postponing it by even a single second was an obsession-like thoug
 
 For the very first time, Taritta hated Mariuli as she bled out and used her last drop of strength to beg.
 
-All this time, Taritta had desperately tried to hold her back by appealing to the bond of their souls. Having ignored all of that, to bring that very bond up at the absolute end of the end—
+All this time, Taritta had desperately tried to hold her back by appealing to the bond of their souls. For Mariuli to ignore all of that, only to bring up that very bond at the very last moment—
 
 It was a cruelly underhanded thing to say, and the words were aimed straight at Taritta’s heart.
 
@@ -556,7 +556,7 @@ A barrage of shadows shot at her back, but thorny vines burst out from the side 
 
 “About time for what? Don’t tell me you intend to tell me to retreat? If so, I, Kafma Irulux, shall categorically refuse to hear of such a thing!”
 
-“Nah, I figured you were the kind of character who’d say that, but I meant it.”
+“Nah, I figured you were the kind of character who’d say that, but you seriously said it.”
 
 “What was that!!”
 

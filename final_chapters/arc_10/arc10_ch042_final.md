@@ -34,7 +34,7 @@ Originally, they’d planned to get through the gates with the help of guards Ma
 
 That suggestion had come from Heinkel, battered and half-dead as he was.
 
-He had a point, though she suspected he’d mostly just wanted someone to patch him up after being beaten half to death. Still, seeing as they’d actually made it out of the capital, thinking that was just Felt taking out her frustration—venting her spleen over having had no choice but to leave Reinhard behind in the castle.
+He had a point, though she suspected he’d mostly just wanted someone to patch him up after being beaten half to death. Still, seeing as they’d actually made it out of the capital, that suspicion was nothing more than Felt taking out her frustration—venting her spleen over having had no choice but to leave Reinhard behind in the castle.
 
 Sensing Felt’s tangled feelings, Emilia knitted her absurdly well-shaped brows.
 
@@ -50,7 +50,7 @@ Sensing Felt’s tangled feelings, Emilia knitted her absurdly well-shaped brows
 
 Felt twisted her lips at Emilia, who smiled as if to say, “See? Just the same, right?”
 
-What made her itch was that she couldn’t exactly say Emilia was completely off the mark. Surprisingly enough, she really did see things clearly. Having that handed straight to her face was something Felt never knew how to handle.
+What made her itch was that she couldn’t exactly say Emilia was completely off the mark. Surprisingly enough, she really did see things clearly. Having that said straight to her face was something Felt never knew how to handle.
 
 If it hadn’t been about Reinhard, she could have dodged it a little better, but—
 

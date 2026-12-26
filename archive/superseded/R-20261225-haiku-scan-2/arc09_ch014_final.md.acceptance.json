@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T14:30:29.932234+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch014_jp.md",
+  "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
+  "final_path": "final_chapters/arc_9/arc09_ch014_final.md",
+  "output_sha256": "83379fb50253f86a669742397574cfddcf9e4ce6e7dc39cd1209cfd656fff87c",
+  "reference_sha256": "5d9faab879b7ab93755c4c098b054cf29bb78094e9a71c1477c6cc541197d390",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch014",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "331882745e92196da72c11b6ee8a7bfc1020b6a88a3413586cc7d9794e13c7b2",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_bb665d3fa3fed2f1",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-22T03:29:15.756328+00:00",
+      "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
+      "reference_sha256": "e3c46e658b18b44b65ec65a9e4ed01bf012467b49fc7a9aeb557ee0f60bc34f8",
+      "output_sha256": "a2457f88eef3e7079595267b30564f949b246bfcb5d6661759b8b76230356f9c",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-8a37ae19",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T14:30:23.683842+00:00",
+      "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
+      "reference_sha256": "5d9faab879b7ab93755c4c098b054cf29bb78094e9a71c1477c6cc541197d390",
+      "draft_sha256": "a736218af30a5cadb4d742bd45d1df84f1fce4ae8403b6394731fc37771b1cbc",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "302ef665205590387ce3963b2a6b963ba37ddef7ddd2733b847436e6469aac36",
+      "report_sha256": "c1968438652dd18f9210113f344758d0ac53817937aaecf0fdadc802cdf609c0",
+      "changes_reported": 84,
+      "unresolved_listed": 2
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "a736218af30a5cadb4d742bd45d1df84f1fce4ae8403b6394731fc37771b1cbc",
+      "prior_receipt_sha256": "33b79957337ec655a9748eeb6d839c247a4bb6e582f4cd9169262c32997851b2",
+      "prior_run": "translations/work/arc09-ch014-neon-tasks-cont-20261121",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "302ef665205590387ce3963b2a6b963ba37ddef7ddd2733b847436e6469aac36",
+      "output_sha256": "7c91b0b2a435673e2e2d1b80ebfbd5fcdeb2a7c8129082eca675fd97cdddc488",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        14,
+        16,
+        32,
+        39,
+        45,
+        47,
+        66,
+        68,
+        70,
+        73,
+        79,
+        106,
+        120,
+        131,
+        135,
+        139,
+        256,
+        279,
+        309,
+        329,
+        337,
+        351
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "5e31ff5a35d6edf6b7fca0d560363cef2ad3cb28421580f00298eb93b9f34021"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7c91b0b2a435673e2e2d1b80ebfbd5fcdeb2a7c8129082eca675fd97cdddc488",
+      "output_sha256": "c6ec592df2091dc2dcb23bdd3949bb10f3b433dbcbe1725c9ef36024f74856a7",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        46,
+        59,
+        68,
+        117,
+        162,
+        173,
+        229,
+        231,
+        269,
+        276,
+        335,
+        344,
+        345,
+        350,
+        357
+      ],
+      "findings": [
+        "repeated line matches its earlier wording",
+        "review fix",
+        "『龍剣』 is “Dragonblade”"
+      ],
+      "prior_receipt_sha256": "4246dcc25fd55890b8e76fa368fbdbaa5fb1a1dd13de3fbb5d2003e3efcbccfd"
+    },
+    {
+      "run": "R-20261225-reader-test",
+      "applied_utc": "2026-12-25T19:50:13.172467+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: six-chapter reader test; confirmed findings applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c6ec592df2091dc2dcb23bdd3949bb10f3b433dbcbe1725c9ef36024f74856a7",
+      "output_sha256": "83379fb50253f86a669742397574cfddcf9e4ce6e7dc39cd1209cfd656fff87c",
+      "edits_sha256": "394c5c053723aa49012857c14a613fbef0ec6e58faeda9cacb589b8d73b186a8",
+      "blocks": [
+        53,
+        92,
+        108,
+        145,
+        239,
+        271,
+        306,
+        358
+      ],
+      "findings": [
+        "clumsy sentence",
+        "the Memories were poured into *Aldebaran*, not the roar",
+        "the loser is Aldebaran",
+        "the one cornered is Reinhard"
+      ],
+      "prior_receipt_sha256": "991c8b24a88d68481607e4c313b7ec0d97edfeba23a1bbe49fb4d01ac3037122"
+    }
+  ]
+}

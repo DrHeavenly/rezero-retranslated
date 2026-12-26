@@ -260,7 +260,7 @@ Naturally, the Church of the Divine Dragon had been thrown into a panic by her u
 
 Setting aside the chaos it caused, though, it was undeniable that her motive had been pure goodwill.
 
-“Right about now, they’re discussing what to do with me at the royal castle… The church’s higher-ups and some of my longtime family from here are taking part in it too.”
+“Right about now, they’re discussing what to do with me at the royal castle… The church’s higher-ups and some of my longtime family are taking part in it too.”
 
 “It’s about you, Filore, and you aren’t in that meeting?”
 
@@ -448,7 +448,7 @@ Overwhelmed by the sheer speed of it, Subaru still felt the wind unmistakably bl
 
 “Glad that didn’t get tangled up. Still, that momentum… reminds me of when Beako finally listened to my persuasion.”
 
-“With Betty, it was far more romantic and dramatic, in fact! She was not nearly so desperately starved, I suppose!”
+“With Betty, it was far more romantic and dramatic, in fact! Betty was not nearly so desperately starved, I suppose!”
 
 “Ow, ow, cute, cute!”
 

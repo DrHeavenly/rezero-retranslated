@@ -286,7 +286,7 @@ A sound at a moment like this—his entire body trembled at the worst possible i
 
 However—
 
-“Schwarz, -sama…”
+“Schwarz…-sama…”
 
 “—Tanza?”
 
@@ -986,7 +986,7 @@ There are things you only finally understand after nearly letting go of them.
 
 And at the same time, he didn’t know how he ought to hold onto the feelings he had carried up to now.
 
-Still, he truly wanted to go on understanding.
+Still, he truly did want to come to understand.
 
 And because of that, he knew exactly what mattered most of all.
 
@@ -1424,4 +1424,4 @@ And so, from this moment forth, Natsuki Subaru—
 
 “—This time, *we’re* gonna win.”
 
-—Would overrun the Vollachian Empire, now a more formidable force than at any other point since he’d been summoned to another world.
+—Now a more formidable force than at any other point since he’d been summoned to another world, he would overrun the Vollachian Empire.

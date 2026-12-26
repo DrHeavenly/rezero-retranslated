@@ -20,7 +20,7 @@ Beatrice and Louis sat on that windhorse’s back with Subaru sandwiched between
 
 —Even to Beatrice’s eyes, the state of the imperial capital of Lupugana was a crucible of chaos.
 
-First came the clash between the regular army and the rebel army. Then flying dragons with no one commanding them fought flying dragons under orders for control of the sky, a white world and a red world encroached upon the ordinary world wherever one looked, giants and dragons ran rampant, and at last the dead rose one after another to tear the city apart from within.
+First came the clash between the regular army and the rebel army. Then flying dragons with no one commanding them fought flying dragons under orders for control of the sky, a white world and a red world encroached upon the ordinary world wherever one looked, a giant and a dragon ran rampant, and at last the dead rose one after another to tear the city apart from within.
 
 Aloof and siding with no one, Beatrice had rarely been directly involved back then, but this disjointed state of the world defied common sense and reminded her of the age of turmoil four hundred years ago—
 

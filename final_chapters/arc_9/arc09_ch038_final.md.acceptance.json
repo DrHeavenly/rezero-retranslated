@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch038_jp.md",
   "source_sha256": "0e07f0412ae5bc509f1b9bbc2c03c1ad65ff872e9de663135a0d240accadff8c",
   "final_path": "final_chapters/arc_9/arc09_ch038_final.md",
-  "output_sha256": "ae070f838cc7aff6a15c8d6bfb677aa9fb73d622356ba080017672bb68f7be25",
+  "output_sha256": "b196d220b62c339dfc9a3f70bf5f1df4ad170e2411a675a41eb44a5e8ac905b5",
   "reference_sha256": "402e9e372ebf425c94f303b3f0bc5cb192108f647f015e7e5ab77c9748626f2a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -130,6 +130,25 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "9ad46d82beff8b1beaec9f0e73322b7bd22068437c96407598a3e6489e3ac261"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ae070f838cc7aff6a15c8d6bfb677aa9fb73d622356ba080017672bb68f7be25",
+      "output_sha256": "b196d220b62c339dfc9a3f70bf5f1df4ad170e2411a675a41eb44a5e8ac905b5",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        206,
+        258
+      ],
+      "findings": [
+        "\"True to a companion who...\" is not idiomatic for さすが and first reads as being loyal to a companion.",
+        "The stacked opening modifiers dangle, making Aldebaran's throat the thing that is about to bite the poison and that hears Yae's words."
+      ],
+      "prior_receipt_sha256": "b04754f540de5b6c64a966def0b88f6fa1e2cd74c32a14dbbfc1458cb13f70c7"
     }
   ]
 }

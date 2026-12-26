@@ -110,7 +110,7 @@ If he had, then Priscilla Barielle would still—
 
 At Aldebaran’s flat declaration, Reinhard’s eyes narrowed slightly.
 
-Even to Reinhard, who for his own reasons was unwilling to receive the Divine Protection of Wind Indication, he should have given enough information to make him believe it.
+Even for Reinhard, who for his own reasons was unwilling to receive the Divine Protection of Wind Indication, he had surely given enough information to make him believe it.
 
 “————”
 

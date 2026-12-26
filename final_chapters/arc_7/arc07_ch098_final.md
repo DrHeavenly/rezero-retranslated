@@ -302,7 +302,7 @@ Among them, those who could not brush it off as someone else’s affair were the
 
 Resolving that they could not allow themselves to crumble before sheer spirit here, the one who stood his ground was Second General of the Empire Gudda Dialmo, the Tiger Hunter.
 
-Though momentarily cowed by the suddenness of their appearance and the height of their morale, the training of the imperial soldiers—of the Tiger Hunter’s subordinates—was not so low as to be done in by an unconventional tactic like that.
+Though momentarily cowed by the enemy’s sudden appearance and high morale, the imperial soldiers—the Tiger Hunter’s subordinates—were not so poorly trained as to be done in by an unconventional tactic like that.
 
 Above all, Gudda and his subordinates had been worn down about as little as anyone on the battlefield.
 
@@ -330,7 +330,7 @@ As he spoke, Gudda Dialmo hoisted onto his shoulders the two iron clubs that wer
 
 Gudda had earned his moniker back when he was still a Third General. He had annihilated a pack of tiger-kin who had committed every manner of atrocity within the country and taken the head of their leader, who had killed the Second General under whom Gudda served.
 
-That fierce fight to the death had left white claw scars from a tiger running straight down from his head to his belly on a muscular frame that stood over two meters tall. The scars told the story of that battle, and in time he came to be known as the Tiger Hunter.
+That fierce fight to the death had left white scars, the marks of a tiger’s claws, running straight down from head to belly on a muscular frame that stood over two meters tall. The scars told the story of that battle, and in time he came to be known as the Tiger Hunter.
 
 Even inside an army on the verge of collapse after having its General struck down, Gudda’s fighting spirit had never broken.
 

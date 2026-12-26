@@ -84,7 +84,7 @@ Considering the nature of a church that had worshiped the Divine Dragon unchange
 
 Unfortunately, Filore didn’t look like she’d be satisfied until he went through with the rite, so Heinkel let out another sigh and gave her palm a crisp slap with his own.
 
-“Miss Filore, about what just happened—”
+“Miss Filore, about what was said earlier—”
 
 “Oh, that was brilliant quick thinking! Don’t worry—I made sure to tell the messenger to let everyone at the clinic know it was your idea, Heinkel-sama.”
 
@@ -530,7 +530,7 @@ Unfortunately, he had no obligation to indulge Sakura’s sadistic sarcasm. Of c
 
 Still—
 
-“The people waiting in Priestella aren’t some maybe where we don’t know if it’ll work—it’s expected to work. If the only difference between saving ’em and not saving ’em is whether some paper gets stamped, it’s only natural to want it approved already.”
+“For the people waiting in Priestella, this isn’t some maybe where we don’t know if it’ll work—it’s expected to work. If the only difference between saving ’em and not saving ’em is whether some paper gets stamped, it’s only natural to want it approved already.”
 
 “Putting others ahead of yourself? Were you always such a good person, Heinkel-chan?”
 

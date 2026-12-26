@@ -120,7 +120,7 @@ In any case, once that red and that pain came at him all at once, there was noth
 
 And right when he thought he had died, he would hear those voices again and take the red pain from the explosion.
 
-He hated that now. He hated it. Because he hated it, please, because it was scary.
+He didn’t want that anymore. He didn’t want it. He didn’t want it, so please, because it was scary.
 
 “From what I hear, the folks in your town are mighty sturdy, buuut… are they sturdier than the folks back in my village, I wonder?”
 
@@ -454,7 +454,7 @@ Literally, a tremendous gale erupted from it, slicing Yorna’s kimono apart.
 
 “Basic shinobi stuff. Get ’em hesitating between right and left, and you go up.”
 
-“What an insolent… Elder you are…!”
+“What an insolent elder you are…!”
 
 Yorna grimaced as blades of wind washed over her from head to toe, tearing her kimono. She stepped forward through it all, ignored the bluff of the flying arm, and moved to charge straight at Olbart.
 
@@ -510,7 +510,7 @@ Once again, Louis called out to Subaru like that.
 
 The next instant, light flooded out of the black ball as it burst beneath their feet. Countless glass-like shards flew out and scattered, ripping Subaru and Louis to shreds, ripping them to shreds, until they’d ripped them to shreds.
 
-Blood sprayed bright red, shards flying even into his eyes and mouth carved up his insides as well, sharp agony swallowed his entire body whole, and his limbs were torn off and sent flying.
+Blood sprayed bright red, the shards that had flown even into his eyes and mouth carved up his insides as well, sharp agony swallowed his entire body, and his limbs were torn off and sent flying.
 
 “You get to find out what’s packed inside when it hits you. That’s the surprise. Fun, ain’t it?”
 
@@ -548,7 +548,7 @@ Once again, inescapable *death* swallowed Natsuki Subaru whole.
 
 ***
 
-Over and over, he repeated the red and the pain, tasted the helplessness beyond it, piled pain, suffering, agony, and terror on top of each other again, and still couldn’t reach an answer.
+Over and over, he repeated the red and the pain, tasted the helplessness beyond it, piled pain, suffering, agony, and terror on top of each other again, and still fell short.
 
 “—Love me. Right this instant.”
 
@@ -994,7 +994,7 @@ Under the blue sky, atop the beautiful castle as it slowly repaired itself, one 
 
 Sniffling and sobbing, Subaru kept appealing.
 
-Listening to Subaru clinging to his back, Olbart laughed with a “Ka-ka-kakka!”,
+Listening to Subaru’s pleas as the boy clung to his back, Olbart laughed with a “Ka-ka-kakka!”,
 
 “When you rub it in that many times, it starts ticking me off, y’know. —Shut your trap.”
 

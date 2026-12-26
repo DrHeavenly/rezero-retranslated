@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch045_jp.md",
   "source_sha256": "f019cb02c10ae3eb1026168ba2379ee332318065ef8e404cb1b064d3dcf6bf0c",
   "final_path": "final_chapters/arc_9/arc09_ch045_final.md",
-  "output_sha256": "86c275ee42b05960b4e234c95db3b8179e932182b888c8f35ab029e421abb724",
+  "output_sha256": "e002bbe9305c66030e773d5095a090ecf1bb7c74a8f1f9114a1b2a96ab1d7005",
   "reference_sha256": "a03103aed12b7021f48fcb90e96dd9a8147cd98f8ba005e3e039be54ce711e66",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -77,6 +77,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "ed9f8ff04c962b229df964aa8bdcc47f146912b986da3067e1d52de4ace6177e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "86c275ee42b05960b4e234c95db3b8179e932182b888c8f35ab029e421abb724",
+      "output_sha256": "e002bbe9305c66030e773d5095a090ecf1bb7c74a8f1f9114a1b2a96ab1d7005",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        225
+      ],
+      "findings": [
+        "\"With the feeling of praising not the shut-down Black Serpent, but Meili for shutting it down\" is a stilted calque of 称える気持ちで that makes the reader stumble."
+      ],
+      "prior_receipt_sha256": "b19e34968d1552566838cd7b3ab9d898f09b19d81d5e04be50a7fecf490d5a3a"
     }
   ]
 }

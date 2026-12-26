@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch006_jp.md",
   "source_sha256": "7807cf85aef919564db2f9adb192116d5b435c064dcc96d513cfef41b0396122",
   "final_path": "final_chapters/arc_8/arc08_ch006_final.md",
-  "output_sha256": "01b677dccb1edd32985847dc383dfeaf705f815e3e24c9b31c84a323354c7a15",
+  "output_sha256": "5f3f154a5885526a562e7f2235ddd6963d8359b2edd664cf0e96228bb01fb35e",
   "reference_sha256": "65b5235078e44e677e7fa07a25e4a98f2af901972f62d07568c9a6afa934ffc9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -139,6 +139,40 @@
         "半獣 is half-beast"
       ],
       "prior_receipt_sha256": "d5bf3c70c11c78bd46763cff8a8a486b085e6e58d3493a109e304cb9911ab381"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "01b677dccb1edd32985847dc383dfeaf705f815e3e24c9b31c84a323354c7a15",
+      "output_sha256": "e525a060ad558cddbd40a9b20fa76cfb4047ef62af22a7aa70b5227ddb373576",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        282
+      ],
+      "findings": [
+        "\"it seems, are you not\" stacks two tags on a simple 「無事、みたいですね」, so the sentence is ungrammatical and stumbles."
+      ],
+      "prior_receipt_sha256": "e4688d95ced3a8e816c1bb1ee360ef1c77ad5fccf76fbfee54f8462fb0900139"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e525a060ad558cddbd40a9b20fa76cfb4047ef62af22a7aa70b5227ddb373576",
+      "output_sha256": "5f3f154a5885526a562e7f2235ddd6963d8359b2edd664cf0e96228bb01fb35e",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        96
+      ],
+      "findings": [
+        "そう考えた瞬間だった says that something happened at the very moment he had the thought, but the English only says what he was thinking at that instant, which loses the lead-in and reads clumsily."
+      ],
+      "prior_receipt_sha256": "a25aa7f5bf3995dfecde90d89c525131e6b68d862c0244b70e4efe0d2e72463d"
     }
   ]
 }

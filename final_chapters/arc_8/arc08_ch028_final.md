@@ -204,7 +204,7 @@ Gliding down toward that exposed carriage was one of the flocking corpse flying 
 
 That single black corpse flying dragon plunged into the carriage, whipping up a furious gale as it snatched Lamia away.
 
-Lamia, the arm that had dropped the *Yang Sword* already gone up to the shoulder, was carried off into the sky, and the one who had done it was a corpse soldier astride the corpse flying dragon—
+Lamia was carried off into the sky, the arm that had dropped the *Yang Sword* already gone up to the shoulder, and the one who had done it was a corpse soldier astride the corpse flying dragon—
 
 “—Lord Balleroy!?”
 

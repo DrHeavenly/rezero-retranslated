@@ -254,7 +254,7 @@ Nodding at Taritta’s summary, Abel dismissed the possibility that the impostor
 
 Even after hearing that, Subaru still felt it was possible the impostor had simply slipped up. But he kept quiet, figuring they probably wouldn’t listen if he said so.
 
-Furthermore—
+At any rate—
 
 “The Emperor declared that no hand was to be laid upon us, and Olbart showed that he would obey. Given that, sending his troops against us would make no sense.”
 
@@ -280,7 +280,7 @@ Which meant the fake Emperor had to keep acting terribly narrow-minded too.
 
 “At one point, he was approached about a promotion to the Nine Divine Generals. It was put aside for various reasons, though.”
 
-Hearing that credential from Abel’s own mouth made Al let out a disgusted “Ugeh.”
+Hearing Abel’s reply, Al let out a disgusted “Ugeh.”
 
 If that was true, yesterday inside the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, the fake Emperor himself was one of them, which made three!
 

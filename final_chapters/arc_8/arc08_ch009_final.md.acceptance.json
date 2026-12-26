@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch009_jp.md",
   "source_sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d",
   "final_path": "final_chapters/arc_8/arc08_ch009_final.md",
-  "output_sha256": "0b3d0bebcd04e9a3abe0b44615db6ede6208c52207678e51150db7768fd3f7e4",
+  "output_sha256": "6ac1b6912508400909da90802795d2b5c832ab66def25c05fb3043041e6a6aa0",
   "reference_sha256": "ab47eab0054073c3c76d47fc4423542ad1b8390a0b438724394920e63d5de00e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -122,6 +122,27 @@
         "魔石砲 is “magic-stone cannon”"
       ],
       "prior_receipt_sha256": "0a4044a8a61167f9886e1f0af92d680d8b2913b9cbf25be3f7a73ef3f9001fa8"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0b3d0bebcd04e9a3abe0b44615db6ede6208c52207678e51150db7768fd3f7e4",
+      "output_sha256": "6ac1b6912508400909da90802795d2b5c832ab66def25c05fb3043041e6a6aa0",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        95,
+        252,
+        286
+      ],
+      "findings": [
+        "The Japanese says this firepower had only ever been unleashed in skirmishes with Cecilus, not that it was unleashed \"only once\", and the English is also a fragment with no main verb.",
+        "The speaker is urging the listener to laugh because the listener has set everything up so thoroughly, so \"I went to all this trouble\" and the vague \"somebody\" assign the preparation and the laugh to the wrong people.",
+        "The も attaches to the verb (\"I was also robbed\"), but the inverted \"from me it was taken, too\" reads as \"from me as well as others\", and \"it\" has no clear referent."
+      ],
+      "prior_receipt_sha256": "9042690a7ebb20e6028902590fde3cb7e7cce0dd499038edba3b56485996c16d"
     }
   ]
 }

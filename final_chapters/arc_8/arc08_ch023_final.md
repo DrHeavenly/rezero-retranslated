@@ -286,7 +286,7 @@ And it was—
 
 Her breath, her voice, her eyes—everything trembled weakly as Rem poured out her heart.
 
-Hearing that, Subaru closed his eyes. Of course she had.
+Hearing that, Subaru closed his eyes. It was only natural.
 
 Rem herself was the one who had been hurt by the loss of her *memories*.
 
@@ -384,7 +384,7 @@ A sharp breath escaped Rem’s throat, and her eyes widened.
 
 Right in front of Rem, Subaru took a deep breath and licked his lips, so the girls he wanted to reach would understand exactly what he meant, down to the last word.
 
-“I feel the exact same way as Rem. I want to forgive Louis. I don’t want to stay unable to forgive her. But I can’t right now. Because Rem is precious to me.”
+“I feel the exact same way as Rem. I want to forgive Louis. I don’t want to stay unable to forgive her. But I can’t. Because Rem is precious to me.”
 
 “—Hk!”
 

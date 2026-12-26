@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch050_jp.md",
   "source_sha256": "e35c69348e6495dedacfca3089ad5f83622cfe94f1ba2b64e88180841033cd29",
   "final_path": "final_chapters/arc_10/arc10_ch050_final.md",
-  "output_sha256": "158df882d267f815714de736695551cbeb1db092dc405eda9f70b9fe3f5c3537",
+  "output_sha256": "100882ae4f741824ea3869f044141fea52e937dc47d78bc5562d165d3201571a",
   "reference_sha256": "44e753f5b97301a6899744aa9ce571601962b1a29ddf7bb440206da8715cac97",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,40 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "71fdca6eb5df3ec10747dc32e6f61e40260312d5a60b92e88d2b144c66d3eb5d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "158df882d267f815714de736695551cbeb1db092dc405eda9f70b9fe3f5c3537",
+      "output_sha256": "1c450ed78aa8dbb4ccb5ab597e3b303ed13d62f4f3cfafdb03123d7351ff8d1a",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        161
+      ],
+      "findings": [
+        "\"wasn't even one of the cursed parties yet had lined up\" misreads as \"not yet one of the cursed parties\", and \"cursed\" is not in the Japanese, which only says she was not a person concerned (当事者ではないのに)."
+      ],
+      "prior_receipt_sha256": "4c87014b47fb99d03241a01f020d0eba27dc92be54d1683ea8170527a306b1b6"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1c450ed78aa8dbb4ccb5ab597e3b303ed13d62f4f3cfafdb03123d7351ff8d1a",
+      "output_sha256": "100882ae4f741824ea3869f044141fea52e937dc47d78bc5562d165d3201571a",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        54
+      ],
+      "findings": [
+        "\"With Heinkel, too, this was the unexpected\" is unidiomatic with no clear referent for \"this\", and the contrast in のに (he had once found him unforgivable, and yet now this) is lost."
+      ],
+      "prior_receipt_sha256": "33857f4f2dfafa517edcfa84597c555ef46c81325eaf7a2627b9e8ef43398e4f"
     }
   ]
 }

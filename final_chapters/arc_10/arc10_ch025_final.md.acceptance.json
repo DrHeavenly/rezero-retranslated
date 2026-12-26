@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch025_jp.md",
   "source_sha256": "4a6d89527176329acfa298fca35bab4ba62833d0f0cd1bb53b63afb70a85bc64",
   "final_path": "final_chapters/arc_10/arc10_ch025_final.md",
-  "output_sha256": "0a64930415b9640e9be2349b16c113e9c26720862658d2ea55637449040c7e1f",
+  "output_sha256": "27922cca29c4e8656d95b2b365d3d7fc21ce7c61d4b51430481fb40e8cf21a41",
   "reference_sha256": "d086623d09a447fa707f3642d0747f6453b651d62e7c3413068f407701e19a0c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -89,6 +89,40 @@
         "repeated line matches its earlier wording"
       ],
       "prior_receipt_sha256": "5cf3abcd68314fa2ecc5e398daa4b5977f873359c171cdb995e69a85fba9e886"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0a64930415b9640e9be2349b16c113e9c26720862658d2ea55637449040c7e1f",
+      "output_sha256": "f7812dd2d42f56ae24043dd08f2a2bd35ea003c1d36fdfa2c4254bcb76bbcefe",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        33
+      ],
+      "findings": [
+        "\"If he started blaming people for that, drowning Heinkel...\" uses \"he\" and then \"Heinkel\" for the same man, so it reads as if someone else were doing the blaming."
+      ],
+      "prior_receipt_sha256": "23620032a3c757a1b1f44ba4c5693e2e92a6b267dcdc58e81cfb4be4b9b36e3f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f7812dd2d42f56ae24043dd08f2a2bd35ea003c1d36fdfa2c4254bcb76bbcefe",
+      "output_sha256": "27922cca29c4e8656d95b2b365d3d7fc21ce7c61d4b51430481fb40e8cf21a41",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        178
+      ],
+      "findings": [
+        "\"By now, everyone… had kept thinking\" is a tense clash that trips the reader; 思い続けている is an ongoing state at that moment."
+      ],
+      "prior_receipt_sha256": "4560242d42fcb9f50c9cb1717456938d83f854ac3061106dbe8d65de16ca441d"
     }
   ]
 }

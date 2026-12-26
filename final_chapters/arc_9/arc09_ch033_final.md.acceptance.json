@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch033_jp.md",
   "source_sha256": "19ceb486dbb9378274ae0c00df0c03d0552b5568ae2a4f338312038422988a4f",
   "final_path": "final_chapters/arc_9/arc09_ch033_final.md",
-  "output_sha256": "5ffc63f63582ae524edb404ee1c81ce64114c0cc1b9dc2191fbf5fb060f8c673",
+  "output_sha256": "2f16d995a47158413d7ee8fa66bf69a66b388c3acc23881f0a75ab5ffe57669b",
   "reference_sha256": "7fdc5e55aed181bf25dae2560a329e770c13c6a32c165d203769acfd4b827a4f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -122,6 +122,23 @@
         "clumsy sentence"
       ],
       "prior_receipt_sha256": "bddb4db24944516850eb69c7c41a03003b5d05e393e73f8dfbca35fa80dbc101"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5ffc63f63582ae524edb404ee1c81ce64114c0cc1b9dc2191fbf5fb060f8c673",
+      "output_sha256": "2f16d995a47158413d7ee8fa66bf69a66b388c3acc23881f0a75ab5ffe57669b",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        30
+      ],
+      "findings": [
+        "“with the word she had just murmured under her breath in mind” splits “with … in mind” so far apart that the reader trips on “under her breath in mind”."
+      ],
+      "prior_receipt_sha256": "b9b1072f13c66fa58f934cbc5ac10a21c37266ac3263e7614b446b45dc9d340b"
     }
   ]
 }

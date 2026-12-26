@@ -296,7 +296,7 @@ One had double-crossed his comrades, one had plastered himself to the wall, one 
 
 *do?* Subaru thought, his face turning pale as he looked toward the lion.
 
-Seeing this group with zero cohesion, what kind of impression had the gladiator beast formed? Or maybe he dreaded the thought that the instant he turned around, those fangs might pierce right through him.
+Seeing this group with zero cohesion, what kind of impression had the gladiator beast formed? Or perhaps, Subaru feared, those fangs would pierce right through him the instant he turned around.
 
 However—
 
@@ -718,7 +718,7 @@ Perhaps that wish reached them, for the sword finally left Subaru’s hands, fli
 
 Reaching out with his hand missing fingers, Weitz was shouting something at Subaru as the lion bore down on him. Yet Subaru couldn’t make out what that shout was. And it was fine even if he didn’t know.
 
-So long as Weitz made good use of the sword he had thrown.
+So long as Weitz made good use of the sword Subaru had thrown.
 
 “U-waaaah—hk!!”
 

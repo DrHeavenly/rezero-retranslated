@@ -284,7 +284,7 @@ And that—
 
 *“—Because Subaru-kun is Rem’s hero.”*
 
-When it was that one line, that trust, that support that had carried him this far.
+It was that one line, that trust, that support that had carried him this far.
 
 And having that taken away from him, Natsuki Subaru—
 

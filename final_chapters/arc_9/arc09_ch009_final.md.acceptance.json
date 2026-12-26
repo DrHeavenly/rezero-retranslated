@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch009_jp.md",
   "source_sha256": "f540dcfb174654fdf2aa95de5b386add2671f984d788739bc3ccb4b8f411e30c",
   "final_path": "final_chapters/arc_9/arc09_ch009_final.md",
-  "output_sha256": "a37401b0114a5d3d743b9ab2f0caf68aad6b47afeb522fc6c8de30621e56524f",
+  "output_sha256": "ac91246feeb5024ff97d0eb8062a2c14500521102d572bb830ab89d10b2ef84a",
   "reference_sha256": "d28e222f048de930c6eb85c75819e03092d82349be73c1866842b2a834abb8ce",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -95,6 +95,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "52fc3a6eff08d026da487a7f91c43018865c6d2fe34884006a65224c9d993ef0"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a37401b0114a5d3d743b9ab2f0caf68aad6b47afeb522fc6c8de30621e56524f",
+      "output_sha256": "ac91246feeb5024ff97d0eb8062a2c14500521102d572bb830ab89d10b2ef84a",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        171
+      ],
+      "findings": [
+        "The が after 聞けていなかった is a contrastive lead-in, but \"so\" makes Priscilla's fate read as a result of his not having heard the details."
+      ],
+      "prior_receipt_sha256": "4f58d40d15719794196c3a465215c52243fdab34e0cccbefd968a2cd978b4523"
     }
   ]
 }

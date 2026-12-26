@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch055_jp.md",
   "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
   "final_path": "final_chapters/arc_8/arc08_ch055_final.md",
-  "output_sha256": "70028d25595e13e1a04ac8c8762341b003b286c1e80f48ebc67ce11c12683886",
+  "output_sha256": "9bc59888a3550c8e8665e7f8ffb4471a96f51c39d18e141bdef3ebc607d19cbb",
   "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -146,6 +146,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "2037166be99f5f00e83e34815ffac0fdc77ff92305686c4b89a599c80747e264"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "70028d25595e13e1a04ac8c8762341b003b286c1e80f48ebc67ce11c12683886",
+      "output_sha256": "9bc59888a3550c8e8665e7f8ffb4471a96f51c39d18e141bdef3ebc607d19cbb",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        163
+      ],
+      "findings": [
+        "\"All that mattered to her was that\" is not in the Japanese, where ただ only turns from what she failed to appreciate to how irreplaceable Balleroy became."
+      ],
+      "prior_receipt_sha256": "57a670062851b1fded0092dea04b87d9633534805cd0da1fb870bfdce5b6c23e"
     }
   ]
 }

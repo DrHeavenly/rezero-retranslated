@@ -208,7 +208,7 @@ That timing was plain as day from the glint in Petra’s eyes.
 
 “Yes, yes, pardon the intrusion!”
 
-A hair’s breadth before the blows landed, Roy clapped his hands together in front of his chest. —Instantly, the earth surged upward like a mound of sand squeezed tight from left and right, cutting off Ram’s and the pigman’s line of sight to Roy. Leaving those two to the wall, Roy focused on the cries of the noisiest baby.
+A hair’s breadth before the blows landed, Roy clapped his hands together in front of his chest. —Instantly, the earth surged upward like a mound of sand squeezed tight from left and right, cutting off Ram’s and the pigman’s line of sight to Roy. Leaving those two to the wall, Roy focused on the noisiest of them all: the baby’s cries.
 
 Without even turning around, a view from the back of his head flashed into his mind: the bone spear of the Starving Horse King carrying Meili—and, sent flying alongside it, the monstrous arm of a Guiltylowe swinging in.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch010_jp.md",
   "source_sha256": "515b5a4436e81cb7f150a11f54bb613ad518b4564e770cf74c83133b665ef3a7",
   "final_path": "final_chapters/arc_9/arc09_ch010_final.md",
-  "output_sha256": "6ea9ed611a50d83c9db060a366d6d7c42ae40a0394860d727a1c1557b3d64794",
+  "output_sha256": "77e579e2676c84d3051524ea0f85f92e75d4978531fb95b1e52e6197323c99e0",
   "reference_sha256": "5ab1a7b22ed6ee31cc14a6b1f22cf14817e1658235ac14b3b54de32e0d94687a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -75,6 +75,23 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "d0fa4216242751d354b92b0eee2c06745fc1c013ae8f73171b325626daa75ef6"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6ea9ed611a50d83c9db060a366d6d7c42ae40a0394860d727a1c1557b3d64794",
+      "output_sha256": "77e579e2676c84d3051524ea0f85f92e75d4978531fb95b1e52e6197323c99e0",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        122
+      ],
+      "findings": [
+        "\"I'd reach you quicker counting from the top\" is a word-for-word rendering of 上から数えた方が早い, an idiom meaning he ranks near the top, and it trips the reader in English."
+      ],
+      "prior_receipt_sha256": "98b43f18800cb6490edf051354258d6a83483b15f17894729ca4389c20febba8"
     }
   ]
 }

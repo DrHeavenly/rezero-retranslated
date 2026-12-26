@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch015_jp.md",
   "source_sha256": "0c0d73bda3cb39b32b8ee6c33b86c1cbb3e0cca679e10e8e9e4c85b6a1a47f09",
   "final_path": "final_chapters/arc_8/arc08_ch015_final.md",
-  "output_sha256": "ce1d9ff86d672ea900692dd3b60379dec5838e90227932577f99511e58b6c8f6",
+  "output_sha256": "f147ddc9c81e66447d9e68ca9efc46a5d531bc434ca52bd49ae5e88b9163d173",
   "reference_sha256": "cb66fb128719f365f890fe58483fd406e40d747acb2f57b765567c96c6a33396",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,24 @@
       "prior_receipt_sha256": "d860425a4893c019ae142df8b13df85fc6b9cb9fa1079c83e0863bd5d7dcf3c4",
       "prior_run": "translations/work/arc08-ch015-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ce1d9ff86d672ea900692dd3b60379dec5838e90227932577f99511e58b6c8f6",
+      "output_sha256": "f147ddc9c81e66447d9e68ca9efc46a5d531bc434ca52bd49ae5e88b9163d173",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        121
+      ],
+      "findings": [
+        "The lone quoted “Is?” reads as a separate, baffling question rather than the unspoken end of Subaru's trailing sentence."
+      ],
+      "prior_receipt_sha256": "c52625759b5a315c942ae3b786643b6e3f2f85ef57e838757f5b311c6fb8f8ee"
+    }
+  ]
 }

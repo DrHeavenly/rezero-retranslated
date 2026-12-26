@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch067_jp.md",
   "source_sha256": "d7b0e1faf529fb71d303897fdebbb83847abaa69db8f26fb84c0353f37b2551f",
   "final_path": "final_chapters/arc_8/arc08_ch067_final.md",
-  "output_sha256": "037c1d61b0d9449e7c2f055dbb527b5949f111bfc5405cc37fab927e7bdc341b",
+  "output_sha256": "be0491306aaa7d47b768412b8c845a44d74644265fb7c472e931333a2cbe5801",
   "reference_sha256": "808a494e15043b1cb582d289dae4a77a6e1f2df47253e0bc0ca31458b3e7fff9",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -150,6 +150,23 @@
         "The Japanese says only ユーガルドたちの戦い and does not name Vincent, and \"Eugard and Vincent’s fight\" can be misread as the two fighting each other."
       ],
       "prior_receipt_sha256": "713f98209c679089a06196b977780cf5a2d35c2fe8162b4bb2d164d187b06f93"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "037c1d61b0d9449e7c2f055dbb527b5949f111bfc5405cc37fab927e7bdc341b",
+      "output_sha256": "be0491306aaa7d47b768412b8c845a44d74644265fb7c472e931333a2cbe5801",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        227
+      ],
+      "findings": [
+        "\"Years beside which Tanza could do no more than stay close\" doubles \"beside\" with \"stay close\" and does not parse cleanly."
+      ],
+      "prior_receipt_sha256": "370242b06ad12bc013f673276f88fa8fe223ea25feebea9bd10eef872988b615"
     }
   ]
 }

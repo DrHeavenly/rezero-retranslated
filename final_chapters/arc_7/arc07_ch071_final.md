@@ -212,7 +212,7 @@ However, the instant he moved, the illusion his camouflaged scales created would
 
 In the battle against that lion-like gladiator beast, that cowardice of his had gotten him killed several times over. What killed Hiain’s greatest strength was none other than Hiain’s own weak heart.
 
-—This time around, however, they should have done something about that weak spot in Hiain’s camouflage.
+—This time around, however, his camouflage was surely making headway against that weakness.
 
 *“So long as we aren’t found, there’s no need to worry about anything happening to us. The emissaries coming here are one of the Nine Divine Generals and a sharp-eyed adjutant, but if your camouflage doesn’t waver, we’ll be fine. Besides—”*
 
@@ -376,7 +376,7 @@ It was simply the decision Gustav had made as the man put in the position of Gov
 
 “Talk, over?”
 
-To Gustav, who had placed four of his hands upon the desk where the letter lay and closed his eyes, Arakiya asked that.
+Arakiya put the question to Gustav, who had placed his four hands upon the desk where the letter lay and closed his eyes.
 
 An insensitive question that completely ignored the flow of the conversation—one that might have made Subaru flush red with anger had he been in Gustav’s shoes.
 

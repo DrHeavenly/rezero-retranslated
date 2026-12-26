@@ -136,7 +136,7 @@ Reading Subaru’s intent, Beatrice gave a crisp little nod.
 
 “Beako, Beako, that last bit went too far…!”
 
-Beatrice had emulated Subaru with impressive accuracy, though her final interpretation had strayed a little past the original’s earnest innocence. Even so, it seemed an exchange at this level stayed on the safe side of the curse seal. Still, if Subaru spoke directly to her, the pain would doubtless flare up again.
+Beatrice had emulated Subaru with impressive accuracy, though her final interpretation had strayed a little past the original’s earnest innocence. Besides, it seemed an exchange at this level stayed on the safe side of the curse seal. Still, if Subaru spoke directly to her, the pain would doubtless flare up again.
 
 Of course, he had no intention whatsoever of testing anything like that on Emilia’s body—
 

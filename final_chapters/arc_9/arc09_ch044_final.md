@@ -50,7 +50,7 @@ Even with *compression* factored in, the back-and-forth remained razor-thin beca
 
 Even his groans of pain were swallowed by the sounds of impact as Heinkel took a relentless beating.
 
-With Gaston joining the sisters Flam and Grassis—adding raw brawn to the twins who ran circles around him with speed—what was unfolding was by now one-sided violence that could only be called a lynching or a punishment. Yet so long as their opponent refused to drop to his knees, Flam and the others could not afford to ease up.
+With Gaston joining the sisters Flam and Grassis—adding raw brawn to the twins who ran circles around Heinkel with speed—what was unfolding was by now one-sided violence that could only be called a lynching or a punishment. Yet so long as their opponent refused to drop to his knees, Flam and the others could not afford to ease up.
 
 To shift either battlefield, someone had to cast a stone into the still water. —It was right after that thought crossed his mind.
 
@@ -120,7 +120,7 @@ Aldebaran had always been an inscrutable man; you could never quite tell what wa
 
 Heinkel knew that at Aldebaran’s core lay genuine affection for that fierce Sun Princess.
 
-Yet Aldebaran had still clung to a razor-thin scrap of decency—stopping just short of sacrificing anything and everything for her sake. —Now, Heinkel felt as though that had given way, and he had cast off his shackles.
+Yet Aldebaran had still clung to a razor-thin scrap of decency—stopping just short of sacrificing anything and everything for her sake. —Now, Heinkel felt as though that had given way, and that Aldebaran had cast off his shackles.
 
 “What… what are you planning to do?”
 

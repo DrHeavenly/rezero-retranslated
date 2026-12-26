@@ -244,7 +244,7 @@ Scolding his own bodily functions, he tightened his cheeks to hold back the tear
 
 Ezzo hated slacking off. That was because small-folk were blessed neither with physical prowess nor superior gates, forcing most of his kin to strive harder than other races just to achieve their goals. Their sole racial trait was a greater likelihood of receiving a Divine Protection, yet unlike Camberley in the same Felt camp, Ezzo had drawn a blank in that lottery as well—a textbook have-not.
 
-Ezzo hated slacking off. That was because he had been forced to live a harsher life than others—or rather, it was not. It was because being looked down on with an “Ah, figures” on account of his small-folk birth was, well, something he simply could not bear.
+Ezzo hated slacking off. That was because he had been forced to live a harsher life than others—except that it was not. It was because being looked down on with an “Ah, figures” on account of his small-folk birth was, well, something he simply could not bear.
 
 Even if Ezzo failed to reach a goal he had set, it would not be because he was small-folk.
 

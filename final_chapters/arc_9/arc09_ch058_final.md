@@ -320,7 +320,7 @@ Yet—
 
 Did that cry ring out as affirmation or denial?
 
-Reinhard’s strike—yes, it was Reinhard. The man he was supposed to have neutralized even at the cost of summoning the Witch of Envy had appeared, and he had taken an unrestrained knife-hand blow, and still he wouldn’t die.
+Reinhard’s strike—yes, it was Reinhard. The man Aldebaran was supposed to have neutralized, even at the cost of summoning the Witch of Envy, had appeared and hit him with an unrestrained knife-hand blow, and still Aldebaran wouldn’t die.
 
 Having bisected his torso, Reinhard had to have attacked with the intent to kill Aldebaran. Yet Blue’s healing arts had surpassed even the Sword Saint’s lethal intent and blocked the activation of his Authority.
 

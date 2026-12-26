@@ -80,7 +80,7 @@ Therefore—
 
 “I can’t… break it…!”
 
-Just a little more—she had been so close—and at this rate she wouldn’t be able to break the bridge. —Unable to drown out the sound inside her head of her own soul creaking and cracking apart.
+Just a little more—she was so close—and yet at this rate she wouldn’t be able to break the bridge. —Unable to drown out the sound inside her head of her own soul creaking and cracking apart.
 
 ***
 
@@ -360,7 +360,7 @@ She created ice weapons in midair, weaving magic and kicks in with her blade wor
 
 “Felt-chan and Filore are…!”
 
-Having leapt out of the dragon carriage first, Emilia was behind the carriage carrying the others, which was farther ahead.
+Emilia had been the first to leap out, so the dragon carriage carrying the others was farther ahead of her.
 
 Moments ago, Felt seemed to have found the person who had apparently broken the bridge. If she was keeping that opponent pinned down, there were things Emilia could do too, but—
 

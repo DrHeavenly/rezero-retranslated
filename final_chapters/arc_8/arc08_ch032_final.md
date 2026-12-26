@@ -256,7 +256,7 @@ With the distinctive pattern gleaming in her blue eyes, Beatrice held Otto’s g
 
 With one hand gripping Subaru’s, Beatrice thrust out her other, free hand.
 
-As Subaru looked at that hand, round in the way a little girl’s is, a scene flashed through his mind at Beatrice’s mention of *sealing*—what had become of Roy Alphard, the Sin Archbishop of Gluttony they’d managed to capture at the Pleiades Watchtower.
+As Subaru looked at that hand, round in the way a little girl’s is, what flashed through his mind was a scene that evoked the word *sealing* Beatrice had used—what had become of Roy Alphard, the Sin Archbishop of Gluttony they’d managed to capture at the Pleiades Watchtower.
 
 Yin magic had set Roy’s whole body like wax, leaving him bound, unable to move or even think.
 

@@ -312,7 +312,7 @@ Put simply, if she applied *compression* to one of Petra’s days, a day’s wor
 
 “—Yeah, I think it’s super amazing. Maybe we can do it.”
 
-*“Right? So first, burn it into your head. The very first thing you do once you break out of the loop is get everyone who fell back on their feet. Otherwise we’ll get overwhelmed in one push.”*
+*“Right? So first, burn it into your head. The very first thing you do once you break out of the loop is get everyone who’s down back on their feet. Otherwise we’ll get overwhelmed in one push.”*
 
 She nodded back at *Subaru*, who was looking ahead to what came after the loop broke.
 
@@ -726,7 +726,7 @@ To you, who with a pained look and clumsy lies desperately tried to lead her by 
 
 “————”
 
-At Petra wiping her lips with the back of her hand as she said that, both Al and *Subaru* were left speechless.
+Petra said that and wiped her lips with the back of her hand, leaving both Al and *Subaru* speechless.
 
 Al aside, she knew why *Subaru* was speechless. He must have thought his clumsy lie and pep talk had only made Petra so depressed she couldn’t even speak.
 
@@ -792,7 +792,7 @@ Because Petra had chosen.
 
 “Hey, Al-san. —How many more times are we gonna have this talk?”
 
-At the Witch of Melancholy’s question, head tilted slightly, Al’s throat clicked softly before her.
+At the question the Witch of Melancholy posed with a tilt of her head, Al’s throat clicked softly before her.
 
 Behind the iron helmet, she could tell that his unseen eyes had taken on a pitch-black emotion, as if he had glimpsed something unfathomable deep within the Witch of Melancholy’s round eyes. Perhaps it was connected to an indelible scar rooted deep, deep inside Al’s heart.
 
@@ -848,7 +848,7 @@ Petra, who had boldly declared she would endure the *territory*—no, he could n
 
 “—The Witch of Melancholy.”
 
-In the past, the one who had broken the aggressor role of Aldebaran’s *territory* had been the Witch of Greed.
+In the past, the one who had defeated the aggressor in Aldebaran’s *territory* had been the Witch of Greed.
 
 Come to think of it, whether the *territory*’s initiative lay with the victim or the aggressor, Aldebaran’s Authority had suffered defeat on its maiden outing both times—bad luck, that.
 
@@ -924,7 +924,7 @@ Whatever they planned to do to make him cooperate, they would figure negotiation
 
 Either way, Roy’s survival was a stroke of luck—except her aim was bad news.
 
-If the Witch of Melancholy had gone out of her way to summon Roy here, unless she was simply handing him an advantage, there had to be a reason. A purpose. Some secret pact or other that would make Roy act in her favor.
+If the Witch of Melancholy had gone out of her way to summon Roy here, unless she was simply aiding her enemy, there had to be a reason. A purpose. Some secret pact or other that would make Roy act in her favor.
 
 And having miraculously come back even after reading the Tome of the Dead, she could pull from Natsuki Subaru’s knowledge the reason the Witch of Envy had moved. Once she knew that, there was something she could trigger in a chain reaction.
 
@@ -958,7 +958,7 @@ As long as the Witch of Envy didn’t pull back, the Sword Saint wouldn’t reac
 
 “—Al-san.”
 
-It was the very moment he clenched his fist, thinking he had stopped her.
+It was the very moment he reflexively clenched his fist, thinking he had stopped her.
 
 The Witch of Melancholy called Aldebaran’s name. She, whom he had expected to wear a bitter expression at having her scheme foiled, did indeed look pained.
 

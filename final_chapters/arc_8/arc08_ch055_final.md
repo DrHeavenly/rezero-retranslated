@@ -324,7 +324,7 @@ Ever since their first meeting, Balleroy visited the summit of Mount Parzoa ofte
 
 It was a peak that many Flying Dragon Riders risked their lives to challenge and none could reach. At the time, Madelline had not understood in the least how much hardship Balleroy endured to keep coming to see her, nor how precious that was.
 
-All that mattered to her was that Balleroy kept making the trek up the mountain, bringing her a connection to the outside world she knew nothing about. He had become irreplaceable to her.
+Still, Balleroy, who kept making the trek up the mountain and bringing her a connection to the outside world she knew nothing about, became irreplaceable to her.
 
 Even the name Madelline had been a gift from him.
 

@@ -176,7 +176,7 @@ The one who answered the cheerfully laughing blond young man’s call was a woma
 
 Wheelchairs were convenient for moving people who had trouble walking, yet contraptions of that sort were rarely seen. The only reason Emilia knew of them was because she had seen the real thing Subaru had specially designed and built for a girl who had never woken from her sleep.
 
-That wheelchair, too, was sitting unused back at Roswaal Manor now that Subaru and Rem had been blown away here—
+That wheelchair, too, was sitting unused back at Roswaal Manor now that Subaru and Rem had been sent flying off to the Empire—
 
 “Katya-san, please do not get so angry. …I understand how anxious you feel being separated from your fiancé, but…”
 

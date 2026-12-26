@@ -462,7 +462,7 @@ Sticking her tongue out with a *bleh*, Felt offered Aldebaran no thanks for savi
 
 She only checked that the fallen Heinkel wasn’t dead, then let out a sigh. —From Heinkel’s last words, it seemed there was still something more to Reinhard.
 
-He was the Sword Saint, apparently the cause of his mother’s sleep, and on top of that, something else Heinkel was still hiding—
+He was the Sword Saint, apparently the cause of his mother’s sleep, and on top of that, there was something else Heinkel was still hiding—
 
 “Guess it’s getting pretty irresponsible of me to keep saying I won’t ask a thing until he speaks up.”
 

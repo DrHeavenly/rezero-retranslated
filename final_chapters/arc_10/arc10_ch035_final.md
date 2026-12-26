@@ -466,7 +466,7 @@ And just as hoped, she pulled it off and walked right up to the shipper ghost ru
 
 Speaking in that pouting tone, Melty raised her hand and gently rested it against the shipper—Bellaris’s—cheek. Instantly, letting out an “ah,” Bellaris flushed red, her eyes glistening with heat.
 
-If Melty’s power was what she’d claimed, then with this act, all her qualms cast aside, she was putting it on full display—the very thing she’d said might go even better than Subaru expected.
+If Melty’s power was what she’d claimed, then with this act, all her qualms cast aside, she was putting her true ability on full display—the very ability she’d said she could use even better than Subaru expected.
 
 “Bellaris, are you here on Mama’s orders?”
 

@@ -358,7 +358,7 @@ And just as the band of Shudraq was about to storm in high spirits onto the very
 
 A cold, dry voice sounded behind them, making Taritta and Mizelda whip their heads around.
 
-Taritta instantly nocked an arrow and dropped into a low guard. The newcomer had appeared that suddenly, the sort of person who could make even the “People of Shudraq” more wary.
+Taritta instantly nocked an arrow, and Mizelda too dropped into a low guard. The newcomer had appeared that suddenly, the sort of person who could make even the “People of Shudraq” more wary.
 
 But Taritta and the others’ wariness melted away like ice as soon as they saw who had appeared.
 

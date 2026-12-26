@@ -820,7 +820,7 @@ Their reaction was only natural. Petra, who hadn’t uttered a single word until
 
 The moment her tear-streaked face was noticed, Petra kicked off the floor and ran.
 
-Ducking under Emilia’s startled hands reaching out to hold her, dodging Meili’s attempt to catch her sleeve, darting between the legs of a bewildered Old Man Rom, Petra moved with nimble grace straight forward—and threw herself into the chest of a wide-eyed Rem.
+Ducking under the hands of Emilia, who had been startled by her tears and was reaching out to hold her, dodging Meili’s attempt to catch her sleeve, darting between the legs of a bewildered Old Man Rom, Petra moved with nimble grace straight forward—and threw herself into the chest of a wide-eyed Rem.
 
 And then—
 

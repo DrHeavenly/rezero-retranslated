@@ -360,7 +360,7 @@ Now her eyes shone with anticipation at being reunited with the keepsake she was
 
 Subaru smiled faintly at Beatrice as she puffed out her chest and led the way with small strides. Watching her drill twin-tails bounce with her light steps was nothing short of heartwarming.
 
-Perhaps everyone else felt the same, because no one tried to dampen Beatrice’s excitement over reclaiming a four-hundred-year-old gift.
+Perhaps everyone else felt the same, because no one tried to dampen Beatrice’s excitement over finally getting her hands on a gift four hundred years in the making.
 
 “And yet he just had to keep getting in our way at every turn…”
 

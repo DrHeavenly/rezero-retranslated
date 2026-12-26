@@ -160,7 +160,7 @@ Even so, judging from the words Al used and the pop-culture references that land
 
 The age gap between Subaru and Al right now was nothing more than the result of the time Al had spent living in this other world since being summoned. And that was surely why, despite the difference in their ages, their wavelengths matched so effortlessly whenever they talked.
 
-—The faint, dull ache Subaru felt whenever he interacted with Al seemed to stem from that very realization.
+—The faint, dull ache Subaru felt whenever he interacted with Al seemed to stem from that.
 
 “—Speaking of classic tropes, y’know.”
 
@@ -246,7 +246,7 @@ Though plenty of things about Abel gave him pause, the fact that Zikr stood firm
 
 No matter how badly he needed a way for himself and Rem to return safely to the Kingdom, that did not mean he did not care what happened to the Empire afterward.
 
-Frankly, while he had far more bad memories than good ones in the Empire, there were also plenty of people here he wanted to see happy, starting with everyone of the People of Shudraq and the O’Connell siblings.
+Frankly, while he had far more bad memories than good ones in the Empire, there were also plenty of people here he wanted to see happy, starting with everyone among the People of Shudraq and the O’Connell siblings.
 
 “Though whether it’s safe to include you on that list is making me pretty nervous…”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch038_jp.md",
   "source_sha256": "ed87915246f631d463f2304c53de6052b7e01a59196a812bfe0dc6dd60b91242",
   "final_path": "final_chapters/arc_10/arc10_ch038_final.md",
-  "output_sha256": "338279ee6bc2fc8587f566b081fd834dc9d1636e51ea599f9b3e6de9d224c36e",
+  "output_sha256": "340fc60a5e66477215521aa777cbc0af7663629e1c818ce52a44f1a38644bb8c",
   "reference_sha256": "607089003b208495edab4402f40cf78e967ceb20bd2d6fc8895aa5bd49e9a37c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,23 @@
         "The English opens with \"them\" and \"they\" but switches to an unexplained \"he\" in the next sentence, although the Japanese keeps one viewpoint character throughout."
       ],
       "prior_receipt_sha256": "09b76f2ea55f301596a47f2c6a34d611adae941b6d0e7166233d039e90a628c0"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "338279ee6bc2fc8587f566b081fd834dc9d1636e51ea599f9b3e6de9d224c36e",
+      "output_sha256": "340fc60a5e66477215521aa777cbc0af7663629e1c818ce52a44f1a38644bb8c",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        114
+      ],
+      "findings": [
+        "\"Getting his arms lopped off\" follows \"Even Subaru,\" so \"his\" reads as Subaru's arms, when the severed arms are Ferris's."
+      ],
+      "prior_receipt_sha256": "be19a2cd1de1482e7350e75abd349fa3633d85b817d45e3b82d3e3e352e0de64"
     }
   ]
 }

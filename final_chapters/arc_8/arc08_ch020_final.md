@@ -408,7 +408,7 @@ Still, it was hard to tell either Roswaal or Serina to choose better friends. Af
 
 Come to think of it, Roswaal had been plenty audacious back at the Royal Selection ceremony, too.
 
-Hearing that he was friends with Serina, a woman who could act that way with Abel, made everything make complete sense.
+Now that he’d heard Roswaal was friends with Serina, a woman who could act that way with Abel, it all made complete sense.
 
 “I can say this now that it’s behind us, but you were quite a piece of work back then yourself, weren’t you, Natsuki-kun?”
 
@@ -418,7 +418,7 @@ As Subaru clapped his hands over his ears to flee from his embarrassing past, th
 
 Meanwhile, Serina kept much the same warm, pitying gaze audaciously fixed on the emperor himself as she went on trying to persuade him of something.
 
-“In any event, Your Excellency must consider it useful as well. A woman such as myself cannot help but suspect that is part of why you kept them close at hand.”
+“In any event, Your Excellency must consider them useful as well. A woman such as myself cannot help but suspect that is part of why you kept them close at hand.”
 
 “Enough. Even without you laying on the malice so thickly, I am well aware.”
 

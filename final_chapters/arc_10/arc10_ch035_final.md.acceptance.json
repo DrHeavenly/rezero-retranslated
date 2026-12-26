@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch035_jp.md",
   "source_sha256": "cf7ff747cc108b4fc8f103dcac3ccab2e66f4cda6f671329b07d155b43c75197",
   "final_path": "final_chapters/arc_10/arc10_ch035_final.md",
-  "output_sha256": "ff80f76bd3a5e7604fcbb4628873a8eb06cd10fd1847cd186f83aaee09c28e94",
+  "output_sha256": "219dd993ad16ed520791e1edbb732dd88f4d626898ee88becb75d01609e5db63",
   "reference_sha256": "a944626e43db4476ce9070ae6b34d136ff6037380ac5d8097eef1a22d0769097",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -141,6 +141,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "21ec25c052b31781acfa82198c91c6bd3bad5300a5a945a254f1bcdd906998ec"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ff80f76bd3a5e7604fcbb4628873a8eb06cd10fd1847cd186f83aaee09c28e94",
+      "output_sha256": "219dd993ad16ed520791e1edbb732dd88f4d626898ee88becb75d01609e5db63",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        234
+      ],
+      "findings": [
+        "うまくやれると語っていた本領 is the true ability she said she could use better than Subaru thought, but \"the very thing she’d said might go even better\" weakens her claim to a \"might\", loses 本領, and is hard to parse."
+      ],
+      "prior_receipt_sha256": "338e883752cee32a30569a96b3d235d1b01a967833ed02b92f2cb2ac04fd6e86"
     }
   ]
 }

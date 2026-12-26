@@ -352,7 +352,7 @@ And to bring this battle to a decisive victory, he and his allies absolutely nee
 
 Clenching the small fist he had grown so used to seeing, Subaru stated his resolve plainly.
 
-Up until he declared it aloud to Emilia and Julius just now, Subaru had hesitated too.
+Up until he declared it aloud to Emilia and the others just now, Subaru had hesitated too.
 
 Obviously, his bigger body was his real body, not this small one. He wanted badly to go back to normal, to scoop Beatrice up effortlessly, to talk with Emilia at eye level.
 

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T06:54:01.046738+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch046_jp.md",
+  "source_sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
+  "final_path": "final_chapters/arc_8/arc08_ch046_final.md",
+  "output_sha256": "78e8e0bc638b15ed6e2e05981b7aa9d72b28497f94ac2a027be05c8ce732092e",
+  "reference_sha256": "9cc25e9a4ce6880944d558cd8935232e9f6f0dfe651474dd02d689f0c3e834d0",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F2-arc08_ch046",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "be88c82152c64e80b2ca2f3a938c34edf81ea72f631c08ad17c3c4b6895fd760",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-arc08-ch046-writer-20261121T085616641Z",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-21T09:09:17.503306+00:00",
+      "source_sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
+      "reference_sha256": "d351f306c6ae07dfac7c8331dff1564ab7af7eb9e4021670e8db0cb3ea50c712",
+      "output_sha256": "3646678840a9d2b9ff47719e21983a23666291840202e916753edb3ab751b944",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-b19e1f2d",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T06:53:54.128704+00:00",
+      "source_sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
+      "reference_sha256": "9cc25e9a4ce6880944d558cd8935232e9f6f0dfe651474dd02d689f0c3e834d0",
+      "draft_sha256": "0acdff9cf6aae43c969415802a679e6aa2c6e79a2208a6b42e1ee7a48e4cae1f",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "78e8e0bc638b15ed6e2e05981b7aa9d72b28497f94ac2a027be05c8ce732092e",
+      "report_sha256": "a586696c15ac84d33087d061db86aafb7d7b93fe0f4cbbde04ea2fc5bc8bf64b",
+      "changes_reported": 48,
+      "unresolved_listed": 1
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "0acdff9cf6aae43c969415802a679e6aa2c6e79a2208a6b42e1ee7a48e4cae1f",
+      "prior_receipt_sha256": "e0c74b331e11814209dbe3ba1fc82e72077263633bdc44c1a0b5ad7447eeec3e",
+      "prior_run": "translations/work/F-arc08_ch046",
+      "checker_skipped": true
+    }
+  }
+}

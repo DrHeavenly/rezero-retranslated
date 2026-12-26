@@ -92,7 +92,7 @@ All three gave Todd reason to be wary, each in a different way.
 
 There was also the troubling fact that, as they talked, they seemed to be watching for an opening in Todd’s guard or plotting to create one—though he still lacked a decisive clue as to which of them was the highest-priority target.
 
-“—That you pals are also the sort I shouldn’t give any time to.”
+“—That you folks are also the sort who shouldn’t be given any time.”
 
 All of them were targets he ought to kill while he had the chance—that was Todd’s unshakable conclusion.
 

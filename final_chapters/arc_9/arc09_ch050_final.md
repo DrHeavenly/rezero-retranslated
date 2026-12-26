@@ -158,7 +158,7 @@ A disk of ice conjured in midair, serving as the footing for a contest of raw ab
 
 Even that had been the result of Rem working together with Emilia to force an irregular onto the enemy, yet she could not help feeling frustrated at having been dragged into this situation in the first place.
 
-Al and his side were not the only ones who had an irregular thrust upon them. So had theirs.
+Al and his side were not the only ones who had an irregular thrust upon them. Rem’s side had, too.
 
 “————”
 
@@ -250,7 +250,7 @@ Dropping her hips without losing her balance in midair, Yae flicked a lethal thr
 
 Wide-eyed, Yae instantly flicked off the chain with her toes to leap clear—a reflex that could only be called impressive. Her eyes locked squarely onto what had pulled the morning star’s chain in Rem’s place.
 
-It was the first ice Natsuki Subaru, the one who had fallen with a stone sword through his chest. —Even after falling, the ice Natsuki Subaru who refused to give up the fight had saved Rem.
+It was the ice Natsuki Subaru who had been the first to fall, a stone sword through his chest. —Even after falling, the ice Natsuki Subaru who refused to give up the fight had saved Rem.
 
 Really, this person was always doing reckless things for someone else’s sake—
 

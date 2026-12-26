@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch040_jp.md",
   "source_sha256": "b1bc56b9ecb5e69a0f7ee22ac2ec1c931663ac154ca6728c6421ecc18b5b9b47",
   "final_path": "final_chapters/arc_10/arc10_ch040_final.md",
-  "output_sha256": "37f1085f10addb92f0cb229cb1243c5f8ae59d2db86f85140f023ffca1abe540",
+  "output_sha256": "abcdca0574bbdd52d108bc9a075fc748651da04e26e80c76350f345fa6b6a1de",
   "reference_sha256": "7069e2483a427e41e5b9223de15a7497e8d80600e4da3b2d3bd14ca5b7418fe7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc10-ch040-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "37f1085f10addb92f0cb229cb1243c5f8ae59d2db86f85140f023ffca1abe540",
+      "output_sha256": "abcdca0574bbdd52d108bc9a075fc748651da04e26e80c76350f345fa6b6a1de",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        149
+      ],
+      "findings": [
+        "\"Aboard\" treats the castle as a vehicle; 乗り込んでない here means the other Six Tongues haven't come into the castle."
+      ],
+      "prior_receipt_sha256": "938c4d7e8cba1612da740b319dad6d670f98329ee358cdb67280766b713d4534"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch002_jp.md",
   "source_sha256": "b84781439961ea893aee9615e5dee7b55d83801b8c277ef11317788ea2f30564",
   "final_path": "final_chapters/arc_9/arc09_ch002_final.md",
-  "output_sha256": "bc6dee1c0b0825ca5ffcaf9940d559d0a106f0c4abc7cb0173c446101d9ec5cf",
+  "output_sha256": "d4660c79490d992c87f8265481782451e09719520e2d9825d21cdb14c9bee144",
   "reference_sha256": "69feb8c529ae3d84b2fc2085d4cc819bab16eee0f4f6d126089fb4c2a3efac3e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -98,6 +98,25 @@
         "地竜 is “ground dragon”"
       ],
       "prior_receipt_sha256": "3ac6901a1bc4137b65ae6cd0f6944a46a94a3dcc9abd010ecd4833e87fb033ca"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bc6dee1c0b0825ca5ffcaf9940d559d0a106f0c4abc7cb0173c446101d9ec5cf",
+      "output_sha256": "d4660c79490d992c87f8265481782451e09719520e2d9825d21cdb14c9bee144",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        18,
+        95
+      ],
+      "findings": [
+        "After \"He would just follow his heart,\" the subjectless \"Follow his heart, and just take down enemies with his own strength\" reads like a broken command, and the sense of 〜ばいい (all he had to do) is lost.",
+        "どうあれ means \"be that as it may\" or \"in any case\"; \"Whatever the pretext\" adds a suggestion of a false excuse that the Japanese does not have."
+      ],
+      "prior_receipt_sha256": "7b84e5e2782ce85f38b05646cabbb3495e7203b09cccbd726e3bf363b79cd83d"
     }
   ]
 }

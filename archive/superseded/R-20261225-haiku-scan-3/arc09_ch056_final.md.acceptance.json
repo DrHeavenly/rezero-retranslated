@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T22:43:42.143327+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch056_jp.md",
+  "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+  "final_path": "final_chapters/arc_9/arc09_ch056_final.md",
+  "output_sha256": "9f18df341931558a18f3002ce4482b6beddc2cb12ce8c3632de1135a82c8300c",
+  "reference_sha256": "0f0a999fc8de518658d7535a27481e37a8a3ff1a50312c207a93ba0d57e79d61",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch056",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "277cf8aa05e8065ec5675c7efe1b9dacea3cec866fbb0e641b39a1d9a16d7f4c",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_0266d3dc97be841d",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T07:12:48.653633+00:00",
+      "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+      "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+      "output_sha256": "5fbfbfd6d0eb70a8432c9476703b26e6df15fecb7bf42e5c532e6405c9374d68",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-682d26a3",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T22:43:21.944573+00:00",
+      "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+      "reference_sha256": "0f0a999fc8de518658d7535a27481e37a8a3ff1a50312c207a93ba0d57e79d61",
+      "draft_sha256": "1d4d635d18c43690d468b2e2429ce05ff0457292bed82047c0f4b8eac8f6555b",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "94bc0c5f2ac3432a59d59e48eae19eef8ae205d7dcd05cae53b86b9744f882e0",
+      "report_sha256": "b49b0175ef684109ccdf108b8b988b60a8949076c09bc848a297eaebbcfb2d0b",
+      "changes_reported": 52,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "1d4d635d18c43690d468b2e2429ce05ff0457292bed82047c0f4b8eac8f6555b",
+      "prior_receipt_sha256": "87e9a14a81ecdc2f1209d3163052e963f4272fca6c47b3014bb793b7550cdc1c",
+      "prior_run": "translations/work/arc09-ch056-neon-tasks-resume-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "94bc0c5f2ac3432a59d59e48eae19eef8ae205d7dcd05cae53b86b9744f882e0",
+      "output_sha256": "95d8aa0c5319f6a907beb2997fe48c97330b618cd2e68f5db012478c68873ec2",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        41,
+        44,
+        49,
+        128,
+        142,
+        144,
+        151,
+        157,
+        165,
+        171,
+        173,
+        219,
+        226,
+        230,
+        238,
+        245,
+        329,
+        331,
+        333,
+        335,
+        337,
+        339,
+        412,
+        531
+      ],
+      "findings": [
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "460c75784665ba543e5de8226ee00e4ecd9d7d9ac32e577a6a1bae2d38b9f855"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "95d8aa0c5319f6a907beb2997fe48c97330b618cd2e68f5db012478c68873ec2",
+      "output_sha256": "c4f1dc92715f4bd19fb54b51f13feee12ac10bef6b387fb5906de762fc872530",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        149,
+        181
+      ],
+      "findings": [
+        "review fix"
+      ],
+      "prior_receipt_sha256": "b0e8cf686b2cf1fe57c21f5636765612eb788f62df22de1d56075ec7d936b467"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c4f1dc92715f4bd19fb54b51f13feee12ac10bef6b387fb5906de762fc872530",
+      "output_sha256": "be8d8ef2b0440e6b2de0469fd2bcc70f4c5ff21d7d91614322a492175c99327e",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        492,
+        562
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "9da0e207d26c4a51565b0e1585f3bf210dff4711305da7adb5dd26e8c1665ccd"
+    },
+    {
+      "run": "R-20261225-haiku-scan-1",
+      "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "be8d8ef2b0440e6b2de0469fd2bcc70f4c5ff21d7d91614322a492175c99327e",
+      "output_sha256": "497aad1e37d1e454452a1404e663d3360c8742109f0f65d41b5ebf158b2f9f93",
+      "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+      "blocks": [
+        301,
+        449
+      ],
+      "findings": [
+        "\"I didn’t fight and died, didn’t I?\" is garbled, since the negation seems to cover both verbs and clashes with the tag; 戦わないで死んだ means she died without fighting.",
+        "つまり、違う rejects the ideas he had considered and confirms his intuition that it was none of those, but \"he was wrong\" says Aldebaran himself was mistaken."
+      ],
+      "prior_receipt_sha256": "8a7ebe53e257d8b2a4428991a5ac80000135765f2125a3a15fa27cd673e5a6aa"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "497aad1e37d1e454452a1404e663d3360c8742109f0f65d41b5ebf158b2f9f93",
+      "output_sha256": "9f18df341931558a18f3002ce4482b6beddc2cb12ce8c3632de1135a82c8300c",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        364,
+        425,
+        463
+      ],
+      "findings": [
+        "“At Petra wiping her lips … as she said that” is a clumsy opening that makes the reader stumble before reaching the main clause.",
+        "利敵行為 means aiding her enemy, here Aldebaran, but “handing him an advantage” right after “summon Roy” makes Roy the one who benefits.",
+        "加害者を破った means defeating the aggressor, a person, whereas “broken the aggressor role” adds a “role” and makes no clear sense."
+      ],
+      "prior_receipt_sha256": "3f0079b5c411a0626578ea22b1af2d6141db798cb5cf9d671c761f091c5308b7"
+    }
+  ]
+}

@@ -206,7 +206,7 @@ As Garfiel shot straight up with the wall at his back, the breath—resembling a
 
 Before it could catch up to the tips of Garfiel’s toes and incinerate him whole—
 
-“Cap’n told me to.”
+“Cap’n said so.”
 
 Even as the Dragon’s world-scorching breath grazed the tips of his feet, there wasn’t a shred of panic in his voice. All that existed there was trust—and the pride that burned to answer it.
 

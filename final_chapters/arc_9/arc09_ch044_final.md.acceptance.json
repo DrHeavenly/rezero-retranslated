@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch044_jp.md",
   "source_sha256": "8a82b6a0cee2af3a80e9a46544db52e3495af517c0229c031876752728fcc0db",
   "final_path": "final_chapters/arc_9/arc09_ch044_final.md",
-  "output_sha256": "55b26933a3351c8c88be5713727f5a7b32c96047bfca4067f52a5de1ffcb326f",
+  "output_sha256": "8f459f2fcf027aff422fe24d6f3bd1dee999bd6775267edad6c96a323b51ecb5",
   "reference_sha256": "6051357d0ea028dadd1aded60cf6727c4030f15fbc3e4f53649a00ad7832ee3c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -127,6 +127,40 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "d354b03dc04450db0c1dc9b67616951125064f41241a8b4f2d1c830a0274277a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "55b26933a3351c8c88be5713727f5a7b32c96047bfca4067f52a5de1ffcb326f",
+      "output_sha256": "cf9b24ac1b575225d4cccf92a1e3b3670f90de2b7bcdf91f05f0085a5110e5df",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        61
+      ],
+      "findings": [
+        "In \"Heinkel felt as though that had given way, and he had cast off his shackles\", \"he\" reads as Heinkel, but it is Aldebaran who has thrown off his restraints."
+      ],
+      "prior_receipt_sha256": "7879c3b0adc28fea18546a8af18cde0418b67162a0a1527f0073d0d1f37d38f2"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "cf9b24ac1b575225d4cccf92a1e3b3670f90de2b7bcdf91f05f0085a5110e5df",
+      "output_sha256": "8f459f2fcf027aff422fe24d6f3bd1dee999bd6775267edad6c96a323b51ecb5",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        26
+      ],
+      "findings": [
+        "In \"the twins who ran circles around him\", \"him\" reads as Gaston, the only man named in the sentence, when it means Heinkel, the one being beaten."
+      ],
+      "prior_receipt_sha256": "757c4d55eb3a87cf74c372ca1baf46bc07e6bcbd73627f6a7c14a8db1d264504"
     }
   ]
 }

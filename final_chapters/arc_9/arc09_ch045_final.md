@@ -448,7 +448,7 @@ Even so, her Divine Protection of Beast Mastery was interfering with even the Bl
 
 “Might as well! We’ll! Make up! For that ourselves!”
 
-With the feeling of praising not the shut-down Black Serpent, but Meili for shutting it down, Roy clapped his hands together to heave up the earth, had the rainbow butterflies blast it apart, and scattered buckshot of filth across the field.
+In praise not of the Black Serpent being shut down, but of Meili for shutting it down, Roy clapped his hands together to heave up the earth, had the rainbow butterflies blast it apart, and scattered buckshot of filth across the field.
 
 Deadly filth where a single touch meant game over. If the Black Serpent’s main body was sluggish, he would just take care of spreading it himself. A second explosion, a third, blanketing a wide area in black.
 

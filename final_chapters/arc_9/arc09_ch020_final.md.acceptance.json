@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch020_jp.md",
   "source_sha256": "d64b2b5508fc204482f17b7eccaeafb79b04ec2f0917078931d994c652961cff",
   "final_path": "final_chapters/arc_9/arc09_ch020_final.md",
-  "output_sha256": "6003a602787a7fa2e73a7c1e47fa3a4c70dd01938e80c8083fca2b1f7ecb01ed",
+  "output_sha256": "ef7b56d93e4dc95d4331ac893ea83c4fdfb78f36e139a857ed01a297372d495c",
   "reference_sha256": "dba6fb4267a2bf6d2a095f1e409c8fb0330303e3a8f621dbe83927526b60383a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -124,6 +124,25 @@
         "地竜 is “ground dragon”"
       ],
       "prior_receipt_sha256": "0bc1066d982000410c4b5ee05663307e504ff2867a3611775f19b36f009e2387"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6003a602787a7fa2e73a7c1e47fa3a4c70dd01938e80c8083fca2b1f7ecb01ed",
+      "output_sha256": "ef7b56d93e4dc95d4331ac893ea83c4fdfb78f36e139a857ed01a297372d495c",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        247,
+        323
+      ],
+      "findings": [
+        "The opening modifier dangles: \"even eating punch after punch\" attaches to \"the telltale stirrings of magic\" instead of Lachins.",
+        "引っ掛け means a trick or feint, so \"had worked as a hook\" misrenders it, and the \"His… letting him… only for Lachins to realize in undisguised shock\" chain makes the reader stumble over who is meant."
+      ],
+      "prior_receipt_sha256": "712e2b92df2c9d49decfdfcd8a219c852c9c219190543777cb8c103f66767e1f"
     }
   ]
 }

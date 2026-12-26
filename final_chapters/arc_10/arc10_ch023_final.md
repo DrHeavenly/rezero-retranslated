@@ -236,7 +236,7 @@ Told that by Russell, seated across from him inside the dragon carriage, Subaru 
 
 The Six Tongues had finished their preparations, and they were now riding inside a convoy of dragon carriages disguised as a merchant caravan leaving the Royal Capital.
 
-The carriages they had assembled weren’t anything fancy, but were all of the ordinary sort, stripped of ostentation, that peddlers used along the highways, never mind merchants in the capital. To sell the merchant-caravan cover, the convoy wasn’t just one or two carriages, but a train of ten or so—which made Subaru worry it might draw attention in its own right, yet—
+The carriages they had assembled weren’t anything fancy, but were all of the ordinary sort, stripped of ostentation, the kind used not by merchants in the capital but by peddlers along the highways. To sell the merchant-caravan cover, the convoy wasn’t just one or two carriages, but a train of ten or so—which made Subaru worry it might draw attention in its own right, yet—
 
 “Please rest assured. The Royal Capital is currently in a state of mild tension. Disliking the atmosphere, many are choosing to leave the city temporarily. We are simply riding that wave.”
 
@@ -274,7 +274,7 @@ At Subaru’s call, Russell—who had been stroking his beard with one eye close
 
 When Subaru held up a clenched fist, Russell tucked his chin in quiet acknowledgment. Taking heart from that response, Subaru turned his thoughts toward the rear of the carriage—toward another of the dragon carriages.
 
-As noted earlier, the merchant caravan disguised by the Six Tongues numbered over a dozen dragon carriages; Subaru and Beatrice rode in the lead one, with the personnel split up across the rest. What weighed on Subaru’s mind most of all was Crusch, who hadn’t woken once at the safehouse.
+As noted earlier, the Six Tongues’ fake merchant caravan numbered over a dozen dragon carriages; Subaru and Beatrice rode in the lead one, with the personnel split up across the rest. What weighed on Subaru’s mind most of all was Crusch, who hadn’t woken once at the safehouse.
 
 Ever since falling asleep in the sewers, she hadn’t regained consciousness.
 
@@ -486,7 +486,7 @@ At that, White Sheep stepped into the carriage as if tearing herself away from h
 
 “…White Sheep…-chan.”
 
-Obeying Russell as he made the ruthless call, White Sheep pleaded with him.
+Obeying Russell as he moved to make the ruthless call, White Sheep pleaded with Subaru.
 
 For a split second, fierce resistance threatened to surge up inside Subaru, yet the trembling in White Sheep’s voice and hands told him unmistakably that looking the other way wasn’t what she wanted either.
 

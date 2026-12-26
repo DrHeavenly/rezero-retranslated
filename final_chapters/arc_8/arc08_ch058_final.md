@@ -294,7 +294,7 @@ That was—
 
 ***
 
-Jamal stopped a blow from the arm fused with a battleaxe, while Subaru and Beatrice used magic to hem in the movements that darted freely all over the street using the mobility of its extra legs.
+Jamal stopped a blow from the arm fused with a battleaxe, while Subaru and Beatrice used magic to hem in their foe as it darted freely all over the street, making the most of the mobility of its extra legs.
 
 Meanwhile, attacks of lethal power were unleashed time and again, yet Spica, leaping and bounding about, forcibly knocked them aside, barely keeping their companions from taking damage.
 

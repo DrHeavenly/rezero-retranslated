@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch015_jp.md",
   "source_sha256": "aca27db752c30bf6c7036bd0131e3afefd2a7cdad1ce5e36cdd07ee897b0372b",
   "final_path": "final_chapters/arc_9/arc09_ch015_final.md",
-  "output_sha256": "ad7948d2ec4ebcbfe1835b678db8a2fc5368665dbcc792ad9b1ee206770855c1",
+  "output_sha256": "c24170d7d314c99f5b795da400ea28e9de32f64f79bc6f55379e649fb0e47587",
   "reference_sha256": "064dd43dd149838f30c26ef98f3f9f74ff72072ee412801d1f51b0a810c378fb",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -97,6 +97,23 @@
         "砂海 is “sea of sand”"
       ],
       "prior_receipt_sha256": "5e2f205baa33ec4a91bb2c8a09e2e9eb4aa01459867f2b8ad24b812177cc0693"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ad7948d2ec4ebcbfe1835b678db8a2fc5368665dbcc792ad9b1ee206770855c1",
+      "output_sha256": "c24170d7d314c99f5b795da400ea28e9de32f64f79bc6f55379e649fb0e47587",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        56
+      ],
+      "findings": [
+        "\"he should have given enough information\" reads as a regret that he failed to do so, while 与えたはずだ means he is confident he did give enough."
+      ],
+      "prior_receipt_sha256": "120370893bc1c0e66c6058f8896ac119c0e2db538102a359a846bac02def5d2d"
     }
   ]
 }

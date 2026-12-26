@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch002_jp.md",
   "source_sha256": "97908f8f76f8d20cb35e72c4dc4996f8dcd77ca9770b1e57fb2b860f38e76e98",
   "final_path": "final_chapters/arc_8/arc08_ch002_final.md",
-  "output_sha256": "db7a5f8786e308c8d9d20e9be35a0dbfc57196365890753c4667a892a432e6f3",
+  "output_sha256": "63789955f391410dbfb6585573d777908872f82c20a6514f1ffbd171ca5a2764",
   "reference_sha256": "4ca24a4eb28d2c8c35e936944caaadaa5b288150d4e420306989519ba3bd209d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -123,6 +123,23 @@
         "鹿人 is “deerkin”"
       ],
       "prior_receipt_sha256": "77e75c2385a17cffc27b65bab92f44970f9f62d8ac3bad3180dd5dd3aaa1ec80"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "db7a5f8786e308c8d9d20e9be35a0dbfc57196365890753c4667a892a432e6f3",
+      "output_sha256": "63789955f391410dbfb6585573d777908872f82c20a6514f1ffbd171ca5a2764",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        11
+      ],
+      "findings": [
+        "巨人と龍 refers to the single giant Moguro and the single Cloud Dragon fighting over the capital, but the English makes them plural \"giants and dragons\"."
+      ],
+      "prior_receipt_sha256": "4e3304b7090b1a67ed0dd72a9bb0261394a8e92f6ecba46a5aedef0fa3f4338d"
     }
   ]
 }

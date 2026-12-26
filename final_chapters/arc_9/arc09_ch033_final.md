@@ -58,7 +58,7 @@ She believed Clind wasn’t a bad person, and she knew the precedent of Spica, w
 
 *“A Devil instead of a Witch! Yeah, I get that. I was worried he was gonna say ‘Man-Witch’ or something.”*
 
-It must have struck a chord with his sensibilities, because Imaginary Subaru snapped his fingers in admiration. Meanwhile, Petra looked at Clind with the word she had just murmured under her breath in mind.
+It must have struck a chord with his sensibilities, because Imaginary Subaru snapped his fingers in admiration. Meanwhile, Petra looked at Clind with that word in mind, the one she had just murmured under her breath.
 
 If she applied that earlier explanation to Clind as well,
 

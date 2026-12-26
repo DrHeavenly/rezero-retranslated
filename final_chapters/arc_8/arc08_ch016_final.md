@@ -570,7 +570,7 @@ And yet—
 
 Subaru was on the verge of losing his nerve, but the faces around him gave him courage.
 
-Emilia and his friends, who had come all the way to the Empire searching for them; the Empire’s leadership, who had resolved to unite as one to protect their homeland; and now, reliable reinforcements from Kararagi.
+Emilia and the others, who had come all the way to the Empire searching for Subaru and his companions; the Empire’s leadership, who had resolved to unite as one to protect their homeland; and now, reliable reinforcements from Kararagi.
 
 “No matter what this *enemy* is scheming, we sure as hell can’t let ourselves lose—!”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch012_jp.md",
   "source_sha256": "dcd52335af9381dd402995bb0476dec15c327dc5b2218bfa993d482e35c8ee00",
   "final_path": "final_chapters/arc_9/arc09_ch012_final.md",
-  "output_sha256": "bdc84edd0eaed51077e6829b4aed026a3135eacc404c3640d7fd70781f73d740",
+  "output_sha256": "b6507b25b1c5c1ba7e35ff8552d6159944f87d7cd2afd979b906a8133d2878c6",
   "reference_sha256": "26aa592199c37b0c216888c95575ad0b4cbbaa7eb86e691e664e9850694c5fe2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,42 @@
         "砂海 is “sea of sand”"
       ],
       "prior_receipt_sha256": "5baf6d9a9388cf036613e63e6019762450a572d625e3b8f2dcbe54681ff20e75"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bdc84edd0eaed51077e6829b4aed026a3135eacc404c3640d7fd70781f73d740",
+      "output_sha256": "8f066e54397e1bcc806bf8390e28a86d04f322f36280d258ac5a1e77f14112db",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        65,
+        327
+      ],
+      "findings": [
+        "The opening \"At the fact that he had to seriously test\" is stilted, unidiomatic English that makes the reader stumble before reaching the subject.",
+        "The sentence equates an action (\"pulling his arm close\") with \"the very model of a contracted spirit\", which is a mismatch of subject and complement."
+      ],
+      "prior_receipt_sha256": "494160da245079672b4ef958369a9b85bb6d7cd0fe10e3a6f072c1ab5ac190ef"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8f066e54397e1bcc806bf8390e28a86d04f322f36280d258ac5a1e77f14112db",
+      "output_sha256": "b6507b25b1c5c1ba7e35ff8552d6159944f87d7cd2afd979b906a8133d2878c6",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        265
+      ],
+      "findings": [
+        "The Japanese names Garfiel's body (ガーフィールの体のどこか), but \"catching Al on any part of his body\" reads as Al's body and never says who is blinded."
+      ],
+      "prior_receipt_sha256": "f54fd0da6b762d35baabf399b7003ca28120d00d0b265e32b20a24dee8ad8966"
     }
   ]
 }

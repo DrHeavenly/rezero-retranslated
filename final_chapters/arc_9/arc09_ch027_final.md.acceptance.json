@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch027_jp.md",
   "source_sha256": "d8b0c8a355a51d7740bd9f174b0dda2196de9019fe27173f75c98a668f9d175c",
   "final_path": "final_chapters/arc_9/arc09_ch027_final.md",
-  "output_sha256": "c9245c080869d472cab8ecd23af48a44fad3fdfa3e733f7842d6c64a0204b777",
+  "output_sha256": "b46222374e9fb149756fcc49ff05dfa9b7668ee2f8a054975ba09b2d1e4f9fd8",
   "reference_sha256": "d587285fe043a0d1c6ea3fff4944a9eb80ca3287b0cf8c7610d98737bdeb9210",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -171,6 +171,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "10f27e706ac6f0b0548ae264db91bc9776d29233e0dbf1338167f8db30665f66"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c9245c080869d472cab8ecd23af48a44fad3fdfa3e733f7842d6c64a0204b777",
+      "output_sha256": "b46222374e9fb149756fcc49ff05dfa9b7668ee2f8a054975ba09b2d1e4f9fd8",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        148
+      ],
+      "findings": [
+        "“A hope that had drawn right before his eyes” is not idiomatic, since “drawn” lacks “near” or “close” and reads at first like a sketch."
+      ],
+      "prior_receipt_sha256": "d733d29170652b97b81d39fd6f60efcba7692c4470af0e108d8345147c205399"
     }
   ]
 }

@@ -424,7 +424,7 @@ He could not accept the ways and common sense of the battlefield as normal.
 
 “Wh-what the hell… what is it you’re trying to do…?”
 
-Strength draining from his fingers, Subaru sank back to his knees on the spot, unable to comprehend Abel.
+Strength draining from him, Subaru sank back to his knees on the spot, unable to comprehend Abel.
 
 This was the man who had challenged the Rite of Blood and Life beside him and had presumably snatched victory from it. Their conversational tempo meshed surprisingly well, and he thought they got along well enough. Yet Subaru had no idea what went on inside his head.
 

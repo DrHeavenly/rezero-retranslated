@@ -476,7 +476,7 @@ Though digging any deeper into that would require bracing oneself to step straig
 
 “-sama!”
 
-Not missing that brief lull in the conversation, Petra raised a hand and asked for the floor. Because Emilia carelessly used the wrong suffix for her again, Frederica immediately jumped in to cover for it.
+Not missing that brief lull in the conversation, Petra raised a hand and asked for the floor. Because Emilia had carelessly left the honorific off her name again, Frederica immediately jumped in to cover for it.
 
 Glancing sideways at the two of them, drawing the eyes of the unfamiliar adults around the hall, Petra spoke up with poise,
 
@@ -550,7 +550,7 @@ Garfiel’s gaze was directed at Beatrice in Emilia’s arms. She’d woken up b
 
 Her wavering gaze was fixed on Medium—no, it wasn’t.
 
-It was the other girl standing right beside Medium, snuggled close to her like a sister. Staring frozen at the girl whose name they hadn’t even heard yet, Beatrice whispered,
+It was the other girl standing right beside Medium, snuggled close to her like a sister. Staring fixedly at the girl whose name they hadn’t even heard yet, Beatrice whispered,
 
 “…Why are you here, I wonder.”
 

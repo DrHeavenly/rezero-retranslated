@@ -86,7 +86,7 @@ The very next instant, a high-pitched sound like cracking glass enveloped the ar
 
 On instinct, the corpses leaped to evade, dropped low to dodge, or tried to slash the advancing frost away with their blades. —Yet few drew the right answer.
 
-Those who leaped were caught in midair, those who crouched were pinned to the ground, and those who drew their blades were engulfed naked steel and all, made part of a blooming flower of ice and quite literally frozen solid on the spot.
+Those who leaped were caught in midair, those who crouched were pinned to the ground, and those who drew their blades were engulfed, naked steel and all—every one of them made part of a blooming flower of ice and quite literally frozen solid on the spot.
 
 Nearly twenty corpses were swallowed up almost to a man, leaving only a mere handful who managed to escape. Such was the overwhelming power of Emilia, her silver hair dancing, to lock down a battlefield.
 
@@ -336,7 +336,7 @@ Outside the Demon City, there had been a band of demi-humans seeking refuge in C
 
 When they passed near a fort held by imperial soldiers on expedition, her sister had been acting as Yorna’s envoy, meeting the group and guiding them toward the Demon City.
 
-The imperial soldiers treated the band of demi-humans as mock enemies and attacked them, and her sister was killed, just like that. Tortured to death with nothing to do with Deerkin horns at all, her corpse was left on display.
+The imperial soldiers treated the band of demi-humans as mock enemies and attacked them, and her sister was killed, just like that. She was tortured to death for reasons that had nothing to do with her deerkin horns, and her corpse was left on display.
 
 “Tanza, you mustn’t curse anyone. People who curse others easily end up being cursed just as easily themselves.”
 

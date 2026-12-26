@@ -106,7 +106,7 @@ Patting his stunned mistress on the shoulder, Heinkel called, “Miss Filore.”
 
 Seeing Heinkel give up on explaining it to her on the spot, Filore began thumping his shoulder with a “Why?!” Watching the two of them, Subaru couldn’t help laughing.
 
-Speaking of the unexpected, it wasn’t just Dandon. With Heinkel, too, this was the unexpected. —Back when they first crossed paths in Priestella, Subaru had thought him unforgivable on the level of a Sin Archbishop.
+Speaking of the unexpected, it wasn’t just Dandon. The way things had turned out with Heinkel was unexpected, too. —And to think that back when they first crossed paths in Priestella, Subaru had thought him unforgivable on the level of a Sin Archbishop.
 
 “Well, greedy guy that I am, I’m still gunning for a historic thaw across three generations of House Astrea.”
 
@@ -320,7 +320,7 @@ Disliking how the lifting of the curses kept getting pushed back as pieces of in
 
 Taking Felt—who was showing her competitive streak even here—up on her offer, Emilia stepped before the wheelchair. Watching her long silver hair bounce from afar, Subaru squeezed Beatrice’s hand, knowing the moment had finally arrived.
 
-Over there, Filore—who wasn’t even one of the cursed parties yet had lined up beside Emilia in front of Arbalest—clasped Emilia’s hands eagerly and firmly against her chest.
+Over there, Filore—who had lined up beside Emilia in front of Arbalest even though she wasn’t one of the parties involved—clasped Emilia’s hands eagerly and firmly against her chest.
 
 “Just a little longer to endure! Once the curse is lifted, let us show Subaru what we are made of!”
 

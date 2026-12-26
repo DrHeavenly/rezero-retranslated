@@ -144,7 +144,7 @@ As proof of it—
 
 “…Thank goodness.”
 
-Resting a hand gently against her chest, Yae murmured that at Aldebaran having rejoined them.
+Resting a hand gently against her chest, Yae murmured this in response to Aldebaran rejoining them.
 
 Slightly discomfited by the color of emotion in her voice, yet making sure never to remark on it, Aldebaran shrugged with a “Hey, hey.”
 
@@ -206,7 +206,7 @@ They were the ones who had dragged him in to use him. Asking if he was all right
 
 “Whoa?!”
 
-Shoulders jumping at the sudden voice, Aldebaran looked this way and that. Yet *Aldebaran*, who ought to be the speaker, was nowhere to be seen. This was the Divine Dragon’s dragon husk they were talking about. It was hardly a size he could overlook, and yet—or so he was just thinking.
+Shoulders jumping at the sudden voice, Aldebaran looked this way and that. Yet *Aldebaran*, who ought to be the speaker, was nowhere to be seen. This was the Divine Dragon’s dragon husk they were talking about. It was hardly a size he could overlook, and yet—that was as far as his thoughts had gotten.
 
 *“My bad, my bad. Turning off optical camouflage for a sec.”*
 

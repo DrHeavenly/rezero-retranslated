@@ -63,23 +63,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch003_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch003_final.md",
       "source_sha256": "3ef264f31dc692b3bfe734d8e9d2fc16eb2ec9ee86e9bff4f9c1c9db6df9fb8c",
-      "output_sha256": "5281bdd5469251e0b7de844c9931b064dadd9d66034640c00789a551334fa664",
+      "output_sha256": "e997dafc390fae03313ed42d0506c84b1bbe3b817dbec766f0873605438e1d54",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "f875c89fbe654971a59cf8038027a7d72e8d4da510b24a4515d979035f24efde",
-        "output_sha256": "5281bdd5469251e0b7de844c9931b064dadd9d66034640c00789a551334fa664",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "97920ba577ec471e3b77b37dc4114aa2da30ddc9c5f935f961b311de41fabadc",
+        "output_sha256": "e997dafc390fae03313ed42d0506c84b1bbe3b817dbec766f0873605438e1d54",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          66,
-          91
+          36
         ],
         "findings": [
-          "\"Rem's Nee-sama's little sister\" stacks a contraction on a possessive, so it first reads as \"the little sister of Rem's Nee-sama\" and the reader has to back up.",
-          "解除し means he disarmed the trap, but \"sprung\" says he set it off."
+          "\"Watch me do this right! Right, Rem!\" collides two different senses of \"right\" back to back, after the line already opened with \"Right,\" and the Japanese やってやるぜ has no \"right\" in it."
         ]
       },
       "last_final_pass": {
@@ -92,12 +90,22 @@
       "source_path": "raws_jp/arc_7/arc07_ch004_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch004_final.md",
       "source_sha256": "dce623a468609c7d9a6effdb98ef6217a30dbfdd1599df756b7cd6aa8a6418a8",
-      "output_sha256": "ad5863ac6151704c79cc6ea65b0552cada5ff6e95a4d4f3ae224a7b883799458",
+      "output_sha256": "e151565cbb748594a7fbe44b99b360e0c802d81f86466687a84087967eaa10b9",
       "last_repair": {
-        "run": "translations/work/Q20261112-arc07_ch004-repair",
-        "baseline_sha256": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e",
-        "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
-        "applied_utc": "2026-11-12T21:52:49.055629+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "ad5863ac6151704c79cc6ea65b0552cada5ff6e95a4d4f3ae224a7b883799458",
+        "output_sha256": "e151565cbb748594a7fbe44b99b360e0c802d81f86466687a84087967eaa10b9",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          39
+        ],
+        "findings": [
+          "\"there is another candidate besides myself. Candidates.\" clashes singular with plural and uses the tag word 候補 early, where the Japanese only says there are others besides the speaker."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch004",
@@ -109,23 +117,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch005_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch005_final.md",
       "source_sha256": "6148f9ca4a1e65218c831dc88b6f4c6863686034c1a0f639af60c7fef80cadf6",
-      "output_sha256": "761627dc96a680596b09a39704f41cecec4fb02714b57b79616d63c326eba9c8",
+      "output_sha256": "211f97fcdb73783f8cefcb3ff9c3717ec8318704463d1b43d83b0ed0320b9847",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "901fd43dde4115a2a2e739e112c24c5a8c11f4a7be5e25bc2ddf888754f5199f",
-        "output_sha256": "761627dc96a680596b09a39704f41cecec4fb02714b57b79616d63c326eba9c8",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "761627dc96a680596b09a39704f41cecec4fb02714b57b79616d63c326eba9c8",
+        "output_sha256": "211f97fcdb73783f8cefcb3ff9c3717ec8318704463d1b43d83b0ed0320b9847",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          299,
-          313,
-          328
+          318
         ],
         "findings": [
-          "repeated line matches its earlier wording"
+          "\"Right after you woke up\" is not in the Japanese, where he only apologizes for the suddenness (いきなり悪かったな)."
         ]
       },
       "last_final_pass": {
@@ -138,12 +144,22 @@
       "source_path": "raws_jp/arc_7/arc07_ch006_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch006_final.md",
       "source_sha256": "16fce4fbf104a46f13d229e10e570b0b204c73ac1b9beea2e72f717f4f10f523",
-      "output_sha256": "33a69045ac5f22c4fc79a7b9852e3269d70d2c7221e3e638b765de9c792eabf3",
+      "output_sha256": "c9aed3bd6d72a6ec2796e3a3f110772e030bf0f6b112cfed86c1bd093db79a68",
       "last_repair": {
-        "run": "translations/work/Q20261112-arc07_ch006-repair",
-        "baseline_sha256": "dc8c7e88b4930db8fdfa3f67194796dc63a74d28b72f972d2746b9ded7e95691",
-        "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
-        "applied_utc": "2026-11-12T21:52:49.261910+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "33a69045ac5f22c4fc79a7b9852e3269d70d2c7221e3e638b765de9c792eabf3",
+        "output_sha256": "c9aed3bd6d72a6ec2796e3a3f110772e030bf0f6b112cfed86c1bd093db79a68",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          145
+        ],
+        "findings": [
+          "歩けるぐらいにしてくれる means the rope was loosened enough for him to walk, not merely to \"shuffle his feet apart\", which is also an odd phrase."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch006",
@@ -155,12 +171,24 @@
       "source_path": "raws_jp/arc_7/arc07_ch007_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch007_final.md",
       "source_sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8",
-      "output_sha256": "f4da1c5fe382be9109f862fb3ba36d1718a79c585daf63d20443f67066586d9a",
+      "output_sha256": "850f22c350cd3a6aff0dc34264285eda24c4ac41e4fa3bb4424321f1127443cf",
       "last_repair": {
-        "run": "translations/work/Q20261112-arc07_ch007-repair",
-        "baseline_sha256": "2acb82251c07ec9ed61588be62f621d88a09cefdfe4bd1e884f44b1458b746ca",
-        "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
-        "applied_utc": "2026-11-12T22:08:59.905982+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "f4da1c5fe382be9109f862fb3ba36d1718a79c585daf63d20443f67066586d9a",
+        "output_sha256": "850f22c350cd3a6aff0dc34264285eda24c4ac41e4fa3bb4424321f1127443cf",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          248,
+          323
+        ],
+        "findings": [
+          "\"um, there are tears\" is stilted and does not make clear that Rem means the tears on Subaru's face.",
+          "気付く means he noticed something, not that he blinked, and \"in both hands\" is not in the Japanese."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch007",
@@ -172,23 +200,31 @@
       "source_path": "raws_jp/arc_7/arc07_ch008_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch008_final.md",
       "source_sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102",
-      "output_sha256": "1adac17f0f2b6da5788d4c9d01e7549ad992888415d06b9a2a1d8d1259318403",
+      "output_sha256": "db5b916f30ed7c31fca39d95535166d447d68f2d6e5fc05e31c7435a66736bef",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "fdb7ab7387c7472e0afbb18e4529f152ce70b1d719d6c2b16fe20bd7168122c5",
-        "output_sha256": "1adac17f0f2b6da5788d4c9d01e7549ad992888415d06b9a2a1d8d1259318403",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "f564bbbd845bf965f9bd3ef7a42b97a3b6c151344b1cbc64c6c7fed6a43d3a4c",
+        "output_sha256": "db5b916f30ed7c31fca39d95535166d447d68f2d6e5fc05e31c7435a66736bef",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          216,
-          405
+          97,
+          101,
+          194,
+          249,
+          266,
+          403
         ],
         "findings": [
-          "忠告 is a warning or admonition, not a \"greeting\", and the Japanese says they shared the same table, not a \"small\" one.",
-          "術がない means he has no way to soften Rem's stubborn heart, not that he lacks a \"counterargument\", and 残念ながら (\"unfortunately\") is dropped."
+          "The Japanese only says Rem passed the halted Subaru and went on ahead; the cane, the slow pace and the path between the tents are added.",
+          "The Japanese only says this is far better than being punched or made to eat a boot; \"cleaning up a messy tent\" is not in the line, and \"a walk in the park\" overstates ずっとマシ.",
+          "The settling silence, the tray and Todd dropping onto the bench beside Subaru are all invented, while the easy tone (気安い調子で) with which he cuts in is lost.",
+          "この任務を片付けなきゃならんのもそうだが means that having to finish this mission is part of the problem too, not \"leaving aside how tough this deployment is.\"",
+          "だろうな marks a supposition, but \"definitely\" turns it into a certainty.",
+          "頷いた is dropped: Todd nods as he raises his finger."
         ]
       },
       "last_final_pass": {
@@ -248,40 +284,25 @@
       "source_path": "raws_jp/arc_7/arc07_ch011_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch011_final.md",
       "source_sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd",
-      "output_sha256": "464c3a8445edbd7e43988aaf924d3396d8cbcf5c9ad2760a307e57a4ab11a570",
+      "output_sha256": "ab83be606e12f361b9640789f05feecfcc1caf458ba2d5808852c183381c2064",
       "last_repair": {
-        "run": "R-20261225-wording",
-        "applied_utc": "2026-12-25T18:49:30.631796+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "881572b27e17fbdc4cefc709d9848c6ca6ed036b455397437706dabafa9ac80b",
-        "output_sha256": "464c3a8445edbd7e43988aaf924d3396d8cbcf5c9ad2760a307e57a4ab11a570",
-        "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+        "baseline_sha256": "5ef22d9c4de0a6b26df490740ed1d9cce6d4e29ab795b14829af87bf3f83eacd",
+        "output_sha256": "ab83be606e12f361b9640789f05feecfcc1caf458ba2d5808852c183381c2064",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          190,
-          199,
-          205,
-          212,
-          233,
-          250,
-          253,
-          255,
-          256,
-          257,
-          270,
-          276,
-          277,
-          284,
-          303,
-          304,
-          305,
-          362,
-          375,
-          398
+          40,
+          103,
+          286
         ],
         "findings": [
-          "魔獣 is “Witchbeast”"
+          "\"I know I'm repeating what I said earlier, except I'll say it as many times as it takes\" misuses \"except\" for the plain concessive が (\"but\"), so the sentence trips the reader.",
+          "\"Not that I'm not hungry, except if I eat right now\" misuses \"except\" where けど means \"but\", leaving a garbled sentence.",
+          "The opening phrase \"Starting to shout up\" dangles, attaching to \"Subaru's breath\" instead of Subaru."
         ]
       },
       "last_final_pass": {
@@ -294,21 +315,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch012_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch012_final.md",
       "source_sha256": "53f95468aeb22b57a50305acc69a5cd12609a4c86776b17444baff14609f4360",
-      "output_sha256": "911420c6c2b48cfbcabc628b5b6632adbbb72ca692fa22ab68b32641cbc40d14",
+      "output_sha256": "27fdfecf5bb5c7f66ae179e0d1870392ddee5ed9c91388a55cb03b7b494b40cf",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "8544330ccfc937c7111d68070957b2f7fdf38d9228784eefb602645fb4872a4c",
-        "output_sha256": "911420c6c2b48cfbcabc628b5b6632adbbb72ca692fa22ab68b32641cbc40d14",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "911420c6c2b48cfbcabc628b5b6632adbbb72ca692fa22ab68b32641cbc40d14",
+        "output_sha256": "27fdfecf5bb5c7f66ae179e0d1870392ddee5ed9c91388a55cb03b7b494b40cf",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          76
+          213
         ],
         "findings": [
-          "水門都市 is “Water Gate City”"
+          "The Japanese says only that strength leaves him (力が抜けて); \"from his fingers\" is added and does not explain why he sinks to his knees."
         ]
       },
       "last_final_pass": {
@@ -321,21 +342,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch013_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch013_final.md",
       "source_sha256": "cebc7cc66ea603e313606cb32c982f3db69f9777bd16a6c764b03a4a73a9d4ba",
-      "output_sha256": "53d441c82ac6e7b26a8dee95752eed785d5352b9d2938af9ebabe597dd12505c",
+      "output_sha256": "cb7cff06bcadf52dcc97033b3256945dc75015552d54e5718560b4ce5b1c7746",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "5c886d37f1bdce874bba1119a6093bec71946743125be9fa54524c523a573394",
-        "output_sha256": "53d441c82ac6e7b26a8dee95752eed785d5352b9d2938af9ebabe597dd12505c",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "1ce93306138b0571c98d8fba15d35fa0f6d090e471990c5d4fcca6ad5e5aa774",
+        "output_sha256": "cb7cff06bcadf52dcc97033b3256945dc75015552d54e5718560b4ce5b1c7746",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          90
+          275
         ],
         "findings": [
-          "水門都市 is “Water Gate City”"
+          "同じように means Abel sits on the dirt just as Subaru did, not \"in the same posture as before\"."
         ]
       },
       "last_final_pass": {
@@ -348,26 +369,25 @@
       "source_path": "raws_jp/arc_7/arc07_ch014_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch014_final.md",
       "source_sha256": "f3fe8b6da342abd560edf49bff40836f979c8d82e5f31ae1965707e48c8dc2ab",
-      "output_sha256": "c599933e05c62d06813bba54aedee86efaec98b5ab7a33cce0c3b9c65ff34195",
+      "output_sha256": "760a6ff62a315e32a8a084d6495cea418d5ee7708c17ad5e13c8dd94ebf73d3a",
       "last_repair": {
-        "run": "R-20261225-reader-test",
-        "applied_utc": "2026-12-25T19:50:13.172467+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
-        "authorization": "User request 2026-12-25: six-chapter reader test; confirmed findings applied",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "0df05959ea8c4258c478899178f8d7bdc90e04cdd909eab567eb30039117c500",
-        "output_sha256": "c599933e05c62d06813bba54aedee86efaec98b5ab7a33cce0c3b9c65ff34195",
-        "edits_sha256": "394c5c053723aa49012857c14a613fbef0ec6e58faeda9cacb589b8d73b186a8",
+        "baseline_sha256": "8b6b6fbd0d86e72c0d66c0ccd4514ee630d904c002b66f5e2483ad708693c83e",
+        "output_sha256": "760a6ff62a315e32a8a084d6495cea418d5ee7708c17ad5e13c8dd94ebf73d3a",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          46,
-          242,
-          247,
-          272,
-          276
+          142,
+          172,
+          271
         ],
         "findings": [
-          "Shudraq is a people, not a place",
-          "clumsy sentence"
+          "The counterfactual \"had neither I nor you intervened\" is followed by the indicative \"their fate was,\" so the conditional breaks mid-sentence.",
+          "やってこられた means he had managed to get by until now, not that he \"had managed to find common ground\".",
+          "対照的に (in contrast) is lost, since \"Paired with\" states only that they are together, and お守役 means minders rather than bodyguards."
         ]
       },
       "last_final_pass": {
@@ -407,21 +427,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch016_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch016_final.md",
       "source_sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc",
-      "output_sha256": "2ea676cfa2737b886f1208da1b0c0bd741537701f868ae16965b4e0e67bd3052",
+      "output_sha256": "3363cfdb83d12b696b3bf9ae11354133baf01b3b654ba3ac1c2cd77f3bc7a669",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "2f998d239e9056bab2f769bc2c24a69f7a709a71e4f9623109df2b8ff72a490a",
-        "output_sha256": "2ea676cfa2737b886f1208da1b0c0bd741537701f868ae16965b4e0e67bd3052",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "2ea676cfa2737b886f1208da1b0c0bd741537701f868ae16965b4e0e67bd3052",
+        "output_sha256": "3363cfdb83d12b696b3bf9ae11354133baf01b3b654ba3ac1c2cd77f3bc7a669",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          79
+          122,
+          253
         ],
         "findings": [
-          "The trailing けど is a concessive \"but\"; \"except…\" does not follow from \"had their own distinct quirks\" and makes the reader stumble."
+          "\"Took quite a bite of time\" is not English; it garbles \"quite a bit of time\" and \"a bite out of my time.\"",
+          "もそうだが sets the inn against the biggest help, but \"was part of it, and the biggest help by far\" joins them with \"and,\" so the contrast is lost and the sentence trips the reader."
         ]
       },
       "last_final_pass": {
@@ -434,22 +456,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch017_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch017_final.md",
       "source_sha256": "808b9a63218ed6d201dc302ce88f4327c685d4eb7ba04128642cab818f545b9b",
-      "output_sha256": "b986e4b49e85f56c23069941949a57e62e9b2962fd7d98f05407599689899e71",
+      "output_sha256": "8dbae8e75e8d85827fbcbffb60d196f9648b3e309a5ec7da255ace0f7cae6b8a",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "b2f20530c58469d97e13b7ee066439e0290335d569dffa0a9087d83272c76771",
-        "output_sha256": "b986e4b49e85f56c23069941949a57e62e9b2962fd7d98f05407599689899e71",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "f568b3f477a5274a46f01ac2d93daf1be8723841fc01b3c13ecc2b046a2e0ed4",
+        "output_sha256": "8dbae8e75e8d85827fbcbffb60d196f9648b3e309a5ec7da255ace0f7cae6b8a",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          422,
-          442
+          34,
+          376
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "The Japanese says Subaru is flustered at having already treated Rowan discourteously (さっそくロウアンに不義理を働いていたと慌てる), picking up the 不義理 of the previous lines, but the English says only that he realized he had forgotten to give his name.",
+          "砂海 is rendered \"sand sea\", but the settled term is \"sea of sand\"."
         ]
       },
       "last_final_pass": {
@@ -462,21 +485,27 @@
       "source_path": "raws_jp/arc_7/arc07_ch018_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch018_final.md",
       "source_sha256": "8992ccb12e86981a7baa8fefb25afb026160318b4aad2eba0abd862d9c6fc392",
-      "output_sha256": "e03990b74ddc57da8c244abaf5d31ea5ef5a101f2f9b906569d43b8b1bbcc4a7",
+      "output_sha256": "c6243ff5d5ad9a3f740338a7c3a4292b8033b0682c33bdc38a30c910bfdc7740",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "4a327adf75bb182d3be0513ed8c943a84a6da91175064c225552dde9cbd088d6",
-        "output_sha256": "e03990b74ddc57da8c244abaf5d31ea5ef5a101f2f9b906569d43b8b1bbcc4a7",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "225dbdfbe9bea8007f7c69d943b4bc1adf60f8e05f11f25237d9cc04eaefac17",
+        "output_sha256": "c6243ff5d5ad9a3f740338a7c3a4292b8033b0682c33bdc38a30c910bfdc7740",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          476
+          176,
+          268,
+          390,
+          434
         ],
         "findings": [
-          "\"They\" and \"their skins\" have no antecedent except the siblings, so the sentence reads as if the O'Connells were saving themselves rather than Subaru's group."
+          "\"Straightforward, hot-blooded\" is not in the Japanese, while the stated reassurance (安心する) is lost and \"Seeing… and hearing… felt refreshingly human\" does not parse cleanly.",
+          "\"What kind of misunderstanding you're under, pal, except I don't need a grudge\" is unidiomatic, and \"except\" is the wrong connective for the simple contrast in 知らないが.",
+          "The Japanese says only that Jamal was dumbfounded; \"half an inch\" and \"mid-swing\" are invented details.",
+          "だから means \"so\", not \"Instead\", and the \"one last sneering look\" is not in the Japanese, which only has him turn his head to look back down the alley."
         ]
       },
       "last_final_pass": {
@@ -501,12 +530,32 @@
       "source_path": "raws_jp/arc_7/arc07_ch020_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch020_final.md",
       "source_sha256": "87a4649119272cf955e9fefc4e42172795f9bcfcd15ffe377303bde55f836449",
-      "output_sha256": "e990a914d8e2be927d821b8883e31a5de464f429d8bff445d0168029e971d7b2",
+      "output_sha256": "0a77398306a5fa180a26183e4cbc27b80d893ccb35b3f4a5a0b28b887bff35bf",
       "last_repair": {
-        "run": "translations/work/Q20261113-arc07_ch020-repair",
-        "baseline_sha256": "0ba287738732e770957140820cc9e085a13faa5d44c619f26ef0baac3e0af9ee",
-        "authorization": "User: Read handoff and resume plan. Resume the ongoing main Arc 7 source repair/retranslation rollout; 019–021 wave independently reviewed before acceptance.",
-        "applied_utc": "2026-11-13T18:50:07.734314+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "c83f3a91808a7290b2a9f3388651e476c1d7235872a219bb39d0999058148bf4",
+        "output_sha256": "0a77398306a5fa180a26183e4cbc27b80d893ccb35b3f4a5a0b28b887bff35bf",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          102,
+          267,
+          332,
+          348,
+          349,
+          527
+        ],
+        "findings": [
+          "\"Across the fire\" is not in the Japanese, which says only that Subaru turned to face Flop.",
+          "\"If I tried that here, you have the look in your eyes\" attaches the condition to the look she already has instead of to her shielding him, so the sentence does not follow.",
+          "\"Taritta… went without saying\" makes a person the subject of an idiom that needs a fact, and it clashes with \"without question\" just before it.",
+          "\"That may be so, you know\" is a stumbling, hedged rendering of そうですね, which is plain agreement, and \"continuing to run away forever\" is redundant.",
+          "\"With all his soul\" is not in the Japanese, which says simply 信じている.",
+          "The Japanese says only that she woke up (目覚めてくれて); \"from her coma\" is an added clinical detail."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch020",
@@ -548,12 +597,26 @@
       "source_path": "raws_jp/arc_7/arc07_ch022_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch022_final.md",
       "source_sha256": "493789d9c98ab9b807469aa2f23d8101cfd4b76a9285c70d6d094cd8cd8723f9",
-      "output_sha256": "ddcbbbd2d58c066c49e589ce3eec942ea7c134b7f90bb45c1fa003d9d2846d97",
+      "output_sha256": "01d776186b2ea5001fee6b8109ac4418e5f7fa9a625bcb85da756e5d145afbe1",
       "last_repair": {
-        "run": "translations/work/Q20261113-arc07_ch022-repair",
-        "baseline_sha256": "1eba2e1b89c434202798d5146d847acf7f470e05218594c37a4a4177d2d7b08a",
-        "authorization": "User: Read handoff and resume plan. Resume ongoing main Arc 7 source repair/retranslation rollout with independent complete-source reviews.",
-        "applied_utc": "2026-11-13T19:08:41.025377+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "9d0152ff51ae4cca66e954b4d8f8110c7b89963d85f471ad565844e3f0d4bb4b",
+        "output_sha256": "01d776186b2ea5001fee6b8109ac4418e5f7fa9a625bcb85da756e5d145afbe1",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          67,
+          98,
+          183
+        ],
+        "findings": [
+          "\"Around the fire\" is not in the Japanese, which mentions only the people in the assembly hall hearing this.",
+          "\"Tactical\" and \"again\" are not in the Japanese, which says only that Rem raised her voice during their exchange.",
+          "\"When Abel spoke of minimizing casualties\" is not in the Japanese, and it replaces the concluding つまり (\"in other words\")."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch022",
@@ -565,31 +628,43 @@
       "source_path": "raws_jp/arc_7/arc07_ch023_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch023_final.md",
       "source_sha256": "c99d9464ad81da1940c293c03c6cae926111da933a97463980a40835a4bca999",
-      "output_sha256": "686c17d2d5205c6878dd6b5f1b58ed2eb9cb0245487bd0ffddaea70a2faade3f",
+      "output_sha256": "21d17f84deed236f1ff32bcaaaadd8c5bec4963fec93ddb6673b47f753b57223",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "5a1b10ea63d9e78a1b5e7a961374431f195eb4bedb86a63ead3e59da14c5b1fd",
-        "output_sha256": "686c17d2d5205c6878dd6b5f1b58ed2eb9cb0245487bd0ffddaea70a2faade3f",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "b675f5a18078ce7374ef7a4f6eff83a8b70e4c4d3afc6010b30d066219e58fc8",
+        "output_sha256": "21d17f84deed236f1ff32bcaaaadd8c5bec4963fec93ddb6673b47f753b57223",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          57,
-          192,
-          306,
-          435,
-          483,
-          632
+          88,
+          99,
+          203,
+          215,
+          273,
+          371,
+          446,
+          470,
+          487,
+          541,
+          580,
+          627
         ],
         "findings": [
-          "\"A gaze and tone from Rem sitting right at absolute zero\" misreads as Rem sitting, and the sentence drops that she is responding to Subaru's words (スバルの言葉に…応じる).",
-          "\"Before Subaru could answer\" contradicts \"drowned out his reflexive response\", and the Japanese says Flop answered even more quickly than Subaru's own reflexive reaction.",
-          "The Japanese says only that the guard also looked at the party behind Subaru (背後の一行); \"four women\" and \"bushy\" are invented details.",
-          "The content of the shared judgment, that this was a good opportunity (これが好機という判断), is lost in the vague \"Abel's tactical call\".",
-          "好色な目をした, the lecherous look in Jamal's eyes as he reaches for Subaru, is left out.",
-          "遠慮のない means the footsteps are brazen and inconsiderate, not \"unhurried\", and the English has the boots themselves stopping \"with a rough, hammering pound of a fist\"."
+          "\"As a member of the municipal gate watch\" is not in the Japanese, and the plural 彼らも (\"they too\") is narrowed to one guard.",
+          "\"Behind closed doors\" has no basis in the Japanese, which only says not to let their guard down.",
+          "\"For the townsfolk\" and \"along the road\" are details that are not in the Japanese.",
+          "\"Got thicker nerve than\" is not idiomatic English and trips the reader, and \"princess\" is not in the Japanese.",
+          "\"Just as advertised\" and \"raving about a troupe of street performers\" are not in the Japanese, and \"exaggerating through his teeth\" is a garbled idiom.",
+          "Jamal only asks whether Todd did something; \"to scare the lady\" is added and the question now presumes that he did.",
+          "The Japanese is two curt sentences; \"dressed and packed\", \"my men and I\" and \"right now\" are all added.",
+          "The Japanese says only that Flop laughs cheerfully (朗らかに笑う); \"baritone\" and \"for Flora\" are added.",
+          "Todd was speaking about Jamal alone (お前), so \"us\" is the wrong object, and \"you bastard\" is added.",
+          "そんなスバルたちの反応に (\"at Subaru and the others' reactions\") is dropped, and a shrug that is not in the Japanese is added.",
+          "化粧を施したスバル means Subaru applied the makeup to the newcomer, not that he \"laid the groundwork for\" it.",
+          "見直す is to reconsider going ahead, not to call it off; the banquet is dropped, and \"At worst, he considered\" attaches \"at worst\" to the wrong thing."
         ]
       },
       "last_final_pass": {
@@ -602,21 +677,33 @@
       "source_path": "raws_jp/arc_7/arc07_ch024_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch024_final.md",
       "source_sha256": "aac555ce7bb811391d51d54c6b93a9d7a4e876aadb8d8b1719756cde5944986e",
-      "output_sha256": "334386900bd3ad3270feca6e1f85dd38869c242f1b81a8d956076d3db093a356",
+      "output_sha256": "8fbf827d6ba005b9b20aa3aff749000a80178a0ff1bcab47f6b0822ff80d5e1d",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "acd5668580bbd4055e59b70403d68ddf10868d2a2f727ef4d2c580d7bee73189",
-        "output_sha256": "334386900bd3ad3270feca6e1f85dd38869c242f1b81a8d956076d3db093a356",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "43e84f1cc69de7e085c5eff64437e7a51aa241072b2402871a82e1f2098e6bc1",
+        "output_sha256": "8fbf827d6ba005b9b20aa3aff749000a80178a0ff1bcab47f6b0822ff80d5e1d",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          167
+          33,
+          68,
+          163,
+          180,
+          222,
+          415,
+          420
         ],
         "findings": [
-          "結果を見ての虚勢 is bluster put on after seeing the results, not a show put on \"in spite of the results\"."
+          "\"At the head of the hall\" and \"unblinking\" are not in the Japanese, which says only that Zikr’s shock was especially great.",
+          "\"What are you misunderstanding\" is a word-for-word calque no English speaker would say, and the full name is added.",
+          "The Japanese is a flat statement completing \"Because—\", with no question mark or か, but the English turns it into an uncertain question.",
+          "The Japanese says burning the flag goes beyond what can be tolerated, not that it \"was not drunken rowdiness\".",
+          "The Japanese says everyone in the hall was startled by Abel's roar; the English drops their surprise and invents conversations that \"froze dead\".",
+          "The explicit \"not only Taritta\" is dropped, while \"Abel’s quiet command\", \"racing pulse\" and \"painted\" are added.",
+          "大人しく means meekly, not \"in unconditional surrender\"; Zikr’s answer is dropped, and Abel’s quiet nod has become \"regal\"."
         ]
       },
       "last_final_pass": {
@@ -629,21 +716,25 @@
       "source_path": "raws_jp/arc_7/arc07_ch025_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch025_final.md",
       "source_sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb",
-      "output_sha256": "c75d6d81efe44e68a743a604bef95571d72144fa7217f354945d49a2fb17b81f",
+      "output_sha256": "f182555a9581c9166d90d145e15c06e56b9f792249acb73b179beedac819c5c1",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "3262e388508bd3d20fa13054d9b5d6912d9cfa0d872e345fe216e6cf5d7d2f1f",
-        "output_sha256": "c75d6d81efe44e68a743a604bef95571d72144fa7217f354945d49a2fb17b81f",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "c75d6d81efe44e68a743a604bef95571d72144fa7217f354945d49a2fb17b81f",
+        "output_sha256": "f182555a9581c9166d90d145e15c06e56b9f792249acb73b179beedac819c5c1",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          275
+          66,
+          106,
+          271
         ],
         "findings": [
-          "水門都市 is “Water Gate City”"
+          "Arakiya only cries 「わたしは！」 (\"I...!\"), but the English turns this unfinished opening into a complete statement, \"I am going to!\", which also does not answer the question \"what have you resolved to do?\"",
+          "しかし means \"but\" or \"however\", while \"Until—\" invents a time limit that does not connect to the previous sentence about his pupils contracting.",
+          "誇示するように持ち上げた (her folded arms lifting her chest as if to show it off) is reduced to crossing her arms beneath it, and the trailing \"the crimson beauty crossing her arms\" reads as if it were someone other than Priscilla."
         ]
       },
       "last_final_pass": {
@@ -792,24 +883,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch031_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch031_final.md",
       "source_sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2",
-      "output_sha256": "602fcd2fa54ab94428b1404a27969c798c975de5fc88d38823888447ec07e236",
+      "output_sha256": "ad84103173d02ae8b3369401ed0a0fbff1ad8debe0a747aa0855a0b719e876dd",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "1d526de08d7eacd92eaea5244b66e0002be2f12ee9e1dc4a28d3f138a04f24cc",
-        "output_sha256": "602fcd2fa54ab94428b1404a27969c798c975de5fc88d38823888447ec07e236",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "602fcd2fa54ab94428b1404a27969c798c975de5fc88d38823888447ec07e236",
+        "output_sha256": "ad84103173d02ae8b3369401ed0a0fbff1ad8debe0a747aa0855a0b719e876dd",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          80,
-          116,
-          124,
-          140
+          143
         ],
         "findings": [
-          "水門都市 is “Water Gate City”"
+          "\"When it was that one line...\" opens a subordinate clause that never gets a main clause, so the reader stumbles, and the contrast in のに is lost."
         ]
       },
       "last_final_pass": {
@@ -822,23 +910,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch032_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch032_final.md",
       "source_sha256": "67684edf33008124de40ec26ef057dc57e7c45afb69303be1c6bab6172dd35e9",
-      "output_sha256": "08727a4a8ad41c960e094d20ae4751cc6a8fea4309e0fa7ff62940b5416eb5c7",
+      "output_sha256": "a100a24728f5df634f75f28830ecdf37dde5d0595af3b67421d28551ce56a4f2",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "f4fd21779f67b81b1e18347ec467db5a8fa63d5afe4d528ef014b04423ba0289",
-        "output_sha256": "08727a4a8ad41c960e094d20ae4751cc6a8fea4309e0fa7ff62940b5416eb5c7",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "08727a4a8ad41c960e094d20ae4751cc6a8fea4309e0fa7ff62940b5416eb5c7",
+        "output_sha256": "a100a24728f5df634f75f28830ecdf37dde5d0595af3b67421d28551ce56a4f2",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          162,
-          174
+          52,
+          103
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "『女好き』 is “Woman-Lover”"
+          "\"Obeying that order\" invents an order, since それ refers to the Emperor leaving the infighting alone, and 住む is living in the house, not moving in.",
+          "その気持ちの変化 refers to Priscilla's change in how she sees Subaru, but \"his change of heart\" assigns it to Subaru or Al."
         ]
       },
       "last_final_pass": {
@@ -851,21 +939,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch033_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch033_final.md",
       "source_sha256": "9b2624ca2a5173465c373aa21ecdf68c236085482581138329a17dbb20b22c88",
-      "output_sha256": "bf5a267fa9c446d2e0627beef75417cd4e1258a9d267a65ba84041770e5de678",
+      "output_sha256": "0d97ebba5417a315c74a2eeba8cfb628e32d69dc034672656d6b12a0572c164d",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "dbe2b57ebdef3e52972889112fa16431e3982659dac2011590c4e41fc9c67a67",
-        "output_sha256": "bf5a267fa9c446d2e0627beef75417cd4e1258a9d267a65ba84041770e5de678",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "bf5a267fa9c446d2e0627beef75417cd4e1258a9d267a65ba84041770e5de678",
+        "output_sha256": "0d97ebba5417a315c74a2eeba8cfb628e32d69dc034672656d6b12a0572c164d",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          288
+          207
         ],
         "findings": [
-          "mistranslation of そんなつもりは"
+          "だけ is dropped, losing the joke that Subaru will take care only about Medium, the latter of the two names, and not about Abel."
         ]
       },
       "last_final_pass": {
@@ -878,24 +966,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch034_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch034_final.md",
       "source_sha256": "b529ec0966339e296a50b57916c7ef027a9634815117c326d235c9c6ce860942",
-      "output_sha256": "5380603bd2416faf2f4339c49af92537381d794379ce0d0a18a6ddce1587f6c5",
+      "output_sha256": "91019dfc6855582346529d14b0921c35ae15481f05caf59858f932992c66fdee",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "58106f6a08c1c5507a4e3fb8bc53d1140ddf8b0c0aaeb16f97475b314d73f90a",
-        "output_sha256": "5380603bd2416faf2f4339c49af92537381d794379ce0d0a18a6ddce1587f6c5",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "5380603bd2416faf2f4339c49af92537381d794379ce0d0a18a6ddce1587f6c5",
+        "output_sha256": "91019dfc6855582346529d14b0921c35ae15481f05caf59858f932992c66fdee",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          5,
-          97,
-          104
+          81,
+          124
         ],
         "findings": [
-          "『女好き』 is “Woman-Lover”",
-          "竜歴石 is “Dragon Stone”"
+          "\"everyone of the People of Shudraq\" is ungrammatical and reads like a typo for \"every one of\".",
+          "それ refers to the fact that their wavelengths match despite the age gap, not to Subaru's \"realization\" of it, so the English gives the wrong cause for the ache."
         ]
       },
       "last_final_pass": {
@@ -908,12 +995,24 @@
       "source_path": "raws_jp/arc_7/arc07_ch035_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch035_final.md",
       "source_sha256": "39fe2d2da3b1512d4f756a9ec5165d8daeb08e894724b41b7d1bef7b6691a056",
-      "output_sha256": "805fdd574720907e13e97ae9d77b687c9269088915a23df59ddcb6528f409bae",
+      "output_sha256": "620917a59c22b1ec2977cce249fac69ed7db3d45dac356703a3ebd88e319a16d",
       "last_repair": {
-        "run": "translations/work/Q20261113-arc07_ch035-repair",
-        "baseline_sha256": "424ea41c85cbc94ed43c55b54eb18fabd42ae827468553cc940e432d85dba96c",
-        "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
-        "applied_utc": "2026-11-14T01:13:15.449585+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "805fdd574720907e13e97ae9d77b687c9269088915a23df59ddcb6528f409bae",
+        "output_sha256": "620917a59c22b1ec2977cce249fac69ed7db3d45dac356703a3ebd88e319a16d",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          192,
+          231
+        ],
+        "findings": [
+          "The Japanese says only that Taritta answers in a faint voice (か細い声); \"puzzled\" is added.",
+          "The も in 救いでもあった means running away was also a salvation, but \"for me too\" reads as if it had saved someone else as well."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch035",
@@ -925,29 +1024,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch036_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch036_final.md",
       "source_sha256": "8b265a7eda2f995d902b9658a934ac8db6b2ef01938e758fbebee7f70fc92c6d",
-      "output_sha256": "de494c94d87ddfc79e5725339bce139cb0676300f68d0aeeb8b4e7a9e8ac315a",
+      "output_sha256": "9e563725fb8bc6074bf5c45f2e4f7a8223c3a2ee0779e0af76cf17eba86b4715",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "df067dbd41cd4ee8a504708ee05d999a272f674abd650ee68261270146235c81",
-        "output_sha256": "de494c94d87ddfc79e5725339bce139cb0676300f68d0aeeb8b4e7a9e8ac315a",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "de494c94d87ddfc79e5725339bce139cb0676300f68d0aeeb8b4e7a9e8ac315a",
+        "output_sha256": "9e563725fb8bc6074bf5c45f2e4f7a8223c3a2ee0779e0af76cf17eba86b4715",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          7,
-          71,
-          84,
-          231,
-          238,
-          244,
-          254
+          111
         ],
         "findings": [
-          "name様 keeps “-sama” instead of Lady/Lord",
-          "水門都市 is “Water Gate City”",
-          "獣人 is “beastman/beastmen”"
+          "『九神将』きっての問題人物 singles her out as the most troublesome of the Nine Divine Generals, not \"one of the most troublesome\"."
         ]
       },
       "last_final_pass": {
@@ -987,30 +1078,25 @@
       "source_path": "raws_jp/arc_7/arc07_ch038_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch038_final.md",
       "source_sha256": "3f20b97f2a9a5e1155eca3ea84a28cf758c1d36cb98d33439222ba56db0076c3",
-      "output_sha256": "3ae8c79ddcca1a28fc26a27fecd613bbd7e9a226e7b5b5f18bf16318334c85f4",
+      "output_sha256": "599767257ec6c8a74df44aa69770e97127ce610a4e94763e5c7e61fa91d1781d",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "88429cb6a4a829ec54a3c232ee10e7f16b99cec136309af7ccc711d253b04f64",
-        "output_sha256": "3ae8c79ddcca1a28fc26a27fecd613bbd7e9a226e7b5b5f18bf16318334c85f4",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "2181084dd06a3e8e8cca695bceb539b0d777a7d87e07912a80df5ba7fac98186",
+        "output_sha256": "599767257ec6c8a74df44aa69770e97127ce610a4e94763e5c7e61fa91d1781d",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          91,
-          207,
-          209,
-          227,
-          233,
-          327,
-          332
+          183,
+          340,
+          358
         ],
         "findings": [
-          "name様 keeps “-sama” instead of Lady/Lord",
-          "one-off term fix",
-          "repeated line matches its earlier wording",
-          "review fix"
+          "\"At the folded-armed fake Emperor's question\" is a clumsy, unidiomatic compound that makes the reader stumble.",
+          "\"Declaration of war to Vincent\" uses the wrong preposition; English declares war \"on\" someone, so the phrase makes a reader stumble.",
+          "The Japanese says only 茨 (thorns); the color \"dark-green\" is not in the source."
         ]
       },
       "last_final_pass": {
@@ -1023,21 +1109,35 @@
       "source_path": "raws_jp/arc_7/arc07_ch039_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch039_final.md",
       "source_sha256": "baa868c6d53655344ae50662b89040fa50ba66a7493d2fc42feeccc925042a3e",
-      "output_sha256": "eda41c449886dcb7bddd7df6cbc6cb1acd0b5b9d456a9b44d8415de7562fd840",
+      "output_sha256": "2523198f757120291f1fdcbeba864d5dff6defb8b8f528a6836eb7c028f673b2",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "90b58722b63811debd5a7929d2acbf6fd4b1e31edfd815ca373f800dd7fd8dd6",
-        "output_sha256": "eda41c449886dcb7bddd7df6cbc6cb1acd0b5b9d456a9b44d8415de7562fd840",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "eda41c449886dcb7bddd7df6cbc6cb1acd0b5b9d456a9b44d8415de7562fd840",
+        "output_sha256": "2523198f757120291f1fdcbeba864d5dff6defb8b8f528a6836eb7c028f673b2",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          156
+          172,
+          207,
+          221,
+          242,
+          326,
+          329,
+          361,
+          407
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "\"before stepping outside\" has no basis in the Japanese, which says only that he ought to dress as Natsumi Schwarz.",
+          "Al says only that the Emperor properly remembered it; \"eight years later\" is not in the Japanese.",
+          "The Japanese only denies that Subaru's cross-dressing is anything of that sort (costume-party garb or a bid to stand out); the complaint about being unfairly lumped in with the other two is invented.",
+          "The Japanese says only その瞳 (her eyes); the color \"gray\" is not in the source.",
+          "“For a second” is not in the Japanese, which just says Al was likewise confused, and it reads oddly after “Equally bewildered.”",
+          "“From the bed” has no basis in the Japanese, which gives no location for Abel's nod.",
+          "心配ぶり means how worried Taritta was, not her \"earnest diligence\".",
+          "担がれ means Louis is hoisted onto Medium's shoulder, not tucked under her arm."
         ]
       },
       "last_final_pass": {
@@ -1050,21 +1150,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch040_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch040_final.md",
       "source_sha256": "5431e5a339fefd1fae48a65cafb2a4fc9b7b9516089c5d618ef8f8f3a6689e10",
-      "output_sha256": "95a7c64514ea9cdb332ba4bdd1f5106dacf47549802b9632b087f1fb06b24028",
+      "output_sha256": "87c84219720cbbc360beeb6a4d4f7851bc2232b304928cd355cad54f6f99fdf8",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "7ffce64afa265ad680bf74168aa43a743c0ab2d4d4096eb6abb7f8bfcf824079",
-        "output_sha256": "95a7c64514ea9cdb332ba4bdd1f5106dacf47549802b9632b087f1fb06b24028",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "ecb800d8eca851677af6ca50ec78a163aea1e658b275c5add61166b108bb09a3",
+        "output_sha256": "87c84219720cbbc360beeb6a4d4f7851bc2232b304928cd355cad54f6f99fdf8",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          250
+          136
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "\"walking mystery box who\" is a jarring image that misses ビックリ人間, a person with freakish, astonishing abilities."
         ]
       },
       "last_final_pass": {
@@ -1077,21 +1177,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch041_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch041_final.md",
       "source_sha256": "a4e00ba8a4dbd4fb4f1b7baee0e6a02d3d7cf14c42832c8506b36791801201ae",
-      "output_sha256": "cfdd54100829cd0a8039fe6b53e237d4ed5da889d7ea34e0facd24171f7540b9",
+      "output_sha256": "3db80155bf49c94f02984790e981e7e97d78639c70ca9c8ebb40c02d609098a9",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "b7a75af1df58a81efd9b9fb4dacdbf891cd02bf1b5438cf7a23156c8086054e8",
-        "output_sha256": "cfdd54100829cd0a8039fe6b53e237d4ed5da889d7ea34e0facd24171f7540b9",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "62547f4d88dbac2827eb6fb246ae44edbcf27dfc606f5617eab87215dd980bbe",
+        "output_sha256": "3db80155bf49c94f02984790e981e7e97d78639c70ca9c8ebb40c02d609098a9",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          123
+          99,
+          338
         ],
         "findings": [
-          "“I’ll let you pretending to be a girl slide” makes the reader stumble, because “let you” reads as permission until the late “slide” forces a reread."
+          "\"Small\" and \"every ounce of\" are not in the Japanese, which only says the hot flow robs his own body of heat in an instant.",
+          "A voice that \"cut coldly across the old man's profile\" makes no sense in English, since the Japanese only has Abel speaking to Olbart from the side, and \"toward the sofa\" is not in the source."
         ]
       },
       "last_final_pass": {
@@ -1116,24 +1218,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch043_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch043_final.md",
       "source_sha256": "d3557e094d593141a4e4dd33b403135753cd8ceae0ddd47fbd28b71e8842e3e3",
-      "output_sha256": "4154b0906e59f02a69fb64e896f39fa9fca17c482fe9cebfef30c830c9dad7b7",
+      "output_sha256": "12e2a076d181d3344bb38099c5d7e22c69f6aebaa17d92cbac5722e67c0aabf4",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "9909818c2fe42ffaa724e1a9d79e2af0d0662218997c69e1946e19bc5587f2c6",
-        "output_sha256": "4154b0906e59f02a69fb64e896f39fa9fca17c482fe9cebfef30c830c9dad7b7",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "4154b0906e59f02a69fb64e896f39fa9fca17c482fe9cebfef30c830c9dad7b7",
+        "output_sha256": "12e2a076d181d3344bb38099c5d7e22c69f6aebaa17d92cbac5722e67c0aabf4",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          70,
-          189,
-          348
+          209
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "認識阻害 is “recognition inhibition”"
+          "The Japanese says only that there is at least something Subaru wants to try; \"for round one,\" \"a very specific hunch\" and \"right out of the gate\" are invented."
         ]
       },
       "last_final_pass": {
@@ -1146,25 +1245,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch044_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch044_final.md",
       "source_sha256": "46588fcb0aee4070b16305068636def755e4ebb84ac785bcde794449603d81a6",
-      "output_sha256": "09569cc8db1d2cce797c35d1c10165bd4f1778ffdafba9b05705344a4a4f178e",
+      "output_sha256": "09cc890917f0dfb7456962c61224673c00b67f08fece63a643de15f991cb0ee0",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "6b948c7722c3f74baeec927fd7648ce3fc5414a2c95c448f869a2a5bfeec4ca5",
-        "output_sha256": "09569cc8db1d2cce797c35d1c10165bd4f1778ffdafba9b05705344a4a4f178e",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "09569cc8db1d2cce797c35d1c10165bd4f1778ffdafba9b05705344a4a4f178e",
+        "output_sha256": "09cc890917f0dfb7456962c61224673c00b67f08fece63a643de15f991cb0ee0",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          41,
-          59,
-          216,
           222
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "認識阻害 is “recognition inhibition”"
+          "\"Do you already know where it is again\" reads as if Medium has forgotten the place and is asking to be reminded, while the Japanese just asks whether Subaru would know; \"already\" and \"again\" have no basis."
         ]
       },
       "last_final_pass": {
@@ -1177,29 +1272,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch045_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch045_final.md",
       "source_sha256": "d9488f9efa20625fa70efdc0e0887b314e018e1c4ec1ba8d61b41545e4631745",
-      "output_sha256": "ca29b574be4c657d0e2c6403c9ce52b6919facbcd2dd8ec50c475d516f373be0",
+      "output_sha256": "0244b0b12ae4a1c710e7509e7d53e378555fb3aa53540b933d141e354ecaca3d",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "f7b24c011bf078dcb91549d13c4d237a0f817d5fd2cddd2a88bddb7c9f55d59b",
-        "output_sha256": "ca29b574be4c657d0e2c6403c9ce52b6919facbcd2dd8ec50c475d516f373be0",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "d253e88ce76a2314cbce0f348d11a5b2d71e436b77a83f938c91d3d44501c6af",
+        "output_sha256": "0244b0b12ae4a1c710e7509e7d53e378555fb3aa53540b933d141e354ecaca3d",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          177,
-          258,
-          263,
-          264,
-          285,
-          288,
-          292,
-          293
+          141
         ],
         "findings": [
-          "review fix",
-          "牛人 is “oxkin”"
+          "\"Hearing that credential from Abel's own mouth\" is stilted and adds an idea the Japanese lacks; it says only that Al reacted to Abel's reply (アベルの返答を受け)."
         ]
       },
       "last_final_pass": {
@@ -1239,12 +1326,24 @@
       "source_path": "raws_jp/arc_7/arc07_ch047_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch047_final.md",
       "source_sha256": "6ccaa5562b6322c2d5e2c9fc3fdb83eb928c86beb054aeb806230d7f66675fa7",
-      "output_sha256": "849dff9a186b619472fa3691c07afe1ce96328ffbd47465f0f9d37d9d812498b",
+      "output_sha256": "9df8aa18985fab33aeb1c8a7893699c6ae328afa8e1751a1f0de762f2eeacacb",
       "last_repair": {
-        "run": "translations/work/Q20261114-arc07_ch047-repair",
-        "baseline_sha256": "d58ebd4743d96d321669e8a54e9a7bbd4e1c18bc62d56b7e0035d306d4505db4",
-        "authorization": "User: Resume, next checkpoint is 50. Continue Arc 7 main-source repair/retranslation through 050 with separate fresh complete-source reviews.",
-        "applied_utc": "2026-11-14T06:31:56.882258+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "849dff9a186b619472fa3691c07afe1ce96328ffbd47465f0f9d37d9d812498b",
+        "output_sha256": "9df8aa18985fab33aeb1c8a7893699c6ae328afa8e1751a1f0de762f2eeacacb",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          120,
+          239
+        ],
+        "findings": [
+          "\"Rush over there on the spot\" is contradictory English for とっさに (at once), and \"Even if she tried... she had to\" does not fit together.",
+          "\"Went wide-eyed\" appears twice in one short sentence as if it were two separate events, which reads like an editing error."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch047",
@@ -1256,21 +1355,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch048_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch048_final.md",
       "source_sha256": "e61d2dab5014ee152c5eed2d650e996692d5df1b5669aa509c70e009802018c6",
-      "output_sha256": "23aebd69b61edab47c03b205d1137149ba86db8a39fca19da12d017474e2ea94",
+      "output_sha256": "a1d98ca5b606f69913ccccc65cda26b3e41d1ad2f029c3bfa3df472f3589002b",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "d0165b9632f17421a4940746f61ccf2f35dff61d64c2af179a6ed45d6465aa63",
-        "output_sha256": "23aebd69b61edab47c03b205d1137149ba86db8a39fca19da12d017474e2ea94",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "3263fffeb729c52da3b93d59611962f2b02e012714fe37be61e095b5a6294a59",
+        "output_sha256": "a1d98ca5b606f69913ccccc65cda26b3e41d1ad2f029c3bfa3df472f3589002b",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          202
+          274
         ],
         "findings": [
-          "The Japanese says Olbart and Tanza will soon arrive at the means of adding manpower themselves, which is why Tanza’s influence matters, but the English has them realizing that “we” might recruit."
+          "\"Only that if\" is an ungrammatical opening for ただ, which here simply means \"but\" before the conditional."
         ]
       },
       "last_final_pass": {
@@ -1283,12 +1382,22 @@
       "source_path": "raws_jp/arc_7/arc07_ch049_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch049_final.md",
       "source_sha256": "fc10536f7510f214b8da5583696365d98d090733673b3884fb2554b1a6dad669",
-      "output_sha256": "d1e4894baf90d7d7fa103048b761ff3749bf588e34dbcf4bebec707ebdd937f8",
+      "output_sha256": "aa731bcc5baf9cd256af5e12215ccd6190d543f892d275fc0072bcdf530f60b6",
       "last_repair": {
-        "run": "translations/work/Q20261114-arc07_ch049-repair",
-        "baseline_sha256": "24e4ddb9a720c37297516bff3956b95bd3bea779dd3496e6cffeeb313f6ac9c0",
-        "authorization": "User: Resume, next checkpoint is 50. Continue Arc 7 main-source repair/retranslation through 050 with separate fresh complete-source reviews.",
-        "applied_utc": "2026-11-14T06:39:23.085008+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "7a4552f249ad8a33a0b3a0f6ff1501d057f329d9981d1111462e3ebbeb0022ad",
+        "output_sha256": "aa731bcc5baf9cd256af5e12215ccd6190d543f892d275fc0072bcdf530f60b6",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          307
+        ],
+        "findings": [
+          "手を離した means Ubilluk released his grip, and he had been holding Subaru's arm, so \"let go of his hand\" contradicts the sentence just before it."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch049",
@@ -1300,21 +1409,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch050_final.md",
       "source_sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d",
-      "output_sha256": "b9e2ac87073b712ff2ba0a0a34f1eff0144ae3ed16d5cc600caf6477ba36ebc7",
+      "output_sha256": "bdbe81c81a8ca3b7fd681d53fb2e151010a1fb1eed4c6db830d269e30e77c9e1",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "e149bd75ead4dd50eb7ac287537e902db1df99cf087bfed2c3c1ffc7b89be76a",
-        "output_sha256": "b9e2ac87073b712ff2ba0a0a34f1eff0144ae3ed16d5cc600caf6477ba36ebc7",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "b9e2ac87073b712ff2ba0a0a34f1eff0144ae3ed16d5cc600caf6477ba36ebc7",
+        "output_sha256": "bdbe81c81a8ca3b7fd681d53fb2e151010a1fb1eed4c6db830d269e30e77c9e1",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          315
+          13
         ],
         "findings": [
-          "repeated line matches its earlier wording"
+          "The Japanese breaks off at ということは、 (“that meant...”), and “told him where to start” is not in it."
         ]
       },
       "last_final_pass": {
@@ -1388,27 +1497,25 @@
       "source_path": "raws_jp/arc_7/arc07_ch053_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch053_final.md",
       "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
-      "output_sha256": "da6a83f7655d4e07d9ec9e3e37c9f8a464bbf35d82ac23597a5d6233fc3d7096",
+      "output_sha256": "9c83a19a36870c8d0af99b844dd3587bd2b95505af05334312e442e3fd0ccbc5",
       "last_repair": {
-        "run": "R-20261225-wording",
-        "applied_utc": "2026-12-25T18:49:30.631796+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "30ef354cb9dacd3eababa767ee591423ab6aa49de5fc6029140ab9fee34d6d12",
-        "output_sha256": "da6a83f7655d4e07d9ec9e3e37c9f8a464bbf35d82ac23597a5d6233fc3d7096",
-        "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+        "baseline_sha256": "c3f3b77bb833b015c2e474c2159e4d1b83c3c0b96ad71f8c6381683b86583e19",
+        "output_sha256": "9c83a19a36870c8d0af99b844dd3587bd2b95505af05334312e442e3fd0ccbc5",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          87,
-          102,
-          115,
-          227,
-          237,
-          445,
-          493
+          228,
+          256,
+          498
         ],
         "findings": [
-          "shinobi is roman except where the Japanese brackets it"
+          "\"Listening to Subaru clinging to his back\" reads as if Olbart hears the clinging; それ, the tearful plea he is actually listening to, has been lost, and the comma after the quoted laugh is stray.",
+          "\"Shards flying even into his eyes and mouth carved up\" first reads as a participial phrase attached to the blood and then hits a second verb, and \"swallowed his entire body whole\" is redundant.",
+          "The ellipsis in the middle of the phrase and the capitalized common noun in \"an insolent… Elder you are\" make the line stumble, and the Japanese has only a light comma there."
         ]
       },
       "last_final_pass": {
@@ -1421,21 +1528,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch054_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch054_final.md",
       "source_sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b",
-      "output_sha256": "9eceeec686ef0b97698da02c9b261e417f83b55cb75ee87a960ef58fa8d0ac51",
+      "output_sha256": "62225f5d3c57dc2a4ecc83fec859a62513cc46d4a70ce532607f89aecc0d02cb",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "a7cb717d2510cc52008fbbec4a552b7176add79874795e92133f85a4adcf1010",
-        "output_sha256": "9eceeec686ef0b97698da02c9b261e417f83b55cb75ee87a960ef58fa8d0ac51",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "12063afa8cfe9c3ea334e0ac9d3b9f6198ca5a36c1bfcc928fe9b14aa1e3d6a7",
+        "output_sha256": "62225f5d3c57dc2a4ecc83fec859a62513cc46d4a70ce532607f89aecc0d02cb",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          303
+          212
         ],
         "findings": [
-          "佇んでいる means Vincent is standing silently at the back of the room, not sitting; the sitting belongs only to the next sentence about the Emperor's seat."
+          "\"Even if the one spoken to in the exact same way had been Abel\" is a tangled literal rendering that makes the reader stop to work out who was spoken to and how."
         ]
       },
       "last_final_pass": {
@@ -1448,21 +1555,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch054b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch054b_final.md",
       "source_sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3",
-      "output_sha256": "094d52e1644fe68a987c04cd051f038704d323e4a7694e3b6ba454e453c6be5d",
+      "output_sha256": "7a3c4fbde59e28d51dc283702540ac4b239135bdfb4b69f299726cfa19437289",
       "last_repair": {
-        "run": "R-20261225-consistency-4",
-        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
-        "authorization": "User request 2026-12-25: check the rest of the common terms",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "3d1d0abc741b845778ae9347d255584294e5bf6fdd13fe57c2747d1bdf745cde",
-        "output_sha256": "094d52e1644fe68a987c04cd051f038704d323e4a7694e3b6ba454e453c6be5d",
-        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+        "baseline_sha256": "094d52e1644fe68a987c04cd051f038704d323e4a7694e3b6ba454e453c6be5d",
+        "output_sha256": "7a3c4fbde59e28d51dc283702540ac4b239135bdfb4b69f299726cfa19437289",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          112
+          277
         ],
         "findings": [
-          "剣気 is sword aura"
+          "\"that existence\" is a literal carryover of その存在 and is not natural English for a person or creature."
         ]
       },
       "last_final_pass": {
@@ -1475,21 +1582,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch055_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch055_final.md",
       "source_sha256": "9dc5f953b9275fc852ace871523e47bb504fb37aaa5b5eec9faa2045605e27cc",
-      "output_sha256": "2986412963454671d0c5b8076995ee8bc298fb0cc85698dff502354c8f532d7b",
+      "output_sha256": "c03b3f27d8820e9b94413dd2bf3d7e56d3562e802ad7d492815f560256d99d3b",
       "last_repair": {
-        "run": "R-20261225-consistency-4",
-        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
-        "authorization": "User request 2026-12-25: check the rest of the common terms",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "d3ae397e20caa113f39d8a82a149caaf827985f6ce6de0afd5e03168f5b41728",
-        "output_sha256": "2986412963454671d0c5b8076995ee8bc298fb0cc85698dff502354c8f532d7b",
-        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+        "baseline_sha256": "1d212c07b19a1401d50fe485ecc11a27d36839d60de2d0801f22233326061441",
+        "output_sha256": "c03b3f27d8820e9b94413dd2bf3d7e56d3562e802ad7d492815f560256d99d3b",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          218
+          375
         ],
         "findings": [
-          "clumsy sentence"
+          "\"by hook or by crook\" attaches to \"swallowed by that black shadow\" after another \"by\" phrase, and its jaunty tone jars with the solemn resolve of なんとしても取り戻さんと."
         ]
       },
       "last_final_pass": {
@@ -1607,21 +1714,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch057b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch057b_final.md",
       "source_sha256": "2ec2f43f4c28df9f8764d80f742e85218fdf37b5c72f621d7f8c630d572bfc2e",
-      "output_sha256": "8f9057774644d1a0ef4c848029b5c39db7c3f4a8c1bd63fe0dc5b8a75e192123",
+      "output_sha256": "8227b162c9e8085663a3349f957516fa864c08b935ef928e82c43dfdb46d6ab3",
       "last_repair": {
-        "run": "R-20261225-consistency-4",
-        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
         "agent": "Claude Opus 5.6",
-        "authorization": "User request 2026-12-25: check the rest of the common terms",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "efeae42cc87ceec243478b46982e47926afa4e9bb34a13487a7e8315d178a10e",
-        "output_sha256": "8f9057774644d1a0ef4c848029b5c39db7c3f4a8c1bd63fe0dc5b8a75e192123",
-        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+        "baseline_sha256": "8f9057774644d1a0ef4c848029b5c39db7c3f4a8c1bd63fe0dc5b8a75e192123",
+        "output_sha256": "8227b162c9e8085663a3349f957516fa864c08b935ef928e82c43dfdb46d6ab3",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          316
+          223
         ],
         "findings": [
-          "clumsy sentence"
+          "\"what had to take priority with an 'Oh no'\" misattaches the exclamation to \"priority\", so the reader stumbles over what the \"Oh no\" belongs to."
         ]
       },
       "last_final_pass": {
@@ -1634,21 +1741,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch058_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch058_final.md",
       "source_sha256": "507731289e00f23b5ce0e6cbf44a0753fc17f0f5bd49afd25d5c97bdcb28c9c2",
-      "output_sha256": "5ff4cd33bc90b08da19b488cbee5b8a935f870b7df4eac60cdd50ea6715d5f0d",
+      "output_sha256": "de3ef7df0e0867d190d70ec5b743ef86b37c51e0803df4f91885117b5c7c9538",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "72422c315f9e114e7f0fe94069c43800eb57b81c288a2507f425136c33d39a2b",
-        "output_sha256": "5ff4cd33bc90b08da19b488cbee5b8a935f870b7df4eac60cdd50ea6715d5f0d",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "5ff4cd33bc90b08da19b488cbee5b8a935f870b7df4eac60cdd50ea6715d5f0d",
+        "output_sha256": "de3ef7df0e0867d190d70ec5b743ef86b37c51e0803df4f91885117b5c7c9538",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          312
+          217
         ],
         "findings": [
-          "鉄血の掟 is “iron-and-blood code”"
+          "\"Bolstered from the ground up\" misuses an idiom meaning \"from scratch\"; 底上げされている just means their strength was being raised."
         ]
       },
       "last_final_pass": {
@@ -1661,26 +1768,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch058b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch058b_final.md",
       "source_sha256": "adbd0b518f19349137ecc3c0c002bcf9973a40c68d0a7612aacf7f240c8a1d2f",
-      "output_sha256": "07de673c22987a731bc23041fcf2a9f6367d916053eec7908a823d5ce0d814d5",
+      "output_sha256": "cd53054291197248ccf93cd39fbe21273ff95e2f1c626c973cdd9e6c1f9be41b",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "0f55b5fd1c75e85b854ffdfabc013a8daaa67583cc69c37bf9d9b01dba56d56b",
-        "output_sha256": "07de673c22987a731bc23041fcf2a9f6367d916053eec7908a823d5ce0d814d5",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "07de673c22987a731bc23041fcf2a9f6367d916053eec7908a823d5ce0d814d5",
+        "output_sha256": "cd53054291197248ccf93cd39fbe21273ff95e2f1c626c973cdd9e6c1f9be41b",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          56,
-          168,
-          289,
-          292,
-          294
+          204
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "城郭都市 is “fortified city”"
+          "\"forever\" is not in the Japanese, and where it sits it reads as \"exchange words with Flop forever\"."
         ]
       },
       "last_final_pass": {
@@ -1693,12 +1795,24 @@
       "source_path": "raws_jp/arc_7/arc07_ch059_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch059_final.md",
       "source_sha256": "3ebc85e28efa0fe5ffd070d758e4b0dfa32de0a6b47a8a11ffa11b67423dc147",
-      "output_sha256": "363f001f2b8e3981ff7142540e5c937cdd030ff158d415d32425498856414c06",
+      "output_sha256": "ebc527a7ced6eb073c9c8f017e87da84cd865fc016170b42a6024e9eba3c262c",
       "last_repair": {
-        "run": "translations/work/Q20261111-arc07_ch059-repair",
-        "baseline_sha256": "36512051a9b28276a6444da166601a2bf36bcdb725fa286f7bf3419fcd2e880e",
-        "authorization": "User resumed authorized ongoing Arc7 source repair/retranslation plan on November 11, 2026.",
-        "applied_utc": "2026-11-11T20:53:31.499062+00:00"
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+        "scope": "listed-block-repairs-without-new-review",
+        "baseline_sha256": "363f001f2b8e3981ff7142540e5c937cdd030ff158d415d32425498856414c06",
+        "output_sha256": "ebc527a7ced6eb073c9c8f017e87da84cd865fc016170b42a6024e9eba3c262c",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+        "blocks": [
+          244,
+          279
+        ],
+        "findings": [
+          "\"Having ignored all of that, to bring that very bond up at the absolute end of the end\" has no stated subject, so the ignoring seems to attach to Taritta, and \"the absolute end of the end\" is a literal calque of 最後の最後.",
+          "本気で言ったよ is the speaker's amazement that Kafma really said the line he seemed likely to say, not a claim that the speaker himself meant it."
+        ]
       },
       "last_final_pass": {
         "run": "translations/work/F-arc07_ch059",
@@ -1710,21 +1824,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch059b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch059b_final.md",
       "source_sha256": "34396d2c4d977ebaa641b8efc491a0ea2c310a37832cbd233ad8814475b2e0f2",
-      "output_sha256": "c0d2c4537192501124cf6b68360596bed57a566ef191279e50852e522373301e",
+      "output_sha256": "35e92d3b1a00e1ad752bb91bc6f794742a1bad7394a8ae07877f259726ce929a",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "362737a6928317376f9da526e57204a70375a9e6a394759e8e32ebf5993225f8",
-        "output_sha256": "c0d2c4537192501124cf6b68360596bed57a566ef191279e50852e522373301e",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "647e73bab1fe2f7b04ab6ca8f9c4bb069e65ab548b013dfcc45056d521ad1679",
+        "output_sha256": "35e92d3b1a00e1ad752bb91bc6f794742a1bad7394a8ae07877f259726ce929a",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          455
+          376
         ],
         "findings": [
-          "自分の恩人 refers back to Balleroy, the one who loved Miles, so Miles is Balleroy's own benefactor; the English assigns him to Flop, who is named separately in the same sentence."
+          "The participles \"Touching the window\" and \"checking the feel of the glass\" dangle, grammatically attaching to \"a thought\" instead of Rem."
         ]
       },
       "last_final_pass": {
@@ -1800,21 +1914,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch062_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch062_final.md",
       "source_sha256": "1d23a005856a31efcf639a37a85fd7bfacb27049cb4b15663510876f4ab4ef70",
-      "output_sha256": "e556a4329a43add99ef8a5b652cfc82af32331b6ba7f4027d2d3dfdb60cdb72a",
+      "output_sha256": "ab792b7cadfe4a19ce3f55405f03063617ba8d8d6a37334d0754f1767cb8081d",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "9fe6d73187b6687774fd4ed7bbfd5f88cac2322105369a20e7ff310ff827c195",
-        "output_sha256": "e556a4329a43add99ef8a5b652cfc82af32331b6ba7f4027d2d3dfdb60cdb72a",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "e7482fe08a99b02e0311690f2699b0ab5682aaf20576b8af3e813deaa36d7b02",
+        "output_sha256": "ab792b7cadfe4a19ce3f55405f03063617ba8d8d6a37334d0754f1767cb8081d",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          41
+          21,
+          85
         ],
         "findings": [
-          "多腕族 is “multi-armed folk”"
+          "\"Spinning logic full of holes like that to make it make sense was completely impossible\" makes the reader stumble: \"to make it make sense\" is clumsy with no clear \"it\", and the long gerund subject calls the spinning impossible, when 無理 applies to making such logic hold together.",
+          "\"While Fake Cecilus was a fake of the First General so it hadn’t turned into a big deal\" is garbled: \"While… so\" does not parse cleanly and \"a fake of the First General\" is unidiomatic."
         ]
       },
       "last_final_pass": {
@@ -1827,21 +1943,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch063_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch063_final.md",
       "source_sha256": "657d1e48629eedb3881d3b983052fa51a412d4e720f55612bb858bf1702ea39f",
-      "output_sha256": "361e43c987f3691642b523b1e240664b7ef73d295d44c9de07f4c8240317938f",
+      "output_sha256": "6216323c222fea76316c35e9cb1c90a3ca9c897b2b6929384229ed24dc720618",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "e65744aa8f9d4da49286d2a1f7e9a321a2d84e21f2eeab617e87749007df650f",
-        "output_sha256": "361e43c987f3691642b523b1e240664b7ef73d295d44c9de07f4c8240317938f",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "cd5254ea43616314006720fe8e5b5238e484d4044bfe52c791854ee5093220e8",
+        "output_sha256": "6216323c222fea76316c35e9cb1c90a3ca9c897b2b6929384229ed24dc720618",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          428
+          360
         ],
         "findings": [
-          "\"and he meant it\" is not in the Japanese, and after \"He'd been killed twice already\" it reads as if he meant to be killed, breaking the concessive link to the previous line's vow."
+          "\"He\" reads as Weitz, but the thrower is Subaru, who threw the sword and hopes Weitz will use it well (使ってくれさえすれば)."
         ]
       },
       "last_final_pass": {
@@ -1854,21 +1970,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch064_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch064_final.md",
       "source_sha256": "53b6e905c27f2d9f8da3ba1e1fd001a79f3e217d28b3960d49e6663c8ef2a762",
-      "output_sha256": "8ae9571bf395f8c79c7d34a1def6c208d6130dd9ae17feddc80454fa63689256",
+      "output_sha256": "8ee58eb33f366c7117962114638e95d68056c368f71e6b9ed07bbad1a72bfebd",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "bbada91d08a91b87c3d8be78bed0a58d4b820dec89550330196c9d9d98d1f097",
-        "output_sha256": "8ae9571bf395f8c79c7d34a1def6c208d6130dd9ae17feddc80454fa63689256",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "8ae9571bf395f8c79c7d34a1def6c208d6130dd9ae17feddc80454fa63689256",
+        "output_sha256": "8ee58eb33f366c7117962114638e95d68056c368f71e6b9ed07bbad1a72bfebd",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          197
+          237
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "負ける気なんてさらさらない means he has no intention whatsoever of losing, not that he never feels he will lose (負ける気がしない)."
         ]
       },
       "last_final_pass": {
@@ -1974,21 +2090,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch068_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch068_final.md",
       "source_sha256": "562135159ad5e7de5e7859125b110e72451f90fcfdbd1ace82ccaaba34c3ac2a",
-      "output_sha256": "ee38d72a4ef26b7ca9ff66bc414b72c98fa4a119f329c07ad246a08d0b3149e7",
+      "output_sha256": "f73780c8e9fbf29570028b53f774f795e7217391560ef4e6534c25454fd5ce09",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "cf508035391ecf2ee6440e2415443d2488b487e2171388583eb4b1b850e701ad",
-        "output_sha256": "ee38d72a4ef26b7ca9ff66bc414b72c98fa4a119f329c07ad246a08d0b3149e7",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "ee38d72a4ef26b7ca9ff66bc414b72c98fa4a119f329c07ad246a08d0b3149e7",
+        "output_sha256": "f73780c8e9fbf29570028b53f774f795e7217391560ef4e6534c25454fd5ce09",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          19
+          279
         ],
         "findings": [
-          "\"had watched right before his eyes as\" is unidiomatic because \"watched\" has no object for \"right before his eyes\" to attach to, and \"his argument\" blurs 自分との言い合い, the argument Subaru had with him."
+          "The Japanese only wonders why the conversation turned to wanting to know about Subaru's father; \"such a big topic\" adds a scale that is not there."
         ]
       },
       "last_final_pass": {
@@ -2059,23 +2175,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch071_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch071_final.md",
       "source_sha256": "d5d93e6b653f0db84f907612e10f3f22908962f744d9cd06120277354f1e6b90",
-      "output_sha256": "15e7a9cce6d1cdc7f67e60c8dfee4d82492270b6b12ac90d07cab7a0717c68e6",
+      "output_sha256": "4ff1fd7c5da001ed44865baf436cbdd1c2a2c51f6eda4b18705d83499026cad3",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "8ae354c8ba8a549447dcabf31eee22efad77b987396a5c8f76684da5892cb3f5",
-        "output_sha256": "15e7a9cce6d1cdc7f67e60c8dfee4d82492270b6b12ac90d07cab7a0717c68e6",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "bc3fe9f0d1190cb16067d7232d04e49b9885258a3adda22f969a02fdbf86fc52",
+        "output_sha256": "4ff1fd7c5da001ed44865baf436cbdd1c2a2c51f6eda4b18705d83499026cad3",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          108,
-          252
+          107
         ],
         "findings": [
-          "review fix",
-          "多腕族 is “multi-armed folk”"
+          "“They should have done something about” reads as a reproach for something left undone, while 取り組めているはずだ expresses confidence that this camouflage is addressing the weakness; その弱点 is also Hiain's own cowardice, not a flaw in the camouflage."
         ]
       },
       "last_final_pass": {
@@ -2088,24 +2202,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch072_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch072_final.md",
       "source_sha256": "851489c0a2c92393cfa96478c1855f2c0d554e560a453f77074866902274a25f",
-      "output_sha256": "0847ff3887f7cbebdaa2bc9ccdf455058a9707320a17f8772ef0eeb75b55465d",
+      "output_sha256": "181672c03812d0fe5bcb082b3fe4e79d10f582cde196e8f73860543035fb31e2",
       "last_repair": {
-        "run": "R-20261225-wording",
-        "applied_utc": "2026-12-25T18:49:30.631796+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "7c4a970672e6fc9ee43d7a383ce2ecab5c6c684d5a1b393758b66d66ecd6331d",
-        "output_sha256": "0847ff3887f7cbebdaa2bc9ccdf455058a9707320a17f8772ef0eeb75b55465d",
-        "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+        "baseline_sha256": "ce92064bd73645e6a417c2471dc5fe719ca3ee57d6e5d9613c913fe8fd6f6af2",
+        "output_sha256": "181672c03812d0fe5bcb082b3fe4e79d10f582cde196e8f73860543035fb31e2",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          80,
-          344,
-          352
+          315
         ],
         "findings": [
-          "speech in 『』 is italic outside its quotation marks",
-          "カチュア is “Katya”"
+          "\"A freak sideswipe of an accident\" is garbled, and \"an invisible child\" turns 死角から見えない子ども (a child unseen in a blind spot, used here as a ような comparison) into a literally invisible child."
         ]
       },
       "last_final_pass": {
@@ -2118,26 +2229,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch073_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch073_final.md",
       "source_sha256": "444749f31b53826dee4baa37242be6979dcf7f84fa1531e2375b9f314bffb863",
-      "output_sha256": "b570e0d5663fa5ee1075252d3795e724c976a4ba41931d2941113f842219b094",
+      "output_sha256": "5293abc15d89389a90496fe54ca8b23d7bee55c5cc4cbd9adb1d6d4171bed603",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "bb66d07c3c92fc72c11f235d4838e9adf18f9d00934c81c8d2f792764033d58b",
-        "output_sha256": "b570e0d5663fa5ee1075252d3795e724c976a4ba41931d2941113f842219b094",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "b570e0d5663fa5ee1075252d3795e724c976a4ba41931d2941113f842219b094",
+        "output_sha256": "5293abc15d89389a90496fe54ca8b23d7bee55c5cc4cbd9adb1d6d4171bed603",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          4,
-          7,
-          36,
-          102,
-          298
+          303
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "『鉄血都市』 is “Iron-Blood City”"
+          "確定させてはいけなかった repeats the regretful \"should not have\" of the two lines before it, but \"couldn’t afford to\" makes it a present constraint, as if the outcome were not yet fixed."
         ]
       },
       "last_final_pass": {
@@ -2150,23 +2256,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch074_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch074_final.md",
       "source_sha256": "b272d176514eb9fb8bef0cc4e23b7b5ca480c1d2cd0827d1a4c6df2b4cc094b2",
-      "output_sha256": "65793052574113c9174585e32899d8ba926ad8a1a38ed4a3c64ff593e6412d31",
+      "output_sha256": "73c651f79d979e91394622ebfe66baa5da8388b721987b6fdf343ddb46fa18eb",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "86f23025c2cd3740d3681f114e5de46a5ad2cb1a2e986073ea8bc2a74c2b0ac6",
-        "output_sha256": "65793052574113c9174585e32899d8ba926ad8a1a38ed4a3c64ff593e6412d31",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "d46d21c20c334038c1537420c9069b086350663e861d7cdcf7b81fb3afba9fc5",
+        "output_sha256": "73c651f79d979e91394622ebfe66baa5da8388b721987b6fdf343ddb46fa18eb",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          33,
-          134
+          166,
+          326
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "鉄血の掟 is “iron-and-blood code”"
+          "\"Their sole remaining lives\" reads as if people had several lives and one was left, whereas 唯一残った命 means life was the only thing they had left.",
+          "Opening with \"Anymore\" and no negative or main clause is ungrammatical, so the reader stumbles and the sense that he can no longer tell is lost."
         ]
       },
       "last_final_pass": {
@@ -2179,22 +2285,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch075_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch075_final.md",
       "source_sha256": "13df38a4714e6685ded4a6c0de0fea675856dd38eb31747ba20dd082f64f15fa",
-      "output_sha256": "296f055486b4c7443f334bbc40512117f8642957ff8dcaf5452763e74e02ee87",
+      "output_sha256": "5fd73ac9ccc6e4a90a05c24ca3401c928b43caf1113676416644a0973b92218d",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "254c076db6b23dfedaecf8c8fcd99b516d2bf2fcc42e15021994b08a991c28c5",
-        "output_sha256": "296f055486b4c7443f334bbc40512117f8642957ff8dcaf5452763e74e02ee87",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "5dd25aaa6ee7327ade12d7e9e0c0809a18aa8370ad209f8d10be9976b31d984f",
+        "output_sha256": "5fd73ac9ccc6e4a90a05c24ca3401c928b43caf1113676416644a0973b92218d",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          533,
-          537
+          144,
+          494
         ],
         "findings": [
-          "呪印 is “curse seal”"
+          "The comma and space before a hyphenated suffix (\"Schwarz, -sama\") read as a typo rather than a faltering voice.",
+          "わかっていきたい means he wants to come to understand from here on, but \"go on understanding\" says he already understands, contradicting the previous line, where he no longer knows what to do with his feelings."
         ]
       },
       "last_final_pass": {
@@ -2207,21 +2314,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch076_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch076_final.md",
       "source_sha256": "6679d1ece386dda5530898e089dcdd8c25ac201d4d182fc3f1259e32fa878df7",
-      "output_sha256": "5e68bef4899d31d39a4c41ad939d522ed1b971d4b7c09f5ebe9408550b602763",
+      "output_sha256": "eaaf7c5d98bb857e098537d64ac88a9bfb623cde42b1f702c07e6983109b99dd",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "2e7e4048eadcad1585801ac57cff1ff56b9c1639999c73aefcf34e1dfe57aeb5",
-        "output_sha256": "5e68bef4899d31d39a4c41ad939d522ed1b971d4b7c09f5ebe9408550b602763",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "5e68bef4899d31d39a4c41ad939d522ed1b971d4b7c09f5ebe9408550b602763",
+        "output_sha256": "eaaf7c5d98bb857e098537d64ac88a9bfb623cde42b1f702c07e6983109b99dd",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          269
+          242
         ],
         "findings": [
-          "\"Up until now, a time when I didn't know what I myself wanted…\" does not parse, and the implied denial in わからなかったことなんて…… (that this has never happened before) is lost."
+          "\"yet even stretching my imagination as far as it will go\" implies the effort fails, but それでも頑張って…みる限り means that as far as he can imagine by trying hard, the Emperor must be busy; the phrase also dangles."
         ]
       },
       "last_final_pass": {
@@ -2265,21 +2372,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch078_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch078_final.md",
       "source_sha256": "3032705afd467703812147b97237836bc39d3e40a1712f3799a9256de47267d3",
-      "output_sha256": "4fef4ccafc3ffcc26ba36b148c63f858e7b7c10ebc1faca137a6b25a24ae0d51",
+      "output_sha256": "204da59a20d2b92177f05b65a5676c8f5b8ba6bb9c0be19f474841d14e2b80d1",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "5fbb78e5bc27a4e795c594ba5f9e0c54f37c3a66e071f2cea44d5cc88de79470",
-        "output_sha256": "4fef4ccafc3ffcc26ba36b148c63f858e7b7c10ebc1faca137a6b25a24ae0d51",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "bc26950d04f6bcf1dee57189255785cdb3fd4cb2d61be8c822cd587d8b33d9df",
+        "output_sha256": "204da59a20d2b92177f05b65a5676c8f5b8ba6bb9c0be19f474841d14e2b80d1",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          229
+          276
         ],
         "findings": [
-          "\"While having the fact that Beatrice was a spirit exposed was inconvenient\" is a garden path: \"a spirit exposed was\" makes the reader stop and reparse."
+          "\"Staring frozen at the girl\" is a broken collocation that makes the reader stumble; 凝然と見つめ means staring fixedly, without moving."
         ]
       },
       "last_final_pass": {
@@ -2292,25 +2399,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch079_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch079_final.md",
       "source_sha256": "a3296fd0bfa5da0d2dc13304ec0ff6c8b087df42bdc0a79645223d20e62874f6",
-      "output_sha256": "3a648c602dfa6f22a25e130f00682c12600553415551ac1ca7e1bee786e5b5a7",
+      "output_sha256": "cca23d531ec119be132c687f75bf713eba76977c8287c5885713c33489b5118e",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "1bb00857589c092d2e520c2625aff9e800f0d84cd07af00c4514487554e70142",
-        "output_sha256": "3a648c602dfa6f22a25e130f00682c12600553415551ac1ca7e1bee786e5b5a7",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "3a648c602dfa6f22a25e130f00682c12600553415551ac1ca7e1bee786e5b5a7",
+        "output_sha256": "cca23d531ec119be132c687f75bf713eba76977c8287c5885713c33489b5118e",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          85,
-          88,
-          90,
-          92,
-          96
+          119
         ],
         "findings": [
-          "呪印 is “curse seal”"
+          "\"And Louis, for both you and Subaru?\" does not parse as a question; the elliptical Japanese asks whether Louis likewise did nothing bad to the listener or to Subaru."
         ]
       },
       "last_final_pass": {
@@ -2323,27 +2426,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch080_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch080_final.md",
       "source_sha256": "3e64a99ebe736338d8a658a7b35a0d4abcd10b577cecb8468a640e0922d1082e",
-      "output_sha256": "6675bc1912554f0bb3908a59a942498f3d8e355da287ced49b991014504034a7",
+      "output_sha256": "28bea7ada5588a55db8c0aecf4e0c7f48ec4090b6ffd67257e31d53128c92d7d",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "6fef4fe89b4fee2f87ddb88fab250066e6641c8834b2af43c19b1c27c038d094",
-        "output_sha256": "6675bc1912554f0bb3908a59a942498f3d8e355da287ced49b991014504034a7",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "6675bc1912554f0bb3908a59a942498f3d8e355da287ced49b991014504034a7",
+        "output_sha256": "28bea7ada5588a55db8c0aecf4e0c7f48ec4090b6ffd67257e31d53128c92d7d",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          185,
-          190,
-          201,
-          219,
-          230
+          30,
+          42
         ],
         "findings": [
-          "review fix",
-          "オド・ラグナ is “Od Laguna”",
-          "狼人 / 土鼠人 are “wolfman/wolfmen” and “moleman/molemen”"
+          "\"Without even glancing his way\" first reads as describing Zikr's bow, though it is Abel who does not look at Zikr.",
+          "The tag \"is it?\" does not agree with \"it loses... and blows up\", so the sentence reads as ungrammatical."
         ]
       },
       "last_final_pass": {
@@ -2373,21 +2472,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch082_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch082_final.md",
       "source_sha256": "d72b0a9112ee857e107cff510d666784e56d27f581c33af4fec710150b0fb482",
-      "output_sha256": "e83a372ecbc1b18e3450b9f36f972c3de73277c03553d4d81b14355ddbec5d26",
+      "output_sha256": "26e1071169e40a0ed61aca235acbc8075cfc6c28aa01fe80af2eedd1fa23893e",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "f5d9e750c8a3e46ce0175d94930cc78669801f23511ddaa1cf070308a9e18676",
-        "output_sha256": "e83a372ecbc1b18e3450b9f36f972c3de73277c03553d4d81b14355ddbec5d26",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "88b35d7507aa1779956063cc8438373aa3e633e372294d0598c48c3abe60661f",
+        "output_sha256": "26e1071169e40a0ed61aca235acbc8075cfc6c28aa01fe80af2eedd1fa23893e",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          163
+          187
         ],
         "findings": [
-          "The unclear power and the \"left to his own devices\" clause describe the singularity (Subaru), but \"he\" has only Roswaal as an antecedent, so the English says Roswaal himself will cause trouble."
+          "\"Frustrating though waiting here must be for you, of course.\" is a tangled inverted fragment, and \"waiting here\" is not in the Japanese, which only says it must be frustrating for her."
         ]
       },
       "last_final_pass": {
@@ -2400,21 +2499,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch083_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch083_final.md",
       "source_sha256": "a034299014fdf0506c20bdf99b15abdc5766359965bc75fb823e76cf2ffd212d",
-      "output_sha256": "a63483e36f5154f6920e1eb7161311ec64a6b0eea9cf920bb4780d44aa68017c",
+      "output_sha256": "7f25aebec0656f5cc2f1e1876c42e90209771f901e0f8bec6f50688bbe9db8d6",
       "last_repair": {
-        "run": "R-20261225-wording",
-        "applied_utc": "2026-12-25T18:49:30.631796+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "fda009c822a172ec2b6eef96b2f66f34895f0e66f47f40cf8a1c3e30850f7ed2",
-        "output_sha256": "a63483e36f5154f6920e1eb7161311ec64a6b0eea9cf920bb4780d44aa68017c",
-        "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+        "baseline_sha256": "645a9ee31999dd59a1af36c10443a58e233ceee64cdda5644d4c39b9c60f2ad5",
+        "output_sha256": "7f25aebec0656f5cc2f1e1876c42e90209771f901e0f8bec6f50688bbe9db8d6",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          214
+          196
         ],
         "findings": [
-          "speech in 『』 is italic outside its quotation marks"
+          "Dangling modifier: \"Traveling from region to region alongside Arakiya\" grammatically attaches to \"what stood in their way\" instead of Todd."
         ]
       },
       "last_final_pass": {
@@ -2454,21 +2553,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch085_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch085_final.md",
       "source_sha256": "7123eeae44f8d43fef360fb85f0e6cc3ad0051f3d782af112e93e78e9a9d492f",
-      "output_sha256": "3d440718fcfb4955d2bc6d2bd4dacde6c0e9130a3708a3f7741368121abcd018",
+      "output_sha256": "18c2355dad0e2433409dd7d963c02cc34932f8fbb1d2c5b1109b7b63b8b02f56",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "dcdda330d8af1dcdfaae95ddfadbc133efd4be18b7533fc8b2535e13bf83d5e1",
-        "output_sha256": "3d440718fcfb4955d2bc6d2bd4dacde6c0e9130a3708a3f7741368121abcd018",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "3d440718fcfb4955d2bc6d2bd4dacde6c0e9130a3708a3f7741368121abcd018",
+        "output_sha256": "18c2355dad0e2433409dd7d963c02cc34932f8fbb1d2c5b1109b7b63b8b02f56",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          66
+          127
         ],
         "findings": [
-          "Rem had looked away from her reflection and was braiding absently, but the English has her look away only after finishing, and it drops いつの間にか (the braids were done before she knew it)."
+          "The trailing \"as they presumably had\" makes the reader backtrack, because it confirms the \"even if\" hypothesis the sentence has just set up."
         ]
       },
       "last_final_pass": {
@@ -2487,21 +2586,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch087_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch087_final.md",
       "source_sha256": "7f116f2cde63a410f96a041d4dae3f89d9e43bf08f863ff23a6ce925407b2f42",
-      "output_sha256": "38d79a68295cf6259e58c35f623c004281a26dc03a91837df6d89dcb1628f441",
+      "output_sha256": "4515a508f3e613741eabc8ab83fb6833b14c467893b68475f553e029ca55d860",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "2326e69ad5b0d745c71ff34f9ca7cc8fd1544a67d0f293f42c608b80a45e132c",
-        "output_sha256": "38d79a68295cf6259e58c35f623c004281a26dc03a91837df6d89dcb1628f441",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "38d79a68295cf6259e58c35f623c004281a26dc03a91837df6d89dcb1628f441",
+        "output_sha256": "4515a508f3e613741eabc8ab83fb6833b14c467893b68475f553e029ca55d860",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          164
+          177
         ],
         "findings": [
-          "\"on guard against the shockwave that had swept away the centaurs being unleashed\" misreads as the centaurs being unleashed."
+          "The 自負 is Garfiel's own confidence that arm's reach is his range, as the next sentence shows, but the English gives the boast to Kafma."
         ]
       },
       "last_final_pass": {
@@ -2514,21 +2613,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch088_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch088_final.md",
       "source_sha256": "5e21598d6ca39642477075a778348a866becb5221f2a48ba5bdd67e476e77c25",
-      "output_sha256": "e088fb1bcd17b39e7a463629361bc2303a5af308148152c0e2b05479928b8eb1",
+      "output_sha256": "45c04873b02a8fdbb4b3d0e1d23cf73d01398d736983f67bd5cb04f878a0138f",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "f3c82fab01df8f8657715b273609e63f730e24bc0656c7cce493bedcc5ed8e97",
-        "output_sha256": "e088fb1bcd17b39e7a463629361bc2303a5af308148152c0e2b05479928b8eb1",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "e088fb1bcd17b39e7a463629361bc2303a5af308148152c0e2b05479928b8eb1",
+        "output_sha256": "45c04873b02a8fdbb4b3d0e1d23cf73d01398d736983f67bd5cb04f878a0138f",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          331
+          19,
+          274
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "\"both Subaru’s situation and Rem’s situation were altogether according to Abel’s calculations\" is unidiomatic, and \"altogether\" does not convey 全部まとめて (all of it together).",
+          "帰参する means returning to one's master's service, and 奴の下 stresses whose side she would go back to, but \"report back to him\" reads as passing on information."
         ]
       },
       "last_final_pass": {
@@ -2541,21 +2642,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch089_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch089_final.md",
       "source_sha256": "865fa84de37abc18399341df27f985804485b5e8e76e28b460c7ffaa8c94860b",
-      "output_sha256": "35cf3fdeee5cb16cc2f1a87edf7685dd02ffb84271cc497fa77e4f30166e42fb",
+      "output_sha256": "f75a60fb556738270761700ed1e03b79812b8fd192a744e4c53584fd26c58fbd",
       "last_repair": {
-        "run": "R-20261225-consistency-4",
-        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
-        "authorization": "User request 2026-12-25: check the rest of the common terms",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "5ae9e0dcd6e1a10a4875afea0367f4e170849df1817f1edefa5017360674380e",
-        "output_sha256": "35cf3fdeee5cb16cc2f1a87edf7685dd02ffb84271cc497fa77e4f30166e42fb",
-        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+        "baseline_sha256": "272c0d7b0886d765b89a82834cba9f0167b87ac68df78adb7f4774ab2a0d705e",
+        "output_sha256": "f75a60fb556738270761700ed1e03b79812b8fd192a744e4c53584fd26c58fbd",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          203
+          20
         ],
         "findings": [
-          "頂点 (star wall) is apex"
+          "\"Postnatally acquired power\" is a clinical phrase that trips the reader for 後天的に備わる力 (power acquired rather than inborn), and \"passed down in an unbroken pulse\" is a literal carry-over of 脈々と that is not idiomatic English."
         ]
       },
       "last_final_pass": {
@@ -2568,21 +2669,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch090_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch090_final.md",
       "source_sha256": "b0ec5ab58e9bb5073e3d9d688bd21f1e00c31f4b446325b2ea400de453c47e4a",
-      "output_sha256": "3e557db1fb0d23b6fcbe5fd0eb16990eb461fb6d39c160ab0d9123fadc74a25e",
+      "output_sha256": "80f461068d8826b192d3dda589f35a05af209075e2e3867ba82fc842f77c5f8d",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "74c44538ec8aa5c2eb3117b215e32f6b72d192a55c75c2e2e8ca59b4767656a7",
-        "output_sha256": "3e557db1fb0d23b6fcbe5fd0eb16990eb461fb6d39c160ab0d9123fadc74a25e",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "3e557db1fb0d23b6fcbe5fd0eb16990eb461fb6d39c160ab0d9123fadc74a25e",
+        "output_sha256": "80f461068d8826b192d3dda589f35a05af209075e2e3867ba82fc842f77c5f8d",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          62
+          85
         ],
         "findings": [
-          "『女好き』 is “Woman-Lover”"
+          "The doubled participles in \"coming flying in\" make the reader stumble."
         ]
       },
       "last_final_pass": {
@@ -2627,26 +2728,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch092_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch092_final.md",
       "source_sha256": "28f5f5575b8fe1bc90fc3d3c10097342ecba788afca41c258e7f442cfda70561",
-      "output_sha256": "a7fa308820a0bac428c5184938908877587c6f59ff7444a9a649d04b41a2e1b1",
+      "output_sha256": "ffba389895fb9e77414a48b23afe900b4d7bb1d257b5d589b1ca066574c118ef",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "26af0453aeb2ef52c8227911cab046f16ea7af7affb22ceac48951643169f1c4",
-        "output_sha256": "a7fa308820a0bac428c5184938908877587c6f59ff7444a9a649d04b41a2e1b1",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "a7fa308820a0bac428c5184938908877587c6f59ff7444a9a649d04b41a2e1b1",
+        "output_sha256": "ffba389895fb9e77414a48b23afe900b4d7bb1d257b5d589b1ca066574c118ef",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          51,
-          104,
-          219,
-          226
+          8
         ],
         "findings": [
-          "one-off term fix",
-          "repeated line matches its earlier wording",
-          "偽皇帝 is “fake Emperor”"
+          "\"Condemning what all that had ended up setting in motion, in and of itself\" is a garden path: \"what all that\" misparses and the trailing \"in and of itself\" has no clear referent, while the Japanese simply says she does not mean to reject the things that had begun that way."
         ]
       },
       "last_final_pass": {
@@ -2721,21 +2817,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch095_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch095_final.md",
       "source_sha256": "0ef7caa3a109cdb76dfa46f82046e387170e4b131a773a28227c9040aefac111",
-      "output_sha256": "6bf9d27bf3d20f3efdc99acdfea72ff2ade5d90f1fe80705e577b6102c4bffd2",
+      "output_sha256": "13c6bc89dad7bd449bd6d31ff2a04be4009e429619466373f0021d87cb3c66ee",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "191450d2e82f7e3e20ee0a2818664130da73f9bda99d47a2c4484cc9d14c7607",
-        "output_sha256": "6bf9d27bf3d20f3efdc99acdfea72ff2ade5d90f1fe80705e577b6102c4bffd2",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "6bf9d27bf3d20f3efdc99acdfea72ff2ade5d90f1fe80705e577b6102c4bffd2",
+        "output_sha256": "13c6bc89dad7bd449bd6d31ff2a04be4009e429619466373f0021d87cb3c66ee",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          441
+          151
         ],
         "findings": [
-          "\"the absolute most evasive action Otto could manage\" stumbles, since \"most evasive\" reads as a superlative adjective instead of the most he could do."
+          "頭部へと突き刺さる says the fist actually drives into Olbart's head, but \"plunged straight toward\" leaves the blow still on its way."
         ]
       },
       "last_final_pass": {
@@ -2748,21 +2844,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch096_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch096_final.md",
       "source_sha256": "fbbabe01e615b82829f3772851d78ff85cbfaee98829c6b2429317fa9a59a5d4",
-      "output_sha256": "420a3f941facb528ab320c4a2d44a89abab174998cc2e0f60d3cfe5ecc8f4d32",
+      "output_sha256": "a59800115a0dfd97fb9006bf27e3ba1afa5a7a23b9508d9b5be485aa1242adf4",
       "last_repair": {
-        "run": "R-20261225-consistency-2",
-        "applied_utc": "2026-12-25T19:16:43.923285+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "7a12b546d11a7f92f26f4d6ae3a3fbb61091b752a2e532fee19aafbb5551fe45",
-        "output_sha256": "420a3f941facb528ab320c4a2d44a89abab174998cc2e0f60d3cfe5ecc8f4d32",
-        "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+        "baseline_sha256": "8d56eb967e81bfc68171ff679b5dc449cbe80b871960efeda0c47fe96cf1fea7",
+        "output_sha256": "a59800115a0dfd97fb9006bf27e3ba1afa5a7a23b9508d9b5be485aa1242adf4",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          270
+          196
         ],
         "findings": [
-          "repeated line now matches its other occurrence"
+          "The Japanese names Priscilla's presence (プリシラの存在) as the thing that repainted Abel's picture, but \"One was at the first apex\" gives only a location; the settled term is also \"First Apex\"."
         ]
       },
       "last_final_pass": {
@@ -2775,21 +2871,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch097_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch097_final.md",
       "source_sha256": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7",
-      "output_sha256": "2385be17c1469db798f0234848ba609427aeb0b05244f8a9902ea1cc8f95b8c2",
+      "output_sha256": "e4ea0febb045058aec560cc3e33f3064ffa771dfef181bbde433530b1fdf8385",
       "last_repair": {
-        "run": "R-20261225-consistency-4",
-        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
-        "authorization": "User request 2026-12-25: check the rest of the common terms",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "d68d24ecfb02c07215fc8db284ca6aab2a9ded350ebd030ffa68d8b0263b2d49",
-        "output_sha256": "2385be17c1469db798f0234848ba609427aeb0b05244f8a9902ea1cc8f95b8c2",
-        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+        "baseline_sha256": "2385be17c1469db798f0234848ba609427aeb0b05244f8a9902ea1cc8f95b8c2",
+        "output_sha256": "e4ea0febb045058aec560cc3e33f3064ffa771dfef181bbde433530b1fdf8385",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          46
+          83
         ],
         "findings": [
-          "魔石砲 is magic-stone cannon"
+          "\"Rather than accepting that… even an exceptional Emperor ought not to sit\" does not parse logically; the Japanese says that if his rule means condoning that outcome, even an excellent Emperor should not be on the throne."
         ]
       },
       "last_final_pass": {
@@ -2802,26 +2898,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch098_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch098_final.md",
       "source_sha256": "aed169a0db995508cfa985f22c07c3bd1ecae49fb93d6671d8a28872f532b993",
-      "output_sha256": "11ceeb46bdc0f8dbe613fd77f0b488eaea7252125f153fbbbb7d662eee0fa4d8",
+      "output_sha256": "1761feaf4a224cae3f62b98e49542970e2fa5ca26fcbd1c73ac3bf06934552df",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-2",
+        "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "8bc7bb8eabd8ad98e683f1159c9b88b8169bd9e82474d87110ad12055cbdbcce",
-        "output_sha256": "11ceeb46bdc0f8dbe613fd77f0b488eaea7252125f153fbbbb7d662eee0fa4d8",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "11ceeb46bdc0f8dbe613fd77f0b488eaea7252125f153fbbbb7d662eee0fa4d8",
+        "output_sha256": "1761feaf4a224cae3f62b98e49542970e2fa5ca26fcbd1c73ac3bf06934552df",
+        "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
         "blocks": [
-          12,
-          98,
-          190,
-          218
+          152,
+          166
         ],
         "findings": [
-          "『ミーティア』 is “Metia”",
-          "多腕族 is “multi-armed folk”",
-          "陽属性/陰属性 are “affinity”"
+          "\"Claw scars from a tiger running straight down from his head to his belly\" reads as though the tiger were running down his body, when it is the scars that run lengthwise.",
+          "The opening modifier dangles: \"Though momentarily cowed\" and \"done in\" attach to \"the training\", when it is the soldiers who were cowed and would be done in (やられるほど…錬度は低くない)."
         ]
       },
       "last_final_pass": {
@@ -2862,24 +2955,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch100_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch100_final.md",
       "source_sha256": "30538963a6ff54d4a58b1d539233c4352f7976101cea8507aa21e69510a66b14",
-      "output_sha256": "0dd214d799d1665ba4935e7366217a9af0c520b229e7510e8b70dac155af07ce",
+      "output_sha256": "96b11f5a58206b06af5fe2795b17fe7409bb331e20742249e815f09323208007",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "02e6faec15c75ec3f5e7d20e5c977ccef76ba399ef91556dd84d627c50af08b6",
-        "output_sha256": "0dd214d799d1665ba4935e7366217a9af0c520b229e7510e8b70dac155af07ce",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "0dd214d799d1665ba4935e7366217a9af0c520b229e7510e8b70dac155af07ce",
+        "output_sha256": "96b11f5a58206b06af5fe2795b17fe7409bb331e20742249e815f09323208007",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          29,
-          90,
-          170
+          180
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "『女好き』 is “Woman-Lover”"
+          "The Japanese has a second person also dropping low (the も in 「タリッタも身を低くして」 shows the repeated name is a slip for Mizelda, who turned with her), but the English gives both actions to Taritta."
         ]
       },
       "last_final_pass": {
@@ -2892,30 +2982,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch101_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch101_final.md",
       "source_sha256": "85814a03e34fae1687578a8fab9f8eacf156019a1aa1067775c40d0d5f955fac",
-      "output_sha256": "da57106ff6045b084eebc2d0a085b043907c51e5a561007ec6259d698e6ec173",
+      "output_sha256": "704ea623d0b13ce469bd860f87e3f7a23ac1e6651375ee9dde6f8f4707f5a228",
       "last_repair": {
-        "run": "R-20261225-wording",
-        "applied_utc": "2026-12-25T18:49:30.631796+00:00",
-        "agent": "claude-opus-5-6 (coordinator)",
-        "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "896a354097ba9f43ea5e58393ac0e8969252c17b41ff7ffd592770b45c3338af",
-        "output_sha256": "da57106ff6045b084eebc2d0a085b043907c51e5a561007ec6259d698e6ec173",
-        "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+        "baseline_sha256": "da57106ff6045b084eebc2d0a085b043907c51e5a561007ec6259d698e6ec173",
+        "output_sha256": "704ea623d0b13ce469bd860f87e3f7a23ac1e6651375ee9dde6f8f4707f5a228",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          56,
-          60,
-          64,
-          79,
-          84,
-          85,
-          103,
-          120,
-          124,
-          149
+          131
         ],
         "findings": [
-          "space before a dash that opens a sentence"
+          "\"With Yorna reflected in that sightless eye and both eyes red, Arakiya screamed\" is a stumbling pairing that reads as if her eyes had reddened, where the Japanese has her screaming at Yorna with her two red eyes fixed on her."
         ]
       },
       "last_final_pass": {
@@ -2928,21 +3009,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch102_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch102_final.md",
       "source_sha256": "8a19b1c84dbc2c0274647adf19bcae186464fe33c4955cc4bde8e6af3f945cc9",
-      "output_sha256": "d450b8bd2a5d47b2bbdced7757a031ef6cdfda42f853cd5b7148653a2f99b010",
+      "output_sha256": "91814d2a0773e413eea7662de179d0e2bf1724fdb995f6e1b9561c6c672ec1e9",
       "last_repair": {
-        "run": "R-20261225-haiku-scan-1",
-        "applied_utc": "2026-12-26T01:01:21.153254+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
         "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "7bb17cd806acb92ce370f556b173603e39a05cffb7cfcb552be4303f4f2298fd",
-        "output_sha256": "d450b8bd2a5d47b2bbdced7757a031ef6cdfda42f853cd5b7148653a2f99b010",
-        "edits_sha256": "ae3cf98f49ebe28287239be04b300385dff24e43f5536691efa11a452622927f",
+        "baseline_sha256": "d450b8bd2a5d47b2bbdced7757a031ef6cdfda42f853cd5b7148653a2f99b010",
+        "output_sha256": "91814d2a0773e413eea7662de179d0e2bf1724fdb995f6e1b9561c6c672ec1e9",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          51
+          47
         ],
         "findings": [
-          "\"Landing them\" refers back to Subaru and Rem, but the people forced to come to the Empire (こうして…やってくる羽目になった) are Otto and his companions, who followed after the disappearance."
+          "\"You pals\" is unnatural, and \"shouldn’t give any time to\" reads as \"not worth my attention\" when Todd means they are dangerous if allowed time."
         ]
       },
       "last_final_pass": {
@@ -3012,27 +3093,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch105_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch105_final.md",
       "source_sha256": "05f65dc10621f65fd218fef60ff6753051458b87a2c961ba3e80f617330c8d70",
-      "output_sha256": "50071f3517278de451888ad031f505ba81c886220138296a25a9d1c3cf9b734c",
+      "output_sha256": "955e59994b4c96703d205dc28dd7bf47d0fc57d11c977309affacd343104face",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "d23cebcf4b6b76f3561dcfd3c11b003c40bb1a6b4e67660e785d86d1baa75c3b",
-        "output_sha256": "50071f3517278de451888ad031f505ba81c886220138296a25a9d1c3cf9b734c",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "b759b6e0814fe697525eddf8ef5b189724635a7e0acf7bca33701139842925ac",
+        "output_sha256": "955e59994b4c96703d205dc28dd7bf47d0fc57d11c977309affacd343104face",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          138,
-          155,
-          181,
-          224,
-          248,
-          250
+          170
         ],
         "findings": [
-          "帝国 is the Vollachian Empire",
-          "疾風馬 is “windhorse”"
+          "\"It was that, when the decision was entrusted to him…\" follows a line of dialogue with nothing for \"It\" to refer to, so the sentence reads as a broken fragment."
         ]
       },
       "last_final_pass": {
@@ -3078,39 +3153,25 @@
       "source_path": "raws_jp/arc_7/arc07_ch107_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch107_final.md",
       "source_sha256": "b8680ab62b53b3aef870aa14561f2f21b1c7a44f4fe28e8601e30e73daf45492",
-      "output_sha256": "3d92cafd0e2098acab567609aa4b1095ff256a8a975ac47ef765a1a443fac81f",
+      "output_sha256": "e4a9f162a73724dff64ae1af9cbcc51ad279437d1dc6d9b4c57b30c04fc132a5",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "7c7ab772ca076ee9965d96ca339f2be6843590f1d9cd9fa8cc34b313ac05022e",
-        "output_sha256": "3d92cafd0e2098acab567609aa4b1095ff256a8a975ac47ef765a1a443fac81f",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "b084251f8bbde922a5cc2b6d0d05415dd528a6503de40c83b57f6dc99777a2b3",
+        "output_sha256": "e4a9f162a73724dff64ae1af9cbcc51ad279437d1dc6d9b4c57b30c04fc132a5",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          15,
-          22,
-          58,
-          120,
-          272,
-          284,
-          285,
-          297,
-          340,
-          341,
-          350,
-          371,
-          409,
-          511,
-          620,
-          624,
-          625
+          231,
+          291,
+          442
         ],
         "findings": [
-          "name様 keeps “-sama” instead of Lady/Lord",
-          "repeated line matches its earlier wording",
-          "帝国 is the Vollachian Empire"
+          "\"And naturally, as though\" reads as \"and of course\", but 自然と describes the unforced manner in which Vincent said the word.",
+          "\"Not from a cup, but in order to save\" sets a source against a purpose, so the \"not X but Y\" contrast breaks and the reader stumbles.",
+          "\"this very face is the one this one makes when he\" stacks \"the one this one\" with two different meanings, so the reader has to stop and untangle it."
         ]
       },
       "last_final_pass": {
@@ -3123,45 +3184,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch108_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch108_final.md",
       "source_sha256": "ec88e2f30779caa9dd7701fdb178d727efaa862f11c34694ac028c812c12be67",
-      "output_sha256": "a40ef547b8ffc211fc119419edd75251dbeebfc45bdf1e57d0226aaa7c35021f",
+      "output_sha256": "3663f62f60ccb3bc2433e34e8f3359180bc7fd68b2b07f273125bb3f84af9594",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "0b95204d2597a988b89d553c577702b0d066bea167178c1bd6e52d36d338f202",
-        "output_sha256": "a40ef547b8ffc211fc119419edd75251dbeebfc45bdf1e57d0226aaa7c35021f",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "a40ef547b8ffc211fc119419edd75251dbeebfc45bdf1e57d0226aaa7c35021f",
+        "output_sha256": "3663f62f60ccb3bc2433e34e8f3359180bc7fd68b2b07f273125bb3f84af9594",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          1,
-          10,
-          14,
-          16,
-          54,
-          58,
-          94,
-          95,
-          96,
-          98,
-          103,
-          104,
-          113,
-          114,
-          117,
-          120,
-          121,
-          127,
-          229,
-          245,
-          249
+          197
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "『ミーティア』 is “Metia”",
-          "偽皇帝 is “fake Emperor”",
-          "帝国 is the Vollachian Empire",
-          "飛竜乗り is “flying dragon rider”"
+          "\"On his own survival\" is not in the Japanese, which says only that he could not spend that one second, following on from finding a way out of the predicament."
         ]
       },
       "last_final_pass": {
@@ -3174,21 +3211,21 @@
       "source_path": "raws_jp/arc_7/arc07_ch109_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch109_final.md",
       "source_sha256": "103e844b5583444d2b669df0a1821f9a3fa2398ca6f50eb88df229e2917a7139",
-      "output_sha256": "779e6a2cfc294210648bc90a26ef2feaf9e528dc73b5aa15e4a4e844267f49c9",
+      "output_sha256": "f798adfe01d2affebc9e33c886d8f34b54fe3b99485875ea3503329435f23a0a",
       "last_repair": {
-        "run": "R-20261225-consistency-4",
-        "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
         "agent": "Claude Opus 5.6",
-        "authorization": "User request 2026-12-25: check the rest of the common terms",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "69ffc512deaa374a7b9f168b617bb450dfe2ae8fa8c928dc740d0999ea258379",
-        "output_sha256": "779e6a2cfc294210648bc90a26ef2feaf9e528dc73b5aa15e4a4e844267f49c9",
-        "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+        "baseline_sha256": "f4b7973cb5247183c950106744d8e408d25c27f1d58e9bc67899819ab6191091",
+        "output_sha256": "f798adfe01d2affebc9e33c886d8f34b54fe3b99485875ea3503329435f23a0a",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          369
+          158
         ],
         "findings": [
-          "頂点 (star wall) is apex"
+          "After \"Vincent owned one too\", the \"he\" who had once dedicated his loyalty to the mistress reads as Vincent, but it is Berstetz."
         ]
       },
       "last_final_pass": {
@@ -3201,28 +3238,23 @@
       "source_path": "raws_jp/arc_7/arc07_ch110_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch110_final.md",
       "source_sha256": "d2e81a066ce10572b0b4ad426d27c30007f2637bab679975f368db798f6b6be3",
-      "output_sha256": "d6487edfd40b2cd95d7813f5d04c8347b726895e6fffdaf393d21f3f956be38a",
+      "output_sha256": "00cf01a24cee9b3bb5b19691a4e34741bf8117a1291320e55ff0151baa01ed02",
       "last_repair": {
-        "run": "R-20261225-consistency",
-        "applied_utc": "2026-12-25T19:15:55.733313+00:00",
-        "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
-        "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+        "run": "R-20261225-haiku-scan-3",
+        "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+        "agent": "Claude Opus 5.6",
+        "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
         "scope": "listed-block-repairs-without-new-review",
-        "baseline_sha256": "557ba56e54c2478cb5f214c7ce94172eea06f31b06b9d0739d5b690d9923053b",
-        "output_sha256": "d6487edfd40b2cd95d7813f5d04c8347b726895e6fffdaf393d21f3f956be38a",
-        "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+        "baseline_sha256": "d6487edfd40b2cd95d7813f5d04c8347b726895e6fffdaf393d21f3f956be38a",
+        "output_sha256": "00cf01a24cee9b3bb5b19691a4e34741bf8117a1291320e55ff0151baa01ed02",
+        "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
         "blocks": [
-          23,
-          235,
-          255,
-          568,
-          615,
-          620
+          314,
+          549
         ],
         "findings": [
-          "repeated line matches its earlier wording",
-          "城郭都市 is “fortified city”",
-          "帝国 is the Vollachian Empire"
+          "\"The instant she knocked on the door came a reply\" is a garden-path inversion that makes the reader stumble at \"the door came a reply\".",
+          "違和感 is a sense that something is wrong, not \"revulsion\", so the English loses Rem's realization that something is off just before the enemy speaks."
         ]
       },
       "last_final_pass": {

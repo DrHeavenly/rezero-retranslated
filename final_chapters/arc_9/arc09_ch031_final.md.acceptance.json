@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch031_jp.md",
   "source_sha256": "1ec233f947e1d18e8c219672602a3706e553ba3ac1aeb0ffa9463b2897595c2d",
   "final_path": "final_chapters/arc_9/arc09_ch031_final.md",
-  "output_sha256": "83d7b78b61d2f6835d6d2cdf62d8a0ccc67a7f423263d8eec2f6999483c79a25",
+  "output_sha256": "a37f021d6ab76c1f2ed02114b333b1b00d797eeaa935ff35daf11792c51b9f8f",
   "reference_sha256": "7de7088ea5eab516022b1a482165f46aaa6befb3e5491cd8a735c63495a178da",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -112,6 +112,40 @@
         "兜野郎 is “Helmet Bastard”"
       ],
       "prior_receipt_sha256": "0c3a0abc769899fc865799a5542c3a67b6b9be5155a475eb95b76dd14fa9b1b4"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "83d7b78b61d2f6835d6d2cdf62d8a0ccc67a7f423263d8eec2f6999483c79a25",
+      "output_sha256": "a02395a2d16fb52a3222710ec6c26d92600c11b2ea545a12ac9830d621de5c71",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        104
+      ],
+      "findings": [
+        "\"and yet—or so he was just thinking\" stumbles, because \"or so\" has no finished claim to refer to; と、思ったところだ marks the point his thoughts had just reached."
+      ],
+      "prior_receipt_sha256": "646cd08c30d98c7db71c7256996b9bf45a4ef833cdf964c0b285a198bbe89fc8"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a02395a2d16fb52a3222710ec6c26d92600c11b2ea545a12ac9830d621de5c71",
+      "output_sha256": "a37f021d6ab76c1f2ed02114b333b1b00d797eeaa935ff35daf11792c51b9f8f",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        73
+      ],
+      "findings": [
+        "“murmured that at Aldebaran having rejoined them” is a stumbling construction, with “that at” colliding and an unwieldy gerund phrase after it."
+      ],
+      "prior_receipt_sha256": "49fc752124e6fdb609e73499089e082494b93e162f99716acf8f9c05be0b5e9d"
     }
   ]
 }

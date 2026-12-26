@@ -330,7 +330,7 @@ He hadn’t stood a single shred of a chance.
 
 Robbed of his family business and reduced to slavery, Idra had been shipped off to the island by slave traders.
 
-The worst island imaginable, where those who had lost any place to go had even their sole remaining lives toyed with—Ginunhive.
+The worst island imaginable, where those who had lost any place to go had even their lives, the one thing left to them, toyed with—Ginunhive.
 
 In that place where life-or-death battles were put on as a spectacle, feeling his heart turn black and his soul rot away to the core, Idra had thought about giving in to that despair.
 
@@ -534,7 +534,7 @@ So in answer to the man’s question, Idra shook his head.
 
 “————”
 
-“I believed it would be good if he stayed.”
+“I was hoping he wouldn’t run away.”
 
 A servile, cowardly man who easily got carried away, whose only saving grace was that he wasn’t a bad person.
 
@@ -650,7 +650,7 @@ Because he hadn’t been able to save them all, it was the exact same as having 
 
 Was what was staining his face blood, or tears, or snot?
 
-Anymore, which was which, what was what, who was who, what the answer was, anymore.
+He couldn’t tell anymore which was which, what was what, who was who, what the answer was, not anymore.
 
 Anymore, anymore, anymore, anymore, anymore, he didn’t know anything at all.
 

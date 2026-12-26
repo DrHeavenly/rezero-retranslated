@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch043_jp.md",
   "source_sha256": "89433b1af5620626763cd4d0f3329aa08678c7ef21882d99e10d07f7c6d13834",
   "final_path": "final_chapters/arc_9/arc09_ch043_final.md",
-  "output_sha256": "7ca761a00a5825c7e2dc209e8c2c1984f8a57822190ff0daeab8b05199eabd0b",
+  "output_sha256": "af12e5c3828af55841ea8e557c1959bff9bdc94ecf08e8deaec7e61c3c7573cd",
   "reference_sha256": "cb55e4effb501ccda84cfc20423d8d968e2ab1701c24872c7089b584cbbbe749",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -76,6 +76,23 @@
         "砂海 is “sea of sand”"
       ],
       "prior_receipt_sha256": "8258b307d15b8a71c512844a2985c17fb2d2f92378e49ff896898b96943e439d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7ca761a00a5825c7e2dc209e8c2c1984f8a57822190ff0daeab8b05199eabd0b",
+      "output_sha256": "af12e5c3828af55841ea8e557c1959bff9bdc94ecf08e8deaec7e61c3c7573cd",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        105
+      ],
+      "findings": [
+        "一番うるさい describes the baby's crying as the noisiest of the threats left after Ram and the pigman are blocked off, but \"the noisiest baby\" implies several babies being compared."
+      ],
+      "prior_receipt_sha256": "bb772d179651bdb830510730baac2086be64c5e8982fdd596925a9e63713d934"
     }
   ]
 }

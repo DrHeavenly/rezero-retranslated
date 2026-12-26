@@ -354,7 +354,7 @@ Having cleared the storm of stone pillars, Cecilus looked up at her—and the he
 
 Light-ribbons branched too many times to bother counting cascaded downward like a waterfall, glittering exquisitely across the sky.
 
-Left, right, and behind, every avenue of retreat was walled solid with stone pillars, turning the stage into an inescapable barrier. The only way lay straight ahead, and the falling droplets of light meant certain death—not even on a direct hit, on the slightest graze.
+Left, right, and behind, every avenue of retreat was walled solid with stone pillars, turning the stage into an inescapable barrier. The only way lay straight ahead, and the falling droplets of light meant certain death at the slightest graze, let alone a direct hit.
 
 —Fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable, fatal, unavoidable.
 
@@ -370,7 +370,7 @@ And then—
 
 “————”
 
-—The miracle that, into the hand Cecilus reached toward heaven, a prop arrived at the finest possible cue.
+—The miracle of a prop reaching the hand Cecilus had stretched toward heaven, with the finest possible timing.
 
 ***
 
@@ -416,7 +416,7 @@ In a battle at blinding speed, the outcome arrived in the blink of an eye; even 
 
 That part didn’t make him panic, yet the fact that he couldn’t break past it bred a rising, frantic impatience.
 
-Gnawed by the monstrous regret that maybe he had hesitated to pull back when he should have and wandered into the wrong dead end, he was reduced to ash feelings and all.
+Gnawed by the monstrous regret that maybe he had hesitated to pull back when he should have and wandered into the wrong dead end, he was reduced to ash, feelings and all.
 
 Here Al was scrambling for his life, and the Cecilus in question didn’t even spare him a glance. Arakiya didn’t spare him a thought either. It pissed him off something fierce.
 

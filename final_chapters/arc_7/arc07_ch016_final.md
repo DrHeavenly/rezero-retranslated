@@ -242,7 +242,7 @@ Like ground dragons and ligers, they were commonly hitched to carts to haul heav
 
 And then—
 
-“Well, well, well, sorry to keep you waiting! Checking through the cargo took quite a bite of time, you see. Good grief, the way officials go about their work is such a bother!”
+“Well, well, well, sorry to keep you waiting! Checking through the cargo took quite a bit of time, you see. Good grief, the way officials go about their work is such a bother!”
 
 Atop the driver’s bench of the farrow cart, shrugging his shoulders as he called out was a young man with long bangs.
 
@@ -504,7 +504,7 @@ Sitting cross-legged atop the bed, Subaru gave a wry smile at Flop’s words.
 
 Not only had Flop and Medium gotten them past the checkpoint, the siblings had continued to be an immense help to Subaru’s group after entering the city as well.
 
-Recommending a safe, reputable inn was part of it, and the biggest help by far had been selling the Witchbeast horn.
+Recommending a safe, reputable inn was part of it, but the biggest help by far had been selling the Witchbeast horn.
 
 “If we’d gone in to sell that thing by ourselves, I can’t even imagine how badly we would’ve gotten fleeced.”
 

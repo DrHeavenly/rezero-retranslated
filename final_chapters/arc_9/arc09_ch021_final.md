@@ -820,7 +820,7 @@ He recognized it because he had the same habit of downing poison he kept tucked 
 
 An instant later, a massive palm loomed right in front of Aldebaran’s face, and he threw himself backward on reflex.
 
-He landed hard on his rear. Rising to his feet in his place, the giant’s frame seemed to swell a size larger—perhaps from the forbidden drug taking hold—and Aldebaran sucked in a breath.
+He landed hard on his rear. The giant, who had risen to his feet as Aldebaran fell, looked a full size larger—perhaps from the forbidden drug he had taken—and Aldebaran sucked in a breath.
 
 Aldebaran didn’t know Valga Cromwell’s direct combat strength.
 

@@ -14,7 +14,7 @@ The Sword Devil had a way to keep those fearsome sacred treasures from being wie
 
 The reason the Divine Dragon had appeared before the Sword Devil was the peril of a girl bearing the same traits as the lineage of the Lion King. That girl stood at the back of the room where the battle had begun, not even holding down her wind-whipped hair as she stared intently at the fight.
 
-Shield that girl at his back, and position himself so that the destruction unleashed by the Divine Dragon would catch her in its wake.
+He would shield that girl at his back and position himself so that the destruction unleashed by the Divine Dragon would catch her in its wake.
 
 Do that, and the Divine Dragon—who for whatever reason feared seeing the girl harmed—would be unable to bring its strength to bear, and the footsteps of the killing zone closing in on the Sword Devil would be softened somewhat.
 
@@ -324,7 +324,7 @@ That sword’s name was Astrea, and its current owner was—
 
 “—Heinkel.”
 
-With a froth of blood welling up to coat it, he could not be sure whether the murmur had even formed a clear sound.
+The murmur was coated in the froth of blood welling up in him, and he could not be sure whether it had even formed a clear sound.
 
 Yet the trembling of the sword impaling his body, and the intent poured into that act, came through all the same. To turn around risked tearing his torso apart; the Sword Devil clenched his molars and held his footing.
 

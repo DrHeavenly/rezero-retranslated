@@ -296,7 +296,7 @@ He was foul-mouthed, pushy, and hard to read behind all the clowning around, yet
 
 “So after going all the way around the block, what’s the bottom line? Beako and I are about to take this bird-letter and go storm Russell-san’s place, and you want to tag along and press him about Faradal while we’re at it… something like that?”
 
-“Truth is, now’s our shot while Jade Beauty’s taking a nap. In this castle, with none of the other Six Tongues aboard either, we can even pry Silver Fox’s mouth open by force. Buuut if I hadn’t told you first, you two would’ve panicked and flailed around, wouldn’t ya? So here we are.”
+“Truth is, now’s our shot while Jade Beauty’s taking a nap. In this castle, where none of the other Six Tongues have shown up either, we can even pry Silver Fox’s mouth open by force. Buuut if I hadn’t told you first, you two would’ve panicked and flailed around, wouldn’t ya? So here we are.”
 
 “Gotcha. …Melty-chan just went to see Russell-san, though, so if you don’t want her hearing about Faradal, right now isn’t the time.”
 

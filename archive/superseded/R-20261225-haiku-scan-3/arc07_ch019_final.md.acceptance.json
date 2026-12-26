@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-11-25T18:49:48.013280+00:00",
+  "source_path": "raws_jp/arc_7/arc07_ch019_jp.md",
+  "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
+  "final_path": "final_chapters/arc_7/arc07_ch019_final.md",
+  "output_sha256": "532c05164cc693f03164043bf20dad1b90248a679b68c557e8c473f583586dc8",
+  "reference_sha256": "64106af9446e3b85ba22952e9b8fbcb52fe9468b709409f73178ec4f2456176f",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc07_ch019",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "4490b9e40c0e07c0f4152f656a23616750a427a730b0c5e2debfed7e90da638d",
+    "writer": {
+      "role": "writer",
+      "agent": "/root/q019_fresh_writer",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-13T18:44:51.561768+00:00",
+      "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
+      "reference_sha256": "d629ec5ef398e8cf92c555437a36ab239877b649b22bb2075674159d0915dbb6",
+      "output_sha256": "4111b016643232936153a9533deb24c720318f436d7d57d2e4e2e6c29c360388",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-2e54e77a",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-11-25T18:44:52.225424+00:00",
+      "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
+      "reference_sha256": "64106af9446e3b85ba22952e9b8fbcb52fe9468b709409f73178ec4f2456176f",
+      "draft_sha256": "976ae149dacfda5cf278cea03b6e69b5fa5e6ce49f1a97b75f83dad5ce79d616",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "94f11f144481493e11ce5c3eff6009269a06ac57a5d268fda988d8cff231ffea",
+      "report_sha256": "a3a3ae1e5689ea818a1a8e427f26fd033ce89767a7345f8cb31d58e60ddc4961",
+      "changes_reported": 87,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-153c6f6a",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-11-25T18:49:47.906152+00:00",
+      "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
+      "reference_sha256": "64106af9446e3b85ba22952e9b8fbcb52fe9468b709409f73178ec4f2456176f",
+      "draft_sha256": "976ae149dacfda5cf278cea03b6e69b5fa5e6ce49f1a97b75f83dad5ce79d616",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "94f11f144481493e11ce5c3eff6009269a06ac57a5d268fda988d8cff231ffea",
+      "output_sha256": "21809fd8c50af854512901c99826d6397ed29ec72324cbe9eab574c0dea3c34f",
+      "report_sha256": "b8d3004650cbd601b8f8460ebc5d09912937d938c410dde91d142b40af42e654",
+      "changed_blocks": 84,
+      "decisions": {
+        "keep": 47,
+        "amend": 37,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "976ae149dacfda5cf278cea03b6e69b5fa5e6ce49f1a97b75f83dad5ce79d616",
+      "prior_receipt_sha256": "1c1ae5876bb1487110ca8325be4b3256d86be85ff0c6e5e06dbc09cd37bb1ff6",
+      "prior_run": "translations/work/Q20261113-arc07_ch019-fresh"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "21809fd8c50af854512901c99826d6397ed29ec72324cbe9eab574c0dea3c34f",
+      "output_sha256": "532c05164cc693f03164043bf20dad1b90248a679b68c557e8c473f583586dc8",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        115
+      ],
+      "findings": [
+        "“axe” spelling"
+      ],
+      "prior_receipt_sha256": "bc3d6ef15263edebacbb1eb89be3834d6507a34ba38ceece19faf21986494f4f"
+    }
+  ]
+}

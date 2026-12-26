@@ -226,7 +226,7 @@ Looking frantic, Spica and Rem shoved Subaru and the others away from the spot a
 
 Hearing both of them call out in concern at the exact same moment, Roswaal gave a wry smile.
 
-Neither of them ever took his own concern at face value, and neither trusted Roswaal in the slightest—yet their worry for him was undeniably genuine, showing their innate goodness, which went without saying, and making it clear that they, too, belonged to Emilia’s camp.
+For while neither of them ever took his own concern at face value, and neither trusted Roswaal in the slightest, their worry for him was undeniably genuine—their innate goodness went without saying, and that worry made it clear that they, too, belonged to Emilia’s camp.
 
 —Unlike Roswaal, who was, at the root of his being, incapable of being one of them.
 

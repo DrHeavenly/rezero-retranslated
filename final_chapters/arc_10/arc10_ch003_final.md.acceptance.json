@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch003_jp.md",
   "source_sha256": "afe8f5f6550b0624112669aee9b31e036d04fb9268a6c29a5e5286e147f1da0e",
   "final_path": "final_chapters/arc_10/arc10_ch003_final.md",
-  "output_sha256": "b4c0478fc27113c85649210ec7f540892fe110e48bcafea799ac77cded06e2f4",
+  "output_sha256": "10f3e1ab351523963b46f0ec154d797f2e5035c93368705c36db80374d5c4426",
   "reference_sha256": "0988c12bfe6a6fab551a057a5505baa2324bb81827e58d1e547659e6ee3f44fd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/arc10-ch003-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b4c0478fc27113c85649210ec7f540892fe110e48bcafea799ac77cded06e2f4",
+      "output_sha256": "10f3e1ab351523963b46f0ec154d797f2e5035c93368705c36db80374d5c4426",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        152
+      ],
+      "findings": [
+        "\"her having made the insignia set with a dragon jewel shine, the qualification to participate\" is a garden path, and the trailing appositive is cut off from the insignia it describes."
+      ],
+      "prior_receipt_sha256": "e5f938e01d1f6fc5656bdceff4b99ae22369d2028105641a92d496d46900a78e"
+    }
+  ]
 }

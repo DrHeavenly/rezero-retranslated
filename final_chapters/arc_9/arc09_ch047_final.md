@@ -334,7 +334,7 @@ The battles against the villains who risked pulling the trigger on the world’s
 
 Naturally, the same held true for the third battle, predicted to be the harshest of all.
 
-Through the Authority of the Witch of Melancholy newly born into this world, the battlefield had been shifted to a rocky wasteland where collateral damage to the surroundings need not be feared, and there, the usurper who bent to his will Divine Dragon Volcanica, known as the Kingdom’s guardian—that mighty dragon husk—faced off against the rightful Dragonkin.
+Through the Authority of the Witch of Melancholy newly born into this world, the battlefield had been shifted to a rocky wasteland where collateral damage to the surroundings need not be feared, and there, the usurper who commanded at will the mighty dragon husk of Divine Dragon Volcanica—known as the Kingdom’s guardian—faced off against the rightful Dragonkin.
 
 In the clash between beings each wielding overwhelming power, the rocky wilderness—which had never held anything but stone and sand to begin with—grew ever more ravaged, driving all human presence farther away.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch039_jp.md",
   "source_sha256": "ee943a695e77e0917ffece949881a52bc8a270dd413c91a094ca40e575a9b147",
   "final_path": "final_chapters/arc_9/arc09_ch039_final.md",
-  "output_sha256": "83a23a355f5be7b6bd5bab4142d3176af82285995881c8203f7a1986b78ab244",
+  "output_sha256": "e3b265db42533017787dde9146830c10b5b4c038be6bea0b5b031911cd426752",
   "reference_sha256": "37f51c0f1a097ef4ad66b8768b1018cf04836d68eb7c5f9a7d471d331dc4b3fd",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -130,6 +130,23 @@
         "ヴォラキア帝国 is Vollachian Empire"
       ],
       "prior_receipt_sha256": "632cfcb6ab24c21f3b6f16ddc637a7aa21ddd68964e40c0eff04b9ea55b8fada"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "83a23a355f5be7b6bd5bab4142d3176af82285995881c8203f7a1986b78ab244",
+      "output_sha256": "e3b265db42533017787dde9146830c10b5b4c038be6bea0b5b031911cd426752",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        169
+      ],
+      "findings": [
+        "今喰った (\"you just ate\") is dropped from the description of 兄さん, leaving a bare \"what bro was plotting\" that does not say who is meant and reads as a stumble."
+      ],
+      "prior_receipt_sha256": "0d0f313d606912e7510a4af25da61ba8e3a2dee5786646917c7f28140e0ad9f1"
     }
   ]
 }

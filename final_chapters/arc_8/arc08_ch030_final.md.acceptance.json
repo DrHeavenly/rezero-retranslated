@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch030_jp.md",
   "source_sha256": "e2e856ee1066fef9f06d3e1b3dd9ce46cc695d3678e7c844fdf52307ab3a1efb",
   "final_path": "final_chapters/arc_8/arc08_ch030_final.md",
-  "output_sha256": "04be63600a95de2b0921d6a35ee3493d04600c1d806588ef8af67ec1b253ae8a",
+  "output_sha256": "2504fc938f93ef0e0ee1eadd3eb9c34a1370b10de4502bd143e4c7dcaf3e368a",
   "reference_sha256": "8e9785d0cbfc23adb93efd6e1f989902399826b0b9bd873048e63f7234b5e5b6",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -97,6 +97,23 @@
         "飛竜乗り is “flying dragon rider”"
       ],
       "prior_receipt_sha256": "6c89add2a313dd90a690bd7a5f0fd373d4ac3e13644ce4522e6eaa8935421e9e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "04be63600a95de2b0921d6a35ee3493d04600c1d806588ef8af67ec1b253ae8a",
+      "output_sha256": "2504fc938f93ef0e0ee1eadd3eb9c34a1370b10de4502bd143e4c7dcaf3e368a",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        56
+      ],
+      "findings": [
+        "\"When we are in peril unless we stand as one\" stacks a 'when' and an 'unless' clause on a flat statement of peril, so the conditional sense of 一丸とならなければ危うい状況 trips the reader."
+      ],
+      "prior_receipt_sha256": "9f5eddbbf6f36acaffa60a9e939efcef40334570f00a652a03bb1e630c57b9c6"
     }
   ]
 }

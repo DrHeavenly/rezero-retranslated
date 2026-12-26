@@ -472,7 +472,7 @@ Frustration rallied his recoiling guts and limbs, and Natsuki Subaru opened his 
 
 It was to wrest the victory that drew nearer step by step, after so many tries at this challenge that he was sick of even counting them.
 
-To prove to himself that he didn’t feel for a second that he’d lose.
+To prove to himself that he didn’t have the slightest intention of losing.
 
 “Hiain! Throw the sword to Weitz and get over to Idra!”
 

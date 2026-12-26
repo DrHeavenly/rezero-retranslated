@@ -190,7 +190,7 @@ It was the backlash from overusing the Authority of the Unseen Hand. It ate away
 
 Seeing Subaru’s ghastly expression and the bleeding, Todd grasped the toll of the Unseen Hand too. If this dragged on, Subaru would hit his limit first.
 
-Whatever it took, he had to act before then—that was what he was thinking, right at that instant.
+Whatever it took, he had to act before then—it happened the very instant he thought that.
 
 “—Hk?!”
 
@@ -562,7 +562,7 @@ Her shoulders heaving with ragged breaths, the girl who had swung the axe pulled
 
 And so, the girl—Rem’s—pale-blue eyes and Subaru’s dark ones met straight on.
 
-“You are safe, it seems, are you not.”
+“You are safe, it seems.”
 
 “…I’m not exactly ‘safe,’ though.”
 

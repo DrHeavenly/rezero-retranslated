@@ -28,7 +28,7 @@ He thought it was a pretty viable idea, honestly, though it was hard to get the 
 
 “Yeah, I wanna avoid that at all costs… Come on, cheer uuup.”
 
-Even if she couldn’t picture a locomotive in detail, she had clearly grasped that its role overlapped with her own. Scratching his head at the protest from his beloved ground dragon, Subaru adjusted his grip on the reins and squinted out at the unchanging expanse of sand.
+Even if she couldn’t picture a locomotive in detail, she had clearly grasped that its role overlapped with her own. Scratching his head at the protest from Patrasche, his beloved ground dragon, Subaru adjusted his grip on the reins and squinted out at the unchanging expanse of sand.
 
 —Having sealed Al away at the Pleiades Watchtower, Subaru and the others had set out straight for the Royal Capital, determined to learn the truths uncovered in the loops that had been undone and the circumstances they needed to know.
 
@@ -274,7 +274,7 @@ The reason Reinhard and Rom had gone out of their way to wait for them here—
 
 Hearing Reinhard’s reply to the puzzled Petra, Meili giggled mischievously. Phrasing it like that pretty much amounted to admitting Emilia had won her over too, though whether Meili realized it was another question. Subaru kept his mouth shut.
 
-Besides, Subaru was surprised himself. Not that he’d ever gotten the impression Emilia and Felt were on bad terms, of course, but for Felt to make a move on Emilia’s behalf—
+Besides, Subaru was surprised himself. Not that he’d ever gotten the impression Emilia and Felt were on bad terms, of course, but for Felt to take action for Emilia’s sake—
 
 “Hard to even imagine back when she was stealing the insignia at the very start…”
 

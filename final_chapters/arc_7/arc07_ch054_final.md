@@ -422,7 +422,7 @@ Yes, that was the foundational principle of the Sacred Vollachian Empire, and it
 
 That the Emperor of Vollachia had responded to those who showed the will to defy him by facing them accordingly—one had to admit it was a truly splendid answer.
 
-Even if the one spoken to in the exact same way had been Abel, he would have given the exact same reply.
+Even if the same thing had been said to Abel, he would have given the exact same reply.
 
 Regardless of what thoughts he harbored inside his chest.
 
@@ -636,7 +636,7 @@ Behind Abel, Al put a hand to his forehead and Medium sighed, but after a brief 
 
 “Ah, that’s right. That was the whole reason we came here in the first place, wasn’t it?”
 
-Hearing the condition Abel presented, Al spoke up in animated relief.
+Hearing the condition Abel presented, Al spoke up in a burst of excitement.
 
 Right now, to Al, who harbored fear toward anything and everything, it could truly be called a matter of life and death. Having those chasing Abel’s group stand down in accordance with Tanza’s call was an urgent priority.
 
@@ -834,7 +834,7 @@ Not caring about others, not building up stress, and laughing often. Truly a fin
 
 “Ah-uh!”
 
-As Olbart roared with laughter at the meaning of the proverb, Louis’s angry fist landed a blow on him. It was no more than a light *bop* around his shoulder, yet just touching him had taken all that effort earlier.
+As Olbart roared with laughter at the origin of the proverb, Louis’s angry fist landed a blow on him. It was no more than a light *bop* around his shoulder, yet just touching him had taken all that effort earlier.
 
 Most likely, if this had been something akin to hostility or murderous intent, Olbart would have handled it effortlessly with his strength as one of the Empire’s strongest.
 

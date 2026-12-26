@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch044_jp.md",
   "source_sha256": "83b8fbb8e6725fb5c16467a2d0cd893b03bc1894e4ad7fe624b21dfde8677892",
   "final_path": "final_chapters/arc_8/arc08_ch044_final.md",
-  "output_sha256": "a09a1a158240dff500e5af09d48b46db4e26de72131318db922ac160695118bb",
+  "output_sha256": "1d521db4c7921a29fd631a85420c9d895f6d0d57730cde431a512f138e0b2451",
   "reference_sha256": "afd6d4ec5b32cdd34240b40389a3eb25aa3bfc151621b527ff5c1ab2ccd42c8a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -76,6 +76,23 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "8b20ed6212a7a27e5b0a9828e6d38c892634bc9774e43d51f5bf15b063a8b91f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a09a1a158240dff500e5af09d48b46db4e26de72131318db922ac160695118bb",
+      "output_sha256": "1d521db4c7921a29fd631a85420c9d895f6d0d57730cde431a512f138e0b2451",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        104
+      ],
+      "findings": [
+        "言ったんだよ only says that the captain said it, but \"told me to\" turns this into an order to act that the Japanese does not contain."
+      ],
+      "prior_receipt_sha256": "3501e20d110c41bb918144001c3b09649193412f782cbe812932d52c1d32523d"
     }
   ]
 }

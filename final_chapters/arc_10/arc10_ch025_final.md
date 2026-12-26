@@ -64,7 +64,7 @@ Though as far as that went, the whole thing seemed to have been snuffed out befo
 
 Still, Heinkel felt no urge to blame Aldebaran for that.
 
-Someone tries to accomplish something and falls short. If he started blaming people for that, drowning Heinkel a hundred times over in torment wouldn’t be nearly enough.
+Someone tries to accomplish something and falls short. If Heinkel started blaming people for that, drowning in torment a hundred times over wouldn’t be nearly enough for him.
 
 Once again, everything was back to square one.
 
@@ -354,7 +354,7 @@ She hadn’t told him to leave it to her, nor promised she would definitely save
 
 What Heinkel had been unable to let go of for twenty years now, understood by no one and mocked as a fool again and again—the girl before him had affirmed it as if it were the most natural thing in the world.
 
-He knew. That by now, everyone—even the Heinkel staring back from the mirror—had kept thinking, somewhere in the back of their minds, that maybe it was impossible.
+He knew. That by now, everyone—even the Heinkel staring back from the mirror—kept thinking, somewhere in the back of their minds, that maybe it was impossible.
 
 “Heinkel-sama, please lead the way. No, House Astrea is famous enough that I have a fair idea where it is, of course, but barging in without a member of the household present feels rather awkward. Besides, things between Felt and me are a little complicated…”
 

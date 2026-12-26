@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch086_jp.md",
   "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
   "final_path": "final_chapters/arc_7/arc07_ch086_final.md",
-  "output_sha256": "8f04989361d86212b83d7c68d4fcce276392e8d7408a7e8624cc03d17241794d",
+  "output_sha256": "aeb229d74eeef75701a6182fadda28a1b2470b475ff0c7d6e4170d2e1b34a4dd",
   "reference_sha256": "f7e1aaa275b745440ae2d8d27ae9c164a53e672e1d0455202366f4df29d1e337",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -148,6 +148,23 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "962444145509b4ee5bc93b916c67d58afede2d860c3cfec8def9671222671760"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8f04989361d86212b83d7c68d4fcce276392e8d7408a7e8624cc03d17241794d",
+      "output_sha256": "aeb229d74eeef75701a6182fadda28a1b2470b475ff0c7d6e4170d2e1b34a4dd",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        84
+      ],
+      "findings": [
+        "In \"every last soldier so cowardly he wanted to cover his eye\", \"he\" reads as the soldier, when it is Izmail who wants to cover his eye at the sight."
+      ],
+      "prior_receipt_sha256": "9891b209eab30e50862c0e32c758df50926fb621ffb09af8f92c49d2838a2626"
     }
   ]
 }

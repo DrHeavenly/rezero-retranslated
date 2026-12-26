@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch027_jp.md",
   "source_sha256": "0b3c74a8601b230fcb8f45a47fb658cf51992c80f8b2c0f43a1e8405dcb99898",
   "final_path": "final_chapters/arc_10/arc10_ch027_final.md",
-  "output_sha256": "9510874eb4ff04a8a74bcd514e1bb066a65d198811af3f2cafec04818eef2249",
+  "output_sha256": "4eb7aeff17be1385b86f7d4cbc735b3569565edba11f91318c962a4a9119a0e1",
   "reference_sha256": "b3efff3f27ff9a7726488cb0a3b1b72eb176ceb179ed2ab9c239434ee8c7e97c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -106,6 +106,23 @@
         "剣気 is sword aura"
       ],
       "prior_receipt_sha256": "5759bb9d49915b17cd4e115921126c83f8f6e996f5e78318ce9deee3914cac83"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9510874eb4ff04a8a74bcd514e1bb066a65d198811af3f2cafec04818eef2249",
+      "output_sha256": "4eb7aeff17be1385b86f7d4cbc735b3569565edba11f91318c962a4a9119a0e1",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        26
+      ],
+      "findings": [
+        "\"Sketched from her own eyes and footsteps across the sections\" is unidiomatic; 自分の足と目で書き留めた means she walked the areas and recorded what she saw herself."
+      ],
+      "prior_receipt_sha256": "39160bbeb0997a53105a7b353990d1c86f0b8ee9ea48ea4a1ec43c20f6927de9"
     }
   ]
 }

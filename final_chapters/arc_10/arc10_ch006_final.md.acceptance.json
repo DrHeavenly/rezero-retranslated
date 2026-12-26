@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch006_jp.md",
   "source_sha256": "bef521945e58dd7ddf55b83e3cc21483350c0127d24a733f653491c9ee99eedc",
   "final_path": "final_chapters/arc_10/arc10_ch006_final.md",
-  "output_sha256": "963024d28a6148a62f32d0252a95a10c1e8addab7e49d27366ef0474f1a76b98",
+  "output_sha256": "752fb3dd61f70a4e66c886e76d120f4f7bd187c042404d7af77d8e329e62cba4",
   "reference_sha256": "e9f2f7f29b886e9385c39a48b19e09413cce8aac36f48f061638e89e522bfb08",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,6 +73,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "0d9be8c66d5473947e08f62f204120512d28aac337fe7edea8d5636b9749023a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "963024d28a6148a62f32d0252a95a10c1e8addab7e49d27366ef0474f1a76b98",
+      "output_sha256": "752fb3dd61f70a4e66c886e76d120f4f7bd187c042404d7af77d8e329e62cba4",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        164
+      ],
+      "findings": [
+        "\"marks that had been where I could see seemed to be gone\" stacks two verb phrases, so the reader stumbles at \"see seemed\" and has to reparse the sentence."
+      ],
+      "prior_receipt_sha256": "532163e8e745cb754ac50b2de3246df5eab7a30bbfe6a2931b2a1adcebd6c678"
     }
   ]
 }

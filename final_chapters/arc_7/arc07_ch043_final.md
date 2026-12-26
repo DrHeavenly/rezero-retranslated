@@ -416,7 +416,7 @@ Especially with barely two hours on the clock, a search party of six people, and
 
 “Wouldn’t go so far as to call it a grand strategy, buuut…”
 
-For round one, at least, Subaru had a very specific hunch he wanted to test right out of the gate.
+At the very least, there was something Subaru wanted to try.
 
 This was a preliminary test for their game of *hide-and-seek*—unintentionally, Subaru had the same aim as Olbart. He had an idea worth trying once to gauge how the old monster thought.
 

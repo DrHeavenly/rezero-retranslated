@@ -554,7 +554,7 @@ And Subaru could easily picture who had framed it that way, and how.
 
 Right away, Subaru realized this was a setup and a rumor spread by Abel himself.
 
-And he also realized it probably served as a justification for the civil war itself and as a way to search for Subaru after he had gone missing from Chaos Flame, rather than Abel messing with him.
+And he also realized that, rather than being Abel’s way of messing with him, it probably served as a justification for the civil war itself and as a way to search for Subaru after he had gone missing from Chaos Flame.
 
 Most likely, Abel had set all this up because he figured Subaru wasn’t dead. Though Subaru would never say out loud that Abel *believed* he wasn’t dead even if you pried his mouth open.
 
@@ -628,7 +628,7 @@ Most things could be handled with advance preparation. Truly unlucky, unforeseen
 
 And yet, an unforeseen accident had happened.
 
-A freak sideswipe of an accident where an invisible child had sprung out from a blind spot at that exact moment.
+It was an accident he had been dragged into through no fault of his own, as if a child he couldn’t see had sprung out from a blind spot at that exact moment.
 
 “If it’s ways to kill someone stronger than me, I’ve thought up plenty of those…”
 

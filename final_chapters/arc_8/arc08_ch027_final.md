@@ -186,7 +186,7 @@ Goz, one of the Empire’s nine First Generals, was unquestionably among the str
 
 The only reason it had not been overwhelmed completely was that the wicked dragon’s regenerative power outpaced the onslaught it endured. Shattered over and over, the wicked dragon kept restoring itself faster than the shinobi could kill it.
 
-Though merely not being killed already made for a more than bizarre enough sight.
+Though the mere fact that the shinobi himself was not being killed made for a sight more than bizarre enough.
 
 “Still, even if that wolfman dies he won’t be of any use, so that’s a shaaame.”
 
@@ -452,7 +452,7 @@ Namely—
 
 With a sideways glance, Serina poked fun at Berstetz’s earlier remark while agreeing with the theorists’ discussion.
 
-Berstetz shared the same opinion regarding the conclusion Anastasia and the others had reached. Furthermore, so long as the effect of Palladio’s magic eye persisted, assassins would be sent endlessly after those marked as targets.
+On the matter Anastasia and the others had raised, Berstetz was of the same opinion. Furthermore, so long as the effect of Palladio’s magic eye persisted, assassins would be sent endlessly after those marked as targets.
 
 However—
 

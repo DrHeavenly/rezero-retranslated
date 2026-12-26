@@ -162,7 +162,7 @@ Serina’s eyes widened as Roswaal brought his hands together before his chest a
 
 Flickering across her eyes were surprise, exasperation, and some curiosity. In the sense that he had piqued her interest, his proposal hadn’t missed the mark entirely.
 
-Taking that as his opening, Roswaal set about coming to terms with her.
+Taking that as his opening, Roswaal set about hammering out the terms of his relationship with her.
 
 “You call that settling things amicably, yet that only applies inside this room. Follow your invitation through and it amounts to an invitation to join a civil war. His Excellency the Emperor has confirmed my right to my lands, so what could I possibly gain by stirring up trouble for its own sake—”
 
@@ -372,7 +372,7 @@ Keeping that fact in mind, Roswaal thoughtfully folded his arms. Beside him, Ser
 
 “Roswaal-sama, what of the fortified city?”
 
-“Geographically speaking, Emilia-sama’s group advancing from the east is closer to it. Since the same rumor will surely reach their ears as well, if they can link up with him there, they will do so. Frustrating though waiting here must be for you, of course.”
+“Geographically speaking, Emilia-sama’s group advancing from the east is closer to it. Since the same rumor will surely reach their ears as well, if they can link up with him there, they will do so. Of course, that must be frustrating for you.”
 
 “…No.”
 

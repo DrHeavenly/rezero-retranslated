@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch017_jp.md",
   "source_sha256": "a8173077b3ef39ed655c34129690e25743c0f4ff9e52bfd8bde1e6d84dd85fa8",
   "final_path": "final_chapters/arc_8/arc08_ch017_final.md",
-  "output_sha256": "e3f43a93cdb64853de40fcf6306f33e262be3c022450733d41150bfcae5489ff",
+  "output_sha256": "0210fdd76e6813bb25bd279161cf4ecdaf8419f994bb9e754ab9bea96c158e10",
   "reference_sha256": "cd914b863594fa941d2ac34a582c7b044801cf9525e6d32dcc9623a80757ed58",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -111,6 +111,25 @@
         "バルグレン is “Valgren”"
       ],
       "prior_receipt_sha256": "a729e918c27549a8af95816496aae95deec9846159fc9bc64abb833fa8ffc99a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e3f43a93cdb64853de40fcf6306f33e262be3c022450733d41150bfcae5489ff",
+      "output_sha256": "0210fdd76e6813bb25bd279161cf4ecdaf8419f994bb9e754ab9bea96c158e10",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        195,
+        227
+      ],
+      "findings": [
+        "'Except lately, perhaps, anything concerning Ram, I suppose' does not parse, and 'Except' obscures あとは, which simply adds Ram as a second cause.",
+        "大体 here opens a retort to Garfiel ('in the first place'), not a hedge, so 'For the most part' misreads it and clashes with 'about the same'."
+      ],
+      "prior_receipt_sha256": "d1186780fe22ec5615ea76ecc98c06a403c66f9a07731e2dda516840787f18b3"
     }
   ]
 }

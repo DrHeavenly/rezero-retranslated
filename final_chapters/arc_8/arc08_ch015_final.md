@@ -240,7 +240,7 @@ While Subaru could only tilt his head at that, the others in his group seemed to
 
 “Huh? Huh? Wait, you two have an idea who it…”
 
-“Is?” Subaru was just about to ask.
+…is, Subaru was just about to ask.
 
 “—Well now, after I went to all the trouble of flyin’ all the way out to the Empire, that’s a pretty heartless thing to say, isn’t it, Natsuki-kun?”
 

@@ -302,7 +302,7 @@ And that was not limited solely to Emilia, the silver-haired half-elf.
 
 “…Yes, I believe I understand that much. Still—”
 
-“Hmm. Still, what might you ask?”
+“Hmm. Still… what, might I ask?”
 
 “—Still, if that’s the case, why go to such lengths to bring me into the Royal Selection?”
 

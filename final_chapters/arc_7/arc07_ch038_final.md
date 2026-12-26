@@ -364,7 +364,7 @@ Having no idea what history the two of them shared, Subaru was left reeling. Rig
 
 Vincent cut in, and it looked as if he might put an end to that uncertainty.
 
-At the folded-armed fake Emperor’s question, Olbart replied with an “Ooh, sure is,”
+When the fake Emperor asked this with his arms folded, Olbart replied with an “Ooh, sure is,”
 
 “Must’ve been two or three years back, right around when Your Excellency first took the throne—remember how rebellions flared up all over the place at once?”
 
@@ -668,7 +668,7 @@ He wasn’t bleeding, and there was no sign that his heart had been pulled out w
 
 “Here we go, Natsumi-chan! Don’t bite your tongue, okay?!”
 
-As Subaru’s head spun in confusion, Medium belted out that warning and grabbed him by the scruff of his collar. Taking one giant stride across the shattered sill, she flung both of them out of the Crimson Lapis Castle without a second’s hesitation.
+As Subaru’s head spun in confusion, Medium belted out that warning and grabbed him by the scruff of his collar. Taking one giant stride across the shattered wall, she flung both of them out of the Crimson Lapis Castle without a second’s hesitation.
 
 Tangled together, Subaru and Medium shot out into the open blue sky, the sensation of rising from the jump vanishing in an instant, and a second later they were hurled into a downward arc.
 
@@ -676,9 +676,9 @@ Tangled together, Subaru and Medium shot out into the open blue sky, the sensati
 
 Letting out a high-pitched shriek, Subaru wrapped one arm tight around Medium and fumbled at his hip with the other. Snatching the familiar grip holstered at his waist, he readied his weapon in midair—his whip.
 
-Jumping out of a keep thirty meters up with zero plan would have been nothing more than suicide.
+Just jumping out with zero preparation would have been nothing more than suicide.
 
-He hadn’t been able to give them much of a chance of winning to begin with, but Yorna’s provocation, the declaration of war to Vincent, and then the clashes with Kafma and Olbart had been one gamble after another.
+He hadn’t been able to give them much of a chance of winning to begin with, but Yorna’s provocation, the declaration of war on Vincent, and then the clashes with Kafma and Olbart had been one gamble after another.
 
 They had barely managed to pull off every one of them. All he could do was believe they would pull off this very last one, too.
 
@@ -714,7 +714,7 @@ Just as Subaru strained with all his strength, Al’s and Medium’s voices over
 
 Before Subaru could find out what they were reacting to, the load on his right arm vanished. —No, to be precise, the load hadn’t vanished. The beam his whip was hooked around had been snapped in two.
 
-Smashed apart by a massive surge of dark-green thorns erupting from the shattered wall of the keep above.
+Smashed apart by a massive surge of thorns erupting from the shattered wall of the keep above.
 
 “Uh, aaaaaaaaah—?!”
 

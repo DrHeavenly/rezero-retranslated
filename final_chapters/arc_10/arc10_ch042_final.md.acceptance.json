@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch042_jp.md",
   "source_sha256": "e81cbfc27af9c89e84f50ca93ecba8cca89d8b25c96df537af023c16d18d15df",
   "final_path": "final_chapters/arc_10/arc10_ch042_final.md",
-  "output_sha256": "77fdc881ddfe5f19e3162e210ea21f9f849a93d2b36eae8f4d0444236e978a65",
+  "output_sha256": "bd98d5c61f9c64f5ad8d31be0168aec596e175f03c63772b6e7293a93900389c",
   "reference_sha256": "74b36890e8d069c29a3fb86c72b56067b0b641c6210b399d9707e85219189972",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -78,6 +78,25 @@
         "review fix"
       ],
       "prior_receipt_sha256": "77149cec824893dcfd2087f8adf178eaa83c15d88f6a486a728863d7c5fbf0cd"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "77fdc881ddfe5f19e3162e210ea21f9f849a93d2b36eae8f4d0444236e978a65",
+      "output_sha256": "bd98d5c61f9c64f5ad8d31be0168aec596e175f03c63772b6e7293a93900389c",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        18,
+        26
+      ],
+      "findings": [
+        "\"Having that handed straight to her face\" is a garbled idiom; 真っ正直に伝えられる means being told it with complete frankness.",
+        "\"thinking that was just Felt taking out her frustration\" first reads as someone thinking that something else was Felt's venting, so the point that her uncharitable thought is itself the venting gets lost."
+      ],
+      "prior_receipt_sha256": "de677b11e82ee3f20f5beff51bad4a8afe90f70bd0dbd30e2de8cfdecbb609c1"
     }
   ]
 }

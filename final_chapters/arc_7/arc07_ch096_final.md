@@ -264,11 +264,11 @@ With those fair, noble women covering them, they pressed ahead. The women had ev
 
 Zikr glanced at the bare blade of the sword gripped tightly in his hand, and the corner of his mouth relaxed slightly.
 
-Right before sallying forth, the one who had blessed Zikr at the tent he visited was a girl who, while lovely, housed a presence in her eyes that inspired a sense of awe—before a gaze that looked as though she had lived through years beyond Zikr’s imagination, he had presumptuously begged a favor of her.
+Right before he sallied forth, Zikr had been blessed in the tent he visited by a girl who, while lovely, had a presence in her eyes that inspired a sense of awe—faced with a gaze that looked as though she had lived through years beyond his imagination, he had presumptuously begged a favor of her.
 
 He would not call it getting cold feet.
 
-Simply thinking of the role he had to fulfill, Zikr had desired a blessing. Feeling ready to rely even on superstition if it would raise their chances by the slightest fraction.
+It was just that, thinking of the role he had to fulfill, Zikr had desired a blessing. He had felt ready to rely even on superstition if it would raise their chances by the slightest fraction.
 
 “Second General Zikr! Please fall back! We are more than enough to handle things here!!”
 
@@ -390,7 +390,7 @@ Therefore—
 
 —In this decisive battle for the imperial capital, there were several things that had repainted the picture Abel had drawn.
 
-One was at the first apex, where Yorna Mishigure had gone. Priscilla had joined the battle there.
+One was the presence of Priscilla, who had joined the battle at the First Apex, where Yorna Mishigure had gone.
 
 One was Otto, who had used his Divine Protection and shown he could gather detailed information on the state of the battle.
 

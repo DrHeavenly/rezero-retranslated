@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch020_jp.md",
   "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
   "final_path": "final_chapters/arc_8/arc08_ch020_final.md",
-  "output_sha256": "e55e06e127a1210b5563ee2fb6749456ef9d7f66ce5c3a7ef95331af0866f645",
+  "output_sha256": "b36e49b8fd7b2b7e09a6e16d8360b2796172edeb0a358586861dd61e5cc74a04",
   "reference_sha256": "9fc7a84ce18d3559310fd064cbe535e4bd1ec219e1e7beb123c44a532be42462",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -136,6 +136,25 @@
         "信じるべき要因があると思えなかった means he could see no reason to believe what followed, but the English says he had no choice but to see one, reversing the meaning."
       ],
       "prior_receipt_sha256": "bc3967ea31f41b45547c30e3e05f52253451d4b4b12af01d80d05ee45dea474a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e55e06e127a1210b5563ee2fb6749456ef9d7f66ce5c3a7ef95331af0866f645",
+      "output_sha256": "b36e49b8fd7b2b7e09a6e16d8360b2796172edeb0a358586861dd61e5cc74a04",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        205,
+        210
+      ],
+      "findings": [
+        "\"made everything make complete sense\" stacks \"made… make\" after a long gerund subject, so a reader stumbles.",
+        "The useful thing is あれら, the people kept at his side, but the English calls it \"it\" and then switches to \"them\", so \"it\" has no clear referent."
+      ],
+      "prior_receipt_sha256": "f0e46a64e9070673de6cc06268b46ac5741928aac98df908d66be2041b02ef4f"
     }
   ]
 }

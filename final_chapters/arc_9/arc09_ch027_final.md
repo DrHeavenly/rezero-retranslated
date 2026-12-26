@@ -294,7 +294,7 @@ And to a crushed Heinkel who had lost all hope, Aldebaran had extended a hand.
 
 If he cooperated, in exchange for making an enemy of the world, he could obtain Dragon’s Blood. —To Heinkel, it had been an offer far too sweet to resist.
 
-Losing a hope that had drawn right before his eyes, one that should have been his, was agony. —And having the light of hope snuffed out one step from the goal was happening to Heinkel for the second time.
+Losing a hope that had drawn so near, one that should have been his, was agony. —And having the light of hope snuffed out one step from the goal was happening to Heinkel for the second time.
 
 That helplessness from the first time, when his own foolish blunder had let the chance slip away, was hard to forget.
 

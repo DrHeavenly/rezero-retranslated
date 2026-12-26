@@ -352,7 +352,7 @@ Impact and cries of pain burst between them, and the two began furiously trading
 
 “—Hk!”
 
-Gauntlets and carapace met as the two men traded armored punches. But Kafma’s boast a moment ago had been no lie. Within arm’s reach was Garfiel’s domain, and he could not afford to be overpowered here.
+Gauntlets and carapace met as the two men traded armored punches. But Garfiel’s boast a moment ago had been no lie. Within arm’s reach was his domain, and he could not afford to be overpowered here.
 
 “Gah, aaahhhhhhh!!”
 

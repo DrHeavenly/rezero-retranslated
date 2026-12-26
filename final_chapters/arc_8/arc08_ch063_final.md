@@ -18,7 +18,7 @@ The very same thing had happened in the turning of Eugard and Iris’s stars, to
 
 “I’m a total amateur at using this blade, but still, having just one swing drain a huge chunk of my energy is a bit much. Feels pretty rough, honestly.”
 
-So grumbled the jet-black wolfman, the thorns that were the mark of the curse lodged in his chest, the Fiend Sword clad in ominous power swung clean through—Halibel.
+So grumbled the jet-black wolfman who had just swung the Fiend Sword, clad in ominous power, with the thorns that were the mark of the curse lodged in his chest—Halibel.
 
 That expression reminded Eugard of a wolfman he had known—one who bore no resemblance to Halibel beyond sharing the same race.
 

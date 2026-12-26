@@ -184,7 +184,7 @@ Folding his four burly arms, the large man with the fearsome countenance—Gusta
 
 “Oops, my pardon—we were talking about Anya. —Same as ever, she’s having a rough time balancing her heart and body. She took in a spirit so massive it looked ready to burst her slender frame as it was. Keeping her heart steady is essential to bringing it under control, and yet the Younger Princess who was her anchor passed away, so oh dear, oh dear.”
 
-“Her grief and hardship are more than easy to imagine. Even so, the role only you can fulfill bears upon the very survival of the Empire. Not merely this officer, but every citizen of the Empire places their hopes in you.”
+“Her grief and hardship are beyond imagining. Even so, the role only you can fulfill bears upon the very survival of the Empire. Not merely this officer, but every citizen of the Empire places their hopes in you.”
 
 “What on earth are you saying? Oh, come now, Gustav-san.”
 
@@ -264,7 +264,7 @@ Of course, there had surely been some among them who were furious and unwilling 
 
 “Uah-uh…”
 
-Beatrice holding her hands over him, and crouching on the opposite side, Spica peering worriedly at Subaru, who lay limp with his face swollen.
+Beatrice held her hands over him, while Spica, crouching on the opposite side, peered worriedly at Subaru, who lay limp with his face swollen.
 
 Anyone who could see those girls like that, and see Subaru throwing himself so painfully into atonement, and feel nothing at all would never have belonged to the Pleiades Battalion in the first place.
 

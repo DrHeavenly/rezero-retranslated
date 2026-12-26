@@ -128,7 +128,7 @@ From the very beginning, the scales had never been balanced.
 
 She reminded herself anew of what she had been brought into being to do. What was demanded of her was the second coming of the Witch of Greed, and that was guaranteed to be accomplished.
 
-Her current self as Sphinx overwritten, into the Witch of Greed, Echidna—
+She would overwrite her current self as Sphinx, and become the Witch of Greed, Echidna—
 
 “—Retreat required.”
 

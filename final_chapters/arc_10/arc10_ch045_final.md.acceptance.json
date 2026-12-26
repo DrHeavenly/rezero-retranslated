@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch045_jp.md",
   "source_sha256": "2afc7f5ed0052abce33d23593c5535f6e88d659adf0b3f513483d995f8558293",
   "final_path": "final_chapters/arc_10/arc10_ch045_final.md",
-  "output_sha256": "069a4118a73e9ed50b0f087450684197254837a87be70e9929429a010953de13",
+  "output_sha256": "4e01c9b2f0bfba9bdb60cf471ad050af8dfddae920280f0e9d01b30c906b688b",
   "reference_sha256": "5f59c1e5bc7171efea7469e99f32fe78cbf21b87c64e79d1c43da778e24cea73",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,23 @@
         "The Japanese names only Beatrice and Ferris followed by たち (\"and the others\"), so naming Russell is an addition."
       ],
       "prior_receipt_sha256": "683921e16c79287a0f352ffda5ba7a120d4f57def8fe300204ee75fdd21c7df3"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "069a4118a73e9ed50b0f087450684197254837a87be70e9929429a010953de13",
+      "output_sha256": "4e01c9b2f0bfba9bdb60cf471ad050af8dfddae920280f0e9d01b30c906b688b",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        69
+      ],
+      "findings": [
+        "それに adds a further observation (\"besides\"), but \"Even so\" turns it into a contrast that the Japanese does not make, and it then clashes with the real contrast in \"Still\"."
+      ],
+      "prior_receipt_sha256": "f22d63ac7f88e36e000ed3b5bfff5a4480460888a282fee1fd0523ace866824b"
     }
   ]
 }

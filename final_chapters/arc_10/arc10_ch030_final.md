@@ -100,7 +100,7 @@ Subaru patted the head of Beatrice, who was pouting with the face of a girl at t
 
 “Pardon me for interrupting your pleasant chat. Now then, let us discuss our course of action going forward.”
 
-Speaking as he took a teacup from White Sheep, Russell stepped into the hall. Subaru nudged the ribs of Lachins, who trailed behind him looking thoroughly worn out, with a quick “Hey.”
+Russell said this as he accepted a teacup from White Sheep. Subaru nudged the ribs of Lachins, who trailed behind him looking thoroughly worn out, with a quick “Hey.”
 
 “What were you guys talking about? Cooking up another scheme together, nice and chummy?”
 
@@ -274,7 +274,7 @@ At Subaru’s question, Russell narrowed his eyes slightly.
 
 “Huh…?”
 
-Hearing the word that came out of his mouth, Subaru’s eyes went wide and his breath caught.
+At the word that had just popped out, Subaru’s eyes went wide and his breath caught.
 
 Ignoring Subaru’s reaction, Russell gave a nod—
 
@@ -478,7 +478,7 @@ Hearing it, Subaru blinked rapidly and held up a single finger with a “Say tha
 
 “————”
 
-At Beatrice’s bold declaration, crisply raising a finger to match his own, Subaru was hit with a double shock and fell silent for a long moment.
+At the bold declaration from Beatrice, who had crisply raised a finger to match his own, Subaru was hit with a double shock and fell silent for a long moment.
 
 As you well know, Flugel’s Great Tree had been snapped in half. Since that was arguably Subaru’s own handiwork, they’d definitely need to check whether the port was still alive.
 
@@ -486,4 +486,4 @@ And as for the other shock—
 
 “‘Kugelschreiber’ means ‘ballpoint pen’ in German, you know.”
 
-It was an exasperated retort aimed at Beatrice’s family home, named by who knew whom, with who knew what in mind.
+It was an exasperated retort aimed at Beatrice’s family home, with no telling who had named it that or what they had been thinking.

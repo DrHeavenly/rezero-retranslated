@@ -240,7 +240,7 @@ He’d tried as hard as he could to keep it off his face. But it was no use afte
 
 “You really are Roswaal’s friend after all, I suppose.”
 
-“For now, I shall gladly accept that assessment.”
+“For now, I shall resign myself to swallowing that assessment.”
 
 Beatrice spat the words out bitterly, but Russell didn’t so much as change expression.
 
@@ -298,7 +298,7 @@ Unable to fathom Subaru’s intent, Russell narrowed his eyes at Beatrice’s ai
 
 —Russell placed the size and fluctuation of value, as read by his Divine Protection of Appraisal, at the very core of his judgment.
 
-Given that he’d pinpointed the entrance to Castle Kugelschreiber where the Beloved Children struck by a sudden crash in its value, and applied the same power to selecting operations and options, its accuracy had to be high. The mere fact that he’d gone toe-to-toe with Capella—just about the worst possible foe in an intelligence war—proved that much.
+Given that he’d used a sudden crash in value to pinpoint the entrance to Castle Kugelschreiber where the Beloved Children struck, and applied the same power to selecting operations and options, its accuracy had to be high. The mere fact that he’d gone toe-to-toe with Capella—just about the worst possible foe in an intelligence war—proved that much.
 
 Yet for that exact reason, Russell shouldn’t be able to lie to his own Divine Protection.
 

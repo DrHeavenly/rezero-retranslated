@@ -358,7 +358,7 @@ Yet Wilhelm showed no fear of that. Why? —Because during his single fall throu
 
 It was a fearsome feat of battle, one that united abnormally superb combat instincts and powers of observation with the resolve to stake his life without hesitation on what his own eyes had verified.
 
-Watching the Sword Devil plunge fearlessly into her storm of silver threads as she fluttered upward, Yae decided she had no choice and reached for her trump card—
+Fluttering through the air as she met the Sword Devil, who plunged fearlessly into her storm of silver threads, Yae decided she had no choice and reached for her trump card—
 
 “—Hup, yah!”
 

@@ -340,7 +340,7 @@ Hearing Ezzo greet him so warmly, Subaru assumed Garfiel would be glad to run in
 
 ***
 
-“—I see. I had not heard the full details, so Priscilla Barielle-sama has…”
+“—I see. I had not heard the full details, but to think that Priscilla Barielle-sama has…”
 
 Upon hearing the news of Priscilla’s death, Ezzo bowed his head in a silent, quiet prayer.
 

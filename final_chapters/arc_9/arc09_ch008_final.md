@@ -418,7 +418,7 @@ A sense of mission welling up at a simmer—that was the proof of the resolve no
 
 Saying so, Meili hopped lightly down from the driver’s seat onto the sand and spread both arms wide with her back to the huge, huge doors that formed the tower’s entrance.
 
-The eastern edge of the Augria Sand Dunes—they had made it there, getting all too easily through the journey to the Pleiades Watchtower, which even the Sword Saint had never managed to reach, giving up on the crossing.
+The eastern edge of the Augria Sand Dunes—they had made it there, all too easily completing the journey to the Pleiades Watchtower, which even the Sword Saint had never managed to reach, having given up on the crossing.
 
 “Rawr…”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch032_jp.md",
   "source_sha256": "625db27b93340b3d9d618ef13b712b5e728141a0487427e2bd86031ec0c1a2ff",
   "final_path": "final_chapters/arc_10/arc10_ch032_final.md",
-  "output_sha256": "0a488d39e2ee47dbfbc99e71091ba80178d9310dde46f7f904cc8a2a1874e13b",
+  "output_sha256": "a622a4d0d14144a940bcd91e62d5c10b0bcd45937e8dc047ab6f0eedc1e4486f",
   "reference_sha256": "600e9174a312a783f736c56c0bc946becf266efb8dd97fd9e5bc344d11746a16",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -90,6 +90,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "21507af34a8cecc75b0aeab816531e3d38f5687a8aefe783b93ee57ba7120b5d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0a488d39e2ee47dbfbc99e71091ba80178d9310dde46f7f904cc8a2a1874e13b",
+      "output_sha256": "a622a4d0d14144a940bcd91e62d5c10b0bcd45937e8dc047ab6f0eedc1e4486f",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        181
+      ],
+      "findings": [
+        "\"Reclaiming\" says Beatrice once had the gift and is getting it back, but 四百年越しのプレゼントを手に取る only says she is about to take hold of a present four hundred years in coming."
+      ],
+      "prior_receipt_sha256": "71fe46b8a1a9bfb833eb54d0564fce30dd07b23486d4680bd9bf68586e9df4b1"
     }
   ]
 }

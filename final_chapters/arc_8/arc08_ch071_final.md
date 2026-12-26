@@ -334,9 +334,9 @@ An impossible absurdity begins to overturn the Witch Sphinx’s final scheme.
 
 “—Every possible preparation—”
 
-She was supposed to have made it. Yet it is being overturned, one piece after another.
+She had made them all, or so she had believed. Yet they are being overturned, one after another.
 
-Having achieved the desired result—the supreme imperative of fulfilling her purpose of creation—the unmistakable sense of accomplishment had scarcely filled her chest before the situation was twisted out of shape again and again.
+She had achieved the desired result—the supreme imperative of fulfilling her purpose of creation—but the unmistakable sense of accomplishment had scarcely filled her chest before the situation was twisted out of shape again and again.
 
 What is standing in the way of Sphinx, of the Great Disaster?
 
@@ -520,7 +520,7 @@ Bolstered as well by Roswaal’s words—for some reason just as certain as Beat
 
 In the first place, the very fact that the Witch—who should have been burned by Abel’s Yang Sword—had survived by changing form was the ultimate counter to the Yang Sword and *Star-Eating*.
 
-He had to keep figuring out how to beat that in view, too.
+He had to keep in view a way to beat that, too.
 
 Still, for now—
 

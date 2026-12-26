@@ -98,7 +98,7 @@ The difference was that this dog was also a wolf with monstrous power.
 
 Thinking about it like that made Todd chuckle wryly at himself.
 
-“Todd, are you tired? After all?”
+“Todd, are you tired? You are, aren’t you?”
 
 “If I’m tired at all, it’s just travel fatigue from being on the move nonstop. You’re a real hard worker, pal. Makes total sense why His Excellency the Emperor and the Chancellor value you so much.”
 
@@ -390,7 +390,7 @@ Faced with Todd’s flat certainty, unable to string together another word, the 
 
 Scraping the bits of flesh and blood stuck to his axe blade off with a finger, Todd let out a long sigh.
 
-Traveling from region to region alongside Arakiya to crush the buds of rebellion like this, what stood in their way every single time was the specter of the “Crown Prince.”
+He had been traveling from region to region alongside Arakiya to crush the buds of rebellion like this, but what stood in their way every single time was the specter of the “Crown Prince.”
 
 Vincent Vollachia’s illegitimate child, the only possible source of legitimacy for the rebellions that had broken out across the Empire—just how many people out there were claiming to be that illegitimate child as they plotted rebellion?
 

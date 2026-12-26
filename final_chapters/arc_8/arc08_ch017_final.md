@@ -388,7 +388,7 @@ From that brief contact with the corpse, Beatrice had gained some kind of certai
 
 “Hey, I don’t get a damn word of that! Explain it so even Emilia-sama could follow!”
 
-“For the most part, Emilia and Garfiel’s levels of comprehension are about the same, in fact. —I have figured out how the bodies of these zombies are put together, the mechanism behind their structure, I suppose.”
+“In the first place, Emilia and Garfiel’s levels of comprehension are about the same, in fact. —I have figured out how the bodies of these zombies are put together, the mechanism behind their structure, I suppose.”
 
 “Yeah, an’ I’m askin’ what the hell that mechanism is!”
 
@@ -452,7 +452,7 @@ Beatrice fixed her gaze on Roswaal, waited until his eyes met hers, and spoke.
 
 “…Am I really that easy to read?”
 
-“Just about the only thing that could shake you that badly would be something to do with Mother, in fact. Except lately, perhaps, anything concerning Ram, I suppose.”
+“Just about the only thing that could shake you that badly would be something to do with Mother, in fact. Other than that, lately, it would be something concerning Ram, I suppose.”
 
 “I am quite confident I would be thrown into turmoil if something happened to you as well, you know.”
 

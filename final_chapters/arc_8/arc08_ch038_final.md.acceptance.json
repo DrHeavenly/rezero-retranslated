@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch038_jp.md",
   "source_sha256": "af148cf4e9a4ba693f653a68c15d142225817fa4920f9ba18a6734fd829bbc66",
   "final_path": "final_chapters/arc_8/arc08_ch038_final.md",
-  "output_sha256": "84a411f8401c3ad9503bd155941418850c354d74e808511a6bd25722b319e62d",
+  "output_sha256": "e0417ff76bb8e20cad73e574b8ea0003ebf8a7883964763b1b64131d72405485",
   "reference_sha256": "910ca567d07404945c862eff7651d9e82abf5b6825e34794638019cdd0679d17",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -159,6 +159,23 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "0aad9dd507b25b48330995d36ec3379af68c795f5369f7a204be4a7111bc3c78"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "84a411f8401c3ad9503bd155941418850c354d74e808511a6bd25722b319e62d",
+      "output_sha256": "e0417ff76bb8e20cad73e574b8ea0003ebf8a7883964763b1b64131d72405485",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        63
+      ],
+      "findings": [
+        "The dash cuts the subject \"a carefree journey for two middle-aged men\" off from its verb \"was hardly in the cards\", so the sentence reads as broken and the setup-then-reversal of とはいかない is lost."
+      ],
+      "prior_receipt_sha256": "398cc6cf1cff653242502d16b6852f4c07ab5dea2e653e58bcd7689f4923a473"
     }
   ]
 }

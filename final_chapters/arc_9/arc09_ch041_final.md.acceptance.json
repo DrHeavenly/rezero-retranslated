@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch041_jp.md",
   "source_sha256": "73b9dd71ba3e93dfcde40be44745666a01b7c688f38f7bd1b1c5287aeeee5564",
   "final_path": "final_chapters/arc_9/arc09_ch041_final.md",
-  "output_sha256": "0650b7599f846765e5cdba25e02cc2e96d19de0be389f63e33a226a2fdc29285",
+  "output_sha256": "947f81c1f637fea727370ae93331706ae6e00f9536ae07f3290234853ce1db2b",
   "reference_sha256": "fb067a7b4eda5f3880665f8209e3c760dc452c7733d3b858b7bf3aaf550630d3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -113,6 +113,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "340a37b2b573ef55ad1b5f6633238713730e2b08a226fc67d0de892874b2c27b"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0650b7599f846765e5cdba25e02cc2e96d19de0be389f63e33a226a2fdc29285",
+      "output_sha256": "947f81c1f637fea727370ae93331706ae6e00f9536ae07f3290234853ce1db2b",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        95
+      ],
+      "findings": [
+        "\"There were all the people who were here with them—there because\" piles up there/here/there, so the reader stumbles over where the people are and what \"there because\" refers to."
+      ],
+      "prior_receipt_sha256": "d7cc93b5f4ffd54496105df215ef760685f36daa3d034a0959ad326b719eeade"
     }
   ]
 }

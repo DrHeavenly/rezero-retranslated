@@ -252,7 +252,7 @@ Instead of leaving it at that, however, Abel continued.
 
 “So far as my judgment extends, yes. Whether my word merits your trust is for you to decide.”
 
-Flatly dismissing Subaru’s initial suspect, Abel offered that verdict.
+Flatly dismissing the suspicion Subaru had harbored just a moment before, Abel offered that verdict.
 
 The grounds for ruling her out, however, seemed to reside entirely in Abel’s own head. Told he could believe it or not, as he pleased, Subaru pulled his mouth into a sour frown.
 
@@ -270,7 +270,7 @@ The name that left Abel’s lips was that of the fake Emperor’s companion whom
 
 The man had been granted the third-highest title among the First Generals, who were hailed as the strongest in the Empire. Of course Subaru had expected him to have skills that couldn’t be taken lightly, and yet—
 
-“I never imagined he was the kind of walking mystery box who could pull off a nonsensical stunt like this…”
+“I never imagined he was the kind of human oddity who could pull off a nonsensical stunt like this…”
 
 “Even I cannot fathom the depths of that man’s abilities. However, one cannot deny what has occurred. …Mind you, if this were merely a matter of disguising your outward appearance, there would be other possibilities besides Olbart.”
 
@@ -426,7 +426,7 @@ Abel looked back at Taritta, who had drawn a sharp breath, and warned her that h
 
 “—Hk.”
 
-Coming right on the heels of that conversation, every pair of eyes in the room snapped toward the front door in instant tension.
+Given what they had just been discussing, everyone tensed and turned their attention toward the front door.
 
 Subaru went rigid too. Was this the first sign of contact from Olbart, the man who’d brought about their *infantilization*? However—
 
@@ -460,7 +460,7 @@ Giving a neat, formal bow as she stepped across the threshold was indeed the you
 
 Dressed in a kimono as she had been yesterday, the young girl stepped into the sitting room, met the gazes of the people waiting inside, and paused in her tracks.
 
-What the largely expressionless girl made of a room suddenly packed with children was impossible to read. Though it was worth noting that the person her eyes lingered on longest of all was the shady grown man sitting on the sofa in an *oni mask*.
+What the largely expressionless girl made of a room suddenly packed with children was impossible to read. Though it was worth noting that the person her eyes lingered on longest of all was the shady man in the *oni mask*.
 
 At any rate, the girl swept her gaze around the sitting room.
 

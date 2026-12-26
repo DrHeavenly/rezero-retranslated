@@ -192,7 +192,7 @@ Tools he had propped up had been knocked over, and packages he had arranged had 
 
 It did look exactly like something a kid would do, though.
 
-“Yeah, definitely deliberate harassment…”
+“Well, it’s probably just plain harassment…”
 
 As for who’d messed up the tent he’d just put in order, it was far more likely that someone in camp was harassing him or trying to sabotage his work than that Louis had been up to anything behind his back.
 
@@ -200,7 +200,7 @@ In an imperial army camp, of course, Subaru had to cross paths with plenty of so
 
 Just as Todd himself had warned him, an easygoing guy like Todd was the exception here, not the rule.
 
-“Still, compared to getting punched in the face out of nowhere or having a boot shoved down my throat, cleaning up a messy tent is a walk in the park.”
+“Still, it’s a whole lot better than getting punched in the face out of nowhere or having a boot shoved down my throat.”
 
 Maybe his standards for happiness and an ordinary day had sunk, but as long as he was spared that sort of painful welcome, the situation was easier to bear.
 
@@ -350,13 +350,13 @@ With that, Jamal drove home his claim that he’d done nothing to Subaru and wal
 
 Subaru said nothing to call him back. Raising a fuss over the beating now would only hand Jamal the confrontation he wanted.
 
-Waiting until Jamal’s broad back had disappeared completely around the tents, Subaru slowly pushed himself upright.
+Waiting until Jamal’s back had disappeared completely from view, Subaru pushed himself upright.
 
 “Ugh, damn it… that hurts… That bastard’s got the temperament of a spiteful woman. Everything he does is underhanded…”
 
 Clearly the man was nursing a massive grudge against Rem; in the end, he simply had a rotten disposition.
 
-In fact, knowing Jamal, his squad had probably been beaten by Rem on the riverbank because he had provoked her with that same overbearing attitude.
+In fact, knowing Jamal, the reason Rem had beaten him in the first place was probably that he had provoked her with that same overbearing attitude.
 
 Of course, it was possible Rem had struck first after jumping to conclusions, with no memories to go on, but…
 
@@ -386,7 +386,7 @@ Wiping the blood from the corner of his mouth, Subaru looked down at his left ha
 
 “Nope, first I’ve heard of it. An officer rank?”
 
-When Subaru shook his head, Todd held up a finger with a “Got it in one.”
+When Subaru shook his head, Todd held up a finger and nodded with a “Got it in one.”
 
 Todd explained that the Vollachian military had a system of ranks that included the title of *General*. They went up from foot soldier to superior private, Third General, Second General, and then—
 
@@ -476,9 +476,9 @@ Yet who on earth could condemn Rem’s hopes as rash? When she couldn’t rememb
 
 “—. You know the person I used to be. That much I can tell. There is no question about it.”
 
-As Subaru lowered his eyes, Rem’s quiet statement made him look up in surprise.
+Subaru had lowered his eyes. Rem was gazing at him as she said it, and her words took him by surprise.
 
-After shooting down nearly everything he had said since they woke up in that clearing, this was the closest Rem had come to meeting him halfway.
+After Rem had voiced nothing but negative opinions of Subaru up to this point, this was practically the first time she had moved to meet him halfway.
 
 For a heartbeat, hope flared bright in Subaru’s chest.
 
@@ -496,7 +496,7 @@ Louis’s indifference was one thing, but unfortunately, even if she had a prope
 
 “Hey, hey, what’s with the long faces? Sure is gloomy at this table!”
 
-Right as a heavy silence settled over the three of them, Todd strolled up with his tray and dropped onto the bench beside Subaru.
+Todd breezily cut in on the three of them at their meal, taking a seat beside Subaru.
 
 His timing could not have been better. Grateful for the rescue from the awkward silence, Subaru looked over at the orange-haired soldier with a relieved “Oh, Todd-san.”
 
@@ -530,7 +530,7 @@ Feeling Subaru’s shoulders slump beneath his arm, Todd gave him a light pat wi
 
 “Ah, right—you mentioned earlier that your fiancée’s waiting for you back home.”
 
-“Yep. She lives back in the imperial capital, see. Even leaving aside how tough this deployment is, we’ve been apart way too long already. Man, it’s a lonely business, lemme tell you. Right?”
+“Yep. She lives back in the imperial capital, see. There’s this mission I’ve gotta wrap up, sure, but we’ve been apart way too long to begin with. Man, it’s a lonely business, lemme tell you. Right?”
 
 “So you’re looking out for us because you’re lonely?”
 
@@ -698,7 +698,7 @@ Of course, the Witchbeast he remembered most vividly was the Red Scorpion.
 
 He’d always figured Witchbeasts were like monsters in a video game RPG, turning up no matter where in the world you went. Apparently that wasn’t how it worked.
 
-Come to think of it, back in his own world, lions and giraffes didn’t roam wild in every country on Earth either, so regional distribution made total sense once somebody pointed it out.
+Come to think of it, back in his own world, lions and giraffes didn’t roam wild in every country on Earth either, so in a sense, maybe it was only natural.
 
 “And that’s the first time I’ve ever heard Lugunica called ‘the great Witchbeast nation,’ too…”
 
@@ -714,7 +714,7 @@ Subaru was still thinking about what the future might hold for Meili, now that t
 
 Wondering what was the matter, Subaru followed her gesture to the table. Louis had cleaned her bowl and was breathing softly in her sleep.
 
-“It seems she has eaten her fill and fallen asleep. Much as it galls me to ask you, could I trouble you to carry her back to the tent?”
+“It seems she has eaten her fill and fallen asleep. Much as it galls me to ask you, could I trouble you to carry her?”
 
 “Do you really have to preface a simple favor with ‘much as it galls me’…?”
 
@@ -766,7 +766,7 @@ She’d singled out just those words, “the people we’re indebted to.” It w
 
 “That’s pushing me even further away! If you’ve got something on your mind, just tell me! Now it’s gonna bug me all day!”
 
-Because Subaru was matching his stride to Rem’s cane-supported steps, their pace across the campgrounds was slow. Perhaps tired of having him hover at her elbow, Rem let out a small sigh.
+Because Subaru was matching his stride to Rem’s, their progress was slow. Perhaps partly out of irritation at having him match her pace like that, Rem let out a small sigh.
 
 Then, realizing Subaru was not going to drop the subject, she gave a slow shake of her head.
 
@@ -786,11 +786,11 @@ Rem broke off. When Subaru prompted her, she hesitated a little, but the silence
 
 At Rem’s quiet words, Subaru’s breath caught in his throat.
 
-He opened his mouth to tell her she was imagining things—and then stopped as he replayed every conversation he had had with Todd since waking up in this camp.
+He started to shoot back, to ask her what she was talking about—and then found himself looking back over everything up to now.
 
 —Someone who makes no effort to ask the other person’s name. That was what Rem had said.
 
-Now that Rem pointed it out, she was completely right.
+Looking back with that in mind, he saw that it was certainly true.
 
 From the moment they met until now, Todd had not called Subaru by his name once. He had always called him *pal*. Naturally, he could hardly do otherwise if he did not know his name.
 
@@ -804,7 +804,7 @@ Even so—
 
 “That is all I have to say on the matter. Either way, we have no choice but to rely on them for now.”
 
-With that, Rem stepped past the frozen Subaru, leaning on her wooden cane as she continued slowly down the path between the tents.
+With that, Rem stepped past Subaru, who had stopped in his tracks, and went on ahead.
 
 Watching her move a little farther away with each step, Subaru found himself at a loss for words.
 
@@ -874,7 +874,7 @@ For a moment, he didn’t seem to know what to make of it, but…
 
 “Hm… Oh, did it bother you being called ‘pal’?”
 
-“Well, not bugged, exactly… I just realized I’d never properly introduced myself after you helped us out, and I thought maybe that was terribly rude of me.”
+“Well, it didn’t bother me, exactly… I just realized I’d never introduced myself, and I thought maybe I’d been terribly rude to you.”
 
 “Haha, you’re overthinking it. Natsuki Subaru, though, right? Got it, got it.”
 
@@ -926,7 +926,7 @@ Sniffing the air twice, Rem waved a hand at Subaru as though shooing off a bad s
 
 “…Todd-san?”
 
-Stepping back to the front of the tent, Todd swept the entrance flap wide open and beckoned for Subaru and Rem to step outside and see for themselves.
+As he spoke, Todd opened the entrance of Subaru and Rem’s tent and beckoned for them to come outside.
 
 Exchanging a puzzled glance with Rem, Subaru handed her the cane and went to the entrance.
 
@@ -1142,7 +1142,7 @@ Then this—the retribution that had come for Subaru—
 
 “—No! Wait! Please wait. Wait…”
 
-Right beside his ear, a desperate voice was begging him not to go.
+Right beside his ear, he could hear a desperate voice.
 
 He wanted to wait for her. He wanted to stop for her. He wanted to lead her by the hand and smile at her.
 

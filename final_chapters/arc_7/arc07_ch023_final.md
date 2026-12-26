@@ -174,7 +174,7 @@ Her hair in twin tails, Kuna gave Subaru and Taritta a listless look.
 
 The assessment was thoroughly unfair, but Subaru could afford to watch how things unfolded—unlike Taritta, who was shaking in shock at being called insane.
 
-Letting out a small sigh, Kuna shrugged:
+At these reactions from Subaru and the others, Kuna let out a small sigh:
 
 “…You can see the reason this plan couldn’t work is gone now, can’t you, Rem? Natsumi… that Subaru guy’s fine. Hell, he’s more womanly than the chieftain.”
 
@@ -196,7 +196,7 @@ Following Kuna’s gaze, Rem reluctantly looked the same way. Naturally, Subaru,
 
 In that instant, time froze for every soul in the hall.
 
-—Or more accurately, for every soul save the newcomer and Subaru, who had laid the groundwork for the makeup himself.
+—Or more accurately, for every soul save the newcomer and Subaru, who had done the newcomer’s makeup himself.
 
 “I left the final adjustments to you… and you pulled it off so well it’s almost infuriating.”
 
@@ -376,7 +376,7 @@ Of course, there was no way they could offer the merchants that advice—
 
 A stern man’s deep voice struck Subaru’s ears, interrupting his thoughts.
 
-Looking up, Subaru saw a burly, bald-headed guard beckoning them forward. The party approached, and Subaru bowed respectfully at its head:
+Looking up, Subaru saw a burly, bald-headed guard beckoning them forward. The party approached, and Subaru, at its head, bowed respectfully:
 
 “We are a humble troupe of traveling performers, good sir. We have drifted down from the north and made our way to your city.”
 
@@ -404,11 +404,11 @@ As acid tests for their disguises went, they could not have drawn a tougher judg
 
 Subaru struck a coy pose and smiled. The guard looked distinctly uncomfortable.
 
-The reason for his hesitation was probably that, as a member of the municipal gate watch, he knew imperial army regulars had retreated into the city from the burned forest camp. With Subaru’s breakout a few days ago on top of that, the soldiers were likely on an even tighter hair-trigger.
+The reason for his reaction was probably that the guards, too, knew that imperial soldiers had fled into the city after their camp was burned. With the commotion Subaru and the others had caused a few days ago on top of that, the imperial soldiers in the city were likely on higher alert, and the mood was tense.
 
 That was surely why the guard had hedged his words.
 
-Well then, he couldn’t pass up the chance to make use of that.
+Well then, Subaru couldn’t pass up the chance to make use of that.
 
 “…Oh dear, could it be that something unsettling is going on inside this city as well?”
 
@@ -428,7 +428,7 @@ But with the imperial army occupying city hall and handing down orders left and 
 
 “To top it off, those army bastards use ‘night patrols’ as an excuse to take over every tavern in town after sundown! They’re poor payers, too, driving the tavern keepers out of business. It’s a damn headache for all of us.”
 
-“Oh my, how awful for the townsfolk! I can only imagine how trying that must be for you, good sir. Truth be told, strictly between us… our troupe has suffered terribly at the hands of arrogant imperial soldiers along the road as well.”
+“Oh my, oh my, how awful! I can only imagine how trying that must be for you. Strictly between us… we, too, have suffered terribly at the hands of arrogant imperial soldiers.”
 
 “Wait, really? Even a lovely lady like yourself…?”
 
@@ -460,7 +460,7 @@ Seeing the man’s ears turn red with anger on her behalf, Subaru murmured a sof
 
 Her voice was quiet, but the passion in it burned hot.
 
-Blinking in surprise, the guard looked past Subaru at the four women lined up behind her.
+At that, surprise spread across the guard’s stern face. He looked past Subaru at the troupe of traveling performers lined up behind her.
 
 “…Just what kind of performances does your troupe put on, miss?”
 
@@ -516,7 +516,7 @@ And with that, Subaru led her waiting companions past the guard.
 
 Clutching his ear in a daze, the guard watched them go as the five of them strolled straight through the main gates of Guaral in broad daylight without a problem.
 
-Behind them, watching their figures disappear down the avenue, the gate guard let out a long, dreamy sigh:
+Behind them, watching their figures disappear down the avenue, the gate guard quietly let out a breath:
 
 “…Gonna get my work done quick today.”
 
@@ -544,7 +544,7 @@ For a brief beat, Flop widened his eyes at that answer before breaking into a wa
 
 “Hahaha! My little sister worrying? Perish the thought! Both in body and in spirit, that girl is tougher than boiled leather—I couldn’t picture her feeling down in the dumps if I tried!”
 
-While Flop’s hearty baritone laugh was a touch un-ladylike for Flora, Subaru could not argue with his assessment of Medium.
+While Flop’s cheerful laugh was hardly ladylike, Subaru felt the same way about Medium.
 
 Neither Flop nor Medium was easy to picture down in the dumps. The siblings must have helped one another weather all manner of storms together.
 
@@ -584,7 +584,7 @@ Taritta stared back at that answer in utter bewilderment: “Beau… tiful…?�
 
 Flora enthusiastically clasped Taritta’s hands and delivered that earnest compliment with a radiant smile.
 
-Taritta’s eyes went wide as saucers and her mouth opened and closed soundlessly. Watching her cheeks turn redder by the moment, Subaru covered her mouth with an “Oh my.”
+Taritta’s eyes went wide as saucers and her mouth opened and closed soundlessly. Watching her cheeks turn redder by the moment, Subaru put a hand to her own mouth with an “Oh my.”
 
 “Give the poor girl a break, would you. Taritta sticks especially close to the chieftain, so she’s barely ever been out of the forest. That’s why she’s got no resistance to this stuff.”
 
@@ -740,7 +740,7 @@ Flop was an excellent listener, always answering loudly and clearly. No wonder S
 
 Still, Flop was not the one Subaru really needed to address.
 
-“Are the two of you listening over there?! No slacking off behind closed doors!”
+“Are the two of you listening over there?! You mustn’t let your guard down!”
 
 “Whoa, stray fire coming our way.”
 
@@ -890,7 +890,7 @@ Four more soldiers stood behind Jamal. He seemed to be in charge of them. None o
 
 With his men still behind him, Jamal nodded to himself a couple of times, as if satisfied:
 
-“Well, well, a roomful of genuine beauties, just as advertised! When the staff officer came raving about a troupe of street performers, I figured he was exaggerating through his teeth, except…”
+“Well, well, a whole roomful of beauties. When I heard the staff officer’s story, I figured he was laying it on pretty damn thick, but…”
 
 “M-Mister Soldier, what business brings you to our humble room… *gh*!”
 
@@ -938,7 +938,7 @@ So this was what people meant by *ignorance is bliss*. Subaru was struck speechl
 
 “————”
 
-“Got thicker nerve than your friend over there, don’t you, princess? Hah, works for me.”
+“Got more nerve than your friend over there, don’t you, woman? Well, fine by me.”
 
 Even with his chin gripped in Jamal’s hand, Abel gazed back in icy silence. Oblivious to Subaru’s alarm and to the fact that he was committing disrespect of the highest order in the Empire, Jamal gave a satisfied snort.
 
@@ -972,7 +972,7 @@ Pleased by Flop’s brisk answer, Jamal let go of Abel’s face in one rough mov
 
 And then—
 
-“Alright, get yourselves dressed and packed on the double! My men and I are escorting you straight to city hall right now!”
+“Hurry up and get ready. We’re taking you to city hall.”
 
 “Eh?! I-if we have been invited, we can make our own way there…”
 
@@ -1080,7 +1080,7 @@ He glanced at the window. Unfortunately, it was fitted with fixed iron bars, and
 
 They probably were not being singled out for suspicion. Still, the idea of leaving anyone entirely unguarded did not enter into it. Perhaps that was how the Empire’s way of doing things showed itself.
 
-At worst, he considered calling off tonight’s operation, but—
+The thought crossed his mind that, if worst came to worst, they might have to reconsider going through with the operation at tonight’s banquet, but—
 
 “…Even if we managed to plead illness and miss the banquet, we could not dodge the invitations afterward, could we?”
 
@@ -1154,11 +1154,11 @@ That was the waiting sentry’s reply as Subaru stepped demurely out of the lava
 
 Seeing Subaru’s throat tremble on the spot, the young man chuckled and made a joke.
 
-It was the exact same figure of speech Jamal had used back at the inn. Coming from Jamal, it had been a lecherous joke to shrug off; coming from this man, it could not be ignored.
+It was the same joke Subaru had heard from Jamal back at the inn just a short while ago. Coming from Jamal, it had been mere lechery to shrug off; coming from this man, it could not be ignored.
 
 Because Subaru wanted to ask whether he really had no intention of eating him alive.
 
-“What’d you do to scare the lady, Todd?”
+“What, did you do something, Todd?”
 
 “Me? Give me a break, how could I have done anything to her? I’ve been flat on my back with a serious wound—only just got to where I can walk around again.”
 
@@ -1242,7 +1242,7 @@ He had never expected the sexual harassment from Jamal to prove useful here eith
 
 “—Aha, there you are! Hey, Todd, what the hell’re you doing wandering around out of bed?!”
 
-And speaking of the devil, a booming roar echoed down the third-floor corridor.
+Heedless of what Subaru was feeling, the angry roar echoed down the corridor.
 
 Stomping around the corner with heavy, irritable strides came Jamal himself. Clapping a hand to his forehead with an “Oops, busted,” Todd turned to face him.
 
@@ -1252,7 +1252,7 @@ Stomping around the corner with heavy, irritable strides came Jamal himself. Cla
 
 “Hey, hey, I trust you. You’re surprisingly thorough, so you do your job properly. But even if people take their work seriously, the ones who mess up will still mess up, right?”
 
-“Which is the exact definition of not trusting us, you bastard…!”
+“That’s exactly what not trusting me means, damn it…!”
 
 Jamal clicked his tongue at Todd’s response as Todd raised his hands and shrugged.
 
@@ -1284,7 +1284,7 @@ Either way—
 
 “Anyway, come on, let’s get moving. We can’t go to that banquet or whatever it is tonight anyway.”
 
-“Which is why working so hard to block the hidden passages is boring me to tears!”
+“Even so, I’m getting sick of working my ass off to block the hidden passages!”
 
 “Boring has nothing to do with it. Insurance, insurance. —That’s definitely where they’ll come from.”
 

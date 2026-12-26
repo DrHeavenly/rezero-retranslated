@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch052_jp.md",
   "source_sha256": "f4fcc4519b4fc5b1cace17df7a8ab8b2ddc91ab9045003a1f314a877cc7890d7",
   "final_path": "final_chapters/arc_8/arc08_ch052_final.md",
-  "output_sha256": "6843fd9ee89d80b28b9231dd9e1a67d5982dd3f5e1961fe89b232ab4a4de4911",
+  "output_sha256": "1824a6f622a29dbedd90df9aa30532e3907a0c17335a767b36cc4876af780217",
   "reference_sha256": "0bff21d2809625aee9f8af5de14e6cf27635f67073ac99b368a9ce70763b5194",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -84,6 +84,23 @@
         "屍人 is “corpse soldier”, not “undead” or “zombie”"
       ],
       "prior_receipt_sha256": "20da9f97ec8fab6cc943f5aad3739a4f3a2954387e5c1900a2275c9fcc3252c2"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6843fd9ee89d80b28b9231dd9e1a67d5982dd3f5e1961fe89b232ab4a4de4911",
+      "output_sha256": "1824a6f622a29dbedd90df9aa30532e3907a0c17335a767b36cc4876af780217",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        130
+      ],
+      "findings": [
+        "\"declared it brimming with confidence\" first reads as though \"it\" (love or the finger) is what brims with confidence, not Flop."
+      ],
+      "prior_receipt_sha256": "8f31d199780fb592eda925ece6002fe4412dff945fa804b05aea7ec1be9d9114"
     }
   ]
 }

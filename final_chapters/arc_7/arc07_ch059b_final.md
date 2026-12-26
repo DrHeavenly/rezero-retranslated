@@ -520,7 +520,7 @@ Once the old man was left alone with Rem inside the room, he gestured with a han
 
 Before Rem as she drew her chin in, the old man sat down in the chair with unhurried movements.
 
-Facing Rem squarely from across the table just like that, he stroked his own chin with his fingers,
+Now facing Rem squarely, he stroked his own chin with his fingers,
 
 “Have you heard nothing about this servant?”
 
@@ -750,7 +750,7 @@ Madelline had brought them here while Rem tended to the injured Flop. The place 
 
 It was the city where Abel had been driven from the throne, the city he had resolved he must take back.
 
-Gazing from afar at the Crystal Palace standing at the center of that city, Rem was now a captive. Touching the window that would not open and checking the feel of the glass with her fingertips, a thought suddenly crossed her mind.
+Gazing from afar at the Crystal Palace standing at the center of that city, Rem was now a captive. As she touched the window that would not open and checked the feel of the glass with her fingertips, a thought suddenly crossed her mind.
 
 “…That man…”
 

@@ -586,7 +586,7 @@ All the more so when, as Ezzo had said, the books weren’t just increasing ever
 
 At Subaru and Beatrice’s back-to-back words, Al quietly lowered his head. Watching his hanging right hand clench and unclench, Subaru sensed hesitation there.
 
-It was also the reaction Subaru had been expecting—to put it that way was too coldhearted, but he’d been doing something of the sort—and had wanted to draw out of Al.
+It was also the reaction Subaru had been hoping for—to put it that way was too coldhearted, but it was something of the sort—and had wanted to draw out of Al.
 
 Al had come to the Pleiades Watchtower intending to read Priscilla’s Tome of the Dead.
 

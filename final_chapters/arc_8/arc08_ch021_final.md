@@ -262,7 +262,7 @@ Picturing the one person those words pointed to, Subaru caught his breath.
 
 Yet before Subaru could press him on his true meaning, Abel, standing beside him, turned a cold gaze on Ubilluk and spoke.
 
-“If one of the lights you speak of is Groovy Gamlet, he is dead.”
+“As for Groovy Gamlet, one of the lights you spoke of, he is dead.”
 
 “Eh?”
 

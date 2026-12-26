@@ -258,7 +258,7 @@ She confirmed that once more—and suddenly, all strength drained from Madelline
 
 Limp, her four limbs dangling loosely, Madelline collapsed on the spot. Instinctively pulling her body close, Balleroy firmly supported a weight unimaginable from her petite build.
 
-Thus, he scooped up Madelline, who had lost consciousness—no, who had returned her consciousness.
+Thus, he scooped up Madelline, who had lost consciousness—no, who had sent her consciousness back.
 
 “————”
 
@@ -302,7 +302,7 @@ In that sense, even this trivial threat had possessed value in existing.
 
 Both in producing the result of once again impressing the might of Mezoreia, the Cloud Dragon, upon the Witch, and in granting the dragon itself an opportunity to reexamine the worth of its own existence—.
 
-“…Dam, mit.”
+“…Damn… it.”
 
 Abruptly, a voice rang out as if cursing this world, and the Cloud Dragon’s movements halted.
 
@@ -316,7 +316,7 @@ As the dragon slowly turned back toward where it had been, a heap of rubble coll
 
 Out from the street demolished by a single tail strike and the towering piles of wreckage that had once been buildings, what came crawling forth in tatters was a filthy human with red hair and blue eyes.
 
-The human judged a trivial threat, who had become precisely that.
+A human who had been judged a trivial threat, and who had proved to be precisely that.
 
 Going by the definition of “battle,” if that crawling thing were to draw the sword at its hip once more and point it this way, it would mean the curtain had not yet fallen on the “battle” thought to have ended.
 

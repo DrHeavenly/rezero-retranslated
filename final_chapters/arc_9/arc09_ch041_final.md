@@ -188,7 +188,7 @@ The Emilia camp was the kind of camp where everyone got furious as one against a
 
 At *Subaru*’s look of helplessness, Petra smiled mischievously and turned around. Drawn by her movement, *Subaru* turned his eyes in the same direction.
 
-There were all the people who were here with them—there because Natsuki Subaru, who tended to shoulder everything himself, had shown results even as he stumbled and fell and failed time and time again.
+There stood everyone who was here with them now—here because Natsuki Subaru, who tended to shoulder everything himself, had shown results even as he stumbled and fell and failed time and time again.
 
 “————”
 

@@ -628,7 +628,7 @@ With the explanation matching the baffling facts, Felt nodded in understanding. 
 
 At Marcos’s blunt refusal to acknowledge Heinkel as sharing their cause, pain flickered across Filore’s profile.
 
-Still, sorry as he was for Filore, it was only natural for Marcos to think so.
+Still, with apologies to Filore, it was only natural for Marcos to think so.
 
 Heinkel’s past deeds weren’t so light that a minor shift in behavior could overturn them.
 

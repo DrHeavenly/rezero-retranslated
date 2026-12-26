@@ -406,7 +406,7 @@ That was—
 
 The torment she had kept bottled up deep in her heart burst free and poured out.
 
-Under questioning from none other than Abel himself, the torment she had spent so long wondering whether to put into words.
+Under questioning from none other than Abel himself, out came the torment she had spent so long wondering whether to put into words.
 
 But before it could take clear shape in words—
 

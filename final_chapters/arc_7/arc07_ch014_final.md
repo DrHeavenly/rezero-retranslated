@@ -282,7 +282,7 @@ The reason they could not reach each other despite speaking face-to-face was a s
 
 Up until now, Natsuki Subaru had been fortunate enough never to be forced into building a working relationship with someone whose core values differed so radically from his own.
 
-Most of the people he had met in this other world were reasonable; they lent an ear to Subaru’s words, shared their own views, and engaged with him in good faith. There had been times when his own foolishness had blinded him to their consideration and ruined things, yet even so, he had managed to find common ground.
+Most of the people he had met in this other world were reasonable; they lent an ear to Subaru’s words, shared their own views, and engaged with him in good faith. There had been times when his own foolishness had blinded him to their consideration and ruined things, yet even so, he had managed to make it this far.
 
 The only ones with whom conversation had proven utterly impossible due to incompatible values had been the Witches and the Sin Archbishops.
 
@@ -342,7 +342,7 @@ Which outcome was truly better, he had no way of knowing. And because he did not
 
 “I’m gonna choose the path I can live with. …I’ve got mixed feelings about it, but good luck with your side of things. But the people of Shudraq…”
 
-“Do not drag them into it, is that it? Either way, had neither I nor you intervened, their fate was to be burned alive together with their forest. This is already their battle as well.”
+“Do not drag them into it, is that it? Either way, had neither you nor I intervened, their fate would have been to burn together with their forest. This is already their battle as well.”
 
 “————”
 
@@ -540,7 +540,7 @@ Even if he would likely never cross paths with these women again—
 
 After that encouragement from Mizelda, a woman waving her arm broadly—Holly, the tips of her hair dyed yellow—called out to Subaru with a beaming smile.
 
-Standing beside Holly was the slender Kuna, her hair dyed green. Paired with the cheerful Holly was the taciturn-looking Kuna; the two of them had been assigned as bodyguards for Subaru’s group.
+Standing beside Holly was the slender Kuna, her hair dyed green. In contrast to the cheerful Holly, Kuna gave the impression of being taciturn; the two of them had been assigned as minders for Subaru’s group.
 
 On the way to the nearest town—Guaral—they were set to guard Subaru, Rem, and Louis against any dangers.
 
@@ -554,7 +554,7 @@ He did not know what Kuna could do, but he had seen with his own two eyes how ef
 
 And then—
 
-“—Rem, nothing hurting or poking into you back there?”
+“—Rem, nothing hurting back there?”
 
 Hoisting the carrying frame onto his shoulders with a heave, Subaru called back over his shoulder to Rem.
 

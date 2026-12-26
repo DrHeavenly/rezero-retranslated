@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch047_jp.md",
   "source_sha256": "ab8c172474e56a124543654c497efd77a8bc4c5d1c3db07664d4ed0de2456bc4",
   "final_path": "final_chapters/arc_9/arc09_ch047_final.md",
-  "output_sha256": "4bc94e874798db418df987e1749c64d6175165cf131c5a49593ff5f449c60538",
+  "output_sha256": "79d19e86568340589b4b96886cd32bc506fc0ec6ea07dcaccbbd9b97d0dc6f90",
   "reference_sha256": "d44e0f963c57a971c6f1565f4881e302b552f016a917f6681eb216d2418ede05",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,6 +73,23 @@
         "speech in 『』 is italic outside its quotation marks"
       ],
       "prior_receipt_sha256": "efc5365dd4a364c8d1f1e1f414de49cdea579a222c0cac26d77875a47cd276d2"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4bc94e874798db418df987e1749c64d6175165cf131c5a49593ff5f449c60538",
+      "output_sha256": "79d19e86568340589b4b96886cd32bc506fc0ec6ea07dcaccbbd9b97d0dc6f90",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        168
+      ],
+      "findings": [
+        "\"The usurper who bent to his will Divine Dragon Volcanica, known as the Kingdom’s guardian—that mighty dragon husk—faced off\" is a garden path, and it obscures that the usurper controls Volcanica's dragon husk (その強大な竜殻)."
+      ],
+      "prior_receipt_sha256": "aeb99be780d13fdd8ca5ea60e6cb092f0c43fb6991e527287ba2b1fcb8fd5134"
     }
   ]
 }

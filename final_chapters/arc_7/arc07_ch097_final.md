@@ -164,7 +164,7 @@ So long as he intended simply to fulfill the duties of the Emperor and safeguard
 
 Returning to the throne and executing everyone who had sided with the rebellion—what would he do with the Empire after that? Would he preserve the Empire’s old way of doing things, only to abandon the duties of the Emperor once more?
 
-Rather than accepting that and letting it come to pass, even an exceptional Emperor ought not to sit upon the throne.
+If it meant accepting that and letting it come to pass, then even an exceptional Emperor ought not to sit upon the throne.
 
 “—Make preparations for the next shot of the Magic Crystal Cannon.”
 

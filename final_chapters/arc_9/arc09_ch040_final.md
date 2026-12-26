@@ -354,7 +354,7 @@ Her stiffened face relaxing back into composure, the thread-flinging shinobi fla
 
 Tossed abruptly into the sky with nothing to do but tumble in free fall, Al and his partner meant to use Rem’s own footholds as anchor points to right themselves.
 
-From what Rem had heard, the shinobi’s skill stood a level above Rem’s own. If she let them erase the handicap they had worked so hard to inflict, whatever gap in strength they had managed to close would swing right back against her in an instant.
+From what Rem had heard, the shinobi’s skill stood a level above Rem’s own. If she let the enemy make up for the handicap her side had worked so hard to inflict on them, whatever gap in strength had been closed would swing right back against her in an instant.
 
 “Indeed, I understand completely. After all, I am nothing but shortcomings.”
 

@@ -596,7 +596,7 @@ Blood spurted, a cry of pain rang out, and a vicious grin spread across Izmail�
 
 His quarry veered wildly from one street to the next, and Izmail sensed a desperation that hadn’t been there before.
 
-With Izmail pursuing him and the monster catching up to him, the target fled desperately to keep from being torn to shreds. Izmail went for his limbs, his upper body in particular, leaving wound after wound.
+Pursued by Izmail, the target fled desperately, loath to be caught by the monster and torn to shreds. Izmail went for his limbs, his upper body in particular, leaving wound after wound.
 
 If he went for the legs, the prey wouldn’t be able to run anymore. And if that happened, this would end.
 
@@ -742,7 +742,7 @@ And right then—
 
 “Didn’t I tell you back at the mansion? She seems to think I’m a lazy slacker. I got our people out, took down a tough enemy properly, and even earned myself some honorable wounds. You’re not gonna hog all the credit, are you, pal?”
 
-Shrugging his shoulders as he delivered that line with a bloodless face, Todd left Subaru blinking in blank surprise for a second before letting out a soft, deflated breath.
+Todd shrugged his shoulders as he delivered that line with a bloodless face. For just a second, Subaru was taken aback, and then he let out a soft, deflated breath.
 
 Battered as he was, his thoughts were still on Katya. Perhaps he was also trying to ease Subaru’s tension. In any case.
 

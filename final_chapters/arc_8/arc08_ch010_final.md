@@ -688,7 +688,7 @@ When Rem did as she was told and used the title the way Ram wanted, Ram squeezed
 
 Just like that, Ram brought her lips close to Rem’s ear.
 
-“Just now, I felt it clearly. —That Ram is Rem’s neesama.”
+“Just now, I felt it clearly. —That Ram is Rem’s nee-sama.”
 
 “—I felt it as well.”
 

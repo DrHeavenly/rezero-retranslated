@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch047_jp.md",
   "source_sha256": "79a932e200a78fa03b8191ce458480895e1bf2e5873ff9fcd5748618d37a2dfa",
   "final_path": "final_chapters/arc_8/arc08_ch047_final.md",
-  "output_sha256": "9c7e0e5adc041d70125e2a380ec58c32ca32a0c5c8339cd218c97541b1134562",
+  "output_sha256": "be015ccbe6eefa3b9220506e68dadceb32b1a18c05633a91c0323a2cfe753bd3",
   "reference_sha256": "f40656cd9765f266eb31a1d5b095063a6ec3d8445df154c7bf4ea6cba50e8253",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -100,6 +100,25 @@
         "偽皇帝 is “fake Emperor”"
       ],
       "prior_receipt_sha256": "22cfc4da7854297004ddc0c28ea17c252f5baa01e7163cbabb47ce6efd52361e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9c7e0e5adc041d70125e2a380ec58c32ca32a0c5c8339cd218c97541b1134562",
+      "output_sha256": "be015ccbe6eefa3b9220506e68dadceb32b1a18c05633a91c0323a2cfe753bd3",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        44,
+        169
+      ],
+      "findings": [
+        "\"Tortured to death with nothing to do with Deerkin horns at all, her corpse\" is garbled and dangling, since it says the corpse was tortured to death, and \"Deerkin\" should be lowercase.",
+        "\"were engulfed naked steel and all, made part of\" lacks the comma needed to parse it, and it ties the ice flower only to those who drew blades, when the Japanese applies it to all three groups."
+      ],
+      "prior_receipt_sha256": "fbd380cd54b3b35e59214166b6f000578b0ef9ba7578952b22a820963c95c417"
     }
   ]
 }

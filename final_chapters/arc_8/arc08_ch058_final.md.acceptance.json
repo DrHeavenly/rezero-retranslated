@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch058_jp.md",
   "source_sha256": "89b1698e3000a014577d572403144eaa480319ea617482f3e35498577d44eaf5",
   "final_path": "final_chapters/arc_8/arc08_ch058_final.md",
-  "output_sha256": "648d47c9b63329cc65872b63520e2ad7c5f80c72b045de604193d378419a00c1",
+  "output_sha256": "7814ca57d4b53b1a428c7e7e126fd065b4c289881fcf24f6974aba1e31652a7d",
   "reference_sha256": "80c44b6173f4f11fc3960efd32e715949fefef1d933ea715a030a38dc05619fe",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -138,6 +138,23 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "0ac2849721b90b3d0f8e2ddc7dac6d558cc272fd46dfd5bbf93cf90cdd7d0d21"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "648d47c9b63329cc65872b63520e2ad7c5f80c72b045de604193d378419a00c1",
+      "output_sha256": "7814ca57d4b53b1a428c7e7e126fd065b4c289881fcf24f6974aba1e31652a7d",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        148
+      ],
+      "findings": [
+        "\"The movements that darted freely... using the mobility of its extra legs\" has movements doing the darting, and \"its\" has no antecedent, so the enemy who is moving is lost."
+      ],
+      "prior_receipt_sha256": "c8125203ce40999686cb5097fe6f9ec93de6a9ea465d2006f4744bd9fa8480c5"
     }
   ]
 }

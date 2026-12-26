@@ -70,7 +70,7 @@ Sliced up on the outside by the older sister’s sharp tongue, and dissolved fro
 
 It almost left him unsure whether his workplace was blessed or he had merely brainwashed himself into thinking so—though in the end, that probably came down to his own frame of mind too.
 
-“Right, don’t act like you’re any better, Natsuki Subaru. Leaving Nee-sama aside, all I’ve gotta do is live up to Rem’s expectations. Watch me do this right! Right, Rem!”
+“Argh, don’t act like you’re any better, Natsuki Subaru. Leaving Nee-sama aside, all I’ve gotta do is live up to Rem’s expectations. I’ll do it, just watch me! Right, Rem!”
 
 “That’s the Subaru-kun I know! That’s the spirit! Rem is deeply impressed!”
 
@@ -142,7 +142,7 @@ Thanks to that, he was unquestionably closing the distance between himself and t
 
 On high alert because of the Witch’s Lingering Scent—the Miasma—clinging to Subaru, Rem had not stopped at laying false tracks; she had rigged traps all through the forest to slow him down.
 
-Since taking that first heavy hit at the forest entrance, Subaru had discovered (learned about the hard way, you could say) no fewer than ten traps. That Rem had managed to rig so many while fleeing on legs that would not obey her, and dragging dead weight along to boot, left him nothing to do but marvel.
+Since taking that first heavy hit, Subaru had discovered (learned about the hard way, you could say) no fewer than ten traps. That Rem had managed to rig so many while fleeing on legs that would not obey her, and dragging dead weight along to boot, left him nothing to do but marvel.
 
 “Tying grass together to trip me or digging shallow pitfalls would at least be cute, though…”
 
@@ -420,7 +420,7 @@ Pressing a hand to his bleeding nose, Subaru staggered back to his feet.
 
 Subaru standing on two feet, and Rem sprawled on the ground—on the surface, the situation looked favorable to Subaru, yet it was an advantage her raw arm strength could overturn in a heartbeat.
 
-Especially if Rem started darting around on her arms alone with the agility of a teke-teke; this time for sure, Subaru would get knocked straight into that pitfall and that would be all she wrote.
+And if Rem started darting around on her arms alone with the agility of a teke-teke, then this time for sure, Subaru would get knocked straight into that pitfall and that would be all she wrote.
 
 Measuring the distance between them inch by inch, he had to clear up her misunderstanding right here.
 

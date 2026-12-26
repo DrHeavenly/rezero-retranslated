@@ -92,7 +92,7 @@ The boy before him was not merely a social superior, but quite literally someone
 
 Naturally, the desired reply was a simple *“I can.”*
 
-As one of the subjects living in this Empire, seeking to avoid incurring the wrath of a prince who held the potential to become a future tyrant, this was the moment where Chesha too ought to swear absolute loyalty and eternal servitude.
+This was the moment where Chesha too, as one of the subjects living in this Empire, ought to swear absolute loyalty and eternal servitude, so as to avoid incurring the wrath of a prince who held the potential to become a future tyrant.
 
 And so Chesha bowed his head deeply toward the prince sitting across from him at an undeservedly close distance—
 
@@ -460,7 +460,7 @@ Seeing Chisha’s reaction, Cecilus drew back his pointed finger.
 
 “Don’t tell me you don’t know what foreshadowing is? Well you see, foreshadowing is when important information in a story is scattered around in advance without anyone realizing it…”
 
-“I am well aware of the definition of the word foreshadowing. But this very face is the one this one makes when he cannot fathom why you would bring it up here. Such is the case.”
+“I am well aware of the definition of the word foreshadowing. But the look on this one’s face right now is that of someone who cannot fathom why you would bring it up here. Such is the case.”
 
 “Ah, is that what it was! Then that’s simple! Like I just said, worrying that everything under the sun has to have some deep meaning is what Your Excellency and Chisha have in common!”
 
@@ -580,7 +580,7 @@ Priska Benedict, spoken of as the ill-fated princess who had quaffed a cup of po
 
 In fact, she had quaffed poison, yet she had not lost her life.
 
-She had drunk the poison not from a cup, but in order to save an attendant who, out of excessive worry for her mistress, had clung to the possibility of sparing her life.
+She had not drunk the poison from a cup; she had taken it in to save an attendant who, out of excessive worry for her mistress, had clung to the possibility of sparing her life.
 
 The poison had stopped Priska’s heart once and brought everything to an end in the interval before it began beating again.
 
@@ -882,7 +882,7 @@ It was a word he had heard once before, a long, long time ago, many years back, 
 
 A word said to have been written in the journals of the banished royal Stride Vollachia, whom Vincent had called a loathsome existence and an abominable man.
 
-Vincent had just spoken that word here. And naturally, as though he had understood it all along as a term connected to the Stargazer Ubilluk.
+Vincent had just spoken that word here. And he had done so quite naturally, as though he had understood it all along as a term connected to the Stargazer Ubilluk.
 
 “Your Excellency, may I take it that those Spectators refer to the *stars* of which Ubilluk-dono speaks?”
 

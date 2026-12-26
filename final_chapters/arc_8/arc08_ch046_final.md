@@ -242,7 +242,7 @@ He had won the wager. —Therefore, he would collect the swollen pot.
 
 As Rowan laughed aloud, his sword strokes began to reach the heights that had once been so very distant.
 
-No matter how fiercely the surging Rowans swung their swords, Iris facing them had struck them down one after another. Unable to keep pace when she kicked off the ground, unable even to rise after a mere blow from a woman’s slender arm.
+No matter how many times Rowan had swung his sword as he closed in, Iris, facing him, had knocked down every last stroke. He had been unable to keep pace when she kicked off the ground, and a mere blow from a woman’s slender arm had been enough to leave him unable to rise.
 
 That overwhelming gulf was beginning to close at an unbelievable speed.
 

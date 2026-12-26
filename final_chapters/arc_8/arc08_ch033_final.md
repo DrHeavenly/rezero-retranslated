@@ -270,7 +270,7 @@ Having barged in huffing and puffing, Medium gave a rather different impression 
 
 “An-chan! An-chan! Why would you say something like that~?!”
 
-“That is simple, sister of mine. Naturally, it was so that in preparation for the upcoming race to become Imperial Consort, Your Imperial Excellency-kun would feel strong interest in you and a desire to protect you!”
+“That is simple, sister of mine. Naturally, it was so that in preparation for the upcoming race to become Imperial Consort, His Imperial Excellency-kun would feel strong interest in you and a desire to protect you!”
 
 Prompted by Medium as she whirled around furiously, Flop—wearing a breezy, innocent look—unabashedly confessed his scheme.
 

@@ -140,7 +140,7 @@ At that easygoing greeting, Subaru’s face broke into a grin.
 
 “Just kidding. Good to see you again, Tiga.”
 
-The young man—Tiga—who had just bugged his eyes out, narrowed them in a glare at Subaru’s unabashed face as he held out a hand, then shrugged and shook it back.
+The young man—Tiga—who had just bugged his eyes out, narrowed them in a glare at the unabashed face of Subaru, who was holding out a hand. Then he shrugged and clasped it in return.
 
 Their handshake concluded and their friendship duly reaffirmed—
 
@@ -190,7 +190,7 @@ Springing up from his crouch, Tiga adjusted his hat and, at the crossroads where
 
 “That’s—”
 
-Banter for banter—Subaru had tossed the line out expecting a volley back, yet Tiga shut his mouth as if caught for words, his eyes darting about for a while.
+Banter for banter—Subaru had tossed the line out expecting a volley back, yet Tiga shut his mouth as if stuck for words, his eyes darting about for a while.
 
 At that reaction, Subaru exchanged a glance with Beatrice and tilted his head.
 

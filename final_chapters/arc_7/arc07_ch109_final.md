@@ -314,7 +314,7 @@ It was a Metia granted to Berstetz as proof of his office as Chancellor.
 
 Answering Berstetz’s will, a fireball was spat forth from the glowing jewel of the ring.
 
-The device released stored mana as magic. Vincent owned one too, in the name of self-defense, and now the fireball hurtled straight at the mistress to whom he had once dedicated his loyalty—no, at her semblance.
+The device released stored mana as magic. Vincent owned one too, in the name of self-defense, and now the fireball hurtled straight at the mistress to whom Berstetz had once dedicated his loyalty—no, at her semblance.
 
 Sitting unguarded upon the throne, Lamia was about to be swallowed whole by the fireball—
 
@@ -726,7 +726,7 @@ He looked about the age he had been when Abel first picked him up and took him i
 
 A contradiction arose with Olbart’s attitude when they had encountered him in the demon city of Chaos Flame.
 
-Olbart had evidently been unaware of the fact that Chisha was posing as the Emperor. Yet if Olbart had cast the same technique on Cecilus as he had on Natsuki Subaru, Medium, and the others, Olbart surely would have questioned that order.
+Olbart had evidently been unaware of the fact that Chisha was posing as the Emperor. Yet if Olbart had cast the same technique on Cecilus as he had on Natsuki Subaru, Medium, and the others, Olbart surely would have had to question that course of action.
 
 Why had the Emperor told him to make Cecilus younger?
 

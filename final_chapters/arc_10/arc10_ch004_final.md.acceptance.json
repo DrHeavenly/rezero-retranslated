@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch004_jp.md",
   "source_sha256": "4d2ba8870298216b3abdc78936f4e143e84fce3b649e2be38597794c3047f350",
   "final_path": "final_chapters/arc_10/arc10_ch004_final.md",
-  "output_sha256": "430bb73a0d03a77dee8dad3c8b6d251d6efaeac5adbb90b328f7efbeffaba16a",
+  "output_sha256": "2e1049b3f002244e7a4839339a10b1e3d8a1d482be6c803c5aa0ed1a364e0ef4",
   "reference_sha256": "029a3d74fd12f0ca1c0b832baeee3432f3e7cd54af53c63094fca0ef5c47cdb4",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -99,6 +99,25 @@
         "水門都市 is “Water Gate City”"
       ],
       "prior_receipt_sha256": "cb48ba504b90b1fbaef8c3953ce529648ea610ccb695e6a2692c568891bd3bfb"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "430bb73a0d03a77dee8dad3c8b6d251d6efaeac5adbb90b328f7efbeffaba16a",
+      "output_sha256": "2e1049b3f002244e7a4839339a10b1e3d8a1d482be6c803c5aa0ed1a364e0ef4",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        15,
+        138
+      ],
+      "findings": [
+        "\"make a move on Emilia’s behalf\" first reads as \"make a move on Emilia\", a romantic advance, where 動いてくれる only means Felt taking action for her.",
+        "The Japanese names Patrasche (愛竜であるパトラッシュ), but the English drops the name and leaves only \"she\" and \"his beloved ground dragon\"."
+      ],
+      "prior_receipt_sha256": "1118937bc425b839e4c5c5c9c30b54836167e809d8286285d20260dd783b5cd3"
     }
   ]
 }

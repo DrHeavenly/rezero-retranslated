@@ -238,7 +238,7 @@ A voice rang out, making Medium’s already faltering spirits sink even further.
 
 Medium dodged the boy’s swinging arm and traded places with him, her eyes going wide. From the opposite end of the street came enemy reinforcements, a flame in one eye apiece.
 
-Charging fiercely forward, they closed in behind the kneeling Al. Even if she tried to rush over there on the spot, she had to get past the boy standing in between.
+Charging fiercely forward, they closed in behind the kneeling Al. Even if she tried to rush straight over to him, she would have to get past the boy standing in between.
 
 —She wouldn’t make it in time. They were going to die. Al-chin, and Subaru-chin and Louis-chan too.
 
@@ -476,7 +476,7 @@ And as for Louis, who had nearly slipped from his mind due to that sudden phenom
 
 Spinning her body round and round, Louis bounced among the men with the movement and speed of a pinball, landing blows to the vital points of every last one of them—their necks, torsos, and knees—and forcing them back.
 
-The men went wide-eyed at that speed and power, reeled backward all at once, and went wide-eyed.
+The men’s eyes bulged at that speed and power, and all at once they reeled backward, wide-eyed.
 
 And in the interval while shock and pain rippled through the men, Louis had already moved on to her next action.
 

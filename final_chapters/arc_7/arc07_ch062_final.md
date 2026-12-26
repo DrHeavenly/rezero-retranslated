@@ -40,7 +40,7 @@ No matter how you sliced it, there was no covering for the real First General cl
 
 “Not knowing that you’re a general of the Empire is taking a joke way too far…”
 
-Spinning logic full of holes like that to make it make sense was completely impossible.
+There was no way he could spin logic that full of holes and expect it to hold together.
 
 And so, inside Subaru’s head, the possibility that the boy in front of him was the real Cecilus vanished. He was just a boy who cried wolf taking his pranks too far—Fake Cecilus.
 
@@ -168,7 +168,7 @@ After hesitating for an instant over whether to use his real name or his alias, 
 
 Honestly, he didn’t know whether lying to Gustav was the right answer or the wrong one.
 
-Still, having Subaru’s real name spread around was not a good thing. While Fake Cecilus was a fake of the First General so it hadn’t turned into a big deal, there was no telling who might be well-versed in the affairs of the Kingdom.
+Still, having Subaru’s real name spread around was not a good thing. It hadn’t turned into a big deal with Fake Cecilus, since he was only a fake First General, but there was no telling who might be well-versed in the affairs of the Kingdom.
 
 What could be hidden ought to be kept hidden. Even if Cecilus, upon hearing Subaru’s alias just now, was giving an exaggerated tilt of his head and going “Eh~?”
 
@@ -414,4 +414,4 @@ That was the very opponent Subaru and the other three men had to face, and—
 
 “—Prove your standing as hardy subjects of the Empire, as His Excellency the Emperor desires!”
 
-—in the “Sparka,” the barbaric test to become a gladiator, it was the examiner.
+—it was the examiner for the “Sparka,” the barbaric test to become a gladiator.

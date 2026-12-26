@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch049_jp.md",
   "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
   "final_path": "final_chapters/arc_9/arc09_ch049_final.md",
-  "output_sha256": "a5ebad05d2a129634194be1e3d2a729f67271f53e75d1d2a58730af6a9deaefd",
+  "output_sha256": "61943621b5415dd96c2a1b3d859ceb94482dea20e00f02b9e53008da7853abb5",
   "reference_sha256": "16cb0ce8adcf64fd542d84437aa0588ba36e97273a7a486f7efbb8386a188d34",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -116,6 +116,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "083ca318d0bd2b6232d226d2197cad61b779d1b0c53f3966ded4fbc940f9a7b0"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a5ebad05d2a129634194be1e3d2a729f67271f53e75d1d2a58730af6a9deaefd",
+      "output_sha256": "61943621b5415dd96c2a1b3d859ceb94482dea20e00f02b9e53008da7853abb5",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        123
+      ],
+      "findings": [
+        "“That was because he had been forced to live a harsher life than others—or rather, it was not” trips the reader, since “or rather” introduces a refinement but is followed by a flat denial with a stilted “it was not”."
+      ],
+      "prior_receipt_sha256": "fcfd672727b643cacf998d8087d492530cc380eeadcec3a8c160ae4ee95deb12"
     }
   ]
 }

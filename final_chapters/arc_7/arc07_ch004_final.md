@@ -76,7 +76,7 @@ Wielding the same weapon, Clind had been helping Subaru learn the ropes. Out of 
 
 “Honestly, without someone teaching me, I’d only have gotten so far on my own. Having someone close by who can use a whip is a lifesaver.”
 
-“I am honored to be of service. Delight. Though if it is simply someone capable of handling a whip you seek, there is another candidate besides myself. Candidates.”
+“I am honored to be of service. Delight. Though if it is simply someone capable of handling a whip you seek, there are others besides myself. Candidates.”
 
 “Wait, somebody else can use a whip? You don’t mean Ram cracking a verbal whip, right?”
 

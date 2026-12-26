@@ -66,7 +66,7 @@ A situation where he knew neither what had happened nor what had killed him—wh
 
 Unlike back then, however, they were right in the middle of a city.
 
-The environment here was fundamentally different from the sand sea, where he had walked in braced for mortal danger at any second.
+The environment here was fundamentally different from the sea of sand, where he had walked in braced for mortal danger at any second.
 
 “In a situation like this, what the heck could take my life…?”
 
@@ -320,7 +320,7 @@ With panic and urgency scorching his nerves, Subaru blurted out complete nonsens
 
 Subaru took hold of the very hand that had gripped his shoulder, and Flop nodded despite his surprise. Tugging Flop along by the hand, Subaru hesitated, unsure whether to go forward or back.
 
-Ahead lay the original route where he had died the first time; behind lay the direction from which his throat had just been slit the second time.
+Ahead lay the original route, but behind lay the side where his throat had just been slit.
 
 Feeling as though either direction led straight into a fatal cul-de-sac, Subaru chose neither front nor back, bolting sideways down a cross-alley to get back out onto the main thoroughfare.
 
@@ -552,7 +552,7 @@ And so—
 
 “That’s beside the point. Life’s only so long! We can’t afford to waste a single second!”
 
-Stopping in the street to talk things over at length had proven to be a fatal move.
+Stopping to patiently talk him around would be a bad move here.
 
 That was Subaru’s judgment. As before, he tried to steamroll Flop’s objections with a pushy bit of reasoning. As expected, Flop was swept along by Subaru’s urgency and nodded with a “That is certainly true!”
 
@@ -634,7 +634,7 @@ Lining the table where he lay sprawled were several empty glasses, making plain 
 
 Being warned twice in a row by a tavern keeper that a customer had a terrible drinking habit was a massive red flag.
 
-Still, beggars could not be choosers. What Subaru needed right this second was neither a saintly personality nor a healthy liver, but raw fighting strength.
+The man was presumably one hell of a drunk, but beggars could not be choosers. What Subaru needed right this second was neither a saintly personality nor a healthy liver, but raw fighting strength.
 
 Someone with the martial skill to pull Subaru out of the lethal jaws closing around him right now.
 
@@ -750,7 +750,7 @@ So at the very least, throwing his whole purse at Rowan would not leave him stif
 
 “—Hold.”
 
-Realizing he had forgotten even to give his own name, Subaru started to introduce himself—only for Rowan to cut him off mid-sentence.
+Asked for his name, Subaru panicked, realizing he had already managed to do Rowan a discourtesy. He started to introduce himself properly—only for Rowan to cut him off.
 
 Thrusting an open hand up in front of Subaru’s face, the swordsman fixed a piercing glare past Subaru’s shoulder—straight toward the tavern window behind them.
 

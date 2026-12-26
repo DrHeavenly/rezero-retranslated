@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch046_jp.md",
   "source_sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
   "final_path": "final_chapters/arc_8/arc08_ch046_final.md",
-  "output_sha256": "78e8e0bc638b15ed6e2e05981b7aa9d72b28497f94ac2a027be05c8ce732092e",
+  "output_sha256": "26747793a20ed2172469c00a2f9762b30f1006be146c6cf199632f8294505713",
   "reference_sha256": "9cc25e9a4ce6880944d558cd8935232e9f6f0dfe651474dd02d689f0c3e834d0",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/F-arc08_ch046",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "78e8e0bc638b15ed6e2e05981b7aa9d72b28497f94ac2a027be05c8ce732092e",
+      "output_sha256": "26747793a20ed2172469c00a2f9762b30f1006be146c6cf199632f8294505713",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        122
+      ],
+      "findings": [
+        "The Japanese has one Rowan whose sword strokes are all knocked down, not several Rowans being struck down, and \"had struck\" also breaks the tense."
+      ],
+      "prior_receipt_sha256": "a4f9187a9636a2d3059f074877b7eaa49edbda810f5a988b31fb7f1e28e87842"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch024_jp.md",
   "source_sha256": "65868220db55833134e8c7ba8888fced501187bface45677505fecf2d3a80e01",
   "final_path": "final_chapters/arc_9/arc09_ch024_final.md",
-  "output_sha256": "02f89fd91462f2901b2ace97cce88f00dff10ea280a689d3612aaf258af9a8de",
+  "output_sha256": "0704b3cf4374df27d29f93b1c92281209081ba2815d8c8eb188233f1903de168",
   "reference_sha256": "b7278948aad1aeaea26442f93c40228dd5312789475adcc4863da7ab964bd2ef",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -128,6 +128,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "6aa39c326d2a00d3ed66683d4daabf5690e45de4ee42d6e896c3769e37b2d1ed"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "02f89fd91462f2901b2ace97cce88f00dff10ea280a689d3612aaf258af9a8de",
+      "output_sha256": "0704b3cf4374df27d29f93b1c92281209081ba2815d8c8eb188233f1903de168",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        116
+      ],
+      "findings": [
+        "The opening \"Having lost...\" dangles onto \"it wouldn't be strange\", and \"or rather than mere respect, someone toward whom\" does not parse against \"master\"."
+      ],
+      "prior_receipt_sha256": "e047df81d5fe5841da4afd2a7ca5d42676bc59d4cefad5778370255bd2bc6a5e"
     }
   ]
 }

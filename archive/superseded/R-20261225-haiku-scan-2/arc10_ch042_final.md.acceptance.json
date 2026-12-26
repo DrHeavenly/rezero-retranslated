@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T18:18:07.900027+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch042_jp.md",
+  "source_sha256": "e81cbfc27af9c89e84f50ca93ecba8cca89d8b25c96df537af023c16d18d15df",
+  "final_path": "final_chapters/arc_10/arc10_ch042_final.md",
+  "output_sha256": "77fdc881ddfe5f19e3162e210ea21f9f849a93d2b36eae8f4d0444236e978a65",
+  "reference_sha256": "74b36890e8d069c29a3fb86c72b56067b0b641c6210b399d9707e85219189972",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch042",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "0dbd8bba06e712d042a2d78e9043793523ff20ffe1540d44a49ea0c63546fb51",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_4a7dd58b48470085",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-24T08:11:39.988413+00:00",
+      "source_sha256": "e81cbfc27af9c89e84f50ca93ecba8cca89d8b25c96df537af023c16d18d15df",
+      "reference_sha256": "50e56436b95c094b01351959d9fc51addcfb085166c066387da640026a663aa6",
+      "output_sha256": "53e25aca8dd14b1bbfbe2db8830e3eedb9fc01132473b5aff506530b8e01a8a7",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-86e7b4e8",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T18:17:53.183651+00:00",
+      "source_sha256": "e81cbfc27af9c89e84f50ca93ecba8cca89d8b25c96df537af023c16d18d15df",
+      "reference_sha256": "74b36890e8d069c29a3fb86c72b56067b0b641c6210b399d9707e85219189972",
+      "draft_sha256": "53e25aca8dd14b1bbfbe2db8830e3eedb9fc01132473b5aff506530b8e01a8a7",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "0ac784d861acd6b9cd1a6b5c93553be08089fd6792de102571642767f0ef3c87",
+      "report_sha256": "42a92d87256b9dea7581fab66c90f6116d073bb0d4d62bbbb781e3c91ed8e3c0",
+      "changes_reported": 48,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "53e25aca8dd14b1bbfbe2db8830e3eedb9fc01132473b5aff506530b8e01a8a7",
+      "prior_receipt_sha256": "14e17a5199a58f37d32d3a8645128d6942c48152c68e2e40d3871d8890e52cc8",
+      "prior_run": "translations/work/arc10-ch042-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0ac784d861acd6b9cd1a6b5c93553be08089fd6792de102571642767f0ef3c87",
+      "output_sha256": "77fdc881ddfe5f19e3162e210ea21f9f849a93d2b36eae8f4d0444236e978a65",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        40,
+        44,
+        152,
+        155,
+        163
+      ],
+      "findings": [
+        "name様 keeps “-sama” instead of Lady/Lord",
+        "repeated line matches its earlier wording",
+        "review fix"
+      ],
+      "prior_receipt_sha256": "77149cec824893dcfd2087f8adf178eaa83c15d88f6a486a728863d7c5fbf0cd"
+    }
+  ]
+}

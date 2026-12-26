@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch071_jp.md",
   "source_sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3",
   "final_path": "final_chapters/arc_8/arc08_ch071_final.md",
-  "output_sha256": "3e48e71325b952c74cf56c68413de70c2a597cd217c80c2832f0022d14840d97",
+  "output_sha256": "3112c3a4b21ba63fd05eebbcc6499355f65743df48afd18d928d9d11cc6b755e",
   "reference_sha256": "86e31ef528484cfc84617a6d6b8247e8bdcb291ae16c7f8014a44707bd635e4f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -143,6 +143,42 @@
         "“Then he can trust it” follows a sentence whose only subject is Natsuki Subaru, so it reads as Subaru trusting his own move, when the Japanese has someone else trusting Subaru's move."
       ],
       "prior_receipt_sha256": "bc6f9bd782aca0d155baf16d35b84434fd8b0bac1f9cacaad9d8586c8363c412"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3e48e71325b952c74cf56c68413de70c2a597cd217c80c2832f0022d14840d97",
+      "output_sha256": "2c06679959c33cb0e2f2f11ec27248bf1e7841e6a65e4a3e6e88cf7c1e04bfc1",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        168,
+        169
+      ],
+      "findings": [
+        "\"She was supposed to have made it\" reads as the idiom for arriving or succeeding, or as an unmet obligation, instead of \"she should have made every preparation\" (したはずだった).",
+        "The opening \"Having achieved the desired result\" dangles, because its grammatical subject is \"the unmistakable sense of accomplishment\" and not Sphinx."
+      ],
+      "prior_receipt_sha256": "5dee51e40d924fa0a00efd02fca8364fbe298418a262b6f5200083f283565390"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2c06679959c33cb0e2f2f11ec27248bf1e7841e6a65e4a3e6e88cf7c1e04bfc1",
+      "output_sha256": "3112c3a4b21ba63fd05eebbcc6499355f65743df48afd18d928d9d11cc6b755e",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        261
+      ],
+      "findings": [
+        "\"Keep figuring out how to beat that in view\" misreads as \"keep figuring out\", so the reader stumbles when \"in view\" arrives."
+      ],
+      "prior_receipt_sha256": "061af9ac33099ebf2d85546cd2b02c655d5ed3270b7db2185634cc24a5ebf9b8"
     }
   ]
 }

@@ -410,7 +410,7 @@ In that instant, Aldebaran immediately prodded the poison capsule tucked in his 
 
 “She has passed away. You’ve said so yourself, over and over again, haven’t you?”
 
-A hair’s breadth from biting down on the poison, hearing those words from Yae close enough to feel her breath, Aldebaran’s throat bobbed.
+A hair’s breadth from biting down on the poison, Aldebaran heard those words from Yae, who was close enough for him to feel her breath, and his throat bobbed.
 
 She didn’t need to tell him. Priscilla Barielle was dead. That was the premise behind everything. It was the reason Aldebaran had made this choice, its cause, and his final shackle.
 
@@ -514,7 +514,7 @@ Otto gave a wry smile at Frufoo, his beloved ground dragon, who was putting on t
 
 While Otto was, for the most part, operating separately from everyone in the camp, Frufoo alone traveled with him, both as his means of transport and as someone to talk to in a pinch—so that he wouldn’t sink too deeply into the words and thoughts of other creatures through the Divine Protection of Soul Language and fail to find his way back.
 
-True to a companion who had been with him since childhood, Frufoo seemed to see right through Otto’s thoughts and actions, and that dependability often saved him.
+As one would expect of a companion who had been with him since childhood, Frufoo seemed to see right through Otto’s thoughts and actions, and that dependability often saved him.
 
 Especially at times like this, when he was operating in the mountains, far from any human settlement.
 

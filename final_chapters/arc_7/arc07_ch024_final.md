@@ -64,7 +64,7 @@ Having had that truth rubbed in his face countless times before, Subaru felt as 
 
 “At this point, I do not even get angry anymore.”
 
-Muttering that under her breath to console herself, Subaru realized a beat later that Abel’s quiet command had steadied *her* own racing pulse as well, and twisted her painted lips into a wry pout.
+Muttering that to convince herself, Subaru took what consolation she could from it. But she soon realized that it was not only Taritta’s tension that had been eased, but *her* own as well, and her lips twisted.
 
 He would probably gloat if she said it, which was why she had absolutely no intention of saying so.
 
@@ -134,7 +134,7 @@ The instant the dancing princess’s face was laid bare, everyone who had been e
 
 “————”
 
-And struck hardest of all by the direct, unblinking weight of Abel’s gaze was Zikr Osman himself at the head of the hall.
+Among them, the shock was especially great for Zikr, who had those eyes of Abel’s fixed straight on him.
 
 Perhaps his earlier indulgence had left him expecting to take the performance in stride. The shock must have felt like taking a punch with his guard down.
 
@@ -324,7 +324,7 @@ It was this—
 
 “Yes… yes, that is so. I am, but…”
 
-“What are you misunderstanding, Zikr Osman?”
+“What delusion are you laboring under?”
 
 “Eh?”
 
@@ -342,7 +342,7 @@ Holding the steel edge steady at the general’s neck, Abel looked straight down
 
 To anyone who did not know who Abel truly was, it would have sounded like an outrageous delusion.
 
-Trusting a man’s cowardice and making that the basis of a plan’s prospects for success.
+Trusting in an opponent’s cowardice, factoring it into the odds of success, and carrying out the plan on that footing.
 
 There was no guarantee that telling a man that to his face would not enrage him. If anything, it sounded like a deliberate attempt to provoke his anger and make the situation worse.
 
@@ -358,7 +358,7 @@ It seemed as fresh and innocent a reaction as that of a maiden receiving somethi
 
 “A wise decision.”
 
-As Zikr bowed his head deeply in unconditional surrender, Abel gave a single regal nod.
+At Zikr’s answer, given with his head meekly bowed, Abel gave a quiet nod.
 
 Even with Abel still dressed as a dancer, such majesty radiated from that nod that no one could defy it. Following their commander Zikr’s surrender, the imperial soldiers dropped their weapons one after another.
 
@@ -442,7 +442,7 @@ Hardly surprising, except—
 
 “—You’ve gotta be kidding me.”
 
-Burning the imperial Sword Wolf banner flying from the roof of the city hall was not drunken rowdiness.
+No matter what, burning the imperial banner flying over the city hall went beyond what could be tolerated.
 
 Even Todd was left speechless by an outrage so far beyond drunken rowdiness. The banner fluttered in the hot wind, swaying and burning as it lit the night sky red.
 
@@ -728,7 +728,7 @@ Circumstances had simply kept Subaru from changing. He had certainly not stayed 
 
 Following Rem’s pointing finger and scornful stare, Subaru headed meekly in that direction.
 
-She would have liked to stay and celebrate their bloodless victory with Rem and everyone else, yet she could hardly let her guard down and do nothing but rejoice.
+Subaru would have liked to stay and celebrate their bloodless victory with Rem and everyone else, yet she could hardly let her guard down and do nothing but rejoice.
 
 Taking Guaral was still only a stepping stone. Subaru had to think about the coming civil war that would shake the Empire, and what position he would take within it.
 
@@ -828,7 +828,7 @@ Unfortunately, Subaru never got the chance to raise that subject.
 
 Because—
 
-“—The reinforcement column from the imperial capital?”
+“—The reinforcements from the imperial capital.”
 
 For at Abel’s murmured response to Zikr’s words, the air in the room seemed to tremble.
 
@@ -838,7 +838,7 @@ And then—
 
 “—Close the city’s main gate this instant! Do not deal with anyone, even an envoy!”
 
-At Abel’s sudden, urgent roar, every conversation in the banquet hall froze dead.
+Abel’s bellowing roar startled everyone in the banquet hall.
 
 Naturally, since even Subaru and Zikr, who had just been talking with him, did not understand, Mizelda and the others could not know what Abel intended either.
 

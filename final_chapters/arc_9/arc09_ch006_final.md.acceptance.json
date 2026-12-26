@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch006_jp.md",
   "source_sha256": "d9a9a2710518436a761e5696ca177c3bb26a878d5c38031c8ee128cb37ed4a7e",
   "final_path": "final_chapters/arc_9/arc09_ch006_final.md",
-  "output_sha256": "b79dbe8c33d2e8897b63e548eb11d2d2bfed55e7d28e668b61d3b7f8449d2fc9",
+  "output_sha256": "9486aec81b7e42b7c66bfdf2740002018faa3a914421df7807d9765c52be0e08",
   "reference_sha256": "c0dfeb9f6d0de3f269b56c06d087ab286e17e36d72f3ad3960e021bc0deecd1c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -103,6 +103,25 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "911354317ebb62545f0a23e031a8aa7fef83585d253e2f06bf995a3653745a80"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b79dbe8c33d2e8897b63e548eb11d2d2bfed55e7d28e668b61d3b7f8449d2fc9",
+      "output_sha256": "9486aec81b7e42b7c66bfdf2740002018faa3a914421df7807d9765c52be0e08",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        82,
+        95
+      ],
+      "findings": [
+        "\"I do not know if it was properly\" is ungrammatical, since the adverb has no verb to modify.",
+        "だな is Subaru agreeing with what Rem just said, but \"Right?\" reads as him asking her for confirmation (だろ？)."
+      ],
+      "prior_receipt_sha256": "b8887dbeba768e1ccde6c45755210ca749605ab0f54f02df16fa23f2d6d9beff"
     }
   ]
 }

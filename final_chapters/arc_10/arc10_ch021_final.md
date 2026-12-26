@@ -378,7 +378,7 @@ But she stared at him earnestly, and then bowed her head deeply.
 
 And—
 
-“The reason we were able to break free from the Beloved Children is all thanks to you and your friends. So I’ve been wanting to thank you this whole time… Thank you so much!”
+“It’s all thanks to you and your friends that we were able to break free from the Beloved Children. So I’ve been wanting to thank you this whole time… Thank you so much!”
 
 “Uh, you’re welcome, I guess, but what exactly are you thanking me for?”
 

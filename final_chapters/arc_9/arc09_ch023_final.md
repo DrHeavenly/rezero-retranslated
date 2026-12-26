@@ -490,7 +490,7 @@ There was still room to pile sin upon sin.
 
 As if to prove it, Aldebaran reached out toward the pitch-black mass before him. That too was bound by laws outside the ordinary, yet this time he needed no aid from the Divine Dragon.
 
-Though different in nature, what stood before him was of the same fabric as the culmination of the Witch’s teachings—drilled into Aldebaran through brutal training that left him nearly drowning in the blood he vomited up—
+Though different in quality, what stood before him was the same thing as the culmination of the Witch’s teachings—drilled into Aldebaran through brutal training that left him nearly drowning in the blood he vomited up—
 
 “————”
 

@@ -228,7 +228,7 @@ Setting the two stars in this room side by side—Pleiades and Aldebaran, no, Su
 
 He’d gotten too sentimental. This time, he was just as clumsy at keeping up the banter.
 
-If he kept trading words like this, he might get dragged along and let slip something suspicious. He had decided now. He would go on the next one; so he had decided.
+If he kept trading words like this, he might get dragged along and let slip something suspicious. He had decided now. He would make his move on the next one. That was what he had decided.
 
 The moment the silent man—the man who had been given a star’s name, and who gave names of stars—finished his next words, he would strike. —Channel mana through his gate, weave the spell formula, and open the door of the forbidden art.
 

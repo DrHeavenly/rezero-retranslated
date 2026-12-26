@@ -368,7 +368,7 @@ Even aside from that, nobody was fool enough to show their hand to an enemy. Wha
 
 The special spell woven through Felix’s flesh kept a magic continuously active that maintained his body in its optimal state at all times. With it, even when something went wrong without his noticing, he could counter the abnormality through the changes in his body and Od, and recover.
 
-Right now, too, his body was endlessly healing away whatever bizarre power the woman was using on him.
+Right now, too, it seemed his body was endlessly healing away whatever bizarre power the woman was using on him.
 
 Still, this power had a flaw of its own. —The sheer frailty of Felix’s own body.
 
@@ -424,7 +424,7 @@ Eyes blown wide, voice cracking with bravado as he barked out his challenge—Su
 
 “…So that’s what this is.”
 
-If whatever was happening to Subaru right now came from the same cause his own body was endlessly healing away, then Felix could guess what Bellaris was doing.
+If what was happening to Subaru right now and what Felix’s own body kept endlessly healing came from the same cause, then Felix could guess what Bellaris was doing.
 
 She was scattering it. —Into the air, a *poison* that drove people mad.
 

@@ -132,7 +132,7 @@ Before Abel’s ice-cold definition, Subaru’s breath caught in his throat.
 
 Once again, Subaru realized how far apart his and Abel’s positions were—the horizons of a ruler and everyone else. The gulf was wider than Subaru understood.
 
-When Abel spoke of minimizing casualties, he gave no consideration to harm to Guaral’s citizens. —No, even if the citizens escaped harm, he gave no consideration at all to losses among the imperial soldiers.
+In other words, Abel gave no consideration to harm to Guaral’s citizens. —No, even if the citizens escaped harm, he gave no consideration at all to losses among the imperial soldiers.
 
 Which, truthfully, had been obvious ever since he burned the imperial camp that had targeted him.
 
@@ -194,7 +194,7 @@ He looked around the assembly hall again, taking in each face. All eyes were on 
 
 Flop’s eyes went round, and he put both hands to his face.
 
-Around the fire, the rest of the assembly hall tilted their heads in unison with a puzzled “His face?”
+Hearing this, the others in the assembly hall likewise tilted their heads with a puzzled “His face?”
 
 “Ah, true enough.”
 
@@ -284,7 +284,7 @@ His breath catching at how razor-sharp that look was, Subaru thrust a hand out w
 
 “Huh?”
 
-Rem as she was now probably had no idea what he meant, but even Ram could hardly have written him off faster.
+The comparison would mean nothing to Rem as she was now, but even Ram could hardly have written him off faster.
 
 Heartwarming as that family resemblance might be, right now regaining Rem’s lost trust was his top priority.
 
@@ -364,7 +364,7 @@ In any case, the question now was—
 
 “P-please wait a moment!”
 
-Right in the middle of Subaru and Abel’s tactical back-and-forth, Rem raised her voice again.
+Right in the middle of Subaru and Abel’s back-and-forth, Rem raised her voice.
 
 With disbelief still written across her face, she looked back and forth between Subaru and Abel.
 
@@ -484,7 +484,7 @@ All that mattered was looking feminine in a way that would give the other side n
 
 “Rem?”
 
-Quietly raising a hand from near the doorway was Rem.
+At that point, it was Rem who quietly raised a hand.
 
 Ever since the business with Flora, Rem had made no secret of her distrust of Subaru. Now her face grew serious. Perhaps watching them discuss the plan in earnest had given her something to think about.
 

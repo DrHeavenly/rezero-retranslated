@@ -58,7 +58,7 @@ Prompted by the looks Beatrice and Emilia gave him, Zikr began with “Truth be 
 
 Cutting into Zikr’s explanation, the one who spoke in a quiet voice was Abel.
 
-When Zikr bowed his head respectfully with a “Yes, sir,” without even glancing his way, Abel slid his fingers up the cheek of his *oni mask*, hiding his expression behind his hand.
+When Zikr bowed his head respectfully with a “Yes, sir,” Abel, without even glancing his way, slid his fingers along the cheek of his *oni mask*, hiding his expression behind his hand.
 
 But just before that hand hid his expression completely, Emilia saw it quite clearly.
 
@@ -82,7 +82,7 @@ At Priscilla and Otto’s words, Abel lowered the hand resting against his mask.
 
 “The true nature of the people of the Empire—no, of human beings—lies in strife, and the flame of the will to fight never dies so long as life endures. Even if one puts a lid on it, the heat remains trapped inside.”
 
-“Until eventually it loses any outlet and blows up in a massive explosion, is it?”
+“Until eventually it loses any outlet and blows up in a massive explosion, is that it?”
 
 “Our timing is terrible…”
 

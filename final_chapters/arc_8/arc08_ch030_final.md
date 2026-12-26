@@ -110,7 +110,7 @@ Roswaal felt he understood what lay in Berstetz’s heart—though unfortunately
 
 In any event, that too was a major part of what their discussion would center on.
 
-“The enemy is mighty, and the situation is mired in chaos. When we are in peril unless we stand as one, this is hardly the time for infighting among ourselves, wouldn’t you agreeee, Subaru-kun?”
+“The enemy is mighty, and the situation is mired in chaos. When failing to stand as one would put us in peril, this is hardly the time for infighting among ourselves, wouldn’t you agreeee, Subaru-kun?”
 
 “…I know that without you telling me.”
 

@@ -236,7 +236,7 @@ And the two girls snuggled close together like sisters looked back to meet her g
 
 “…Yep, I understand.”
 
-“But you haven’t seen Louis do anything dangerous or bad. And Louis, for both you and Subaru?”
+“But you haven’t seen Louis do anything dangerous or bad. And Louis was there for both you and Subaru?”
 
 “Yep, she tried to protect us. Really, it’s not a lie. Abel-chin, Al-chin, Taritta-chan, and Yorna-chan all know it’s true, right?”
 

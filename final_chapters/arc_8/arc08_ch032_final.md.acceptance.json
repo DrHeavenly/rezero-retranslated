@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch032_jp.md",
   "source_sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2",
   "final_path": "final_chapters/arc_8/arc08_ch032_final.md",
-  "output_sha256": "badfa7bc4e5438b8006c4f7911e733e92ff7a01c48def3ed41ad84f6370f85de",
+  "output_sha256": "84c154d9cb8c1e0737e1602fa6d404fd76c39cf6f71f1fd2a974bdcf48e4a893",
   "reference_sha256": "4b08e23a01230cf2b290dfaa7fc7155ecca666c7edbdff89d0b58f8936c2fac7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -96,6 +96,23 @@
         "大要塞 is “great fortress”"
       ],
       "prior_receipt_sha256": "64c48007b747c86526e6f343076e5c28a426bf96d68ac8d409e1b7235473bfcd"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "badfa7bc4e5438b8006c4f7911e733e92ff7a01c48def3ed41ad84f6370f85de",
+      "output_sha256": "84c154d9cb8c1e0737e1602fa6d404fd76c39cf6f71f1fd2a974bdcf48e4a893",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        129
+      ],
+      "findings": [
+        "The Japanese says the scene itself evoked the word 'sealing' that Beatrice had used, and it was the sight of her hand that brought it to mind; the English makes her mention of sealing the trigger."
+      ],
+      "prior_receipt_sha256": "9a5a9fd760a39555c5fedcfd5596cfa4b8c74820e92ddde0a393100e68ce87e0"
     }
   ]
 }

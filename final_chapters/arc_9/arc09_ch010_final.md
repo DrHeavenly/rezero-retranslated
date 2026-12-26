@@ -242,7 +242,7 @@ In any case—
 
 “Showed me all over again there’s always someone higher up. Gotta make sure I don’t get full of myself.”
 
-“…You’re strong, Garfiel. Out of everyone I know, I’d reach you quicker counting from the top.”
+“…You’re strong, Garfiel. Out of everyone I know, you’re a lot closer to the top than the bottom.”
 
 “And my job’s to climb all the way to the very top, ain’t it?”
 

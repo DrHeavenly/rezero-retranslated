@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch073_jp.md",
   "source_sha256": "ff3b37ba37793edaa1bfb55863cbb8418083d11712caf88f5648f86adac3f0bb",
   "final_path": "final_chapters/arc_8/arc08_ch073_final.md",
-  "output_sha256": "f78f293e12b11d0cd398241040e44f5ca8ecb4c64fce1031cc3e2ca68062fb3d",
+  "output_sha256": "3cac6b9b4201cb041c5e7af4d1d0a9d93987f238e954b9136c08becc63bf196d",
   "reference_sha256": "b0aed7aaa3bff6f40dd6bc8f45b03b70e30db1ef4c9edece3c8cafe1c53219a5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -120,6 +120,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "6fe784cd17914b027bde01555c82310bc8d708d0249bae5d1f16b5905d010824"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f78f293e12b11d0cd398241040e44f5ca8ecb4c64fce1031cc3e2ca68062fb3d",
+      "output_sha256": "3cac6b9b4201cb041c5e7af4d1d0a9d93987f238e954b9136c08becc63bf196d",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        65
+      ],
+      "findings": [
+        "\"Her current self as Sphinx overwritten, into the Witch of Greed\" makes the reader stumble: the passive participle leaves \"into\" with nothing to attach to, while the Japanese has her actively overwriting her present self to become Echidna."
+      ],
+      "prior_receipt_sha256": "c3f9ad714f1de093256ffb5bc82024e0535f155598b4b068fd3500cb36801923"
     }
   ]
 }

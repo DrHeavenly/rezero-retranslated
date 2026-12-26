@@ -54,7 +54,7 @@ And then—
 
 “Ih-ah-ah-ih-ah-uh.”
 
-Peeling away the proof of what that once-living being had been in life, as if to verify it, a star named Spica devoured the role that had him driven hard as a corpse.
+Peeling away the proof of what that once-living being had been in life, as if to verify it, a star named Spica devoured the role of being worked mercilessly as a corpse soldier.
 
 Behind Spica, who had darted past at a speed that practically gouged the street and swung her little hand, the corpse whose role had been devoured—no, the body of Gaoran Peishit—crumbled into dust.
 
@@ -364,7 +364,7 @@ Her voice carrying a joy she could not fully hide, the deer-antlered girl in a k
 
 “I’m not letting you go off anywhere on your own anymore. Talk to me properly, Bal-nii.”
 
-Tightening her sun-bright, cheerful expression, the young woman resolved to face a cruel reunion, with a mage lending her a hand, locked eyes with the flying dragon rider soaring across the heavens.
+Tightening her sun-bright, cheerful expression, the young woman who had resolved to face a cruel reunion, with a mage lending her a hand, locked eyes with the flying dragon rider soaring across the heavens.
 
 And then—
 

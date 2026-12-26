@@ -34,7 +34,7 @@ To keep even one more person from being lost. With these same hands that had mer
 
 It was a contradiction. Even so, a contradiction was fine. He would not overthink it. He would just follow his heart.
 
-Follow his heart, and just take down enemies with his own strength, heal his allies, and save them.
+He only had to follow his heart, take down enemies with his own strength, heal his allies, and save them.
 
 If Garfiel could save even one more person by giving up his sleep, then he would just keep doing that.
 
@@ -188,7 +188,7 @@ After laughing, he wondered briefly whether it was all right to laugh, and then,
 
 As Anastasia smiled gracefully and laid her cards out so openly, Otto responded with a quiet “I see,” keeping his face calm as though it were nothing at all.
 
-Inside, however, he could not remain nearly as unruffled as his expression suggested. —Whatever the pretext, Anastasia had fulfilled the role she had promised the Kararagi City-States. Her standing with the Kararagi Council that had dispatched her would rise, giving Anastasia yet another solid tailwind in the Royal Selection.
+Inside, however, he could not remain nearly as unruffled as his expression suggested. —In any case, Anastasia had fulfilled the role she had promised the Kararagi City-States. Her standing with the Kararagi Council that had dispatched her would rise, giving Anastasia yet another solid tailwind in the Royal Selection.
 
 Of course, Emilia too had been directly asked for aid by Emperor Vincent during the Vollachian Empire’s existential crisis, and had earned the distinction of contributing greatly to the battle against the Great Disaster.
 

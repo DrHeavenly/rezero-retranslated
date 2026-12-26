@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch034_jp.md",
   "source_sha256": "71fb20fd6d5eba7f64a1e177288b46f04151ef4378807115fb7baa09021ee8d1",
   "final_path": "final_chapters/arc_10/arc10_ch034_final.md",
-  "output_sha256": "f73a7c0775d292ae9d82947e6bf295ff2a4101dcea7ac4f2eed9785144e8559f",
+  "output_sha256": "557f9a09da86a0bd0e18d06c1da6aeec594618c9613231262d299560f6e6cc25",
   "reference_sha256": "112acf1aa2275541e7dedf127ba2b9ab99e3d9e040c35a5c5130c755a20a8fed",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -72,6 +72,25 @@
         "repeated line matches its earlier wording"
       ],
       "prior_receipt_sha256": "d1cedf96c4625cff89957f57b5d3a41a6b595cd4267267dc75a351672fc45f0a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f73a7c0775d292ae9d82947e6bf295ff2a4101dcea7ac4f2eed9785144e8559f",
+      "output_sha256": "557f9a09da86a0bd0e18d06c1da6aeec594618c9613231262d299560f6e6cc25",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        185,
+        213
+      ],
+      "findings": [
+        "\"His own body\" follows \"happening to Subaru\" with Felix not yet named, so it reads as Subaru's body, while the Japanese says フェリックスの体.",
+        "どうやら marks this as Felix's inference about what is happening to him, but the English states it as plain fact."
+      ],
+      "prior_receipt_sha256": "8002a374f715bbf8d53223ca21cf43cb89ad980d735d7e69a83070c5966cc932"
     }
   ]
 }

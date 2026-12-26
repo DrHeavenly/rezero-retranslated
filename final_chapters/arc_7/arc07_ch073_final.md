@@ -604,7 +604,7 @@ Even if Subaru reached out, no matter what he did, there was absolutely no savin
 
 He should not have died. Subaru should not have died.
 
-He couldn’t afford to lock it in.
+He should not have locked it in.
 
 Subaru’s starting point whenever he began again after *death*, which kept getting pushed later and later—
 

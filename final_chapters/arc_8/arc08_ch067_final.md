@@ -452,7 +452,7 @@ Yet the howling red wind of blades kept them at bay, and under the coordination 
 
 Suddenly, gazing upon the same sight as Tanza, Yorna let those words slip.
 
-The complexity of the emotions poured into them was beyond Tanza’s reckoning. —Her wavering eyes, her trembling voice, all of it had been shaped by years beside which Tanza could do no more than stay close.
+The complexity of the emotions poured into them was beyond Tanza’s reckoning. —Her wavering eyes, her trembling voice, all of it had been shaped by years that Tanza could do no more than stay close to.
 
 She did not clearly know the full details.
 

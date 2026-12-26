@@ -792,7 +792,7 @@ He heard Abel click his tongue behind him, yet Subaru didn’t stop, raising his
 
 “Hah—!”
 
-The tip of the swung whip flew at a speed you’d be a fool to underestimate as a child’s strength.
+The tip of the swung whip flew at a speed you’d be a fool to dismiss as the work of a child’s arm.
 
 Its accuracy fell short of when he’d had his original body size, yet his focus in this extreme state came through. Even if his shrunken body had forgotten the days of training it took to master the whip, sheer willpower worked a miracle.
 
@@ -922,7 +922,7 @@ Abel replied coldly to Sphinx, whose intact left eye widened at what had transpi
 
 “Aah…”
 
-Having lost her left hand and had her right arm severed, Sphinx lost her balance as she tried to flee, crashing heavily onto her back in the imperial capital street without even breaking her fall.
+Having lost her left hand and had her right hand severed, Sphinx lost her balance as she tried to flee, crashing heavily onto her back in the imperial capital street without even breaking her fall.
 
 Exhaling deeply, Subaru looked down at the Witch, who had traded places with him and now lay on her back in the dirt.
 
@@ -966,7 +966,7 @@ A shock that great was only natural.
 
 “—Combat required,” the voices said as one.
 
-For the ones who had finished off the cornered Sphinx were multiple, unscathed Sphinxes—the Witch, gathering in a swarm.
+For the ones who had finished off the cornered Sphinx were multiple, unscathed Sphinxes—Witches all—who had come gathering in a swarm.
 
 ***
 

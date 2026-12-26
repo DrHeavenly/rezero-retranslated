@@ -494,7 +494,7 @@ Her blue eyes were fixed squarely on Subaru’s face. If so, whatever had surpri
 
 “What’s wrong? Don’t tell me this is the first time you’ve actually looked me in the face—that’d be pretty sad.”
 
-“It is nothing like that, however… um, there are tears.”
+“It is nothing like that, however… um, your tears…”
 
 “Tears?”
 
@@ -644,7 +644,7 @@ Todd was a friendly guy, but Subaru didn’t think he’d ever get used to the a
 
 They needed to leave as soon as possible and find some way to link back up with Emilia and the others.
 
-Renewing that resolve, Subaru gripped the bone platter tighter in both hands—and blinked.
+Renewing that resolve, Subaru gripped the bone platter tighter—and noticed something.
 
 “…Wait a second. My fingers don’t hurt. Did that sludge medicine kick in already?”
 

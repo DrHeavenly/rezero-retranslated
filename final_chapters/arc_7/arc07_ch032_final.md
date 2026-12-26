@@ -102,7 +102,7 @@ To Subaru, Al was the only person from back home, as well as the guy who had cla
 
 Al tilted his head as if that didn’t quite add up, though Subaru let the remark slide past him.
 
-What mattered right now was neither that Priscilla had reassessed Subaru, nor the fact that Al had contributed to his change of heart.
+What mattered right now was neither that Priscilla had reassessed Subaru, nor the fact that Al had contributed to her change of heart.
 
 “What is required is a resolution to this debate… namely, how Priscilla intends to deal with us going forward. Cease derailing the conversation any further.”
 
@@ -204,7 +204,7 @@ To Subaru’s question, however, Abel shook his head with a “No.”
 
 Even after hearing the concrete explanation, it was a relationship dynamic Subaru could not wrap his head around.
 
-He could not understand the mentality of leaving generals under one’s own command to try to kill each other, nor could he fathom the mindset of obeying that order and moving into the house of the person trying to murder you.
+He could not understand the mentality of leaving generals under one’s own command to try to kill each other, nor could he fathom the mindset of going along with that and living in the house of the person trying to murder you.
 
 In the first place—
 

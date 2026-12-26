@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch059_jp.md",
   "source_sha256": "566c1231bb6798755f6a2a4e392ff5087085a77b48e17e438adf7621e18a3561",
   "final_path": "final_chapters/arc_8/arc08_ch059_final.md",
-  "output_sha256": "2066430bff1965d3ec7a4561352aee8cad09f52da590ded4d3d1daa07051416f",
+  "output_sha256": "db01563a60449ad49a7a9aa34243fe243d91742d1e88aed9de667ba9873b0bf0",
   "reference_sha256": "4c40663685a987e5c53767f7571b7e7026024ae7cd01adc3f74a8dc17c266ff0",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -258,6 +258,42 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "46672d251391eabba89b6d585a99f16cd611fc40ce4bf0515d77c74b7f0b8430"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2066430bff1965d3ec7a4561352aee8cad09f52da590ded4d3d1daa07051416f",
+      "output_sha256": "ab7282bb56deef80d2efbf01a3af31279ebc87bf0550d11e2dbddee23b07fba9",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        484
+      ],
+      "findings": [
+        "The singular \"the Witch\" set against plural \"Sphinxes\", with \"gathering in a swarm\" trailing after it, makes the reader stumble over who is gathering."
+      ],
+      "prior_receipt_sha256": "05361d8c0b449de1ca0c244346ebefe32ee240ecd6b04c90c101c97eb1b12ac5"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ab7282bb56deef80d2efbf01a3af31279ebc87bf0550d11e2dbddee23b07fba9",
+      "output_sha256": "db01563a60449ad49a7a9aa34243fe243d91742d1e88aed9de667ba9873b0bf0",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        397,
+        462
+      ],
+      "findings": [
+        "\"a speed you’d be a fool to underestimate as a child’s strength\" equates a speed with a strength, so the reader stumbles on the comparison.",
+        "The Japanese uses 手 for both limbs (左手, 右手), but the English makes the second one an \"arm\", creating a contrast that is not there."
+      ],
+      "prior_receipt_sha256": "fd46de2c148de36e1d808a145ee65924cb25a578b596b4d97f739e956676e2bb"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch052_jp.md",
   "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
   "final_path": "final_chapters/arc_9/arc09_ch052_final.md",
-  "output_sha256": "bc56adf8ff2cee0f0013172ff13d186df3319addfe1cd6bf04375cba956f251e",
+  "output_sha256": "47c8750dce4e980c7469ad933db43cd23345275a043e1bf89a26c69cb8e16c69",
   "reference_sha256": "8862da36df42d7974322614fcca3a5f8d271e84a7ff69df5d32b130010aff0a8",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -85,6 +85,25 @@
         "砂海 is “sea of sand”"
       ],
       "prior_receipt_sha256": "ef1023af543f7b7156bca92fd216788b17c031cff5c0580fb3aeed4d63d611dc"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "bc56adf8ff2cee0f0013172ff13d186df3319addfe1cd6bf04375cba956f251e",
+      "output_sha256": "47c8750dce4e980c7469ad933db43cd23345275a043e1bf89a26c69cb8e16c69",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        235,
+        268
+      ],
+      "findings": [
+        "The opening participles describe the Witch but grammatically attach to Aldebaran, so he seems to be the one seeking no understanding and parting ways.",
+        "“and collapsing to the ground, Aldebaran wept” clumsily repeats the name within one clause chain, as if a second person were being introduced."
+      ],
+      "prior_receipt_sha256": "a8403515356821839daeab252c2aaededb92a6aa102202f2861a5197aa3cd048"
     }
   ]
 }

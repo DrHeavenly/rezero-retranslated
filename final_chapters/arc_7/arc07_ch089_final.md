@@ -38,7 +38,7 @@ In the view of the learned, it was likely a heretical art discovered by abnormal
 
 In any case, to those people, the insect-cage folk were merely a byproduct.
 
-Those who placed inscrutable *insects* into their bodies and desired symbiosis with postnatally acquired power were the ancestors of the insect-cage folk, and that madness had been passed down in an unbroken pulse to the present day.
+Those who placed inscrutable *insects* into their bodies and desired symbiosis with a power they had not been born with were the ancestors of the insect-cage folk, and that madness had been passed down in an unbroken line to the present day.
 
 Let us return to the subject. —The custom was to wait until the age of twelve for the ritual in which a member of the insect-cage folk placed an *insect* into themselves for the first time.
 
@@ -222,7 +222,7 @@ No *insect* could possibly stay alive inside a body that was still burning.
 
 “What is fearsome is the idea itself.”
 
-Even if he could use healing magic, its purpose was to heal, not to harm, and it could not kill the *insects*. Yet unless he eliminated the *insects*, he could not heal his wounds with magic.
+Even if he could use healing magic, it could not kill the *insects*, whose purpose was not to do harm. Yet unless he eliminated the *insects*, he could not heal his wounds with magic.
 
 It was the best way out of that dilemma, yet Kafma could not believe Garfiel had arrived at it by thinking it through.
 

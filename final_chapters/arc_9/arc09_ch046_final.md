@@ -1,6 +1,6 @@
 # Chapter 46 — The Witch of Melancholy
 
-—God, Buddha, Od Laguna. For all my life, I swear never to have any likes or dislikes.
+—God, Buddha, Od Laguna. For all my life, I swear never to be picky about anything.
 
 ***
 
@@ -176,7 +176,7 @@ Calling himself the Bizarre Eater and throwing himself into his feasting everywh
 
 Saying so with a sultry, sadistic cackle, the monster had declared she would become Roy’s mother.
 
-Neither opening his heart nor depending on her, Roy had used Mother in hopes of a possibility he could not find on his own. Most likely, the feeling was mutual.
+Neither opening his heart nor depending on her, Roy had used Mother in hopes of a possibility he could not find on his own. Most likely, it went both ways.
 
 Yet no matter how much he devoured, even when he took that love-stained hand, he never obtained what he wanted.
 

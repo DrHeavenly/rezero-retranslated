@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch004_jp.md",
   "source_sha256": "21b845eb2d18b1e33c6eaacc7ad00d6914841f4a9387c44355fb665f1db57f4f",
   "final_path": "final_chapters/arc_9/arc09_ch004_final.md",
-  "output_sha256": "294960fae52bddf4c9a2feb8ea566b41ec4efccc8d2cc31b2c990deebbd442bc",
+  "output_sha256": "e33ec3f7b075898e6a8bc5500765af5b63cded2c742d994a2b550c83e891a64c",
   "reference_sha256": "daeaecfe475741aed4c23185eaf603af308d0ba59b4a8f207eeff2f412083165",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,23 @@
         "“the question of having kept her promise” implies the promise to bring Priscilla back was kept, but 約束の是非 only means the rights and wrongs of that promise, and Priscilla was lost."
       ],
       "prior_receipt_sha256": "dfcf934dcc42840c3634e594373baf0c446c560d243e8140a751ab70dce473c6"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "294960fae52bddf4c9a2feb8ea566b41ec4efccc8d2cc31b2c990deebbd442bc",
+      "output_sha256": "e33ec3f7b075898e6a8bc5500765af5b63cded2c742d994a2b550c83e891a64c",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        107
+      ],
+      "findings": [
+        "一緒に守ってやる means the dragon will protect it together with him, but \"for her too\" drops \"together\" and brings in a \"her\" not in the line; \"Unlike with a human\" also garbles the plain comparison ニンゲンと違って."
+      ],
+      "prior_receipt_sha256": "072529d87143588df02932a5f0be78562bfcdd0cbeb2c5c71bc92b57dae02e8e"
     }
   ]
 }

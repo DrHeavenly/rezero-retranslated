@@ -34,7 +34,7 @@ Having squandered the entire lead built up by Yae, who had stayed behind to buy 
 
 “Well, yeah, if I get caught here!”
 
-Snapping back at the hallucinated Yae, Aldebaran met Emilia with a barrage of flung stones. Yet this second rehash after the boulder drop Emilia evaded too, twisting her body midair with divine grace.
+Snapping back at the hallucinated Yae, Aldebaran met Emilia with a barrage of flung stones. Yet Emilia evaded this rehash of the boulder drop, twisting her body midair with divine grace.
 
 “Are you kidding me?!”
 

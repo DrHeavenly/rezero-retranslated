@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch014_jp.md",
   "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
   "final_path": "final_chapters/arc_9/arc09_ch014_final.md",
-  "output_sha256": "83379fb50253f86a669742397574cfddcf9e4ce6e7dc39cd1209cfd656fff87c",
+  "output_sha256": "ff4fa061c9105edb01e4c563940e5803900e1ede491f83730417ea6395599df6",
   "reference_sha256": "5d9faab879b7ab93755c4c098b054cf29bb78094e9a71c1477c6cc541197d390",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -153,6 +153,40 @@
         "the one cornered is Reinhard"
       ],
       "prior_receipt_sha256": "991c8b24a88d68481607e4c313b7ec0d97edfeba23a1bbe49fb4d01ac3037122"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "83379fb50253f86a669742397574cfddcf9e4ce6e7dc39cd1209cfd656fff87c",
+      "output_sha256": "1bda309b189dc3424edcfe1c0b423768138cc015867573c9b8fc62440fb10fe7",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        263
+      ],
+      "findings": [
+        "\"I decided that, and then, I, started this\" stumbles: the comma splits subject from verb, and \"and then\" turns the resolve he started with (そう決めて) into a separate earlier step."
+      ],
+      "prior_receipt_sha256": "d6dc10f9593d5d4bc07c7671a2750a8b188089bcf7f7342570954acffd9a3284"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1bda309b189dc3424edcfe1c0b423768138cc015867573c9b8fc62440fb10fe7",
+      "output_sha256": "ff4fa061c9105edb01e4c563940e5803900e1ede491f83730417ea6395599df6",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        31
+      ],
+      "findings": [
+        "\"trample that respect of his opponent’s viciously into the dirt\" makes the reader stumble, because the possessive \"opponent’s\" runs straight into the adverb \"viciously\"."
+      ],
+      "prior_receipt_sha256": "151b71f0f53198e34a4cef29ecdaab37c030787de855c69e270eac7de9a69f88"
     }
   ]
 }

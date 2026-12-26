@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_7/arc07_ch056b_jp.md",
   "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
   "final_path": "final_chapters/arc_7/arc07_ch056b_final.md",
-  "output_sha256": "df2c709f2b6e661e79c04c00dea6a188d7c85d3fb37f2d705330bc81680a9f8c",
+  "output_sha256": "a4f273a2e16b01286a19761b77fdd4634fb81f5b815d5170495a2e272940d8b4",
   "reference_sha256": "b25312ed9fbab13998a619ed3084597d7c116f3b5b34a7f283852fc4b29bad8a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -112,6 +112,23 @@
         "魔剣 is “magic sword”"
       ],
       "prior_receipt_sha256": "85bc0597320343bbeb5d3440d8cf0d878e1ea84f7c3d50b436a5e5063c3f872c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "df2c709f2b6e661e79c04c00dea6a188d7c85d3fb37f2d705330bc81680a9f8c",
+      "output_sha256": "a4f273a2e16b01286a19761b77fdd4634fb81f5b815d5170495a2e272940d8b4",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        304
+      ],
+      "findings": [
+        "\"Kicked the ground hard before him\" reads as if she struck the dirt, or did so earlier than he did, when 地面を蹴った means she launched herself off the ground in front of the boy."
+      ],
+      "prior_receipt_sha256": "2bb860806485000f5939a348d7b4ae573615a2f3de6c68e5be21caa8706f050d"
     }
   ]
 }

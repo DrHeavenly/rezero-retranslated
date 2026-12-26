@@ -130,7 +130,7 @@ Not anger, but a flame of resolve and determination.
 
 “—. Hoh, made up your mind, have you? Can you reclaim my interest? Speak—what have you resolved to do?”
 
-Whether she meant it or not, Priscilla met Arakiya’s quiet appeal with that provocative prompt. At that, Arakiya jerked her chin up and cried out, “I am going to!”
+Whether she meant it or not, Priscilla met Arakiya’s quiet appeal with that provocative prompt. At that, Arakiya jerked her chin up and cried out, “I—!”
 
 As she shouted, Arakiya bent her knees beneath her slender frame—
 
@@ -210,7 +210,7 @@ Whether she would thrust it at him, unleash magic from it, or produce some altog
 
 That single certainty made the pupils of Subaru’s black eyes contract with urgency and tension.
 
-Until—
+But—
 
 “—Man, oh man, bro! Till I heard your voice a second ago, not even I recognized that was you!”
 
@@ -540,7 +540,7 @@ And just as Subaru tried to push himself back to his feet to start carrying the 
 
 Both the seated Subaru and the kneeling Abel fell silent.
 
-Priscilla’s gaze and single command quietly cowed them both, the crimson beauty crossing her arms beneath her ample chest.
+What had quietly cowed them both was the gaze and single command of the crimson beauty whose folded arms lifted her ample chest as though to show it off—Priscilla.
 
 They were acquainted, hardly strangers.
 

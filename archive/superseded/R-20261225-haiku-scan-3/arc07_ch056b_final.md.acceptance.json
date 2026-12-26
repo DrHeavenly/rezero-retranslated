@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-11-28T18:27:36.091091+00:00",
+  "source_path": "raws_jp/arc_7/arc07_ch056b_jp.md",
+  "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+  "final_path": "final_chapters/arc_7/arc07_ch056b_final.md",
+  "output_sha256": "df2c709f2b6e661e79c04c00dea6a188d7c85d3fb37f2d705330bc81680a9f8c",
+  "reference_sha256": "b25312ed9fbab13998a619ed3084597d7c116f3b5b34a7f283852fc4b29bad8a",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc07_ch056b",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "3c2233013b08d0478e77ba4941cc978cb6e69a04b50c3519fb44e43eca1a5827",
+    "writer": {
+      "role": "writer",
+      "agent": "/root/q056b_writer",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-11T05:22:54.698579+00:00",
+      "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+      "reference_sha256": "a066cd258898e867457b4f0504ef70eb8764f5e37acba899ec7edfb3bc4e93c0",
+      "output_sha256": "761a1a7a0633bf556f4ff6c352d48c3dcbde9230db03b6a2fbd6d99d1b64f744",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-7ef90ebe",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-11-28T05:49:38.134312+00:00",
+      "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+      "reference_sha256": "b25312ed9fbab13998a619ed3084597d7c116f3b5b34a7f283852fc4b29bad8a",
+      "draft_sha256": "558e17ee44e513af97b377e73d084fcc0542dfb0c1a95ccd4fd6bb7d7a800e4a",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "5bac37a7ce4dfe33c4618fa87fa804f326d69f2a92603283b7a1a4401a93bde9",
+      "report_sha256": "525d44380ddf67bee3fe44b9ce2eff79a50bef04582fd8016256be90fc33d1ad",
+      "changes_reported": 90,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-f7654b54",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-11-28T18:27:35.968092+00:00",
+      "source_sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036",
+      "reference_sha256": "b25312ed9fbab13998a619ed3084597d7c116f3b5b34a7f283852fc4b29bad8a",
+      "draft_sha256": "558e17ee44e513af97b377e73d084fcc0542dfb0c1a95ccd4fd6bb7d7a800e4a",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "5bac37a7ce4dfe33c4618fa87fa804f326d69f2a92603283b7a1a4401a93bde9",
+      "output_sha256": "c79ce099027dacb7c97b2299b74cc260884246e53188aebc73deea2cedbfb752",
+      "report_sha256": "b4b14eca3411f92f33c2a155a28f929a2c16a45e46efb5ad06b5e0e5cdec79aa",
+      "changed_blocks": 90,
+      "decisions": {
+        "keep": 48,
+        "amend": 42,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "558e17ee44e513af97b377e73d084fcc0542dfb0c1a95ccd4fd6bb7d7a800e4a",
+      "prior_receipt_sha256": "bcb092ce1c726a6c489da549bb81a5ab4239cb909d02e225758f7c722b76aa49",
+      "prior_run": "translations/work/Q20261110-arc07_ch056b-name-revision"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c79ce099027dacb7c97b2299b74cc260884246e53188aebc73deea2cedbfb752",
+      "output_sha256": "1b625449de3d4e4e0c7b440289e6d63ce0b29c2a3a1a5571c180674c6c383cf4",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        157,
+        158,
+        159,
+        418
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "f5c83e617a04e385491a6629132410842b26819b4452244803b93295d1787861"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1b625449de3d4e4e0c7b440289e6d63ce0b29c2a3a1a5571c180674c6c383cf4",
+      "output_sha256": "df2c709f2b6e661e79c04c00dea6a188d7c85d3fb37f2d705330bc81680a9f8c",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        440
+      ],
+      "findings": [
+        "魔剣 is “magic sword”"
+      ],
+      "prior_receipt_sha256": "85bc0597320343bbeb5d3440d8cf0d878e1ea84f7c3d50b436a5e5063c3f872c"
+    }
+  ]
+}

@@ -314,7 +314,7 @@ Directly across from her, with a crackling campfire between them, sat a man faci
 
 Clutching his sheathed sword to his chest and huddled as still as a corpse was a red-haired man radiating gloom in every direction—Heinkel.
 
-At the mouth of a natural cavern in the rocky terrain, Felt and Heinkel were alone together, passing a dismal stretch of time while waiting for the others who had gone off to secure the perimeter and clear out the sabotage.
+At the mouth of a natural cavern in the rocky terrain, Felt and Heinkel were alone together, passing a dismal stretch of time while waiting for the others who had gone off to secure the perimeter and eliminate any interference.
 
 Supposedly, Heinkel had been left in charge of watching Felt, yet judging by who was actually looking at whom, you’d never know who the guard was. Refusing not just the dried meat for dinner but even a sip of water, his utter shutdown against the outside world was rubbing Felt’s nerves raw for all it was worth.
 

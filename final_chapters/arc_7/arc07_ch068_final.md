@@ -556,7 +556,7 @@ However—
 
 Scratching his head roughly, Subaru let out a grumpy “Aah~.” Yet even when he acted like that, he couldn’t turn Tanza and the others’ curiosity aside.
 
-Even if he had no idea why wanting to know about Subaru’s father had turned into such a big topic.
+Even if he had no idea why the conversation had turned to wanting to know about Subaru’s father.
 
 “My dad is someone I look up to. He’s super cool, adored by a ton of people, and always right at the center of everyone. How do I put it—he’s got charisma, or like… this natural-born leader quality he’s had since birth, and he’s amazing.”
 

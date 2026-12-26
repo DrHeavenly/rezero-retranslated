@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch059_jp.md",
   "source_sha256": "638cb1ab47ed47e89355cbd4642a95336335b27f314cf906f5e1e95fcbd1f638",
   "final_path": "final_chapters/arc_9/arc09_ch059_final.md",
-  "output_sha256": "a9bc04d96304e772c8a9a600effc95e9c24cf785557ee2bfd0d636e3d9167d8b",
+  "output_sha256": "8f5eabb4064133e8761535d428166f2a2868bac3a2b84bf290625744b60fff25",
   "reference_sha256": "43e39ff1fbb3c528896d51887b6a1d1cdc05d8f5d1a0dc3e6061a995c65a4bf2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "159cd1d63a023295ba925f998f78c21b6618733420fe3b017da85eadc0dc6d6f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a9bc04d96304e772c8a9a600effc95e9c24cf785557ee2bfd0d636e3d9167d8b",
+      "output_sha256": "8f5eabb4064133e8761535d428166f2a2868bac3a2b84bf290625744b60fff25",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        115
+      ],
+      "findings": [
+        "\"He would go on the next one; so he had decided\" makes the reader stumble: \"go on the next one\" does not read as acting on the next try (次でいく), and \"so he had decided\" can be misread as a consequence."
+      ],
+      "prior_receipt_sha256": "18ffe9c609b1530a05d156540fa950b5c56f3ec0fef48178959311b83df8270d"
     }
   ]
 }

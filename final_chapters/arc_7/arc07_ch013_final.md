@@ -62,7 +62,7 @@ And even after rummaging through his memories, this crude ceiling still rang no 
 
 Adorable as Garfiel was nowadays, looking up to him and calling him “Cap’n, Cap’n,” the memory of being bound hand and foot and confined by him remained vividly intact inside Subaru even if it belonged to a lost world.
 
-Not that he held a grudge over it, except being held captive was a rare enough life experience that you could hardly forget it even if you tried.
+Not that he held a grudge over it, but being held captive was a rare enough life experience that you could hardly forget it even if you tried.
 
 Still, not even that rough environment matched the memory of this ceiling.
 
@@ -512,7 +512,7 @@ Even so—
 
 “——. ————. This isn’t something I want you to hear, I think.”
 
-“I could force my way into staying right here, you know.”
+“I could stand my ground and refuse to leave, you know.”
 
 “Then… then it’d be playing dirty, but I’d run away.”
 
@@ -548,7 +548,7 @@ Though naturally, he would be much happier if it were the latter.
 
 Now that the two of them were alone inside the assembly hall, Subaru did as Abel told him, dropping heavily to the dirt floor and sitting cross-legged.
 
-Directly across from him, Abel sat down on the dirt in the same posture as before, one knee raised as he looked at Subaru through the mask.
+Directly across from him, Abel likewise sat down on the dirt, one knee raised as he looked at Subaru through the mask.
 
 With the crackling bonfire between them, the two men faced each other across the flames.
 

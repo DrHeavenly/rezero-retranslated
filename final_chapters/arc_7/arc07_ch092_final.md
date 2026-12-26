@@ -14,7 +14,7 @@ That heat had kept smoldering for ages in the hearts of the people of Vollachia.
 
 That heat had lost its chance for release and had been crammed into a box for ages. Yet the confined heat had continued to intensify all the while, until it finally found an opportunity and exploded.
 
-She had no intention of condemning what all that had ended up setting in motion, in and of itself.
+She had no intention of condemning the things that had ended up being set in motion that way, in and of themselves.
 
 Where there were many people, there were all sorts of ways of thinking. Especially across countries, where what people took for granted differed, and different ways of life took root in different soil, different water, different air.
 

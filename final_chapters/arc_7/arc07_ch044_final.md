@@ -442,7 +442,7 @@ When it came to sheer getaway speed, the old geezer was in a league of his own. 
 
 “Subaru, where do you suppose that man’s next hiding spot is…?”
 
-“Mhm, mhm, do you already know where it is again, Subaru-chin?! Do ya, do ya?!”
+“Mhm, mhm, do you know where it is, Subaru-chin?! Do ya, do ya?!”
 
 Things played out the same way as last time. Taritta and Medium looked expectantly at Subaru, who had figured out Olbart’s first hiding spot with ease.
 

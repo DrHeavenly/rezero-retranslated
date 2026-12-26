@@ -258,7 +258,7 @@ Scrubbing her face briskly with her hands, Medium tilted her head with reddened 
 
 “—In a word, love.”
 
-Holding up a single finger, Flop declared it brimming with confidence.
+Holding up a single finger, Flop declared it, brimming with confidence.
 
 Had anyone other than Medium heard that, they might all have tilted their heads or pulled strange faces, not understanding what he meant.
 

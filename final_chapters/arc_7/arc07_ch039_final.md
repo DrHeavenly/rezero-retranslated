@@ -342,7 +342,7 @@ And so—
 
 “————”
 
-As Tanza answered without a beat of hesitation, for the very first time, a faint ripple of emotion crossed her gray eyes.
+As Tanza answered without a beat of hesitation, for the very first time, a faint ripple of emotion crossed her eyes.
 
 Vanishing in the blink of an eye, that fleeting look seemed to Subaru to hold a faint warmth, and he could say nothing further.
 
@@ -412,7 +412,7 @@ Cutting straight across Subaru’s frustration was a high-pitched ruckus echoing
 
 Looking over, Subaru saw Louis and Medium locked in a wrestling match at the door to the adjoining room. Needless to say, Louis stood no chance of overpowering Medium, making it look like a sumo match between an adult and a child.
 
-In short order, Louis was scooped up under Medium’s arm and hauled right back out of sight into the next room.
+In short order, Louis was hoisted onto Medium’s shoulder and hauled right back out of sight into the next room.
 
 “Aah-uuh!”
 
@@ -440,7 +440,7 @@ Hitting the nail right on the head with the exact comparison Subaru had just mad
 
 In point of fact, between the cross-dressing Subaru, the *oni*-masked Abel, and Al, the helmeted bandage man, the three of them looked like guests at a costume party. Even in a city like Chaos Flame teeming with every imaginable race, they looked like they were trying way too hard not to get lost in the crowd.
 
-Though naturally, since Subaru’s cross-dressing was strictly for practical strategic reasons, lumping him in with the other two was completely unfair.
+Though naturally, since Subaru’s cross-dressing was strictly for practical purposes, it was by no means anything of the sort.
 
 “In any event! We did get to see Yorna-san at the castle, but that also meant a run-in with the Emperor’s party… We are safe in assuming that man was your body double, yes?”
 
@@ -482,7 +482,7 @@ That was the key Subaru and the others had come all the way to Chaos Flame to ge
 
 Hearing Abel’s answer, Subaru did not understand, question marks floating above his head.
 
-Equally bewildered for a second, Al raised his hand with an “Abel-chan,”
+Equally bewildered, Al raised his hand with an “Abel-chan,”
 
 “Wait, you’re saying the fake Emperor over there read ahead of time that you’d head for Chaos Flame, Abel-chan? Are you serious? ’Cause if that’s true, that’s bad news.”
 
@@ -650,13 +650,13 @@ Al had resolved an incident in the Empire and asked for his reward eight years a
 
 Chuckling cheerfully, Al seemed to want to spare Subaru any further feeling of obligation.
 
-Right as Subaru felt a fresh wave of gratitude for Al’s consideration, Abel gave a slow nod of understanding from the bed with an “I see how it is.”
+Right as Subaru felt a fresh wave of gratitude for Al’s consideration, Abel gave a nod of understanding with an “I see how it is.”
 
 Pinching the chin of his *oni mask*, Abel lifted it slightly to bare his real face directly to Al,
 
 “I had heard that during the unrest just after I took the throne, a gladiator distinguished himself on the Gladiator Island. I also heard that he asked for no reward… So that gladiator was you, jester.”
 
-“Looks like it, yeah. Honestly, learning that word of it actually reached the Emperor’s ears and that you still remembered it eight years later freaks me out way more. Makes me feel like you’ve probably memorized every dumb joke I’ve cracked during this whole trip too.”
+“Looks like it, yeah. Honestly, learning that word of it actually reached the Emperor’s ears and that you still remembered it freaks me out way more. Makes me feel like you’ve probably memorized every dumb joke I’ve cracked during this whole trip too.”
 
 “Well done. —I shall reward you for your service. No matter what may come.”
 
@@ -720,7 +720,7 @@ Seeing him wobble on his feet, Taritta stepped up and steadied his shoulder with
 
 “Keeping watch for night raids in the middle of a city? Talk about post-apocalyptic…”
 
-Giving a faint laugh at Taritta’s earnest diligence, Subaru decided to take her up on her kind offer.
+Giving a faint laugh at how worried Taritta was, Subaru decided to take her up on her kind offer.
 
 Letting out a long breath, he turned toward the private bedroom assigned to him. Right as he stepped toward the door, however—
 
@@ -812,7 +812,7 @@ Morning sunlight from outside the window was leaking through the tightly drawn c
 
 Feeling the already lively bustle of the Demon City outside, Subaru glanced over at his wig hanging to dry in the shade and hesitated for a second over what to do.
 
-Given everything they had set up so far, he really ought to put on his full Natsumi Schwarz disguise before stepping outside.
+Given everything they had set up so far, he really ought to put on his full Natsumi Schwarz disguise.
 
 Yet if some urgent crisis was unfolding right outside his door, he had no time to put on the disguise. After a brief moment of silent thought, he decided that, either way, checking on the situation came first.
 

@@ -334,7 +334,7 @@ Abel’s words seeped like poison into Subaru as he clutched his head.
 
 Abel’s way of speaking kept any clear answer out of reach, baffling Subaru with what seemed like an old hand’s cunning. At the same time, it also felt as though he were testing him.
 
-Time and again, without stating it outright, Abel had kept telling Subaru.
+Time and again, without stating it outright, Abel had kept telling Subaru:
 
 Think with your own head, and choose.
 

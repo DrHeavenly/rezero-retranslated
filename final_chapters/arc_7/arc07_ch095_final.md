@@ -300,7 +300,7 @@ Even though Olbart was supposed to have crouched down, something had struck Garf
 
 “Gah, aaaaaahhh—!!”
 
-At the crouched Olbart’s flippant words, Garfiel ferociously swung his fist down. It plunged straight toward Olbart’s white-haired head.
+At the crouched Olbart’s flippant words, Garfiel ferociously swung his fist down. It plunged straight into Olbart’s white-haired head.
 
 In that instant, sharp impacts pierced the back of Garfiel’s head, his back, and his rear.
 

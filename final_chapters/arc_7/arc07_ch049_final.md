@@ -612,7 +612,7 @@ Though that meant having to watch over a situation like endlessly pumping air in
 
 Subaru had urged him to hurry, uneasy at the way Louis’s eyes were fixed on Ubilluk’s thin neck. Now Ubilluk let go of his arm.
 
-Having let go of his hand, Ubilluk gently turned his palm toward Subaru’s face,
+Having let go, Ubilluk gently turned his palm toward Subaru’s face,
 
 “—The answer you are searching for is already within you.”
 
@@ -622,7 +622,7 @@ At those unexpected words, Subaru’s eyes went wide.
 
 Seeing that it didn’t click with Subaru, Ubilluk tilted his head with an “Oh my?”
 
-“Could it be that didn’t resonate with you very much?”
+“Could it be that it didn’t resonate with you very much?”
 
 “It’s less that it didn’t resonate and more that I don’t really get what it means…”
 

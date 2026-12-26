@@ -260,7 +260,7 @@ And she ripped the eyepatch clean off,
 
 “Why! Why, why, why do you have Princess’s—!”
 
-Baring her rage, Arakiya revealed the lightless red eye beneath the patch. With Yorna reflected in that sightless eye and both eyes red, Arakiya screamed at her.
+Baring her rage, Arakiya revealed the lightless red eye beneath the patch. With Yorna reflected in that sightless eye, Arakiya fixed both her red eyes on her and screamed.
 
 At Yorna, who bore the flame in her eye and received the blessing of Priscilla’s *Soul Marriage Art*.
 

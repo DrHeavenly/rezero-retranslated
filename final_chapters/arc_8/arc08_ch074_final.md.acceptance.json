@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch074_jp.md",
   "source_sha256": "bbe6ff28ee2ed244a5ff02017e0c2850f3a4ce75313bd2702102ef2f28375c96",
   "final_path": "final_chapters/arc_8/arc08_ch074_final.md",
-  "output_sha256": "40f9bfeb9d361ecf5d0d6ae25b993debb6b6acf468c179557bc1eadf2475110a",
+  "output_sha256": "90f020f6aeec307cac5e6c91fc9ac905653261f5671c36e863cdbf77b6c88798",
   "reference_sha256": "18138bec6f784b2746de29d75f5349db44c5abd4bf774374c355fca2b8ad1a0c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -85,6 +85,46 @@
         "狼人 / 土鼠人 are “wolfman/wolfmen” and “moleman/molemen”"
       ],
       "prior_receipt_sha256": "4b60804ea256fcda5aa5d72aa7fc269bb227b0d181b1104532036173cf5f7c8e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "40f9bfeb9d361ecf5d0d6ae25b993debb6b6acf468c179557bc1eadf2475110a",
+      "output_sha256": "21a7ac4f9e915c9b7fbba0e3358b7e7326a1ad3878851e3325c0807310800e85",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        28,
+        352
+      ],
+      "findings": [
+        "\"had Roswaal ... take off his coat and drape it over him\" reads as if Subaru made Roswaal do it, while the passive かけられる means Roswaal did it unprompted.",
+        "The \"while Spica stayed by his when…\" clause is wedged between the opening modifiers and the main clause, so the sentence derails, and \"with his way lost\" is unidiomatic."
+      ],
+      "prior_receipt_sha256": "b1284f25db2d42875c63c9a8626653b338e49c06c786d00b1f240a62f94b7178"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "21a7ac4f9e915c9b7fbba0e3358b7e7326a1ad3878851e3325c0807310800e85",
+      "output_sha256": "90f020f6aeec307cac5e6c91fc9ac905653261f5671c36e863cdbf77b6c88798",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        87,
+        152,
+        205
+      ],
+      "findings": [
+        "\"For you, you just got dragged into it\" is a stumbling, literal carry-over of お前にとっては.",
+        "\"Were it raindrops, there were the...\" jars, and the trailing \"who could dodge them\" seems to attach only to the Admirer, though all three can dodge.",
+        "星が悪かった is a set phrase with the settled rendering \"Your stars were bad\", but the English changes it to stars not being \"lined up\" and adds a hedging \"Guess\"."
+      ],
+      "prior_receipt_sha256": "a256a8df7b74bf855f97a993e3d45086c14d75bcb7aa9c2e0a9640fc8c6e2df9"
     }
   ]
 }

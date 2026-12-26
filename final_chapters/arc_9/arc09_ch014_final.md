@@ -60,7 +60,7 @@ That was Reinhard’s virtue, and at the very same time the cause of an unbridge
 
 “Wouldn’t it be funny if I said that?”
 
-—The one thing he had fully made up his mind to do was trample that respect of his opponent’s viciously into the dirt.
+—The one thing he had fully made up his mind to do was viciously trample his opponent’s respect into the dirt.
 
 *“—Bwahaaah!!”*
 
@@ -524,7 +524,7 @@ That was the whole reason Aldebaran had stayed to witness every single battle to
 
 That was the absolute conviction by which Aldebaran kept defying more than a hundred thousand defeats.
 
-It would absolutely never waver—I decided that, and then, I, started this.
+It would absolutely never waver—with that decided, I started this.
 
 “—Reinhard van Astrea, of the Sword Saint’s lineage.”
 

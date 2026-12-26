@@ -460,7 +460,7 @@ There was no doubt Grassis was genuinely worried for Reinhard. Even if her post 
 
 “—I see. So we need both you and Arbalest-sama.”
 
-Narrowing her single amber eye, Crusch made Dandon widen his own.
+Dandon’s eyes widened at Crusch, who had said this with her single amber eye narrowed.
 
 Looking genuinely caught off guard, he slowly shook his head after a moment.
 

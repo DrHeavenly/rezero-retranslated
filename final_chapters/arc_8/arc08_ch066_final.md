@@ -150,7 +150,7 @@ Then, noticing Spica peering past Subaru to look at her,
 
 “…I get the feeling you just called Betty ‘Beako,’ in fact. Subaru is the only one permitted to call me that, so you may not, I suppose.”
 
-Looking even more displeased than when she had seen the Crystal Palace, Beatrice then smiled. At that smile, Spica let out a relieved “Uuh,” and Subaru exhaled a long breath as well.
+Beatrice said this with even more displeasure than when she had seen the Crystal Palace, and then she smiled. At that smile, Spica let out a relieved “Uuh,” and Subaru exhaled a long breath as well.
 
 Meanwhile, Abel—who lived in the castle that was the root of all this evil—remained completely indifferent to their little meeting of hearts, simply gazing steadily up at the palace.
 

@@ -606,7 +606,7 @@ The three blinked at the agitated Madelline’s cry, which meant nothing to them
 
 She had no attention to spare for the sudden lapse in her own manner of speaking. Struck by intense surprise and confusion, she stared at Schult.
 
-Her hand released him, and the boy toppled forward with a “Wah!” As he fell over Heinkel once again, Madelline kicked the ground hard before him.
+Her hand released him, and the boy toppled forward with a “Wah!” As he fell over Heinkel once again, Madelline kicked hard off the ground in front of him.
 
 “————”
 

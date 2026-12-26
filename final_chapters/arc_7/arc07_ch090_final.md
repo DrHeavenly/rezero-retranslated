@@ -168,7 +168,7 @@ And the answer to that question was—
 
 “————”
 
-A storm of voices, voices, voices coming flying in.
+A storm of voices, voices, voices came flying in.
 
 From the right and from the left, from above and from below, from the front and from behind, an endless, surging violence of voices.
 

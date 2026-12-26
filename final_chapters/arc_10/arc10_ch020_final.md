@@ -254,7 +254,7 @@ Confirming it, White Sheep looked steadily at Crusch sleeping against Subaru’s
 
 Subaru’s awareness flicked briefly to Crusch’s left eye, hidden beneath its eyepatch.
 
-It was easy to imagine someone targeting her for the unmistakable anomaly that had manifested in her—for that Dragon Eye. The reason White Sheep had gone out of her way to correct “protective custody” to simply “custody” must be because she felt claiming it was merely for Crusch’s safety wouldn’t be honest.
+It was easy to imagine someone targeting her for the unmistakable anomaly that had manifested in her, or for that Dragon Eye. The reason White Sheep had gone out of her way to correct “protective custody” to simply “custody” must be that she felt claiming it was merely for Crusch’s safety wouldn’t be honest.
 
 Defying Subaru’s expectation, however, White Sheep looked puzzled and echoed, “Her left eye?”
 
@@ -312,7 +312,7 @@ On top of that, something in what Black Hound had just said caught Subaru’s ea
 
 “Oi! How long are you bastards gonna stand there having a cozy little chat?! Hurry up and pull me out!”
 
-Following Black Hound’s gaze as he swayed his hips side to side, Subaru looked toward the sewage channel just as Lachins—still left completely abandoned there—roared at them.
+Following Black Hound’s gaze as he answered, swaying his hips side to side, Subaru looked toward the sewage channel just as Lachins—still left completely abandoned there—roared at them.
 
 On Felt’s orders, Lachins had used his knowledge of the Capital’s underbelly to find Subaru and Beatrice, which was a huge score—but it seemed Black Hound and his side had taken advantage of that. Not that it dimmed Subaru’s gratitude toward Lachins by more than a tiny sliver.
 

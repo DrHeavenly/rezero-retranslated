@@ -326,7 +326,7 @@ In truth, Subaru included, everyone was thoroughly at a loss over the whole affa
 
 “Yes, we saw it with our own eyes. Right, Otto-kun?”
 
-“I could hardly stare intently at a lady, of course, but at the very least, the black, twisted marks that had been where I could see seemed to be gone.”
+“I could hardly stare intently at a lady, of course, but at the very least, the black, twisted marks seemed to be gone from everywhere I could see.”
 
 Beside Emilia, who nodded, Otto’s eyes flicked briefly toward Subaru’s leg as he answered.
 

@@ -128,7 +128,7 @@ Given the conditions, catching Beatrice in this trump card as well was his highe
 
 An unfamiliar incantation and a spell structure she had never seen delayed Beatrice’s reaction by a split second, creating a fatal opening in her defense of Natsuki Subaru.
 
-Instantly pulling his arm close to respond was the very model of a contracted spirit—yet that was Aldebaran’s true objective.
+Instantly pulling his arm close and moving to respond marked her as the very model of a contracted spirit—yet that was Aldebaran’s true objective.
 
 “Three days. Give it three days, and you’d stay on guard thinkin’ somethin’ might go down on day three, right?”
 
@@ -528,7 +528,7 @@ Another one of Al’s cheap tricks. Enough to make him stop in surprise. —If h
 
 Al had been most wary of this reckless, all-out charge.
 
-Then even blinded, catching Al on any part of his body and stripping away his ability to fight was the best move.
+Then even blinded, Garfiel’s best move was to catch Al on some part of his own body and strip him of his ability to fight.
 
 “—Garfiel-kun!!”
 
@@ -652,7 +652,7 @@ In all likelihood, if he had to guess—
 
 “Could it be… observation of the extremely near future?”
 
-At the fact that he had to seriously test such an absurd possibility, Ezzo could not help feeling a chill run to his core.
+Faced with having to seriously examine such an absurd possibility, Ezzo could not help feeling a chill run to his core.
 
 It was said that among elite warriors and martial artists, there were those who could read the intent radiating from an opponent and intuitively see through their next move.
 

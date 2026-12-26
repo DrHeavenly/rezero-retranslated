@@ -74,7 +74,7 @@ Those little cats looked just like the drawings of Emilia’s contracted Great S
 
 “Wait, what the hell’s that supposed to mean?!”
 
-Having placed them only to have no clue what it signified, Garfiel flared up. Because he’d blurted it out at full volume, the little cats on stage froze in alarm.
+Garfiel had made the connection, only to have no clue what it signified, and he flared up. Because he’d blurted it out at full volume, the little cats on stage froze in alarm.
 
 When all three little cats glanced his way to gauge his mood, Garfiel felt thoroughly awkward.
 

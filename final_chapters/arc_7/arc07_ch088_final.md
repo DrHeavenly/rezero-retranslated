@@ -36,7 +36,7 @@ Between Subaru, whose whereabouts were completely unknown following the collapse
 
 The words at the outset had been Abel’s answer when Emilia asked for something to base that decision on.
 
-“Though one could not let that hot-tempered dragonkin hear it, she is a First General recommended by Chancellor Berstetz Fondalfon. Should anything happen, she will likely report back to him.”
+“Though one could not let that hot-tempered dragonkin hear it, she is a First General recommended by Chancellor Berstetz Fondalfon. Should anything happen, it is likely his side she will return to.”
 
 “————”
 
@@ -546,7 +546,7 @@ And so, the angry voices of the two young girls scolded Abel, who could not brin
 
 In all honesty, they did not know how much Abel had calculated in setting up the board.
 
-Perhaps, as in the version Abel had laid out for Petra, both Subaru’s situation and Rem’s situation were altogether according to Abel’s calculations, or perhaps all of it really was mere coincidence.
+Perhaps, as in the version Abel had laid out for Petra, everything with both Subaru and Rem had gone according to Abel’s calculations, or perhaps all of it really was mere coincidence.
 
 If there was one thing that could be said, it was this.
 

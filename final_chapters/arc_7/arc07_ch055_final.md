@@ -354,7 +354,7 @@ However, a hair’s breadth before she surrendered herself to that violent impul
 
 Clenching her teeth, Taritta hurled the gentle-looking man’s body out into the street by the scruff of his neck.
 
-Managing to keep from tumbling on his long legs, the man rubbed his roughly handled neck with a hand as he peered at Taritta’s face with an “Are you sure about this?”
+Managing to catch himself on his long legs before he fell, the man rubbed his roughly handled neck with a hand as he peered at Taritta’s face with an “Are you sure about this?”
 
 “I suppose it’s like choking myself, quite literally, to say this, but… you might never get another chance to run into me like this again, you know.”
 
@@ -748,7 +748,7 @@ His arm tugged on, the man responded matter-of-factly to Louis’s plea. Louis l
 
 That she didn’t go running off on her own even then was likely the result of the girl thinking things through in her own way.
 
-—In order to win back the boy swallowed by that black shadow by hook or by crook.
+—In order to win back the boy swallowed by that black shadow, no matter what it took.
 
 “Yorna Mishigure, you grasp the situation, do you not? That thing is a great calamity that cannot be left unchecked.”
 

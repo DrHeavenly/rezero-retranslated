@@ -492,7 +492,7 @@ It was an insult that amounted to nothing less than praise for a foe who wasn’
 
 “—Threads? The hell?”
 
-His fake Al Goa—really a Goa—had worked as a hook, letting him charge into enemy ranks with minimal losses from the felled-tree cannons, only for Lachins to realize in undisguised shock that what had locked him down were threads so fine he could barely even see them.
+The feint had worked—a Goa disguised as an Al Goa—and Lachins had charged into enemy ranks with minimal losses from the felled-tree cannons, but he couldn’t hide his shock when he realized that what had locked him down were threads so fine he could barely even see them.
 
 If it had just been him caught, he might have forced himself to swallow it.
 
@@ -644,7 +644,7 @@ Even if Aldebaran was a second- or third-rate fighter, as long as he hit the rig
 
 Crushing the newly forming ember once more, he slammed the same fist straight into Lachins.
 
-Yet even eating punch after punch in rapid succession, the telltale stirrings of magic trying once more to interfere with the world refused to stop forming around Lachins.
+Yet even as Lachins ate punch after punch in rapid succession, the telltale stirrings of magic trying once more to interfere with the world refused to stop forming around him.
 
 Proof that even with his final trump card seen through, Lachins was not giving up.
 

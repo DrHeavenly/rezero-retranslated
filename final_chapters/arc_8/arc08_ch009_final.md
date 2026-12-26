@@ -188,7 +188,7 @@ Yorna’s *Soul Marriage Art* could be bestowed only upon what she loved.
 
 —Then, with her love for him undimmed no matter how many years passed, how could Yorna help but love this land that he himself had loved?
 
-“—And from me it was taken, too.”
+“—And I have also had things taken from me.”
 
 The girl and the Emperor of Vollachia, known in those days as the “King of Thorns,” had fallen in love. Her name was Iris.
 
@@ -502,7 +502,7 @@ It was just a branch she had picked up, possessing no special power. She merely 
 
 That the stick had burned to nothing was proof she had unleashed firepower that needed no aiming.
 
-The maximum firepower of Arakiya, the “Spirit Eater,” hailed as one of the strongest in the Empire—something she had unleashed only once in her entire life, during a skirmish with Cecilus Segmunt.
+The maximum firepower of Arakiya, the “Spirit Eater,” hailed as one of the strongest in the Empire, was something she had never in her life unleashed except in a skirmish with Cecilus Segmunt.
 
 Because her opponent had been Cecilus, no casualties had resulted, yet Arakiya’s reckless rampage had reduced the northern district of the imperial capital to a scorched wasteland, earning a decree from Emperor Vincent that no second offense would be tolerated. Later, at Chisha’s proposal, the burned expanse had been repurposed into a reservoir. That one blow had indeed held enough power to redraw the map.
 
@@ -570,7 +570,7 @@ To laugh is proof that one is resolved to take the stage. That is how the boy de
 
 Therefore—
 
-“By all means, why not give a good laugh? I went to all this trouble to get everything ready. If someone’s getting done in either way, even they’ll feel better if somebody has a good loud laugh at their expense!”
+“By all means, why not give a good laugh? You went to all this trouble to get everything ready. If someone’s getting done in either way, even they’ll feel better if you have a good loud laugh at their expense!”
 
 “————”
 

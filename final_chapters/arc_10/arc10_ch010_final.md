@@ -184,7 +184,7 @@ There were plenty of people smarter and more knowledgeable than Subaru. If he co
 
 What power worked within it, what will was trying to guide them toward what future—he wanted to believe that being able to doubt it was the strength of Natsuki Subaru, the otherworlder.
 
-First, he’d start by learning. —If he wanted to be there, in the way they truly wished, for Crusch and Ferris, for whom he’d been unable to do a thing while his frustration only mounted.
+First, he’d start by learning. —If, that is, he wanted to stand by Crusch and Ferris in the way they truly wished, after being unable to do a thing for them while his frustration only mounted.
 
 Even so—
 
@@ -276,7 +276,7 @@ Catching her breath at Rem’s words, Meili stared straight at her. Meeting that
 
 “Are you sure you should be saying that~? I tried to kill Rem-onee-san too, you know~?”
 
-“—That is quite surprising, though it is not something I remember.”
+“—That did surprise me quite a bit, but it is not something I remember, so…”
 
 “Well, lucky meee. …I wonder if it’s really okay for me to be lucky~”
 

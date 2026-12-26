@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch016_jp.md",
   "source_sha256": "3f911fcb54c427312a80b97f69cc6fe9d298240ada4d6a18bbb9d9a61f519c08",
   "final_path": "final_chapters/arc_8/arc08_ch016_final.md",
-  "output_sha256": "ab8fd0d5e1d27b17458148055c18bff0c8bcfee6c69c620fdbdaa9c0bd0f0eb1",
+  "output_sha256": "5bdc97d5b41ce0056344578788167069d26b3247db4b13e101b65ff8cafd4132",
   "reference_sha256": "24f2da2c2add9f587a91ace7b7ce493dd6f6797f14b73e7c4ef2068469025723",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -157,6 +157,23 @@
         "城郭都市 is “fortified city”"
       ],
       "prior_receipt_sha256": "04424ecb7e19fddaa993f35bb61a40a6e31aa45710f51a15514a2b6ee25f63b4"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ab8fd0d5e1d27b17458148055c18bff0c8bcfee6c69c620fdbdaa9c0bd0f0eb1",
+      "output_sha256": "5bdc97d5b41ce0056344578788167069d26b3247db4b13e101b65ff8cafd4132",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        286
+      ],
+      "findings": [
+        "\"Emilia and his friends … searching for them\" leaves \"them\" without an antecedent, so it seems to point back at Emilia's group, whereas スバルたちを探して means they were searching for Subaru and those with him."
+      ],
+      "prior_receipt_sha256": "7be3dc282bc30f73b68f778b5c4e7bc9a2ee63de88ecbe83e2b7e28175989979"
     }
   ]
 }

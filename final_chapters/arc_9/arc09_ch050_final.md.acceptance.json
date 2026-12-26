@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch050_jp.md",
   "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
   "final_path": "final_chapters/arc_9/arc09_ch050_final.md",
-  "output_sha256": "822bc6f9ddc37f980b0a39c9151d221290ce3022c116502ae39971deefa2da4a",
+  "output_sha256": "5ec1b1e49c4933efc847e799097fc291163119a323db28f761ed4002fa412416",
   "reference_sha256": "75f9fc681dc3b3cebb556a3f86087a6562f24274c8ad1355964268c90047762a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -126,6 +126,40 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "d0d4650c1ecd6191ec5e740974b0afaf6a8e9fc4e2e6708dd5795a5e7c177f6d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "822bc6f9ddc37f980b0a39c9151d221290ce3022c116502ae39971deefa2da4a",
+      "output_sha256": "596611efcf390b58be47032e1003d9117c106dc781e2fa10e702773c2a62fabf",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        80
+      ],
+      "findings": [
+        "\"So had theirs\" does not parse: \"theirs\" has no clear referent after \"Al and his side,\" so the reader cannot tell that こちら means Rem's own side."
+      ],
+      "prior_receipt_sha256": "84c7570e3b00dfe97731f202fdc10d9c04fdcf7c766a67e09c3f3849deb94132"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "596611efcf390b58be47032e1003d9117c106dc781e2fa10e702773c2a62fabf",
+      "output_sha256": "5ec1b1e49c4933efc847e799097fc291163119a323db28f761ed4002fa412416",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        126
+      ],
+      "findings": [
+        "最初に modifies 倒れた, so this is the ice Subaru who was first to fall, not “the first ice Natsuki Subaru”."
+      ],
+      "prior_receipt_sha256": "f1472142eafcda0a96f2a37d106076621a934c1ace16bd585f2445c8945c93de"
     }
   ]
 }

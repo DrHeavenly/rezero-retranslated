@@ -302,7 +302,7 @@ Watching Felt’s reaction, Miklotov spoke the rest of his explanation.
 
 The meaning carried by that name and existence was great for the Kingdom of Lugunica as well, yet for Felt above all, it carried a great, great meaning.
 
-After all, behind Felt’s having been dragged into the Royal Selection—at least as much as her having made the insignia set with a dragon jewel shine, the qualification to participate—lay the suspicion that Felt herself might be that vanished Filore.
+After all, behind Felt’s having been dragged into the Royal Selection lay a reason at least as great as her having lit up the dragon-jewel insignia that qualified one to participate: the suspicion that Felt herself might be that vanished Filore.
 
 Indeed, the infant Filore had disappeared fifteen years ago.
 

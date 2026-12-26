@@ -482,7 +482,7 @@ From those words, Flop understood that the man was moving to bring this meeting 
 
 “————”
 
-“As someone who has never staged a rebellion, I can hardly imagine it, yet even stretching my imagination as far as it will go, the position of His Excellency the Emperor must be an exceptionally busy one. When things are hectic enough as it is, with someone like His-Excellency-the-Emperor-kun refusing to give up and raising havoc out there, your workload must know no end.”
+“As someone who has never staged a rebellion, I can hardly imagine it, but from what I can picture by stretching my imagination as far as it will go, the position of His Excellency the Emperor must be an exceptionally busy one. When things are hectic enough as it is, with someone like His-Excellency-the-Emperor-kun refusing to give up and raising havoc out there, your workload must know no end.”
 
 While he wouldn’t call everyday peddling easy, whenever he had a load piled high with just the goods a buyer was looking for, the press of business was beyond anything he saw on an ordinary day.
 

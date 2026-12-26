@@ -552,7 +552,7 @@ When they swooped down, angry shouts and screams would echo all around and every
 
 By a strange coincidence, at the exact same moment the Great Disaster was on the verge of destroying a city in a far-off land, a calamity of a different form closed in upon the city protected by ramparts.
 
-Before the curtain rose on an absolute, inescapable, cruel hunt, that existence—Madelline Eschart—narrowed her golden eyes, twisting her cheeks into a grin.
+Before the curtain rose on an absolute, inescapable, cruel hunt, that being—Madelline Eschart—narrowed her golden eyes, twisting her cheeks into a grin.
 
 The Ninth of the Nine Divine Generals, the Flying Dragon General ordered to annihilate the city, declared:
 

@@ -78,7 +78,7 @@ Unfortunately, locked up here by the People of Shudraq with no way out, Subaru a
 
 So the only stake he could put on the table was what he held in his own hand. Right now, that meant Natsuki Subaru alone.
 
-“Still, just like Abel said, I really need Mizelda-san and the rest of you to hear me out too. I know I’m repeating what I said earlier, except I’ll say it as many times as it takes. At the very least, if I’m gonna protect what’s precious to me, I need you to let me out of here.”
+“Still, just like Abel said, I really need Mizelda-san and the rest of you to hear me out too. I know I’m repeating what I said earlier, but I’ll say it as many times as it takes. At the very least, if I’m gonna protect what’s precious to me, I need you to let me out of here.”
 
 “…I see. It appears you qualify to undergo the Rite of Blood and Life.”
 
@@ -204,7 +204,7 @@ Her easygoing, gentle manner put Subaru at ease too. Still, it was hard to ignor
 
 “Hmm? Are you hungryyy~? Wanna eat some meeeat~?”
 
-“Ah, no, I’m good. Not that I’m not hungry, except if I eat right now I won’t be able to move.”
+“Ah, no, I’m good. It’s not like I’m not hungry, but if I eat right now I won’t be able to move.”
 
 “Ahaha, that’s truuue~. Plus you suffer when you die on a full stooomach~.”
 
@@ -558,7 +558,7 @@ Red light burst alongside a blast of hot wind, scorching the humid jungle air, t
 
 Just a single exchange—barely thirty seconds had passed since the fight began.
 
-Yet that brief span was already enough to make plain that Subaru and Abel had no conventional path to victory. Abel’s sword could not break through the scales, and an injured Subaru’s bag of tricks was a terrible matchup here.
+Yet that brief span was already enough to make plain that Subaru and Abel had no hope of winning. Abel’s sword could not break through the scales, and an injured Subaru’s bag of tricks was a terrible matchup here, too.
 
 It had always been one of Subaru’s limitations that he stood no chance against overwhelming brute force.
 
@@ -570,7 +570,7 @@ Flashing with each shot, the flames from the ring missed the Witchbeast and blas
 
 “Hey, Mizelda-san! This thing is—”
 
-Starting to shout up that this was way too much to handle, Subaru’s breath caught in his throat.
+Subaru had been about to shout up that this was way too much to handle, but his breath caught in his throat.
 
 High above, the People of Shudraq watching over their struggle—every single one of them had nocked an arrow to her bow and drawn a bead straight on Subaru and Abel.
 

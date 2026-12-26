@@ -50,7 +50,7 @@ Completely oblivious to her knight’s inner thoughts, Filore chuckled, “Heheh
 
 Saying so, Filore shoved aside the stack of reply letters on her desk and spread the sheet out there.
 
-It was a floor plan of the Royal Castle, sketched from her own eyes and footsteps across the sections she’d entered for worship and petitions. Areas open to visitors and healers, doors restricted to castle personnel—even to Heinkel, who was still nominally Vice-Captain of the Royal Guard, the level of detail was impressive.
+It was a floor plan of the Royal Castle, which she had drawn up from what she’d walked and seen for herself in the sections she’d entered for worship and petitions. Areas open to visitors and healers, doors restricted to castle personnel—even to Heinkel, who was still nominally Vice-Captain of the Royal Guard, the level of detail was impressive.
 
 What was more, the hand-drawn map used different-colored brushes to annotate the security network: the number of knights spotted on each visit, the times the guards changed shifts, and more. —It was more painstakingly compiled than Heinkel had imagined, the fruit of espionage that no excuse could explain away.
 

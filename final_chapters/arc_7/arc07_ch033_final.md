@@ -412,7 +412,7 @@ At any rate, for those reasons, Subaru would go on dressing as a woman for a whi
 
 “Being told that by you is rather hard to swallow, yet I shall keep it in mind. …Please be careful not to cause trouble for Abel-san or Medium-san yourself.”
 
-“I’ll make sure to be careful about that last one.”
+“I’ll only be careful about that last one.”
 
 Leaving Medium and Taritta aside, Subaru had zero intention of holding back when it came to dumping trouble on Abel’s shoulders.
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch048_jp.md",
   "source_sha256": "43837ed30b5de78e1e0c6c6a9d6803056ddb941ca80c0ab686b94e4b5336ddee",
   "final_path": "final_chapters/arc_10/arc10_ch048_final.md",
-  "output_sha256": "1a63684f58b9c16626d517c4e168b57df34c5cc7e983fc44ac2835b564eeaff7",
+  "output_sha256": "bc12f7c2f27abce8391cac167cbcbb208e6cef867b906a00d09a2e10c79825e3",
   "reference_sha256": "15d9ee363262ffaf08365715460c74e82f4bef761bec10461e84c1474ff6e1c2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,23 @@
         "The opening \"After enduring… and shattering\" dangles because the subject is \"there was something\", and past \"was\" clashes with the general \"your chest\" where the Japanese states a general truth (溢れるものがある)."
       ],
       "prior_receipt_sha256": "b50bc3d68b4dfa3a65ff21fd69cfcdc558001f870210802daeaa9b1f28f0714f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1a63684f58b9c16626d517c4e168b57df34c5cc7e983fc44ac2835b564eeaff7",
+      "output_sha256": "bc12f7c2f27abce8391cac167cbcbb208e6cef867b906a00d09a2e10c79825e3",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        231
+      ],
+      "findings": [
+        "\"Crusch made Dandon widen his own\" is stilted, makes \"his own\" point back to a \"single amber eye\", and drops そう言った, so his surprise no longer comes from her words."
+      ],
+      "prior_receipt_sha256": "37a6d6664bdba73889a5a9de7b83f955f29358099d6b8829a74e2acbf6245c34"
     }
   ]
 }

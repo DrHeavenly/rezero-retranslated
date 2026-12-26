@@ -134,7 +134,7 @@ Subaru sprang back as though tumbling away and clung to Beatrice as she rushed o
 
 Appearing out of nowhere like a phantom, the Wicked Elder, Olbart Dunkelken—
 
-“Calm down, Subaru, in fact. It is merely a tiny old man who appeared out of nowhere, I wonder.”
+“Calm down, Subaru, in fact. It is merely a tiny old man who appeared out of nowhere, I suppose.”
 
 “If a tiny old man appears out of nowhere, it’s either Olbart-san or a Japanese horror movie! What they’ve got in common is they’re both terrifying! Dangerous! Totally unhinged!”
 

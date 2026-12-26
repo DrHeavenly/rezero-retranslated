@@ -230,7 +230,7 @@ Then the absolute certainty Petra and *Subaru* had just affirmed would fall apar
 
 In the worst case, Al might have no method prepared to stop the Witch of Envy at all—he might be intending to leave the world to break apart and take his own dying heart down with it.
 
-Having lost Priscilla Barielle, his deeply respected master—or rather than mere respect, someone toward whom he held a far deeper affection—it wouldn’t be strange at all if Al hated the world.
+Al had lost Priscilla Barielle, the master he revered—or perhaps it wasn’t reverence he had felt for her, but a far deeper love—and it wouldn’t be strange at all if he hated the world.
 
 Still, it was also a fact that she couldn’t help clinging to a slender thread of hope.
 

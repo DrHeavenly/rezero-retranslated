@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch008_jp.md",
   "source_sha256": "2fe44ce64795b894fa956ac6d3fe55e63b81020fd2807b5e9a9c922f1879d035",
   "final_path": "final_chapters/arc_8/arc08_ch008_final.md",
-  "output_sha256": "8b3027cd3711c15bc995866b912dd9d1db0d4dd257586372fbb34bc643ac3bf2",
+  "output_sha256": "4639bd789348dc091abe6fc0826f30ac149bb76edadb45b6eca154586727c832",
   "reference_sha256": "6b8ec247a49c179f67a7fdea45502fdeca8052a964fb5430490cea03ed46cb26",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -73,5 +73,24 @@
       "prior_receipt_sha256": "eecb537b563f8e30d73642f6bed2f43b08f5dee2a8a2394a778108c77724108b",
       "prior_run": "translations/work/arc08-ch008-chat-20261114"
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8b3027cd3711c15bc995866b912dd9d1db0d4dd257586372fbb34bc643ac3bf2",
+      "output_sha256": "4639bd789348dc091abe6fc0826f30ac149bb76edadb45b6eca154586727c832",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        89
+      ],
+      "findings": [
+        "\"blown away here\" is contradictory in direction and reads as slang or wind damage rather than 飛ばされてしまった, being sent off to the Empire."
+      ],
+      "prior_receipt_sha256": "966be8abdc2b594f6828cf450b17ce84bb49dc108416038eaba21a2d8c2cabb8"
+    }
+  ]
 }

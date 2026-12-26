@@ -166,7 +166,7 @@ The face of someone lying, trying to deceive him, would show a corresponding fli
 
 Absorbing what he had just seen, Izmail looked around the rampart.
 
-The imperial soldiers atop the wall were in utter rout, pursued by the one-eyed folk who had scaled it—every last soldier so cowardly he wanted to cover his eye, and yet they were putting up far too little resistance even for cowards.
+The imperial soldiers atop the wall were in utter rout, pursued by the one-eyed folk who had scaled it—every last soldier so cowardly that Izmail wanted to cover his eye, and yet they were putting up far too little resistance even for cowards.
 
 The garrison troops he had crossed weapons with on his way to attack the imperial capital had put up a better fight. Izmail had been dismayed to think that the regular soldiers entrusted with defending the imperial capital could perform so poorly.
 

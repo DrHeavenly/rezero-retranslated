@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch045_jp.md",
   "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
   "final_path": "final_chapters/arc_8/arc08_ch045_final.md",
-  "output_sha256": "b6614cf037b9b99baa0524f617ae9c9d6ed86062375fa4fb8ded0bfbd7796d2d",
+  "output_sha256": "273bff008ef912238a6739521b123d0bdc0e1ba7dbb1e4fc52dfa782468ac9fa",
   "reference_sha256": "c5ca7898804e6f50752d7cc34b790d5a774f0ed1805ba8824d58bba6c8defde2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -116,6 +116,40 @@
         "頂点 (star wall) is apex"
       ],
       "prior_receipt_sha256": "166adde21b82b1764d8330e5064c8ec14c028e70a8c699846e1ef7f20515c561"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b6614cf037b9b99baa0524f617ae9c9d6ed86062375fa4fb8ded0bfbd7796d2d",
+      "output_sha256": "137bad2bb9dbcd0d282e1e784ee32a1db46d4bb3c0b213bf3ee979ead9cd81d2",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        28
+      ],
+      "findings": [
+        "\"The role that had him driven hard as a corpse\" is a stumbling phrase: \"him\" clashes with \"that once-living being\" and \"it\", and 屍人 standing alone should be \"corpse soldier\"."
+      ],
+      "prior_receipt_sha256": "7c69a337a7af7239ac39e85bbac420e433ca19c08d91732b4ce4d41d072cec24"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "137bad2bb9dbcd0d282e1e784ee32a1db46d4bb3c0b213bf3ee979ead9cd81d2",
+      "output_sha256": "273bff008ef912238a6739521b123d0bdc0e1ba7dbb1e4fc52dfa782468ac9fa",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        183
+      ],
+      "findings": [
+        "The sentence breaks down grammatically: \"the young woman resolved to face a cruel reunion, with a mage lending her a hand, locked eyes\" has two unjoined main verbs, where the Japanese makes the resolve a modifier of the young woman."
+      ],
+      "prior_receipt_sha256": "a6191d0a1679fbd836f54700d4dd452603c0b9091aa4ed71b46d1fef2ac05032"
     }
   ]
 }

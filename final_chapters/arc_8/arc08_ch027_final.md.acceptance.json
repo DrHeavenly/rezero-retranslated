@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch027_jp.md",
   "source_sha256": "7351b9781c40041f0497a7eed01390bc26e8e36ad5765d41379683419bb896bb",
   "final_path": "final_chapters/arc_8/arc08_ch027_final.md",
-  "output_sha256": "77bcef1a3c753c78ae32f4689f016b884aae54e80f60f08aff789f700a92f6f1",
+  "output_sha256": "e7ecf91cfee54c5ac83a5ba37bf72a9c77a47cfa8e1fd9d565563e111cc56160",
   "reference_sha256": "8ce9943ed3f0fa862fd1fd215e07bbeb460c070d08424dbf3a3d7116a20ec4eb",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -143,6 +143,40 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "1727589f972769eb1d607abae174bce6f8ad29c6b98529b6454aec083aeada1c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "77bcef1a3c753c78ae32f4689f016b884aae54e80f60f08aff789f700a92f6f1",
+      "output_sha256": "d7e441ed4acc1f4e04e238314c0be2e77aab69726e3c7350396760674021d79f",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        227
+      ],
+      "findings": [
+        "始めた話 is the discussion Anastasia and the others had started, not a conclusion they had reached."
+      ],
+      "prior_receipt_sha256": "cc06a07ca362a254e796ed85cf4bdce26271429f38be2767c6027efe3a9a4790"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d7e441ed4acc1f4e04e238314c0be2e77aab69726e3c7350396760674021d79f",
+      "output_sha256": "e7ecf91cfee54c5ac83a5ba37bf72a9c77a47cfa8e1fd9d565563e111cc56160",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        94
+      ],
+      "findings": [
+        "\"merely not being killed already made for a more than bizarre enough sight\" is garbled, with \"already\" attaching ambiguously and \"more than bizarre enough\" in unnatural order."
+      ],
+      "prior_receipt_sha256": "a7f488f7852cc325f55ef6654f6d7fa41aae7679feb8798bdcbb6d9678bf7340"
     }
   ]
 }

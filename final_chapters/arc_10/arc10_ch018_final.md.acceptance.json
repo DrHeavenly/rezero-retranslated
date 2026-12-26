@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch018_jp.md",
   "source_sha256": "72ce19f60cb60f326b0094ae288a97c8be2121b2a2830009c598f9dc02a6419b",
   "final_path": "final_chapters/arc_10/arc10_ch018_final.md",
-  "output_sha256": "12872d61f773b9f543290ca1c4603bb5f9ae652feb0e33bdc5055ef5180827ee",
+  "output_sha256": "bf7434c38e50da379c77bf5799b7595999ad7c3ec6ff07bd65396e9e8af79d8e",
   "reference_sha256": "7900d15b8daba1f55707f8c438c3e2b12f1f158e9ea0764223729ca365b3f01e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -142,6 +142,40 @@
         "The trailing 「されては……」 is a worried, unfinished question about whether the two are being mistreated, but the English reads as a flat assertion that they are not."
       ],
       "prior_receipt_sha256": "aca1517da97360811f9da3542991aedf04764bf141caf7a6229e17b5d1566c51"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "12872d61f773b9f543290ca1c4603bb5f9ae652feb0e33bdc5055ef5180827ee",
+      "output_sha256": "b7663d175de846f2fb71447942c11fd30bf2b6a0bc40af4d17b9c4ca5068f50b",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        20
+      ],
+      "findings": [
+        "“Drew the tension through his entire body taut” is a tangled phrase that makes the reader stumble (tension cannot itself be drawn taut); the Japanese just says he gradually raised the tension throughout his body."
+      ],
+      "prior_receipt_sha256": "bee32a656ad25469f1001f9e2727b78cd42323713dab791095218869c8553462"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b7663d175de846f2fb71447942c11fd30bf2b6a0bc40af4d17b9c4ca5068f50b",
+      "output_sha256": "bf7434c38e50da379c77bf5799b7595999ad7c3ec6ff07bd65396e9e8af79d8e",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        271
+      ],
+      "findings": [
+        "\"Eyes… declared it\" makes the eyes declare the astonishment, but 告げる means Wilhelm speaks to the astonished man, and \"it\" has no sensible referent."
+      ],
+      "prior_receipt_sha256": "f5f0534edcf65ebbab2e102e71b9dcdfdccd74086fa7b7160c0695144456670c"
     }
   ]
 }

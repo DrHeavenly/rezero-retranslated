@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch035_jp.md",
   "source_sha256": "fba3d4b86f274b92ed7bec9ada215cb7ab3a6fd82262592458d7addbced1c750",
   "final_path": "final_chapters/arc_9/arc09_ch035_final.md",
-  "output_sha256": "569a04c25895bae56ed69ed78c0f46a647cf81c2cb4879b2a7016852330a83fc",
+  "output_sha256": "23cd9f6288ed36294361ea233f923428ceecefe55f5bc9b20e4c36e889f002ad",
   "reference_sha256": "a32b424645ec3bf01aaeb8869eaa7b041e0b207fa0ac930396218860c62d5c9f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -104,6 +104,23 @@
         "\"It is not only him, either, but are Emilia-san's allies all…\" does not hold together as a sentence: \"not only him, either\" has nothing to attach to, and it runs into a question, while あの人もそうですけど simply means \"that person is like that too, but\"."
       ],
       "prior_receipt_sha256": "0e5d260984e9528e1cc0d50b498c346e574fef176c29fad7c97ac56a75f6916a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "569a04c25895bae56ed69ed78c0f46a647cf81c2cb4879b2a7016852330a83fc",
+      "output_sha256": "23cd9f6288ed36294361ea233f923428ceecefe55f5bc9b20e4c36e889f002ad",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        411
+      ],
+      "findings": [
+        "ペトラの涙に驚き (Emilia being startled by Petra's tears) is dropped, leaving the odd phrase \"Emilia's startled hands\" with no cause given."
+      ],
+      "prior_receipt_sha256": "05ec79597c5cb1b4e3806849aa036b3a673b06e8555f513170da66ae53d593e6"
     }
   ]
 }

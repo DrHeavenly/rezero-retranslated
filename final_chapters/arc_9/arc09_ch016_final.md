@@ -336,7 +336,7 @@ So there was no reason to blame the people standing frozen there—
 
 Abruptly, a high-pitched girl’s voice sliced through an atmosphere as bleak as wartime.
 
-Out-of-place bright and bubbly, the voice came from outside the tavern where Aldebaran was hitting the milk like a drunk.
+Incongruously bright and bubbly, the voice came from outside the tavern where Aldebaran was hitting the milk like a drunk.
 
 At the sound, Aldebaran slid around on his stool to face the entrance.
 

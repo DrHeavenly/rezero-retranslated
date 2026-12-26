@@ -188,7 +188,7 @@ As tension rose again in the room, Taritta, who hadn’t lowered her bow once, w
 
 Al in particular had planted himself squarely in front of the entrance door, ready to cut off Olbart’s line of retreat with his own body.
 
-Though inside his shrunken frame, unable to wield his trusty sword freely, how much he could actually do to stop the elusive chief of the shinobi was questionable at best.
+That said, in his shrunken body he couldn’t wield his trusty sword freely, and how much he could actually do to stop the elusive chief of the shinobi was questionable at best.
 
 “Uuh…—”
 
@@ -196,7 +196,7 @@ Though inside his shrunken frame, unable to wield his trusty sword freely, how m
 
 “Cease your idle prattle, Olbart. I shall ask you once more: for what purpose have you come here?”
 
-As Olbart tried to sweet-talk the growling Louis, Abel’s voice cut coldly across the old man’s profile. When Olbart glanced sideways toward the sofa, Abel hit him with a wave of piercing imperial pressure unmistakable even through the *oni mask*,
+As Olbart tried to sweet-talk the growling Louis, Abel directed his words at the old man’s profile. When Olbart glanced around at him, Abel hit him with a wave of piercing imperial pressure unmistakable even through the *oni mask*,
 
 “The decree of the ruler of this Demon City, Yorna Mishigure, has surely reached your ears. That woman has recognized these three as official envoys, and explicitly declared that she will permit no one to lay a hand upon them.”
 
@@ -336,7 +336,7 @@ Except in order to convince Olbart to join their side right here and now—
 
 “————”
 
-Stealing a quick glance toward the sofa, Subaru looked at the profile of the silent Abel.
+Keeping silent, Subaru stole a quick glance at Abel’s profile.
 
 They could reveal the true identity of Abel, the man in the *oni mask* who still sat there with regal composure. —That was the one thing they absolutely had to tell Olbart if they were going to win him over.
 
@@ -400,7 +400,7 @@ And then—
 
 “If you won’t talk, then I’ll just have to try a few other ways, won’t I? Though since I’m tied down by orders not to rough you up, my options are kinda limited, mind you.”
 
-Shrugging his small shoulders, Olbart turned his gaze and attention toward Abel on the sofa. Even so, it was hard to imagine the head of the shinobi neglecting the rest of the room.
+Shrugging his shoulders, Olbart turned his gaze and attention toward Abel. Even so, it was hard to imagine the head of the shinobi neglecting the rest of the room.
 
 Even without looking their way, he probably had not let his attention stray from Al and Taritta.
 
@@ -674,7 +674,7 @@ And then—
 
 Blood poured forth as a searing heat gushed from his torn flesh.
 
-Yet the hot torrent spilling endlessly out of him robbed his small body of every ounce of warmth in the span of a heartbeat.
+Yet the hot torrent spilling endlessly out of him robbed his body of its warmth in the span of a heartbeat.
 
 Then what poured out of him swallowed him whole in an instant, drowned him, blinded him, and then, and then sank him all the way to the bottom, and beyond that, beyond—
 

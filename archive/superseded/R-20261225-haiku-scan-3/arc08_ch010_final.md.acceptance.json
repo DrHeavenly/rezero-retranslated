@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-11T01:41:25.376102+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch010_jp.md",
+  "source_sha256": "541be9203f5ba29b95540fefafda6b480f460ed94feb8d033285a7bf340b5dad",
+  "final_path": "final_chapters/arc_8/arc08_ch010_final.md",
+  "output_sha256": "4ae02443ecca836e342d9d6dc4a2f8708c69efdf8f7672b9c2cefe65c9b3899d",
+  "reference_sha256": "b57abf90a3f989c606942f35b4cca6702c2321d0afb82541a1b4d05690f46e7a",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch010",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "b9ff79403b51928b74466199ad421f83874c220dbc717b78837e784ef043d3e1",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch010-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-15T05:58:25.688067+00:00",
+      "source_sha256": "541be9203f5ba29b95540fefafda6b480f460ed94feb8d033285a7bf340b5dad",
+      "reference_sha256": "928dabd7304102ae3634ee98c18eef6e0843168c846e52947c7035e1ae487157",
+      "output_sha256": "f1082ec6f1fcf22c789b49b0fb9dfcdbf6a8d1d7d4505b6fde78334e0ea137eb",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "codex-task-b5186a30",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-08T02:27:54.751630+00:00",
+      "source_sha256": "541be9203f5ba29b95540fefafda6b480f460ed94feb8d033285a7bf340b5dad",
+      "reference_sha256": "b57abf90a3f989c606942f35b4cca6702c2321d0afb82541a1b4d05690f46e7a",
+      "draft_sha256": "01e236b3be773ad5c5cfc7d9a85efa13d1d2a2971634ae156646c2bc2e280c7e",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "972a4cbe8a3c63189d2ae51f2fd7143aee5bfd25f954fb7d055c2ab0341ebab8",
+      "report_sha256": "83da328011877343ad60e857201e3632b4de18bb3a1f0400f29826fdd0d5c6b8",
+      "changes_reported": 139,
+      "unresolved_listed": 1
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-521f2870",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-11T01:41:23.689109+00:00",
+      "source_sha256": "541be9203f5ba29b95540fefafda6b480f460ed94feb8d033285a7bf340b5dad",
+      "reference_sha256": "b57abf90a3f989c606942f35b4cca6702c2321d0afb82541a1b4d05690f46e7a",
+      "draft_sha256": "01e236b3be773ad5c5cfc7d9a85efa13d1d2a2971634ae156646c2bc2e280c7e",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "972a4cbe8a3c63189d2ae51f2fd7143aee5bfd25f954fb7d055c2ab0341ebab8",
+      "output_sha256": "eef14bc11fc04570b0cd395c6ec261cd86d448daac5263d830e9ba18848ca3ec",
+      "report_sha256": "f265782bef85c533ff201a5337528176fc99d239b9322b982a6b7e51f67607d5",
+      "changed_blocks": 127,
+      "decisions": {
+        "keep": 95,
+        "amend": 32,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "01e236b3be773ad5c5cfc7d9a85efa13d1d2a2971634ae156646c2bc2e280c7e",
+      "prior_receipt_sha256": "594e616b82c47f3efadb4f3e47ecbe3caf3c4ab1062d84fb55d3279fd5738b20",
+      "prior_run": "translations/work/arc08-ch010-chat-20261114"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "eef14bc11fc04570b0cd395c6ec261cd86d448daac5263d830e9ba18848ca3ec",
+      "output_sha256": "1f59cdca5470d269aa1ff08547eebaf6afea549fbf19a73a2ce94e56dd0fb9d3",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        284
+      ],
+      "findings": [
+        "カチュア is “Katya”"
+      ],
+      "prior_receipt_sha256": "b2edefb2256af785245a14672a3e60d3d391c567539691fedcc66d93cbdaedff"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1f59cdca5470d269aa1ff08547eebaf6afea549fbf19a73a2ce94e56dd0fb9d3",
+      "output_sha256": "4ae02443ecca836e342d9d6dc4a2f8708c69efdf8f7672b9c2cefe65c9b3899d",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        76,
+        202
+      ],
+      "findings": [
+        "one-off term fix",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "eaf3e1f764826a4fa9b36dcf0fee84ab18e258781278268dd95318235860bd91"
+    }
+  ]
+}

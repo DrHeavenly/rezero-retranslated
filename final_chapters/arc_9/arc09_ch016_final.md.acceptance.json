@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch016_jp.md",
   "source_sha256": "81fbd8483665b1ad3782984c09959a5b1be2871e470aaa18e7a27be6cebda5b0",
   "final_path": "final_chapters/arc_9/arc09_ch016_final.md",
-  "output_sha256": "1a90f181c4975e2f64855c48105f2aa301a2345267eb4c3adbab94273265bb1e",
+  "output_sha256": "815415ab45215de4bfecc84d43533f1113296e33de86f5e0c41efc247ec8b9f3",
   "reference_sha256": "2d1e227ec872aaf611d14b94320e29df36cb205188a5e79fe6acada1d0ae3e39",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -100,6 +100,23 @@
         "砂海 is “sea of sand”"
       ],
       "prior_receipt_sha256": "8c6b9fa05fbbc2ce380e5d5fa42a6bca044b18ba705879e5f1060000cefe481e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1a90f181c4975e2f64855c48105f2aa301a2345267eb4c3adbab94273265bb1e",
+      "output_sha256": "815415ab45215de4bfecc84d43533f1113296e33de86f5e0c41efc247ec8b9f3",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        169
+      ],
+      "findings": [
+        "\"Out-of-place bright and bubbly\" is ungrammatical, because \"out-of-place\" cannot modify \"bright\" as an adverb."
+      ],
+      "prior_receipt_sha256": "c39fa640fb7d93a70748832dd0495c74856637b677f918c006a9eb8b9ffdaf01"
     }
   ]
 }

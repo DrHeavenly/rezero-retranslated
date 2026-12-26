@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch023_jp.md",
   "source_sha256": "ed18646f7a07f8f46e8211462cd43af4153917680159bd16069669933c4874f2",
   "final_path": "final_chapters/arc_9/arc09_ch023_final.md",
-  "output_sha256": "88823f2369f3c2889b02421b9b7f920e44d1ad1b6e6735499d603c332c016074",
+  "output_sha256": "de3315eeb804e0c16d036e74542b0372ec3129dd31d3410ec26f5878f352b1c1",
   "reference_sha256": "788b5e09036bda9ddf32d1ffd82d66289af6519dc1d4a8a623ea7918ff979cca",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -101,6 +101,23 @@
         "『龍剣』 is “Dragonblade”"
       ],
       "prior_receipt_sha256": "180e5e895c335630b2534b77b7ed40fd1ceac8a2c7a3336fbb394ce247b77311"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "88823f2369f3c2889b02421b9b7f920e44d1ad1b6e6735499d603c332c016074",
+      "output_sha256": "de3315eeb804e0c16d036e74542b0372ec3129dd31d3410ec26f5878f352b1c1",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        246
+      ],
+      "findings": [
+        "\"Different in nature\" contradicts \"of the same fabric\"; the Japanese says the quality (質) differs but it is the same thing (同じモノ)."
+      ],
+      "prior_receipt_sha256": "3111a67da9baf22c79b6b8e21e42e8e65cb3aad5ee44610d17f6f1ea115bd3eb"
     }
   ]
 }

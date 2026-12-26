@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch012_jp.md",
   "source_sha256": "241b01f02541a27f507451ed94bf1623397f2095aa96343c1b467be359ce4852",
   "final_path": "final_chapters/arc_10/arc10_ch012_final.md",
-  "output_sha256": "1872d68ed52c58e0b4de3df839ca6fb1e3db91401bb0c4b9bacc6ad3b2922b08",
+  "output_sha256": "0317e07963d8d09e1a8f7c77c72ddee2f5c1b75d58762d746fb45baeae013dc3",
   "reference_sha256": "62ba14a641843243bdd64fe4dfb671d9bf8ae500268bc558a5b526d3b8f4e83e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,41 @@
       "prior_run": "translations/work/arc10-ch012-neon-tasks-20261123",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1872d68ed52c58e0b4de3df839ca6fb1e3db91401bb0c4b9bacc6ad3b2922b08",
+      "output_sha256": "1ce5027782b66cb08e59aa72564a380e540d93336303f8f5a0d1a0e082134df7",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        71
+      ],
+      "findings": [
+        "\"Shook it back\" is not idiomatic for returning a handshake, and after \"as he held out a hand, then shrugged\" it is briefly unclear who is acting."
+      ],
+      "prior_receipt_sha256": "74182b9fd72940b31604786c8218e7274d1829c871bff6c7949524cae57e219b"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1ce5027782b66cb08e59aa72564a380e540d93336303f8f5a0d1a0e082134df7",
+      "output_sha256": "0317e07963d8d09e1a8f7c77c72ddee2f5c1b75d58762d746fb45baeae013dc3",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        96
+      ],
+      "findings": [
+        "\"Caught for words\" is not an English idiom; the expression for 言葉に詰まった is \"stuck for words\" or \"at a loss for words\"."
+      ],
+      "prior_receipt_sha256": "a4ecf19b7f9abcd4226aa04dd83e29d3ec3e8dcdb1af3c31c91941ee49b9f6db"
+    }
+  ]
 }

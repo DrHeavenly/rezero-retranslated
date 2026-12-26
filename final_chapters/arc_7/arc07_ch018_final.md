@@ -350,7 +350,7 @@ It was a mockery of Flop’s death. Was he humiliating Subaru to vent his frustr
 
 “You—!”
 
-“Don’t know what kind of misunderstanding you’re under, pal, except I don’t need a grudge or anything else to kill you. Spotted a dangerous guy inside the city walls. Obviously I’m gonna kill him on sight, no questions asked.”
+“Don’t know what you’ve got mixed up, pal, but I don’t need a grudge or anything else to kill you. Spotted a dangerous guy inside the city walls. Obviously I’m gonna kill him on sight, no questions asked.”
 
 “————”
 
@@ -534,7 +534,7 @@ Hushing a dumbfounded Flop under his breath, Subaru took the merchant firmly by 
 
 He didn’t go back the way they’d come. For now, Todd was definitely hiding back there. Or at least, he ought to be.
 
-Instead, pausing halfway toward the mouth of the alley, Subaru turned only his head to shoot one last sneering look over his shoulder:
+So, pausing partway as he walked, Subaru turned only his head to look back down the alley behind him:
 
 “Oh, and if you wanna make a move, be my guest anytime. I’ll tear you limb from limb, just the way you want.”
 
@@ -778,7 +778,7 @@ If Todd had made it out of the forest alive, it was no surprise that Jamal had s
 
 “…So this guy just holds a grudge against me. That’s a relief.”
 
-Seeing Jamal’s bloodshot eyes and hearing him roar with straightforward, hot-blooded fury felt refreshingly human compared to Todd.
+Jamal’s attitude, eyes bloodshot as he roared out his anger, was more human than Todd’s, and that was reassuring.
 
 That didn’t make Jamal any less of a threat. The imperial soldiers’ formation, with Jamal among them, was dangerous in its own right.
 
@@ -822,7 +822,7 @@ Hearing Subaru’s shout from the back, Flop rubbed the bridge of his nose proud
 
 Seemingly pleased with Subaru’s answer, Flop grinned, eyes shining and white teeth showing.
 
-Subaru had only been parroting Flop’s earlier words, yet Medium was proving every syllable of them right before their eyes.
+Subaru had only been parroting Flop’s own words, but he had seen with his own eyes that they were true.
 
 Whirling like a dervish, Medium bowled over the imperial soldiers blocking the street one after another, prying open a gap wide enough for the farrow cart to barrel through.
 
@@ -866,7 +866,7 @@ Hard-pressed, Medium glanced toward the sound of her brother’s ringing voice. 
 
 What came out was a pure, unadulterated appeal to grit.
 
-Subaru’s mind went completely blank for a beat, and even Jamal’s jaw dropped half an inch mid-swing.
+At that, Subaru’s mind went completely blank for a beat, and even Jamal was dumbfounded.
 
 For Medium O’Connell, bound to her brother by blood, however, it was different.
 

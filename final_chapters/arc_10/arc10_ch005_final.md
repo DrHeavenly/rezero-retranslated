@@ -18,7 +18,7 @@ It wasn’t that he couldn’t understand the principle. In short, what was happ
 
 Meili sat quietly on the seat, resting her chin on her hands atop her knees. Answering Petra, who clung timidly to the cloak of the old hand playing it cool, Meili let out a smug little “Hmph,” and said,
 
-“So even Petra-chan has things she’s scared ooof. How surprising~”
+“So even Petra-chan has things she’s scared of~ How surprising~”
 
 “It’s less being scared and more that anyone would be shocked when someone does something completely outside their imagination, y’know. Lord Sword Saint is way further beyond common sense than I’d heard, isn’t he?”
 
@@ -144,7 +144,7 @@ Into that atmosphere, Subaru braced himself to deliberately misread the room and
 
 “I’m kinda getting used to chatting with a voice inside my head, huh… Anyway, what everyone’s worried about is this, right? That this Filore person from the Church of the Divine Dragon might be the Lugunica royal who disappeared fifteen years ago. Like the insignia glowing is proof of royal blood or something.”
 
-“Yeah, that’s right. What about that don’t you buy?”
+“Yeah, that’s right. What part of that doesn’t sit right with you?”
 
 “No, I mean, didn’t Felt meet those exact same conditions?”
 

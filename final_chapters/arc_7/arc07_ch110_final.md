@@ -626,7 +626,7 @@ Just as she had told Katya, if possible she would have preferred to let him rest
 
 “Hm, the missus, is it?! I’ll open up right now.”
 
-The instant she knocked on the door came a reply, followed immediately by the door swinging open. When Rem and Katya widened their eyes at a reaction speed that meant he must have been standing right beside the door, sure enough, Flop—who had evidently been lying in wait by the doorframe—was gripping a hand mirror tightly in his hand.
+The instant she knocked on the door, there was a reply, followed immediately by the door swinging open. When Rem and Katya widened their eyes at a reaction speed that meant he must have been standing right beside the door, sure enough, Flop—who had evidently been lying in wait by the doorframe—was gripping a hand mirror tightly in his hand.
 
 “Um, Flop-san, what is that mirror for?”
 
@@ -1096,7 +1096,7 @@ Beneath her feet, the shattered fragments of the *enemies* were squirming unnatu
 
 “—We don’t die that easily. Because we’re already dead.”
 
-The instant a chill of revulsion ran down Rem’s spine, the voice of an *enemy* slipped in as if right on cue.
+The instant a chilling sense that something was wrong ran down Rem’s spine, the voice of an *enemy* slipped in as if right on cue.
 
 Spinning around, she saw the *enemies* she and Flop had struck down come back to life. Like time running in reverse, the shattered pieces of porcelain joined and returned to their original shapes, though cracks still showed like stitched seams.
 

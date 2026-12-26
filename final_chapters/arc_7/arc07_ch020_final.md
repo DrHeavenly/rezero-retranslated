@@ -202,7 +202,7 @@ But however far you took it, that way of thinking could never coexist with Subar
 
 Neither of the other two he appealed to offered the answer Subaru was hoping for.
 
-He had thought Kuna might answer differently, since she was a little out of step with the Shudraq, but he had misjudged her too. And Taritta, who obeyed Mizelda without question, went without saying.
+He had thought Kuna might answer differently, since she was a little out of step with the Shudraq, but he had misjudged her too. As for Taritta, who obeyed Mizelda absolutely, that went without saying.
 
 With no one taking his side and Mizelda’s dagger still against his neck, it looked as though the standoff might drag on—
 
@@ -532,7 +532,7 @@ Instead, Abel merely shrugged his shoulders and dismissed the idea with a single
 
 “————”
 
-“And besides, if I tried that here, you have the look in your eyes of someone ready to throw herself in front of him as a shield at the hazard of her own life.”
+“And besides, the look in your eyes all but declares that, if I tried that here, you would stake your own life to act as his shield.”
 
 So Abel read the quiet steel in Rem’s gaze as she watched him.
 
@@ -544,7 +544,7 @@ Looking sideways at her, Subaru saw a tragic intensity in Rem’s rigid profile 
 
 “Merchant, I shall purchase the knowledge you hold. Let us negotiate for it.”
 
-Lowering his raised knee to cross his legs squarely on the dirt, Abel issued that formal declaration. Across the fire, Flop widened his eyes for a beat before meeting Abel’s gaze with a broad, eager smile.
+So said Abel, lowering his raised knee and settling heavily into a cross-legged position. Flop’s eyes went round at the words, but he faced Abel with the smile still on his lips.
 
 And then—
 
@@ -562,7 +562,7 @@ Flop had meant nothing by the figure of speech, of course, yet for Subaru, who h
 
 “————”
 
-Narrowing his eyes, Subaru looked down from the low hill a short distance away toward the assembly hall at the center of the village.
+Narrowing his eyes, Subaru looked toward the assembly hall from a hill a short distance away.
 
 Inside that hall, the negotiation—or *business talk*—between Abel and Flop was still dragging on.
 
@@ -626,7 +626,7 @@ And because he had hit that limit—
 
 “————”
 
-Here he stood, forced to face those earnest pale-blue eyes head-on.
+Here he stood, forced to face those earnest eyes of hers head-on.
 
 “Abel-san seems to be proposing all sorts of terms, but Flop-san appears determined to hold his ground.”
 
@@ -654,7 +654,7 @@ Except—
 
 In stark contrast to Subaru’s praise of Flop’s stance, Rem murmured those words with a quiet, unmistakable note of reproach.
 
-Startled by the firmness in her voice, Subaru looked straight up at Rem. Where he had been trying to avert his gaze out of guilt, Rem was looking directly into his eyes.
+Startled by the firmness in her voice, Subaru found himself staring at Rem. Where he had been trying to avert his gaze out of guilt, Rem was looking directly into his eyes.
 
 Holding his gaze without wavering, she continued:
 
@@ -662,7 +662,7 @@ Holding his gaze without wavering, she continued:
 
 “That’s, that’s just twisted logic. Dumping all the harm that comes from Flop-san keeping quiet on Flop-san himself? You’re just trying to pin it on him.”
 
-“That may be so, you know. Even so, I do not think continuing to run away forever is realistic.”
+“That is true. Even so, I do not think running away forever is realistic.”
 
 When Abel had called this a country of wolves, Flop had declared that the sheep would run.
 
@@ -694,9 +694,9 @@ She spoke as though reproaching Flop for trying to follow his convictions, yet n
 
 She stepped in to defend Subaru against Abel, yet back at the inn in Guaral she had never unpacked—every exchange between Subaru and Rem since she woke had seemed contradictory and one-sided.
 
-That she had woken up from her coma made him happy from the bottom of his heart.
+That she had woken up made him happy from the bottom of his heart.
 
-As for the heartbreak of her lost memories, he believed with all his soul that they would find a way to restore them eventually.
+As for the heartbreak of her lost memories, he believed that they would find some way to resolve it.
 
 Yet here in the Empire, with no one he could trust from the bottom of his heart, the uncooperative attitude of Rem, whom he had to bring back to Emilia and the others, stabbed into Subaru’s feet like a blade.
 
@@ -1052,7 +1052,7 @@ In answer to Subaru’s question, Abel cruelly twisted his chillingly beautiful 
 
 Subaru looked down with immense satisfaction as Abel knitted his shapely brows at the insult.
 
-Then he turned to face Flop across the fire.
+Then he turned to face Flop.
 
 Flop, who had been arguing head-on with a presumed Emperor whose identity was still unconfirmed, was taken aback by the change in Subaru’s expression and attitude. “Husband-kun?” he called.
 

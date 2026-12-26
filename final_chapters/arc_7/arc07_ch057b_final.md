@@ -444,7 +444,7 @@ As Emilia hesitantly broached that, Priscilla raised her brows slightly. Then, g
 
 “—? Ah, don’t tell me you think I’m joking? I’m not joking at all. Actually, I met Volcanica a little while ago, but because he was all alone for so long, he’d gone senile…”
 
-Seeing that Priscilla wasn’t about to believe her, Emilia hurriedly argued back. Right away, however, remembering what had to take priority with an “Oh no,” Emilia said,
+Seeing that Priscilla wasn’t about to believe her, Emilia hurriedly argued back. But she caught herself right away with an “Oh no,” remembering what had to take priority, and said,
 
 “If we’ve beaten her, we have to make Madelline stop the flying dragons!”
 

@@ -308,7 +308,7 @@ With that thought, Subaru timidly glanced over at Crusch to gauge her reaction, 
 
 “It appears to be for real, I suppose.”
 
-Taking plenty of time, Crusch finally squeezed out a single name. Seeing Lachins’s triumphant confirmation, Subaru and Beatrice couldn’t help exchanging looks.
+Taking plenty of time, Crusch finally squeezed out a single name. Lachins’s manner confirmed it, and Subaru and Beatrice couldn’t help exchanging looks.
 
 Who would have thought Lachins really came from Lugunican nobility?
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch040_jp.md",
   "source_sha256": "098ea0952be4db8be97c5e1234854ba3abca25729b966c6b15ecf10a59928a7a",
   "final_path": "final_chapters/arc_9/arc09_ch040_final.md",
-  "output_sha256": "d79300efcc205117cfe69196646ab971e490496020bb3cf02321a2dce24ad779",
+  "output_sha256": "ea9e7432ea55ce01e3ab7032a991d59f1db89bc46587eadf287b34a8272389d3",
   "reference_sha256": "99df81046b55d65a67a07a1ba82f96787299977ce711f8446de7ef73275dba09",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -92,6 +92,23 @@
         "review fix"
       ],
       "prior_receipt_sha256": "8ba5bc4f66842b880cd10aa02a3eecd34944e23c09a75ebe49711ad37df064a6"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d79300efcc205117cfe69196646ab971e490496020bb3cf02321a2dce24ad779",
+      "output_sha256": "ea9e7432ea55ce01e3ab7032a991d59f1db89bc46587eadf287b34a8272389d3",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        178
+      ],
+      "findings": [
+        "In \"If she let them erase the handicap they had worked so hard to inflict\", \"them\" is the enemy but \"they\" is Rem's side, so the sentence seems to say the enemy inflicted the handicap."
+      ],
+      "prior_receipt_sha256": "58677241371b0c72e9f285f93d54113d8f2313b0c45f39940bec2ef42757d288"
     }
   ]
 }

@@ -382,7 +382,7 @@ He’d even wondered whether being summoned to another world was the work of som
 
 Of course, that meant he hadn’t even been able to say goodbye to his parents, his real parents, but—
 
-“Being able to run away was a form of salvation for me too, you know.”
+“Being able to run away was also a form of salvation for me, you know.”
 
 At the very least, if he’d stayed shut up in his room, trapped as ever between expectations and guilt, he’d never have reached the state of mind Natsuki Subaru was in now.
 
@@ -460,7 +460,7 @@ Subaru sighed at how little he could count on Al, then turned back to Taritta. S
 
 “Something I am rather bad at myself.”
 
-Taritta replied in a faint, puzzled voice while Al loudly proclaimed his innocence.
+Taritta replied in a faint voice while Al loudly proclaimed his innocence.
 
 Looking back and forth between the two of them, Subaru rose to his feet, brushing the dirt from his hem and rear before leaning in to murmur quietly into Al’s ear.
 

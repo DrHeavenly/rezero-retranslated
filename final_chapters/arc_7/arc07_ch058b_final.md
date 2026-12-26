@@ -406,7 +406,7 @@ She had not decided to stay behind here with such self-indulgent thinking or suc
 
 Madelline’s eyes widened at the declaration Rem gasped out while being strangled.
 
-If Madelline gave in to her rage and killed Rem here, she would lose the chance to exchange words with Flop forever.
+If Madelline gave in to her rage and killed Rem here, she would lose her chance to exchange words with Flop.
 
 In the end, the content and nature of the choice forced upon Madelline did not change.
 

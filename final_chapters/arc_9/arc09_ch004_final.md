@@ -212,7 +212,7 @@ Without showing her face, Madelline went on.
 
 “…Then?”
 
-“This dragon will protect it for her too, mind. Unlike with a human, something like that is no trouble at all for this dragon, mind.”
+“This dragon will help protect it, mind. Unlike for a human, something like that is no trouble at all for this dragon, mind.”
 
 Emilia had always believed that when you had something important to say, you had to look the other person in the eye. That it was an unbreakable rule for important conversations.
 

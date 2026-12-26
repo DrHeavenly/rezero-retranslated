@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch028_jp.md",
   "source_sha256": "59709e06e9fd9aaea06d5be04572cece8f903baf7580ae1a74976fab16b57454",
   "final_path": "final_chapters/arc_9/arc09_ch028_final.md",
-  "output_sha256": "e93e6b685086034320e005c562afdad17e15331079200e0ed6a08de8a3f01fa2",
+  "output_sha256": "c6625928c8ddc92df78081298b836e437314d490d2a6fccec4905c08e28a3b57",
   "reference_sha256": "e7a341ed52cca64cb74f39e04f96709e37060ed1671e7636efda337004f9e1c1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -135,6 +135,40 @@
         "剣気 is sword aura"
       ],
       "prior_receipt_sha256": "64a781e35d4c5e594254ab9e7e8119a6b2dce2c28182cc9bd8385c865655899a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e93e6b685086034320e005c562afdad17e15331079200e0ed6a08de8a3f01fa2",
+      "output_sha256": "05c7f7185849af6aeb7b6caf80233a19fed2b06536cad1469e6b77567426ed0b",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        8
+      ],
+      "findings": [
+        "The bare verbs \"Shield... and position himself\" read as a command that then clashes with \"himself\", leaving the sentence without a subject."
+      ],
+      "prior_receipt_sha256": "f4b0e0ffd6cb370e4f7f74ed71f77b4554c5e7a19ea2af1af03a4581c3d90723"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "05c7f7185849af6aeb7b6caf80233a19fed2b06536cad1469e6b77567426ed0b",
+      "output_sha256": "c6625928c8ddc92df78081298b836e437314d490d2a6fccec4905c08e28a3b57",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        163
+      ],
+      "findings": [
+        "“To coat it” comes before anything “it” can refer to, so the reader stumbles until “the murmur” appears in a later clause."
+      ],
+      "prior_receipt_sha256": "db59c7e6ba5043b0b6e2ada35e3ee87625b98999b4cda7125d74680a4d2e4f76"
     }
   ]
 }

@@ -432,7 +432,7 @@ The one helping Louis break through was Kafma, who used the thorny vines that ex
 
 Providing his thorny vines, which boasted tremendous suppressive power, as footholds, he deftly aided Louis’s evasive maneuvers. Of course, the thorny vines that failed to pull back in time were swallowed by the Great Disaster, yet that seemed to have no ill effect on Kafma himself; just as one would expect from his earnest appearance, his steady, veteran performance continued.
 
-Hidden behind the offense and defense of Louis, Kafma, and Yorna, the residents of the Demon City continued their modest resistance against the Great Disaster. Those with a flame burning in one eye were under the influence of Yorna’s *Soul Marriage Art*, having their strength bolstered from the ground up.
+Hidden behind the offense and defense of Louis, Kafma, and Yorna, the residents of the Demon City continued their modest resistance against the Great Disaster. Those with a flame burning in one eye were under the influence of Yorna’s *Soul Marriage Art*, which boosted their strength.
 
 Yet the boost varied from person to person, and it had its limits.
 

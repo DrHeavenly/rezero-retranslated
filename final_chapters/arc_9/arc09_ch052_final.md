@@ -468,7 +468,7 @@ There was no pain. That too was proof that this was the Witch’s Castle of Drea
 
 It was unbearably sad that his defeat had stripped everything away from the Witch.
 
-Seeking no one’s understanding, parting ways with her fellow Witches and the companions she had traveled with—Aldebaran had ruined the wish she had gone that far to fulfill.
+She had sought no one’s understanding and had parted ways with her fellow Witches and the companions she had traveled with—and Aldebaran had ruined the wish she had gone that far to fulfill.
 
 And the most pathetic part of all was that, even knowing it, neither the resolve nor the fire he’d had before his defeat would return to Aldebaran’s hollowed-out soul.
 
@@ -534,7 +534,7 @@ What mattered was where he was, and when he was.
 
 At the words of the man, who looked suspicious as if he’d been asked something bizarre, Aldebaran let out a breath. Seeing that, the man’s expression shifted from suspicion to startled alarm.
 
-Because the breath Aldebaran let out turned into a sob, and collapsing to the ground, Aldebaran wept torrents of tears.
+Because the breath Aldebaran let out had turned into a sob, and he had collapsed to the ground, weeping torrents of tears.
 
 *“—No one can beat the you I created.”*
 

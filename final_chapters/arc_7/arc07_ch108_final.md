@@ -392,7 +392,7 @@ The man who had told Moguro to pay no mind to the dead might as well have drunk 
 
 Even with that second, there was no telling whether he could have found a way out of this predicament.
 
-Yet failing to spend that single second on his own survival was, to Abel, proof that he had failed to give his all, something that would carve an indelible scar into his soul for eternity.
+Yet failing to spend that single second was, to Abel, proof that he had failed to give his all, something that would carve an indelible scar into his soul for eternity.
 
 Though if he plummeted to his death right here, a scar upon his soul would hardly be worth discussing.
 

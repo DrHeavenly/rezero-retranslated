@@ -308,7 +308,7 @@ Unless you were a seasoned mage, you couldn’t fire off Ul-tier spells back-to-
 
 “Blast to bits!!”
 
-A shockwave of light launched from diagonally behind slammed straight into Aldebaran’s back, a blinding glare fierce enough to scorch the world bleaching even his consciousness white.
+A shockwave of light launched from diagonally behind slammed straight into Aldebaran’s back, and its white glare, fierce enough to scorch the world, bleached even his consciousness white.
 
 ***
 

@@ -54,7 +54,7 @@ Again and again, trying to come to know the girl he couldn’t understand, Natsu
 
 The more he looked back on it, the worse things had been when he was first thrown into the Vollachian Empire.
 
-With no one to rely on, pushed away by Rem when he wanted to stay by her side, while Spica stayed by his when he told her to keep back and tried to push her away, he had kept walking with his way lost.
+He had no one to rely on. Rem, whom he wanted to stay beside, pushed him away; Spica, whom he told to keep back and tried to push away, stayed by his side; and he had kept on walking, having lost his way.
 
 Yet even without her memories, Rem was still Rem; even with her past, Spica was still Spica; and no matter where he went, what he did, or who he met, Subaru could only ever be Subaru.
 
@@ -172,7 +172,7 @@ With a grating groan, the greatsword shattered, and cracks spread across the Mag
 
 Countless fissures across its entire body began to glow from within, and the very next instant, aimed quite literally in every direction with no blind spots, a rain of light—no, an inescapable mist of light—was unleashed.
 
-Were it raindrops, there were the Sword Saint, the Blue Lightning, the Admirer, who could dodge them.
+Had they been raindrops, the Sword Saint, the Blue Lightning, and the Admirer could have dodged them.
 
 Yet once it became droplets of mist, even such transcendents would find it hard to evade them all.
 
@@ -302,7 +302,7 @@ Instantly, her raised hands conjured a pale-violet haze across the surrounding a
 
 Al capitalized on Beatrice’s nice assist with gusto.
 
-“Guess your stars weren’t lined up!”
+“Your stars were bad!”
 
 Her exquisite magical control weakened the foes and granted Al alone a window of invincibility. Beheading the pitiful corpse soldiers one after another, Al shot a wink through his helmet at Beatrice for the assist.
 
@@ -408,7 +408,7 @@ And above all, because this was the place where *Natsuki Subaru* had had to disa
 
 “Uh?”
 
-“You don’t need to know this place. For you, you just got dragged into it. That’s fine.”
+“You don’t need to know this place. For you, this is just something you got dragged into. That’s fine.”
 
 Smiling at the puzzled-looking Spica, Subaru then let out a deep breath.
 
@@ -702,7 +702,7 @@ Having let go of his hand, Spica patted the back of Subaru, who was on the verge
 
 Given a push and courage by the feel of that palm, Subaru broke into a run.
 
-He darted past Al giving him a thumbs-up, was seen off by Halibel puffing violet smoke, clapped the shoulder of Garfiel who was bawling his eyes out in Subaru’s place, poked the cheek of Beatrice who was holding back the urge to jump into his arms, gave a wry smile at how very Tanza it was for her to bow deeply, and had Roswaal, who had alighted from the sky, take off his coat and drape it over him.
+He darted past Al giving him a thumbs-up, was seen off by Halibel puffing violet smoke, clapped the shoulder of Garfiel who was bawling his eyes out in Subaru’s place, poked the cheek of Beatrice who was holding back the urge to jump into his arms, gave a wry smile at how very Tanza it was for her to bow deeply, and was draped in the coat taken off by Roswaal, who had alighted from the sky.
 
 “Subaru-kun, you’re stark naked, aaaaare you not?”
 

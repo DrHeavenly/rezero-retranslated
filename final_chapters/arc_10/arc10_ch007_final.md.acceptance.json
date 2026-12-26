@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch007_jp.md",
   "source_sha256": "ff012863b0b8a28617148a6ada1f20c8f9ed0f98c00f9a11878a98fa538c1686",
   "final_path": "final_chapters/arc_10/arc10_ch007_final.md",
-  "output_sha256": "34d2e52fc20531d2e4c0bb6d115e7758c4e3c5dc93935d119217e78aa76fe1ff",
+  "output_sha256": "a1be7c1ca01d84ac1ad2170fe6a6361fb442b3eeefa6ed0f793fec812b0356a8",
   "reference_sha256": "ca798a51bd23c52c98318cc40b0f8bb9bbc05c6196abbeb5f563f91a3c5c2661",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -93,6 +93,40 @@
         "\"Triggered a fallout between them\" misuses \"fallout\" (aftereffects) where 破談 means a break in the relationship, so a careful reader stumbles."
       ],
       "prior_receipt_sha256": "48c08f11746d645446b5d141b3756c6f2a25d5189d46b248d252208007d5dc7f"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "34d2e52fc20531d2e4c0bb6d115e7758c4e3c5dc93935d119217e78aa76fe1ff",
+      "output_sha256": "fca154a6e062325ab2874efc4232c53a58e688e7cd7083af863d80539aad2fb5",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        131
+      ],
+      "findings": [
+        "\"from here\" has no basis in わたくしの古くからの家族, and it makes \"my longtime family from here\" confusing."
+      ],
+      "prior_receipt_sha256": "b8179d9606177cbc7bd2579dee7f0e35dbd1cc041919ee23f1733bf12372b622"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "fca154a6e062325ab2874efc4232c53a58e688e7cd7083af863d80539aad2fb5",
+      "output_sha256": "a1be7c1ca01d84ac1ad2170fe6a6361fb442b3eeefa6ed0f793fec812b0356a8",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        225
+      ],
+      "findings": [
+        "Beatrice is saying that she herself was not so starved, but \"She\" right after \"With Betty\" reads as if she means someone else, such as Emilia or Filore."
+      ],
+      "prior_receipt_sha256": "416b0f8720d36dc03809b0fae4caecdb6e90347007022a1aac1c225823de7b27"
     }
   ]
 }

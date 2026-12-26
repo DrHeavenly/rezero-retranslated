@@ -220,7 +220,7 @@ Without leaving his seat, Abel indicated something they could be sure was there 
 
 A slight shiver ran through Subaru as Abel’s voice struck hard in his ears.
 
-As Abel spoke that name aloud, his expression remained hidden behind the *oni mask*. Even so, how did Abel himself view that woman—one of the most troublesome figures among the Nine Divine Generals, and yet an indispensable piece for reclaiming his imperial throne?
+As Abel spoke that name aloud, his expression remained hidden behind the *oni mask*. Even so, how did Abel himself view that woman—the most troublesome figure among the Nine Divine Generals, and yet an indispensable piece for reclaiming his imperial throne?
 
 A Demon City where a jumble of structures stood above and alongside one another, and where people without a shred of uniformity crossed paths at every turn.
 

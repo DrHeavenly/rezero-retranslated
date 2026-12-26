@@ -346,7 +346,7 @@ Opening in a way that promised nothing good, Otto looked back and forth between 
 
 “Don’t give me that ‘I know, I know’ tone! What’s wrong with that anyway?!”
 
-“Nothing is wrong with it, which is why I have another way to persuade you. —Namely, that we take every single person whom Natsuki-san cannot bear to abandon out of the Empire with us.”
+“Nothing is wrong with it, but there is also this way to persuade you. —Namely, that we take every single person whom Natsuki-san cannot bear to abandon out of the Empire with us.”
 
 Otto always tackled problems by reasoning them through, and here was that approach at full power. Subaru blinked in disbelief at Otto’s outrageous proposal. Even Goz, perhaps just as startled, let Subaru slip through his fingers and fall to the floor.
 
@@ -368,7 +368,7 @@ At Otto’s provocative remark, Roswaal closed one eye, leaving a single yellow 
 
 They negotiated on a staggering scale, settling the details among themselves without Subaru or Emilia.
 
-Between Roswaal going to such lengths to protect his own interests and Ram seeing right through Subaru and making her guess, Subaru couldn’t find an opening to cut in. While he floundered, the discussion went right on.
+Between Roswaal going to such lengths to protect his own interests and Ram offering a guess that saw right through Subaru’s personality, he couldn’t find an opening to cut in. While he floundered, the discussion went right on.
 
 “What do you think, Your Excellency the Emperor? If it reduces the casualties among your own people even slightly, our proposal is not a bad offer, is it?”
 
@@ -766,7 +766,7 @@ Before Goz, whose expression had turned downright demonic, the figure maintained
 
 Utterly out of place, the figure stood out even more for his appearance.
 
-Nearly two meters tall and covered in black fur, he wore an easy grin with a charm all its own. Together with his long, shaggy coat, it gave the impression of a gentle black dogkin.
+Nearly two meters tall and covered in black fur, he was a black dogkin whose easy grin had a charm all its own. Together with his long, shaggy coat, it gave an impression of gentleness.
 
 Dressed in a kimono with a pipe clenched in his teeth, having appeared out of nowhere inside a linked dragon carriage packed with the Empire’s key figures, he naturally drew every eye in the room.
 

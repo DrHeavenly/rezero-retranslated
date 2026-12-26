@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch036_jp.md",
   "source_sha256": "d431a94d7136593576fa69529c58d6d27a36c28fc781cadaf1939c1c1fb7ec19",
   "final_path": "final_chapters/arc_9/arc09_ch036_final.md",
-  "output_sha256": "8f52e18489868aae72230a5c89f79e0ab81659f4abcca8fec9c6cf71a87d6e83",
+  "output_sha256": "849bd632aa9aad55c9ff33e1a04692cc0c340520124e70b2f048a686fea7b040",
   "reference_sha256": "3e204dc6cc0f699d991ee8cea4489fc253e09f1284b0b338725ae7525e10603e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -112,6 +112,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "08d4e3f28e36a02117372cb1d8f001169266c9dca96f57289c321aa321ef6e6c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8f52e18489868aae72230a5c89f79e0ab81659f4abcca8fec9c6cf71a87d6e83",
+      "output_sha256": "849bd632aa9aad55c9ff33e1a04692cc0c340520124e70b2f048a686fea7b040",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        158
+      ],
+      "findings": [
+        "\"Clear out the sabotage\" is unidiomatic and misleading, since 妨害の排除 means removing anything that might interfere with them."
+      ],
+      "prior_receipt_sha256": "8afa80a73204219a40e2b373f7f0016d00837e4f84c7ad8adf264bfb9e1617c7"
     }
   ]
 }

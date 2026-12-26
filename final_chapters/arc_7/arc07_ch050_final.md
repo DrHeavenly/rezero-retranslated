@@ -24,7 +24,7 @@ The answer to the riddle *the back of your eyelids* had been the first room.
 
 So naturally, *an abyss with a fine view* was a riddle too, and the answer had to be somewhere.
 
-And if the answer Ubilluk had spoken of was within Subaru, that told him where to start.
+And if the answer Ubilluk had spoken of was within Subaru, that meant—
 
 “It’s easy to think that means a place I’ve been to before, but that’s not it.”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch019_jp.md",
   "source_sha256": "5079a684fc22e8e6a4654a6b1148924fa3201f62d929cefbacf6652b95f1c938",
   "final_path": "final_chapters/arc_10/arc10_ch019_final.md",
-  "output_sha256": "c2d7d54a335fc8e5a5037ff8e7e978858087cbbd583aaa7d45360243795814a3",
+  "output_sha256": "78d6a60d271e1b670c26e2d1b7441a3cdafbe11634363802ea981a65c1bdf474",
   "reference_sha256": "19ee30c8e55c1e36cea18666a70aa3574072fd50429d67924c315016684596ac",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,23 @@
         "道化師マスク is “clown mask”"
       ],
       "prior_receipt_sha256": "a6d4dd15ecc61febb7b699311ed562a4667f5d478ddce24f3e4aaa1ee1fdf9c1"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c2d7d54a335fc8e5a5037ff8e7e978858087cbbd583aaa7d45360243795814a3",
+      "output_sha256": "78d6a60d271e1b670c26e2d1b7441a3cdafbe11634363802ea981a65c1bdf474",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        155
+      ],
+      "findings": [
+        "\"Triumphant\" is not in the Japanese, which says only that Lachins's manner affirmed the name (それを肯定するラチンスの態度)."
+      ],
+      "prior_receipt_sha256": "cad8434f251abf7e6bfa12c353ae5726f4fbf49bca0573a9433db34ccefebdc4"
     }
   ]
 }

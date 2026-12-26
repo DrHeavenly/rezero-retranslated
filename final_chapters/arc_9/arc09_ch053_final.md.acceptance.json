@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch053_jp.md",
   "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
   "final_path": "final_chapters/arc_9/arc09_ch053_final.md",
-  "output_sha256": "0c19e8cc967fc0ebceeb209217a7b54279c5cc0a2d9deda68a06d81ae62a5e99",
+  "output_sha256": "52f0361a88e1004cf06410b1016500a280de0e32dfb82356466bd59491cf3f8d",
   "reference_sha256": "274dda486eff51b67dda70e326407114ad102a878f8bf05996062d674320df50",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -118,6 +118,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "b36697151795d723aaa0ba91bdd4562e080c64147e0ea2c8d40ffe2dc106fcf8"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0c19e8cc967fc0ebceeb209217a7b54279c5cc0a2d9deda68a06d81ae62a5e99",
+      "output_sha256": "52f0361a88e1004cf06410b1016500a280de0e32dfb82356466bd59491cf3f8d",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        18
+      ],
+      "findings": [
+        "The fronted object makes \"the boulder drop Emilia evaded too\" misread as a relative clause, and \"second rehash\" miscounts 二番煎じ, which means this barrage is itself the rehash of the boulder drop."
+      ],
+      "prior_receipt_sha256": "50fe6360bb00d64bf40fe869201425e7f3f6647cec7fd1b02cc36e1bb25a0cc1"
     }
   ]
 }

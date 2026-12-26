@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-23T06:48:37.724332+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch038_jp.md",
+  "source_sha256": "af148cf4e9a4ba693f653a68c15d142225817fa4920f9ba18a6734fd829bbc66",
+  "final_path": "final_chapters/arc_8/arc08_ch038_final.md",
+  "output_sha256": "84a411f8401c3ad9503bd155941418850c354d74e808511a6bd25722b319e62d",
+  "reference_sha256": "910ca567d07404945c862eff7651d9e82abf5b6825e34794638019cdd0679d17",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F2-arc08_ch038",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "56a669255f73f346ce7268a6eafc388fe1cc2d3f796d586aa2137dcb900e194d",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch038-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-16T01:08:37.652096+00:00",
+      "source_sha256": "af148cf4e9a4ba693f653a68c15d142225817fa4920f9ba18a6734fd829bbc66",
+      "reference_sha256": "f1f74ee5b7fcd9c7de639e8c54a90f63137fe02f2c06967483e97229c0cbc5e4",
+      "output_sha256": "285194e16b1452f294957523e4b690c170d29d8a3964c3c20e57f5550f79ee9b",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-126b6ebf",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-23T06:48:32.470835+00:00",
+      "source_sha256": "af148cf4e9a4ba693f653a68c15d142225817fa4920f9ba18a6734fd829bbc66",
+      "reference_sha256": "910ca567d07404945c862eff7651d9e82abf5b6825e34794638019cdd0679d17",
+      "draft_sha256": "985fe42a64bf646deef7002ac2d547a7d85c2251a2d472fa604c867109b72a8e",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "12a90a0dcd1f25f357d4e061d2dd9a52a717139d581711f9d8295a6b998ed7a7",
+      "report_sha256": "d54fdffe955b63b1e574d2867274a2b77b175be04650fceac3cdc113b4f7077e",
+      "changes_reported": 38,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "985fe42a64bf646deef7002ac2d547a7d85c2251a2d472fa604c867109b72a8e",
+      "prior_receipt_sha256": "248de7eca26a3a2ccc31500d911280796dbc896d87b3c4765e77f97483e28f90",
+      "prior_run": "translations/work/F-arc08_ch038",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "12a90a0dcd1f25f357d4e061d2dd9a52a717139d581711f9d8295a6b998ed7a7",
+      "output_sha256": "9f83c4035efcde8fd5ed6b4fcf39f0aca70fa48ddc4f3e0558e01d02ba647cfc",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        139
+      ],
+      "findings": [
+        "魔獣 is “Witchbeast”"
+      ],
+      "prior_receipt_sha256": "0398cd30b2265e920c7551c0a4d98429aca79e1627a14c275618828d98c333b7"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9f83c4035efcde8fd5ed6b4fcf39f0aca70fa48ddc4f3e0558e01d02ba647cfc",
+      "output_sha256": "392f03903cb9bdb271a1dec66fa7a6f8307e4a0999f932c26a969354d624944b",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        204
+      ],
+      "findings": [
+        "『雲切』 is “Cloud-Cleave”"
+      ],
+      "prior_receipt_sha256": "ca3204a58ca229ee4bcd8716f640a50d755daa5aa9d9069001cb22cb2d828eff"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "392f03903cb9bdb271a1dec66fa7a6f8307e4a0999f932c26a969354d624944b",
+      "output_sha256": "6ce7dc4520035415e0720c3a7702377ecc05aa87d9c06ae53bfb954adced6b5a",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        1,
+        10,
+        13,
+        15,
+        32,
+        33,
+        36,
+        52,
+        55,
+        56,
+        59,
+        63,
+        68,
+        93,
+        96,
+        105,
+        107,
+        120,
+        127,
+        131,
+        135,
+        141,
+        150,
+        159,
+        168,
+        173,
+        178,
+        186,
+        195,
+        198,
+        202,
+        210,
+        211,
+        218,
+        220,
+        221
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "01d5ff5d3c9b1207629941f85531f7bdcc65e24a73b1a8b33c3510de411e7b45"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6ce7dc4520035415e0720c3a7702377ecc05aa87d9c06ae53bfb954adced6b5a",
+      "output_sha256": "84a411f8401c3ad9503bd155941418850c354d74e808511a6bd25722b319e62d",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        57,
+        124
+      ],
+      "findings": [
+        "頂点 (star wall) is apex"
+      ],
+      "prior_receipt_sha256": "0aad9dd507b25b48330995d36ec3379af68c795f5369f7a204be4a7111bc3c78"
+    }
+  ]
+}

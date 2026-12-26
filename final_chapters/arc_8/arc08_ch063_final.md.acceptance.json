@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch063_jp.md",
   "source_sha256": "c1925b80f6024c527fd77523c8dcaa3c4aeccd61d70ef1148add7e18422a4d5f",
   "final_path": "final_chapters/arc_8/arc08_ch063_final.md",
-  "output_sha256": "92f6d8049922d61ded1e37c1852963a8238607e4fefec94ba10a6759e6d12dcc",
+  "output_sha256": "14c8694d598dd935c4408b625df5d887bc66cd216914e2e35a1cf8eb400ba567",
   "reference_sha256": "1716de725e938b5290581cb4f4b1ca4e6a6f707c9af827fea0f6d4736d753369",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -77,6 +77,23 @@
         "狼人 / 土鼠人 are “wolfman/wolfmen” and “moleman/molemen”"
       ],
       "prior_receipt_sha256": "fdc3df8d7eb49a962d954e86b47595901cf739f86bc8d1c8499dbff03f0b67c8"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "92f6d8049922d61ded1e37c1852963a8238607e4fefec94ba10a6759e6d12dcc",
+      "output_sha256": "14c8694d598dd935c4408b625df5d887bc66cd216914e2e35a1cf8eb400ba567",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        10
+      ],
+      "findings": [
+        "The stacked fragments end in \"swung clean through—Halibel\", which misreads as the sword being swung through Halibel, when he is the one who swung it."
+      ],
+      "prior_receipt_sha256": "690aea89b088197a4ae398eff04aab9060e031eb4f302347aa6cc934c5dfb8d8"
     }
   ]
 }

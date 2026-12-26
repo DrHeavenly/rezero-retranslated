@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch054_jp.md",
   "source_sha256": "ccc8d395f886903d74c08f64271421620ffa013fcd9e849114a432e2b763bd4b",
   "final_path": "final_chapters/arc_8/arc08_ch054_final.md",
-  "output_sha256": "dddf107358098c30817b29442ad99759caca42f5f1186976400488537e2dcb1d",
+  "output_sha256": "0bdf92e1153dd45db82c028452a0bfb1b0a91c56317affaf1f9131a85d3e67e4",
   "reference_sha256": "9ea5b05e0e2ae43af1f8c90450c4ecfd159a4bcc3deca35e37a5342bc446a9a3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -92,6 +92,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "e62822868dd5523cf711cd0b83cc39ae3f0c3d998cc5a1a37659bddf2214274c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "dddf107358098c30817b29442ad99759caca42f5f1186976400488537e2dcb1d",
+      "output_sha256": "0bdf92e1153dd45db82c028452a0bfb1b0a91c56317affaf1f9131a85d3e67e4",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        38
+      ],
+      "findings": [
+        "\"Having placed them only to have no clue what it signified\" makes the reader stumble: \"placed them\" sounds like physical placement, and \"them\" clashes with \"it\"."
+      ],
+      "prior_receipt_sha256": "34353cba7f7538892439cdc287ae9ef4eca4bda29613f8337ee51d0ed9691cca"
     }
   ]
 }

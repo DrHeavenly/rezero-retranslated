@@ -162,7 +162,7 @@ For the past few days, mostly because of his own issues, things had been horribl
 
 “How about on your end, Rem? Did you get to talk properly with Katya-san?”
 
-“I do not know if it was properly, but… yes. She said she will send me letters. I would like to send some from my side as well, though I am not sure what I should write.”
+“I do not know about ‘properly,’ but… yes. She said she will send me letters. I would like to send some from my side as well, though I am not sure what I should write.”
 
 “Letters between friends, right? Like updates on how you’re doing, or ‘How’ve you beeen?’—that sort of direction, probably. Not that I’d know, since I’ve never exchanged letters with a friend.”
 
@@ -188,7 +188,7 @@ To Subaru’s timid question, Rem slowly shook her head. Then she relaxed her li
 
 “Just as you say, I do not think it is something to feel anxious about. If I put myself in her shoes, what I would hope for from Katya-san’s letters is not anything special either—just that a letter from Katya-san arrives.”
 
-“Right?”
+“Right.”
 
 At Rem’s nodding reply, Subaru grinned and gave her a thumbs-up. The gesture itself was ignored, yet Rem walked alongside Subaru without showing any distaste.
 

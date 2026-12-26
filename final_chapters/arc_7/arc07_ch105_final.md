@@ -286,7 +286,7 @@ To top it all off—
 
 The late-arriving hero was the one who made the biggest difference, and surely that was because the hero himself bitterly regretted being late.
 
-Because the hero felt all too keenly that while he was delayed, his comrades, the people he needed to protect, and the ones he could not bear to lose had been going through painful, agonizing straits. That had to be why.
+Because the hero felt all too keenly that while he was delayed, his comrades, the people he needed to protect, and the ones he could not bear to lose had been going through a painful, agonizing ordeal. That had to be why.
 
 For the very first time, Subaru understood why heroes who missed the start of a battle fought so fiercely once they arrived. —They were blaming themselves, too.
 
@@ -338,7 +338,7 @@ And if there was one more reason for the battalion’s unity alongside Gustav’
 
 “Gustav-san! Take Hiain with the banner and half our people to go reinforce the other battles! Weitz! Split the other half in two and hold this spot! Counting on you!”
 
-It was that, when the decision was entrusted to him, Subaru followed through and made the call decisively.
+What mattered was that Subaru, entrusted with the decision here, followed through and made the call decisively.
 
 “—This officer understands.”
 

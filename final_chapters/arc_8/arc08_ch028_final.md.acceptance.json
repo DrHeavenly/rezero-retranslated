@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch028_jp.md",
   "source_sha256": "2244ff769a2e2c48c440390e3fae9ccd70757364d1df0d53984ffc20d63d466b",
   "final_path": "final_chapters/arc_8/arc08_ch028_final.md",
-  "output_sha256": "4bac4c290333c9ab7c5f1f42be493cc85daf82d865aa93c10402e9f5031a8219",
+  "output_sha256": "62adaf31e8e13757367f9eff5c492f5580302ee750d5db33f0947526c9c0c233",
   "reference_sha256": "c42b31ab7b148d94b41519384f94c8c758f8c363a0a5f0a5f300d1476a257f18",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -122,6 +122,23 @@
         "『ミーティア』 is “Metia”"
       ],
       "prior_receipt_sha256": "234857a9132df134bc07d92dbba1eb3b3cee6fe4142b0c024aab2b3484472802"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4bac4c290333c9ab7c5f1f42be493cc85daf82d865aa93c10402e9f5031a8219",
+      "output_sha256": "62adaf31e8e13757367f9eff5c492f5580302ee750d5db33f0947526c9c0c233",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        103
+      ],
+      "findings": [
+        "\"Lamia, the arm that had dropped the Yang Sword already gone up to the shoulder,\" first reads as if Lamia were the arm, so the reader has to go back."
+      ],
+      "prior_receipt_sha256": "95c5a4017471caec3a255ccd5325523675cc5c515bf75bae08a5b4458822b30b"
     }
   ]
 }

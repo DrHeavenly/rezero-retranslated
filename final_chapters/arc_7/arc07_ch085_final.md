@@ -252,7 +252,7 @@ When one was born in the Empire—and into a noble family, at that—was that ju
 
 Her older brother had died in battle, and her fiancé had gone to the battlefield too. Knowing that he was marching into battle as an imperial soldier left Rem with deeply conflicted feelings. —Abel was hardly likely to show his enemies any mercy.
 
-That would hold even if the soldiers he faced had once been his own subjects, as they presumably had.
+That would hold true even for soldiers who must once have been his own subjects.
 
 “It is strange, is it not…”
 

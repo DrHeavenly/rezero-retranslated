@@ -124,7 +124,7 @@ All of them were moving to punch holes through the stout ramparts guarding the i
 
 The way Rowan, Heinkel, and Groovy had forced their entry into the imperial capital had been quite an unorthodox stunt, one others would be hard-pressed to imitate. That being the case, opening up a passage for them was a perfectly reasonable proposal.
 
-So he had parted ways even with his shrunk-down yet still noisy son, and a carefree journey for two middle-aged men—was hardly in the cards, given the feverish intensity radiating from Heinkel before him. Scratching his cheek, Rowan wondered what to do.
+So, having parted ways even with his shrunk-down yet still noisy son, he was off on a carefree journey for two middle-aged men—or would have been, if not for the feverish intensity radiating from Heinkel before him. Scratching his cheek, Rowan wondered what to do.
 
 Oblivious to Rowan’s inner thoughts, Heinkel clicked his tongue.
 

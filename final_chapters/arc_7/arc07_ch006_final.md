@@ -288,7 +288,7 @@ There was something of that sorrow in Todd’s words, and Subaru couldn’t help
 
 “Haha, fair enough, can’t argue with that.”
 
-Far from taking offense at Subaru’s cheeky reply, Todd burst out laughing. Crouching down beside Subaru, he loosened the rope binding Subaru’s ankles just enough to let him shuffle his feet apart.
+Far from taking offense at Subaru’s cheeky reply, Todd burst out laughing. Crouching down beside Subaru, he loosened the rope binding Subaru’s ankles just enough to let him walk.
 
 “You oughta be able to manage short steps like that. C’mon, I’ll take you over to the lockup.”
 

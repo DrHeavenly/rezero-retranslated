@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch005_jp.md",
   "source_sha256": "62c3053d5553fc632233fbe2d708d70213678f5b0922e25f21f8c05cf968d817",
   "final_path": "final_chapters/arc_8/arc08_ch005_final.md",
-  "output_sha256": "b093c19708090f03bdb1ca5b6d3f14665cd8f7828b1d2a04ffb0073ba9eff3c0",
+  "output_sha256": "c0ddf94193caa66b6b9a8b28d66538b56e92a0e555024f07e4b8ff19aace4dd2",
   "reference_sha256": "0fabc4fbda157a4dc147f01796fe8d192d8262a8f9d3c013fe4a916564deef49",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -115,6 +115,25 @@
         "name様 keeps “-sama” instead of Lady/Lord"
       ],
       "prior_receipt_sha256": "baca448e5fdb3db5bff82490a6f7d71503fe8ee27111ec9a7ce9a6c582fdeeaa"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b093c19708090f03bdb1ca5b6d3f14665cd8f7828b1d2a04ffb0073ba9eff3c0",
+      "output_sha256": "c0ddf94193caa66b6b9a8b28d66538b56e92a0e555024f07e4b8ff19aace4dd2",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        299,
+        372
+      ],
+      "findings": [
+        "Izmail is himself the monster, and being chased, caught and torn apart are all things the target is desperate to avoid, but the English makes the monster a second pursuer and says it is already catching up.",
+        "The sentence's subject is Todd, so \"before letting out a soft, deflated breath\" reads as Todd's action, but it is Subaru who exhales."
+      ],
+      "prior_receipt_sha256": "cc92d64771bbe258102d64bf879096bfc9d16293ec3960ac8f443cc578bbe460"
     }
   ]
 }

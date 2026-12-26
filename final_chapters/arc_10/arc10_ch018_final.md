@@ -38,7 +38,7 @@ With his hand resting on the hilt of the Dragonblade at his waist, he narrowed h
 
 “Indeed. What gets judged isn’t where one’s heart lies, but the result of one’s actions.”
 
-As he spoke, Otto steadily drew the tension through his entire body taut. Reinhard, by contrast, showed not the slightest shift in the air around him from the moment he appeared.
+As he spoke, Otto’s entire body grew steadily more tense. Reinhard, by contrast, had shown not the slightest shift in the air around him from the moment he appeared.
 
 He had already decided completely how he would act. And once he decided to do something, the Sword Saint was the kind of being who saw that will through to the end—and had the power to make it happen.
 
@@ -540,7 +540,7 @@ As that answer took visible shape, astonishment dyed Reinhard’s eyes.
 
 “It is your bad habit, sir… *your* bad habit. You misjudge the measure of others’ resolve.”
 
-Wilhelm’s blue eyes, calm as a lake’s surface, fixed upon that astonishment and declared it.
+Wilhelm’s blue eyes, calm as a lake’s surface, fixed upon that astonishment as he spoke.
 
 The loosed flash of steel carved a semicircle—slicing across the flank of the raised Garfiel, the blade passing straight through to carve deeply into Reinhard’s leg.
 

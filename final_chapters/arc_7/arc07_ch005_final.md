@@ -634,7 +634,7 @@ As Subaru crouched there drooling, two men argued in front of him. The one who�
 
 Then, with an easygoing “Good grief,” the calmer man spoke closer at hand.
 
-“Sorry for the rough welcome right after you woke up. Bet your head’s spinning right now, so let’s get that blindfold off you first, yeah? Can’t untie your hands and feet, though, so bear with me there.”
+“Sorry for the rough welcome. Bet your head’s spinning right now, so let’s get that blindfold off you first, yeah? Can’t untie your hands and feet, though, so bear with me there.”
 
 “————”
 

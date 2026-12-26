@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch011_jp.md",
   "source_sha256": "c89a566932359b26c9da340f29a1eaa52c0bc4e8c827bba16ff86388dca5652e",
   "final_path": "final_chapters/arc_9/arc09_ch011_final.md",
-  "output_sha256": "a08286ce7156c33bc21f8bd23e5dc1cea8b6aa30eb396d462d10692172c4b54f",
+  "output_sha256": "64abc657e61791cbd26770d053879bb336f037a8487f446cde7dc52065ea4d7d",
   "reference_sha256": "e6fe8bbd984f0cb230da00b61d7ca8bafe07a720ba2f04f5c5f96cce8d552226",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -119,6 +119,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "d0bd01b99a9f7fe4b2314dae4074ebc51c3495bbb63bf531d904372892bd654c"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a08286ce7156c33bc21f8bd23e5dc1cea8b6aa30eb396d462d10692172c4b54f",
+      "output_sha256": "64abc657e61791cbd26770d053879bb336f037a8487f446cde7dc52065ea4d7d",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        294
+      ],
+      "findings": [
+        "期待 here means hoping for the reaction, so \"expecting\" makes the \"too coldhearted\" aside puzzling, and \"he'd been doing something of the sort\" is a clumsy literal carryover."
+      ],
+      "prior_receipt_sha256": "8f68f74ca3ac815c898860b83f8e59e2b08ec635a72c2bc533a718b752cba57e"
     }
   ]
 }

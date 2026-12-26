@@ -318,7 +318,7 @@ Subaru knitted his brows, scowling over that. Abel turned back and roughly snatc
 
 Before Subaru, who let out a surprised “Ah,” Abel put the *oni mask* back on,
 
-“Olbart’s objective is to ascertain whether we are worthy of entering negotiations. To him, the true priority is likely that rather than any childish game. Therefore, once we unravel his true intent, there will no longer be any need to go through such tedious steps.”
+“Olbart’s objective is to ascertain whether we are worthy of entering negotiations. To him, this, rather than any childish game, is likely the true priority. Therefore, once we unravel his true intent, there will no longer be any need to go through such tedious steps.”
 
 “Aaah, I get it, I think…”
 
@@ -546,7 +546,7 @@ Wondering if Abel agreed with them, Subaru found himself looking to the silent m
 
 Now that Medium was frightened and Al had bared his anger, Abel’s stance was the last bastion—though Subaru couldn’t even tell who it was a bastion for.
 
-Only that if everyone present chose to be hostile toward Louis,
+But if everyone present chose to be hostile toward Louis,
 
 “————”
 
