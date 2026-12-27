@@ -29,8 +29,10 @@ export interface IfStory {
   title: string;
   /** The title in the original */
   titleJa?: string;
-  /** One- or two-sentence premise, shown at the head of the story and in its EPUB */
+  /** One- or two-sentence premise, folded away at the head of the story */
   blurb?: string;
+  /** What the premise gives away, shown before it is opened */
+  spoils?: string;
   body: string;
   /** Prose word count, for the length figures on the index and reading page */
   wordCount: number;
@@ -71,8 +73,8 @@ const COVER_NAMES_JA: Record<string, string> = {
 };
 
 /**
- * The premise at the head of each route and in its EPUB, so a reader can see
- * where it splits off from the main arcs before starting it. These describe the point of
+ * The premise at the head of each route, behind its warning in STORY_SPOILS, so a
+ * reader can see where it splits off from the main arcs before starting it. These describe the point of
  * divergence only — where in the timeline the story begins and which choice
  * goes the other way — not what follows from it.
  */
@@ -88,11 +90,26 @@ const STORY_BLURBS: Record<string, string> = {
   greed:
     "Branches from Arc 4, at the second tea party in the Sanctuary. Subaru takes the hand Echidna offers him and signs her contract instead of refusing it.",
   gluttony:
-    "Branches inside Arc 6, at the Pleiades Watchtower. Subaru loses his name and his memories as he does in the main story, but he never recovers them and never accepts the loss.",
+    "Branches inside Arc 6, at the Pleiades Watchtower. Subaru loses his memories as he does in the main story, but he never recovers them and never accepts the loss.",
   azamuku:
     "Branches at the end of Arc 6, in the crossing into the Empire. Subaru, Rem and Louis come down inside the Crystal Palace grounds, and the first man he throws in with is the one on the imperial throne.",
   sasageru:
-    "Branches from Arc 9, at the sealing spell cast on Subaru and Beatrice. It succeeds, and the two are shut inside the black sphere until they are dug out four hundred years later.",
+    "Branches from Arc 9, at the sealing spell cast on Subaru and Beatrice. Nobody frees them, and the two stay shut inside the black sphere until they are dug out four hundred years later.",
+};
+
+/**
+ * The main-story events each premise gives away. The owner wants the event itself
+ * named, so readers know exactly what they would be spoiled on before opening it.
+ */
+const STORY_SPOILS: Record<string, string> = {
+  mimagau: "Spoils how Arc 1 begins: Subaru is summoned to another world and meets a silver-haired half-elf.",
+  pride: "Spoils Arc 1: Subaru goes back in time whenever he dies, and gets out of the Loot House alive.",
+  wrath: "Spoils Arc 2: a curse kills Rem in one of Subaru’s loops, and he saves her in a later one.",
+  sloth: "Spoils Arc 3: Subaru asks Rem to run away with him, and she turns him down.",
+  greed: "Spoils Arc 4: Echidna offers Subaru a contract, and he turns it down.",
+  gluttony: "Spoils Arc 6: Subaru loses his memories, then gets them back.",
+  azamuku: "Spoils the end of Arc 6: Subaru, Rem and Louis are thrown into the Vollachian Empire.",
+  sasageru: "Spoils Arc 9: Subaru and Beatrice are sealed away, then freed.",
 };
 
 /** Where each route leaves the main story, for the line under its cover. */
@@ -199,6 +216,7 @@ function parseFile(filePath: string): IfStory {
     title,
     titleJa: sourceTitle(filePath),
     blurb: STORY_BLURBS[route],
+    spoils: STORY_SPOILS[route],
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
@@ -232,7 +250,6 @@ export interface IfRoute {
   title: string;
   /** "From Arc 4" */
   branch: string;
-  blurb?: string;
   parts: IfStory[];
 }
 
@@ -240,10 +257,10 @@ export interface IfRoute {
 export function getIfRoutes(): IfRoute[] {
   const routes = new Map<string, IfRoute>();
   for (const story of getIfStories()) {
-    const { route, title, blurb } = story;
+    const { route, title } = story;
     const known = routes.get(route);
     if (known) known.parts.push(story);
-    else routes.set(route, { route, name: capitalised(route), nameJa: COVER_NAMES_JA[route] ?? "", title, branch: BRANCHES[route] ?? "IF route", blurb, parts: [story] });
+    else routes.set(route, { route, name: capitalised(route), nameJa: COVER_NAMES_JA[route] ?? "", title, branch: BRANCHES[route] ?? "IF route", parts: [story] });
   }
   return [...routes.values()];
 }

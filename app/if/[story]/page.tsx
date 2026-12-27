@@ -65,7 +65,12 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           {story.titleJa && <JapaneseTitle>{story.titleJa}</JapaneseTitle>}
           {!previousPart && (
             <>
-              {story.blurb && <p className="reader-blurb">{story.blurb}</p>}
+              {story.blurb && story.spoils && (
+                <details className="spoiler">
+                  <summary>{story.spoils} <span className="text-link" /></summary>
+                  <p>{story.blurb}</p>
+                </details>
+              )}
               <p className="reader-download"><a className="text-link" href={`/download/${ifEpubFile(story.route)}`} download>Download EPUB</a></p>
             </>
           )}

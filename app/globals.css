@@ -287,7 +287,15 @@ html[data-returning] .start-first { visibility: hidden; }
 .reader-crumb a:hover { color: var(--ink); }
 .reader-head h1 { margin-top: 12px; font-size: clamp(36px, 5.4vw, 60px); line-height: 1.08; letter-spacing: -.028em; }
 .reader-ja { margin-top: 14px; font-family: var(--font-ja); font-weight: 500; font-size: 19px; color: var(--soft); }
-.reader-blurb { margin-top: 20px; font-family: var(--font-serif); font-size: 18px; line-height: 1.6; }
+/* An IF route's premise stays shut under a line naming what it gives away. */
+.spoiler { margin-top: 24px; border-radius: var(--r-lg); background: var(--wash); }
+.spoiler summary { padding: 16px 20px; list-style: none; cursor: pointer; }
+.spoiler summary::-webkit-details-marker { display: none; }
+.spoiler .text-link { display: block; width: max-content; margin-top: 6px; }
+.spoiler .text-link::after { content: "Show description"; }
+.spoiler[open] .text-link::after { content: "Hide description"; }
+.spoiler summary:hover .text-link { text-decoration-color: currentColor; }
+.spoiler p { padding: 0 20px 18px; color: var(--ink); font-family: var(--font-serif); font-size: 18px; line-height: 1.6; }
 .reader-download { margin-top: 16px; }
 /* With room to spare, the chapter's Japanese title hangs in the margin. */
 @media (min-width: 1240px) {

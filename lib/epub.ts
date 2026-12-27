@@ -23,6 +23,7 @@ interface Book {
   over?: string;
   /** Its page on the site, which also identifies it */
   url: string;
+  /** For the reader's library. IF routes have none: theirs spoil the main story, and nothing can fold them away there */
   blurb?: string;
   /** Its place in the main story */
   position?: number;
@@ -52,7 +53,6 @@ export function ifBook(route: IfRoute): Book {
     name: route.title,
     over: `Re:Zero ${route.name} IF`,
     url: `${SITE_ORIGIN}/if/${route.route}`,
-    blurb: route.blurb,
     volume: route.route,
     nameJa: route.nameJa,
     chapters: route.parts.map((p) => ({ slug: p.story, heading: `${p.label}: ${p.title}`, label: p.label, title: p.title, body: p.body })),
