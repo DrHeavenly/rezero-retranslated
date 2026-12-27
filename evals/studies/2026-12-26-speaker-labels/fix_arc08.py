@@ -10,7 +10,7 @@ FIX = {
  "028": [(36, "Priscilla", U), (37, "Priscilla", U)], "034": [(73, "Spica", "Girl")],
  "038": [(55, "Iris", "Woman")], "054": [(131, "Heinkel", U)], "058": [(25, "Abel", U)],
  "063": [(1, "Halibel", U)], "067": [(16, "Eugard", "Emperor of Thorns")],
- "069": [(1, "Garfiel", U), (2, "Garfiel", U)], "071": [(14, "Aldebaran", U)],
+ "069": [(1, "Garfiel", U), (2, "Garfiel", U)], "071": [(14, "Aldebaran", U), (44, U, "Spica"), (46, U, "Tanza")],
  "073": [(3, "Arakiya", U), (4, "Priscilla", U)],
  "074": [(9, "Emilia", U)] + [(d, "Priscilla", "Sun Princess") for d in (14,16,17,18,24)],
 }

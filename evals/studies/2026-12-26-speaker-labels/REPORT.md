@@ -33,8 +33,23 @@
 - Paragraphs of narration that open with a quoted word get `Narration`, which `dialogue_speaker_map.py write` stores as null, so the site shows no label.
 - `changes.py arc08` prints the recheck's changes in context; `sample.py arc08 9 1` prints random windows.
 
+**Arc 9, Arc 10 and the IF routes (2026-12-27).** Same method. Every file has one label per dialogue line.
+
+| | Files | Lines | Passes differed | Opus settled | Flagged at recheck | Changed at recheck | Corrected by hand | `???` |
+|---|---|---|---|---|---|---|---|---|
+| Arc 9 | 59 | 5,899 | 393 | 1,292 | 69 | 34 | 72 | 368 |
+| Arc 10 | 50 | 6,593 | 325 | 1,218 | 90 | 46 | 23 | 241 |
+| IF routes | 9 | 3,624 | 355 | 751 | 36 | 23 | 55 | 264 |
+
+- List price: rechecks $1.97 (Arc 9), $1.83 (Arc 10), $1.02 (IF routes); drafting the IF routes $3.68.
+- The coordinator read all the recheck's changes in context and agreed with them. A second recheck changed 0, 0 and 1.
+- Hand corrections (`fix_arc09.py`, `fix_arc10.py`, `fix_if.py`) are nearly all names used before the narration gives them. In `if_sasageru` and `if_greed` that was a whole opening scene.
+- Random samples: about 215 lines each in Arcs 9 and 10, no wrong speaker; up to about 1.4% wrong would still be possible. About 330 lines across the IF routes, every route covered, no wrong speaker; not a strict random sample, since `if_azamuku` (most differences) was read more heavily and windows were added for routes the first draws missed.
+- **Two wrong speakers found outside the samples**, both in `if_pride` D222-226, a montage of voices with no narration between: D224 is Blue and D225 the gray-haired merchant. Opus had settled both, so settling is not free of errors. `crowd.py <prefix>` prints every run of quotes with four or more speakers and no narration between. The coordinator read all 135 (Arc 7: 22, Arc 8: 30, Arc 9: 22, Arc 10: 56, IF routes: 5) and found no others. In arc08_ch071 two `???` became Spica and Tanza, since the voices around them are named.
+- **Published 2026-12-27**, once the owner agreed: 38,522 labels in 307 maps in `dialogue_speakers/` (12 are `Narration`, stored as null). arc08_ch007 has no dialogue, so no map. Every label renders in the built site.
+
 **Full run, first estimate (too low).** At the same rate, 34,900 lines cost about $21 at list price. The 2026-12-25 scan cost $19.70 and used 50–55 points of one five-hour window, so expect about half a session. Whole-chapter Opus would cost about $60.
 
-**Limits.** One coordinator (Opus) judged the disputed lines, and the settling model is also Opus. Labels are in the git-ignored `translations/work/speaker-labels/`; nothing was written to `dialogue_speakers/`.
+**Limits.** One coordinator (Opus) judged the disputed lines, and the settling model is also Opus. Labels are in the git-ignored `translations/work/speaker-labels/`; the published copies are in `dialogue_speakers/`.
 
 **Rerun.** Set `EMPTY` to an empty directory, then `label.py`, `compare.py [chapter]`, `settle.py`; `read.py <chapter> <from>-<to>` prints labels in context. For the full run, use `audit.py <arc>` and `context.py <chapter>:<from>-<to>`.
