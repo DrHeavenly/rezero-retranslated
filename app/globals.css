@@ -37,6 +37,7 @@
   --leading: 1.72;
   --face-scale: 1;
   --reading-face: var(--font-serif);
+  --caps-face: var(--font-literata-caps), var(--font-serif);
   --header-h: 64px;
   --gutter: 40px;
 
@@ -66,7 +67,7 @@
   --fuji-wash: rgba(107, 74, 134, .15);
   --lift: 0 12px 40px -12px rgba(70, 48, 14, .32);
 }
-:root[data-face="sans"] { --reading-face: var(--font-sans); --leading: 1.64; --face-scale: 1.06; }
+:root[data-face="sans"] { --reading-face: var(--font-sans); --caps-face: var(--font-source-sans-caps), var(--font-sans); --leading: 1.64; --face-scale: 1.06; }
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -302,7 +303,7 @@ html[data-returning] .start-first { visibility: hidden; }
   .reader-ja { position: absolute; top: 74px; right: calc(100% + 56px); height: max-content; max-height: 21em; margin: 0; writing-mode: vertical-rl; font-size: 22px; line-height: 1.6; letter-spacing: .12em; }
 }
 
-.prose-body { font-family: var(--reading-face); font-size: calc(1.25rem * var(--text-zoom) * var(--face-scale)); line-height: var(--leading); color: var(--body); overflow-wrap: anywhere; }
+.prose-body { --size: calc(1.25rem * var(--text-zoom) * var(--face-scale)); font-family: var(--reading-face); font-size: var(--size); line-height: var(--leading); color: var(--body); overflow-wrap: anywhere; }
 .prose-body p { margin: 0 0 1.05em; hanging-punctuation: first last; }
 .prose-body p:last-child { margin-bottom: 0; }
 .prose-body em { color: var(--ink); }
@@ -311,9 +312,20 @@ html[data-returning] .start-first { visibility: hidden; }
 /* A paragraph reached from a search result is marked briefly, then fades. */
 .prose-body p:target { animation: target-fade 2.4s ease-out; }
 @keyframes target-fade { from { background: var(--fuji-wash); box-shadow: 0 0 0 10px var(--fuji-wash); border-radius: 2px; } }
-/* Dialogue Attribution: labels are always in the HTML and only shown on request. */
-.speaker { display: none; font-family: var(--font-sans); font-size: .82em; color: var(--soft); }
-html[data-dialogue-attribution] .speaker { display: inline; }
+/* Dialogue Attribution: the names are always in the HTML and only shown on request, in
+   small capitals as in a printed play. They sit above the line, or in the margin where
+   there is one, which leaves the prose exactly as it was. */
+.speaker { display: none; margin-bottom: .1em; font-family: var(--caps-face); font-variant-caps: small-caps; font-weight: 500; font-size: .88em; line-height: 1.35; letter-spacing: .045em; color: var(--soft); user-select: none; -webkit-user-select: none; }
+html[data-dialogue-attribution] .speaker { display: block; }
+@media (min-width: 1240px) {
+  .prose-body p { position: relative; }
+  /* The margin narrows as the text is enlarged, so the names stop growing with it. */
+  .speaker { --margin: calc((100vw - 41rem * max(var(--text-zoom), .8)) / 2); position: absolute; right: calc(100% + 1.5em); width: min(10em, calc(var(--margin) - 1.5em - 16px)); margin: 0; font-size: min(.86em, 1.35rem, calc(var(--margin) / 9)); line-height: 1.3; text-align: right; }
+  /* Sets the first line on the baseline of the prose. */
+  .speaker::before { content: "\2060"; font-size: var(--size); line-height: var(--leading); }
+  /* The Japanese title moves across to leave them room. */
+  html[data-dialogue-attribution][data-has-speakers] .reader-ja { right: auto; left: calc(100% + 56px); }
+}
 
 .chapter-end { margin-top: 88px; }
 .next-chapter { position: relative; display: block; overflow: hidden; min-height: 172px; padding: 30px 200px 60px 36px; border-radius: var(--r-lg); background: linear-gradient(var(--ground), var(--low)); color: var(--on); }
@@ -426,7 +438,7 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .neighbours a { padding: 12px; }
   .reader-head { padding: 36px 0 44px; }
   .place-left { display: none; }
-  .prose-body { font-size: calc(1.125rem * var(--text-zoom) * var(--face-scale)); }
+  .prose-body { --size: calc(1.125rem * var(--text-zoom) * var(--face-scale)); }
   .chapter-end { margin-top: 72px; }
   .next-chapter svg { height: 160px; }
   .next-chapter { min-height: 160px; padding: 22px 96px 64px 24px; }

@@ -45,6 +45,8 @@ const range = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => Stri
 // Basic Latin, Latin-1 and the macron vowels of romanised Japanese, plus the
 // punctuation and marks the finals use. Anything else falls back to Georgia.
 const LATIN = range(0x20, 0x7e) + range(0xa0, 0xff) + "ĀāĒēĪīŌōŪūŒœ" + range(0x2010, 0x2027) + "‰′″‹›⁄€™−×■▲▼●";
+/** Set in small capitals: the speakers’ names beside dialogue (dialogue_speakers/). */
+const NAMES = range(0x41, 0x5a) + range(0x61, 0x7a) + " ’?-,.";
 const FEATURES = ["kern", "liga", "calt", "ccmp", "locl", "mark", "mkmk", "tnum"];
 
 /** Every Japanese character in the raws, so new chapters' titles are covered too. */
@@ -68,6 +70,8 @@ const JOBS = [
   ["literata-display", "Literata.ttf", LATIN, { variationAxes: { opsz: 56, wght: 500 }, keepFeatures: FEATURES }],
   ["source-sans", "SourceSans3.ttf", LATIN, { variationAxes: { wght: { min: 400, max: 500 } }, keepFeatures: FEATURES }],
   ["source-sans-italic", "SourceSans3-Italic.ttf", LATIN, { variationAxes: { wght: 400 }, keepFeatures: FEATURES }],
+  ["literata-caps", "Literata.ttf", NAMES, { variationAxes: { opsz: 12, wght: 500 }, keepFeatures: ["kern", "smcp"] }],
+  ["source-sans-caps", "SourceSans3.ttf", NAMES, { variationAxes: { wght: 500 }, keepFeatures: ["kern", "smcp"] }],
   ["shippori-covers", "Shippori600.ttf", coverText(), { keepFeatures: ["vert"] }],
   // Never sent to a reader: lib/japaneseFont.ts cuts each chapter's title from it at build time.
   ["shippori-source", "Shippori500.ttf", japaneseInRaws(), { keepFeatures: ["vert"] }],

@@ -17,7 +17,10 @@ const sans = localFont({ src: "./fonts/source-sans.woff2", weight: "400 500", di
 const sansItalic = localFont({ src: "./fonts/source-sans-italic.woff2", weight: "400", style: "italic", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-source-sans-italic" });
 // The covers' font again, for the word on an empty page. Shared with components/Cover.tsx it would preload everywhere, as every page carries the not-found page.
 const mark = localFont({ src: "./fonts/shippori-covers.woff2", weight: "600", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-mark" });
-const fontVariables = [literata, literataItalic, display, sans, sansItalic, mark].map((font) => font.variable).join(" ");
+// Small capitals for the speakers' names in Dialogue Attribution; loaded only when a reader turns it on.
+const caps = localFont({ src: "./fonts/literata-caps.woff2", weight: "500", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-literata-caps" });
+const sansCaps = localFont({ src: "./fonts/source-sans-caps.woff2", weight: "500", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-source-sans-caps" });
+const fontVariables = [literata, literataItalic, display, sans, sansItalic, mark, caps, sansCaps].map((font) => font.variable).join(" ");
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
