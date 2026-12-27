@@ -207,19 +207,19 @@ html[data-returning] .start-first { visibility: hidden; }
 .shelf .scene-light { animation: rise 1.2s cubic-bezier(.16, .8, .24, 1) backwards; animation-delay: calc(var(--i, 0) * 100ms); }
 @keyframes rise { from { opacity: 0; transform: translateY(48px); } }
 
-/* The arcs face out; the IF routes stand beside them spine out, so the shelf has
+/* The arcs face out; the IF routes stand below them spine out, so the shelf has
    one row of pictures. Pointing at one draws it up from the row. */
-.spines { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 544px); align-items: end; gap: 32px; margin-top: 96px; }
-.spines h2 { font-family: var(--font-display); font-size: clamp(38px, 4.4vw, 54px); line-height: 1; letter-spacing: -.028em; }
+.spines { margin-top: 88px; }
+.spines h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.015em; }
 .spines h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.spines ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; }
+.spines ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; margin-top: 24px; }
 .spines a:focus-visible { outline-offset: 3px; }
 .spines li a { display: block; transition: transform .2s ease-out; }
 .spines li a:hover, .spines li a:focus-visible { transform: translateY(-10px); }
-.spine { container-type: inline-size; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 288px; padding: 20px 0 18px; border-radius: 3px; background: linear-gradient(to right, rgba(0, 0, 0, .16), transparent 14% 82%, rgba(0, 0, 0, .12)), var(--ground); color: var(--on); }
-.spine svg { width: min(44px, 80%); height: auto; }
-.spine-ja { height: 116px; writing-mode: vertical-rl; font-size: 21px; line-height: 1; letter-spacing: .1em; white-space: nowrap; }
-.spine-name { height: 78px; writing-mode: vertical-rl; text-align: end; font-family: var(--font-serif); font-size: 18px; line-height: 1.2; white-space: nowrap; }
+.spine { container-type: inline-size; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 336px; padding: 26px 0 24px; border-radius: 3px; background: linear-gradient(to right, rgba(0, 0, 0, .16), transparent 14% 82%, rgba(0, 0, 0, .12)), var(--ground); color: var(--on); }
+.spine svg { width: min(56px, 80%); height: auto; }
+.spine-ja { height: 138px; writing-mode: vertical-rl; font-size: 25px; line-height: 1; letter-spacing: .1em; white-space: nowrap; }
+.spine-name { height: 88px; writing-mode: vertical-rl; text-align: end; font-family: var(--font-serif); font-size: 21px; line-height: 1.2; white-space: nowrap; }
 
 /* ---------- Arc ---------- */
 .arc-layout { display: grid; grid-template-columns: 264px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0 88px; padding-top: 48px; }
@@ -363,7 +363,7 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .hero { grid-template-columns: minmax(0, 1fr); padding: 40px 0 48px; }
   .shelf { gap: 40px 20px; }
   .volume h2 { font-size: 19px; }
-  .spines { grid-template-columns: minmax(0, 1fr) minmax(0, 400px); margin-top: 72px; }
+  .spines { margin-top: 72px; }
   .arc-layout { grid-template-columns: 168px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 36px; padding-top: 24px; }
   /* The cover sits beside the title; the rest of the side column runs full width under it. */
   .arc-side, .arc-stick { display: contents; }
@@ -387,8 +387,9 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; }
   .volume-text { padding-top: 14px; }
   .volume h2 { font-size: 18px; }
-  .spines { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 64px; }
-  .spines h2 { font-size: 28px; }
+  .spines { margin-top: 64px; }
+  .spines ul { gap: 3px; margin-top: 20px; }
+  .spines h2 { font-size: 26px; }
   .spine { height: 240px; padding: 14px 0; }
   .spine-ja { height: 98px; font-size: 17.5px; }
   .spine-name { height: 70px; font-size: 16px; }
