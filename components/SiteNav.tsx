@@ -51,7 +51,7 @@ export default function SiteNav({ showIf }: { showIf: boolean }) {
         {/* Filled by ReaderChrome once a chapter's prose begins. */}
         <div id="header-place" className="header-place" />
         <nav aria-label="Main">
-          {showIf && <Link href="/if" className="nav-link" aria-current={current("/if")}>IF routes</Link>}
+          {showIf && <Link href="/if" className="nav-link nav-if" aria-current={current("/if")}>IF routes</Link>}
           <Link href="/about" className="nav-link nav-about" aria-current={current("/about")}>About</Link>
         </nav>
         <button type="button" className="icon-btn" onPointerEnter={warmSearch} onTouchStart={warmSearch} onFocus={warmSearch} onClick={() => setSearchOpen(true)} aria-label="Search chapters" aria-haspopup="dialog" title="Search (press /)">

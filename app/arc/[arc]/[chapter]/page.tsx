@@ -14,9 +14,9 @@ import IntentLink from "@/components/IntentLink";
 import JapaneseTitle from "@/components/JapaneseTitle";
 import PassageReport from "@/components/PassageReport";
 import { fileVersion } from "@/lib/fileVersion";
-import ArcScene from "@/components/ArcScene";
+import Scene from "@/components/Scene";
 import { tocAnchor } from "@/components/ChapterToc";
-import { arcGround } from "@/lib/palette";
+import { coverCloth } from "@/lib/palette";
 import { excerpt, readingMinutes } from "@/lib/readingStats";
 
 // Every page is built ahead; any other address is a 404.
@@ -67,7 +67,7 @@ export default async function ChapterPage({
   const where = (e: NonNullable<typeof next>) => (e.arc === entry.arc ? e.kindLabel : `${arcShortTitle(e.arc)}, ${e.kindLabel}`);
 
   const inList = `/arc/${entry.arcSlug}#${tocAnchor(entry)}`;
-  const panel = next && arcGround(next.arc);
+  const panel = next && coverCloth(next.arc);
 
   return (
     <main className="reader">
@@ -86,7 +86,7 @@ export default async function ChapterPage({
         <footer className="chapter-end">
           {next && panel && (
             <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next" style={{ "--ground": panel.ground, "--low": panel.low, "--on": panel.on } as CSSProperties}>
-              <ArcScene arc={next.arc} wide />
+              <Scene volume={next.arc} wide />
               <span className="next-where">Next: {where(next)}</span>
               <strong>{next.title}</strong>
             </Link>

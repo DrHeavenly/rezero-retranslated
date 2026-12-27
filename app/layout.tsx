@@ -8,7 +8,7 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_ORIGIN } from "@/lib/site";
 
 // Cut down to what the site draws by tools/build_fonts.mjs. Literata comes in two
 // optical sizes: one for reading, one for large titles. The italics load only when
-// a page uses them. The Japanese faces live with what they set: components/ArcCover.tsx
+// a page uses them. The Japanese faces live with what they set: components/Cover.tsx
 // and lib/japaneseFont.ts.
 const literata = localFont({ src: "./fonts/literata-text.woff2", weight: "400 600", display: "swap", adjustFontFallback: "Times New Roman", variable: "--font-literata" });
 const literataItalic = localFont({ src: "./fonts/literata-text-italic.woff2", weight: "400", style: "italic", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-literata-italic" });

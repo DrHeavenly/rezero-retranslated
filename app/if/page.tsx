@@ -1,37 +1,45 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getIfStories } from "@/lib/ifStories";
+import { getIfRoutes } from "@/lib/ifStories";
 import { formatMinutes } from "@/lib/readingStats";
+import Cover from "@/components/Cover";
 import EmptyCollection from "@/components/EmptyCollection";
 import { ReadMark } from "@/components/ReadingProgress";
 
-export const metadata: Metadata = { title: "IF routes" };
+const description = "Tappei Nagatsuki’s what-if side stories to the Re:Zero web novel, in English.";
+
+export const metadata: Metadata = {
+  title: "IF routes",
+  description,
+  alternates: { canonical: "/if" },
+  openGraph: { title: "IF routes", description, url: "/if" },
+};
 
 export default function IfPage() {
-  const stories = getIfStories();
-  if (!stories.length) {
-    return (
-      <EmptyCollection
-        mark="if"
-        title="No IF routes yet."
-        description="IF routes are side stories where one choice goes the other way and the story never comes back."
-      />
-    );
+  const routes = getIfRoutes();
+  if (!routes.length) {
+    return <EmptyCollection mark="if" title="No IF routes yet." description="IF routes are what-if side stories to the main novel." />;
   }
   return (
     <main className="shell page">
       <h1>IF routes</h1>
-      <p className="page-lede" style={{ maxWidth: "34em" }}>Side stories where one choice goes the other way and the story never comes back.</p>
-      <ol className="route-list">
-        {stories.map((s) => (
-          <li key={s.story}>
-            <Link className="route-row" href={`/if/${s.story}`}>
-              <span>
-                <h2>{s.label}</h2>
-                {s.blurb && <p>{s.blurb}</p>}
-              </span>
-              <span className="toc-side"><ReadMark href={`/if/${s.story}`} /><span>{formatMinutes(s.wordCount)}</span></span>
-            </Link>
+      <p className="page-lede">What-if side stories, in the order they leave the main story.</p>
+      <ol className="routes">
+        {routes.map(({ route, name, nameJa, title, blurb, parts }) => (
+          <li key={route} id={route} className="route">
+            <Cover volume={route} nameJa={nameJa} />
+            <div>
+              <h2>{parts.length > 1 ? `${name} IF` : <Link className="route-link" href={`/if/${route}`}>{name} IF</Link>}</h2>
+              <p className="route-title">{title}</p>
+              {blurb && <p className="route-blurb">{blurb}</p>}
+              {parts.map((part) => (
+                <p key={part.story} className="route-part">
+                  {parts.length > 1 && <Link className="text-link" href={`/if/${part.story}`}>Part {part.part}</Link>}
+                  <span>{formatMinutes(part.wordCount)}</span>
+                  <ReadMark href={`/if/${part.story}`} />
+                </p>
+              ))}
+            </div>
           </li>
         ))}
       </ol>

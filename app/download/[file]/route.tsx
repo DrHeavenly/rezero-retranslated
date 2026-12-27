@@ -20,7 +20,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ fil
 
   const nameJa = arc.nameJa ?? "";
   const cover = new ImageResponse(
-    <div style={{ display: "flex" }}><OgCover arc={arc.arc} nameJa={nameJa} width={COVER_SIZE.width} square /></div>,
+    <div style={{ display: "flex" }}><OgCover volume={arc.arc} nameJa={nameJa} width={COVER_SIZE.width} square /></div>,
     { ...COVER_SIZE, fonts: await ogFonts("Re:Zero", nameJa) },
   );
   const book = buildEpub(arc, Buffer.from(await cover.arrayBuffer()));

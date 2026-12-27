@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { SearchItem } from "@/lib/chapters";
+import { sourceTitle, type SearchItem } from "@/lib/chapters";
 import { isGatedFinal } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
@@ -17,12 +17,18 @@ import { countWords } from "@/lib/readingStats";
 
 export interface IfStory {
   story: string;
-  /** Display name for the story, e.g. "Pride IF" */
+  /** The route it belongs to: `story` without its part number */
+  route: string;
+  /** Its number, where the route has several parts */
+  part?: number;
+  /** Display name for the story, e.g. "Pride IF" or "Mimagau IF, Part 1" */
   label: string;
   /** Full first-line heading */
   heading: string;
   /** Portion of the heading after the dash (falls back to the whole heading) */
   title: string;
+  /** The title in the original */
+  titleJa?: string;
   /** One- or two-sentence premise, shown on the index before the reader commits to a story */
   blurb?: string;
   body: string;
@@ -45,17 +51,23 @@ const IGNORE_DIRS = new Set([
   "reviews",
 ]);
 
-/** Known display labels; unknown slugs fall back to a derived label. */
-const STORY_LABELS: Record<string, string> = {
-  azamuku: "Azamuku IF",
-  gluttony: "Gluttony IF",
-  greed: "Greed IF",
-  mimagau: "Mimagau IF · Part 1",
-  mimagau_2: "Mimagau IF · Part 2",
-  pride: "Pride IF",
-  sasageru: "Sasageru IF",
-  sloth: "Sloth IF",
-  wrath: "Wrath IF",
+/** Routes published in parts. Part 1's file carries no number. */
+const MULTIPART = new Set(["mimagau"]);
+
+/**
+ * What each cover says. Every sin route is titled ゼロカラ◯◯イセカイセイカツ, "◯◯ Life
+ * in Another World from Zero", so the cover carries the one word that changes.
+ * Drawn in a font cut to these characters: after a change, run tools/build_fonts.mjs.
+ */
+const COVER_NAMES_JA: Record<string, string> = {
+  mimagau: "ミマガウ",
+  pride: "アヤマツ",
+  wrath: "オボレル",
+  sloth: "ナツキ・レム",
+  greed: "カサネル",
+  gluttony: "ツギハグ",
+  azamuku: "アザムク",
+  sasageru: "ササゲル",
 };
 
 /**
@@ -72,15 +84,15 @@ const STORY_BLURBS: Record<string, string> = {
   greed:
     "Branches from Arc 4, at the second tea party in the Sanctuary: Subaru takes the hand Echidna offers him and signs her contract instead of refusing it.",
   mimagau:
-    "Not a branch but a retelling: Arcs 1 and 2 run again from the first minute with every role's gender turned around. Subaru is summoned to Lugunica as a girl, and the silver-haired half-elf she meets in the capital is a young man.",
+    "Not a branch but a retelling: Arcs 1 and 2 run again from the first minute with every role’s gender turned around. Subaru is summoned to Lugunica as a girl, and the silver-haired half-elf she meets in the capital is a young man.",
   pride:
-    "Branches inside Arc 1 and never rejoins: the clean escape from the loot house never comes, and by his eighty-eighth return to the checkpoint Subaru has stopped looking for one and started working the loop for himself.",
+    "Branches inside Arc 1 and never rejoins: the clean escape from the Loot House never comes, and by his eighty-eighth return to the checkpoint Subaru has stopped looking for one and started working the loop for himself.",
   sasageru:
     "Branches from Arc 9, at the sealing spell cast on Subaru and Beatrice: it succeeds. The two are shut inside the black sphere, dropped into the Mogorade Great Vent, and dug out again four hundred years later.",
   sloth:
     "Branches from Arc 3, on the day Subaru and Rem give up the fight and flee the Kingdom together. The story never shows that day or says what they left behind; it opens eight years on, in a provincial Kararagi town.",
   wrath:
-    "Branches from Arc 2, at Roswaal's mansion: Rem dies of the witchbeast's curse, Subaru is held to blame for it and runs rather than stay to answer, Ram goes after him, and neither of them returns.",
+    "Branches from Arc 2, at Roswaal’s mansion: Rem dies of the Witchbeast’s curse, Subaru is held to blame for it and runs rather than stay to answer, Ram goes after him, and neither of them returns.",
 };
 
 /**
@@ -106,9 +118,7 @@ function storyRank(story: string): number {
   return idx === -1 ? STORY_ORDER.length : idx;
 }
 
-function storyLabel(story: string): string {
-  return STORY_LABELS[story.toLowerCase()] ?? `${story.charAt(0).toUpperCase()}${story.slice(1)} IF`;
-}
+const capitalised = (route: string) => `${route.charAt(0).toUpperCase()}${route.slice(1)}`;
 
 function walk(dir: string, out: string[]): void {
   let dirents: fs.Dirent[];
@@ -140,6 +150,10 @@ function parseFile(filePath: string): IfStory {
   if (!match) throw new Error(`Unexpected IF filename: ${basename}`);
   const story = match[1].toLowerCase();
 
+  const route = story.replace(/_\d+$/, "");
+  const part = MULTIPART.has(route) ? Number(story.match(/_(\d+)$/)?.[1] ?? 1) : undefined;
+  const label = `${capitalised(route)} IF${part ? `, Part ${part}` : ""}`;
+
   const raw = fs.readFileSync(filePath, "utf-8");
   const lines = raw.split(/\r?\n/);
 
@@ -156,7 +170,7 @@ function parseFile(filePath: string): IfStory {
     heading = lines[headingLineIdx].replace(/^#\s+/, "").trim();
     bodyLines = lines.slice(headingLineIdx + 1);
   } else {
-    heading = storyLabel(story);
+    heading = label;
     bodyLines = lines;
   }
   while (bodyLines.length && bodyLines[0].trim() === "") bodyLines.shift();
@@ -166,10 +180,13 @@ function parseFile(filePath: string): IfStory {
 
   return {
     story,
-    label: storyLabel(story),
+    route,
+    part,
+    label,
     heading,
     title,
-    blurb: STORY_BLURBS[story.replace(/_\d+$/, "")],
+    titleJa: sourceTitle(filePath),
+    blurb: STORY_BLURBS[route],
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
@@ -191,6 +208,30 @@ export function getIfStories(): IfStory[] {
 
 export function getIfStory(story: string): IfStory | undefined {
   return getIfStories().find((s) => s.story === story.toLowerCase());
+}
+
+export interface IfRoute {
+  route: string;
+  /** "Pride", for lists already headed "IF routes" */
+  name: string;
+  /** The word on its cover */
+  nameJa: string;
+  /** The first part's title */
+  title: string;
+  blurb?: string;
+  parts: IfStory[];
+}
+
+/** The routes in display order, each with its parts. */
+export function getIfRoutes(): IfRoute[] {
+  const routes = new Map<string, IfRoute>();
+  for (const story of getIfStories()) {
+    const { route, title, blurb } = story;
+    const known = routes.get(route);
+    if (known) known.parts.push(story);
+    else routes.set(route, { route, name: capitalised(route), nameJa: COVER_NAMES_JA[route] ?? "", title, blurb, parts: [story] });
+  }
+  return [...routes.values()];
 }
 
 export function getIfSearchIndex(): SearchItem[] {

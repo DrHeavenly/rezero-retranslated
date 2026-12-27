@@ -2,7 +2,7 @@
 /**
  * Cuts the site's fonts down to what it draws, into app/fonts/. The results are
  * committed; run this again only to change a face or a character set, to add an
- * arc to lib/arcs.ts, or when new raws use a character no earlier raw did:
+ * arc to lib/arcs.ts or an IF route to lib/ifStories.ts, or when new raws use a character no earlier raw did:
  *
  *   node tools/build_fonts.mjs
  *
@@ -57,9 +57,9 @@ function japaneseInRaws() {
   return [...found].join("");
 }
 
-/** Set in the cover weight: arc names (lib/arcs.ts) and the marks on empty pages. */
+/** Set in the cover weight: the names of the arcs and IF routes, and the marks on empty pages. */
 function coverText() {
-  return fs.readFileSync(path.join(ROOT, "lib", "arcs.ts"), "utf8").replace(/[^\u3000-\u9fff]/g, "") + "もしも白紙";
+  return ["arcs.ts", "ifStories.ts"].map((file) => fs.readFileSync(path.join(ROOT, "lib", file), "utf8").replace(/[^\u3000-\u9fff]/g, "")).join("") + "もしも白紙";
 }
 
 const JOBS = [

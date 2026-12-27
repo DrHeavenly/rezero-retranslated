@@ -17,7 +17,7 @@ export default async function Image() {
           <div style={{ display: "flex", fontFamily: "Literata", fontSize: 36, color: "#666276" }}>Starting Life in Another World</div>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between" }}>
-          {arcs.map((arc) => <OgCover key={arc.arc} arc={arc.arc} nameJa={arc.nameJa ?? ""} width={246} />)}
+          {arcs.map((arc) => <OgCover key={arc.arc} volume={arc.arc} nameJa={arc.nameJa ?? ""} width={246} />)}
         </div>
       </div>
     ),

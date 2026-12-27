@@ -158,7 +158,7 @@ function rawChapterCount(arc: number): number {
  * The source title, read from the raw associated with this published final: the first
  * line of a raw is "第七章１　『洗礼』", and the part in 『』 is the title.
  */
-function sourceTitle(finalPath: string): string | undefined {
+export function sourceTitle(finalPath: string): string | undefined {
   try {
     const sourcePath = publicationSourcePath(finalPath);
     if (!sourcePath) return undefined;

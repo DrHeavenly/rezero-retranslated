@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { coverFont } from "@/components/ArcCover";
+import { coverFont } from "@/components/Cover";
 
 /* An empty page says where to go instead, beside one plain word for the page in
    Japanese. */

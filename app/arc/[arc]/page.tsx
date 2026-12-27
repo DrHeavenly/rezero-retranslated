@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getArcs, getArcBySlug } from "@/lib/chapters";
 import { arcBlurb } from "@/lib/arcs";
 import { epubFile } from "@/lib/epub";
-import ArcCover from "@/components/ArcCover";
+import Cover from "@/components/Cover";
 import ArcDetails from "@/components/ArcDetails";
 import ChapterToc, { tenths, tocAnchor } from "@/components/ChapterToc";
 import { ArcAction, ArcMeter } from "@/components/ReadingProgress";
@@ -64,7 +64,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
       <div className="arc-layout">
         <aside className="arc-side">
           <div className="arc-stick">
-            <ArcCover arc={arc.arc} nameJa={arc.nameJa} />
+            <Cover volume={arc.arc} nameJa={arc.nameJa} />
             <ArcMeter hrefs={rows.map((row) => row.href)} />
             {ranges.length > 3 && (
               <nav className="toc-ranges" aria-label="Go to chapter">
@@ -87,8 +87,8 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
             ? <ChapterToc entries={arc.entries} />
             : <p className="nothing-yet"><a className="text-link" href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">Read in Japanese<span className="sr-only"> (opens in a new tab)</span></a></p>}
           <nav className="neighbours" aria-label="Other arcs">
-            {prevArc && <Link href={`/arc/${prevArc.arcSlug}`}><ArcCover arc={prevArc.arc} nameJa={prevArc.nameJa} /><span><span className="sr-only">Previous arc: </span><strong>{prevArc.name ?? prevArc.title}</strong></span></Link>}
-            {nextArc && <Link href={`/arc/${nextArc.arcSlug}`} style={prevArc ? undefined : { gridColumn: 2 }}><ArcCover arc={nextArc.arc} nameJa={nextArc.nameJa} /><span><span className="sr-only">Next arc: </span><strong>{nextArc.name ?? nextArc.title}</strong></span></Link>}
+            {prevArc && <Link href={`/arc/${prevArc.arcSlug}`}><Cover volume={prevArc.arc} nameJa={prevArc.nameJa} /><span><span className="sr-only">Previous arc: </span><strong>{prevArc.name ?? prevArc.title}</strong></span></Link>}
+            {nextArc && <Link href={`/arc/${nextArc.arcSlug}`} style={prevArc ? undefined : { gridColumn: 2 }}><Cover volume={nextArc.arc} nameJa={nextArc.nameJa} /><span><span className="sr-only">Next arc: </span><strong>{nextArc.name ?? nextArc.title}</strong></span></Link>}
           </nav>
         </div>
       </div>

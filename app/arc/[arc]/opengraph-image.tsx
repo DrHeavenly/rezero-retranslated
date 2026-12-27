@@ -34,7 +34,7 @@ export default async function Image({ params }: { params: Promise<{ arc: string 
           </div>
           <div style={{ display: "flex", fontSize: 28 }}>{progress}</div>
         </div>
-        <OgCover arc={arc.arc} nameJa={nameJa} width={330} />
+        <OgCover volume={arc.arc} nameJa={nameJa} width={330} />
       </div>
     ),
     { ...size, fonts },

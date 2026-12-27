@@ -75,15 +75,17 @@ function ContinueButton({ href, place }: { href: string; place: string }) {
 
 /**
  * The homepage's one action: start the library, or pick up where the reader left
- * off. `chapters` is every chapter in order, so a finished one leads to the next.
+ * off. `sequences` are the main story and the IF routes, each in reading order, so
+ * finishing something leads to the next of its own kind.
  */
-export function StartOrContinue({ href, label, chapters }: { href: string; label: string; chapters: [href: string, place: string][] }) {
+export function StartOrContinue({ href, label, sequences }: { href: string; label: string; sequences: [href: string, place: string][][] }) {
   const last = useLastRead();
   const read = useReadSet();
   if (!last) return <Link className="btn start-first" href={href}>{label}</Link>;
   if (read.has(last.href)) {
+    const chapters = sequences.find((sequence) => sequence.some(([chapter]) => chapter === last.href)) ?? [];
     const at = chapters.findIndex(([chapter]) => chapter === last.href);
-    const next = at < 0 ? undefined : chapters.slice(at + 1).find(([chapter]) => !read.has(chapter));
+    const next = chapters.slice(at + 1).find(([chapter]) => !read.has(chapter));
     if (next) return <ContinueButton href={next[0]} place={next[1]} />;
   }
   return <ContinueButton href={last.href} place={last.href.startsWith("/if/") ? last.kindLabel : `${last.context}, ${last.kindLabel}`} />;

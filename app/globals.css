@@ -1,8 +1,8 @@
 /*
  * Re:Zero Re:Translated — "The shelf".
  *
- * Each arc is a cloth-bound volume: its Japanese title set vertically, as on a
- * Japanese spine, over the arc's own landscape (components/ArcCover.tsx). The covers
+ * Each arc and IF route is a cloth-bound volume: its Japanese title set vertically,
+ * as on a Japanese spine, over its own landscape (components/Cover.tsx). The covers
  * are the only colourful things on the site. Everything around them is quiet:
  * cool snow by day, dusk violet by night, no frames, and few rules.
  *
@@ -207,6 +207,13 @@ html[data-returning] .start-first { visibility: hidden; }
 .shelf .scene-light { animation: rise 1.2s cubic-bezier(.16, .8, .24, 1) backwards; animation-delay: calc(var(--i, 0) * 100ms); }
 @keyframes rise { from { opacity: 0; transform: translateY(48px); } }
 
+/* The IF routes stand below as smaller books: beside the main story, not part of its run. */
+.side-shelf { margin-top: 88px; }
+.side-shelf h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.015em; }
+.side-shelf h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.side-shelf ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 28px 20px; margin-top: 28px; }
+.side-name { display: block; padding-top: 12px; font-family: var(--font-serif); font-size: 17px; line-height: 1.3; color: var(--ink); }
+
 /* ---------- Arc ---------- */
 .arc-layout { display: grid; grid-template-columns: 264px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0 88px; padding-top: 48px; }
 .arc-side { grid-row: 1 / span 3; }
@@ -324,11 +331,19 @@ html[data-dialogue-attribution] .speaker { display: inline; }
 .empty-mark { writing-mode: vertical-rl; font-size: 112px; line-height: 1; letter-spacing: .08em; color: var(--rule); }
 .empty .btn { margin-top: 28px; }
 .empty p { max-width: 32em; margin-top: 16px; font-size: 18px; line-height: 1.6; color: var(--soft); }
-.route-list { margin: 48px -20px 0; }
-.route-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 24px; padding: 20px; border-radius: var(--r-md); }
-.route-row:hover { background: var(--wash); }
-.route-row h2 { font-size: 24px; }
-.route-row p { max-width: 42em; margin-top: 6px; color: var(--soft); }
+.routes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 64px; margin-top: 56px; }
+.route { position: relative; display: grid; grid-template-columns: 144px minmax(0, 1fr); align-items: start; gap: 28px; }
+.route h2 { font-size: 26px; line-height: 1.2; letter-spacing: -.015em; }
+/* A route in one part is one link: the title's, stretched over its cover and text. */
+.route-link::after { content: ""; position: absolute; inset: 0; }
+.route-link:focus-visible { outline: 0; }
+.route-link:focus-visible::after { outline: 2px solid var(--fuji); outline-offset: 10px; border-radius: 4px; }
+.route:hover .scene-light, .route:focus-within .scene-light { transform: translateY(-6px); }
+.route-title { margin-top: 4px; font-family: var(--font-serif); font-size: 18px; line-height: 1.4; color: var(--soft); }
+.route-blurb { margin-top: 12px; }
+.route-part { display: flex; align-items: baseline; gap: 12px; margin-top: 12px; color: var(--soft); }
+.route-part + .route-part { margin-top: 4px; }
+.route-part .is-read svg { width: 15px; height: 15px; margin-bottom: -2px; }
 
 /* ---------- Footer ---------- */
 .site-footer { margin-top: 128px; padding: 0 0 48px; font-size: 16px; color: var(--soft); }
@@ -343,6 +358,8 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .hero { grid-template-columns: minmax(0, 1fr); padding: 40px 0 48px; }
   .shelf { gap: 40px 20px; }
   .volume h2 { font-size: 19px; }
+  .side-shelf ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .routes { grid-template-columns: minmax(0, 1fr); gap: 44px; }
   .arc-layout { grid-template-columns: 168px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 36px; padding-top: 24px; }
   /* The cover sits beside the title; the rest of the side column runs full width under it. */
   .arc-side, .arc-stick { display: contents; }
@@ -359,12 +376,21 @@ html[data-dialogue-attribution] .speaker { display: inline; }
 @media (max-width: 640px) {
   :root { --gutter: 22px; --header-h: 56px; --leading: 1.66; }
   .wordmark { font-size: 17px; }
-  .nav-about { display: none; }
+  /* No room beside the site's name; both are in the footer, and the routes are on the homepage. */
+  .nav-about, .nav-if { display: none; }
   .aa-panel { width: min(320px, calc(100vw - 2 * var(--gutter) + 20px)); }
   .hero { padding: 28px 0 40px; gap: 24px; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; }
   .volume-text { padding-top: 14px; }
   .volume h2 { font-size: 18px; }
+  .side-shelf { margin-top: 64px; }
+  .side-shelf h2 { font-size: 24px; }
+  .side-shelf ul { gap: 22px 12px; margin-top: 20px; }
+  .side-name { padding-top: 8px; font-size: 15px; }
+  .routes { gap: 40px; margin-top: 40px; }
+  .route { grid-template-columns: 88px minmax(0, 1fr); gap: 18px; }
+  .route h2 { font-size: 22px; }
+  .route-title { font-size: 17px; }
   .arc-layout { grid-template-columns: 112px minmax(0, 1fr); gap: 0 20px; padding-top: 12px; }
   .arc-head { grid-template-columns: minmax(0, 1fr); align-content: start; }
   .arc-head h1 { grid-area: 2 / 1; }
