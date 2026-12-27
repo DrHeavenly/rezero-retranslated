@@ -1,6 +1,6 @@
 /**
  * The colours of the volumes. They are pulled from the work rather than from a
- * colour wheel, and they stay on the covers, the spines and the panel that leads
+ * colour wheel, and they stay on the covers, the folding screen and the panel that leads
  * to the next chapter; the site's own surface stays quiet (app/globals.css).
  */
 

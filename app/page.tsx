@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import { getArcs } from "@/lib/chapters";
 import { getIfRoutes } from "@/lib/ifStories";
 import Cover from "@/components/Cover";
-import Spine from "@/components/Spine";
+import FoldingScreen from "@/components/FoldingScreen";
 import { ArcReadCount, StartOrContinue } from "@/components/ReadingProgress";
 import { arcFacts } from "@/lib/libraryStatus";
 
@@ -41,13 +41,9 @@ export default function LibraryPage() {
       </ul>
 
       {routes.length > 0 && (
-        <section className="shell spines" aria-labelledby="if-title">
+        <section className="shell if-shelf" aria-labelledby="if-title">
           <h2 id="if-title"><Link href="/if">IF routes</Link></h2>
-          <ul>
-            {routes.map((route) => (
-              <li key={route.route}><Link href={`/if/${route.parts[0].story}`}><Spine volume={route.route} name={route.name} nameJa={route.nameJa} /></Link></li>
-            ))}
-          </ul>
+          <FoldingScreen routes={routes} />
         </section>
       )}
     </main>

@@ -207,19 +207,26 @@ html[data-returning] .start-first { visibility: hidden; }
 .shelf .scene-light { animation: rise 1.2s cubic-bezier(.16, .8, .24, 1) backwards; animation-delay: calc(var(--i, 0) * 100ms); }
 @keyframes rise { from { opacity: 0; transform: translateY(48px); } }
 
-/* The arcs face out; the IF routes stand below them spine out, so the shelf has
-   one row of pictures. Pointing at one draws it up from the row. */
-.spines { margin-top: 88px; }
-.spines h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.015em; }
-.spines h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.spines ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; margin-top: 24px; }
-.spines a:focus-visible { outline-offset: 3px; }
-.spines li a { display: block; transition: transform .2s ease-out; }
-.spines li a:hover, .spines li a:focus-visible { transform: translateY(-10px); }
-.spine { container-type: inline-size; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 336px; padding: 26px 0 24px; border-radius: 3px; background: linear-gradient(to right, rgba(0, 0, 0, .16), transparent 14% 82%, rgba(0, 0, 0, .12)), var(--ground); color: var(--on); }
-.spine svg { width: min(56px, 80%); height: auto; }
-.spine-ja { height: 138px; writing-mode: vertical-rl; font-size: 25px; line-height: 1; letter-spacing: .1em; white-space: nowrap; }
-.spine-name { height: 88px; writing-mode: vertical-rl; text-align: end; font-family: var(--font-serif); font-size: 21px; line-height: 1.2; white-space: nowrap; }
+/* The IF routes, as a folding screen (components/FoldingScreen.tsx). Neighbouring
+   panels lean opposite ways, so the shade falls on every second fold. */
+.if-shelf { margin-top: 88px; }
+.if-shelf h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.015em; }
+.if-shelf h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.screen { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 28px 2px; margin-top: 24px; }
+.screen a { display: block; }
+.screen a:focus-visible { position: relative; z-index: 1; outline: 0; }
+.screen a:focus-visible .panel { outline: 2px solid var(--fuji); outline-offset: 2px; }
+.panel { container-type: inline-size; position: relative; display: block; aspect-ratio: 100 / 220; overflow: hidden; background: linear-gradient(var(--ground) 30%, var(--low) 82%); color: var(--on); }
+.panel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to right, rgba(255, 255, 255, .05), rgba(0, 0, 0, .15)); }
+.screen li:nth-child(even) .panel::after { transform: scaleX(-1); }
+.panel svg { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); }
+.screen li:first-child .panel { border-radius: 3px 0 0 3px; }
+.screen li:last-child .panel { border-radius: 0 3px 3px 0; }
+.panel-title { position: absolute; z-index: 1; top: 13cqw; right: 13cqw; writing-mode: vertical-rl; font-size: 17cqw; line-height: 1.3; letter-spacing: .06em; white-space: nowrap; }
+.panel-title > span { display: block; }
+.panel-title > span + span { padding-inline-start: 1em; }
+.panel-name { display: block; padding-top: 14px; font-family: var(--font-serif); font-size: 19px; font-weight: 500; line-height: 1.25; letter-spacing: -.01em; color: var(--ink); }
+.screen a:hover .scene-light, .screen a:focus-visible .scene-light { transform: translateY(-6px); }
 
 /* ---------- Arc ---------- */
 .arc-layout { display: grid; grid-template-columns: 264px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0 88px; padding-top: 48px; }
@@ -363,7 +370,8 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .hero { grid-template-columns: minmax(0, 1fr); padding: 40px 0 48px; }
   .shelf { gap: 40px 20px; }
   .volume h2 { font-size: 19px; }
-  .spines { margin-top: 72px; }
+  .if-shelf { margin-top: 72px; }
+  .panel-name { font-size: 17px; }
   .arc-layout { grid-template-columns: 168px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 36px; padding-top: 24px; }
   /* The cover sits beside the title; the rest of the side column runs full width under it. */
   .arc-side, .arc-stick { display: contents; }
@@ -387,12 +395,12 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; }
   .volume-text { padding-top: 14px; }
   .volume h2 { font-size: 18px; }
-  .spines { margin-top: 64px; }
-  .spines ul { gap: 3px; margin-top: 20px; }
-  .spines h2 { font-size: 26px; }
-  .spine { height: 240px; padding: 14px 0; }
-  .spine-ja { height: 98px; font-size: 17.5px; }
-  .spine-name { height: 70px; font-size: 16px; }
+  .if-shelf { margin-top: 64px; }
+  .if-shelf h2 { font-size: 26px; }
+  .screen { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 2px; margin-top: 20px; }
+  .panel-name { padding-top: 10px; font-size: min(16px, 4.1vw); }
+  .screen li:nth-child(5) .panel { border-radius: 3px 0 0 3px; }
+  .screen li:nth-child(4) .panel { border-radius: 0 3px 3px 0; }
   .routes { margin-top: 32px; }
   .arc-layout { grid-template-columns: 112px minmax(0, 1fr); gap: 0 20px; padding-top: 12px; }
   .arc-head { grid-template-columns: minmax(0, 1fr); align-content: start; }

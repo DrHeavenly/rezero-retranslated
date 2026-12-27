@@ -315,10 +315,66 @@ const SCENES: Record<Volume, Scene> = {
 
 const PLAIN: Scene = { glow: [70, 180, 80, 0.3], body: <circle cx="70" cy="180" r="26" />, layers: () => [], settle: "0 0" };
 
-/** The light from a volume's scene on its own, as the device on its spine. */
-export function Light({ volume }: { volume: Volume }) {
-  const { glow: [x, y], body } = SCENES[volume] ?? PLAIN;
-  return <svg viewBox={`${x - 42} ${y - 42} 84 84`} fill="currentColor" aria-hidden="true" style={{ color: coverCloth(volume).body }}>{body}</svg>;
+/*
+ * The IF routes on the homepage, as a folding screen: eight panels, one unbroken
+ * line of mountains, and a different sky over each. The panels share a 100 × 220
+ * board, so every light hangs at one height and is one size.
+ */
+export const PANEL = { width: 100, height: 220 };
+const LIGHT = { x: 40, y: 124, r: 18 };
+
+/** Each sky's land, far to near, from its cover, and the radius of the light drawn there, rings counted in part. */
+const PANELS: Record<string, { land: [string, string, string]; r: number }> = {
+  mimagau: { land: ["#3f7a7b", "#2b6163", "#153b3e"], r: 17 },
+  pride: { land: ["#6d3f61", "#4d2744", "#24101f"], r: 29 },
+  wrath: { land: ["#6e3f30", "#42271f", "#1c1215"], r: 32 },
+  sloth: { land: ["#9cc4d3", "#5b8fa8", "#285a72"], r: 17 },
+  greed: { land: ["#a3c79c", "#6fa277", "#3a6c4c"], r: 23 },
+  gluttony: { land: ["#8f8459", "#62592f", "#353019"], r: 26 },
+  azamuku: { land: ["#a2572f", "#6b2f17", "#30130a"], r: 27 },
+  sasageru: { land: ["#b3c6d6", "#7591aa", "#34526b"], r: 25 },
+};
+
+/** `place` is the panel's position from the left, which says where along the mountains it stands. */
+export function ScreenPanel({ volume, place }: { volume: string; place: number }) {
+  const { glow: [x, y, , strength], body } = SCENES[volume] ?? PLAIN;
+  const { land: colors, r } = PANELS[volume] ?? { land: ["#6d6394", "#4d4570", "#2b2645"], r: 26 };
+  const { body: light } = coverCloth(volume);
+  const left = place * PANEL.width;
+  const scale = LIGHT.r / r;
+  const step = PANEL.width / 30;
+  // Every panel samples the same three ridges at the same steps, so they meet at the folds.
+  const ridges = [[176, 30, 58, 14], [194, 24, 44, 22], [212, 20, 36, 31]].map(([base, rise, width, seed]) => {
+    const broad = noise(seed);
+    const fine = noise(seed + 50);
+    const points = Array.from({ length: 31 }, (_, i) => {
+      const at = left + i * step;
+      return `${n(i * step)} ${n(base - rise * (0.5 + 0.5 * broad(at / width)) - rise * 0.14 * fine(at / 8))}`;
+    });
+    return { d: `M0 224L${points.join("L")}L100 224Z`, top: base - rise };
+  });
+  return (
+    <svg viewBox={`0 0 ${PANEL.width} ${PANEL.height}`} fill="currentColor" aria-hidden="true" style={{ color: light }}>
+      <defs>
+        <radialGradient id={`panel-${volume}`}>
+          <stop offset="0" stopColor="currentColor" stopOpacity={strength} />
+          <stop offset=".4" stopColor="currentColor" stopOpacity={strength * 0.34} />
+          <stop offset="1" stopColor="currentColor" stopOpacity="0" />
+        </radialGradient>
+        {ridges.map(({ top }, i) => (
+          <linearGradient key={i} id={`panel-${volume}-${i}`} gradientUnits="userSpaceOnUse" x1="0" y1={top} x2="0" y2={top + 40}>
+            <stop offset="0" stopColor={colors[i]} />
+            <stop offset="1" stopColor={colors[Math.max(0, i - 1)]} />
+          </linearGradient>
+        ))}
+      </defs>
+      <g className="scene-light">
+        <circle cx={LIGHT.x} cy={LIGHT.y} r="56" fill={`url(#panel-${volume})`} />
+        <g transform={`translate(${LIGHT.x} ${LIGHT.y}) scale(${Math.round(scale * 1000) / 1000}) translate(${-x} ${-y})`}>{body}</g>
+      </g>
+      {ridges.map(({ d }, i) => <path key={i} d={d} fill={`url(#panel-${volume}-${i})`} />)}
+    </svg>
+  );
 }
 
 /** `wide` cuts the scene as a panorama with its light toward the right; `width` is for lib/og.tsx, which has no stylesheet. */
