@@ -74,7 +74,7 @@ It was all to avoid provoking the guy unnecessarily, and yet—
 
 In place of Subaru, who had held his tongue, Beatrice glared daggers at the man and snapped back. At that, Clown Mask clapped a hand to his head with a “Taha!”
 
-“How devoted, how full of love! A spirit and her contractor really are a lock and key snapped tight together. Neither one can stand without the other. And thaaat’s why! Bonds can be poison or mediciiine!”
+“How devoted, how full of love! A spirit and its contractor really are a lock and key snapped tight together. Neither one can stand without the other. And thaaat’s why! Bonds can be poison or mediciiine!”
 
 “There is no reasoning with this one, in fact… That loathsome manner reminds me of a Sin Archbishop, I suppose.”
 

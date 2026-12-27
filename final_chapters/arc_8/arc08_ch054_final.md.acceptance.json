@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch054_jp.md",
   "source_sha256": "ccc8d395f886903d74c08f64271421620ffa013fcd9e849114a432e2b763bd4b",
   "final_path": "final_chapters/arc_8/arc08_ch054_final.md",
-  "output_sha256": "91a496498a3901e6e4e4f33fd51a1beff0471c8c1d129cb88316157b4ef419b9",
+  "output_sha256": "c5f9feefe66d73c7f7ad8c13599b7175be5608aeedb952ea859f76e6927ddc96",
   "reference_sha256": "9ea5b05e0e2ae43af1f8c90450c4ecfd159a4bcc3deca35e37a5342bc446a9a3",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -126,6 +126,23 @@
         "はっきり言った means Frederica told him plainly; \"cut him off cleanly\" wrongly says she interrupted him."
       ],
       "prior_receipt_sha256": "b10175ec6c4094c67f5c3a35539341449fc1636a887b19746afc41e820605fc5"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "91a496498a3901e6e4e4f33fd51a1beff0471c8c1d129cb88316157b4ef419b9",
+      "output_sha256": "c5f9feefe66d73c7f7ad8c13599b7175be5608aeedb952ea859f76e6927ddc96",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        158
+      ],
+      "findings": [
+        "wct-comparison-8-54-158"
+      ],
+      "prior_receipt_sha256": "184a401c634422c9b8ad5cf8ffdcd3bc301d11d45bae798955feea8dfd08fb6c"
     }
   ]
 }

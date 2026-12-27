@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch020_jp.md",
   "source_sha256": "d64b2b5508fc204482f17b7eccaeafb79b04ec2f0917078931d994c652961cff",
   "final_path": "final_chapters/arc_9/arc09_ch020_final.md",
-  "output_sha256": "3c0bed3a93b189eebdf42fd21b4da14048850af695a17ee58678ecee3aeb4d61",
+  "output_sha256": "2889be8a3dd9e4ada9c9f88267adaad943cda50c4fc9d3590e4be2c8bebcc679",
   "reference_sha256": "dba6fb4267a2bf6d2a095f1e409c8fb0330303e3a8f621dbe83927526b60383a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -160,6 +160,27 @@
         "\"Speaking all at once into\" reads as \"suddenly\" or \"in one burst\", but 一斉に means he addresses all the open mirrors simultaneously."
       ],
       "prior_receipt_sha256": "93cc05682e33c288a955bc723658bae968acd85e1d6df77333a5c43addd2447b"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3c0bed3a93b189eebdf42fd21b4da14048850af695a17ee58678ecee3aeb4d61",
+      "output_sha256": "2889be8a3dd9e4ada9c9f88267adaad943cda50c4fc9d3590e4be2c8bebcc679",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        97,
+        99,
+        102
+      ],
+      "findings": [
+        "wct-comparison-9-20-102",
+        "wct-comparison-9-20-97",
+        "wct-comparison-9-20-99"
+      ],
+      "prior_receipt_sha256": "cf84e55c06652b4e960b50b4f9014d98218776612b6074a95bff90024a36c928"
     }
   ]
 }

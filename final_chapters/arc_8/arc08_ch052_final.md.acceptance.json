@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch052_jp.md",
   "source_sha256": "f4fcc4519b4fc5b1cace17df7a8ab8b2ddc91ab9045003a1f314a877cc7890d7",
   "final_path": "final_chapters/arc_8/arc08_ch052_final.md",
-  "output_sha256": "1fdf4631f4c7be34fae00a805f7a049704074331c9e4b8ebc592941514e89a82",
+  "output_sha256": "1d9239b5bd973bd0e35d2cf8ca061c399c2e0e582f76cdfb05d2d45a1ae7ce56",
   "reference_sha256": "0bff21d2809625aee9f8af5de14e6cf27635f67073ac99b368a9ce70763b5194",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -118,6 +118,23 @@
         "\"Was supposed to have already regretted that very thing to death\" makes the regret sound like an obligation and garbles 死ぬほど後悔したはずなのに, which means she surely had regretted it bitterly once."
       ],
       "prior_receipt_sha256": "5ff0937d7d5647a9ff6b620f6914d1eef675b6d14151459f2eb0688b95f660bc"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1fdf4631f4c7be34fae00a805f7a049704074331c9e4b8ebc592941514e89a82",
+      "output_sha256": "1d9239b5bd973bd0e35d2cf8ca061c399c2e0e582f76cdfb05d2d45a1ae7ce56",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        190
+      ],
+      "findings": [
+        "wct-comparison-8-52-190"
+      ],
+      "prior_receipt_sha256": "4c4a333ee19db61343512e9c9e2f249b0834011af1dbad2e8905d62c63e5d44d"
     }
   ]
 }

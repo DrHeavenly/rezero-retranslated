@@ -100,13 +100,13 @@ Clad in attire as deep a crimson as ripe fruit, with a matching hat perched at a
 
 To put it plainly, she gave the impression of someone who would not be dealt with easily—
 
-“—Sakura, she’s one of the Royal Selection candidates. Quit sliding up to her in your usual tone like that. We wouldn’t have enough lives to spare.”
+“—Sakura, she’s one of the Royal Selection candidates. Quit sliding into a chat with her the way you always do. We wouldn’t have enough lives to spare.”
 
 Standing beside the woman, the handsome young man chided his companion’s manner. Even so, his remark was heavily tinged with banter, hardly a guarantee of his own seriousness or sincerity.
 
 Sure enough, at his reprimand, the woman called Sakura merely smiled with a “Hmm,” and said,
 
-“Even you’re going to make me out to be the villain like that, Tiga-chaaan? I’m already in a tough spot thanks to that girl’s selfishness, and now my only ally says that to me—I’m crushed, you knooow.”
+“Even you’re going to make me out to be the villain like that, Tiga-chaaan? I’m already in a tough spot thanks to that girl’s selfishness, and now my only ally says that to me—I’m so disappointed, you knooow.”
 
 “Then all the more reason not to make more enemies. First impressions drag on for a long time. Especially right now, when we’re hardly welcome here… right?”
 

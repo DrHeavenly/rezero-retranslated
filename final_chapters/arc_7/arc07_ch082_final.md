@@ -164,7 +164,7 @@ Flickering across her eyes were surprise, exasperation, and some curiosity. In t
 
 Taking that as his opening, Roswaal set about hammering out the terms of his relationship with her.
 
-“You call that settling things amicably, yet that only applies inside this room. Follow your invitation through and it amounts to an invitation to join a civil war. His Excellency the Emperor has confirmed my right to my lands, so what could I possibly gain by stirring up trouble for its own sake—”
+“You call that settling things amicably, yet that only applies here. Follow your invitation through and it amounts to an invitation to join a civil war. His Excellency the Emperor has confirmed my right to my lands, so what could I possibly gain by stirring up needless trouble—”
 
 “—You have no grievances against His Excellency the Emperor. Is that really true?”
 

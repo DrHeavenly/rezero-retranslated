@@ -476,7 +476,7 @@ In an instant, a colossal, colossal ball of fire formed above Lachins’s head�
 
 Anyone who knew even a little about magic knew that much, which only made Lachins’s feat of chanting it and conjuring a massive flame all the more impressive.
 
-With a roar, the roughnecks’ morale visibly surged, and to fan it further, Lachins floated the fireball aloft and deliberately sent it soaring high into the air.
+With a roar, the roughnecks’ morale visibly surged, and to fan it further, Lachins let the fireball above his head float up, deliberately sending it soaring high into the air.
 
 Naturally, taking aim at it, the next volley of felled trees launched out from the woods straight for the fireball.
 
@@ -484,7 +484,7 @@ As if determined to intercept that fireball no matter how many trees burned to a
 
 “Idiot.”
 
-Sticking out his tongue, its tip pierced with a colored ring, Lachins jeered at his hasty opponent.
+Sticking out his tongue, its tip adorned with a colored ring, Lachins jeered at his hasty opponent.
 
 Tree-trunk cannonballs kept firing out of the woods as if they had endless ammo, yet most of them missed completely. Because on the very first shot, the “Al Goa”—nothing more than a hollow sham made by stretching an ordinary Goa thin to look the part—had been shattered, leaving the rest of the volley to tear uselessly into the plain.
 

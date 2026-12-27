@@ -156,7 +156,7 @@ Exhaling a hot, feverish breath, Roy gave thanks for the hunger that set his sou
 
 Until now, as the Bizarre Eater, Roy had gorged indiscriminately on anything and everything. Devouring, licking clean, wolfing down and chewing, Eclipsing a great many lives—all of it had been in search of something to fill the hunger Roy Alphard had carried since birth.
 
-To that end, Roy had brute-forced his way across the world until he found the flavor he craved—carrying on his feasting with that mindset, eating only to be disappointed, eating only to be let down, eating only to come up empty, endlessly ruled by a starvation that Eclipse after Eclipse could never fill.
+To that end, Roy had carried on his feasting in the spirit of brute-forcing his way across the whole world until he found the flavor he craved, eating only to be disappointed, eating only to be let down, eating only to be disheartened, endlessly ruled by a starvation that Eclipse after Eclipse could never fill.
 
 A change had been born in the feasting he had carried on until then.
 

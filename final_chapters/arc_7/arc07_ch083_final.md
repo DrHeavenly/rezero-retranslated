@@ -412,7 +412,7 @@ Even as he held zero doubt on that score, a thought suddenly crossed Todd’s mi
 
 “————”
 
-The outbreak of full-scale civil war, and the fires of rebellion spreading across every region.
+The outbreak of full-scale civil war, and the fires of rebellion spreading across the land.
 
 The flames of war were spreading as though someone had meant them to, and beyond them there was someone.
 

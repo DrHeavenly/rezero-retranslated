@@ -370,7 +370,7 @@ If anyone were to curse their own lack of strength, that blame ought to rain dow
 
 He had made a great show of proclaiming a *bloodless surrender*, and what had actually happened was a far cry from that.
 
-Arakiya’s intrusion had left scores of people wounded, and her being snatched back had cost several city guards their lives as well. Though no one in their immediate circle had died, how could anyone look at Mizelda’s missing leg and call this *bloodless*?
+Arakiya’s intrusion had left a great many people wounded, and her being snatched back had cost several city guards their lives as well. Though none of their own had died, how could anyone look at Mizelda’s missing leg and call this *bloodless*?
 
 He had failed. He had piled failure upon failure, missed his chance to recover, and piled up still more failures.
 

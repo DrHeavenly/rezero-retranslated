@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch003_jp.md",
   "source_sha256": "1275e3a31d4ec4acaacaa9301c569fb0c7c5feb8e521f1e78e2619ab1c1ef762",
   "final_path": "final_chapters/arc_8/arc08_ch003_final.md",
-  "output_sha256": "e05864a5ff7ae3d319a16b23cebf7dd3a7a0fa832a951ce0bcfc1701648ee912",
+  "output_sha256": "d280aa2355f055214444c472385090ec359d8444069309f5a671f2fccf0cc4f2",
   "reference_sha256": "ad108e101f9e3d6d3f27a1f7294e58dc0ae65c67edbafacd320630284cb18047",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -164,6 +164,23 @@
         "奥さん is Flop addressing Rem directly, but \"The missus\" cannot be used as a form of address in English, and \"here too\" misplaces the も of 僕も (\"I, too, think\")."
       ],
       "prior_receipt_sha256": "90e9b748037ccc6bc4f451c20a8f31dd8851428ae6b2a622ead46ba37302c676"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e05864a5ff7ae3d319a16b23cebf7dd3a7a0fa832a951ce0bcfc1701648ee912",
+      "output_sha256": "d280aa2355f055214444c472385090ec359d8444069309f5a671f2fccf0cc4f2",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        56
+      ],
+      "findings": [
+        "wct-comparison-8-3-56"
+      ],
+      "prior_receipt_sha256": "de483d86322e5a276f38771b99e03dced477b4813a3e3154ac183852c6aa352b"
     }
   ]
 }

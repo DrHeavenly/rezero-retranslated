@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch012_jp.md",
   "source_sha256": "73f182ea1b1e8b55c7a41a2f0834bb5786cbd7aa12ec0aaf03c0d0306ba124d5",
   "final_path": "final_chapters/arc_8/arc08_ch012_final.md",
-  "output_sha256": "be8c718627768397e5632d7362364f2d532e40c03452f838a0a9f88c347f4155",
+  "output_sha256": "87c6ffd661e227cb8ce25dbfa6c87c68a712eb8236ce6bdded66514fcb4c1ef9",
   "reference_sha256": "c73281039a4b842d955ace2dd8944808824ccaf2080e601b0dd636b8c71452b1",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -174,6 +174,23 @@
         "魔都 is settled as \"Demon City\"."
       ],
       "prior_receipt_sha256": "f73c675b8ee0e790954544b07472d0abde7ee253d1cc6b5f77e3380fdf668607"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "be8c718627768397e5632d7362364f2d532e40c03452f838a0a9f88c347f4155",
+      "output_sha256": "87c6ffd661e227cb8ce25dbfa6c87c68a712eb8236ce6bdded66514fcb4c1ef9",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        179
+      ],
+      "findings": [
+        "wct-comparison-8-12-179"
+      ],
+      "prior_receipt_sha256": "07021676ddf0c25c01a48338b7303aa16f163d10d34eec914f7c1f6863f478f9"
     }
   ]
 }

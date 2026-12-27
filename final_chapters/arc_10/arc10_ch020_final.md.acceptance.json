@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch020_jp.md",
   "source_sha256": "2c2a654db3c14b53c16e7c3db05d94bed390f80484a09bfba67a08a13cc730d0",
   "final_path": "final_chapters/arc_10/arc10_ch020_final.md",
-  "output_sha256": "49812647d19eacd867016ce818e63ee00a05137a49bda8dd868a53b2b466ffdc",
+  "output_sha256": "16fda5c46d657306361c8691af54427329b1a5f54807410a56875b35868a48f2",
   "reference_sha256": "c61e4b69b2f974ca1e7ce1c8d0c2c7b8298330c0799ded1e2737d024fe1cedac",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -152,6 +152,23 @@
         "勝手で独りよがりなこと describes what is being said to him (White Sheep's presumptuous claim about his motives), not him being called a selfish jerk."
       ],
       "prior_receipt_sha256": "beb1fdd39dfe3e375e76393872bfee2f152dec9ac0e739c4b85bf9fe39ab4207"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "49812647d19eacd867016ce818e63ee00a05137a49bda8dd868a53b2b466ffdc",
+      "output_sha256": "16fda5c46d657306361c8691af54427329b1a5f54807410a56875b35868a48f2",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        38
+      ],
+      "findings": [
+        "wct-comparison-10-20-38"
+      ],
+      "prior_receipt_sha256": "29d122aa0e9a3b382356e1e1d33b8520b228e3e3ffc57f1ad645cf6e8d01ed21"
     }
   ]
 }

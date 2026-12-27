@@ -486,7 +486,7 @@ Then, tilting her head at the blank silence that settled over the room, she aske
 
 “Well, yeah. With the way that conversation was going, wouldn’t anyone expect to hear what rumors you’ve heard about me?”
 
-“Really? But surely Emilia-chan and the rest of your own camp know you far better than anyone else, Subaru-chan. What does it matter at this point what kind of rumors are going around about you?”
+“Really? Buuut surely Emilia-chan and the rest of your own camp know you far better than I do, Subaru-chan. What does it matter at this point what kind of rumors are going around about you?”
 
 “I see—you say some fairly sensible things, I suppose. Indeed, Betty and the others know Subaru best of all, in fact. There is nothing to worry about, I suppose.”
 
@@ -494,7 +494,7 @@ Then, tilting her head at the blank silence that settled over the room, she aske
 
 With Beatrice on his lap and Emilia on his right both giving him their stamp of approval, Subaru felt happy enough, yet still vaguely unsatisfied as the topic of his rumors was swept right past him.
 
-At any rate, with Petra standing by along the wall, it was Subaru, Emilia, Beatrice, and Otto handling Sakura’s unannounced visit.
+At any rate, it was Subaru, Emilia, Beatrice, and Otto, along with Petra standing by at the wall, handling Sakura, who had barged in without an appointment.
 
 So far, Sakura gave off the impression of an utterly elusive woman, yet—
 

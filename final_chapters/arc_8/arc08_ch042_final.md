@@ -204,13 +204,13 @@ And, fixing the child’s face—now stripped of its smile—firmly within her c
 
 As she replied, the child’s lips curved once more into the very same smile as before.
 
-In that reaction, Priscilla unmistakably sensed the pulse of life within the child—the presence of emotion. Something the child had almost certainly never possessed before.
+In that reaction, Priscilla unmistakably sensed the pulse of life within the child—the presence of emotion. Something the child had most likely never possessed before.
 
 And without it, the dead could not rise again as corpse soldiers.
 
 Thus the child had proved it with her own life:
 
-That she possessed the qualification to become a corpse soldier—a reason to pour a soul back into a vessel of clay and cling to this mortal world.
+That she possessed the qualification to become a corpse soldier, and a reason to pour a soul back into a vessel of clay and cling to this mortal world.
 
 It had been a course with low certainty, one that could scarcely be called efficient.
 

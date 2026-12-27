@@ -110,7 +110,7 @@ Hearing that, Rem’s eyes wavered, visibly shaken. Struck by the exact same sho
 
 “Fiancé…”
 
-From their first meeting through everything that followed, Subaru had nothing remotely resembling fond memories of Todd, yet aside from his borderline-mad caution and utter ruthlessness, one thing had stuck in Subaru’s mind: all his talk about a *fiancée*.
+From their first meeting through everything that followed, Subaru had nothing remotely resembling fond memories of Todd, yet aside from his maniacal caution and utter ruthlessness, one thing had stuck in Subaru’s mind: all his talk about a *fiancée*.
 
 Deployed as an Imperial soldier and encamped beside the forest housing the village of the People of Shudraq, Todd had repeatedly talked about wanting to go back to that fiancée of his.
 

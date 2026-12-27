@@ -50,7 +50,7 @@ It had been barely five seconds since Petra, steeling herself, had turned the pa
 
 The Tome of the Dead was a magic book that allowed one to relive the past life of someone who had died.
 
-However, one could not freely read just anyone’s book; reading came with a condition—it was limited to those who had shared some connection with the person the book belonged to.
+However, one could not freely read just anyone’s book; reading came with a condition—it was limited to those who had shared some connection with the person the book was about.
 
 One could not indulge in the poor taste of endlessly peeking into the history of some total stranger.
 

@@ -122,7 +122,7 @@ And as for whether the trio had any intention of letting Subaru out onto the mai
 
 “Guess he don’t get what’s going on. Why don’t you fill him in?”
 
-At Subaru’s sluggish response, the three began making plans to have a little fun with him, vulgar grins on their faces. From where they stood, everything about Subaru screamed amateur.
+At Subaru’s sluggish response, the three began working out how they’d torment him, vulgar grins on their faces. From where they stood, everything about Subaru screamed amateur.
 
 With such an easy mark right under their noses, who could blame them for licking their chops?
 
@@ -310,7 +310,7 @@ And he could hardly see a lucky punch from the guards taking Elsa down.
 
 “No point hanging around to watch any more of this, huh?”
 
-Sorry to the guards who’d given their lives, but he’d be calling this experiment off here.
+Sorry to the guards who’d lost their lives, but he’d be calling this experiment off here.
 
 He had no intention of letting up just yet, but if Subaru failed in the end and lost his life, even the men who’d died here would draw breath again in the world he started over.
 
@@ -454,13 +454,13 @@ If it came to that, he’d just have to keep rolling the dice till he got this r
 
 “Could you clear a path for me to the southeast end of the slums? I can meet up with my little sister there. She should have everything ready to tend my wounds and a way out for me, too.”
 
-“Little sister! Hah, keeping it in the family. You don’t miss a trick, do you? Pair of lost causes.”
+“Little sister! Hah, keeping it in the family. You don’t miss a trick, do you? What a hopeless story.”
 
 He doubted he’d won her trust, and the thought of her trusting him made his skin crawl anyway, but Elsa’s words gave Subaru a way out of this tight spot.
 
 They’d already drifted a good ways south in the course of their escape. It wouldn’t take long to get from here to the spot Elsa had indicated.
 
-With the so-called holy gold coins Elsa had on her, Subaru had bribed some slum dwellers to get in the way of the guards’ search and lead them off in the wrong direction. No problem there.
+With the so-called holy gold coins Elsa had on her, Subaru had bribed some slum dwellers, who were getting in the way of the guards’ search and leading them off in the wrong direction. No problem there.
 
 “What I cannot make out is what you are after.”
 
@@ -968,9 +968,9 @@ Chained up in that cold space was a figure in filthy clothes. A girl with flaxen
 
 A tool Subaru had found and brought back as spoils of war while running around cleaning up the mess left by Petelgeuse’s death and the White Whale’s rampage.
 
-So far, though, he’d had no occasion to see a display of the fabled talent for healing arts that had earned the man the name of Blue. Far from it, he wouldn’t even heal his own wounds, just stared and stared at the floor of the cell, murmuring on and on in something like a sob.
+So far, though, he’d had no occasion to see a display of the fabled talent for healing arts that had earned the man the name of Blue. Far from it, he wasn’t even healing his own wounds, just stared and stared at the floor of the cell, murmuring on and on in something like a sob.
 
-“…Somebody tell me. Please tell me. What am I here for… Where’s Her Highness? What am I here for? There was somebody. There must’ve been. It doesn’t make sense otherwise. But…”
+“…Somebody tell me. Please tell me. What am I here for… Where’s His Highness? What am I here for? There was somebody. There must’ve been. It doesn’t make sense otherwise. But…”
 
 “Man, this is a problem. Looks like it’s gonna take a while.”
 

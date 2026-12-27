@@ -108,7 +108,7 @@ In other words, the scheme had tripped over its own feet right at the starting l
 
 Whatever had given her such confidence, Filore’s plan was unceremoniously shot down.
 
-Besides, Subaru thought Filore was taking the situation a little too lightly. For a while now, she had been steering the conversation toward declining to join the Royal Selection, yet—
+Besides, Subaru thought Filore was taking the situation a little too lightly. For a while now, she had been trying to steer the conversation toward declining to join the Royal Selection, yet—
 
 “You can’t just throw away your qualification as a Royal Selection candidate on your own. Isn’t that right?”
 

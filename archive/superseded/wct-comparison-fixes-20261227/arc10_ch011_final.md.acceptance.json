@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:30:28.757764+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch011_jp.md",
+  "source_sha256": "7d38cc93b27f5486d06b7c828c56fb157cf5579b4a0862ca4f2aec02ad0014e1",
+  "final_path": "final_chapters/arc_10/arc10_ch011_final.md",
+  "output_sha256": "e8e8ea4189d5af8161b7dd3731c1c64a35db2f3db3cf55a349b2381a6e8045bd",
+  "reference_sha256": "49f8cda75b97479c4ce8e44f64fc67c6648f1452f9c2c81af54707611f2cb255",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch011",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "1795a14ea96051b98d4385d0cb2cc18cf5cea1ae46c580001aa4e9970e49ffcf",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_876e7c7e6ebb35fd",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T18:36:17.107106+00:00",
+      "source_sha256": "7d38cc93b27f5486d06b7c828c56fb157cf5579b4a0862ca4f2aec02ad0014e1",
+      "reference_sha256": "2034b460811762775c67b46ab2b186a51446a91a499918779297c353ae2b7a89",
+      "output_sha256": "98773ceb0becb7b6963705b72537911cd199e612ac567ae8e97e2e86b0cf793e",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-a4ca5b39",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:30:12.363915+00:00",
+      "source_sha256": "7d38cc93b27f5486d06b7c828c56fb157cf5579b4a0862ca4f2aec02ad0014e1",
+      "reference_sha256": "49f8cda75b97479c4ce8e44f64fc67c6648f1452f9c2c81af54707611f2cb255",
+      "draft_sha256": "c5236dc75ebbb425c0beeacb4da1c07d375032914e35a0298611043fb10e402a",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "85bf1197416ec910736ab5d1d517279ddc8a39873a9c6553698308076ea17409",
+      "report_sha256": "ef658c2cdf5a6cd591fee35748ac9dc9bf9c4e74c5884314d6def52d06e470e0",
+      "changes_reported": 51,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "c5236dc75ebbb425c0beeacb4da1c07d375032914e35a0298611043fb10e402a",
+      "prior_receipt_sha256": "029cd0ccef50d8647d92e8bbf8789cb347bea66f4afa49cab5c798d98ecc75bd",
+      "prior_run": "translations/work/arc10-ch011-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "85bf1197416ec910736ab5d1d517279ddc8a39873a9c6553698308076ea17409",
+      "output_sha256": "0a95f6710d9409539c2e902066a24894c344e1a67def1132242288b77236db34",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        233
+      ],
+      "findings": [
+        "repeated line matches its earlier wording"
+      ],
+      "prior_receipt_sha256": "e2dd561d1ea6c6ab539598ff7ae306ce1e705770cea101d885625c3764334336"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0a95f6710d9409539c2e902066a24894c344e1a67def1132242288b77236db34",
+      "output_sha256": "aec65354c4cd6839c350dcbe2e58b91f23f31c8038f7ef9691c88dee04869c78",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        152
+      ],
+      "findings": [
+        "でも、なんでしょうかな picks up the previous speaker's trailing \"Still—\" and prompts her to finish, but \"what might you ask?\" wrongly asks what question she would pose."
+      ],
+      "prior_receipt_sha256": "be18a20aed897218c339764ad7761dcb138efbc76602b779bdca75da04ddef63"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "aec65354c4cd6839c350dcbe2e58b91f23f31c8038f7ef9691c88dee04869c78",
+      "output_sha256": "e8e8ea4189d5af8161b7dd3731c1c64a35db2f3db3cf55a349b2381a6e8045bd",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        257
+      ],
+      "findings": [
+        "\"He\" has no antecedent in the sentence, and the nearest male named is Heinkel, so the reader cannot tell that the listener is Subaru, the viewpoint character."
+      ],
+      "prior_receipt_sha256": "bce8b14f615516621d742f6a39d984931f6e05a4d43e5049463b4ee7a735c340"
+    }
+  ]
+}

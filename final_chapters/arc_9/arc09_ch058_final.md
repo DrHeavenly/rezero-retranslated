@@ -482,7 +482,7 @@ Rather, a prickly, suspicious woman who didn’t open her heart easily—that wa
 
 Worlds apart from the candid, merciful Ram, or the adorable Katya whose true feelings showed right through her sharp tongue.
 
-Yes, the *original* Rem was hard to get along with—an ill-tempered girl with an ugly personality.
+Yes, the *original* Rem was hard to get along with—an ill-mannered girl with an ugly personality.
 
 Her horizons and her world were narrow, her hands were full just protecting her own cramped sanctuary, and she had little to do with the kind of thoughtfulness that looked out for others. —And yet, Natsuki Subaru had stepped right in.
 
@@ -492,7 +492,7 @@ And those who had become that way, and those who would become that way, were onl
 
 “Still, even among all of them, it doesn’t change the fact that Rem was the very first.”
 
-The first one to understand Natsuki Subaru’s goodness was none other than Rem.
+The first one to see what was so good about Natsuki Subaru was none other than this Rem.
 
 Emilia might put up a good fight, perhaps, yet in depth and weight, Rem would insist she was first. That too was unshakable. —Something precious, bound up with Natsuki Subaru.
 

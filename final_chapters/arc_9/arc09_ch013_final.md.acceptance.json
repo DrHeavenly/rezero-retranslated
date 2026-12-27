@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch013_jp.md",
   "source_sha256": "41c8313954a79354339664c4a3be4c7db6d5eb4fe732dfe8a683ce45f71ccdc7",
   "final_path": "final_chapters/arc_9/arc09_ch013_final.md",
-  "output_sha256": "39e0100b56272160dfc59fe900d1fb3ec0461109848095719f8c0c5414147f08",
+  "output_sha256": "b88445b3e4bd00852c4ecafd8072cedd2e86323aaca4e2b3e0f5e19b9a7e6e68",
   "reference_sha256": "6c5727d5c9cd9d7637022cfdefb2d6418bb7b09fce9a5054015e1e312cb1099b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -127,6 +127,23 @@
         "repeated line now matches its other occurrence"
       ],
       "prior_receipt_sha256": "a1227e0742d5c9b9cb0f3e20e90ce64717261a3e36ad4e9b242284c525d78a19"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "39e0100b56272160dfc59fe900d1fb3ec0461109848095719f8c0c5414147f08",
+      "output_sha256": "b88445b3e4bd00852c4ecafd8072cedd2e86323aaca4e2b3e0f5e19b9a7e6e68",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        14
+      ],
+      "findings": [
+        "wct-comparison-9-13-14"
+      ],
+      "prior_receipt_sha256": "673738abdef1355d2b1ea2bde199fb83b9b787bf2d51420ba67ee97493ef68b1"
     }
   ]
 }

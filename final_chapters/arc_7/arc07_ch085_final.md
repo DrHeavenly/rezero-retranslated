@@ -42,7 +42,7 @@ And that was precisely what Abel had planned from the start, and the course Nats
 
 In everything that had unfolded there, just how much of a role had Subaru actually played?
 
-Even as she voiced the possibility that he hadn’t been of any use at all, Rem had to admit to herself that her own words lacked conviction. The only way Subaru would ever be completely useless was if all his words and actions were suppressed.
+Even as she voiced the possibility that he hadn’t been of any use at all, Rem had to admit that even she didn’t find it convincing. The only way he could have been of no use was if his every word and action had been suppressed.
 
 And since she couldn’t begin to picture Subaru keeping his mouth shut and sitting still, he must have contributed in some way or another. —Perhaps he was even the one who got the First General to switch sides.
 

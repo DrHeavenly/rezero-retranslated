@@ -22,15 +22,15 @@ And yet, for him to speak of bringing down a fortified city regardless meant—
 
 “…Do you mean to use a secret passage to break into the city by force?”
 
-Beside a breathless Subaru, it was Rem who murmured that question in a quiet voice.
+It was Rem, beside Subaru as he held his breath, who murmured that question in a quiet voice.
 
-Sitting neatly with her legs folded to the side, Rem fixed her pale-blue eyes steadily on Abel—less a glare than a searching, probing look.
+Sitting with her legs folded to the side, Rem fixed her pale-blue eyes steadily on Abel—less a glare than a searching, probing look.
 
 In reply, Abel gave a slight shrug with a “Need you ask?”
 
 “Just as Natsuki Subaru stated, the inspection checkpoint stationed at the main gates is the first wall. Devising a means to slip past it and infiltrate the city interior is indispensable.”
 
-“Even supposing you manage to slip inside, there appeared to be a great many imperial soldiers stationed within the city. Even if you bypass the checkpoint at the gate, I believe there are simply too many enemies inside.”
+“Even supposing you manage to slip inside, there appeared to be a great many imperial soldiers in the city. Even if you bypass the checkpoint at the gate, I believe there are simply too many enemies inside.”
 
 “Hmph.”
 

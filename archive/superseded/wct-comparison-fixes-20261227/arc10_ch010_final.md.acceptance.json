@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:29:43.700277+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch010_jp.md",
+  "source_sha256": "a34d7f03bacea00e36542fd121b6ad465e680d05e318d4fd3a6ea7080d7c17d5",
+  "final_path": "final_chapters/arc_10/arc10_ch010_final.md",
+  "output_sha256": "8385307fb5e9a88f819a133d2d428b7def352c20880336b7f3cf9d4844c5b02b",
+  "reference_sha256": "34121639417272a58472e744bf008036fbd4d327a7a0adc5ad94d3b7cd33571c",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch010",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "7695bc06726834273ab98d47917dd6f2c545361be2aeb8f6bf553d8eaa93c6ca",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_d4c75fd94e7101d1",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T18:36:17.059910+00:00",
+      "source_sha256": "a34d7f03bacea00e36542fd121b6ad465e680d05e318d4fd3a6ea7080d7c17d5",
+      "reference_sha256": "2a98b530b33af206d3954863d9b165a1ae30c61b2e262716d5615bf0b006d234",
+      "output_sha256": "4c98cca974a65bdf55695a20c3e90c845f79bfd61669fee8ad78e7c6861c8f4c",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-b490d6c9",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:29:36.199703+00:00",
+      "source_sha256": "a34d7f03bacea00e36542fd121b6ad465e680d05e318d4fd3a6ea7080d7c17d5",
+      "reference_sha256": "34121639417272a58472e744bf008036fbd4d327a7a0adc5ad94d3b7cd33571c",
+      "draft_sha256": "518f7a846851ffe3c4a8aa6b7938ec9c76f64c6afe456db7d2433627058d7a23",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "658804513d0f5d26f4f47048917a861844d9236777f7b4d4544dcb086d2b2e9e",
+      "report_sha256": "d8604954dcd4a1abdc7847a56dc21df9022abbf04d7aac410edcaf3d7b87eb7d",
+      "changes_reported": 66,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "518f7a846851ffe3c4a8aa6b7938ec9c76f64c6afe456db7d2433627058d7a23",
+      "prior_receipt_sha256": "5c5d80c8c950eb82099a74f339226c4add484538448fbba3886ffbd3bf72eefc",
+      "prior_run": "translations/work/arc10-ch010-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "658804513d0f5d26f4f47048917a861844d9236777f7b4d4544dcb086d2b2e9e",
+      "output_sha256": "6a5b417d97ca39b637cb073ffd1464011d3f0002985881ff69ebf7f52a5f3841",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        93
+      ],
+      "findings": [
+        "The second sentence is tangled: \"they\" comes before Crusch and Ferris are named, and \"be there … for Crusch and Ferris, for whom\" is split by an inserted phrase, so the reader has to reparse it."
+      ],
+      "prior_receipt_sha256": "1ff4e59a24ece66759f6eac4b78633dc39e82a568dc307e8bb0bd4ee630e6b2a"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6a5b417d97ca39b637cb073ffd1464011d3f0002985881ff69ebf7f52a5f3841",
+      "output_sha256": "e0d7bb596251206f58e323760e402ea89f99b78fd1e102cf124a4f8f33e33c54",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        139
+      ],
+      "findings": [
+        "The Japanese says she is surprised but does not remember it, so it does not weigh on her (覚えていないことなので); the English drops the trailing \"so\" and turns her reason into a mere concession."
+      ],
+      "prior_receipt_sha256": "44e05894d43e029808348f233f5729746977e820ee6836d2687091991742375d"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e0d7bb596251206f58e323760e402ea89f99b78fd1e102cf124a4f8f33e33c54",
+      "output_sha256": "8385307fb5e9a88f819a133d2d428b7def352c20880336b7f3cf9d4844c5b02b",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        47,
+        161
+      ],
+      "findings": [
+        "The ending \"fight back against that payback for you, you know\" stumbles, with \"back/payback\" and \"you, you\" colliding.",
+        "そう期待していただけに gives his expectation as the reason their identical reaction struck him, but \"That was what he'd expected, anyway\" drops the causal link and turns it into a hedge."
+      ],
+      "prior_receipt_sha256": "b9e084366c37e0550b03258e3bc0d79352770cfbbbd711237b854d6b8b1b27f0"
+    }
+  ]
+}

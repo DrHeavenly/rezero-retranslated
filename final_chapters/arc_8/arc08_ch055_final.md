@@ -712,7 +712,7 @@ Muttering that, Garfiel narrowed his eyes, and with ruin shaped like swirling cl
 
 It really did look like everywhere you turned was what Subaru called a *Tennozan*.
 
-To the north of the imperial capital, a mountain of ice plunged through the clouds. To the northeast, a world-severing slash raced as though it might reach the city walls and even the mountains beyond. In the east, over a hundred reds made up the whole world, sky and ground alike, and every battlefield threatened to bring a different end upon the Empire.
+To the north of the imperial capital, a mountain of ice plunged through the clouds. To the northeast, a world-severing slash raced far enough to reach the city walls and even the mountains beyond. In the east, over a hundred reds made up the whole world, sky and ground alike, and every battlefield threatened to bring a different end upon the Empire.
 
 Yet Garfiel did not despair.
 

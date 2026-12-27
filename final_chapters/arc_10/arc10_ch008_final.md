@@ -336,7 +336,7 @@ So this offer, and this declaration of resolve, matched what the Emilia camp wis
 
 With that exchange concluded, Crusch let out a sigh laced with fatigue.
 
-Still recovering and not yet back to full strength, she’d had an emotional flare-up on top of it all. In terms of Crusch’s stamina, the visit had already gone on plenty long enough.
+Still recovering and not yet back to full strength, she’d had an emotional flare-up on top of it all. In terms of Crusch’s stamina, you could say the visit had already gone on plenty long enough.
 
 “We should take our leave soon, Emilia-san.”
 
@@ -344,7 +344,7 @@ Still recovering and not yet back to full strength, she’d had an emotional fla
 
 “No, it is I who must apologize for being unable to offer proper hospitality. Wilhelm, would you see everyone out?”
 
-Prompted by Rem, Emilia moved to bring the visit to a close, and Crusch smiled and spoke to Wilhelm at her side. Wilhelm bowed and accepted, and as Subaru and the others prepared to leave, Crusch rose to see them off as well.
+Prompted by Rem, Emilia moved to bring the visit to a close, and before her Crusch smiled and spoke to Wilhelm at her side. Wilhelm bowed and accepted, and as Subaru and the others prepared to leave, Crusch rose to see them off as well.
 
 And then—
 

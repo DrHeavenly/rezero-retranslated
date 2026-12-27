@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-22T22:43:12.083208+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch033_jp.md",
+  "source_sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617",
+  "final_path": "final_chapters/arc_8/arc08_ch033_final.md",
+  "output_sha256": "204d84b83065859cde503e713ed85e803be05946539aa811053bc5518349ed68",
+  "reference_sha256": "475f6e24858cd0644f6a3d39eed60de26568f9ed7e569400fb3cc095bfd9900e",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch033",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "11bdfd7c9627a5d94d86d0e0c1d72216a31bf0fd313fbc7c9092f68214f9af2b",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch033-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-16T00:40:49.423420+00:00",
+      "source_sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617",
+      "reference_sha256": "5eac801c15f856262f7f898b62a55674791b2c6ecc431a947c7650bfe32e23f9",
+      "output_sha256": "115877d9870713e3f914481eac6d2d4d7ee740dbe0ee02cd588d2031fa64cf12",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-84a48ae4",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:42:20.853006+00:00",
+      "source_sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617",
+      "reference_sha256": "475f6e24858cd0644f6a3d39eed60de26568f9ed7e569400fb3cc095bfd9900e",
+      "draft_sha256": "34db5bd0f32b10d2239ab361ead1c097750772948a605400b576321e7afaa8b5",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "c6cd57ac6a097aed7a62504e23c36ec75b953b5829ec17e67e90492c7b29478e",
+      "report_sha256": "b5aa8e82e6b0444fc67a7dbee4511f7dca0bd4599d9fb26f0e87cc8a39b0c03a",
+      "changes_reported": 68,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "claude-task-83cc16b7",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:43:07.845466+00:00",
+      "source_sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617",
+      "reference_sha256": "475f6e24858cd0644f6a3d39eed60de26568f9ed7e569400fb3cc095bfd9900e",
+      "draft_sha256": "34db5bd0f32b10d2239ab361ead1c097750772948a605400b576321e7afaa8b5",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "c6cd57ac6a097aed7a62504e23c36ec75b953b5829ec17e67e90492c7b29478e",
+      "output_sha256": "c6cd57ac6a097aed7a62504e23c36ec75b953b5829ec17e67e90492c7b29478e",
+      "report_sha256": "e81ddfc0c50b1b71ae555988457c7b96e176bf997b1f11dc96983966c93a0969",
+      "changed_blocks": 62,
+      "decisions": {
+        "keep": 62,
+        "amend": 0,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "34db5bd0f32b10d2239ab361ead1c097750772948a605400b576321e7afaa8b5",
+      "prior_receipt_sha256": "e11386743c9162d14516cf459075594be23bb74ad6f7d6d994dc5f029894c05c",
+      "prior_run": "translations/work/arc08-ch033-chat-20261114"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c6cd57ac6a097aed7a62504e23c36ec75b953b5829ec17e67e90492c7b29478e",
+      "output_sha256": "9655586a30261bca3924f64d86467180006f21819b3f95b130c6a87aa35b44ec",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        157
+      ],
+      "findings": [
+        "屍人 is “corpse soldier”, not “undead” or “zombie”",
+        "魔弾の射手 is “Magic-Bullet Marksman”"
+      ],
+      "prior_receipt_sha256": "11cc8a62980e8e0a0e2368b44b1d20c654aac5165d150503d0232f2bae7a43f7"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "9655586a30261bca3924f64d86467180006f21819b3f95b130c6a87aa35b44ec",
+      "output_sha256": "f5926dfd7825077493af7d6f92cfc023ecfb7345c4eaaba9d85cf9a7ebe1b9ef",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        2,
+        8,
+        16,
+        113
+      ],
+      "findings": [
+        "one-off term fix",
+        "『石塊』 is “the Boulder”",
+        "多腕族 is “multi-armed folk”",
+        "帝国 is the Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "a3115a8573cdd330e49b27edbe684ede83573402e9f1b648c616b94e1931d336"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "f5926dfd7825077493af7d6f92cfc023ecfb7345c4eaaba9d85cf9a7ebe1b9ef",
+      "output_sha256": "204d84b83065859cde503e713ed85e803be05946539aa811053bc5518349ed68",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        136
+      ],
+      "findings": [
+        "The speaker is addressing his sister and refers to the Emperor in the third person (皇帝閣下くんが), so 'Your Imperial Excellency-kun would feel strong interest in you' confuses who is being addressed."
+      ],
+      "prior_receipt_sha256": "c0e5d0f9b79c76af164303c285d4d5b6a7b268122990799e2dab00b49dce4964"
+    }
+  ]
+}

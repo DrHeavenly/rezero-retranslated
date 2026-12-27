@@ -378,7 +378,7 @@ Far, far in the distance, kilometers away and no bigger than a bean—yet Medium
 
 —Medium O’Connell was a bearer of the Divine Protection of Elation.
 
-The Divine Protection of Elation, whose power grew the higher her spirits rose, was the ideal Divine Protection for the sunny, forward-looking Medium.
+The Divine Protection of Elation, which raised its bearer’s abilities the higher their spirits rose, was the ideal Divine Protection for the sunny, forward-looking Medium.
 
 And now, facing the person she had longed and longed to see until she could hardly bear it, that Divine Protection exerted its greatest, highest effect since the day Medium was born.
 

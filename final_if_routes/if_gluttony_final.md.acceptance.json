@@ -7,7 +7,7 @@
   "source_path": "raws_jp/if/if_gluttony_jp.md",
   "source_sha256": "fe06c303240049f759561e6d12bcf60a3a1bf97bdddb5f89c0b42facb2a02187",
   "final_path": "final_if_routes/if_gluttony_final.md",
-  "output_sha256": "aae4f89daab430d6ccc08a74056c2484369752597ab21cd946c55e50e892290e",
+  "output_sha256": "0de261ecf2b311fb12f2e06f79141d771e022f978fc19bed661bb5842f7823ee",
   "reference_sha256": "78fcaf89b5276b284befef4fd1d2c73e346dd8a8c375aab3ad2da940f0171f59",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/if_gluttony-final-20261226",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "aae4f89daab430d6ccc08a74056c2484369752597ab21cd946c55e50e892290e",
+      "output_sha256": "0de261ecf2b311fb12f2e06f79141d771e022f978fc19bed661bb5842f7823ee",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        288
+      ],
+      "findings": [
+        "wct-comparison-if-gluttony-288"
+      ],
+      "prior_receipt_sha256": "c3f3d2b3de080ba843f2e22f656c0d093683bba9124eedc97b35e36851d629ee"
+    }
+  ]
 }

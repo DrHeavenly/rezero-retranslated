@@ -46,19 +46,13 @@ The judges' error lists were not all checked. The examples on the page were read
 
 **Limits.** Both judges also worked on our text. Removing WCT's speaker names takes away something that helps its readers. Name spellings can still give a version away. No human reader of Japanese took part. Arcs 1–6 are not covered.
 
-**Faults the judges found in our own text, not yet repaired**
+**Repairs after the comparison.** At the owner's request, Claude Opus 5.6 checked all 172 marks the two judges made on our text (10 major, 162 minor, some of them the same error) against the Japanese. The real ones were repaired in 110 paragraphs, and two related paragraphs were fixed along with them (if-gluttony 288, if-azamuku 780): run `wct-comparison-fixes-20261227`, 63 finals. The list, diff and earlier finals are in `archive/superseded/wct-comparison-fixes-20261227/`. **Every result above was measured before these repairs**, and the passages were not judged again.
 
-| Place (block) | Fault | Status |
-|---|---|---|
-| if-pride, about 482–487 | "Where's Her Highness?" for 殿下は？, a prince | Clear error |
-| if-pride, passage from 261 | "the opposite end of the slums" for 貧民街の反対, away from the slums | Likely error |
-| 9-13, passage from 13 | "almost certain instant death" for ほぼ即死: near-instant, not near-certain | Clear slip; the next line turns on it |
-| 9-46, passage from 79 | "until he found the flavor he craved" implies that Roy found it | Clear slip |
-| 8-54, passage from 158 | "advancing on him" can be read as the wrong Puck | Unclear reference |
-| 8-9, passage from 168 | The sword, not its wielder, does the wishing | Debatable |
-| if-gluttony, about 288 | Who smiles wryly, probably Subaru rather than Regin | To check |
+Marks not acted on were wrong or matters of taste. Two of the major ones were wrong:
+- if-pride 261, "the opposite end of the slums": Subaru starts from an abandoned house in the slums, and the Loot House is at the other side of them.
+- 8-19 205, "And you are?": Subaru's next line answers the question with "My name is…".
 
-Sol's other major marks (8-19, 8-52, 10-27, if-azamuku) are small matters of wording.
+Others include "secret passage" for 抜け道 (7-20), which later chapters confirm, and the missing marks around *Aldebaran* (9-30), which the comparison's clean-up had removed.
 
 ## First comparison: 13 passages
 

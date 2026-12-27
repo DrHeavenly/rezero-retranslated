@@ -476,7 +476,7 @@ Sliced to pieces by those words, Subaru felt his cheeks stiffen at being handed 
 
 “—Hk.”
 
-Sighing at Subaru’s silence as he bowed his head and clenched his teeth, Russell called behind him. Standing there, just peering into the carriage, was White Sheep.
+Sighing at Subaru’s silence as he bowed his head and clenched his teeth, Russell called behind him. Standing there, having just peered into the dragon carriage, was White Sheep.
 
 A breath caught in the back of her throat as she turned her wide, glistening eyes toward Russell. Yet Russell did not look back at her; he simply called her name once more: “White Sheep.”
 

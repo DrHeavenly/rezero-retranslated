@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch008_jp.md",
   "source_sha256": "490d898c025f08e18f5c9d6c57ac9b8acc31b857a33614a32a657ae585e7c10c",
   "final_path": "final_chapters/arc_10/arc10_ch008_final.md",
-  "output_sha256": "0a24e571d23dac156adc1a17fcef480f5eb234a6419e85b7574d72e1bd77ef54",
+  "output_sha256": "7f5ef0a1bb99194c8d2aef2d3ef0b0224ad6747463fa448e5609d9aed7e66e01",
   "reference_sha256": "4ca181e467c32ed4ae4c51ce85a158625c48644619820efb62446cd1c8f93aeb",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -113,6 +113,25 @@
         "Dangling modifier: \"as a cemetery in the Noble District\" grammatically attaches to \"most of the dead\", so the dead are described as a cemetery."
       ],
       "prior_receipt_sha256": "ae9de502865c57b42283c0e2bd4a7108b5971ee3cb17740b0d67a89b75c40653"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0a24e571d23dac156adc1a17fcef480f5eb234a6419e85b7574d72e1bd77ef54",
+      "output_sha256": "7f5ef0a1bb99194c8d2aef2d3ef0b0224ad6747463fa448e5609d9aed7e66e01",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        169,
+        173
+      ],
+      "findings": [
+        "wct-comparison-10-8-169",
+        "wct-comparison-10-8-173"
+      ],
+      "prior_receipt_sha256": "b5ffed8c1d71c7a9886114aa7c38ff3cf6b8c760f77cc8622a6146edc3ec22b0"
     }
   ]
 }

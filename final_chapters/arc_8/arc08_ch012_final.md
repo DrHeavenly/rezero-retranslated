@@ -356,7 +356,7 @@ That opening mix of gratitude and teasing toward Otto was, without a doubt, how 
 
 Once, when Subaru had tried to shoulder everything alone and was on the verge of being crushed, Otto had decked him across the jaw and thrown the exact words he needed at him.
 
-He’d told him to quit putting on that dumb front with a friend. —That experience was what had given Subaru the courage to bounce off the bedsprings.
+He’d told him to quit putting on that dumb front with a friend. —That experience was what had given Subaru the courage to set the bedsprings bouncing.
 
 Though—
 

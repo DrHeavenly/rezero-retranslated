@@ -492,7 +492,7 @@ More than anyone, she was the one Subaru’s unilateral gamble had dragged into 
 
 At Crusch’s unabashed partiality toward Subaru, Russell rubbed the corners of his eyes and answered.
 
-“Excuse me, but I will head inside. Using this eye still takes a heavy toll. I doubt I will fall asleep, but I would like to sit down.”
+“Excuse me, but I will head inside. As I thought, using this eye takes a heavy toll. I doubt I will fall asleep, but I would like to sit down.”
 
 With that, Crusch stepped past Russell into the hunting lodge. Uninterested in the conversation, Black Hound had already gone inside, and White Sheep gave a hurried bow before darting in as well, likely to brew tea for everyone.
 

@@ -530,13 +530,13 @@ Sticking out his tongue, Lachins tossed the prompt to Crusch. Adjusting the eyep
 
 At the voice that caught them half off guard, Subaru and Beatrice’s shoulders jumped with a little jerk.
 
-The speaker was none other than Russell, climbing into the dragon carriage right behind them.
+The speaker was none other than Russell, who had climbed into the dragon carriage after them.
 
 Bringing White Sheep and Black Hound in with him, he had the carriage door shut and ordered the driver to depart.
 
 The instant it rolled forward, the dragon carriage turned into a detention room with no escape.
 
-“First, everyone having returned safely is the best possible outcome. Naturally, that is merely because luck was on our side, and I have no shortage of thoughts on the matter—Blue Snake.”
+“First, everyone having returned safely is the best possible outcome. Naturally, that is merely because luck was on our side, and there is much I could take issue with, but—Blue Snake.”
 
 “Mm…”
 

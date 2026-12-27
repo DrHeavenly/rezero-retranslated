@@ -60,9 +60,9 @@ Despite that, both the distance to the throne and the irresistible presence of t
 
 Without warning, the Emperor parted his lips and spoke, breaking the silence that had held until then.
 
-At once the tension filling the throne room seemed about to ease, only to grow heavier instead of drawing tighter, clamping down on the hearts of the assembled officers.
+At once the tension filling the throne room seemed about to ease, only to grow heavier instead of drawing tighter, clamping down on the hearts of the assembled officers and men.
 
-Narrowing his slender dark eyes, Vincent gazed down at Berstetz, who maintained the vassal’s salute of palm pressed to fist before his chest,
+Narrowing his slender dark eyes, Vincent gazed at Berstetz, who maintained the vassal’s salute of palm pressed to fist before his chest,
 
 “Since when did the Emperor in my realm begin to concern himself with whether the common folk approved?”
 

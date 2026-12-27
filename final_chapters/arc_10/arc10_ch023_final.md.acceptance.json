@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch023_jp.md",
   "source_sha256": "58b0880397ba350474a22eea05853e5b997027782b44867630102569fd28ba5c",
   "final_path": "final_chapters/arc_10/arc10_ch023_final.md",
-  "output_sha256": "afb3f4a4ad646589660a79d269583b81450490c29c071557b36a150d2ab624a1",
+  "output_sha256": "20df0cf31dbbf4f1cd52324524c9a176247dee138878fa89940bcb67b029b639",
   "reference_sha256": "29335225f37f87765d10813f26fd94ef219e2b4b09917b18b3fcf49afc896e46",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -110,6 +110,23 @@
         "\"That makes me happier than just me\" is a broken comparison; the Japanese says he is happier with her praying for all of them than for him alone."
       ],
       "prior_receipt_sha256": "fa5043a9bc92da55b43bc2e1a112e44f4a2fd9e7e56df293945f948d3c1b297f"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "afb3f4a4ad646589660a79d269583b81450490c29c071557b36a150d2ab624a1",
+      "output_sha256": "20df0cf31dbbf4f1cd52324524c9a176247dee138878fa89940bcb67b029b639",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        239
+      ],
+      "findings": [
+        "wct-comparison-10-23-239"
+      ],
+      "prior_receipt_sha256": "39751f2d70bda98fc31ece9a6f4399c35666d2389280b0671524a6e7cb5d93eb"
     }
   ]
 }

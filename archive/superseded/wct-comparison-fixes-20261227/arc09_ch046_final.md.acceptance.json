@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-24T22:36:58.070712+00:00",
+  "source_path": "raws_jp/arc_9/arc09_ch046_jp.md",
+  "source_sha256": "b897e506c3591e42bd1e9e400481f3e12c4d173c8ea709081c9299fb075e8c53",
+  "final_path": "final_chapters/arc_9/arc09_ch046_final.md",
+  "output_sha256": "caff1cde85f73f7dd475baf7592031c68ca229fd6dec28e2a5957f31191572d9",
+  "reference_sha256": "3125e2c2882a41cea136101ffb207c507400145740622547488fb3139108e83d",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc09_ch046",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "b308ed003fdecc8736c56b307d4e7db587196de83f4945f320c4821e45e5b49e",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-tasks-c_6d477f849bb7610a",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T06:25:00.684122+00:00",
+      "source_sha256": "b897e506c3591e42bd1e9e400481f3e12c4d173c8ea709081c9299fb075e8c53",
+      "reference_sha256": "3caa88e27ff1c3986eac3486bd98c46d3c127e0993978b8f9f7fc92e13ad26bb",
+      "output_sha256": "59258fe6913719a98bffaa3fcb5c338d014cf6dd60fcb396683107cedede59a3",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-181a14f4",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T22:36:51.602745+00:00",
+      "source_sha256": "b897e506c3591e42bd1e9e400481f3e12c4d173c8ea709081c9299fb075e8c53",
+      "reference_sha256": "3125e2c2882a41cea136101ffb207c507400145740622547488fb3139108e83d",
+      "draft_sha256": "31097243bc756466722d1b448f5661a13d5df7c57e2b6a130c8881e5473f6268",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "801c35fc02abf2080e75f4d4408bdcf9f3d982f2831aae323edc1ec70a7f3059",
+      "report_sha256": "ebe0ddba114d6905b8d220fc363f8f37a25fcc2e14be1232f0dc9d54abe32144",
+      "changes_reported": 67,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "31097243bc756466722d1b448f5661a13d5df7c57e2b6a130c8881e5473f6268",
+      "prior_receipt_sha256": "2bbc32c5fb373a0c7ddb237d4bb2a754525387a60a73b9c9e498350dcab85b02",
+      "prior_run": "translations/work/arc09-ch046-neon-tasks-resume-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "801c35fc02abf2080e75f4d4408bdcf9f3d982f2831aae323edc1ec70a7f3059",
+      "output_sha256": "e9d879ac1445f9ace42d301f9ac5b41a60252c566d3a88feed0bd15ba9176c4e",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        13,
+        29,
+        34,
+        36,
+        48,
+        70,
+        82,
+        86,
+        87,
+        92,
+        93,
+        96,
+        136,
+        139,
+        142,
+        144,
+        155,
+        159,
+        164,
+        172,
+        182,
+        184,
+        191,
+        206,
+        238,
+        245,
+        248,
+        259,
+        293,
+        343,
+        345,
+        350
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "speech in 『』 is italic outside its quotation marks"
+      ],
+      "prior_receipt_sha256": "c07603d12fa45a30e225c2c66ad350dd8396070b0df1b7c82cda7c7b3f5a501d"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e9d879ac1445f9ace42d301f9ac5b41a60252c566d3a88feed0bd15ba9176c4e",
+      "output_sha256": "c4da32a5c24b9a55776ca711ba34c1851f4fb14de69351d0ff0f650ed719007e",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        315
+      ],
+      "findings": [
+        "地竜 is “ground dragon”"
+      ],
+      "prior_receipt_sha256": "fd4a041812ce909f77846216ebecfd5588db8ff36c923cab5f005c246e9ef9de"
+    },
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c4da32a5c24b9a55776ca711ba34c1851f4fb14de69351d0ff0f650ed719007e",
+      "output_sha256": "acf6e366ede0840e8b3b8215425cf3797545d0635c2047b0176972eeef0d0899",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        1
+      ],
+      "findings": [
+        "好き嫌いをしない means not being picky, but the English has the speaker swear off having any likes at all."
+      ],
+      "prior_receipt_sha256": "4bf81866128fa3e337df1e502f6720803398a635e4cafd3d2b80bb52d669e834"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "acf6e366ede0840e8b3b8215425cf3797545d0635c2047b0176972eeef0d0899",
+      "output_sha256": "7fe720ebc18d71c0bc13c86a3f8e61acbf9a8632fd653baca66a097d6a30aa8c",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        89
+      ],
+      "findings": [
+        "お互い様 means that each was using the other, but \"the feeling was mutual\" refers to a shared feeling, which the sentence has just denied."
+      ],
+      "prior_receipt_sha256": "b49bc3bccdb46e4c123f0cc43cb0e3c5836089ce7aafbe524fed293820cc4752"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7fe720ebc18d71c0bc13c86a3f8e61acbf9a8632fd653baca66a097d6a30aa8c",
+      "output_sha256": "caff1cde85f73f7dd475baf7592031c68ca229fd6dec28e2a5957f31191572d9",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        58,
+        328,
+        340
+      ],
+      "findings": [
+        "\"Inside stretched-out perception\" lacks a determiner, and \"gave a gulp of the mind\" is a stumbling rendering of 息を呑む, which is a breath caught in the throat, not a gulp.",
+        "The Japanese makes the Witch of Melancholy the one countering Gluttony's Authority (活路を与え、…対抗している), but \"for Felt and all the rest to counter\" gives that action to Felt's group.",
+        "The bare verbs \"dig up\" and \"carve\" read as commands, which clashes with \"himself\" and leaves the sentence without a subject."
+      ],
+      "prior_receipt_sha256": "379eca98ee92c34f3ea38527fbc3d9fe83a0a40b6e761be49be3fd703bb8767e"
+    }
+  ]
+}

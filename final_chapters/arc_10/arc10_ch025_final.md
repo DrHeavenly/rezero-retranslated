@@ -162,7 +162,7 @@ Filore belatedly lowered her voice, though Heinkel was past caring how loud she 
 
 Just having the Dragon’s Blood from fifteen years ago brought up was shocking enough, and the crowning blow was hearing it had been written down in some secret record of the Church of the Divine Dragon.
 
-He couldn’t fathom why. Granted, there had been a period when Heinkel frequented the Church, but he had never been a devout believer, nor had he ever gone spilling his guts to anyone there.
+He couldn’t fathom why. Granted, there had been a period when Heinkel frequented the Church, but he had never been a devout believer, nor had he ever gone needlessly spilling his guts to anyone.
 
 More than anything—
 

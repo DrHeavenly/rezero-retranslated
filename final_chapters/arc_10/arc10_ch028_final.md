@@ -26,7 +26,7 @@ In a hoarse, feeble voice, Heinkel’s lips spoke the man’s name.
 
 Heinkel was on the tall side himself, yet this massive man towered a full head above him, effortlessly pinning his attempted draw with a palm the size of a child’s head.
 
-The terrifying thing was that this wasn’t mere brute strength. Try to pull, and it pressed down; try to lower it, and it pushed back, keeping hilt and scabbard locked flush together so not even a hair’s breadth of the blade showed.
+The terrifying thing was that this wasn’t mere brute strength. Try to draw, and the sword was held down; try to lower it, and it was pushed along, keeping hilt and scabbard locked flush together so not even a hair’s breadth of the blade showed.
 
 As if to demonstrate the gulf in stature between Marcos, Captain of the Royal Guard, and Heinkel, who had been parked in the figurehead seat of Vice-Captain.
 

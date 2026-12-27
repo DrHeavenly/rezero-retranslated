@@ -4,13 +4,13 @@
 
 Holding the reins from the driver’s box and staring straight ahead, Natsuki Subaru declared as much. At his words, Beatrice—tucked snugly into his lap—knitted her brows.
 
-“…You’re spouting weird nonsense yet again, in fact. What in the world is a ‘magic-stone engine,’ I suppose?”
+“…You’ve come out with something strange yet again, in fact. What in the world is a ‘magic-stone engine,’ I suppose?”
 
 “Technology this world doesn’t have yet. Like, if we could use magic-stone energy to build a system kinda like a steam engine, maybe we could pull off a locomotive or something.”
 
 “A ‘locomotive’?”
 
-“Think of it as an iron dragon carriage that doesn’t need a ground dragon and keeps running forever as long as the magic stones don’t run out. It can only go where there are rails, so it’s got less freedom, sure, but once you connect the rails across an area, you can travel back and forth at a crazy pace. What do you think?”
+“Think of it as an iron dragon carriage that doesn’t need a ground dragon and keeps running forever as long as the magic stones don’t run out. It can only go where there are rails, so it’s got less freedom, sure, but once you connect the rails across an area, you can travel back and forth at a pretty good clip. What do you think?”
 
 “What do I think? It sounds convenient enough, in fact. If one turns a blind eye to how utterly preposterous it is, I suppose.”
 

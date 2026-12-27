@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch010_jp.md",
   "source_sha256": "a34d7f03bacea00e36542fd121b6ad465e680d05e318d4fd3a6ea7080d7c17d5",
   "final_path": "final_chapters/arc_10/arc10_ch010_final.md",
-  "output_sha256": "8385307fb5e9a88f819a133d2d428b7def352c20880336b7f3cf9d4844c5b02b",
+  "output_sha256": "641e41c0b599053e5d5d39ccfb43d5a5f2ea68cd850242aa9d49059f8d2711e8",
   "reference_sha256": "34121639417272a58472e744bf008036fbd4d327a7a0adc5ad94d3b7cd33571c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -108,6 +108,25 @@
         "そう期待していただけに gives his expectation as the reason their identical reaction struck him, but \"That was what he'd expected, anyway\" drops the causal link and turns it into a hedge."
       ],
       "prior_receipt_sha256": "b9e084366c37e0550b03258e3bc0d79352770cfbbbd711237b854d6b8b1b27f0"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8385307fb5e9a88f819a133d2d428b7def352c20880336b7f3cf9d4844c5b02b",
+      "output_sha256": "641e41c0b599053e5d5d39ccfb43d5a5f2ea68cd850242aa9d49059f8d2711e8",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        244,
+        248
+      ],
+      "findings": [
+        "wct-comparison-10-10-244",
+        "wct-comparison-10-10-248"
+      ],
+      "prior_receipt_sha256": "99099e42801e0facf6ca841c34f4926f4429b6bf1063efc84f366ee359896a0e"
     }
   ]
 }

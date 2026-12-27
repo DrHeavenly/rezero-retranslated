@@ -378,7 +378,7 @@ Dust thick enough to swallow her whole field of view, the unceasing roar of the 
 
 Still, she wouldn’t lose heart. She wouldn’t mope. Emilia didn’t have time to feel down.
 
-“I’ve got to hurry and catch Al…”
+“I’ve got to hurry and… Al…”
 
 Their friends had entrusted the job of stopping Al to Emilia and Rem because everyone believed the two of them were best suited for it. And Rem had sent Emilia chasing after the flying Al because Rem was counting on her.
 

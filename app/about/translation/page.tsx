@@ -146,6 +146,7 @@ export default function TranslationPage() {
           </tbody>
         </table>
         <p>GPT-6.2 Sol found serious meaning errors in 83 of the WCT passages and 9 of these. Claude Opus 5.6, which calls fewer errors serious, found them in 29 and 1.</p>
+        <p>After the comparison, all 172 errors the judges marked in this translation, large and small, were checked against the Japanese. The real ones were fixed, in 110 paragraphs. The results here are from before those fixes.</p>
         <h3>Examples</h3>
         <ol className={styles.pairs}>
           {PAIRS.map(({ from, jp, wct, here, why }) => (

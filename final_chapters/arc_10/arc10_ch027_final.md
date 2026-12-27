@@ -568,11 +568,11 @@ Tapping Heinkel’s shoulder from behind, Filore peered down the passage as well
 
 Just as she said, there wasn’t a soul in the corridor where guards were supposed to be stationed; the hallway stood completely empty. If they cut straight down it and turned at the far end, they’d reach the room where Emilia was confined without a single obstacle.
 
-“Could it be that our good deeds have carried us even this far…?”
+“Could it be that our everyday good deeds have carried us even this far…?”
 
 “Something’s off.” “No way this is right.”
 
-In front of Filore, who was trembling with awe, Heinkel and Felt spoke in perfect unison.
+In front of Filore, who was shuddering at the thought, Heinkel and Felt were of one mind.
 
 While Filore muttered behind him, “Even though he’s *my* knight…,” Heinkel bit back a click of his tongue.
 

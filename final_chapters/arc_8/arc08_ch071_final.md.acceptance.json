@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch071_jp.md",
   "source_sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3",
   "final_path": "final_chapters/arc_8/arc08_ch071_final.md",
-  "output_sha256": "ec361d3e0f7cea0bc2c1d9a9c2e188c3e138117ec027999f1a242b0ae72c3e7b",
+  "output_sha256": "f0e9bc157dae703d9e1c21320c6938ee7e1bc0e2ec7e898f6aa29253509f119c",
   "reference_sha256": "86e31ef528484cfc84617a6d6b8247e8bdcb291ae16c7f8014a44707bd635e4f",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -198,6 +198,23 @@
         "The present-tense \"isn't her forte\" clashes with the past-tense \"was concentrating\" in the same sentence."
       ],
       "prior_receipt_sha256": "d2a5e7d74246274eb71d2f52fad4115b04cef02705bea2077e0d954be72b7cca"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "ec361d3e0f7cea0bc2c1d9a9c2e188c3e138117ec027999f1a242b0ae72c3e7b",
+      "output_sha256": "f0e9bc157dae703d9e1c21320c6938ee7e1bc0e2ec7e898f6aa29253509f119c",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        43
+      ],
+      "findings": [
+        "wct-comparison-8-71-43"
+      ],
+      "prior_receipt_sha256": "095de5572d5c8ee17f4113fca6ceebc51702a6d35f22c43aab37b951d70091e5"
     }
   ]
 }

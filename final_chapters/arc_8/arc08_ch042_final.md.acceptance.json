@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch042_jp.md",
   "source_sha256": "06a09019c1022f2dc93a1da6a3bbf30fe3767a67ea49e5e80a1bafdfda955f52",
   "final_path": "final_chapters/arc_8/arc08_ch042_final.md",
-  "output_sha256": "abf0942ce7936cb234044416db66a37770fbb2c67acd8dbba96e320c855e4a1a",
+  "output_sha256": "86f29aed371bff98b5f58286f1c7a40fa22f68447102eb2268b4f77cb3c312a7",
   "reference_sha256": "798d263393bc21d3dd892d2c0d252a7ddaa4bd26a855de3412e8c1f0521e4177",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -177,6 +177,25 @@
         "そう答えた marks the preceding line as Cecilus's answer to Al's reproach, but \"Al spoke reproachfully, only for Cecilus to answer\" drops そう and reads as a new exchange after that line."
       ],
       "prior_receipt_sha256": "c85d64a0b335e0da6b81c606cb7a437d104da1dd8dba7bc5504c8909aa8e7185"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "abf0942ce7936cb234044416db66a37770fbb2c67acd8dbba96e320c855e4a1a",
+      "output_sha256": "86f29aed371bff98b5f58286f1c7a40fa22f68447102eb2268b4f77cb3c312a7",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        103,
+        106
+      ],
+      "findings": [
+        "wct-comparison-8-42-103",
+        "wct-comparison-8-42-106"
+      ],
+      "prior_receipt_sha256": "e05d8216c1580e8ac3f7703a12bd935a694c86c9320e8dafe731fbde8b3d0a1b"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch027_jp.md",
   "source_sha256": "0b3c74a8601b230fcb8f45a47fb658cf51992c80f8b2c0f43a1e8405dcb99898",
   "final_path": "final_chapters/arc_10/arc10_ch027_final.md",
-  "output_sha256": "52cdf044a86ce71a7ff1015daa63a2467788f06e27acadf3904f7b2affab33d5",
+  "output_sha256": "9406527f4f00c6bfb029cf7be2506b2b9208d14b7299969fce549c4f6e6b02ca",
   "reference_sha256": "b3efff3f27ff9a7726488cb0a3b1b72eb176ceb179ed2ab9c239434ee8c7e97c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -140,6 +140,25 @@
         "\"The reason that fate was on one's side\" reads as \"the reason why fate sided with one\", but the Japanese (運命に味方されるという理由) says that having fate on one's side is itself the reason."
       ],
       "prior_receipt_sha256": "0de665375dfd5710abc089911b1d52592f4bc60418eca93a18e7bf18b353a679"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "52cdf044a86ce71a7ff1015daa63a2467788f06e27acadf3904f7b2affab33d5",
+      "output_sha256": "9406527f4f00c6bfb029cf7be2506b2b9208d14b7299969fce549c4f6e6b02ca",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        285,
+        287
+      ],
+      "findings": [
+        "wct-comparison-10-27-285",
+        "wct-comparison-10-27-287"
+      ],
+      "prior_receipt_sha256": "19f81c1ad8b6155712de544e438df13b70fcf0c4275773c3f1de54803f98f7e0"
     }
   ]
 }

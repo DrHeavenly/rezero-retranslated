@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch025_jp.md",
   "source_sha256": "4a6d89527176329acfa298fca35bab4ba62833d0f0cd1bb53b63afb70a85bc64",
   "final_path": "final_chapters/arc_10/arc10_ch025_final.md",
-  "output_sha256": "27922cca29c4e8656d95b2b365d3d7fc21ce7c61d4b51430481fb40e8cf21a41",
+  "output_sha256": "5fcbbc74c95e6daa267c99910ce8caa296bb2465fab6a3fc33e1f82cff2f7f54",
   "reference_sha256": "d086623d09a447fa707f3642d0747f6453b651d62e7c3413068f407701e19a0c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -123,6 +123,23 @@
         "\"By now, everyone… had kept thinking\" is a tense clash that trips the reader; 思い続けている is an ongoing state at that moment."
       ],
       "prior_receipt_sha256": "4560242d42fcb9f50c9cb1717456938d83f854ac3061106dbe8d65de16ca441d"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "27922cca29c4e8656d95b2b365d3d7fc21ce7c61d4b51430481fb40e8cf21a41",
+      "output_sha256": "5fcbbc74c95e6daa267c99910ce8caa296bb2465fab6a3fc33e1f82cff2f7f54",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        82
+      ],
+      "findings": [
+        "wct-comparison-10-25-82"
+      ],
+      "prior_receipt_sha256": "745d300fece1767ed3bdb33a599b8f219e4674ea6b314d3ca6f9d9b71830822a"
     }
   ]
 }

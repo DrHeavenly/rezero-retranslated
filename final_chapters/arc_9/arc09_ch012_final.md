@@ -278,13 +278,13 @@ Yet Ezzo maintained a fixed distance from Aldebaran as he spoke.
 
 —One hundred and six.
 
-Smoothly and earnestly, what Ezzo voiced was a thoroughly reasonable, adult argument.
+What Ezzo so self-assuredly delivered was a thoroughly reasonable, adult argument.
 
 Contrary to his youthful appearance, Ezzo Cadner was a remarkably decent, sincere man. The earnestness to meet sincerity with sincerity and respect with respect was ingrained in him down to the root.
 
 For that very reason, what was absolutely indispensable when facing Ezzo was sincerity and respect. —As long as those were upheld, he would always remain passive. His nature was to expect too much of others. In that regard, even though both were mages, his very way of being differed fundamentally from Roswaal’s.
 
-Roswaal wouldn’t have cared about any damage to the Tomes of the Dead—he would have scorched Aldebaran’s limbs on the spot, flooded his lungs with wind to rob him of consciousness, and encased him in earth to seal his movement.
+Roswaal wouldn’t have cared about any effect on the Tomes of the Dead—he would have scorched Aldebaran’s limbs on the spot, ravaged his lungs with wind to rob him of consciousness, and encased him in earth to seal his movement.
 
 Ezzo didn’t do that. Which was why.
 

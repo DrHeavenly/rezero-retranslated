@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch004_jp.md",
   "source_sha256": "4d2ba8870298216b3abdc78936f4e143e84fce3b649e2be38597794c3047f350",
   "final_path": "final_chapters/arc_10/arc10_ch004_final.md",
-  "output_sha256": "2e1049b3f002244e7a4839339a10b1e3d8a1d482be6c803c5aa0ed1a364e0ef4",
+  "output_sha256": "acf4daf9b41a8a326e0ef4814cc6f8c4b669ebb4fb2c41319bf5a5c02bf3e3a2",
   "reference_sha256": "029a3d74fd12f0ca1c0b832baeee3432f3e7cd54af53c63094fca0ef5c47cdb4",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -118,6 +118,25 @@
         "The Japanese names Patrasche (愛竜であるパトラッシュ), but the English drops the name and leaves only \"she\" and \"his beloved ground dragon\"."
       ],
       "prior_receipt_sha256": "1118937bc425b839e4c5c5c9c30b54836167e809d8286285d20260dd783b5cd3"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "2e1049b3f002244e7a4839339a10b1e3d8a1d482be6c803c5aa0ed1a364e0ef4",
+      "output_sha256": "acf4daf9b41a8a326e0ef4814cc6f8c4b669ebb4fb2c41319bf5a5c02bf3e3a2",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        3,
+        6
+      ],
+      "findings": [
+        "wct-comparison-10-4-3",
+        "wct-comparison-10-4-6"
+      ],
+      "prior_receipt_sha256": "c51cc2eee81333c409f0246ce47e6cb35f53c2cfeb61f231f857aa3749eaf2ff"
     }
   ]
 }

@@ -26,7 +26,7 @@ Even as the dispersed evacuation of the overwhelming number of refugees was unde
 
 In a chamber of the great fortress, beside the kneeling Gustav was Idra Missanga, looking utterly at a loss.
 
-The band of lawless gladiators had taken the new name of the Pleiades Battalion, organized with Natsuki Schwarz as its figurehead and Gustav serving as strategist. And it was this Idra whom Gustav, as strategist, had chosen to assist him with tasks other than brawling.
+The band of lawless gladiators had taken the new name of the Pleiades Battalion, organized with Natsuki Schwarz as its leader and Gustav serving as strategist. And it was this Idra whom Gustav, as strategist, had chosen to assist him with tasks other than brawling.
 
 Among the gladiators especially close to Schwarz, Idra possessed a fitting degree of thoughtfulness and composure, making him remarkably useful in a company packed with ruffians.
 

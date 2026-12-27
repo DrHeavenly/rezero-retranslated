@@ -288,7 +288,7 @@ Though if Yorna learned Louis’s true identity, there was no telling how she wo
 
 Shaking his head to drive away negative thoughts, Subaru looked at Olbart.
 
-He had changed it to the plural “our” because this proposal to make peace required Yorna’s cooperation. If Yorna insisted that she wouldn’t forgive Olbart for luring Tanza into his scheme, the proposal Subaru had thought up as hard as he could would go to waste too.
+He had changed it to the plural “our” because this proposal to make peace required Yorna’s cooperation. If Yorna came out and said she wouldn’t forgive Olbart for luring Tanza into his scheme, the proposal Subaru had thought up as hard as he could would go to waste too.
 
 However—
 

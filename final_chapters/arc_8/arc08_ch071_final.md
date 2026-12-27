@@ -84,7 +84,7 @@ Two transcendents, unquestionably at the pinnacle of the world and neither infer
 
 He has to grasp what is happening, identify the new threat, and counter it.
 
-After blocking the Magic Crystal Cannon, cutting down the oncoming wicked dragon, and witnessing the green light swelling in the far sky blow away the clouds, there is still another of the Witch’s traps.
+After blocking the Magic Crystal Cannon, cutting down the oncoming wicked dragon, and witnessing the green light swelling in the far sky blow away the clouds, there is still one more thing the Witch has rigged up.
 
 There isn’t much time before it activates, dyes the world white, and claims Subaru and the others’ lives.
 

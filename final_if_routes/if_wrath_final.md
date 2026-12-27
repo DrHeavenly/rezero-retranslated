@@ -258,7 +258,7 @@ He was the very one who’d wrapped the manor in a white end and changed it beyo
 
 “Why would you do such a thing…?”
 
-“I told you, didn’t I? Everything I do is for Lia. —I agreed to let Lia leave the forest because it was what she wanted, and I thought it would keep her safe. But there’s nothing to make it worth her while here anymore. Wonder where we dropped it along the way.”
+“I told you, didn’t I? Everything I do is for Lia. —I agreed to Lia leaving the forest because it was what she wanted, and I thought it would keep her safe. But there’s nothing to make it worth her while here anymore. Wonder where we dropped it along the way.”
 
 “————”
 
@@ -266,7 +266,7 @@ He was the very one who’d wrapped the manor in a white end and changed it beyo
 
 Puck shook his head and pronounced the words without a trace of feeling.
 
-Frederica’s breath caught. Then at once she snapped her sharp fangs together and said,
+At those words, Frederica’s breath caught. Then at once she snapped her sharp fangs together and said,
 
 “—As a maid I will not permit you to insult the head of this household, my master.”
 
@@ -814,7 +814,7 @@ At the back of the room the King who headed the organization sat on a throne—a
 
 Its dazzling appearance and lavish workmanship made the head swim to think what it must have cost. It felt like a blow to the eyeballs from the brute force of wealth that a thousand or two thousand human lifetimes could never hope to amass.
 
-Even the dullest wit could see at a glance that it was a display of the organization’s—no, the King’s power. And if anyone failed to grasp it, once he’d entered this room he was unlikely ever to see daylight again.
+Even the dullest wit could see at a glance that it was a display of the organization’s—no, the King’s power. And if anyone failed to grasp it, once he’d entered this room he would surely never see daylight again.
 
 Nor was this display of power, this proof of wealth, confined to objects.
 
@@ -1154,7 +1154,7 @@ And once you had fewer enemies, all you needed to counter them was quality of vi
 
 The boy answered with a grimace, perhaps humiliated to take Cecilus’s advice.
 
-Their steps brought them to the very back of the organization’s headquarters—the innermost recess of the building saddled with the name Pandemonium, before the door of a heavily guarded room.
+Their steps brought the two of them to the very back of the organization’s headquarters—the innermost recess of the building saddled with the name Pandemonium, before the door of a heavily guarded room.
 
 —The sheer number of locks and padlocks on that door sent a shiver through anyone who saw them.
 
@@ -2150,7 +2150,7 @@ Robbed of the dagger in her hand, Frederica was pressed against the wall with he
 
 “Why, Halibel-sama? Now, if we took advantage of this confusion, we could… that man…!”
 
-“Kill him. I understand why you’d think that, believe me. All you kids he’s got a hold on must be desperate to kill Su-san and be free. But…”
+“Kill him. I understand why you’d think that, believe me. All you kids he’s got something on must be desperate to kill Su-san and be free. But…”
 
 There Halibel opened his narrow eyes and glared at Frederica. Under the force of that gaze at close range a sound came from Frederica’s slender throat.
 

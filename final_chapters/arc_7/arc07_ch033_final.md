@@ -548,13 +548,13 @@ Frankly, if the goal was to recruit someone, the choice to bring Subaru along wa
 
 “…Surely anyone would acknowledge how hard he tries, would they not? Even so…”
 
-Leaning on her cane, Rem narrowed her eyes at the tracks left behind by the carriage now out of sight.
+Leaning on her cane, Rem narrowed her eyes at the path taken by the carriage now out of sight.
 
 Right up until the moment they parted, Subaru had seemed to be doing little more than clowning around. He had lined up all sorts of excuses, yet Rem could only think that he did not want to stop dressing as a woman.
 
 Needless to say, she did not believe that every last one of the excuses he had lined up was a lie.
 
-“Have that lot departed? Once those clamorous fools are gone, the air in this city should become somewhat more breathable. Though whether they bring back good tidings or Abel’s severed head remains to be seen.”
+“Have that lot departed? Once those clamorous folk are gone, the air in this city should become somewhat more breathable. Though whether they bring back good tidings or Abel’s severed head remains to be seen.”
 
 “—Priscilla-san.”
 

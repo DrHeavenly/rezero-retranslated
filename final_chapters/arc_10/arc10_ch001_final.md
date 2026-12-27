@@ -150,7 +150,7 @@ Caught between Emilia’s expectant gaze and Reinhard’s smile, Otto let out a 
 
 Felt alone watched the spectacle with a wide grin, until after a long stretch of agonizing, Otto let out a deep, heavy sigh.
 
-“As Felt-sama herself just pointed out, we currently belong to rival camps. Until the Royal Selection concludes, we ought to avoid becoming overly chummy.”
+“As Felt-sama herself just pointed out, we currently belong to rival camps. Until the Royal Selection concludes, we ought to avoid associating too closely.”
 
 “I see. That is unfortunate, but if that is your wish, I shall respect it. Even though we are not friends.”
 
@@ -160,7 +160,7 @@ Otto’s shoulders slumped as he said something so lonely, while Reinhard traded
 
 And on top of that—
 
-“Good grief, the tea has gone completely cold. I’ll go brew a fresh pot. Please continue your conversation, Emilia-sama. I’ll—”
+“Good grief, the tea has gone completely cold. I’ll go brew a fresh pot. Emilia-sama, everyone, please continue your conversation. I’ll—”
 
 “—In that case, perhaps I shall accompany you. We could not become friends, true, yet allow me to show you the effects of my Divine Protection of Tea Ceremony.”
 

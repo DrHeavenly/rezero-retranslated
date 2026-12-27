@@ -154,7 +154,7 @@ Except—
 
 “—It’s quite true I said that first sip was as good as a greeting. But I hardly think that means you can dispense with saying hello altogether, you know?”
 
-Subaru had drained his tea and tossed the cup down on the table. At his choice of words, the person facing him across the table lodged a complaint with a faint smile.
+Subaru had drained his tea and tossed the cup down on the table. At his words, the person facing him across the table lodged a complaint with a faint smile.
 
 Scratching the tip of his nose at the rebuke, Subaru said,
 
@@ -1040,7 +1040,7 @@ And Subaru, knowing full well what he was up to, had to go along with his design
 
 “————”
 
-“My power should be of use to you. I have spent four hundred years preparing for this moment. Just as yours is of use to me, you see.”
+“My power should be of use to you. I have spent four hundred years preparing for this moment. Every bit as useful as yours is to me, you see.”
 
 Subaru couldn’t argue with Roswaal’s certainty.
 
@@ -1312,7 +1312,7 @@ Emilia looked puzzled as Subaru raised the finger she’d licked and bowed his h
 
 The pain Emilia’s tongue had eased went away completely under her healing magic. All that remained was for Subaru to decide what to do with the finger wet with her saliva.
 
-“Wipe it on my clothes… No, seems like a waste. But coming right out and licking it, isn’t that a little too advanced even for me…?! Still, if I let this chance slip by…”
+“Wipe it on my clothes… No, seems like a waste. But coming right out and licking it, isn’t that a little too advanced…?! Still, if I let this chance slip by…”
 
 “Oh, sorry. It’s all yucky with spit, isn’t it? Rub, rub, there, all clean.”
 

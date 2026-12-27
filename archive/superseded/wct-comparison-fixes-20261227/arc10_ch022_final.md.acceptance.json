@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:38:43.540272+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch022_jp.md",
+  "source_sha256": "89d673f9cfac9ceb7157dcb0efdfa77bd880a900ab1fc1ddaa8aa9c408b30458",
+  "final_path": "final_chapters/arc_10/arc10_ch022_final.md",
+  "output_sha256": "57f7ccad0258e8ed718ea16a728b3a41c2e4d0af4d03a09f944cfc951b2e6e44",
+  "reference_sha256": "18e8bc3ce59fbc0e4fa3692c4aeae7863c35cdf13d4f0412a8ac55854b4544ac",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch022",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "d984e97ce19f1f8dc9b4925dfd5315887ea12be559aa6c301f0f1d855677cb99",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_d64c8585630e61e3",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-24T00:33:37.434246+00:00",
+      "source_sha256": "89d673f9cfac9ceb7157dcb0efdfa77bd880a900ab1fc1ddaa8aa9c408b30458",
+      "reference_sha256": "1ccc24f9fee5bfa4ca5c482ef66ec44482a113d493a180b62e89b92f9537854c",
+      "output_sha256": "429bc28ef95c085e759f245f3fd78e7fd974a3733257401d30efb6fcc88fb379",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-977c7224",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:38:41.956097+00:00",
+      "source_sha256": "89d673f9cfac9ceb7157dcb0efdfa77bd880a900ab1fc1ddaa8aa9c408b30458",
+      "reference_sha256": "18e8bc3ce59fbc0e4fa3692c4aeae7863c35cdf13d4f0412a8ac55854b4544ac",
+      "draft_sha256": "28af694e972d9cd08ade7bd70cfdab5e4a8d86564e9521865668275e701ce9ff",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "6c949dfbe1a16f947243a64fbab138f6c8759a8530d5546518e6a31a93451542",
+      "report_sha256": "9fe09817a8b86105fc2708b925a0acf067f2a2ddb1b7ddabfe1be85bf555b2f0",
+      "changes_reported": 61,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "28af694e972d9cd08ade7bd70cfdab5e4a8d86564e9521865668275e701ce9ff",
+      "prior_receipt_sha256": "dd4255640c5cdccb17d8d379cbc0cae2f1315c97b27056782e0ddba5ae792a1f",
+      "prior_run": "translations/work/arc10-ch022-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6c949dfbe1a16f947243a64fbab138f6c8759a8530d5546518e6a31a93451542",
+      "output_sha256": "d947017f81f6bddb0d48ad7b3471f10d2d91eaa366211e422ee8bc35fd74777a",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        53,
+        59,
+        84,
+        119,
+        126,
+        181,
+        186
+      ],
+      "findings": [
+        "『剣鬼』 is “Sword Devil”"
+      ],
+      "prior_receipt_sha256": "20958eaf67c8b8d4261d109b31ed051eb207d61b2679e7aeddeb185e911eda69"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "d947017f81f6bddb0d48ad7b3471f10d2d91eaa366211e422ee8bc35fd74777a",
+      "output_sha256": "560dccf397b634158227fdbc3ad23a3fbd7e7f9646be8da2b34dacf757755071",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        107
+      ],
+      "findings": [
+        "ヴォラキア帝国 is Vollachian Empire"
+      ],
+      "prior_receipt_sha256": "637e969a9a242f1fbba52e13479861bd96c44537d5f461c9dcb5db6c7aa2f2cf"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "560dccf397b634158227fdbc3ad23a3fbd7e7f9646be8da2b34dacf757755071",
+      "output_sha256": "57f7ccad0258e8ed718ea16a728b3a41c2e4d0af4d03a09f944cfc951b2e6e44",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        169,
+        252
+      ],
+      "findings": [
+        "\"The entire camp's sole hope of serving as a safety net\" reads as if the camp hoped to serve as the net, when Beatrice is the hope and the net; \"quiet\" is also not in the Japanese.",
+        "The clause \"for someone to heal a burn that even Beatrice's power had barely managed first aid on meant\" is tangled, with a stranded \"on\" running straight into \"meant\", and これだけ (\"this much\") is lost."
+      ],
+      "prior_receipt_sha256": "f0ec594d2a29c09474cb3847f256671daab475f901c6babb2a6c78607c24ae9b"
+    }
+  ]
+}

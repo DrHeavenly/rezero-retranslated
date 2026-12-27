@@ -206,7 +206,7 @@ As they’d established so far, killing Roy in his monolith state required both 
 
 “Moreover, the intruder also slipped past the Prison Tower’s security perimeter to break in. Yin magic, combat strength, and stealth—combining all three is no simple feat.”
 
-“Between all my old grudges, I almost wanna cling to the theory that Olbart-san did it.”
+“Between all the grudges I’ve got, I almost wanna cling to the theory that Olbart-san did it.”
 
 Unfortunately, even the Wicked Elder probably couldn’t satisfy the requirement of being a Yin-magic user.
 

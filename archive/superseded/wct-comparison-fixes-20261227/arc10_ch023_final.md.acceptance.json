@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:38:02.853059+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch023_jp.md",
+  "source_sha256": "58b0880397ba350474a22eea05853e5b997027782b44867630102569fd28ba5c",
+  "final_path": "final_chapters/arc_10/arc10_ch023_final.md",
+  "output_sha256": "afb3f4a4ad646589660a79d269583b81450490c29c071557b36a150d2ab624a1",
+  "reference_sha256": "29335225f37f87765d10813f26fd94ef219e2b4b09917b18b3fcf49afc896e46",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch023",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "53294d25555722f5049e481c9cd0de64bc02be7abfcc7c136097ef29aea6b6bb",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_95e728f520746fa3",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-24T00:32:17.171643+00:00",
+      "source_sha256": "58b0880397ba350474a22eea05853e5b997027782b44867630102569fd28ba5c",
+      "reference_sha256": "56cf89372c3b1549c29365ad6fa83bb8ed9d8375e89954d918a9e94a29088edc",
+      "output_sha256": "16772c1e098b85cb857988fe42ef99e5900e6790572a11f48a0587245a89957a",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-c04e30b3",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:37:55.583165+00:00",
+      "source_sha256": "58b0880397ba350474a22eea05853e5b997027782b44867630102569fd28ba5c",
+      "reference_sha256": "29335225f37f87765d10813f26fd94ef219e2b4b09917b18b3fcf49afc896e46",
+      "draft_sha256": "16772c1e098b85cb857988fe42ef99e5900e6790572a11f48a0587245a89957a",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "a1dc334a8df44de4e0ca83da3ba2f6d86828f90bf8f9eacde0ba9642e0867ee4",
+      "report_sha256": "1bf97cd9e18bb6f03eb9e66e2f14be4375e3ce8498de2952b8f532a5e3c0bda9",
+      "changes_reported": 62,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "16772c1e098b85cb857988fe42ef99e5900e6790572a11f48a0587245a89957a",
+      "prior_receipt_sha256": "12676675d514e5f6910dd2859135f4258cc077524216fa9138fb7faacbb1a48d",
+      "prior_run": "translations/work/arc10-ch023-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a1dc334a8df44de4e0ca83da3ba2f6d86828f90bf8f9eacde0ba9642e0867ee4",
+      "output_sha256": "22f97b2559d88efeb7d31351b29d0cd654bb05563bb7c7de036909e13c22215b",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        244
+      ],
+      "findings": [
+        "訴えかけてくる is directed at Subaru, the viewpoint character, but \"him\" reads as Russell; 下そうとする also means Russell is only about to make the call."
+      ],
+      "prior_receipt_sha256": "21c206587da6b8b8b0af960ff85885bf7bd88362701a6cb5f7b96b6d5d6793ce"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "22f97b2559d88efeb7d31351b29d0cd654bb05563bb7c7de036909e13c22215b",
+      "output_sha256": "dd69988d43fb1e6684d3e16419a035b0a4fff57de06aa4dc311be09436c61652",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        119,
+        138
+      ],
+      "findings": [
+        "\"The merchant caravan disguised by the Six Tongues\" says a real caravan was disguised as something else, whereas the Japanese means the Six Tongues' convoy was posing as a merchant caravan.",
+        "王都どころか contrasts the plain carriages with the capital's standard, but \"never mind merchants in the capital\" reads as if capital merchants used them too, or even more so."
+      ],
+      "prior_receipt_sha256": "76da516b813195471da26755e80409b200f75252063fb44fc0ecac92a3177a79"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "dd69988d43fb1e6684d3e16419a035b0a4fff57de06aa4dc311be09436c61652",
+      "output_sha256": "afb3f4a4ad646589660a79d269583b81450490c29c071557b36a150d2ab624a1",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        81,
+        167
+      ],
+      "findings": [
+        "\"A mass exodus of imperial citizens had evacuated the imperial capital\" makes the exodus itself do the evacuating.",
+        "\"That makes me happier than just me\" is a broken comparison; the Japanese says he is happier with her praying for all of them than for him alone."
+      ],
+      "prior_receipt_sha256": "fa5043a9bc92da55b43bc2e1a112e44f4a2fd9e7e56df293945f948d3c1b297f"
+    }
+  ]
+}

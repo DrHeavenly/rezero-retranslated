@@ -172,7 +172,7 @@ In short, the phenomenon that had hurled Aldebaran and Yae into the sky was beyo
 
 He had never heard of a Divine Protection capable of physically interfering with another person on this scale.
 
-Of course, there were freaks like Reinhard who twisted seemingly trivial Divine Protections into absurdly terrifying combat tools, yet—
+Of course, there were those like Reinhard who mastered seemingly trivial Divine Protections in abnormal ways and turned them into terrifying combat tools, yet—
 
 “—This ain’t that. But if it’s an Authority…”
 

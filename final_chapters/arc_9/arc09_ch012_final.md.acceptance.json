@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch012_jp.md",
   "source_sha256": "dcd52335af9381dd402995bb0476dec15c327dc5b2218bfa993d482e35c8ee00",
   "final_path": "final_chapters/arc_9/arc09_ch012_final.md",
-  "output_sha256": "b6507b25b1c5c1ba7e35ff8552d6159944f87d7cd2afd979b906a8133d2878c6",
+  "output_sha256": "65139223382d032d4745f7a2f77b2bd88ce28961f110d5240b1dc05d7e8acb1d",
   "reference_sha256": "26aa592199c37b0c216888c95575ad0b4cbbaa7eb86e691e664e9850694c5fe2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -129,6 +129,25 @@
         "The Japanese names Garfiel's body (ガーフィールの体のどこか), but \"catching Al on any part of his body\" reads as Al's body and never says who is blinded."
       ],
       "prior_receipt_sha256": "f54fd0da6b762d35baabf399b7003ca28120d00d0b265e32b20a24dee8ad8966"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b6507b25b1c5c1ba7e35ff8552d6159944f87d7cd2afd979b906a8133d2878c6",
+      "output_sha256": "65139223382d032d4745f7a2f77b2bd88ce28961f110d5240b1dc05d7e8acb1d",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        140,
+        143
+      ],
+      "findings": [
+        "wct-comparison-9-12-140",
+        "wct-comparison-9-12-143"
+      ],
+      "prior_receipt_sha256": "9e09defdcef72801adfb565b1ce1ac4376b6112ce1bdebf9f7b02d8644f67d76"
     }
   ]
 }

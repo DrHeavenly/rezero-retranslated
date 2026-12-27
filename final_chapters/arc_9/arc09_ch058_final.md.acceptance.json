@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch058_jp.md",
   "source_sha256": "b99161dfcdfbd08d773ef4f69649791af6b249fec85d27287225bfe0b1f265c5",
   "final_path": "final_chapters/arc_9/arc09_ch058_final.md",
-  "output_sha256": "712b2079ead36433a37c4b9447673874cb6ad8fb079106a6ff370235abddfe0e",
+  "output_sha256": "0798532fe126f5ca7eff9cf4e049ddd74f5b37e5720ef4bcb21c6f7851c4194c",
   "reference_sha256": "1c4c1e8ba2948e52deddf4650bea2bfc4d99bdc86503c43cca96d3e4f1d4206a",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -95,6 +95,25 @@
         "After \"The man... had appeared,\" the unmarked \"he had taken\" and \"he wouldn't die\" read as Reinhard, when it is Aldebaran who takes the blow and does not die."
       ],
       "prior_receipt_sha256": "d9a900879a0ae1425064e1ce58ada89cf88c360408ed42b4e3db771069b00b9d"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "712b2079ead36433a37c4b9447673874cb6ad8fb079106a6ff370235abddfe0e",
+      "output_sha256": "0798532fe126f5ca7eff9cf4e049ddd74f5b37e5720ef4bcb21c6f7851c4194c",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        242,
+        247
+      ],
+      "findings": [
+        "wct-comparison-9-58-242",
+        "wct-comparison-9-58-247"
+      ],
+      "prior_receipt_sha256": "e55230972e1898ef2ec59b0d87271eb3c077fb3b92326c46c71face24dd4ba0f"
     }
   ]
 }

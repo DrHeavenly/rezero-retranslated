@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch012_jp.md",
   "source_sha256": "241b01f02541a27f507451ed94bf1623397f2095aa96343c1b467be359ce4852",
   "final_path": "final_chapters/arc_10/arc10_ch012_final.md",
-  "output_sha256": "0317e07963d8d09e1a8f7c77c72ddee2f5c1b75d58762d746fb45baeae013dc3",
+  "output_sha256": "f647e4b7be1d29dab1663fade4bc0c211ba877e19cb9dbdae0c77a222af2257b",
   "reference_sha256": "62ba14a641843243bdd64fe4dfb671d9bf8ae500268bc558a5b526d3b8f4e83e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -89,6 +89,23 @@
         "\"Caught for words\" is not an English idiom; the expression for 言葉に詰まった is \"stuck for words\" or \"at a loss for words\"."
       ],
       "prior_receipt_sha256": "a4ecf19b7f9abcd4226aa04dd83e29d3ec3e8dcdb1af3c31c91941ee49b9f6db"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0317e07963d8d09e1a8f7c77c72ddee2f5c1b75d58762d746fb45baeae013dc3",
+      "output_sha256": "f647e4b7be1d29dab1663fade4bc0c211ba877e19cb9dbdae0c77a222af2257b",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        165
+      ],
+      "findings": [
+        "wct-comparison-10-12-165"
+      ],
+      "prior_receipt_sha256": "888e73c51f843cfc1f7e106162626fd672e13834d8e6819865b43e077e5751f1"
     }
   ]
 }

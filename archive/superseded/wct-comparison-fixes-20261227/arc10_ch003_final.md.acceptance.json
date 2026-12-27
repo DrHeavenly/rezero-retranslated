@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:25:18.118379+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch003_jp.md",
+  "source_sha256": "afe8f5f6550b0624112669aee9b31e036d04fb9268a6c29a5e5286e147f1da0e",
+  "final_path": "final_chapters/arc_10/arc10_ch003_final.md",
+  "output_sha256": "0a5830e87e5ef943fa30856f453632cd0b34b108c2b3c8057763be2d954ab16e",
+  "reference_sha256": "0988c12bfe6a6fab551a057a5505baa2324bb81827e58d1e547659e6ee3f44fd",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch003",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "73ec5d62638a2eea610cde44d16a18e728721dd9fa0a48b85b72b1c7efccdc98",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_deebc92a5e20d7ad",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T08:23:12.791082+00:00",
+      "source_sha256": "afe8f5f6550b0624112669aee9b31e036d04fb9268a6c29a5e5286e147f1da0e",
+      "reference_sha256": "633a50e4c9563da570420fcbde7af9bb9ab33bdb75f9ef9bcd2185aba8826ec9",
+      "output_sha256": "b07c321b161a4ae98dc8263be40e46e9da422520391f7e0eacb73370d6906ed2",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-30d0b989",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:25:10.325182+00:00",
+      "source_sha256": "afe8f5f6550b0624112669aee9b31e036d04fb9268a6c29a5e5286e147f1da0e",
+      "reference_sha256": "0988c12bfe6a6fab551a057a5505baa2324bb81827e58d1e547659e6ee3f44fd",
+      "draft_sha256": "c29a7621b46dd0c0023c0d80b2c36dca6769281493625b0984fde033d2fe2e28",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "b4c0478fc27113c85649210ec7f540892fe110e48bcafea799ac77cded06e2f4",
+      "report_sha256": "d97186e49d12cb9133b73c4c220dbf0d0297fd9275dd940a3d488fbf215a1269",
+      "changes_reported": 44,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "c29a7621b46dd0c0023c0d80b2c36dca6769281493625b0984fde033d2fe2e28",
+      "prior_receipt_sha256": "5b07d972380b9ae8865508e4c7b0f16171cbf459fbb200ad31202c48c2b04ced",
+      "prior_run": "translations/work/arc10-ch003-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "b4c0478fc27113c85649210ec7f540892fe110e48bcafea799ac77cded06e2f4",
+      "output_sha256": "10f3e1ab351523963b46f0ec154d797f2e5035c93368705c36db80374d5c4426",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        152
+      ],
+      "findings": [
+        "\"her having made the insignia set with a dragon jewel shine, the qualification to participate\" is a garden path, and the trailing appositive is cut off from the insignia it describes."
+      ],
+      "prior_receipt_sha256": "e5f938e01d1f6fc5656bdceff4b99ae22369d2028105641a92d496d46900a78e"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "10f3e1ab351523963b46f0ec154d797f2e5035c93368705c36db80374d5c4426",
+      "output_sha256": "0a5830e87e5ef943fa30856f453632cd0b34b108c2b3c8057763be2d954ab16e",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        253
+      ],
+      "findings": [
+        "\"The instant Felt felt it\" puts the name Felt directly beside the verb \"felt\", which makes the reader stumble, and it blurs 感触を確かめた, her deliberately checking the feel of the object."
+      ],
+      "prior_receipt_sha256": "d8e878b0cdbc25ef1a15d9f7da2e5a8c7d0caa3cc5b381590d62f24341bef373"
+    }
+  ]
+}

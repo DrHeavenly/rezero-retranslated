@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch040_jp.md",
   "source_sha256": "098ea0952be4db8be97c5e1234854ba3abca25729b966c6b15ecf10a59928a7a",
   "final_path": "final_chapters/arc_9/arc09_ch040_final.md",
-  "output_sha256": "4a458e5d17c3867bd5c5c736de55be33789aea7af95eba578193b6cc4ec22366",
+  "output_sha256": "8fbd2d1a32555a07e8caf705a4ab85803b9f53a05b3b902967edcc61fca057f2",
   "reference_sha256": "99df81046b55d65a67a07a1ba82f96787299977ce711f8446de7ef73275dba09",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -130,6 +130,23 @@
         "\"Swallowing the hand he had been dealt\" is a mixed metaphor that suggests eating a hand, where the Japanese says he accepted the preconditions he had been placed under."
       ],
       "prior_receipt_sha256": "05b5a493981ba2c738aefab6535ea3d43cba6a5d1bbe188ed3d9f4dfa1e09972"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "4a458e5d17c3867bd5c5c736de55be33789aea7af95eba578193b6cc4ec22366",
+      "output_sha256": "8fbd2d1a32555a07e8caf705a4ab85803b9f53a05b3b902967edcc61fca057f2",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        87
+      ],
+      "findings": [
+        "wct-comparison-9-40-87"
+      ],
+      "prior_receipt_sha256": "d79056e8d941e58892b5b7ae24e36c357e910ecc34bc9e344e48f6615502fad0"
     }
   ]
 }

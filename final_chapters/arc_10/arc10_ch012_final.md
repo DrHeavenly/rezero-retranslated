@@ -328,7 +328,7 @@ Not on a shout, but right after a single nod, they threw the doors open and burs
 
 The instant they entered, the first thing to strike their eyes inside the plain room was a huge, huge national flag of the Kingdom of Lugunica, hung so as to cover the white wall—two dragons facing each other around a single sword, and it too had been slashed diagonally in half, one side fallen to the floor.
 
-—And there, wrapped in the fallen length of the flag, a single figure—presumably struck by that very same slash—had slumped back against the wall in a pool of blood.
+—And there, as if wrapped in the fallen length of the flag, a single figure—presumably struck by that very same slash—had slumped back against the wall in a pool of blood.
 
 “—Ah.”
 

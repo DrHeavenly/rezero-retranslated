@@ -314,7 +314,7 @@ Heedless of the impatient Garfiel, Beatrice and Emilia seemed to be growing ever
 
 Hands clasped together, on tenterhooks, rejoicing and despairing at every turn on stage, the two had their emotions violently shaken by the bizarre spectacle of Puck clashing against Puck.
 
-On stage, the blond-haired Puck had fallen, and the red-haired Puck was holding off the fluffy Puck advancing on him—a truly desperate crisis—
+On stage, the blond-haired Puck had fallen, and the red-haired Puck was holding back the fluffy Puck, who was making for the fallen one—a truly desperate crisis—
 
 “—The redhead…”
 

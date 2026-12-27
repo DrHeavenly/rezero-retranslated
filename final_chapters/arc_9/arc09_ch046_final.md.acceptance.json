@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch046_jp.md",
   "source_sha256": "b897e506c3591e42bd1e9e400481f3e12c4d173c8ea709081c9299fb075e8c53",
   "final_path": "final_chapters/arc_9/arc09_ch046_final.md",
-  "output_sha256": "caff1cde85f73f7dd475baf7592031c68ca229fd6dec28e2a5957f31191572d9",
+  "output_sha256": "eb72ea4b3ddb04e73b96b1d6fd6aad736883d34e5dc66c6fda957d927bb8f8bb",
   "reference_sha256": "3125e2c2882a41cea136101ffb207c507400145740622547488fb3139108e83d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -176,6 +176,23 @@
         "The bare verbs \"dig up\" and \"carve\" read as commands, which clashes with \"himself\" and leaves the sentence without a subject."
       ],
       "prior_receipt_sha256": "379eca98ee92c34f3ea38527fbc3d9fe83a0a40b6e761be49be3fd703bb8767e"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "caff1cde85f73f7dd475baf7592031c68ca229fd6dec28e2a5957f31191572d9",
+      "output_sha256": "eb72ea4b3ddb04e73b96b1d6fd6aad736883d34e5dc66c6fda957d927bb8f8bb",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        79
+      ],
+      "findings": [
+        "wct-comparison-9-46-79"
+      ],
+      "prior_receipt_sha256": "8cf421825bc3f68bb2729625093b9bc77a119923679fd88a2cd4505028ad20f3"
     }
   ]
 }

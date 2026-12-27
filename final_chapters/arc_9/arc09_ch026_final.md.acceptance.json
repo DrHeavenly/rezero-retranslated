@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch026_jp.md",
   "source_sha256": "d88949651594f47d088a58ea529e596dac535d3987a35804c6e6f8e9127a3ac2",
   "final_path": "final_chapters/arc_9/arc09_ch026_final.md",
-  "output_sha256": "5daabad17cec14e792ab83e095b2cd9fb1aa1e340ee0c2aa23b8001d542c8112",
+  "output_sha256": "3d3a3ab82001f26f88db1a87b755f9a5ad0a12aeda370d013521dc8b1755ddf0",
   "reference_sha256": "3b5ceaf0266e9d94b01f79d938011e673e526dc700426079a778511b6525c667",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -179,6 +179,23 @@
         "The English makes driving the sword through the floor the fourth move, but the fourth move is cutting in while using the already-embedded sword as a decoy, and it also drops that Yae was the one who sent the floor back."
       ],
       "prior_receipt_sha256": "c79ab70ec9e58a61e8dc3f17a7fd4b8d43112812117dfa0c40df9c0e88d0e42d"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "5daabad17cec14e792ab83e095b2cd9fb1aa1e340ee0c2aa23b8001d542c8112",
+      "output_sha256": "3d3a3ab82001f26f88db1a87b755f9a5ad0a12aeda370d013521dc8b1755ddf0",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        15
+      ],
+      "findings": [
+        "wct-comparison-9-26-15"
+      ],
+      "prior_receipt_sha256": "6951f5433c9c2496d3a2a14a3a6a1ccd22b3bb5beb2bc46d65065999c3327dc8"
     }
   ]
 }

@@ -454,17 +454,17 @@ What they asked about was the party’s identity and the purpose of their journe
 
 On that front, sticking to the cover story they had worked out beforehand, Al and Medium were two guards hired to escort Subaru, the young lady of a lower-ranking count’s house, while Taritta occupied the role of Subaru’s personal attendant.
 
-Before departing Guaral, they had gone through some trial and error with Taritta’s wardrobe, changing her out of the Amazonian attire that identified her at a glance as one of the People of Shudraq.
+Before departing Guaral, they had at least gone through some trial and error with Taritta’s wardrobe, changing her out of the Amazonian attire that identified her at a glance as one of the People of Shudraq.
 
 At present, reflecting Subaru’s personal tastes, Taritta was dressed in a butler-style men’s suit, earning rave reviews from Al along the lines of, “My bro is dressing as a woman dressed as a man, and Taritta-chan is a woman dressed as a man… I don’t even know what’s what anymore.”
 
 At any rate, facing Subaru’s party in that setup, the Imperial soldiers manning the checkpoint suspected nothing.
 
-Only when Subaru informed them that their destination was Chaos Flame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among the rank-and-file soldiers as well.
+Only when told that their destination was Chaos Flame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among them as well.
 
 “Can’t say I’d really recommend heading to the Demon City, little miss.”
 
-“Even if you tell me so, Father will scold me terribly if I do not go. Noble though our house may be, we are only of the lower-count rank… I am afraid I cannot afford to be picky.”
+“Even if you tell me so, Father will scold me if I do not go. Noble though our house may be, we are only of the lower-count rank… I am afraid I cannot afford to be picky.”
 
 “Hmm, is that how it is? Well, you seem like you’ve got a good head on your shoulders, miss, so maybe there’s no need to worry.”
 

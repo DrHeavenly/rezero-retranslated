@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch017_jp.md",
   "source_sha256": "f7a0764549764c092b68f0d9151bbc50161ae86c53e942bc42e7016d26a5f858",
   "final_path": "final_chapters/arc_9/arc09_ch017_final.md",
-  "output_sha256": "8429b53a05b5a8eb7be44d2be2e704199e69a48b89233e24fe2d6654e69b37c9",
+  "output_sha256": "64d2890678dd310af9a62647d5c7e1cc77fd37eb823aab8d681c21f7a81bd3f6",
   "reference_sha256": "f0852e4d2d8e372154c6eeeb6d50864afc62bac8511ad48a52f5a20a22d8450c",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -74,6 +74,23 @@
         "帝国 is the Vollachian Empire"
       ],
       "prior_receipt_sha256": "6da1d26cf9aff531c47e11068e31e395c68313b6a09da105920f68951b3b6204"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "8429b53a05b5a8eb7be44d2be2e704199e69a48b89233e24fe2d6654e69b37c9",
+      "output_sha256": "64d2890678dd310af9a62647d5c7e1cc77fd37eb823aab8d681c21f7a81bd3f6",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        69
+      ],
+      "findings": [
+        "wct-comparison-9-17-69"
+      ],
+      "prior_receipt_sha256": "717a5e16c7a2443dff0eb179a05ed3231ed909d3328d8e53320bf6455aba934a"
     }
   ]
 }

@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-22T22:48:42.551121+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch042_jp.md",
+  "source_sha256": "06a09019c1022f2dc93a1da6a3bbf30fe3767a67ea49e5e80a1bafdfda955f52",
+  "final_path": "final_chapters/arc_8/arc08_ch042_final.md",
+  "output_sha256": "abf0942ce7936cb234044416db66a37770fbb2c67acd8dbba96e320c855e4a1a",
+  "reference_sha256": "798d263393bc21d3dd892d2c0d252a7ddaa4bd26a855de3412e8c1f0521e4177",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc08_ch042",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "4ed79399f10ca72d59d13ec24931e3a2d60bc796455586c64d4a6dd31580eca0",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch042-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-16T01:21:06.050877+00:00",
+      "source_sha256": "06a09019c1022f2dc93a1da6a3bbf30fe3767a67ea49e5e80a1bafdfda955f52",
+      "reference_sha256": "7826316672493edbbbeafe9fd5dba66ebb999cf6cec24f68ac868e49e0edac23",
+      "output_sha256": "e78b393fa0cb5549fd993af44845d6665c7a6c9f17d1aa1394968ad803925c05",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-ba50239c",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:47:53.706536+00:00",
+      "source_sha256": "06a09019c1022f2dc93a1da6a3bbf30fe3767a67ea49e5e80a1bafdfda955f52",
+      "reference_sha256": "798d263393bc21d3dd892d2c0d252a7ddaa4bd26a855de3412e8c1f0521e4177",
+      "draft_sha256": "e78b393fa0cb5549fd993af44845d6665c7a6c9f17d1aa1394968ad803925c05",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "3ca562f940d25f69494411ba9f0cf4c2290889460d0c4e3954b02e694e4d1b08",
+      "report_sha256": "44b5e1ac7d5389a9fa409a58d361adc25275a5645377757df267c23ca63aaac2",
+      "changes_reported": 56,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "claude-task-b759c856",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:48:35.667193+00:00",
+      "source_sha256": "06a09019c1022f2dc93a1da6a3bbf30fe3767a67ea49e5e80a1bafdfda955f52",
+      "reference_sha256": "798d263393bc21d3dd892d2c0d252a7ddaa4bd26a855de3412e8c1f0521e4177",
+      "draft_sha256": "e78b393fa0cb5549fd993af44845d6665c7a6c9f17d1aa1394968ad803925c05",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "3ca562f940d25f69494411ba9f0cf4c2290889460d0c4e3954b02e694e4d1b08",
+      "output_sha256": "3ca562f940d25f69494411ba9f0cf4c2290889460d0c4e3954b02e694e4d1b08",
+      "report_sha256": "1b11f844cdaa46e140cddc64f811bb7b055d1c8bcafa21dc9d1e0b10e7374eb2",
+      "changed_blocks": 50,
+      "decisions": {
+        "keep": 50,
+        "amend": 0,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "e78b393fa0cb5549fd993af44845d6665c7a6c9f17d1aa1394968ad803925c05",
+      "prior_receipt_sha256": "26fe206c37f9a6d1c912b33922ecb17f3c90d2f311fb5b5d022729c94430fcc4",
+      "prior_run": "translations/work/arc08-ch042-chat-20261114"
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-wording",
+      "applied_utc": "2026-12-25T18:49:30.631796+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: add the repair mode and do the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "3ca562f940d25f69494411ba9f0cf4c2290889460d0c4e3954b02e694e4d1b08",
+      "output_sha256": "0625bc754265c971cf00fc95cb1d56e409e40570eae3a59db2b475bbcc02f32f",
+      "edits_sha256": "154b5f0f3e337438a4680d30a9426c0a989c12b53a914b9e0ccd7a9243448604",
+      "blocks": [
+        30,
+        39,
+        52,
+        56,
+        57,
+        64,
+        89,
+        101,
+        114,
+        146,
+        164,
+        174,
+        196,
+        201
+      ],
+      "findings": [
+        "space before a dash that opens a sentence",
+        "要・X is “X required.”"
+      ],
+      "prior_receipt_sha256": "eea6f791957824ac3e002e139ca8e5b599f1b0311c5de6f7cfa66da2c67b3c39"
+    },
+    {
+      "run": "R-20261225-consistency",
+      "applied_utc": "2026-12-25T19:15:55.733313+00:00",
+      "agent": "claude-opus-5-6 (coordinator); findings by claude-haiku-5-5",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "0625bc754265c971cf00fc95cb1d56e409e40570eae3a59db2b475bbcc02f32f",
+      "output_sha256": "47fb66334560d5cf3f8bfc0ff1639e70b4bc7582209103896af2b309cc089617",
+      "edits_sha256": "c891e02e177cdb8ffac7b800c191d64cd33b3433031f26631c80ca79c9829e8f",
+      "blocks": [
+        167
+      ],
+      "findings": [
+        "one-off term fix"
+      ],
+      "prior_receipt_sha256": "cac081ec7af523bab303e75d8353a4df316e4ca9247c5d534f81a876b5c0366c"
+    },
+    {
+      "run": "R-20261225-consistency-2",
+      "applied_utc": "2026-12-25T19:16:43.923285+00:00",
+      "agent": "claude-opus-5-6 (coordinator)",
+      "authorization": "Owner request, 2026-12-25: try the consistency check and a fresh review of the repairs",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "47fb66334560d5cf3f8bfc0ff1639e70b4bc7582209103896af2b309cc089617",
+      "output_sha256": "1c7b824b457a2ef7fc951185ed97d247d047574d9fdd0e9e7d8314bb45530725",
+      "edits_sha256": "e9f521d9765d0ebffc1bd09a11364fee23da273ecc1c80488d7594d263314f45",
+      "blocks": [
+        196
+      ],
+      "findings": [
+        "repeated line now matches its other occurrence"
+      ],
+      "prior_receipt_sha256": "64d258ee5bd2f64424e66502704dac475e5cff630eba1e079941d774a508cd2b"
+    },
+    {
+      "run": "R-20261225-consistency-4",
+      "applied_utc": "2026-12-25T19:38:08.355559+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: check the rest of the common terms",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1c7b824b457a2ef7fc951185ed97d247d047574d9fdd0e9e7d8314bb45530725",
+      "output_sha256": "fe9b5af2e9340a2da4a14636e5ba1467a8d9117b44b66ac58127e2ac73ec49c5",
+      "edits_sha256": "04f81b2140c3394e73b940939fde4f298b461930c576a91c7d124f57dfc0194b",
+      "blocks": [
+        180,
+        201
+      ],
+      "findings": [
+        "頂点 (star wall) is apex",
+        "領域再展開 matches Arc 9"
+      ],
+      "prior_receipt_sha256": "96c3a48bbfad3e6e906996d189e3c64682ac7f72846a7229a7531f0b3ee816a9"
+    },
+    {
+      "run": "R-20261225-haiku-scan-4",
+      "applied_utc": "2026-12-26T04:37:10.583779+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "fe9b5af2e9340a2da4a14636e5ba1467a8d9117b44b66ac58127e2ac73ec49c5",
+      "output_sha256": "abf0942ce7936cb234044416db66a37770fbb2c67acd8dbba96e320c855e4a1a",
+      "edits_sha256": "6b226fb1be093566d5cc82834a7c0893c719eb0048f3ca2c3bdbf725017b0718",
+      "blocks": [
+        42,
+        187
+      ],
+      "findings": [
+        "\"Did it stave it off?\" uses two \"it\"s with different referents, the first with no antecedent, so the reader stumbles; the Japanese just asks whether the boredom was staved off.",
+        "そう答えた marks the preceding line as Cecilus's answer to Al's reproach, but \"Al spoke reproachfully, only for Cecilus to answer\" drops そう and reads as a new exchange after that line."
+      ],
+      "prior_receipt_sha256": "c85d64a0b335e0da6b81c606cb7a437d104da1dd8dba7bc5504c8909aa8e7185"
+    }
+  ]
+}

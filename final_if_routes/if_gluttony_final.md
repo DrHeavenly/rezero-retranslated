@@ -574,7 +574,7 @@ Seeing Subaru floundering in that state of mind, the young man knit his shapely 
 
 “The way you say ‘that Otto,’ you’d think he had nothing to do with you.”
 
-The young man—Regin—smiled wryly at the odd phrasing as Subaru clapped his hands in sudden understanding. Unfortunately the sight of Regin rang no bells, but Otto he knew by sight.
+Smiling wryly at his own odd phrasing, Subaru clapped his hands in sudden understanding before the young man—Regin. Unfortunately the sight of Regin rang no bells, but Otto he knew by sight.
 
 Now that he mentioned it, sure enough, Regin and Otto shared a good many features. He could have little doubt they were brothers, or that Regin was an acquaintance of Subaru’s.
 

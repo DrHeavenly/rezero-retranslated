@@ -138,9 +138,9 @@ No one besides Subaru could use the cell phone. Thus, if it shone in the hands o
 
 “You seem to understand him well.”
 
-In an equal negotiation, Subaru had made Russell believe in the cell phone’s value without telling a lie. Crusch had been present at that meeting, and her Divine Protection of Wind Indication would vouch for that—yet, as Beatrice said, whether Subaru felt guilty about it was another matter entirely.
+In an equal negotiation, Subaru had made Russell believe in the cell phone’s value without telling a lie. Crusch had been present at that meeting, and her Divine Protection of Wind Indication would vouch for that—yet, as Beatrice said, the guilt Subaru felt about it was another matter entirely.
 
-Even so, he’d never imagined that his cell phone, reunited with him out of nowhere, would end up vouching for his identity. He wanted to leave it at that, but this still didn’t mean the problem was solved.
+Even so, he’d never imagined that his cell phone, reunited with him out of nowhere, would end up vouching for his identity. That was what he would have liked to say, but this still didn’t mean the problem was solved.
 
 “I don’t wanna say this, but all that just proved is that the me from that negotiation and the me right now are the same person. What if, before that, I was, I was… I was the Witch—the Witch Cult—”
 

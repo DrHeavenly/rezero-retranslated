@@ -182,7 +182,7 @@ The name he spoke next was that of the devoted First Knight who, so far as Wilhe
 
 “————”
 
-The sole reason Wilhelm was keeping their guests, Filore and Marcos, waiting right now was none other than Ferris. Leaving Wilhelm and the others behind in the stagnant hush of the parlor, Ferris was in Crusch’s bedchamber, spending time alone with her.
+It was for none other than Ferris’s sake that Wilhelm was keeping their guests, Filore and Marcos, waiting right now. While time dragged for Wilhelm and the others in the parlor, Ferris was in Crusch’s bedchamber, spending time alone with her.
 
 How agonizing, how grueling those moments must be—Wilhelm ground his teeth at the thought.
 

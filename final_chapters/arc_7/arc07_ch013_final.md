@@ -92,7 +92,7 @@ On top of that, Subaru had been separated from her, leaving Rem still in the han
 
 Bolting upright and about to dash off in search of Rem on pure momentum, Subaru caught his breath at the hard voice tossed at him from the side.
 
-He had apparently been laid in a bed every bit as crude as the ceiling overhead, and now that he was sitting up, his gaze met a pair of blue eyes staring flatly at him from right beside it.
+He had apparently been laid in a bed every bit as crude as the ceiling overhead, and now that he was sitting up, his gaze met a pair of blue eyes regarding him with half-lidded displeasure from right beside him.
 
 It was a girl with neatly cropped short blue hair, narrowing her lovely eyes sternly as she looked at Subaru.
 

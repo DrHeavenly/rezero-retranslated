@@ -136,7 +136,7 @@ Partly because it was his rendezvous point with his allies, and partly because h
 
 After all, only a dozen-odd kilometers away, the greatest battle on earth was taking place.
 
-Reinhard would fight with everything he had to stop the Witch of Envy whom Aldebaran’s scheme had lured out. Even so, there was no guarantee the fallout would stay confined to the sea of sand. Nobody could stay calm with the sky flashing nonstop like that anyway, and evacuation was a must.
+Reinhard would fight with everything he had to stop the Witch of Envy whom Aldebaran’s scheme had lured out. Even so, there was no guarantee the fallout would stay confined to the sea of sand. Nobody could stay calm with the sky flashing nonstop like that, but evacuation was a must all the same.
 
 And the seven-day deadline Aldebaran had set was not unrelated to that battle. —If anything, the two were closely tied.
 

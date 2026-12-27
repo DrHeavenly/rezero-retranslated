@@ -26,7 +26,7 @@ Not that she was soft enough to let up over that. The moment she saw her surpris
 
 And contrary to how cute those little hands looked, it was a terrifying blow clad in the *Flow Method*—one that would punch through his flank, slip between his ribs, and tear his heart apart on the spot.
 
-A lethal strike that meant almost certain instant death—but almost instant death was almost instant death. It wasn’t instant death.
+A lethal strike that made almost instant death inescapable—but almost instant death was almost instant death. It wasn’t instant death.
 
 However brief, unbearable agony would still hit him. So—
 

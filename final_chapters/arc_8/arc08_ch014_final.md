@@ -548,7 +548,7 @@ The one who cut in was neither Subaru nor Emilia. It was Abel.
 
 At the emperor’s interruption, Otto’s gaze sharpened. He turned around and fixed the emperor with a glare that, unlike Subaru’s casual banter, was genuinely disrespectful.
 
-“If there were a benefit, yes. Precisely what do you intend to do? Allow me to say upfront that no amount of reward could possibly make this worth the risk…”
+“If there were a benefit, yes. Precisely what do you intend to do? Allow me to say upfront that even if you offered me some kind of reward, I could hardly call it worth my while…”
 
 “—I shall formally request cooperation from a Royal Selection candidate of the Kingdom of Lugunica.”
 

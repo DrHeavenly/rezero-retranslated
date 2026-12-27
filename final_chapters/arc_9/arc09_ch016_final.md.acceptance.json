@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch016_jp.md",
   "source_sha256": "81fbd8483665b1ad3782984c09959a5b1be2871e470aaa18e7a27be6cebda5b0",
   "final_path": "final_chapters/arc_9/arc09_ch016_final.md",
-  "output_sha256": "c551fcfa33f66a36297cca0e37b61d6b4ca35fb687fb0060eafea53f995ca2c0",
+  "output_sha256": "50f320562972dc54d8428a0ba7d56a20d4777865653bcfb19d55b7f634392e97",
   "reference_sha256": "2d1e227ec872aaf611d14b94320e29df36cb205188a5e79fe6acada1d0ae3e39",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -134,6 +134,23 @@
         "掴まれた手首を外す means he freed his wrist, but \"pried the fingers off\" implies a second hand, and Aldebaran has only one arm (he says so in paragraph 268)."
       ],
       "prior_receipt_sha256": "17d6f870e0caa4627488ab4dce9a38180ec95cf1159c22902d721883b4fc8c13"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c551fcfa33f66a36297cca0e37b61d6b4ca35fb687fb0060eafea53f995ca2c0",
+      "output_sha256": "50f320562972dc54d8428a0ba7d56a20d4777865653bcfb19d55b7f634392e97",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        26
+      ],
+      "findings": [
+        "wct-comparison-9-16-26"
+      ],
+      "prior_receipt_sha256": "551413584f1c2b112b38941e231794fb706553b85a2ffed89a21e7388802bad1"
     }
   ]
 }

@@ -124,7 +124,7 @@ After a fraction of a second’s hesitation, Louis nodded with a bright lift in 
 
 That reaction, too, was proof that she properly understood what Subaru and the people around her were saying. Rem’s eyes darted nervously as she peered at Louis’s profile.
 
-Hoping to find the feelings she wished for there, Rem would surely have used the slightest sign of reluctance from Louis as an excuse to cut the conversation short.
+Hoping to find the feelings she wished for there, Rem would likely have used the slightest sign of reluctance from Louis as an excuse to cut the conversation short.
 
 Yet in Louis’s profile, she could find no excuse to do so.
 

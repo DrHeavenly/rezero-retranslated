@@ -334,15 +334,15 @@ It was for Priscilla’s sake, and no one else’s, that Yorna had challenged su
 
 “With my Yang Sword, there would be no need to court such peril as Mother does.”
 
-Cutting what it wished to cut and burning what it wished to burn was the very essence of the “Yang Sword.”
+Cutting what one wished to cut and burning what one wished to burn was the very essence of the “Yang Sword.”
 
 With the white flames unleashed when its true power was drawn forth, Priscilla could make her slash strike home even against Arakiya, bypassing the trait that let her turn every natural phenomenon to her side.
 
-She could land her blows upon her opponent while keeping the protection of the *Soul Marriage Art* intact.
+She could land her blows upon her opponent while keeping the effect of the *Soul Marriage Art* intact.
 
 That was precisely what she had done when she and Arakiya had reunited after nearly ten years, yet under these circumstances, Priscilla could never have entertained the thought of showing that same restraint.
 
-Which was why Yorna had rapped Priscilla on the head and gone out ahead to fight like that.
+Which was why Yorna had rapped Priscilla on the head and was now fighting out in front like that.
 
 “To think she would strike my head…”
 

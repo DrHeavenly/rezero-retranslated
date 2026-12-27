@@ -646,15 +646,15 @@ Then she stepped up to the bedside and gently clasped Subaru’s hand in both of
 
 “————”
 
-“Please trust us. With Duchess Karsten’s strength and Natsuki Subaru-san with us, I know we won’t lose. Please…”
+“Please trust us. With Duchess Karsten’s strength and Natsuki Subaru-san with us, I’m sure we won’t lose. Please…”
 
 Earnestly, her eyes wavering as though she might burst into tears at any moment, White Sheep pleaded with Subaru.
 
-It was pretty words, idealism—nothing more than the same ready-made conclusion Subaru had already repeated to himself ten times, a hundred times, trying to talk himself into accepting it. —And yet, for some reason, hearing it from White Sheep’s lips moved his heart.
+It was pretty words, idealism—nothing more than the sort of ready-made conclusion Subaru had already repeated to himself ten times, a hundred times, trying to talk himself into accepting it. —And yet, for some reason, hearing it from White Sheep’s lips moved his heart.
 
 “—Russell-san, what about Emilia and the others in the castle?”
 
-“The enemy, too, will likely refrain from laying hands on the Royal Selection candidates. They may be deprived of their freedom, yet their personal safety will not be violated. I have collaborators keeping watch over them.”
+“The enemy, too, will likely refrain from laying hands on the Royal Selection candidates. They may be subjected to restrictions, yet their personal safety will not be violated. I have collaborators keeping watch over them.”
 
 Taking a deep breath in and letting it out, Subaru asked, and Russell answered.
 

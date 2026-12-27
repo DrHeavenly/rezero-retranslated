@@ -500,11 +500,11 @@ A beat behind that confident gait, Subaru called out to him with an “Al.”
 
 “Come on, let’s hustle. Hey, we’ll have plenty of chances to talk later.”
 
-Looking back over his shoulder as he said that, Al shrugged and mimed breaking into a light jog. Urged on by that gesture, Subaru reluctantly tucked his lingering questions away for now.
+Looking back over his shoulder as he said that, Al shrugged and mimed breaking into a light jog. Urged on by that gesture, Subaru reluctantly tucked his lingering concerns away for now.
 
 He did not know how far he ought to take Al’s words just now at face value.
 
-Even so, Al had come right out and said, “I’ll back you up,” and that went a long way toward getting Subaru to face forward again.
+Even so, Al had come right out and said, “I’ll back you up,” and that went no small way toward getting Subaru to face forward again.
 
 Even if he had to force himself to do it, Subaru had to face forward.
 

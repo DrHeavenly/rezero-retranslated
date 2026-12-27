@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch031_jp.md",
   "source_sha256": "1ec233f947e1d18e8c219672602a3706e553ba3ac1aeb0ffa9463b2897595c2d",
   "final_path": "final_chapters/arc_9/arc09_ch031_final.md",
-  "output_sha256": "a37f021d6ab76c1f2ed02114b333b1b00d797eeaa935ff35daf11792c51b9f8f",
+  "output_sha256": "bc9dd109ac2b2f42da3b2d890ae9e6a7ef43c0ccf0eecc384786b813448cafc1",
   "reference_sha256": "7de7088ea5eab516022b1a482165f46aaa6befb3e5491cd8a735c63495a178da",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -146,6 +146,23 @@
         "“murmured that at Aldebaran having rejoined them” is a stumbling construction, with “that at” colliding and an unwieldy gerund phrase after it."
       ],
       "prior_receipt_sha256": "49fc752124e6fdb609e73499089e082494b93e162f99716acf8f9c05be0b5e9d"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "a37f021d6ab76c1f2ed02114b333b1b00d797eeaa935ff35daf11792c51b9f8f",
+      "output_sha256": "bc9dd109ac2b2f42da3b2d890ae9e6a7ef43c0ccf0eecc384786b813448cafc1",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        75
+      ],
+      "findings": [
+        "wct-comparison-9-31-75"
+      ],
+      "prior_receipt_sha256": "3eb36adbc9c93845631d18d8f688531ff51f85a868a121a797e4d29775802c53"
     }
   ]
 }

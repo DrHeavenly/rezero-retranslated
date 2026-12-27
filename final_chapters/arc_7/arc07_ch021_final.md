@@ -50,7 +50,7 @@ Such was that formidably ordinary general who went by a name like Woman-Lover, Z
 
 From the very start, Zikr had sensed that something smelled fishy about this expedition.
 
-The imperial army held exercises around the Buddheim Jungle in the east of the Empire every year, but this year the date had been moved up. Then there was the purpose of the expedition, which only a few officers, Zikr among them, had been told about—negotiations with the People of Shudraq.
+The imperial army held exercises around the Buddheim Jungle in the east of the Empire every year, but this year the date had been moved up. Then there was the purpose of the expedition, which only some of the officers, Zikr among them, had been told about—negotiations with the People of Shudraq.
 
 “The People of Shudraq who dwell hidden inside Buddheim…”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch022_jp.md",
   "source_sha256": "89d673f9cfac9ceb7157dcb0efdfa77bd880a900ab1fc1ddaa8aa9c408b30458",
   "final_path": "final_chapters/arc_10/arc10_ch022_final.md",
-  "output_sha256": "57f7ccad0258e8ed718ea16a728b3a41c2e4d0af4d03a09f944cfc951b2e6e44",
+  "output_sha256": "ed55493eca83a3f30ba435b0b6906dae87abb1adf39b6491884d84f50cd695e3",
   "reference_sha256": "18e8bc3ce59fbc0e4fa3692c4aeae7863c35cdf13d4f0412a8ac55854b4544ac",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -114,6 +114,27 @@
         "The clause \"for someone to heal a burn that even Beatrice's power had barely managed first aid on meant\" is tangled, with a stranded \"on\" running straight into \"meant\", and これだけ (\"this much\") is lost."
       ],
       "prior_receipt_sha256": "f0ec594d2a29c09474cb3847f256671daab475f901c6babb2a6c78607c24ae9b"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "57f7ccad0258e8ed718ea16a728b3a41c2e4d0af4d03a09f944cfc951b2e6e44",
+      "output_sha256": "ed55493eca83a3f30ba435b0b6906dae87abb1adf39b6491884d84f50cd695e3",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        324,
+        326,
+        328
+      ],
+      "findings": [
+        "wct-comparison-10-22-324",
+        "wct-comparison-10-22-326",
+        "wct-comparison-10-22-328"
+      ],
+      "prior_receipt_sha256": "b4cc2e98f252ddc083e614bcc31364bd59ada68f218422b4bafc6a0586128647"
     }
   ]
 }

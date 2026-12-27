@@ -1,0 +1,1014 @@
+{
+ "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+ "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+ "edits": [
+  {
+   "final": "final_chapters/arc_7/arc07_ch051_final.md",
+   "block": 145,
+   "findings": [
+    "wct-comparison-7-51-145"
+   ],
+   "before": "He had changed it to the plural “our” because this proposal to make peace required Yorna’s cooperation. If Yorna insisted that she wouldn’t forgive Olbart for luring Tanza into his scheme, the proposal Subaru had thought up as hard as he could would go to waste too.",
+   "after": "He had changed it to the plural “our” because this proposal to make peace required Yorna’s cooperation. If Yorna came out and said she wouldn’t forgive Olbart for luring Tanza into his scheme, the proposal Subaru had thought up as hard as he could would go to waste too."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch082_final.md",
+   "block": 83,
+   "findings": [
+    "wct-comparison-7-82-83"
+   ],
+   "before": "“You call that settling things amicably, yet that only applies inside this room. Follow your invitation through and it amounts to an invitation to join a civil war. His Excellency the Emperor has confirmed my right to my lands, so what could I possibly gain by stirring up trouble for its own sake—”",
+   "after": "“You call that settling things amicably, yet that only applies here. Follow your invitation through and it amounts to an invitation to join a civil war. His Excellency the Emperor has confirmed my right to my lands, so what could I possibly gain by stirring up needless trouble—”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch013_final.md",
+   "block": 47,
+   "findings": [
+    "wct-comparison-7-13-47"
+   ],
+   "before": "He had apparently been laid in a bed every bit as crude as the ceiling overhead, and now that he was sitting up, his gaze met a pair of blue eyes staring flatly at him from right beside it.",
+   "after": "He had apparently been laid in a bed every bit as crude as the ceiling overhead, and now that he was sitting up, his gaze met a pair of blue eyes regarding him with half-lidded displeasure from right beside him."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch085_final.md",
+   "block": 22,
+   "findings": [
+    "wct-comparison-7-85-22"
+   ],
+   "before": "Even as she voiced the possibility that he hadn’t been of any use at all, Rem had to admit to herself that her own words lacked conviction. The only way Subaru would ever be completely useless was if all his words and actions were suppressed.",
+   "after": "Even as she voiced the possibility that he hadn’t been of any use at all, Rem had to admit that even she didn’t find it convincing. The only way he could have been of no use was if his every word and action had been suppressed."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch020_final.md",
+   "block": 12,
+   "findings": [
+    "wct-comparison-7-20-12"
+   ],
+   "before": "Beside a breathless Subaru, it was Rem who murmured that question in a quiet voice.",
+   "after": "It was Rem, beside Subaru as he held his breath, who murmured that question in a quiet voice."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch020_final.md",
+   "block": 13,
+   "findings": [
+    "wct-comparison-7-20-13"
+   ],
+   "before": "Sitting neatly with her legs folded to the side, Rem fixed her pale-blue eyes steadily on Abel—less a glare than a searching, probing look.",
+   "after": "Sitting with her legs folded to the side, Rem fixed her pale-blue eyes steadily on Abel—less a glare than a searching, probing look."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch020_final.md",
+   "block": 16,
+   "findings": [
+    "wct-comparison-7-20-16"
+   ],
+   "before": "“Even supposing you manage to slip inside, there appeared to be a great many imperial soldiers stationed within the city. Even if you bypass the checkpoint at the gate, I believe there are simply too many enemies inside.”",
+   "after": "“Even supposing you manage to slip inside, there appeared to be a great many imperial soldiers in the city. Even if you bypass the checkpoint at the gate, I believe there are simply too many enemies inside.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch021_final.md",
+   "block": 26,
+   "findings": [
+    "wct-comparison-7-21-26"
+   ],
+   "before": "The imperial army held exercises around the Buddheim Jungle in the east of the Empire every year, but this year the date had been moved up. Then there was the purpose of the expedition, which only a few officers, Zikr among them, had been told about—negotiations with the People of Shudraq.",
+   "after": "The imperial army held exercises around the Buddheim Jungle in the east of the Empire every year, but this year the date had been moved up. Then there was the purpose of the expedition, which only some of the officers, Zikr among them, had been told about—negotiations with the People of Shudraq."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch034_final.md",
+   "block": 228,
+   "findings": [
+    "wct-comparison-7-34-228"
+   ],
+   "before": "Before departing Guaral, they had gone through some trial and error with Taritta’s wardrobe, changing her out of the Amazonian attire that identified her at a glance as one of the People of Shudraq.",
+   "after": "Before departing Guaral, they had at least gone through some trial and error with Taritta’s wardrobe, changing her out of the Amazonian attire that identified her at a glance as one of the People of Shudraq."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch034_final.md",
+   "block": 231,
+   "findings": [
+    "wct-comparison-7-34-231"
+   ],
+   "before": "Only when Subaru informed them that their destination was Chaos Flame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among the rank-and-file soldiers as well.",
+   "after": "Only when told that their destination was Chaos Flame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among them as well."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch034_final.md",
+   "block": 233,
+   "findings": [
+    "wct-comparison-7-34-233"
+   ],
+   "before": "“Even if you tell me so, Father will scold me terribly if I do not go. Noble though our house may be, we are only of the lower-count rank… I am afraid I cannot afford to be picky.”",
+   "after": "“Even if you tell me so, Father will scold me if I do not go. Noble though our house may be, we are only of the lower-count rank… I am afraid I cannot afford to be picky.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch031_final.md",
+   "block": 251,
+   "findings": [
+    "wct-comparison-7-31-251"
+   ],
+   "before": "Looking back over his shoulder as he said that, Al shrugged and mimed breaking into a light jog. Urged on by that gesture, Subaru reluctantly tucked his lingering questions away for now.",
+   "after": "Looking back over his shoulder as he said that, Al shrugged and mimed breaking into a light jog. Urged on by that gesture, Subaru reluctantly tucked his lingering concerns away for now."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch031_final.md",
+   "block": 253,
+   "findings": [
+    "wct-comparison-7-31-253"
+   ],
+   "before": "Even so, Al had come right out and said, “I’ll back you up,” and that went a long way toward getting Subaru to face forward again.",
+   "after": "Even so, Al had come right out and said, “I’ll back you up,” and that went no small way toward getting Subaru to face forward again."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch030_final.md",
+   "block": 186,
+   "findings": [
+    "wct-comparison-7-30-186"
+   ],
+   "before": "Arakiya’s intrusion had left scores of people wounded, and her being snatched back had cost several city guards their lives as well. Though no one in their immediate circle had died, how could anyone look at Mizelda’s missing leg and call this *bloodless*?",
+   "after": "Arakiya’s intrusion had left a great many people wounded, and her being snatched back had cost several city guards their lives as well. Though none of their own had died, how could anyone look at Mizelda’s missing leg and call this *bloodless*?"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch083_final.md",
+   "block": 207,
+   "findings": [
+    "wct-comparison-7-83-207"
+   ],
+   "before": "The outbreak of full-scale civil war, and the fires of rebellion spreading across every region.",
+   "after": "The outbreak of full-scale civil war, and the fires of rebellion spreading across the land."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 140,
+   "findings": [
+    "wct-comparison-7-4-140"
+   ],
+   "before": "Evidently, in order to get a clean shot at Subaru and Rem, the Hunter had started clearing away the obstacles blocking their line of fire. They had already deduced that Subaru’s side had no ranged attacks to answer with.",
+   "after": "Evidently, in order to get a clean shot at Subaru and Rem, the Hunter had begun by making it a priority to clear the line of fire. They had already deduced that Subaru’s side had no ranged attacks to answer with."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch004_final.md",
+   "block": 141,
+   "findings": [
+    "wct-comparison-7-4-141"
+   ],
+   "before": "“Normally, once a sniper’s presence gets discovered, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I can prove ’em wrong.”",
+   "after": "“Normally, once a sniper’s presence gets discovered, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I’ve got any comeback.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch033_final.md",
+   "block": 275,
+   "findings": [
+    "wct-comparison-7-33-275"
+   ],
+   "before": "Leaning on her cane, Rem narrowed her eyes at the tracks left behind by the carriage now out of sight.",
+   "after": "Leaning on her cane, Rem narrowed her eyes at the path taken by the carriage now out of sight."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch033_final.md",
+   "block": 278,
+   "findings": [
+    "wct-comparison-7-33-278"
+   ],
+   "before": "“Have that lot departed? Once those clamorous fools are gone, the air in this city should become somewhat more breathable. Though whether they bring back good tidings or Abel’s severed head remains to be seen.”",
+   "after": "“Have that lot departed? Once those clamorous folk are gone, the air in this city should become somewhat more breathable. Though whether they bring back good tidings or Abel’s severed head remains to be seen.”"
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch084_final.md",
+   "block": 31,
+   "findings": [
+    "wct-comparison-7-84-31"
+   ],
+   "before": "At once the tension filling the throne room seemed about to ease, only to grow heavier instead of drawing tighter, clamping down on the hearts of the assembled officers.",
+   "after": "At once the tension filling the throne room seemed about to ease, only to grow heavier instead of drawing tighter, clamping down on the hearts of the assembled officers and men."
+  },
+  {
+   "final": "final_chapters/arc_7/arc07_ch084_final.md",
+   "block": 32,
+   "findings": [
+    "wct-comparison-7-84-32"
+   ],
+   "before": "Narrowing his slender dark eyes, Vincent gazed down at Berstetz, who maintained the vassal’s salute of palm pressed to fist before his chest,",
+   "after": "Narrowing his slender dark eyes, Vincent gazed at Berstetz, who maintained the vassal’s salute of palm pressed to fist before his chest,"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch033_final.md",
+   "block": 14,
+   "findings": [
+    "wct-comparison-8-33-14"
+   ],
+   "before": "The band of lawless gladiators had taken the new name of the Pleiades Battalion, organized with Natsuki Schwarz as its figurehead and Gustav serving as strategist. And it was this Idra whom Gustav, as strategist, had chosen to assist him with tasks other than brawling.",
+   "after": "The band of lawless gladiators had taken the new name of the Pleiades Battalion, organized with Natsuki Schwarz as its leader and Gustav serving as strategist. And it was this Idra whom Gustav, as strategist, had chosen to assist him with tasks other than brawling."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch023_final.md",
+   "block": 63,
+   "findings": [
+    "wct-comparison-8-23-63"
+   ],
+   "before": "Hoping to find the feelings she wished for there, Rem would surely have used the slightest sign of reluctance from Louis as an excuse to cut the conversation short.",
+   "after": "Hoping to find the feelings she wished for there, Rem would likely have used the slightest sign of reluctance from Louis as an excuse to cut the conversation short."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch045_final.md",
+   "block": 161,
+   "findings": [
+    "wct-comparison-8-45-161"
+   ],
+   "before": "Emitting a low, deep, eerie sound like wind howling through a cavern, a grotesque aberration dragged its body sluggishly forward through the imperial capital. It might once have possessed a human shape, yet the number and form of its limbs were far removed from anything natural—looking like the embodiment of innocence and disorder alike, as though a young child had scribbled wildly with a brush to draw a parent for the very first time.",
+   "after": "Emitting a low sound like wind howling through a deep, eerie cavern, a grotesque aberration dragged its body sluggishly forward through the imperial capital. It might once have possessed a human shape, yet the number and form of its limbs were far removed from what they should have been—looking like the embodiment of innocence and disorder alike, as though a young child had scribbled wildly with a brush to draw a parent for the very first time."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch045_final.md",
+   "block": 163,
+   "findings": [
+    "wct-comparison-8-45-163"
+   ],
+   "before": "Even the thickness of its torso was wildly uneven across its chest, belly, and shoulders, yet in the part that seemed to serve as its head, there was only a single large golden eye—",
+   "after": "Even the thickness of its torso was wildly uneven across its chest, belly, and shoulders, yet the part that seemed to serve as its head, and only that part, bore a single large golden eye—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch003_final.md",
+   "block": 56,
+   "findings": [
+    "wct-comparison-8-3-56"
+   ],
+   "before": "From their first meeting through everything that followed, Subaru had nothing remotely resembling fond memories of Todd, yet aside from his borderline-mad caution and utter ruthlessness, one thing had stuck in Subaru’s mind: all his talk about a *fiancée*.",
+   "after": "From their first meeting through everything that followed, Subaru had nothing remotely resembling fond memories of Todd, yet aside from his maniacal caution and utter ruthlessness, one thing had stuck in Subaru’s mind: all his talk about a *fiancée*."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch042_final.md",
+   "block": 103,
+   "findings": [
+    "wct-comparison-8-42-103"
+   ],
+   "before": "In that reaction, Priscilla unmistakably sensed the pulse of life within the child—the presence of emotion. Something the child had almost certainly never possessed before.",
+   "after": "In that reaction, Priscilla unmistakably sensed the pulse of life within the child—the presence of emotion. Something the child had most likely never possessed before."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch042_final.md",
+   "block": 106,
+   "findings": [
+    "wct-comparison-8-42-106"
+   ],
+   "before": "That she possessed the qualification to become a corpse soldier—a reason to pour a soul back into a vessel of clay and cling to this mortal world.",
+   "after": "That she possessed the qualification to become a corpse soldier, and a reason to pour a soul back into a vessel of clay and cling to this mortal world."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch009_final.md",
+   "block": 168,
+   "findings": [
+    "wct-comparison-8-9-168"
+   ],
+   "before": "Cutting what it wished to cut and burning what it wished to burn was the very essence of the “Yang Sword.”",
+   "after": "Cutting what one wished to cut and burning what one wished to burn was the very essence of the “Yang Sword.”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch009_final.md",
+   "block": 170,
+   "findings": [
+    "wct-comparison-8-9-170"
+   ],
+   "before": "She could land her blows upon her opponent while keeping the protection of the *Soul Marriage Art* intact.",
+   "after": "She could land her blows upon her opponent while keeping the effect of the *Soul Marriage Art* intact."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch009_final.md",
+   "block": 172,
+   "findings": [
+    "wct-comparison-8-9-172"
+   ],
+   "before": "Which was why Yorna had rapped Priscilla on the head and gone out ahead to fight like that.",
+   "after": "Which was why Yorna had rapped Priscilla on the head and was now fighting out in front like that."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch054_final.md",
+   "block": 158,
+   "findings": [
+    "wct-comparison-8-54-158"
+   ],
+   "before": "On stage, the blond-haired Puck had fallen, and the red-haired Puck was holding off the fluffy Puck advancing on him—a truly desperate crisis—",
+   "after": "On stage, the blond-haired Puck had fallen, and the red-haired Puck was holding back the fluffy Puck, who was making for the fallen one—a truly desperate crisis—"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch014_final.md",
+   "block": 275,
+   "findings": [
+    "wct-comparison-8-14-275"
+   ],
+   "before": "“If there were a benefit, yes. Precisely what do you intend to do? Allow me to say upfront that no amount of reward could possibly make this worth the risk…”",
+   "after": "“If there were a benefit, yes. Precisely what do you intend to do? Allow me to say upfront that even if you offered me some kind of reward, I could hardly call it worth my while…”"
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch012_final.md",
+   "block": 179,
+   "findings": [
+    "wct-comparison-8-12-179"
+   ],
+   "before": "He’d told him to quit putting on that dumb front with a friend. —That experience was what had given Subaru the courage to bounce off the bedsprings.",
+   "after": "He’d told him to quit putting on that dumb front with a friend. —That experience was what had given Subaru the courage to set the bedsprings bouncing."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch055_final.md",
+   "block": 357,
+   "findings": [
+    "wct-comparison-8-55-357"
+   ],
+   "before": "To the north of the imperial capital, a mountain of ice plunged through the clouds. To the northeast, a world-severing slash raced as though it might reach the city walls and even the mountains beyond. In the east, over a hundred reds made up the whole world, sky and ground alike, and every battlefield threatened to bring a different end upon the Empire.",
+   "after": "To the north of the imperial capital, a mountain of ice plunged through the clouds. To the northeast, a world-severing slash raced far enough to reach the city walls and even the mountains beyond. In the east, over a hundred reds made up the whole world, sky and ground alike, and every battlefield threatened to bring a different end upon the Empire."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch071_final.md",
+   "block": 43,
+   "findings": [
+    "wct-comparison-8-71-43"
+   ],
+   "before": "After blocking the Magic Crystal Cannon, cutting down the oncoming wicked dragon, and witnessing the green light swelling in the far sky blow away the clouds, there is still another of the Witch’s traps.",
+   "after": "After blocking the Magic Crystal Cannon, cutting down the oncoming wicked dragon, and witnessing the green light swelling in the far sky blow away the clouds, there is still one more thing the Witch has rigged up."
+  },
+  {
+   "final": "final_chapters/arc_8/arc08_ch052_final.md",
+   "block": 190,
+   "findings": [
+    "wct-comparison-8-52-190"
+   ],
+   "before": "The Divine Protection of Elation, whose power grew the higher her spirits rose, was the ideal Divine Protection for the sunny, forward-looking Medium.",
+   "after": "The Divine Protection of Elation, which raised its bearer’s abilities the higher their spirits rose, was the ideal Divine Protection for the sunny, forward-looking Medium."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch017_final.md",
+   "block": 69,
+   "findings": [
+    "wct-comparison-9-17-69"
+   ],
+   "before": "Reinhard would fight with everything he had to stop the Witch of Envy whom Aldebaran’s scheme had lured out. Even so, there was no guarantee the fallout would stay confined to the sea of sand. Nobody could stay calm with the sky flashing nonstop like that anyway, and evacuation was a must.",
+   "after": "Reinhard would fight with everything he had to stop the Witch of Envy whom Aldebaran’s scheme had lured out. Even so, there was no guarantee the fallout would stay confined to the sea of sand. Nobody could stay calm with the sky flashing nonstop like that, but evacuation was a must all the same."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch031_final.md",
+   "block": 75,
+   "findings": [
+    "wct-comparison-9-31-75"
+   ],
+   "before": "“That’s not like our all-purpose handy maid Yae-san, looking all meek like that. To leave you unable to back me up, what kind of surprise guest were you getting frisky with?”",
+   "after": "“That’s not like our all-purpose handy maid Yae-san, looking all meek like that. Not even able to back me up—what kind of surprise guest were you getting frisky with?”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch019_final.md",
+   "block": 239,
+   "findings": [
+    "wct-comparison-9-19-239"
+   ],
+   "before": "With a roar, the roughnecks’ morale visibly surged, and to fan it further, Lachins floated the fireball aloft and deliberately sent it soaring high into the air.",
+   "after": "With a roar, the roughnecks’ morale visibly surged, and to fan it further, Lachins let the fireball above his head float up, deliberately sending it soaring high into the air."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch019_final.md",
+   "block": 243,
+   "findings": [
+    "wct-comparison-9-19-243"
+   ],
+   "before": "Sticking out his tongue, its tip pierced with a colored ring, Lachins jeered at his hasty opponent.",
+   "after": "Sticking out his tongue, its tip adorned with a colored ring, Lachins jeered at his hasty opponent."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch013_final.md",
+   "block": 14,
+   "findings": [
+    "wct-comparison-9-13-14"
+   ],
+   "before": "A lethal strike that meant almost certain instant death—but almost instant death was almost instant death. It wasn’t instant death.",
+   "after": "A lethal strike that made almost instant death inescapable—but almost instant death was almost instant death. It wasn’t instant death."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch020_final.md",
+   "block": 97,
+   "findings": [
+    "wct-comparison-9-20-97"
+   ],
+   "before": "Some measure was in place to hound Aldebaran relentlessly and finish him off for good.",
+   "after": "Some measure was in place to hound Aldebaran relentlessly and finish him off without fail."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch020_final.md",
+   "block": 99,
+   "findings": [
+    "wct-comparison-9-20-99"
+   ],
+   "before": "If he didn’t expose how this encirclement had been put together right here and now, then even if he slipped past the pig-face and drove off Felt’s forces, a second and third arrow would follow, wasting away the seven days.",
+   "after": "If he didn’t expose how this encirclement had been put together right here and now, then even if he slipped past the pig-face and drove off Felt and her group, a second and third arrow would follow, wasting away the seven days."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch020_final.md",
+   "block": 102,
+   "findings": [
+    "wct-comparison-9-20-102"
+   ],
+   "before": "The pig-face’s familiar lame joke arrived alongside a punch, and this time Aldebaran—who had tried to use Lachins as a human shield—had his neck snapped clean through.",
+   "after": "The pig-face’s familiar lame joke arrived alongside a punch, and this time Aldebaran—who had tried to use Lachins as a human shield—had his neck snapped."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch012_final.md",
+   "block": 140,
+   "findings": [
+    "wct-comparison-9-12-140"
+   ],
+   "before": "Smoothly and earnestly, what Ezzo voiced was a thoroughly reasonable, adult argument.",
+   "after": "What Ezzo so self-assuredly delivered was a thoroughly reasonable, adult argument."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch012_final.md",
+   "block": 143,
+   "findings": [
+    "wct-comparison-9-12-143"
+   ],
+   "before": "Roswaal wouldn’t have cared about any damage to the Tomes of the Dead—he would have scorched Aldebaran’s limbs on the spot, flooded his lungs with wind to rob him of consciousness, and encased him in earth to seal his movement.",
+   "after": "Roswaal wouldn’t have cared about any effect on the Tomes of the Dead—he would have scorched Aldebaran’s limbs on the spot, ravaged his lungs with wind to rob him of consciousness, and encased him in earth to seal his movement."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch040_final.md",
+   "block": 87,
+   "findings": [
+    "wct-comparison-9-40-87"
+   ],
+   "before": "Of course, there were freaks like Reinhard who twisted seemingly trivial Divine Protections into absurdly terrifying combat tools, yet—",
+   "after": "Of course, there were those like Reinhard who mastered seemingly trivial Divine Protections in abnormal ways and turned them into terrifying combat tools, yet—"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch057_final.md",
+   "block": 190,
+   "findings": [
+    "wct-comparison-9-57-190"
+   ],
+   "before": "“I’ve got to hurry and catch Al…”",
+   "after": "“I’ve got to hurry and… Al…”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch016_final.md",
+   "block": 26,
+   "findings": [
+    "wct-comparison-9-16-26"
+   ],
+   "before": "However, one could not freely read just anyone’s book; reading came with a condition—it was limited to those who had shared some connection with the person the book belonged to.",
+   "after": "However, one could not freely read just anyone’s book; reading came with a condition—it was limited to those who had shared some connection with the person the book was about."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch058_final.md",
+   "block": 242,
+   "findings": [
+    "wct-comparison-9-58-242"
+   ],
+   "before": "Yes, the *original* Rem was hard to get along with—an ill-tempered girl with an ugly personality.",
+   "after": "Yes, the *original* Rem was hard to get along with—an ill-mannered girl with an ugly personality."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch058_final.md",
+   "block": 247,
+   "findings": [
+    "wct-comparison-9-58-247"
+   ],
+   "before": "The first one to understand Natsuki Subaru’s goodness was none other than Rem.",
+   "after": "The first one to see what was so good about Natsuki Subaru was none other than this Rem."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 253,
+   "findings": [
+    "wct-comparison-9-54-253"
+   ],
+   "before": "And after all that, he had still let the crucial target, Petra, slip away. Now that she had opened up the exact same distance again, catching up next time would take just as many attempts, if not more.",
+   "after": "And after all that, he had still let the crucial target, Petra, slip away. Now that he was the exact same distance behind again, catching up next time would likely take just as many attempts, if not more."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 254,
+   "findings": [
+    "wct-comparison-9-54-254"
+   ],
+   "before": "“Even leaving that aside, the Authority of Melancholy and Valga are the worst possible combo…”",
+   "after": "“Even so, the Authority of Melancholy and Valga are the worst possible combo…”"
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch054_final.md",
+   "block": 256,
+   "findings": [
+    "wct-comparison-9-54-256"
+   ],
+   "before": "That monster of strategy who made zero use of his towering frame was being handed unlimited free thinking time, and he pressed Aldebaran by producing the one and only optimal solution.",
+   "after": "That monster of strategy who made zero use of his towering frame was being handed unlimited free thinking time, and he sought to overwhelm Aldebaran by producing the one and only optimal solution."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch026_final.md",
+   "block": 15,
+   "findings": [
+    "wct-comparison-9-26-15"
+   ],
+   "before": "From the quiet light in those blue eyes, Yae understood at once: her brazen attempt to trample on his heart and throw him off balance had misfired, leaving her doing nothing more than playing the part of a spiteful woman.",
+   "after": "From the quiet light in those blue eyes, Yae understood: her brazen attempt to trample on his heart and throw him off balance had misfired, leaving her doing nothing more than playing the part of a spiteful woman."
+  },
+  {
+   "final": "final_chapters/arc_9/arc09_ch046_final.md",
+   "block": 79,
+   "findings": [
+    "wct-comparison-9-46-79"
+   ],
+   "before": "To that end, Roy had brute-forced his way across the world until he found the flavor he craved—carrying on his feasting with that mindset, eating only to be disappointed, eating only to be let down, eating only to come up empty, endlessly ruled by a starvation that Eclipse after Eclipse could never fill.",
+   "after": "To that end, Roy had carried on his feasting in the spirit of brute-forcing his way across the whole world until he found the flavor he craved, eating only to be disappointed, eating only to be let down, eating only to be disheartened, endlessly ruled by a starvation that Eclipse after Eclipse could never fill."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch021_final.md",
+   "block": 70,
+   "findings": [
+    "wct-comparison-10-21-70"
+   ],
+   "before": "In an equal negotiation, Subaru had made Russell believe in the cell phone’s value without telling a lie. Crusch had been present at that meeting, and her Divine Protection of Wind Indication would vouch for that—yet, as Beatrice said, whether Subaru felt guilty about it was another matter entirely.",
+   "after": "In an equal negotiation, Subaru had made Russell believe in the cell phone’s value without telling a lie. Crusch had been present at that meeting, and her Divine Protection of Wind Indication would vouch for that—yet, as Beatrice said, the guilt Subaru felt about it was another matter entirely."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch021_final.md",
+   "block": 71,
+   "findings": [
+    "wct-comparison-10-21-71"
+   ],
+   "before": "Even so, he’d never imagined that his cell phone, reunited with him out of nowhere, would end up vouching for his identity. He wanted to leave it at that, but this still didn’t mean the problem was solved.",
+   "after": "Even so, he’d never imagined that his cell phone, reunited with him out of nowhere, would end up vouching for his identity. That was what he would have liked to say, but this still didn’t mean the problem was solved."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch009_final.md",
+   "block": 68,
+   "findings": [
+    "wct-comparison-10-9-68"
+   ],
+   "before": "The goods offered there must have been prepared with heartfelt care by those who had adored the fourth prince resting within, regardless of their station.",
+   "after": "The goods offered there must have been prepared, each with its giver’s own feelings, by those who had adored the fourth prince resting within, regardless of their station."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch006_final.md",
+   "block": 104,
+   "findings": [
+    "wct-comparison-10-6-104"
+   ],
+   "before": "“Between all my old grudges, I almost wanna cling to the theory that Olbart-san did it.”",
+   "after": "“Between all the grudges I’ve got, I almost wanna cling to the theory that Olbart-san did it.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch012_final.md",
+   "block": 165,
+   "findings": [
+    "wct-comparison-10-12-165"
+   ],
+   "before": "—And there, wrapped in the fallen length of the flag, a single figure—presumably struck by that very same slash—had slumped back against the wall in a pool of blood.",
+   "after": "—And there, as if wrapped in the fallen length of the flag, a single figure—presumably struck by that very same slash—had slumped back against the wall in a pool of blood."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch008_final.md",
+   "block": 169,
+   "findings": [
+    "wct-comparison-10-8-169"
+   ],
+   "before": "Still recovering and not yet back to full strength, she’d had an emotional flare-up on top of it all. In terms of Crusch’s stamina, the visit had already gone on plenty long enough.",
+   "after": "Still recovering and not yet back to full strength, she’d had an emotional flare-up on top of it all. In terms of Crusch’s stamina, you could say the visit had already gone on plenty long enough."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch008_final.md",
+   "block": 173,
+   "findings": [
+    "wct-comparison-10-8-173"
+   ],
+   "before": "Prompted by Rem, Emilia moved to bring the visit to a close, and Crusch smiled and spoke to Wilhelm at her side. Wilhelm bowed and accepted, and as Subaru and the others prepared to leave, Crusch rose to see them off as well.",
+   "after": "Prompted by Rem, Emilia moved to bring the visit to a close, and before her Crusch smiled and spoke to Wilhelm at her side. Wilhelm bowed and accepted, and as Subaru and the others prepared to leave, Crusch rose to see them off as well."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch001_final.md",
+   "block": 76,
+   "findings": [
+    "wct-comparison-10-1-76"
+   ],
+   "before": "“As Felt-sama herself just pointed out, we currently belong to rival camps. Until the Royal Selection concludes, we ought to avoid becoming overly chummy.”",
+   "after": "“As Felt-sama herself just pointed out, we currently belong to rival camps. Until the Royal Selection concludes, we ought to avoid associating too closely.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch001_final.md",
+   "block": 81,
+   "findings": [
+    "wct-comparison-10-1-81"
+   ],
+   "before": "“Good grief, the tea has gone completely cold. I’ll go brew a fresh pot. Please continue your conversation, Emilia-sama. I’ll—”",
+   "after": "“Good grief, the tea has gone completely cold. I’ll go brew a fresh pot. Emilia-sama, everyone, please continue your conversation. I’ll—”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch011_final.md",
+   "block": 55,
+   "findings": [
+    "wct-comparison-10-11-55"
+   ],
+   "before": "Besides, Subaru thought Filore was taking the situation a little too lightly. For a while now, she had been steering the conversation toward declining to join the Royal Selection, yet—",
+   "after": "Besides, Subaru thought Filore was taking the situation a little too lightly. For a while now, she had been trying to steer the conversation toward declining to join the Royal Selection, yet—"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch014_final.md",
+   "block": 125,
+   "findings": [
+    "wct-comparison-10-14-125"
+   ],
+   "before": "At the word *burns*, his slumbering brain finally began to catch up with his body. Right. Just before he’d blacked out, he’d seen flames. And before that—",
+   "after": "At the word *burns*, his slumbering brain finally began to catch up with his body. Right. If memory served, just before he’d blacked out, he’d seen flames. And before that—"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch028_final.md",
+   "block": 14,
+   "findings": [
+    "wct-comparison-10-28-14"
+   ],
+   "before": "The terrifying thing was that this wasn’t mere brute strength. Try to pull, and it pressed down; try to lower it, and it pushed back, keeping hilt and scabbard locked flush together so not even a hair’s breadth of the blade showed.",
+   "after": "The terrifying thing was that this wasn’t mere brute strength. Try to draw, and the sword was held down; try to lower it, and it was pushed along, keeping hilt and scabbard locked flush together so not even a hair’s breadth of the blade showed."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch002_final.md",
+   "block": 92,
+   "findings": [
+    "wct-comparison-10-2-92"
+   ],
+   "before": "The sole reason Wilhelm was keeping their guests, Filore and Marcos, waiting right now was none other than Ferris. Leaving Wilhelm and the others behind in the stagnant hush of the parlor, Ferris was in Crusch’s bedchamber, spending time alone with her.",
+   "after": "It was for none other than Ferris’s sake that Wilhelm was keeping their guests, Filore and Marcos, waiting right now. While time dragged for Wilhelm and the others in the parlor, Ferris was in Crusch’s bedchamber, spending time alone with her."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch024_final.md",
+   "block": 266,
+   "findings": [
+    "wct-comparison-10-24-266"
+   ],
+   "before": "The speaker was none other than Russell, climbing into the dragon carriage right behind them.",
+   "after": "The speaker was none other than Russell, who had climbed into the dragon carriage after them."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch024_final.md",
+   "block": 269,
+   "findings": [
+    "wct-comparison-10-24-269"
+   ],
+   "before": "“First, everyone having returned safely is the best possible outcome. Naturally, that is merely because luck was on our side, and I have no shortage of thoughts on the matter—Blue Snake.”",
+   "after": "“First, everyone having returned safely is the best possible outcome. Naturally, that is merely because luck was on our side, and there is much I could take issue with, but—Blue Snake.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch027_final.md",
+   "block": 285,
+   "findings": [
+    "wct-comparison-10-27-285"
+   ],
+   "before": "“Could it be that our good deeds have carried us even this far…?”",
+   "after": "“Could it be that our everyday good deeds have carried us even this far…?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch027_final.md",
+   "block": 287,
+   "findings": [
+    "wct-comparison-10-27-287"
+   ],
+   "before": "In front of Filore, who was trembling with awe, Heinkel and Felt spoke in perfect unison.",
+   "after": "In front of Filore, who was shuddering at the thought, Heinkel and Felt were of one mind."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch004_final.md",
+   "block": 3,
+   "findings": [
+    "wct-comparison-10-4-3"
+   ],
+   "before": "“…You’re spouting weird nonsense yet again, in fact. What in the world is a ‘magic-stone engine,’ I suppose?”",
+   "after": "“…You’ve come out with something strange yet again, in fact. What in the world is a ‘magic-stone engine,’ I suppose?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch004_final.md",
+   "block": 6,
+   "findings": [
+    "wct-comparison-10-4-6"
+   ],
+   "before": "“Think of it as an iron dragon carriage that doesn’t need a ground dragon and keeps running forever as long as the magic stones don’t run out. It can only go where there are rails, so it’s got less freedom, sure, but once you connect the rails across an area, you can travel back and forth at a crazy pace. What do you think?”",
+   "after": "“Think of it as an iron dragon carriage that doesn’t need a ground dragon and keeps running forever as long as the magic stones don’t run out. It can only go where there are rails, so it’s got less freedom, sure, but once you connect the rails across an area, you can travel back and forth at a pretty good clip. What do you think?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch022_final.md",
+   "block": 324,
+   "findings": [
+    "wct-comparison-10-22-324"
+   ],
+   "before": "“Please trust us. With Duchess Karsten’s strength and Natsuki Subaru-san with us, I know we won’t lose. Please…”",
+   "after": "“Please trust us. With Duchess Karsten’s strength and Natsuki Subaru-san with us, I’m sure we won’t lose. Please…”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch022_final.md",
+   "block": 326,
+   "findings": [
+    "wct-comparison-10-22-326"
+   ],
+   "before": "It was pretty words, idealism—nothing more than the same ready-made conclusion Subaru had already repeated to himself ten times, a hundred times, trying to talk himself into accepting it. —And yet, for some reason, hearing it from White Sheep’s lips moved his heart.",
+   "after": "It was pretty words, idealism—nothing more than the sort of ready-made conclusion Subaru had already repeated to himself ten times, a hundred times, trying to talk himself into accepting it. —And yet, for some reason, hearing it from White Sheep’s lips moved his heart."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch022_final.md",
+   "block": 328,
+   "findings": [
+    "wct-comparison-10-22-328"
+   ],
+   "before": "“The enemy, too, will likely refrain from laying hands on the Royal Selection candidates. They may be deprived of their freedom, yet their personal safety will not be violated. I have collaborators keeping watch over them.”",
+   "after": "“The enemy, too, will likely refrain from laying hands on the Royal Selection candidates. They may be subjected to restrictions, yet their personal safety will not be violated. I have collaborators keeping watch over them.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch003_final.md",
+   "block": 51,
+   "findings": [
+    "wct-comparison-10-3-51"
+   ],
+   "before": "“—Sakura, she’s one of the Royal Selection candidates. Quit sliding up to her in your usual tone like that. We wouldn’t have enough lives to spare.”",
+   "after": "“—Sakura, she’s one of the Royal Selection candidates. Quit sliding into a chat with her the way you always do. We wouldn’t have enough lives to spare.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch003_final.md",
+   "block": 54,
+   "findings": [
+    "wct-comparison-10-3-54"
+   ],
+   "before": "“Even you’re going to make me out to be the villain like that, Tiga-chaaan? I’m already in a tough spot thanks to that girl’s selfishness, and now my only ally says that to me—I’m crushed, you knooow.”",
+   "after": "“Even you’re going to make me out to be the villain like that, Tiga-chaaan? I’m already in a tough spot thanks to that girl’s selfishness, and now my only ally says that to me—I’m so disappointed, you knooow.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch020_final.md",
+   "block": 38,
+   "findings": [
+    "wct-comparison-10-20-38"
+   ],
+   "before": "“How devoted, how full of love! A spirit and her contractor really are a lock and key snapped tight together. Neither one can stand without the other. And thaaat’s why! Bonds can be poison or mediciiine!”",
+   "after": "“How devoted, how full of love! A spirit and its contractor really are a lock and key snapped tight together. Neither one can stand without the other. And thaaat’s why! Bonds can be poison or mediciiine!”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch029_final.md",
+   "block": 247,
+   "findings": [
+    "wct-comparison-10-29-247"
+   ],
+   "before": "“Excuse me, but I will head inside. Using this eye still takes a heavy toll. I doubt I will fall asleep, but I would like to sit down.”",
+   "after": "“Excuse me, but I will head inside. As I thought, using this eye takes a heavy toll. I doubt I will fall asleep, but I would like to sit down.”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch023_final.md",
+   "block": 239,
+   "findings": [
+    "wct-comparison-10-23-239"
+   ],
+   "before": "Sighing at Subaru’s silence as he bowed his head and clenched his teeth, Russell called behind him. Standing there, just peering into the carriage, was White Sheep.",
+   "after": "Sighing at Subaru’s silence as he bowed his head and clenched his teeth, Russell called behind him. Standing there, having just peered into the dragon carriage, was White Sheep."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch010_final.md",
+   "block": 244,
+   "findings": [
+    "wct-comparison-10-10-244"
+   ],
+   "before": "“Really? But surely Emilia-chan and the rest of your own camp know you far better than anyone else, Subaru-chan. What does it matter at this point what kind of rumors are going around about you?”",
+   "after": "“Really? Buuut surely Emilia-chan and the rest of your own camp know you far better than I do, Subaru-chan. What does it matter at this point what kind of rumors are going around about you?”"
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch010_final.md",
+   "block": 248,
+   "findings": [
+    "wct-comparison-10-10-248"
+   ],
+   "before": "At any rate, with Petra standing by along the wall, it was Subaru, Emilia, Beatrice, and Otto handling Sakura’s unannounced visit.",
+   "after": "At any rate, it was Subaru, Emilia, Beatrice, and Otto, along with Petra standing by at the wall, handling Sakura, who had barged in without an appointment."
+  },
+  {
+   "final": "final_chapters/arc_10/arc10_ch025_final.md",
+   "block": 82,
+   "findings": [
+    "wct-comparison-10-25-82"
+   ],
+   "before": "He couldn’t fathom why. Granted, there had been a period when Heinkel frequented the Church, but he had never been a devout believer, nor had he ever gone spilling his guts to anyone there.",
+   "after": "He couldn’t fathom why. Granted, there had been a period when Heinkel frequented the Church, but he had never been a devout believer, nor had he ever gone needlessly spilling his guts to anyone."
+  },
+  {
+   "final": "final_if_routes/if_wrath_final.md",
+   "block": 578,
+   "findings": [
+    "wct-comparison-if-wrath-578"
+   ],
+   "before": "Their steps brought them to the very back of the organization’s headquarters—the innermost recess of the building saddled with the name Pandemonium, before the door of a heavily guarded room.",
+   "after": "Their steps brought the two of them to the very back of the organization’s headquarters—the innermost recess of the building saddled with the name Pandemonium, before the door of a heavily guarded room."
+  },
+  {
+   "final": "final_if_routes/if_wrath_final.md",
+   "block": 1076,
+   "findings": [
+    "wct-comparison-if-wrath-1076"
+   ],
+   "before": "“Kill him. I understand why you’d think that, believe me. All you kids he’s got a hold on must be desperate to kill Su-san and be free. But…”",
+   "after": "“Kill him. I understand why you’d think that, believe me. All you kids he’s got something on must be desperate to kill Su-san and be free. But…”"
+  },
+  {
+   "final": "final_if_routes/if_wrath_final.md",
+   "block": 408,
+   "findings": [
+    "wct-comparison-if-wrath-408"
+   ],
+   "before": "Even the dullest wit could see at a glance that it was a display of the organization’s—no, the King’s power. And if anyone failed to grasp it, once he’d entered this room he was unlikely ever to see daylight again.",
+   "after": "Even the dullest wit could see at a glance that it was a display of the organization’s—no, the King’s power. And if anyone failed to grasp it, once he’d entered this room he would surely never see daylight again."
+  },
+  {
+   "final": "final_if_routes/if_wrath_final.md",
+   "block": 130,
+   "findings": [
+    "wct-comparison-if-wrath-130"
+   ],
+   "before": "“I told you, didn’t I? Everything I do is for Lia. —I agreed to let Lia leave the forest because it was what she wanted, and I thought it would keep her safe. But there’s nothing to make it worth her while here anymore. Wonder where we dropped it along the way.”",
+   "after": "“I told you, didn’t I? Everything I do is for Lia. —I agreed to Lia leaving the forest because it was what she wanted, and I thought it would keep her safe. But there’s nothing to make it worth her while here anymore. Wonder where we dropped it along the way.”"
+  },
+  {
+   "final": "final_if_routes/if_wrath_final.md",
+   "block": 134,
+   "findings": [
+    "wct-comparison-if-wrath-134"
+   ],
+   "before": "Frederica’s breath caught. Then at once she snapped her sharp fangs together and said,",
+   "after": "At those words, Frederica’s breath caught. Then at once she snapped her sharp fangs together and said,"
+  },
+  {
+   "final": "final_if_routes/if_greed_final.md",
+   "block": 78,
+   "findings": [
+    "wct-comparison-if-greed-78"
+   ],
+   "before": "Subaru had drained his tea and tossed the cup down on the table. At his choice of words, the person facing him across the table lodged a complaint with a faint smile.",
+   "after": "Subaru had drained his tea and tossed the cup down on the table. At his words, the person facing him across the table lodged a complaint with a faint smile."
+  },
+  {
+   "final": "final_if_routes/if_greed_final.md",
+   "block": 657,
+   "findings": [
+    "wct-comparison-if-greed-657"
+   ],
+   "before": "“Wipe it on my clothes… No, seems like a waste. But coming right out and licking it, isn’t that a little too advanced even for me…?! Still, if I let this chance slip by…”",
+   "after": "“Wipe it on my clothes… No, seems like a waste. But coming right out and licking it, isn’t that a little too advanced…?! Still, if I let this chance slip by…”"
+  },
+  {
+   "final": "final_if_routes/if_greed_final.md",
+   "block": 521,
+   "findings": [
+    "wct-comparison-if-greed-521"
+   ],
+   "before": "“My power should be of use to you. I have spent four hundred years preparing for this moment. Just as yours is of use to me, you see.”",
+   "after": "“My power should be of use to you. I have spent four hundred years preparing for this moment. Every bit as useful as yours is to me, you see.”"
+  },
+  {
+   "final": "final_if_routes/if_gluttony_final.md",
+   "block": 288,
+   "findings": [
+    "wct-comparison-if-gluttony-288"
+   ],
+   "before": "The young man—Regin—smiled wryly at the odd phrasing as Subaru clapped his hands in sudden understanding. Unfortunately the sight of Regin rang no bells, but Otto he knew by sight.",
+   "after": "Smiling wryly at his own odd phrasing, Subaru clapped his hands in sudden understanding before the young man—Regin. Unfortunately the sight of Regin rang no bells, but Otto he knew by sight."
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 779,
+   "findings": [
+    "wct-comparison-if-azamuku-779"
+   ],
+   "before": "Waves rolled in off the heaving lake and showered Cecilus in spray. Behind him, Gustav watched the shadow beside Subaru-Schwarz, his voice tight as he fought to keep the shock out of it.",
+   "after": "Waves rolled in off the heaving lake and showered Cecilus in spray. Behind him, Gustav stood beside Subaru-Schwarz watching the shadow and let the words slip, his voice tight as he fought to keep the shock out of it."
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 778,
+   "findings": [
+    "wct-comparison-if-azamuku-778"
+   ],
+   "before": "“—Is that a *Witch*?”",
+   "after": "“—Is that the *Witch*?”"
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 780,
+   "findings": [
+    "wct-comparison-if-azamuku-780"
+   ],
+   "before": "A *Witch*, yes, a *Witch*. A threat of the highest order, exceptionally powerful and utterly beyond control—manifest on the Gladiator Island and barring Subaru-Schwarz and company’s way.",
+   "after": "The *Witch*, yes, the *Witch*. A threat of the highest order, exceptionally powerful and utterly beyond control—manifest on the Gladiator Island and barring Subaru-Schwarz and company’s way."
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 389,
+   "findings": [
+    "wct-comparison-if-azamuku-389"
+   ],
+   "before": "An expedition where all they told you was the destination was straight out of an old-school variety show. These days you’d probably never get it past compliance, and given the danger of winding up roped into hard labor overseas, maybe one of those modern-day shady part-time job offers was a closer fit.",
+   "after": "An expedition where all they told you was the destination was straight out of an old-school variety show. These days you’d probably never get it past compliance, and given the danger of winding up roped into hard labor overseas, maybe one of those modern-day shady part-time jobs was a closer fit."
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 229,
+   "findings": [
+    "wct-comparison-if-azamuku-229"
+   ],
+   "before": "“—Natsuki Subaru, your prospects are by no means bright. Whatever the truth of that paltry account you gave of yourself earlier, the fact remains that you have set foot in my country. And in the midst of an unparalleled national crisis, with the Empire about to enter a state of war.”",
+   "after": "“—Natsuki Subaru, your prospects are by no means bright. Whatever the truth of that paltry explanation you gave earlier, the fact remains that you have set foot in my country. And in the midst of an unparalleled national crisis, with the Empire about to enter a state of war.”"
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 951,
+   "findings": [
+    "wct-comparison-if-azamuku-951"
+   ],
+   "before": "“I don’t like that whole tragic last stand thing, trying to pull through by telling yourself you’ve got nowhere to go home to anymore or you’re gonna lose your place in the world. So when I wanna hold out a hand I’m gonna hold it out.”",
+   "after": "“I don’t like that whole tragic last stand thing, trying to pull through with your back against the wall because you’ve got nowhere to go home to anymore or you’re gonna lose your place in the world. So when I wanna hold out a hand I’m gonna hold it out.”"
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 953,
+   "findings": [
+    "wct-comparison-if-azamuku-953"
+   ],
+   "before": "“Okay! That’s it for raising flags the night before the showdown! That’s everything I wanted to… Oh, thanks for taking care of Rem’s living arrangements. Really helped me out, how good you’ve been to her. …Got seriously mixed feelings about this but thanks for Louis while I’m at it.”",
+   "after": "“Okay! That’s it for raising flags the night before the showdown! That’s everything I wanted to… Oh, thanks for looking after Rem. Really helped me out, how good you’ve been to her. …Got seriously mixed feelings about this but thanks for Louis while I’m at it.”"
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 1045,
+   "findings": [
+    "wct-comparison-if-azamuku-1045"
+   ],
+   "before": "“Yeah! Come to think of it this is my first chance to ride a flying dragon but kinda no time to appreciate that.”",
+   "after": "“Yeah! After all that, this is my first chance to ride a flying dragon but now’s so not the time.”"
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 1049,
+   "findings": [
+    "wct-comparison-if-azamuku-1049"
+   ],
+   "before": "“Back to the imperial capital! Don’t think you can close the book on this story with us dropping out here!”",
+   "after": "“Back to the imperial capital! Don’t you go thinking this story ends with us dropping out!”"
+  },
+  {
+   "final": "final_if_routes/if_azamuku_final.md",
+   "block": 635,
+   "findings": [
+    "wct-comparison-if-azamuku-635"
+   ],
+   "before": "“I don’t figure you pulled this stunt for show or for kicks. —If there’s a future of ruin closing in, I’ve got skin in the game too. After all, this country’s got my Rem hostage. I’m another guy with a reason to do something about the Empire.”",
+   "after": "“I don’t figure you pulled this stunt for show or for kicks. —If there’s a future of ruin closing in, I’ve got skin in the game too. After all, my Rem’s being held hostage in this country. I’m another guy with a reason to do something about the Empire.”"
+  },
+  {
+   "final": "final_if_routes/if_pride_final.md",
+   "block": 62,
+   "findings": [
+    "wct-comparison-if-pride-62"
+   ],
+   "before": "At Subaru’s sluggish response, the three began making plans to have a little fun with him, vulgar grins on their faces. From where they stood, everything about Subaru screamed amateur.",
+   "after": "At Subaru’s sluggish response, the three began working out how they’d torment him, vulgar grins on their faces. From where they stood, everything about Subaru screamed amateur."
+  },
+  {
+   "final": "final_if_routes/if_pride_final.md",
+   "block": 228,
+   "findings": [
+    "wct-comparison-if-pride-228"
+   ],
+   "before": "“Little sister! Hah, keeping it in the family. You don’t miss a trick, do you? Pair of lost causes.”",
+   "after": "“Little sister! Hah, keeping it in the family. You don’t miss a trick, do you? What a hopeless story.”"
+  },
+  {
+   "final": "final_if_routes/if_pride_final.md",
+   "block": 231,
+   "findings": [
+    "wct-comparison-if-pride-231"
+   ],
+   "before": "With the so-called holy gold coins Elsa had on her, Subaru had bribed some slum dwellers to get in the way of the guards’ search and lead them off in the wrong direction. No problem there.",
+   "after": "With the so-called holy gold coins Elsa had on her, Subaru had bribed some slum dwellers, who were getting in the way of the guards’ search and leading them off in the wrong direction. No problem there."
+  },
+  {
+   "final": "final_if_routes/if_pride_final.md",
+   "block": 485,
+   "findings": [
+    "wct-comparison-if-pride-485"
+   ],
+   "before": "So far, though, he’d had no occasion to see a display of the fabled talent for healing arts that had earned the man the name of Blue. Far from it, he wouldn’t even heal his own wounds, just stared and stared at the floor of the cell, murmuring on and on in something like a sob.",
+   "after": "So far, though, he’d had no occasion to see a display of the fabled talent for healing arts that had earned the man the name of Blue. Far from it, he wasn’t even healing his own wounds, just stared and stared at the floor of the cell, murmuring on and on in something like a sob."
+  },
+  {
+   "final": "final_if_routes/if_pride_final.md",
+   "block": 486,
+   "findings": [
+    "wct-comparison-if-pride-486"
+   ],
+   "before": "“…Somebody tell me. Please tell me. What am I here for… Where’s Her Highness? What am I here for? There was somebody. There must’ve been. It doesn’t make sense otherwise. But…”",
+   "after": "“…Somebody tell me. Please tell me. What am I here for… Where’s His Highness? What am I here for? There was somebody. There must’ve been. It doesn’t make sense otherwise. But…”"
+  },
+  {
+   "final": "final_if_routes/if_pride_final.md",
+   "block": 156,
+   "findings": [
+    "wct-comparison-if-pride-156"
+   ],
+   "before": "Sorry to the guards who’d given their lives, but he’d be calling this experiment off here.",
+   "after": "Sorry to the guards who’d lost their lives, but he’d be calling this experiment off here."
+  }
+ ]
+}

@@ -248,7 +248,7 @@ Though waking up in pain like this was a far cry from their usual mornings.
 
 Timidly cracking his eyelids open, he saw Beatrice’s downcast face peering down at him. Instinctively moving to comfort the Great Spirit whose big round eyes brimmed with sorrow, he froze.
 
-At the word *burns*, his slumbering brain finally began to catch up with his body. Right. Just before he’d blacked out, he’d seen flames. And before that—
+At the word *burns*, his slumbering brain finally began to catch up with his body. Right. If memory served, just before he’d blacked out, he’d seen flames. And before that—
 
 “—Crusch-san!”
 

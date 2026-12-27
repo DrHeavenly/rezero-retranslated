@@ -28,7 +28,7 @@ Pressing a finger beneath her eye in mock tears, Yae watched the man’s every m
 
 Beneath her crimson gaze, the old swordsman—Wilhelm—stood poised without the faintest tremor, a keen sword aura coursing through the twin blades in his hands as he fixed his eyes on her.
 
-From the quiet light in those blue eyes, Yae understood at once: her brazen attempt to trample on his heart and throw him off balance had misfired, leaving her doing nothing more than playing the part of a spiteful woman.
+From the quiet light in those blue eyes, Yae understood: her brazen attempt to trample on his heart and throw him off balance had misfired, leaving her doing nothing more than playing the part of a spiteful woman.
 
 “…Going by what I’d heard, I figured you were much more of a hothead~”
 

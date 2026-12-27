@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch033_jp.md",
   "source_sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617",
   "final_path": "final_chapters/arc_8/arc08_ch033_final.md",
-  "output_sha256": "204d84b83065859cde503e713ed85e803be05946539aa811053bc5518349ed68",
+  "output_sha256": "5a0a356c811b785f77a8fb3e9f44cf9e2bec282b6b1fcf198d5444838a19a260",
   "reference_sha256": "475f6e24858cd0644f6a3d39eed60de26568f9ed7e569400fb3cc095bfd9900e",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -132,6 +132,23 @@
         "The speaker is addressing his sister and refers to the Emperor in the third person (皇帝閣下くんが), so 'Your Imperial Excellency-kun would feel strong interest in you' confuses who is being addressed."
       ],
       "prior_receipt_sha256": "c0e5d0f9b79c76af164303c285d4d5b6a7b268122990799e2dab00b49dce4964"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "204d84b83065859cde503e713ed85e803be05946539aa811053bc5518349ed68",
+      "output_sha256": "5a0a356c811b785f77a8fb3e9f44cf9e2bec282b6b1fcf198d5444838a19a260",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        14
+      ],
+      "findings": [
+        "wct-comparison-8-33-14"
+      ],
+      "prior_receipt_sha256": "3daa284c191aca89bb7309e9af6ff3043d24ed6b08c4767b9573c0306d770556"
     }
   ]
 }

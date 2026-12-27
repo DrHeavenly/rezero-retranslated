@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch019_jp.md",
   "source_sha256": "02153972fa63b7e3eafb400b8956671b4d088ce44aa1b9915349bf90da9d19fa",
   "final_path": "final_chapters/arc_9/arc09_ch019_final.md",
-  "output_sha256": "32d18e3dbfaf884aa14641bdc71d844fcb19c3a117998d9fa71ed3a084c7162f",
+  "output_sha256": "5db75a537c6a34242e69534b7bb0b45c951035650d21176a93fee1c8b3c8e312",
   "reference_sha256": "3af9940b7858c38a3617488d811be7691e838fb13c3153529e976a6e323f3bb7",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -109,6 +109,25 @@
         "“The ones he missed” grammatically points to the flowers of fire rather than the shots that got past him, and 吹き飛ばした means blew the formation apart, not “tore straight through” it."
       ],
       "prior_receipt_sha256": "e2ad516e285c01eec6b84dcb442766c4ab3d097e703fa8a1051803e857b35105"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "32d18e3dbfaf884aa14641bdc71d844fcb19c3a117998d9fa71ed3a084c7162f",
+      "output_sha256": "5db75a537c6a34242e69534b7bb0b45c951035650d21176a93fee1c8b3c8e312",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        239,
+        243
+      ],
+      "findings": [
+        "wct-comparison-9-19-239",
+        "wct-comparison-9-19-243"
+      ],
+      "prior_receipt_sha256": "7bf6a300f41cf9792ae945d16aaf260e1a3e815d096be03491e0c15c130b63ef"
     }
   ]
 }

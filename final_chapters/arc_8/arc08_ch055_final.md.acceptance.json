@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch055_jp.md",
   "source_sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3",
   "final_path": "final_chapters/arc_8/arc08_ch055_final.md",
-  "output_sha256": "312702b8edbfa0c72c0a85b9df810e70838395a84cbc0e86430c8f23c5a6d5df",
+  "output_sha256": "148a0a054e2ff127f66172170ecb80978d4a31215f3912f59969ae343355f39b",
   "reference_sha256": "7329e1a6d9bf3af8329e8b7bbde17e05b1fb610568b5b603bca38d7c42de0b6b",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -186,6 +186,23 @@
         "牙を剥かんとしている means the ace is about to bare its fangs, but the English has it already doing so."
       ],
       "prior_receipt_sha256": "7852b1c0cb2c6502c9e29a889d1caf80365ed39902ddd79d16f6315b0b4c976b"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "312702b8edbfa0c72c0a85b9df810e70838395a84cbc0e86430c8f23c5a6d5df",
+      "output_sha256": "148a0a054e2ff127f66172170ecb80978d4a31215f3912f59969ae343355f39b",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        357
+      ],
+      "findings": [
+        "wct-comparison-8-55-357"
+      ],
+      "prior_receipt_sha256": "7d6c5ef95007ca5f09337e4711398e58aa62d9e3a8897e85cfe8bf1db91ad5bc"
     }
   ]
 }

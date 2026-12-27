@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch045_jp.md",
   "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
   "final_path": "final_chapters/arc_8/arc08_ch045_final.md",
-  "output_sha256": "6155efacbc027b432e29e32ef126a0e76fb83d4d729826d94aabb011afe4aece",
+  "output_sha256": "08407470fe8bece4b2495bea9d5653f4817a226b372c8cfb1b92ee4c3672065d",
   "reference_sha256": "c5ca7898804e6f50752d7cc34b790d5a774f0ed1805ba8824d58bba6c8defde2",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -167,6 +167,25 @@
         "\"Rushing to the crisis of the precious person\" is unidiomatic English for 大切な相手の窮地に参上する, which means coming to that person in their hour of need."
       ],
       "prior_receipt_sha256": "3410078ac2a0e8dc93e682cb91513b66dace572cc2a931656c120a332d7a2ba0"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6155efacbc027b432e29e32ef126a0e76fb83d4d729826d94aabb011afe4aece",
+      "output_sha256": "08407470fe8bece4b2495bea9d5653f4817a226b372c8cfb1b92ee4c3672065d",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        161,
+        163
+      ],
+      "findings": [
+        "wct-comparison-8-45-161",
+        "wct-comparison-8-45-163"
+      ],
+      "prior_receipt_sha256": "67af09310a7610a6cd835083d714d39806973f46f3dd89426c30d3b8194dd712"
     }
   ]
 }

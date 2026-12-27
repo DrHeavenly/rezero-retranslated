@@ -192,17 +192,17 @@ So to change the situation in a big way, he needed a trigger big enough to overt
 
 “First off, how are they tracking where I am?”
 
-Some measure was in place to hound Aldebaran relentlessly and finish him off for good.
+Some measure was in place to hound Aldebaran relentlessly and finish him off without fail.
 
 To begin with, even after he’d used the Divine Dragon itself as a diversion, the fact that Aldebaran and his group were being herded through these woods like this was unnatural.
 
-If he didn’t expose how this encirclement had been put together right here and now, then even if he slipped past the pig-face and drove off Felt’s forces, a second and third arrow would follow, wasting away the seven days.
+If he didn’t expose how this encirclement had been put together right here and now, then even if he slipped past the pig-face and drove off Felt and her group, a second and third arrow would follow, wasting away the seven days.
 
 To keep that from happening—
 
 “—What’s this? Slow as a pig.”
 
-The pig-face’s familiar lame joke arrived alongside a punch, and this time Aldebaran—who had tried to use Lachins as a human shield—had his neck snapped clean through.
+The pig-face’s familiar lame joke arrived alongside a punch, and this time Aldebaran—who had tried to use Lachins as a human shield—had his neck snapped.
 
 As a side note, caught in the collateral damage, Lachins was having a miserable time of it too, flashing past the edge of Aldebaran’s vision the instant before consciousness cut out—
 

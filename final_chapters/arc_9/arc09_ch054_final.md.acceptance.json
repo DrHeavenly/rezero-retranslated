@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_9/arc09_ch054_jp.md",
   "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
   "final_path": "final_chapters/arc_9/arc09_ch054_final.md",
-  "output_sha256": "6087138f4efb6807cb92a440eae349608d8b75cf1c73372d28dc7af4e7a9e321",
+  "output_sha256": "999a48700d2a44cd6dd6f556e716d39dac9da145059cda6b47cea2caf5acc875",
   "reference_sha256": "30e2ea182b371fae4486c8d239594e00473965d86b438df6783d0007a50aa826",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -161,6 +161,27 @@
         "\"Thanks to her being so that he had his days with the Witch\" misreads as \"so that he had\", and \"her\" and \"the Witch\" look like two different people."
       ],
       "prior_receipt_sha256": "00c8ca5ddfae278a476f3517e71482f593de1e36206cc98aad72bf0e82ce5b15"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6087138f4efb6807cb92a440eae349608d8b75cf1c73372d28dc7af4e7a9e321",
+      "output_sha256": "999a48700d2a44cd6dd6f556e716d39dac9da145059cda6b47cea2caf5acc875",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        253,
+        254,
+        256
+      ],
+      "findings": [
+        "wct-comparison-9-54-253",
+        "wct-comparison-9-54-254",
+        "wct-comparison-9-54-256"
+      ],
+      "prior_receipt_sha256": "223e66ba3952374b0d1323a9ca9173ef9f8cc131c1b83a176721ef50e4d105e8"
     }
   ]
 }

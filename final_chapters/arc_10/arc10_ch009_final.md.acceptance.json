@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch009_jp.md",
   "source_sha256": "17006fb23a2fa4b07f9ca2354f05b6dcca13c611fbdf7d6f883e5230a1eb5c0b",
   "final_path": "final_chapters/arc_10/arc10_ch009_final.md",
-  "output_sha256": "10fb915a655d557113798702d42c7c6dbdc50f283be90fce9669ca7bf2b114e5",
+  "output_sha256": "2e05a4bd8881dce667c17bf294687eecb37cb62533f7988a0354c53fccf8ef2f",
   "reference_sha256": "d0e320cc4230e5a9cc787469ac63d44d3250204da8208b836d27e6a93cdc00f0",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -80,6 +80,23 @@
         "耳が早い means being quick to hear news, not having sharp hearing."
       ],
       "prior_receipt_sha256": "027ce854d29d3b4dfa02382f9d668e02ddfff213f73e436b570f8a98abc2190b"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "10fb915a655d557113798702d42c7c6dbdc50f283be90fce9669ca7bf2b114e5",
+      "output_sha256": "2e05a4bd8881dce667c17bf294687eecb37cb62533f7988a0354c53fccf8ef2f",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        68
+      ],
+      "findings": [
+        "wct-comparison-10-9-68"
+      ],
+      "prior_receipt_sha256": "af351f722f658f9e37f624e2aa1fb2729461cb392661bf10131a2d201a848007"
     }
   ]
 }

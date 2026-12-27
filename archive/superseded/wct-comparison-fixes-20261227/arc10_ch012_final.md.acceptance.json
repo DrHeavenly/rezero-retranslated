@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-25T03:30:29.060923+00:00",
+  "source_path": "raws_jp/arc_10/arc10_ch012_jp.md",
+  "source_sha256": "241b01f02541a27f507451ed94bf1623397f2095aa96343c1b467be359ce4852",
+  "final_path": "final_chapters/arc_10/arc10_ch012_final.md",
+  "output_sha256": "0317e07963d8d09e1a8f7c77c72ddee2f5c1b75d58762d746fb45baeae013dc3",
+  "reference_sha256": "62ba14a641843243bdd64fe4dfb671d9bf8ae500268bc558a5b526d3b8f4e83e",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/F-arc10_ch012",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "535cdf9c8913c3a33a2326c33540197b6ae59e24644da4f00a9ff9a25b2f1fa8",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-task:c_c7a89c6dbf9cc359",
+      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+      "effort": "not exposed in Gemini Tasks",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-23T18:36:17.155337+00:00",
+      "source_sha256": "241b01f02541a27f507451ed94bf1623397f2095aa96343c1b467be359ce4852",
+      "reference_sha256": "adfa54a502d9f379e497c03a510738d56cb1fd6a6336e8eebc077f7901015c71",
+      "output_sha256": "737c7d59fbdcca21ab73a56685fe0eacf978a0e1f85b55f80ec475915d3331ff",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "claude-task-7372f304",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-25T03:30:19.662359+00:00",
+      "source_sha256": "241b01f02541a27f507451ed94bf1623397f2095aa96343c1b467be359ce4852",
+      "reference_sha256": "62ba14a641843243bdd64fe4dfb671d9bf8ae500268bc558a5b526d3b8f4e83e",
+      "draft_sha256": "6c8abf620e1db76ee85b14678709c91ec9e5546b8d53b77eea74be179cd5c488",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "1872d68ed52c58e0b4de3df839ca6fb1e3db91401bb0c4b9bacc6ad3b2922b08",
+      "report_sha256": "a9b6beef92883ccb39b90c89956dbe5ec009551bf3f2349f692772aa2f4672a6",
+      "changes_reported": 44,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "6c8abf620e1db76ee85b14678709c91ec9e5546b8d53b77eea74be179cd5c488",
+      "prior_receipt_sha256": "2449f7ac259be107ea1cdf9e00e5a491bdc88e12863b269f6414a65ad779a9b4",
+      "prior_run": "translations/work/arc10-ch012-neon-tasks-20261123",
+      "checker_skipped": true
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261225-haiku-scan-2",
+      "applied_utc": "2026-12-26T04:15:59.916131+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1872d68ed52c58e0b4de3df839ca6fb1e3db91401bb0c4b9bacc6ad3b2922b08",
+      "output_sha256": "1ce5027782b66cb08e59aa72564a380e540d93336303f8f5a0d1a0e082134df7",
+      "edits_sha256": "43413162d54133f43498bbf548280c39204ece998b655b6336261a3649553514",
+      "blocks": [
+        71
+      ],
+      "findings": [
+        "\"Shook it back\" is not idiomatic for returning a handshake, and after \"as he held out a hand, then shrugged\" it is briefly unclear who is acting."
+      ],
+      "prior_receipt_sha256": "74182b9fd72940b31604786c8218e7274d1829c871bff6c7949524cae57e219b"
+    },
+    {
+      "run": "R-20261225-haiku-scan-3",
+      "applied_utc": "2026-12-26T04:25:05.229989+00:00",
+      "agent": "Claude Opus 5.6",
+      "authorization": "User request 2026-12-25: Haiku scan of Arcs 7-10, flagged paragraphs checked and judged by Opus, confirmed fixes applied",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "1ce5027782b66cb08e59aa72564a380e540d93336303f8f5a0d1a0e082134df7",
+      "output_sha256": "0317e07963d8d09e1a8f7c77c72ddee2f5c1b75d58762d746fb45baeae013dc3",
+      "edits_sha256": "371f7a2f569e95df2c6b115e4a6d3259a49baad5a1cef7b046bbe8a9db5837e4",
+      "blocks": [
+        96
+      ],
+      "findings": [
+        "\"Caught for words\" is not an English idiom; the expression for 言葉に詰まった is \"stuck for words\" or \"at a loss for words\"."
+      ],
+      "prior_receipt_sha256": "a4ecf19b7f9abcd4226aa04dd83e29d3ec3e8dcdb1af3c31c91941ee49b9f6db"
+    }
+  ]
+}

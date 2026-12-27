@@ -320,11 +320,11 @@ None of Subaru’s group could argue with Jamal’s remark. To greater or lesser
 
 “—Ooooh.”
 
-Emitting a low, deep, eerie sound like wind howling through a cavern, a grotesque aberration dragged its body sluggishly forward through the imperial capital. It might once have possessed a human shape, yet the number and form of its limbs were far removed from anything natural—looking like the embodiment of innocence and disorder alike, as though a young child had scribbled wildly with a brush to draw a parent for the very first time.
+Emitting a low sound like wind howling through a deep, eerie cavern, a grotesque aberration dragged its body sluggishly forward through the imperial capital. It might once have possessed a human shape, yet the number and form of its limbs were far removed from what they should have been—looking like the embodiment of innocence and disorder alike, as though a young child had scribbled wildly with a brush to draw a parent for the very first time.
 
 An unnaturally long right arm branching off at its joints whipped around like a beast’s tail, while a thick, stubby left arm clawed at the ground to haul its torso forward. Conversely, though it had four spindly-looking legs, none of them functioned, dangling limply as the arms dragged it along.
 
-Even the thickness of its torso was wildly uneven across its chest, belly, and shoulders, yet in the part that seemed to serve as its head, there was only a single large golden eye—
+Even the thickness of its torso was wildly uneven across its chest, belly, and shoulders, yet the part that seemed to serve as its head, and only that part, bore a single large golden eye—
 
 “—Subaru.”
 

@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_8/arc08_ch023_jp.md",
   "source_sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713",
   "final_path": "final_chapters/arc_8/arc08_ch023_final.md",
-  "output_sha256": "6f9553a684a2352a35041e10aeaee52614ae8a8a5ef785ccadbf9c8d259c1c72",
+  "output_sha256": "c2aa8a58be445ec30c53d6d43c11370f291510f52f798057d19d0a4ab13470eb",
   "reference_sha256": "943cf4b1358dcd53043e999e23a147b434993927e32e8736e6c069aa43f1749d",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -182,6 +182,23 @@
         "\"Only… only, I can tell you\" is easily misread as \"only I can tell you\", when ただ here means \"it's just that\"."
       ],
       "prior_receipt_sha256": "653dd99a9ebe5da755c62c850cfd2209f055d30ba71d0cc1477d7a986eab20d2"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "6f9553a684a2352a35041e10aeaee52614ae8a8a5ef785ccadbf9c8d259c1c72",
+      "output_sha256": "c2aa8a58be445ec30c53d6d43c11370f291510f52f798057d19d0a4ab13470eb",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        63
+      ],
+      "findings": [
+        "wct-comparison-8-23-63"
+      ],
+      "prior_receipt_sha256": "72d3702e4413edb900605f2ef9b724c1dbbe806f6b570d9f1375c81e82c0973c"
     }
   ]
 }

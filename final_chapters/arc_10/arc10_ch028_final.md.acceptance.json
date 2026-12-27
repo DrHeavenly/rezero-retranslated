@@ -7,7 +7,7 @@
   "source_path": "raws_jp/arc_10/arc10_ch028_jp.md",
   "source_sha256": "e91d59bfb388087c1222dace1b9d01ecc9a424b54dad5c75e1008a44ca0f6bf9",
   "final_path": "final_chapters/arc_10/arc10_ch028_final.md",
-  "output_sha256": "08707c7ba7a1c6b6239f05ef8a923a7bca8a62ab7c4bd0832d160d113ab6ae73",
+  "output_sha256": "254b8d15c63ade8018220feed58f801bd8a8575a88e310adba4d96da9186a74c",
   "reference_sha256": "ffe0e08526e448bb1a54087da1663464f288d1f88cbe64f4de2fce34f0c35bd5",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -180,6 +180,23 @@
         "\"He wasn't worth trusting\" grammatically points to Marcos, the only man named in the paragraph, but the untrustworthy deeds are Heinkel's."
       ],
       "prior_receipt_sha256": "35af185d09b0bd04d7826e3e5d85b069fb7ed4f657075f7a6a5c83d5dbf43ec0"
+    },
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "08707c7ba7a1c6b6239f05ef8a923a7bca8a62ab7c4bd0832d160d113ab6ae73",
+      "output_sha256": "254b8d15c63ade8018220feed58f801bd8a8575a88e310adba4d96da9186a74c",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        14
+      ],
+      "findings": [
+        "wct-comparison-10-28-14"
+      ],
+      "prior_receipt_sha256": "1f0d53b448e7b203fc4c5293043999c2c67bd2d94968da90a97eff2c0b2a7c38"
     }
   ]
 }

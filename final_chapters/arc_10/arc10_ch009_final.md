@@ -134,7 +134,7 @@ After all, the fourth prince’s monument was far too colorful for a place where
 
 Crouching in front of the sarcophagus as he answered, Ferris narrowed his eyes at the assorted items laid out there.
 
-The goods offered there must have been prepared with heartfelt care by those who had adored the fourth prince resting within, regardless of their station.
+The goods offered there must have been prepared, each with its giver’s own feelings, by those who had adored the fourth prince resting within, regardless of their station.
 
 A proxy visitor was someone granted special permission by the cemetery’s caretaker to bring in such offerings on behalf of those who could not visit the place themselves.
 

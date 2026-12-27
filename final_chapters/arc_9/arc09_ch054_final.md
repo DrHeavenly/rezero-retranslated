@@ -504,13 +504,13 @@ On top of that, this Authority apparently even allowed the *compression* of thou
 
 In fact, slipping past a mere eleven seconds of battle had taken seven thousand retries.
 
-And after all that, he had still let the crucial target, Petra, slip away. Now that she had opened up the exact same distance again, catching up next time would take just as many attempts, if not more.
+And after all that, he had still let the crucial target, Petra, slip away. Now that he was the exact same distance behind again, catching up next time would likely take just as many attempts, if not more.
 
-“Even leaving that aside, the Authority of Melancholy and Valga are the worst possible combo…”
+“Even so, the Authority of Melancholy and Valga are the worst possible combo…”
 
 Among the Aldebusters stood Valga Cromwell, who had already given him grief enough.
 
-That monster of strategy who made zero use of his towering frame was being handed unlimited free thinking time, and he pressed Aldebaran by producing the one and only optimal solution.
+That monster of strategy who made zero use of his towering frame was being handed unlimited free thinking time, and he sought to overwhelm Aldebaran by producing the one and only optimal solution.
 
 It was a nightmarish pairing, like handing an iron club to an ogre.
 

@@ -278,9 +278,9 @@ That it had been the fingers of his left hand was a small mercy. Had it been his
 
 The instant he cautiously poked his head out of the pit to check outside, a fallen trunk right in front of his eyes exploded into splinters.
 
-Evidently, in order to get a clean shot at Subaru and Rem, the Hunter had started clearing away the obstacles blocking their line of fire. They had already deduced that Subaru’s side had no ranged attacks to answer with.
+Evidently, in order to get a clean shot at Subaru and Rem, the Hunter had begun by making it a priority to clear the line of fire. They had already deduced that Subaru’s side had no ranged attacks to answer with.
 
-“Normally, once a sniper’s presence gets discovered, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I can prove ’em wrong.”
+“Normally, once a sniper’s presence gets discovered, relocating is supposed to be basic textbook procedure… Damn it, they’re completely looking down on us. Not that I’ve got any comeback.”
 
 “—. That was the power of a bow and arrow? I cannot believe it. Something like that is not normal.”
 

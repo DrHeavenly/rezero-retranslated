@@ -7,7 +7,7 @@
   "source_path": "raws_jp/if/if_azamuku_jp.md",
   "source_sha256": "673b82df1d8e02114f5087ae20edc60268e4e6cac7f0b6c323344c169f3f8f9d",
   "final_path": "final_if_routes/if_azamuku_final.md",
-  "output_sha256": "e9412e989befa396faedd966e0e6b24e8d31d18c99a91c39c2905f4c2adaed1e",
+  "output_sha256": "43ffeb7f891d86f26e5afc4ddeac6775ceaa2ced6268e12fdc0b81cc0a197a3d",
   "reference_sha256": "514d947651365b3ba25715879b3ecf4c1cfadbaf3f6d9ce1ffa28d6de9e37570",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,42 @@
       "prior_run": "translations/work/if_azamuku-final-20261226",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "wct-comparison-fixes-20261227",
+      "applied_utc": "2026-12-27T23:04:40.432111+00:00",
+      "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
+      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "e9412e989befa396faedd966e0e6b24e8d31d18c99a91c39c2905f4c2adaed1e",
+      "output_sha256": "43ffeb7f891d86f26e5afc4ddeac6775ceaa2ced6268e12fdc0b81cc0a197a3d",
+      "edits_sha256": "a751f39c21061e751f3e6a29ccc56a5fa0a8151eb4282b410043a228dd1a5f57",
+      "blocks": [
+        229,
+        389,
+        635,
+        778,
+        779,
+        780,
+        951,
+        953,
+        1045,
+        1049
+      ],
+      "findings": [
+        "wct-comparison-if-azamuku-1045",
+        "wct-comparison-if-azamuku-1049",
+        "wct-comparison-if-azamuku-229",
+        "wct-comparison-if-azamuku-389",
+        "wct-comparison-if-azamuku-635",
+        "wct-comparison-if-azamuku-778",
+        "wct-comparison-if-azamuku-779",
+        "wct-comparison-if-azamuku-780",
+        "wct-comparison-if-azamuku-951",
+        "wct-comparison-if-azamuku-953"
+      ],
+      "prior_receipt_sha256": "5495b3088b6321c34d1be7f19de79efdad45ddd95592ff13d8b8b4b2c0efe27c"
+    }
+  ]
 }

@@ -148,7 +148,7 @@ Resting a hand gently against her chest, Yae murmured this in response to Aldeba
 
 Slightly discomfited by the color of emotion in her voice, yet making sure never to remark on it, Aldebaran shrugged with a “Hey, hey.”
 
-“That’s not like our all-purpose handy maid Yae-san, looking all meek like that. To leave you unable to back me up, what kind of surprise guest were you getting frisky with?”
+“That’s not like our all-purpose handy maid Yae-san, looking all meek like that. Not even able to back me up—what kind of surprise guest were you getting frisky with?”
 
 “—. ‘Getting frisky’ makes it sound awful, Al-sama. When, as you well know, Yae-chan’s heart is completely under Al-sama’s control.”
 

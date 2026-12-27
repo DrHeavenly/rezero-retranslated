@@ -456,7 +456,7 @@ Fingers to the tip of his narrow chin, Vincent appeared to be weighing Ubilluk�
 
 And sure enough—
 
-“—Natsuki Subaru, your prospects are by no means bright. Whatever the truth of that paltry account you gave of yourself earlier, the fact remains that you have set foot in my country. And in the midst of an unparalleled national crisis, with the Empire about to enter a state of war.”
+“—Natsuki Subaru, your prospects are by no means bright. Whatever the truth of that paltry explanation you gave earlier, the fact remains that you have set foot in my country. And in the midst of an unparalleled national crisis, with the Empire about to enter a state of war.”
 
 “State of war… You mean there’s gonna be a war!? With who… with where!?”
 
@@ -776,7 +776,7 @@ And before he knew what was what he’d been swept along and bundled into a drag
 
 “Indeed I do!”
 
-An expedition where all they told you was the destination was straight out of an old-school variety show. These days you’d probably never get it past compliance, and given the danger of winding up roped into hard labor overseas, maybe one of those modern-day shady part-time job offers was a closer fit.
+An expedition where all they told you was the destination was straight out of an old-school variety show. These days you’d probably never get it past compliance, and given the danger of winding up roped into hard labor overseas, maybe one of those modern-day shady part-time jobs was a closer fit.
 
 Either way it was an ethical foul.
 
@@ -1268,7 +1268,7 @@ Have his life saved at that cost and Natsuki Subaru just couldn’t do it. —Co
 
 “————”
 
-“I don’t figure you pulled this stunt for show or for kicks. —If there’s a future of ruin closing in, I’ve got skin in the game too. After all, this country’s got my Rem hostage. I’m another guy with a reason to do something about the Empire.”
+“I don’t figure you pulled this stunt for show or for kicks. —If there’s a future of ruin closing in, I’ve got skin in the game too. After all, my Rem’s being held hostage in this country. I’m another guy with a reason to do something about the Empire.”
 
 Knowing full well the logic was a stretch, Subaru made that declaration to Chisha.
 
@@ -1554,11 +1554,11 @@ Still Subaru-Schwarz had worked himself ragged in cooperation with Chisha to get
 
 And at the end of all that—
 
-“—Is that a *Witch*?”
+“—Is that the *Witch*?”
 
-Waves rolled in off the heaving lake and showered Cecilus in spray. Behind him, Gustav watched the shadow beside Subaru-Schwarz, his voice tight as he fought to keep the shock out of it.
+Waves rolled in off the heaving lake and showered Cecilus in spray. Behind him, Gustav stood beside Subaru-Schwarz watching the shadow and let the words slip, his voice tight as he fought to keep the shock out of it.
 
-A *Witch*, yes, a *Witch*. A threat of the highest order, exceptionally powerful and utterly beyond control—manifest on the Gladiator Island and barring Subaru-Schwarz and company’s way.
+The *Witch*, yes, the *Witch*. A threat of the highest order, exceptionally powerful and utterly beyond control—manifest on the Gladiator Island and barring Subaru-Schwarz and company’s way.
 
 Cecilus laughing, Subaru-Schwarz and Gustav shuddering.
 
@@ -1900,11 +1900,11 @@ Faced with a fairly reasonable point, Subaru pulled his lips into a frown.
 
 Did that change of subject mean he’d been turned down after all? Of course he knew it went way beyond insensitive to offer Chisha, working so hard for the Empire’s tomorrow, a prospect for life after getting kicked out of the Empire.
 
-“I don’t like that whole tragic last stand thing, trying to pull through by telling yourself you’ve got nowhere to go home to anymore or you’re gonna lose your place in the world. So when I wanna hold out a hand I’m gonna hold it out.”
+“I don’t like that whole tragic last stand thing, trying to pull through with your back against the wall because you’ve got nowhere to go home to anymore or you’re gonna lose your place in the world. So when I wanna hold out a hand I’m gonna hold it out.”
 
 “Natsuki-dono…”
 
-“Okay! That’s it for raising flags the night before the showdown! That’s everything I wanted to… Oh, thanks for taking care of Rem’s living arrangements. Really helped me out, how good you’ve been to her. …Got seriously mixed feelings about this but thanks for Louis while I’m at it.”
+“Okay! That’s it for raising flags the night before the showdown! That’s everything I wanted to… Oh, thanks for looking after Rem. Really helped me out, how good you’ve been to her. …Got seriously mixed feelings about this but thanks for Louis while I’m at it.”
 
 Apparently Louis had grown even closer to Rem while Subaru was away from the imperial capital.
 
@@ -2088,7 +2088,7 @@ His conflict laid bare by his anxiety and excitement, Subaru flailed around begg
 
 “I do not know how fast it can go. Please hold on tight.”
 
-“Yeah! Come to think of it this is my first chance to ride a flying dragon but kinda no time to appreciate that.”
+“Yeah! After all that, this is my first chance to ride a flying dragon but now’s so not the time.”
 
 You didn’t often get the experience of riding on a flying creature and winging freely through the open sky. So far the only one Subaru had flown with under those conditions was Roswaal.
 
@@ -2096,7 +2096,7 @@ Entertaining that useless reflection, Subaru slipped his arms around Rem’s and
 
 And apologizing as Rem protested, “Just a moment!” he cried,
 
-“Back to the imperial capital! Don’t think you can close the book on this story with us dropping out here!”
+“Back to the imperial capital! Don’t you go thinking this story ends with us dropping out!”
 
 ***
 
