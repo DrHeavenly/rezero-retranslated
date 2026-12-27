@@ -75,7 +75,7 @@ Read the relevant note before translating a character's lines. Voice notes descr
 
 ## Special source choices
 
-- IF titles follow the main title, *Starting Life in Another World from Zero*, with one word changed per route, as the raw's katakana titles do (settled 2026-12-26): "<Route> IF — <Gerund> Life in Another World from Zero". カサネル → **Repeating** (Greed), アヤマツ → **Erring** (Pride), オボレル → **Drowning** (Wrath), **Patching Together** (Gluttony), **Mistaking** (Mimagau), **Deceiving** (Azamuku). カサネル is literally "piling up / layering"; "Repeating" was chosen because every use in the story is 試行回数を重ねる, the repetition of attempts. Sloth is "Sloth IF — Natsuki Rem".
+- IF titles follow the main title, *Starting Life in Another World from Zero*, with one word changed per route, as the raw's katakana titles do (settled 2026-12-26): "<Route> IF — <Gerund> Life in Another World from Zero". カサネル → **Repeating** (Greed), アヤマツ → **Erring** (Pride), オボレル → **Drowning** (Wrath), **Patching Together** (Gluttony), **Mistaking** (Mimagau), **Deceiving** (Azamuku), **Offering** (Sasageru; the story uses 捧げる for memories, years and life given up as a price). カサネル is literally "piling up / layering"; "Repeating" was chosen because every use in the story is 試行回数を重ねる, the repetition of attempts. Sloth is "Sloth IF — Natsuki Rem". A closing 『title』Fin line repeats the title without the route name: "Drowning Life in Another World from Zero—Fin".
 - Where a raw runs a token to a fixed count, reproduce the count exactly and preserve its internal punctuation shape: Wrath IF's terror passage is **172** "fear" — four comma-separated, then 168 run together, closing on an em dash. Generate it, don't type it.
 - Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
 - Where a raw contradicts the KB on a fact, the raw wins for that story and the discrepancy is logged, not fixed. Greed IF and Arc 6 ch. 1 call **Shaula** the Sage, where the KB assigns that title to Flugel. Rendered as each raw has it.
@@ -85,6 +85,4 @@ Read the relevant note before translating a character's lines. Voice notes descr
 - **微精霊 → lesser spirit**, **準精霊 → quasi-spirit**, **魔獣 → Witchbeast** (always capitalized; the majority form in the finals, settled 2026-12-24).
 
 ## Open questions, recorded rather than settled
-- **剣奴孤島** — `glossary/arc_6.md` prints "the Gladiator Island"; Sasageru IF is internally consistent in lowercase. Decide whether it is a proper name or descriptive.
-- **ニードナットゥノウ** — scope: fixed across all stories, or local to Azamuku IF?
-- **オコーネル兄妹 → "the O'Connell siblings"** (Sasageru IF) — own romanization, no KB form.
+- (None open. Settled 2026-12-26: 剣奴孤島 is a proper name, **the Gladiator Island**, everywhere; ニードナットゥノウ → "Need not to know" is local to Azamuku IF; オコーネル兄妹 → **the O'Connell siblings**.)

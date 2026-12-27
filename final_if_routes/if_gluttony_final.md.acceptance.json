@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-27T03:54:27.770257+00:00",
+  "source_path": "raws_jp/if/if_gluttony_jp.md",
+  "source_sha256": "fe06c303240049f759561e6d12bcf60a3a1bf97bdddb5f89c0b42facb2a02187",
+  "final_path": "final_if_routes/if_gluttony_final.md",
+  "output_sha256": "aae4f89daab430d6ccc08a74056c2484369752597ab21cd946c55e50e892290e",
+  "reference_sha256": "78fcaf89b5276b284befef4fd1d2c73e346dd8a8c375aab3ad2da940f0171f59",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "047e5f9788ce91b05f16de3e3aa9463c19242601a7e464cf3126bf8bc98082d6"
+  },
+  "evidence": {
+    "run": "translations/work/if_gluttony-final2-20261226",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "fa2a00e53b30f8e4f12f4356e1f7eb2424734c1539a6c59521caf1237ae8299f",
+    "writer": {
+      "role": "writer",
+      "agent": "01a2b386-1ce7-76d0-be8f-b817c172c6b0",
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-26T18:18:21.985964+00:00",
+      "source_sha256": "fe06c303240049f759561e6d12bcf60a3a1bf97bdddb5f89c0b42facb2a02187",
+      "reference_sha256": "7ffafa610be5ad59568ebccd532ce10c32bb45792dce9a1d21673d0ae883c472",
+      "output_sha256": "16480b4e56c0c8e2a6397d53d43325fdc8eecf4b029b05349a773153522bc911",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "0b506474-c932-4a69-aa10-0fafbc795f9f",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-27T03:51:03.380527+00:00",
+      "source_sha256": "fe06c303240049f759561e6d12bcf60a3a1bf97bdddb5f89c0b42facb2a02187",
+      "reference_sha256": "78fcaf89b5276b284befef4fd1d2c73e346dd8a8c375aab3ad2da940f0171f59",
+      "draft_sha256": "97caec076055211984a17e1b7eb59d5450970dec278e11e5ad042b951c38ea53",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "aae4f89daab430d6ccc08a74056c2484369752597ab21cd946c55e50e892290e",
+      "report_sha256": "bac6f45ea3babfc25531b49ae5e3d47c4919c3fa597f08cc56f3668b77cc16d0",
+      "changes_reported": 22,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "97caec076055211984a17e1b7eb59d5450970dec278e11e5ad042b951c38ea53",
+      "prior_receipt_sha256": "a73b291113cab2073182b4cdc4310cfbbab635252ea3df12418363c7443cee27",
+      "prior_run": "translations/work/if_gluttony-final-20261226",
+      "checker_skipped": true
+    }
+  }
+}

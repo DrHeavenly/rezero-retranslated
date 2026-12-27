@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-27T03:54:28.576876+00:00",
+  "source_path": "raws_jp/if/if_mimagau_jp.md",
+  "source_sha256": "c505d03517fb79126b10a148cabdc9cb3b1a8c6e2a880dbc56ee9e799b3be89a",
+  "final_path": "final_if_routes/if_mimagau_final.md",
+  "output_sha256": "06b84c0898b14e37be6c2dc11b19d6f61f51b093e956a1bacd0822d3dd2e5ed3",
+  "reference_sha256": "c71f64985a2074943fc2fb734c3bac134c1d1ca906373b317d3d97e8b79d753d",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "047e5f9788ce91b05f16de3e3aa9463c19242601a7e464cf3126bf8bc98082d6"
+  },
+  "evidence": {
+    "run": "translations/work/if_mimagau-final-20261226",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "c37d54064469f114c3b92241d50c010338025a1af8f59b2701287f89f6384e21",
+    "writer": {
+      "role": "writer",
+      "agent": "01a2b386-2e75-7602-82f2-920f37ac219c",
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-26T18:15:16.816552+00:00",
+      "source_sha256": "c505d03517fb79126b10a148cabdc9cb3b1a8c6e2a880dbc56ee9e799b3be89a",
+      "reference_sha256": "c289b0c8bc18fd543a6b688e648cb57f822722cfaaa629c0492cb05ad30ca841",
+      "output_sha256": "1fb25d5f2bf121c4b421709dc4867d707e0b08881c0446e05ccf7c82ec266c7d",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "63dc7841-8f49-4291-be01-4d091b4e7da5",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-27T03:39:03.766403+00:00",
+      "source_sha256": "c505d03517fb79126b10a148cabdc9cb3b1a8c6e2a880dbc56ee9e799b3be89a",
+      "reference_sha256": "c71f64985a2074943fc2fb734c3bac134c1d1ca906373b317d3d97e8b79d753d",
+      "draft_sha256": "3569c198dc33e4f5df1a23aa8142ec7489347028b7de911eed596eefc88a0b27",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "06b84c0898b14e37be6c2dc11b19d6f61f51b093e956a1bacd0822d3dd2e5ed3",
+      "report_sha256": "1d79225738ec38460a319d313fc97e33639c1e70a66270c28ee7181bf72ef260",
+      "changes_reported": 18,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "3569c198dc33e4f5df1a23aa8142ec7489347028b7de911eed596eefc88a0b27",
+      "prior_receipt_sha256": "633a9b299a4722edce4f870db36fdc48179441a3ff7c1f94be5adafd82b7d8a9",
+      "prior_run": "translations/work/if_mimagau-20261226-130347",
+      "checker_skipped": true
+    }
+  }
+}

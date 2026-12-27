@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-27T03:54:30.752001+00:00",
+  "source_path": "raws_jp/if/if_sasageru_jp.md",
+  "source_sha256": "9632642f88958d925a1a213a3f2a62d9dfa254eab9354973e833a91cc0cc1b47",
+  "final_path": "final_if_routes/if_sasageru_final.md",
+  "output_sha256": "b13fb9fd7c392a7612eed320de61a762d7c20905f29d4a22b8a3cf1409159726",
+  "reference_sha256": "f43727c63d826ed740871da71585596a5b690357ce0dedcbaf276d41e97903ec",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "047e5f9788ce91b05f16de3e3aa9463c19242601a7e464cf3126bf8bc98082d6"
+  },
+  "evidence": {
+    "run": "translations/work/if_sasageru-final2-20261226",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "4690adc0349e869024b9e3edf8093dc25228ccd4835c97220c834996fecce17e",
+    "writer": {
+      "role": "writer",
+      "agent": "01a2b4ba-b2a1-7fa2-9dad-86dc31ab1d8d",
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-26T23:58:21.118205+00:00",
+      "source_sha256": "9632642f88958d925a1a213a3f2a62d9dfa254eab9354973e833a91cc0cc1b47",
+      "reference_sha256": "03c4283d569178062b5061e9724090d7ad4335f99933a922f7d3cc8bc2700eb0",
+      "output_sha256": "65296a34b062357ff8395b077f1f2ce78d64577ce15a13e4f15820996aaaea39",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "976b1201-02f9-42ee-919f-b4a10aa13aaa",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-27T03:50:59.877376+00:00",
+      "source_sha256": "9632642f88958d925a1a213a3f2a62d9dfa254eab9354973e833a91cc0cc1b47",
+      "reference_sha256": "f43727c63d826ed740871da71585596a5b690357ce0dedcbaf276d41e97903ec",
+      "draft_sha256": "98fc9251e3450333e3c4ea794ae5d6055ebf959749e1b0958d2fdf05db29b1d2",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "b13fb9fd7c392a7612eed320de61a762d7c20905f29d4a22b8a3cf1409159726",
+      "report_sha256": "902575812a6d11c10216a328e005e447c0c7ae0e7058d6eeecb537974dd4bb5c",
+      "changes_reported": 13,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "98fc9251e3450333e3c4ea794ae5d6055ebf959749e1b0958d2fdf05db29b1d2",
+      "prior_receipt_sha256": "292d8112d915fe1235f2cf0f7b4c61aa79e6a4b0371634d551ba5ab8c20b0a4c",
+      "prior_run": "translations/work/if_sasageru-final-20261226",
+      "checker_skipped": true
+    }
+  }
+}

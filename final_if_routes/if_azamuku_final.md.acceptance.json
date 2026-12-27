@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-27T03:54:29.702543+00:00",
+  "source_path": "raws_jp/if/if_azamuku_jp.md",
+  "source_sha256": "673b82df1d8e02114f5087ae20edc60268e4e6cac7f0b6c323344c169f3f8f9d",
+  "final_path": "final_if_routes/if_azamuku_final.md",
+  "output_sha256": "e9412e989befa396faedd966e0e6b24e8d31d18c99a91c39c2905f4c2adaed1e",
+  "reference_sha256": "514d947651365b3ba25715879b3ecf4c1cfadbaf3f6d9ce1ffa28d6de9e37570",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "047e5f9788ce91b05f16de3e3aa9463c19242601a7e464cf3126bf8bc98082d6"
+  },
+  "evidence": {
+    "run": "translations/work/if_azamuku-final2-20261226",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "5bac0e0c2c2b8227a138f36ab8c04b867de71a1475de04f01c8f048a69a5e6c5",
+    "writer": {
+      "role": "writer",
+      "agent": "01a2b4ba-a0c1-7e72-bce9-f5cf1acf8d29",
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-26T23:57:55.689921+00:00",
+      "source_sha256": "673b82df1d8e02114f5087ae20edc60268e4e6cac7f0b6c323344c169f3f8f9d",
+      "reference_sha256": "ec39a111a276d2877d3fa0602c3ea66b6b7f98383301db26dd56fe3a6c9f7268",
+      "output_sha256": "fe01d870d66d2106a6762397e6abf549a38194a80366f701cc904417b8af925b",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "7536c276-475d-40c8-89cf-35d2eca07bf8",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-27T03:51:13.245441+00:00",
+      "source_sha256": "673b82df1d8e02114f5087ae20edc60268e4e6cac7f0b6c323344c169f3f8f9d",
+      "reference_sha256": "514d947651365b3ba25715879b3ecf4c1cfadbaf3f6d9ce1ffa28d6de9e37570",
+      "draft_sha256": "bfe7dfd601e519803d9680ccc068a2d0d6e61f5349a7bd66278cb292d916972d",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "e9412e989befa396faedd966e0e6b24e8d31d18c99a91c39c2905f4c2adaed1e",
+      "report_sha256": "0a9038b1bcfeca1c660e7f274afffedac8f3d58ad9aa42ec2eddbb851f99627c",
+      "changes_reported": 19,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "bfe7dfd601e519803d9680ccc068a2d0d6e61f5349a7bd66278cb292d916972d",
+      "prior_receipt_sha256": "7ce173ee507fd0aeba0475f5734e5013459ce7300440e56bbed5841c573a3e31",
+      "prior_run": "translations/work/if_azamuku-final-20261226",
+      "checker_skipped": true
+    }
+  }
+}

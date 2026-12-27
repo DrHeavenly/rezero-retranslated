@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-27T03:54:26.912993+00:00",
+  "source_path": "raws_jp/if/if_wrath_jp.md",
+  "source_sha256": "9fb5da81a80768d7ca86bb3c379730a03dc7006e1d48a2027385b0b831197781",
+  "final_path": "final_if_routes/if_wrath_final.md",
+  "output_sha256": "28b3ebdcb0237282be0c57d39f0e04f687474314ce727fda14ec3c72b307c124",
+  "reference_sha256": "03cc62a4d0e857ca706728f33173f8b12dd8403410ec44a1cf7e8a5e0c26d607",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "047e5f9788ce91b05f16de3e3aa9463c19242601a7e464cf3126bf8bc98082d6"
+  },
+  "evidence": {
+    "run": "translations/work/if_wrath-final2-20261226",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "ad41124cb965ab13cef3d029fb3da07ec95f7e112205b90aa65afff6068c7043",
+    "writer": {
+      "role": "writer",
+      "agent": "01a2b386-0b59-7d12-96da-80cb2b388b28",
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-26T18:19:04.381537+00:00",
+      "source_sha256": "9fb5da81a80768d7ca86bb3c379730a03dc7006e1d48a2027385b0b831197781",
+      "reference_sha256": "973f547a572393ecf906d994fc1e3c1c6f3f516e04a252028e0e43d86ea44031",
+      "output_sha256": "d374ae00431a7d3ca053ba6df3f5fbd7a4c21581d012de3a8a1c190130361768",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "b93a520a-39ef-47ed-a6b7-c2d8d952477e",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-27T03:51:15.910444+00:00",
+      "source_sha256": "9fb5da81a80768d7ca86bb3c379730a03dc7006e1d48a2027385b0b831197781",
+      "reference_sha256": "03cc62a4d0e857ca706728f33173f8b12dd8403410ec44a1cf7e8a5e0c26d607",
+      "draft_sha256": "a6bf0d57bb5cbf9bba6c461f43de441985d0bc66777d0f632467f157c93612bf",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "28b3ebdcb0237282be0c57d39f0e04f687474314ce727fda14ec3c72b307c124",
+      "report_sha256": "618c03b4e94686f3db872208df15a89dc4edb8cde5a5cc5355fee748c6304ba3",
+      "changes_reported": 24,
+      "unresolved_listed": 0
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "a6bf0d57bb5cbf9bba6c461f43de441985d0bc66777d0f632467f157c93612bf",
+      "prior_receipt_sha256": "1d91f2416f4f96c77760e0a25a25437adcbd3d51b4b2552f05f30df5005386b3",
+      "prior_run": "translations/work/if_wrath-final-20261226",
+      "checker_skipped": true
+    }
+  }
+}
