@@ -79,7 +79,7 @@ export default async function ChapterPage({
           {entry.titleJa && <JapaneseTitle>{entry.titleJa}</JapaneseTitle>}
         </header>
 
-        <ChapterProse markdown={entry.body} speakers={speakers} search={{ title: entry.title, context: `${arcShortTitle(entry.arc)}, ${entry.kindLabel}` }} />
+        <ChapterProse markdown={entry.body} speakers={speakers} />
 
         <footer className="chapter-end">
           {next && panel && (

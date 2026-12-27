@@ -46,7 +46,7 @@ export function chapterHtml(markdown: string, speakers: SpeakerLabels): string {
       const n = (seen.get(key) ?? 0) + 1;
       seen.set(key, n);
       const speaker = speakers[n === 1 ? key : `${key}~${n}`];
-      if (speaker) label = `<span class="speaker" data-pagefind-ignore="">${escapeHtml(speaker)}: </span>`;
+      if (speaker) label = `<span class="speaker">${escapeHtml(speaker)}: </span>`;
     }
     return `<p id="p-${block.offset}">${label}${block.html}</p>`;
   }).join("\n");

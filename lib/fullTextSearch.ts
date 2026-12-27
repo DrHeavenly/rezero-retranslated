@@ -2,9 +2,8 @@
 
 /**
  * Full-text search over chapter prose, through the Pagefind index that
- * `npm run build` writes to public/pagefind after `next build`. The index is
- * fetched in small chunks on first use, so it costs nothing until a reader
- * searches. In `next dev` there is no index and this returns no results.
+ * tools/build_search.mjs writes to public/pagefind. The index is fetched in small
+ * chunks on first use, so it costs nothing until a reader searches.
  */
 
 export interface TextHit {
@@ -67,10 +66,9 @@ export async function searchText(query: string, limit = 8): Promise<TextHit[]> {
       const best = anchor ? counts.get(anchor)! : 0;
       if (count > best || (count === best && anchor && candidate.location < anchor.location)) anchor = candidate;
     }
-    const path = page.url.replace(/\.html$/, "").replace(/\/index$/, "/");
     return {
-      href: `${path}${anchor ? `#${anchor.id}` : ""}`,
-      title: page.meta.title ?? path,
+      href: `${page.url}${anchor ? `#${anchor.id}` : ""}`,
+      title: page.meta.title ?? page.url,
       context: page.meta.context ?? "",
       excerpt: page.excerpt,
     };

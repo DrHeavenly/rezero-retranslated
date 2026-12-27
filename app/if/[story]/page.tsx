@@ -74,7 +74,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           )}
         </header>
 
-        <ChapterProse markdown={story.body} speakers={speakers} search={{ title: story.title, context: `IF route, ${story.label}` }} />
+        <ChapterProse markdown={story.body} speakers={speakers} />
 
         <footer className="chapter-end">
           {next && panel && (
