@@ -11,8 +11,8 @@ import path from "node:path";
 interface DialogueSpeakerMap {
   schema: 2;
   final: string;
-  /** Paragraph key (see `paragraphKey`) → speaker label, in document order. */
-  labels: Record<string, string>;
+  /** Paragraph key (see `paragraphKey`) → speaker label, in document order. Null: narration that opens with a quoted word. */
+  labels: Record<string, string | null>;
 }
 
 export type SpeakerLabels = Record<string, string>;

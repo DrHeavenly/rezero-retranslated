@@ -350,6 +350,14 @@ import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{
         import dialogue_speaker_map as dsm
         self.assertEqual(dsm.paragraph_key('> \u201cHi,\u201d   said\n> Subaru.'),'7243c171d682b26c')
         self.assertEqual(dsm.paragraph_key('- \u201cHello.\u201d'),'b3bc106680420269')
+    def test_label_suspects(self):
+        import label_voices
+        jp=['「俺だ」']*20+['「私だ」']*20;en=['“It is me.”']*40;labels=['Subaru']*20+['Rem']*19+['Subaru'];ix=[2*i for i in range(39)]+[77]
+        text=lambda x:[y for z in x for y in (z,'Narration.')]
+        found=label_voices.suspects({'c':(text(en),text(jp),ix[:-1]+[78],labels)})
+        self.assertEqual(list(found['c']),[39]);self.assertIn('私 is rare for Subaru',found['c'][39])
+        found=label_voices.suspects({'c':(['“A.”','“B.”','Said.','“C.”'],['「あ」']*4,[0,1,3],['Rem']*3)})
+        self.assertEqual(list(found['c']),[1])
     def test_settled_terms_check_catches_drift(self):
         data={'terms':[{'jp':'飛竜','en':'[Ff]lying dragon','exceptions':['c:3']}],'never':[r'\b[Ww]yverns?\b']}
         text=[('c',1,'飛竜だ','A flying dragon.'),('c',2,'飛竜だ','A wyvern.'),('c',3,'飛竜だ','It flew.'),('c',4,'犬だ','A dog.')]

@@ -9,7 +9,9 @@ the key suffix `~2`, a third `~3`, and so on.
 
 Workflow: `packet` prints the numbered dialogue with context; write a JSON array
 with one label per numbered line, in order; `write` turns it into the keyed map;
-`validate` checks it against the current final.
+`validate` checks it against the current final. The label "Narration" marks a
+paragraph that opens with a quoted word but is not dialogue; it is stored as null,
+and the site shows no label there.
 """
 
 from __future__ import annotations
@@ -119,6 +121,7 @@ def write(final_path: Path, speakers_path: Path) -> int:
     if problems:
         print(f"FAIL: {'; '.join(problems)}")
         return 1
+    speakers = [None if speaker == "Narration" else speaker for speaker in speakers]
     destination = map_path(final_path)
     destination.parent.mkdir(parents=True, exist_ok=True)
     data = {"schema": 2, "final": final_path.resolve().relative_to(ROOT).as_posix(), "labels": dict(zip(keys, speakers))}
@@ -150,7 +153,7 @@ def validate(final_path: Path, quiet: bool = False) -> bool:
         problems.append("labels must be an object")
     elif isinstance(labels, dict):
         for key, speaker in labels.items():
-            if (problem := label_problem(speaker)):
+            if speaker is not None and (problem := label_problem(speaker)):
                 problems.append(f"{key} {problem}")
         stale = [key for key in labels if key not in set(keys)]
         unlabelled = [key for key in keys if key not in labels]

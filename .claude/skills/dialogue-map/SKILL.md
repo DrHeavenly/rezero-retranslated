@@ -42,6 +42,9 @@ dialogue and paragraphs with two speakers get no label.
    does not have to carry them. If a line is genuinely unattributable from the text, `???` is the
    correct answer, not a defect in the final to repair.
 
+6. **`Narration` for a paragraph that is not dialogue** but opens with a quoted word (*“Pouting” was a
+   word used for a sulking child*). `write` stores it as null and the site shows no label.
+
 ## Procedure
 
 1. Build maps only for the chapters the user named. Treat the request as confirmation that editing

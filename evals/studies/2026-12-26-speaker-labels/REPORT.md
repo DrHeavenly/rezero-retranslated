@@ -25,6 +25,14 @@
 - Random sample: 16 windows of 12 lines (about 190 lines), no wrong speaker found. With that sample, up to about 1.6% wrong would still be possible.
 - Every chapter has one label per dialogue line.
 
+**Recheck step added (2026-12-27).** The Arc 7 result above was too good: when both Haiku passes make the same mistake, nothing sends the line to Opus, and a clean sample of 190 lines cannot show errors this rare. `tools/label_voices.py` flags two signs of a wrong label: one speaker on two quotes in a row with no narration between, and a pronoun, dialect or manner that speaker rarely uses. `label_speakers.py <arc> --recheck` has Opus low reread the exchange around each flag. A later run reads only lines newly flagged.
+
+- Arcs 7 and 8 (22,406 lines): 317 lines flagged, 133 labels changed (roughly 1 in 170), $5.87 at list price. The coordinator read nearly all the changes in context and agreed with those. Typical faults: Abel and Serina swapped (arc07_ch099), Anastasia's lines given to Serina (arc08_ch026), a silent beat given to the wrong person.
+- The second run changed 2 labels, so more runs are not worth it. A wrong run can go on past the excerpt; read a few lines beyond any long one.
+- Arc 8: 73 chapters, 7,286 lines. `audit.py` led to 40 more corrections, nearly all early names (`fix_arc08.py`). Random sample after that: 18 windows, about 210 lines, no wrong speaker; up to about 1.4% wrong would still be possible, and errors that leave neither sign are not caught.
+- Paragraphs of narration that open with a quoted word get `Narration`, which `dialogue_speaker_map.py write` stores as null, so the site shows no label.
+- `changes.py arc08` prints the recheck's changes in context; `sample.py arc08 9 1` prints random windows.
+
 **Full run, first estimate (too low).** At the same rate, 34,900 lines cost about $21 at list price. The 2026-12-25 scan cost $19.70 and used 50–55 points of one five-hour window, so expect about half a session. Whole-chapter Opus would cost about $60.
 
 **Limits.** One coordinator (Opus) judged the disputed lines, and the settling model is also Opus. Labels are in the git-ignored `translations/work/speaker-labels/`; nothing was written to `dialogue_speakers/`.
