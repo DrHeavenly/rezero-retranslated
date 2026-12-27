@@ -31,8 +31,8 @@ export interface IfStory {
   titleJa?: string;
   /** One- or two-sentence premise, folded away at the head of the story */
   blurb?: string;
-  /** What the premise gives away, shown before it is opened */
-  spoils?: string;
+  /** The last main-story arc the premise gives away, shown before it is opened */
+  spoilsThrough?: number;
   body: string;
   /** Prose word count, for the length figures on the index and reading page */
   wordCount: number;
@@ -73,7 +73,7 @@ const COVER_NAMES_JA: Record<string, string> = {
 };
 
 /**
- * The premise at the head of each route, behind its warning in STORY_SPOILS, so a
+ * The premise at the head of each route, behind its warning in SPOILS_THROUGH, so a
  * reader can see where it splits off from the main arcs before starting it. These describe the point of
  * divergence only — where in the timeline the story begins and which choice
  * goes the other way — not what follows from it.
@@ -98,18 +98,18 @@ const STORY_BLURBS: Record<string, string> = {
 };
 
 /**
- * The main-story events each premise gives away. The owner wants the event itself
- * named, so readers know exactly what they would be spoiled on before opening it.
+ * How far into the main story each premise gives things away. The warning names
+ * the arc and nothing else: saying what happens there would be the spoiler.
  */
-const STORY_SPOILS: Record<string, string> = {
-  mimagau: "Spoils how Arc 1 begins: Subaru is summoned to another world and meets a silver-haired half-elf.",
-  pride: "Spoils Arc 1: Subaru goes back in time whenever he dies, and gets out of the Loot House alive.",
-  wrath: "Spoils Arc 2: a curse kills Rem in one of Subaru’s loops, and he saves her in a later one.",
-  sloth: "Spoils Arc 3: Subaru asks Rem to run away with him, and she turns him down.",
-  greed: "Spoils Arc 4: Echidna offers Subaru a contract, and he turns it down.",
-  gluttony: "Spoils Arc 6: Subaru loses his memories, then gets them back.",
-  azamuku: "Spoils the end of Arc 6: Subaru, Rem and Louis are thrown into the Vollachian Empire.",
-  sasageru: "Spoils Arc 9: Subaru and Beatrice are sealed away, then freed.",
+const SPOILS_THROUGH: Record<string, number> = {
+  mimagau: 2,
+  pride: 1,
+  wrath: 2,
+  sloth: 3,
+  greed: 4,
+  gluttony: 6,
+  azamuku: 6,
+  sasageru: 9,
 };
 
 /** Where each route leaves the main story, for the line under its cover. */
@@ -216,7 +216,7 @@ function parseFile(filePath: string): IfStory {
     title,
     titleJa: sourceTitle(filePath),
     blurb: STORY_BLURBS[route],
-    spoils: STORY_SPOILS[route],
+    spoilsThrough: SPOILS_THROUGH[route],
     body,
     wordCount: countWords(body),
     filePath: path.relative(REPO_ROOT, filePath),
