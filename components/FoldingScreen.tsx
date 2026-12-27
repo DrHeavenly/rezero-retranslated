@@ -5,7 +5,7 @@ import { ScreenPanel } from "@/components/Scene";
 import type { IfRoute } from "@/lib/ifStories";
 import { coverCloth } from "@/lib/palette";
 
-/** The IF routes as one folding screen: the same mountains across every panel, under eight skies (components/Scene.tsx). */
+/** The IF routes as one folding screen: a slice of every cover, joined into one landscape (components/Scene.tsx). */
 export default function FoldingScreen({ routes }: { routes: IfRoute[] }) {
   return (
     <ul className="screen">

@@ -25,22 +25,23 @@ function noise(seed: number) {
 /** The outline of some land from `left` to the board's right edge: its height at each step, closed below the board. */
 function land(left: number, step: number, height: (x: number) => number): string {
   let last = Math.round(height(left) * 10) / 10;
-  let d = `M${left} 304V${last}`;
+  let d = `M${left} 330V${last}`;
   const across = Math.round(step * 10) / 10;
   for (let x = left + across; x < 206 + across; x += across) {
     const next = Math.round(height(x) * 10) / 10;
     d += `l${across} ${n(next - last)}`;
     last = next;
   }
-  return `${d}V304Z`;
+  return `${d}V330Z`;
 }
 
 /** Mountains: broad noise with finer, sharper noise on its slopes. */
-function range(left: number, y: number, rise: number, width: number, seed: number) {
+function peaks(y: number, rise: number, width: number, seed: number) {
   const broad = noise(seed);
   const fine = noise(seed + 50);
-  return land(left, 3.5, (x) => y - rise * (0.5 + 0.5 * broad(x / width)) - rise * 0.16 * fine(x / 7));
+  return (x: number) => y - rise * (0.5 + 0.5 * broad(x / width)) - rise * 0.16 * fine(x / 7);
 }
+const range = (left: number, y: number, rise: number, width: number, seed: number) => land(left, 3.5, peaks(y, rise, width, seed));
 
 /** Jungle: a slope whose edge is broken by crowns about `crown` wide, no two alike. */
 function forest(left: number, y: number, rise: number, width: number, crown: number, seed: number) {
@@ -59,34 +60,42 @@ function forest(left: number, y: number, rise: number, width: number, crown: num
 }
 
 /** Dunes: long swells that climb slowly to a sharp crest and fall away behind it. */
-function dunes(left: number, y: number, rise: number, width: number, shift: number) {
-  return land(left, 4, (x) => {
-    const t = (((x + shift) / width) % 1 + 1) % 1;
-    return y - rise * (t < 0.7 ? (t / 0.7) ** 1.7 : (1 - (t - 0.7) / 0.3) ** 1.8);
-  });
-}
+const swells = (y: number, rise: number, width: number, shift: number) => (x: number) => {
+  const t = (((x + shift) / width) % 1 + 1) % 1;
+  return y - rise * (t < 0.7 ? (t / 0.7) ** 1.7 : (1 - (t - 0.7) / 0.3) ** 1.8);
+};
+const dunes = (left: number, y: number, rise: number, width: number, shift: number) => land(left, 4, swells(y, rise, width, shift));
 
 /** Spires on the skyline, [x, height, half width], standing on y. */
 const spires = (y: number, list: [number, number, number][]) =>
   list.map(([x, h, w]) => `M${n(x - w)} ${y}V${n(y - h * 0.62)}L${x} ${n(y - h)}L${n(x + w)} ${n(y - h * 0.62)}V${y}Z`).join("");
 
-/** One course of roofs along a street, no two houses alike, their walls closed below y. `tiled` sweeps the eaves up, as in Kararagi. */
-function roofs(left: number, y: number, size: number, seed: number, tiled = false) {
+/**
+ * One course of roofs along a street, no two houses alike. `tiled` sweeps the eaves
+ * up, as in Kararagi. The street is level at y, or follows `street` and leaves the
+ * ground bare outside `from` and `to`.
+ */
+function roofs(left: number, y: number, size: number, seed: number, tiled = false, street = (_x: number) => y, from = -Infinity, to = Infinity) {
   const vary = noise(seed);
-  let d = `M${left} 304V${n(tiled ? y - size * 0.14 : y)}H206V304Z`;
+  const foot = tiled ? size * 0.14 : 0;
+  let d = from === -Infinity ? `M${left} 330V${n(y - foot)}H206V330Z` : land(left, 4, (x) => street(x) - foot * Math.max(0, Math.min(1, (x - from) / 12, (to - x) / 12)));
   for (let x = left, i = 0; x < 206; i++) {
     const w = size * (1.25 + 0.45 * vary(i * 3.1));
-    const eaves = y - size * (0.22 + 0.2 * vary(i * 5.3 + 40));
+    const ground = street(x + w / 2);
+    const eaves = ground - size * (0.22 + 0.2 * vary(i * 5.3 + 40));
+    const base = n(Math.max(street(x), street(x + w)) + 2);
     const at = (t: number) => n(x + w * t);
-    if (tiled) {
+    if (x < from || x + w > to) {
+      // Bare ground.
+    } else if (tiled) {
       const ridge = eaves - size * 0.36;
       const sweep = n(eaves - size * 0.07);
-      d += `M${at(0.08)} ${y + 1}V${n(eaves)}L${at(-0.04)} ${n(eaves - 1.2)}Q${at(0.16)} ${sweep} ${at(0.24)} ${n(ridge)}H${at(0.76)}Q${at(0.84)} ${sweep} ${at(1.04)} ${n(eaves - 1.2)}L${at(0.92)} ${n(eaves)}V${y + 1}Z`;
+      d += `M${at(0.08)} ${base}V${n(eaves)}L${at(-0.04)} ${n(eaves - 1.2)}Q${at(0.16)} ${sweep} ${at(0.24)} ${n(ridge)}H${at(0.76)}Q${at(0.84)} ${sweep} ${at(1.04)} ${n(eaves - 1.2)}L${at(0.92)} ${n(eaves)}V${base}Z`;
     } else {
       // Slates and lean-tos: the ridge is seldom in the middle, and some houses keep a chimney.
       const ridge = eaves - size * (0.34 + 0.1 * vary(i * 7.7 + 80));
       const peak = 0.5 + 0.22 * vary(i * 2.3 + 7);
-      d += `M${at(0)} ${y + 1}V${n(eaves)}L${at(peak)} ${n(ridge)}L${at(1)} ${n(eaves)}V${y + 1}Z`;
+      d += `M${at(0)} ${base}V${n(eaves)}L${at(peak)} ${n(ridge)}L${at(1)} ${n(eaves)}V${base}Z`;
       if (i % 3 === 1) d += `M${at(0.72)} ${n(eaves)}V${n(ridge - size * 0.1)}H${at(0.82)}V${n(eaves)}Z`;
     }
     x += w;
@@ -95,16 +104,19 @@ function roofs(left: number, y: number, size: number, seed: number, tiled = fals
 }
 
 /** Ice: straight faces broken off at sharp points. */
-function ice(left: number, y: number, rise: number, step: number, seed: number) {
+function crags(left: number, y: number, rise: number, step: number, seed: number) {
   const face = noise(seed);
-  return land(left, step, (x) => {
-    const i = Math.round((x - left) / step);
-    return y - rise * (0.5 + 0.5 * face(i)) * (i % 2 ? 1 : 0.45);
-  });
+  const point = (i: number) => y - rise * (0.5 + 0.5 * face(i)) * (i % 2 ? 1 : 0.45);
+  return (x: number) => {
+    const at = (x - left) / step;
+    const i = Math.floor(at + 1e-6);
+    return point(i) + (point(i + 1) - point(i)) * Math.max(0, at - i);
+  };
 }
+const ice = (left: number, y: number, rise: number, step: number, seed: number) => land(left, step, crags(left, y, rise, step, seed));
 
 /** Still water from y down. */
-const water = (left: number, y: number) => `M${left} 304V${y}H206V304Z`;
+const water = (left: number, y: number) => `M${left} 330V${y}H206V330Z`;
 
 /** The capital's castle on its hill, as far off as Arc 10 sees it, its foot at y. */
 const CASTLE: [number, number, number][] = [[44, 16, 3], [51, 25, 2.4], [58, 34, 3], [65, 42, 2.4], [73, 62, 4], [81, 45, 2.6], [88, 34, 3], [95, 24, 2.4], [102, 16, 3]];
@@ -112,6 +124,9 @@ const castle = (y: number) => `${spires(y - 14, CASTLE)}M30 ${y}L38 ${y - 18}H54
 
 /** The same castle at the water's edge, on a low shore. */
 const lakeside = (y: number) => `${spires(y - 4, CASTLE)}M-10 ${y}Q20 ${y - 6} 40 ${y - 7}H54L56 ${y - 14}H90L92 ${y - 7}H106Q126 ${y - 6} 156 ${y}Z`;
+
+/** The Crystal Palace: broad cut faces, standing on y. */
+const palace = (y: number) => spires(y, [[46, 22, 3.6], [54, 36, 4.2], [63, 50, 4.6], [73, 76, 6], [84, 56, 4.8], [93, 40, 4.2], [101, 26, 3.6]]);
 
 /** Light on water: short strokes under it, wider and further apart as they come near. */
 const glints = (x: number, y: number, count: number, width: number, seed: number) => {
@@ -129,6 +144,13 @@ const PIECES = [[12, 88, 0.95], [88, 176, 0.72], [176, 258, 1], [258, 372, 0.82]
   const point = (a: number) => { const [px, py] = turn(a, 26); return `${n(66 + ox + px)} ${n(150 + oy + py)}`; };
   return [`M${n(57 + ox)} ${n(158 + oy)}L${point(from)}A26 26 0 0 1 ${point(to)}Z`, bright];
 });
+
+/** The three rises of the tea party's meadow, far to near. */
+const MEADOW = [
+  (x: number) => 236 + 3 * Math.sin(x / 31),
+  (x: number) => 266 - 16 * Math.exp(-(((x - 76) / 62) ** 2)) + 2 * Math.sin(x / 47),
+  (x: number) => 288 + 5 * Math.sin(x / 40 + 2),
+];
 
 interface Scene {
   /** The light: where it is, how far its glow reaches, and the light itself. */
@@ -267,10 +289,10 @@ const SCENES: Record<Volume, Scene> = {
       </g>
     ),
     layers: (left) => [
-      [land(left, 5, (x) => 236 + 3 * Math.sin(x / 31)), "#a9cba0", "#c6ddb2", 226],
+      [land(left, 5, MEADOW[0]), "#a9cba0", "#c6ddb2", 226],
       ["M75.3 256V219Q66 219.5 58 224Q61 211 76 209.5Q91 211 94 224Q86 219.5 76.7 219V256ZM64 239.5H88V241H77V254H75V241H64ZM58.5 236H60.3V243.5H65V254H63.6V245H60V254H58.5ZM91.7 236H93.5V254H92V245H88.4V254H87V243.5H91.7Z", "#345d45", "#345d45", 210],
-      [land(left, 4, (x) => 266 - 16 * Math.exp(-(((x - 76) / 62) ** 2)) + 2 * Math.sin(x / 47)), "#6fa277", "#8fbb8b", 250],
-      [land(left, 4, (x) => 288 + 5 * Math.sin(x / 40 + 2)), "#3f7552", "#4f8660", 280],
+      [land(left, 4, MEADOW[1]), "#6fa277", "#8fbb8b", 250],
+      [land(left, 4, MEADOW[2]), "#3f7552", "#4f8660", 280],
     ],
     settle: "0 36",
   },
@@ -293,7 +315,7 @@ const SCENES: Record<Volume, Scene> = {
     body: <g><path d="M68 109A27 27 0 0 0 68 163Z" /><circle cx="68" cy="136" r="26.5" fill="none" stroke="currentColor" strokeWidth="1" opacity=".8" /></g>,
     layers: (left) => [
       [range(left, 226, 24, 40, 83), "#a85c36", "#c27b4d", 200],
-      [spires(252, [[46, 22, 3.6], [54, 36, 4.2], [63, 50, 4.6], [73, 76, 6], [84, 56, 4.8], [93, 40, 4.2], [101, 26, 3.6]]) + range(left, 248, 8, 36, 89), "#6f3219", "#95502e", 190],
+      [palace(252) + range(left, 248, 8, 36, 89), "#6f3219", "#95502e", 190],
       [roofs(left, 272, 15, 91), "#4b1f10", "#66311b", 252],
       [range(left, 296, 12, 38, 97), "#2a1009", "#33150b", 282],
     ],
@@ -316,63 +338,157 @@ const SCENES: Record<Volume, Scene> = {
 const PLAIN: Scene = { glow: [70, 180, 80, 0.3], body: <circle cx="70" cy="180" r="26" />, layers: () => [], settle: "0 0" };
 
 /*
- * The IF routes on the homepage, as a folding screen: eight panels, one unbroken
- * line of mountains, and a different sky over each. The panels share a 100 × 220
- * board, so every light hangs at one height and is one size.
+ * The IF routes on the homepage, as a folding screen: a slice of each route's own
+ * cover in every panel, joined into one landscape. All the land lies in four tiers,
+ * and near a fold each tier bends to the height its neighbour has there, so hills
+ * run down to the sea and a street climbs out of it. Away from the folds the art is
+ * the cover's.
  */
-export const PANEL = { width: 100, height: 220 };
-const LIGHT = { x: 40, y: 124, r: 18 };
+const VIEW = { x: 15, y: 14, width: 130, height: 286 };
+const RIGHT = VIEW.x + VIEW.width;
+/** How far a fold's pull on the land reaches. */
+const REACH = 46;
 
-/** Each sky's land, far to near, from its cover, and the radius of the light drawn there, rings counted in part. */
-const PANELS: Record<string, { land: [string, string, string]; r: number }> = {
-  mimagau: { land: ["#3f7a7b", "#2b6163", "#153b3e"], r: 17 },
-  pride: { land: ["#6d3f61", "#4d2744", "#24101f"], r: 29 },
-  wrath: { land: ["#6e3f30", "#42271f", "#1c1215"], r: 32 },
-  sloth: { land: ["#9cc4d3", "#5b8fa8", "#285a72"], r: 17 },
-  greed: { land: ["#a3c79c", "#6fa277", "#3a6c4c"], r: 23 },
-  gluttony: { land: ["#8f8459", "#62592f", "#353019"], r: 26 },
-  azamuku: { land: ["#a2572f", "#6b2f17", "#30130a"], r: 27 },
-  sasageru: { land: ["#b3c6d6", "#7591aa", "#34526b"], r: 25 },
+/** The height of each tier, far to near, at the folds between the panels. */
+const FOLDS = [
+  [204, 214, 264, 290], // the capital's lake, the slums
+  [210, 214, 250, 282], // the slums, the sea
+  [209, 214, 250, 280], // the sea, Kararagi
+  [208, 234, 257, 286], // Kararagi, the tea party
+  [220, 236, 266, 290], // the tea party, the dunes
+  [216, 244, 268, 292], // the dunes, the Crystal Palace
+  [214, 244, 268, 290], // the Crystal Palace, the glacier
+];
+
+type Tier = 0 | 1 | 2 | 3;
+/** A piece of a panel, painted like layer `paint` of the route's cover: a tier of ground, a street of roofs on one, or something standing free. */
+type Piece = { paint: number } & (
+  | { tier: Tier; ground: (x: number) => number; step?: number }
+  | { tier: Tier; street: [y: number, size: number, seed: number, tiled?: boolean] }
+  | { outline: string }
+);
+
+/** The lake's near shore, coming in from the slums' side. */
+const shoal = (y: number) => (x: number) => y - 0.7 * Math.max(0, x - 92) + 1.1 * Math.sin(x / 4.6);
+
+/** `rise` moves the land and `lift` the light, up or down from where the cover has them. */
+const PANELS: Record<string, { rise: number; lift: number; pieces: Piece[] }> = {
+  mimagau: { rise: 8, lift: 8, pieces: [
+    { paint: 0, tier: 0, ground: peaks(204, 20, 44, 41) },
+    { paint: 1, outline: lakeside(206) },
+    { paint: 2, tier: 1, ground: () => 206 },
+    { paint: 1, tier: 2, ground: shoal(296) },
+    { paint: 1, tier: 3, ground: shoal(320) },
+  ] },
+  pride: { rise: -14, lift: -8, pieces: [
+    { paint: 0, tier: 0, ground: peaks(234, 10, 40, 44) },
+    { paint: 0, outline: castle(236) },
+    { paint: 1, tier: 1, street: [256, 17, 11] },
+    { paint: 2, tier: 2, street: [276, 26, 23] },
+    { paint: 3, tier: 3, street: [306, 42, 37] },
+  ] },
+  wrath: { rise: 10, lift: 10, pieces: [
+    { paint: 0, tier: 0, ground: () => 230 },
+    { paint: 0, tier: 1, ground: () => 204 },
+    { paint: 1, tier: 2, ground: peaks(242, 5, 60, 61) },
+    { paint: 2, tier: 3, ground: peaks(270, 7, 90, 67) },
+  ] },
+  sloth: { rise: -10, lift: 20, pieces: [
+    { paint: 0, tier: 0, ground: peaks(218, 28, 48, 71) },
+    { paint: 1, tier: 1, street: [244, 17, 73, true] },
+    { paint: 2, tier: 2, street: [268, 27, 79, true] },
+    { paint: 3, tier: 3, street: [304, 44, 87, true] },
+  ] },
+  greed: { rise: 0, lift: 19, pieces: [
+    { paint: 0, tier: 0, ground: () => 240 },
+    { paint: 0, tier: 1, ground: MEADOW[0] },
+    { paint: 1, outline: "" },
+    { paint: 2, tier: 2, ground: MEADOW[1] },
+    { paint: 3, tier: 3, ground: MEADOW[2] },
+  ] },
+  gluttony: { rise: 0, lift: 0, pieces: [
+    { paint: 0, tier: 0, ground: swells(230, 14, 118, 30) },
+    { paint: 1, outline: "" },
+    { paint: 2, tier: 1, ground: swells(250, 16, 150, 84) },
+    { paint: 3, tier: 2, ground: swells(272, 22, 190, 20) },
+    { paint: 4, tier: 3, ground: swells(298, 20, 230, 150) },
+  ] },
+  azamuku: { rise: 0, lift: 0, pieces: [
+    { paint: 0, tier: 0, ground: peaks(226, 24, 40, 83) },
+    { paint: 1, outline: palace(252) },
+    { paint: 1, tier: 1, ground: peaks(248, 8, 36, 89) },
+    { paint: 2, tier: 2, street: [272, 15, 91] },
+    { paint: 3, tier: 3, ground: peaks(296, 12, 38, 97) },
+  ] },
+  sasageru: { rise: 0, lift: 0, pieces: [
+    { paint: 0, tier: 0, ground: crags(-4, 232, 44, 11, 101), step: 11 },
+    { paint: 1, tier: 1, ground: crags(-4, 256, 38, 15, 107), step: 15 },
+    { paint: 2, tier: 2, ground: crags(-4, 280, 36, 21, 113), step: 21 },
+    { paint: 3, tier: 3, ground: crags(-4, 306, 32, 28, 127), step: 28 },
+  ] },
 };
 
-/** `place` is the panel's position from the left, which says where along the mountains it stands. */
+/** `place` is the panel's position from the left. Panels must stand in the order FOLDS has them. */
 export function ScreenPanel({ volume, place }: { volume: string; place: number }) {
-  const { glow: [x, y, , strength], body } = SCENES[volume] ?? PLAIN;
-  const { land: colors, r } = PANELS[volume] ?? { land: ["#6d6394", "#4d4570", "#2b2645"], r: 26 };
-  const { body: light } = coverCloth(volume);
-  const left = place * PANEL.width;
-  const scale = LIGHT.r / r;
-  const step = PANEL.width / 30;
-  // Every panel samples the same three ridges at the same steps, so they meet at the folds.
-  const ridges = [[176, 30, 58, 14], [194, 24, 44, 22], [212, 20, 36, 31]].map(([base, rise, width, seed]) => {
-    const broad = noise(seed);
-    const fine = noise(seed + 50);
-    const points = Array.from({ length: 31 }, (_, i) => {
-      const at = left + i * step;
-      return `${n(i * step)} ${n(base - rise * (0.5 + 0.5 * broad(at / width)) - rise * 0.14 * fine(at / 8))}`;
-    });
-    return { d: `M0 224L${points.join("L")}L100 224Z`, top: base - rise };
+  const { glow: [x, y, radius, strength], body, layers, over } = SCENES[volume] ?? PLAIN;
+  const { rise, lift, pieces } = PANELS[volume] ?? { rise: 0, lift: 0, pieces: [] };
+  const paints = layers(-4);
+  const id = `panel-${volume}`;
+
+  /** The ground bent to meet its neighbours at the folds. */
+  const joined = (tier: Tier, ground: (x: number) => number) => {
+    const pull = (fold: number[] | undefined, edge: number) => (fold ? fold[tier] - rise - ground(edge) : 0);
+    const before = pull(FOLDS[place - 1], VIEW.x);
+    const after = pull(FOLDS[place], RIGHT);
+    const ease = (distance: number) => { const t = Math.max(0, 1 - Math.max(0, distance) / REACH); return t * t * (3 - 2 * t); };
+    return (at: number) => ground(at) + before * ease(at - VIEW.x) + after * ease(RIGHT - at);
+  };
+  const outlines = pieces.map((piece) => {
+    if ("outline" in piece) return piece.outline || paints[piece.paint][0];
+    if ("street" in piece) {
+      const [level, size, seed, tiled] = piece.street;
+      return roofs(-4, level, size, seed, tiled, joined(piece.tier, () => level), VIEW.x + 3, RIGHT - 3);
+    }
+    // Sampled from the panel's own edge, so that the tiers meet exactly at the folds.
+    const ground = joined(piece.tier, piece.ground);
+    const points = new Set([VIEW.x, RIGHT]);
+    for (let at = VIEW.x; at < RIGHT; at += 3.25) points.add(at);
+    for (let at = -4; piece.step && at < RIGHT; at += piece.step) if (at > VIEW.x) points.add(at);
+    const line = [...points].sort((a, b) => a - b).map((at) => `${n(at)} ${n(ground(at))}`);
+    return `M${VIEW.x - 2} 330V${line[0].split(" ")[1]}L${line.join("L")}H${RIGHT + 2}V330Z`;
   });
+
+  const land = pieces.map((piece, i) => <path key={i} d={outlines[i]} fill={`url(#${id}-${piece.paint})`} />);
+  // Reflections lie on the water, under any nearer land.
+  const shore = volume === "mimagau" ? 3 : land.length;
   return (
-    <svg viewBox={`0 0 ${PANEL.width} ${PANEL.height}`} fill="currentColor" aria-hidden="true" style={{ color: light }}>
+    <svg viewBox={`${VIEW.x} ${VIEW.y} ${VIEW.width} ${VIEW.height}`} fill="currentColor" aria-hidden="true" style={{ color: coverCloth(volume).body }}>
       <defs>
-        <radialGradient id={`panel-${volume}`}>
+        <radialGradient id={`${id}-glow`}>
           <stop offset="0" stopColor="currentColor" stopOpacity={strength} />
-          <stop offset=".4" stopColor="currentColor" stopOpacity={strength * 0.34} />
+          <stop offset=".25" stopColor="currentColor" stopOpacity={strength * 0.56} />
+          <stop offset=".5" stopColor="currentColor" stopOpacity={strength * 0.24} />
+          <stop offset=".75" stopColor="currentColor" stopOpacity={strength * 0.06} />
           <stop offset="1" stopColor="currentColor" stopOpacity="0" />
         </radialGradient>
-        {ridges.map(({ top }, i) => (
-          <linearGradient key={i} id={`panel-${volume}-${i}`} gradientUnits="userSpaceOnUse" x1="0" y1={top} x2="0" y2={top + 40}>
-            <stop offset="0" stopColor={colors[i]} />
-            <stop offset="1" stopColor={colors[Math.max(0, i - 1)]} />
+        {paints.map(([, color, mist, from], i) => (
+          <linearGradient key={i} id={`${id}-${i}`} gradientUnits="userSpaceOnUse" x1="0" y1={from} x2="0" y2={from + 44}>
+            <stop offset="0" stopColor={color} />
+            <stop offset="1" stopColor={mist} />
           </linearGradient>
         ))}
       </defs>
-      <g className="scene-light">
-        <circle cx={LIGHT.x} cy={LIGHT.y} r="56" fill={`url(#panel-${volume})`} />
-        <g transform={`translate(${LIGHT.x} ${LIGHT.y}) scale(${Math.round(scale * 1000) / 1000}) translate(${-x} ${-y})`}>{body}</g>
+      <g transform={`translate(0 ${lift})`}>
+        <g className="scene-light">
+          <circle cx={x} cy={y} r={radius} fill={`url(#${id}-glow)`} />
+          {body}
+        </g>
       </g>
-      {ridges.map(({ d }, i) => <path key={i} d={d} fill={`url(#panel-${volume}-${i})`} />)}
+      <g transform={`translate(0 ${rise})`}>
+        {land.slice(0, shore)}
+        {over}
+        {land.slice(shore)}
+      </g>
     </svg>
   );
 }
