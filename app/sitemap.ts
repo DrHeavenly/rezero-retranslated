@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
     "/about",
+    "/about/translation",
     ...getArcs().map((arc) => `/arc/${arc.arcSlug}`),
     ...getAllChapters().map((e) => `/arc/${e.arcSlug}/${e.slug}`),
     ...(ifStories.length ? ["/if", ...ifStories.map((s) => `/if/${s.story}`)] : []),

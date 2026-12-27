@@ -37,7 +37,7 @@ Arcs 7–10 and the IF routes are translated, published and labelled. Do these o
 - **The owner is happy with the current look.** Fix faults; don't restyle.
 - Technical, matter-of-fact tone, for visitors who already know the web novel. Keep only the content, controls and details that readers need or that define the site's look.
 - **No unnecessary text:** no eyebrow labels, ledes, explanations or repeated lines. A cover, a name and one line of facts is the pattern; details go on the page itself. Use dashes, not middle dots, tab titles included.
-- **Keep project details vague.** The About page is brief on purpose. Don't describe the translation or checking process, models or workflow to readers.
+- **Say it is an AI translation, in one place.** The About page stays brief and links to `/about/translation`, the owner's chosen account of the models, passes, tests and remaining errors (2026-12-27). Keep that detail there, not elsewhere on the site, and describe instructions without publishing the prompts. Its figures come from the receipts and `evals/`; when new chapters or tests change them, update `app/about/translation/page.tsx`.
 - **Rejected, don't re-propose:** explaining why the library starts at Arc 7; for the homepage's IF routes, one shared mountain line, eight small covers, book spines, or a heading beside the row.
 - An IF route's description stays shut under a warning that names only the arc it spoils, never the event (`STORY_BLURBS` and `SPOILS_THROUGH` in `lib/ifStories.ts`; a route needs both). IF EPUBs carry no description, since e-readers would show it openly.
 - After changing a name on a cover, run `node tools/build_fonts.mjs`.
