@@ -21,3 +21,7 @@ Share at grade 2, by stratum: Arc 7 ch. 1–40 0.75%, rest of Arc 7 1.0%, Arcs 8
 All 129 confirmed findings, plus 14 from the control passages that were not planted, were read in context and applied (run `R-20261226-quality-sample`, 143 paragraphs). The coordinator changed five fixes, for example to keep Todd's “pal” and the term *lookout*.
 
 `tools/settled_terms.py` now checks 145 names and terms in every published paragraph and runs with the tests. Building it turned up 74 paragraphs with a variant form, nearly all of them capitalization (*demon city*, *City Hall*, *Great Fortress*) or *sand sea*; they were corrected in run `R-20261226-settled-terms`. The 508 paragraphs that leave a term out are recorded as exceptions. The ones for terms were read; the ones for characters' names were screened by script for a different name in the English, and the 40 or so it raised were read. No swapped name was found. arc07_ch029 35 keeps “the Empire” although the Japanese has 帝都, because the lines around it are about the Empire as a whole.
+
+## Idea on record: a full reread (not planned)
+
+Read all 299 chapters of Arcs 7–10 directly against the Japanese and fix what is found. Expected cost: about six five-hour Claude sessions. Expected gain: mostly the remaining clumsy lines (about 5% of paragraphs) and small inaccuracies (about 1%, perhaps nearly double); the sample found no serious errors. The owner chose on 2026-12-27 to keep this as an idea only; start it only if they ask.
