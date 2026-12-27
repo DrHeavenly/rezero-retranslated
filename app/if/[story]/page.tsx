@@ -15,6 +15,7 @@ import JapaneseTitle from "@/components/JapaneseTitle";
 import Scene from "@/components/Scene";
 import PassageReport from "@/components/PassageReport";
 import { fileVersion } from "@/lib/fileVersion";
+import { ifEpubFile } from "@/lib/epub";
 import { coverCloth } from "@/lib/palette";
 
 // Every page is built ahead; any other address is a 404.
@@ -62,7 +63,12 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           <p className="reader-crumb"><Link href={`/if#${story.route}`}>IF routes</Link>, {story.label}</p>
           <h1>{story.title}</h1>
           {story.titleJa && <JapaneseTitle>{story.titleJa}</JapaneseTitle>}
-          {story.blurb && !previousPart && <p className="reader-blurb">{story.blurb}</p>}
+          {!previousPart && (
+            <>
+              {story.blurb && <p className="reader-blurb">{story.blurb}</p>}
+              <p className="reader-download"><a className="text-link" href={`/download/${ifEpubFile(story.route)}`} download>Download EPUB</a></p>
+            </>
+          )}
         </header>
 
         <ChapterProse markdown={story.body} speakers={speakers} search={{ title: story.title, context: `IF route, ${story.label}` }} />
@@ -75,7 +81,6 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
               <strong>{next.title}</strong>
             </Link>
           )}
-          {!next && <p className="newest">This is the last IF route.</p>}
           <div className="after-links">
             <ChapterCompletion key={href} href={href} />
             {previousPart && <IntentLink href={`/if/${previousPart.story}`} rel="prev">Previous part</IntentLink>}

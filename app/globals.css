@@ -210,8 +210,8 @@ html[data-returning] .start-first { visibility: hidden; }
 /* The arcs face out; the IF routes stand beside them spine out, so the shelf has
    one row of pictures. Pointing at one draws it up from the row. */
 .spines { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 544px); align-items: end; gap: 32px; margin-top: 96px; }
-.spines h2 { font-size: 34px; line-height: 1.1; letter-spacing: -.02em; }
-.spines p { max-width: 22em; margin-top: 12px; }
+.spines h2 { font-family: var(--font-display); font-size: clamp(38px, 4.4vw, 54px); line-height: 1; letter-spacing: -.028em; }
+.spines h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .spines ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; }
 .spines a:focus-visible { outline-offset: 3px; }
 .spines li a { display: block; transition: transform .2s ease-out; }
@@ -281,6 +281,7 @@ html[data-returning] .start-first { visibility: hidden; }
 .reader-head h1 { margin-top: 12px; font-size: clamp(36px, 5.4vw, 60px); line-height: 1.08; letter-spacing: -.028em; }
 .reader-ja { margin-top: 14px; font-family: var(--font-ja); font-weight: 500; font-size: 19px; color: var(--soft); }
 .reader-blurb { margin-top: 20px; font-family: var(--font-serif); font-size: 18px; line-height: 1.6; }
+.reader-download { margin-top: 16px; }
 /* With room to spare, the chapter's Japanese title hangs in the margin. */
 @media (min-width: 1240px) {
   .reader-ja { position: absolute; top: 74px; right: calc(100% + 56px); height: max-content; max-height: 21em; margin: 0; writing-mode: vertical-rl; font-size: 22px; line-height: 1.6; letter-spacing: .12em; }
@@ -338,21 +339,16 @@ html[data-dialogue-attribution] .speaker { display: inline; }
 .empty-mark { writing-mode: vertical-rl; font-size: 112px; line-height: 1; letter-spacing: .08em; color: var(--rule); }
 .empty .btn { margin-top: 28px; }
 .empty p { max-width: 32em; margin-top: 16px; font-size: 18px; line-height: 1.6; color: var(--soft); }
-.routes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 64px; margin-top: 56px; }
-.route { position: relative; display: grid; grid-template-columns: 136px minmax(0, 1fr); align-items: start; gap: 24px; }
-.route h2 { margin-top: -4px; font-size: 26px; line-height: 1.2; letter-spacing: -.015em; }
-/* The title's link is stretched over the cover and the text; the other links lie above it. */
+/* The IF routes, on the same shelf as the arcs. The title's link covers the whole volume; links to a route's parts lie above it. */
+.routes { margin-top: 48px; }
+.routes .volume { position: relative; }
 .route-link::after { content: ""; position: absolute; inset: 0; }
 .route-link:focus-visible { outline: 0; }
-.route-link:focus-visible::after { outline: 2px solid var(--fuji); outline-offset: 10px; border-radius: 4px; }
-.route:hover .scene-light, .route:focus-within .scene-light { transform: translateY(-6px); }
-.route-title { margin-top: 4px; font-family: var(--font-serif); color: var(--soft); }
-.route-blurb { margin-top: 12px; }
-.route-facts { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; font-size: 16px; color: var(--soft); }
-.route-facts > span { display: inline-flex; align-items: baseline; gap: 8px; }
-.route-facts a { position: relative; margin-block: -8px; padding-block: 8px; }
-.route-facts > a:hover { color: var(--ink); }
-.route-facts .is-read svg { width: 15px; height: 15px; margin-bottom: -2px; }
+.route-link:focus-visible::after { outline: 2px solid var(--fuji); outline-offset: 8px; border-radius: 4px; }
+.volume:has(.route-link:focus-visible) .scene-light { transform: translateY(-6px); }
+.volume-facts a { position: relative; display: inline-block; padding-block: 3px; color: var(--body); }
+.volume-facts a:hover { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+.volume-facts .is-read svg { display: inline-block; width: 15px; height: 15px; margin-bottom: -2px; }
 
 /* ---------- Footer ---------- */
 .site-footer { margin-top: 128px; padding: 0 0 48px; font-size: 16px; color: var(--soft); }
@@ -368,7 +364,6 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .shelf { gap: 40px 20px; }
   .volume h2 { font-size: 19px; }
   .spines { grid-template-columns: minmax(0, 1fr) minmax(0, 400px); margin-top: 72px; }
-  .routes { grid-template-columns: minmax(0, 1fr); gap: 44px; }
   .arc-layout { grid-template-columns: 168px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 36px; padding-top: 24px; }
   /* The cover sits beside the title; the rest of the side column runs full width under it. */
   .arc-side, .arc-stick { display: contents; }
@@ -392,14 +387,12 @@ html[data-dialogue-attribution] .speaker { display: inline; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; }
   .volume-text { padding-top: 14px; }
   .volume h2 { font-size: 18px; }
-  .spines { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 64px; }
+  .spines { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 64px; }
   .spines h2 { font-size: 28px; }
   .spine { height: 240px; padding: 14px 0; }
   .spine-ja { height: 98px; font-size: 17.5px; }
   .spine-name { height: 70px; font-size: 16px; }
-  .routes { gap: 40px; margin-top: 40px; }
-  .route { grid-template-columns: 88px minmax(0, 1fr); gap: 18px; }
-  .route h2 { font-size: 22px; }
+  .routes { margin-top: 32px; }
   .arc-layout { grid-template-columns: 112px minmax(0, 1fr); gap: 0 20px; padding-top: 12px; }
   .arc-head { grid-template-columns: minmax(0, 1fr); align-content: start; }
   .arc-head h1 { grid-area: 2 / 1; }

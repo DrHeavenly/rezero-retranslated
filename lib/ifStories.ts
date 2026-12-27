@@ -29,7 +29,7 @@ export interface IfStory {
   title: string;
   /** The title in the original */
   titleJa?: string;
-  /** One- or two-sentence premise, shown on the index before the reader commits to a story */
+  /** One- or two-sentence premise, shown at the head of the story and in its EPUB */
   blurb?: string;
   body: string;
   /** Prose word count, for the length figures on the index and reading page */
@@ -71,8 +71,8 @@ const COVER_NAMES_JA: Record<string, string> = {
 };
 
 /**
- * Branch-point lines for the index, so a reader can see where each route
- * splits off from the main arcs before opening it. These describe the point of
+ * The premise at the head of each route and in its EPUB, so a reader can see
+ * where it splits off from the main arcs before starting it. These describe the point of
  * divergence only — where in the timeline the story begins and which choice
  * goes the other way — not what follows from it.
  */
@@ -93,6 +93,18 @@ const STORY_BLURBS: Record<string, string> = {
     "Branches at the end of Arc 6, in the crossing into the Empire. Subaru, Rem and Louis come down inside the Crystal Palace grounds, and the first man he throws in with is the one on the imperial throne.",
   sasageru:
     "Branches from Arc 9, at the sealing spell cast on Subaru and Beatrice. It succeeds, and the two are shut inside the black sphere until they are dug out four hundred years later.",
+};
+
+/** Where each route leaves the main story, for the line under its cover. */
+const BRANCHES: Record<string, string> = {
+  mimagau: "Arcs 1 and 2 retold",
+  pride: "From Arc 1",
+  wrath: "From Arc 2",
+  sloth: "From Arc 3",
+  greed: "From Arc 4",
+  gluttony: "From Arc 6",
+  azamuku: "From Arc 6",
+  sasageru: "From Arc 9",
 };
 
 /**
@@ -218,6 +230,8 @@ export interface IfRoute {
   nameJa: string;
   /** The first part's title */
   title: string;
+  /** "From Arc 4" */
+  branch: string;
   blurb?: string;
   parts: IfStory[];
 }
@@ -229,7 +243,7 @@ export function getIfRoutes(): IfRoute[] {
     const { route, title, blurb } = story;
     const known = routes.get(route);
     if (known) known.parts.push(story);
-    else routes.set(route, { route, name: capitalised(route), nameJa: COVER_NAMES_JA[route] ?? "", title, blurb, parts: [story] });
+    else routes.set(route, { route, name: capitalised(route), nameJa: COVER_NAMES_JA[route] ?? "", title, branch: BRANCHES[route] ?? "IF route", blurb, parts: [story] });
   }
   return [...routes.values()];
 }

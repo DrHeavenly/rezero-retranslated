@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import { getIfRoutes } from "@/lib/ifStories";
-import { ifEpubFile } from "@/lib/epub";
 import { formatMinutes } from "@/lib/readingStats";
 import Cover from "@/components/Cover";
 import EmptyCollection from "@/components/EmptyCollection";
@@ -24,25 +24,19 @@ export default function IfPage() {
   return (
     <main className="shell page">
       <h1>IF routes</h1>
-      <p className="page-lede">What-if side stories, in the order they leave the main story.</p>
-      <ol className="routes">
-        {routes.map(({ route, name, nameJa, title, blurb, parts }) => (
-          <li key={route} id={route} className="route">
+      <ol className="shelf routes">
+        {routes.map(({ route, name, nameJa, branch, parts }, i) => (
+          <li key={route} id={route} className="volume" style={{ "--i": i } as CSSProperties}>
             <Cover volume={route} nameJa={nameJa} />
-            <div>
+            <div className="volume-text">
               <h2><Link className="route-link" href={`/if/${parts[0].story}`}>{name} IF</Link></h2>
-              <p className="route-title">{title}</p>
-              {blurb && <p className="route-blurb">{blurb}</p>}
-              <p className="route-facts">
-                {parts.map((part) => (
-                  <span key={part.story}>
-                    {parts.length > 1 && <Link className="text-link" href={`/if/${part.story}`}>Part {part.part}</Link>}
-                    {formatMinutes(part.wordCount)}
-                    <ReadMark href={`/if/${part.story}`} />
-                  </span>
-                ))}
-                <a href={`/download/${ifEpubFile(route)}`} download>Download EPUB<span className="sr-only"> of {name} IF</span></a>
-              </p>
+              {parts.length > 1 && <p className="volume-facts">{branch}</p>}
+              {parts.map((part) => (
+                <p key={part.story} className="volume-facts">
+                  {parts.length > 1 ? <Link href={`/if/${part.story}`}>Part {part.part}, {formatMinutes(part.wordCount)}</Link> : `${branch}, ${formatMinutes(part.wordCount)}`}
+                  {" "}<ReadMark href={`/if/${part.story}`} />
+                </p>
+              ))}
             </div>
           </li>
         ))}
