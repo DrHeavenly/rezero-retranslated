@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import { getArcs } from "@/lib/chapters";
 import { getIfRoutes } from "@/lib/ifStories";
 import Cover from "@/components/Cover";
+import Spine from "@/components/Spine";
 import { ArcReadCount, StartOrContinue } from "@/components/ReadingProgress";
 import { arcFacts } from "@/lib/libraryStatus";
 
@@ -40,16 +41,15 @@ export default function LibraryPage() {
       </ul>
 
       {routes.length > 0 && (
-        <section className="shell side-shelf" aria-labelledby="if-title">
-          <h2 id="if-title"><Link href="/if">IF routes</Link></h2>
+        <section className="shell spines" aria-labelledby="if-title">
+          <div>
+            <h2 id="if-title">IF routes</h2>
+            <p>What-if side stories, in the order they leave the main story.</p>
+            <p><Link className="text-link" href="/if">About each route</Link></p>
+          </div>
           <ul>
             {routes.map((route) => (
-              <li key={route.route}>
-                <Link href={route.parts.length > 1 ? `/if#${route.route}` : `/if/${route.route}`} className="volume">
-                  <Cover volume={route.route} nameJa={route.nameJa} />
-                  <span className="side-name">{route.name}</span>
-                </Link>
-              </li>
+              <li key={route.route}><Link href={`/if/${route.parts[0].story}`}><Spine volume={route.route} name={route.name} nameJa={route.nameJa} /></Link></li>
             ))}
           </ul>
         </section>

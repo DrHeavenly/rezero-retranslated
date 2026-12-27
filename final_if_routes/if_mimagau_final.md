@@ -1802,4 +1802,4 @@ With that utterly shameless thought her last, the waves of agony and shock swept
 
 —And so life in another world goes on, in another guise just close enough to mistake for the true course of history.
 
-《The End?》
+The End?

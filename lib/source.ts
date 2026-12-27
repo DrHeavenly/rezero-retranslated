@@ -26,14 +26,19 @@ const ARC6_LAST_EP = 497;
 const ARC6_EX_EPS = new Set([427, 434, 443, 473, 486]);
 
 /**
- * The sin-IF routes, published as リゼロＥＸ 『ゼロカラ◯◯イセカイセイカツ』
- * episodes. Identified sentence-for-sentence against their openings.
+ * The IF routes: リゼロＥＸ 『ゼロカラ◯◯イセカイセイカツ』 episodes, and one Arc 3
+ * fragment, by their numbers in the Syosetu contents (checked 2026-12-26).
  */
 const IF_EPISODES: Record<string, number> = {
   greed: 427, // カサネル
   pride: 434, // アヤマツ
   wrath: 443, // オボレル
   gluttony: 473, // ツギハグ
+  sloth: 163, // 第三章断章 『ナツキ・レム』
+  mimagau: 556, // ミマガウ
+  mimagau_2: 616, // ミマガウ Ⅱ
+  azamuku: 719, // アザムク
+  sasageru: 771, // ササゲル
 };
 
 function episodeUrl(episode: number): string {
@@ -65,7 +70,7 @@ export function chapterSourceUrl(
   return ep === undefined ? undefined : episodeUrl(ep);
 }
 
-/** Deep link to the リゼロＥＸ episode an IF route was translated from. */
+/** Deep link to the episode an IF route was translated from. */
 export function ifSourceUrl(story: string): string | undefined {
   const ep = IF_EPISODES[story.toLowerCase()];
   return ep === undefined ? undefined : episodeUrl(ep);

@@ -1,5 +1,7 @@
 import { arcBlurb } from "@/lib/arcs";
-import type { ArcSummary, ChapterEntry } from "@/lib/chapters";
+import type { ArcSummary } from "@/lib/chapters";
+import type { IfRoute } from "@/lib/ifStories";
+import type { Volume } from "@/lib/palette";
 import { SITE_NAME, SITE_ORIGIN } from "@/lib/site";
 import { zip } from "@/lib/zip";
 
@@ -7,6 +9,54 @@ export const COVER_SIZE = { width: 1200, height: 1800 };
 
 export function epubFile(arc: ArcSummary): string {
   return `rezero-arc-${arc.arcSlug}.epub`;
+}
+
+export function ifEpubFile(route: string): string {
+  return `rezero-${route}-if.epub`;
+}
+
+interface Book {
+  /** Its title in a reader's library */
+  title: string;
+  /** On the title page: the name, and the line set small above it */
+  name: string;
+  over?: string;
+  /** Its page on the site, which also identifies it */
+  url: string;
+  blurb?: string;
+  /** Its place in the main story */
+  position?: number;
+  volume: Volume;
+  nameJa: string;
+  chapters: { slug: string; heading: string; label: string; title: string; body: string }[];
+}
+
+export function arcBook(arc: ArcSummary): Book {
+  const title = `Re:Zero ${arc.title}`;
+  return {
+    title,
+    name: arc.name ?? title,
+    over: arc.name && `Re:Zero Arc ${arc.arc}`,
+    url: `${SITE_ORIGIN}/arc/${arc.arcSlug}`,
+    blurb: arcBlurb(arc.arc),
+    position: arc.arc,
+    volume: arc.arc,
+    nameJa: arc.nameJa ?? "",
+    chapters: arc.entries.map((e) => ({ slug: e.slug, heading: e.heading, label: e.kindLabel, title: e.title, body: e.body })),
+  };
+}
+
+export function ifBook(route: IfRoute): Book {
+  return {
+    title: `Re:Zero ${route.name} IF: ${route.title}`,
+    name: route.title,
+    over: `Re:Zero ${route.name} IF`,
+    url: `${SITE_ORIGIN}/if/${route.route}`,
+    blurb: route.blurb,
+    volume: route.route,
+    nameJa: route.nameJa,
+    chapters: route.parts.map((p) => ({ slug: p.story, heading: `${p.label}: ${p.title}`, label: p.label, title: p.title, body: p.body })),
+  };
 }
 
 const escape = (text: string) =>
@@ -54,14 +104,10 @@ nav li { margin: .5em 0; }
 .title p { margin: .5em 0; text-indent: 0; }
 `;
 
-const chapterFile = (entry: ChapterEntry) => `${entry.slug}.xhtml`;
+const chapterFile = (entry: { slug: string }) => `${entry.slug}.xhtml`;
 
-/** An arc's published chapters as one EPUB 3 book, with the older contents list some e-readers still need. */
-export function buildEpub(arc: ArcSummary, cover: Buffer): Buffer {
-  const title = `Re:Zero ${arc.title}`;
-  const id = `${SITE_ORIGIN}/arc/${arc.arcSlug}`;
-  const blurb = arcBlurb(arc.arc);
-  const chapters = arc.entries;
+/** A volume's published chapters as one EPUB 3 book, with the older contents list some e-readers still need. */
+export function buildEpub({ title, name, over, url: id, blurb, position, chapters }: Book, cover: Buffer): Buffer {
   const pages = ["cover.xhtml", "title.xhtml", "nav.xhtml", ...chapters.map(chapterFile)];
   const itemId = (file: string) => `x-${file.replace(/\W/g, "-")}`;
 
@@ -76,8 +122,7 @@ export function buildEpub(arc: ArcSummary, cover: Buffer): Buffer {
 ${blurb ? `<dc:description>${escape(blurb)}</dc:description>\n` : ""}<meta property="dcterms:modified">${new Date().toISOString().slice(0, 19)}Z</meta>
 <meta property="belongs-to-collection" id="series">Re:Zero</meta>
 <meta refines="#series" property="collection-type">series</meta>
-<meta refines="#series" property="group-position">${arc.arc}</meta>
-<meta name="cover" content="cover-image"/>
+${position ? `<meta refines="#series" property="group-position">${position}</meta>\n` : ""}<meta name="cover" content="cover-image"/>
 </metadata>
 <manifest>
 <item id="cover-image" href="cover.png" media-type="image/png" properties="cover-image"/>
@@ -109,7 +154,7 @@ ${chapters.map((entry) => `<li><a href="${chapterFile(entry)}">${escape(entry.he
 </nav>`;
 
   const titlePage = `<div class="title">
-<h1>${arc.name ? `<small>Re:Zero Arc ${arc.arc}</small>${escape(arc.name)}` : escape(title)}</h1>
+<h1>${over ? `<small>${escape(over)}</small>` : ""}${escape(name)}</h1>
 <p>Tappei Nagatsuki</p>
 <p>An unofficial English translation</p>
 <p><a href="${id}">${SITE_NAME}</a></p>
@@ -132,7 +177,7 @@ ${chapters.map((entry) => `<li><a href="${chapterFile(entry)}">${escape(entry.he
     { path: "book/nav.xhtml", data: page("Contents", contents) },
     ...chapters.map((entry) => ({
       path: `book/${chapterFile(entry)}`,
-      data: page(entry.heading, `<h1>${entry.title && entry.title !== entry.kindLabel ? `<small>${escape(entry.kindLabel)}</small>${escape(entry.title)}` : escape(entry.heading)}</h1>\n${prose(entry.body)}`, ' epub:type="bodymatter"'),
+      data: page(entry.heading, `<h1>${entry.title && entry.title !== entry.label ? `<small>${escape(entry.label)}</small>${escape(entry.title)}` : escape(entry.heading)}</h1>\n${prose(entry.body)}`, ' epub:type="bodymatter"'),
     })),
   ]);
 }

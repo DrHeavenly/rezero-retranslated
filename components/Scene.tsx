@@ -315,6 +315,12 @@ const SCENES: Record<Volume, Scene> = {
 
 const PLAIN: Scene = { glow: [70, 180, 80, 0.3], body: <circle cx="70" cy="180" r="26" />, layers: () => [], settle: "0 0" };
 
+/** The light from a volume's scene on its own, as the device on its spine. */
+export function Light({ volume }: { volume: Volume }) {
+  const { glow: [x, y], body } = SCENES[volume] ?? PLAIN;
+  return <svg viewBox={`${x - 42} ${y - 42} 84 84`} fill="currentColor" aria-hidden="true" style={{ color: coverCloth(volume).body }}>{body}</svg>;
+}
+
 /** `wide` cuts the scene as a panorama with its light toward the right; `width` is for lib/og.tsx, which has no stylesheet. */
 export default function Scene({ volume, wide = false, width }: { volume: Volume; wide?: boolean; width?: number }) {
   const { glow: [x, y, radius, strength], body, layers, over, settle } = SCENES[volume] ?? PLAIN;

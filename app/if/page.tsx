@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getIfRoutes } from "@/lib/ifStories";
+import { ifEpubFile } from "@/lib/epub";
 import { formatMinutes } from "@/lib/readingStats";
 import Cover from "@/components/Cover";
 import EmptyCollection from "@/components/EmptyCollection";
@@ -29,16 +30,19 @@ export default function IfPage() {
           <li key={route} id={route} className="route">
             <Cover volume={route} nameJa={nameJa} />
             <div>
-              <h2>{parts.length > 1 ? `${name} IF` : <Link className="route-link" href={`/if/${route}`}>{name} IF</Link>}</h2>
+              <h2><Link className="route-link" href={`/if/${parts[0].story}`}>{name} IF</Link></h2>
               <p className="route-title">{title}</p>
               {blurb && <p className="route-blurb">{blurb}</p>}
-              {parts.map((part) => (
-                <p key={part.story} className="route-part">
-                  {parts.length > 1 && <Link className="text-link" href={`/if/${part.story}`}>Part {part.part}</Link>}
-                  <span>{formatMinutes(part.wordCount)}</span>
-                  <ReadMark href={`/if/${part.story}`} />
-                </p>
-              ))}
+              <p className="route-facts">
+                {parts.map((part) => (
+                  <span key={part.story}>
+                    {parts.length > 1 && <Link className="text-link" href={`/if/${part.story}`}>Part {part.part}</Link>}
+                    {formatMinutes(part.wordCount)}
+                    <ReadMark href={`/if/${part.story}`} />
+                  </span>
+                ))}
+                <a href={`/download/${ifEpubFile(route)}`} download>Download EPUB<span className="sr-only"> of {name} IF</span></a>
+              </p>
             </div>
           </li>
         ))}

@@ -77,22 +77,22 @@ const COVER_NAMES_JA: Record<string, string> = {
  * goes the other way — not what follows from it.
  */
 const STORY_BLURBS: Record<string, string> = {
-  azamuku:
-    "Branches at the very end of Arc 6, in the crossing into the Empire: the shadow sets Subaru, Rem and Louis down inside the grounds of the Crystal Palace rather than out in the countryside, so the first man he throws in with is the one seated on the imperial throne.",
-  gluttony:
-    "Branches inside Arc 6, at the Pleiades Watchtower: Subaru loses his name and his memories exactly as he does in the main line, and this time never recovers them—and never accepts the loss.",
-  greed:
-    "Branches from Arc 4, at the second tea party in the Sanctuary: Subaru takes the hand Echidna offers him and signs her contract instead of refusing it.",
   mimagau:
-    "Not a branch but a retelling: Arcs 1 and 2 run again from the first minute with every role’s gender turned around. Subaru is summoned to Lugunica as a girl, and the silver-haired half-elf she meets in the capital is a young man.",
+    "Arcs 1 and 2 retold with every character’s gender swapped. Subaru is summoned to Lugunica as a girl, and the silver-haired half-elf she meets in the capital is a young man.",
   pride:
-    "Branches inside Arc 1 and never rejoins: the clean escape from the Loot House never comes, and by his eighty-eighth return to the checkpoint Subaru has stopped looking for one and started working the loop for himself.",
-  sasageru:
-    "Branches from Arc 9, at the sealing spell cast on Subaru and Beatrice: it succeeds. The two are shut inside the black sphere, dropped into the Mogorade Great Vent, and dug out again four hundred years later.",
-  sloth:
-    "Branches from Arc 3, on the day Subaru and Rem give up the fight and flee the Kingdom together. The story never shows that day or says what they left behind; it opens eight years on, in a provincial Kararagi town.",
+    "Branches inside Arc 1. The clean escape from the Loot House never comes, and by his eighty-eighth return Subaru has stopped looking for one and started working the loop for himself.",
   wrath:
-    "Branches from Arc 2, at Roswaal’s mansion: Rem dies of the Witchbeast’s curse, Subaru is held to blame for it and runs rather than stay to answer, Ram goes after him, and neither of them returns.",
+    "Branches from Arc 2, at Roswaal’s mansion. Rem dies of the Witchbeast’s curse, Subaru is blamed for it and runs, and Ram goes after him. Neither of them returns.",
+  sloth:
+    "Branches from Arc 3, on the day Subaru and Rem give up the fight and flee the Kingdom together. It opens eight years on, in a provincial Kararagi town.",
+  greed:
+    "Branches from Arc 4, at the second tea party in the Sanctuary. Subaru takes the hand Echidna offers him and signs her contract instead of refusing it.",
+  gluttony:
+    "Branches inside Arc 6, at the Pleiades Watchtower. Subaru loses his name and his memories as he does in the main story, but he never recovers them and never accepts the loss.",
+  azamuku:
+    "Branches at the end of Arc 6, in the crossing into the Empire. Subaru, Rem and Louis come down inside the Crystal Palace grounds, and the first man he throws in with is the one on the imperial throne.",
+  sasageru:
+    "Branches from Arc 9, at the sealing spell cast on Subaru and Beatrice. It succeeds, and the two are shut inside the black sphere until they are dug out four hundred years later.",
 };
 
 /**

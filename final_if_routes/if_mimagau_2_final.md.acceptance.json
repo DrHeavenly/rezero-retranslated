@@ -7,7 +7,7 @@
   "source_path": "raws_jp/if/if_mimagau_2_jp.md",
   "source_sha256": "362b2c2261037440721f679bebf2cf1c9906d390511bc3fae924e7e92a18feae",
   "final_path": "final_if_routes/if_mimagau_2_final.md",
-  "output_sha256": "7e180f957b48d142155923617f0fbf4d190050e9f4c6c262e5f0d1aed9a5021c",
+  "output_sha256": "2099b8d29827621934bdfa7bfd599a3c7069906367eaf17101ca19f31f784526",
   "reference_sha256": "d1a4c6a203740744e1ca48c1286ee817c0ba186f5fa362f438e6a3ff59e58330",
   "profile_sha256": {
     "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
@@ -54,5 +54,24 @@
       "prior_run": "translations/work/if_mimagau_2-final-20261226",
       "checker_skipped": true
     }
-  }
+  },
+  "repairs": [
+    {
+      "run": "if-closing-mark-20261226",
+      "applied_utc": "2026-12-27T04:17:58.224167+00:00",
+      "agent": "claude-opus-5-6",
+      "authorization": "Owner request, 2026-12-26: final diligence on the IF routes and their look on the website",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "7e180f957b48d142155923617f0fbf4d190050e9f4c6c262e5f0d1aed9a5021c",
+      "output_sha256": "2099b8d29827621934bdfa7bfd599a3c7069906367eaf17101ca19f31f784526",
+      "edits_sha256": "8290148b5402353fc0ce576b0b6559bcd50ae77ee25c566450f53c7d02f32a7c",
+      "blocks": [
+        920
+      ],
+      "findings": [
+        "if-closing-mark"
+      ],
+      "prior_receipt_sha256": "1c4a355785dfb12d1237c21f3cbc8bbac437b2e23e69b04c72179ab8baec2f31"
+    }
+  ]
 }

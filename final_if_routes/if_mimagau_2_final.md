@@ -1838,4 +1838,4 @@ As though blessing its beginning and the road that lay ahead, the sun high in th
 
 —Shining as if to say Natsuki Subaru’s life in another world would go on and on yet.
 
-《The End?》
+The End?
