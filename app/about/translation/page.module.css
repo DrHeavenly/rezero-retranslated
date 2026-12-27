@@ -50,6 +50,21 @@
 .dots [data-top] span, .bars [data-top] span { color: var(--ink); }
 .axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: 14px; color: var(--soft); }
 
+/* Against the other translation */
+.qualities { width: 100%; margin-top: 8px; border-collapse: collapse; font-size: 16px; line-height: 1.45; }
+.qualities th, .qualities td { padding: 12px 0 12px 20px; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: top; }
+.qualities thead th { font-weight: 400; color: var(--soft); }
+.qualities tbody th { padding-left: 0; font-weight: 500; text-align: left; color: var(--ink); }
+.qualities tbody span { display: block; font-weight: 400; color: var(--soft); }
+.qualities td { color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pairs > li { margin-top: 20px; padding: 20px 24px 22px; border-radius: var(--r-lg); background: var(--wash); }
+.pairs dl { margin: 10px 0 0; }
+.pairs dl > div { display: grid; grid-template-columns: 52px minmax(0, 1fr); margin-top: 8px; font-size: 18px; line-height: 1.55; }
+.pairs dt { font-size: 16px; line-height: 28px; color: var(--soft); }
+.pairs dd { margin: 0; font-family: var(--font-serif); color: var(--body); }
+.pairs dl > div:last-child dd { color: var(--ink); }
+.pairs .why { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--soft); }
+
 /* The full list of tests */
 .tests { margin-top: 28px; }
 .tests summary { width: max-content; padding-block: 10px; color: var(--ink); cursor: pointer; }
@@ -76,7 +91,8 @@
 @media (max-width: 640px) {
   .page section { margin-top: 56px; }
   .page h2 { font-size: 26px; }
-  .versions > li { padding: 18px 18px 20px; }
+  .versions > li, .pairs > li { padding: 18px 18px 20px; }
+  .qualities th, .qualities td { padding-left: 12px; white-space: normal; }
   .plots { grid-template-columns: minmax(0, 1fr); }
   .passes > li { padding-left: 48px; }
   /* Each part of the library becomes its own block, with the passes named inside it. */

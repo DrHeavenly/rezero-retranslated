@@ -1,6 +1,68 @@
 # Side-by-side with Witch Cult Translations
 
-2026-12-27. Thirteen passages of five paragraphs (65 in all), one from each of 13 randomly chosen chapters in Arcs 7–10. Our final and the WCT text (as hosted on witchcult.cc) were each checked against the Japanese.
+2026-12-27. Two comparisons were made the same day: a large one with two judges, whose numbers are on `/about/translation`, and a small first one.
+
+## Large comparison: 136 passages
+
+Method: `PROTOCOL.md`. Every judgment: `judgments.jsonl` (`id` is chapter or route, then start block). Scripts: `build.py`, `judge.py`, `tally.py`, `system.txt`; they read WCT pages from a scratch folder that is not kept here.
+
+**Both judges preferred ours in 129 of 136. Both preferred WCT in 1 (10-29:244), and they split on 6.**
+
+| Part | Both preferred ours |
+|---|---|
+| Arc 7 | 23 of 24 |
+| Arc 8 | 23 of 24 |
+| Arc 9 | 23 of 24 |
+| Arc 10 | 23 of 25 |
+| Wrath, Gluttony, Greed IF | 8 of 8, 8 of 8, 7 of 7 |
+| Pride, Azamuku IF | 7 of 8 each |
+
+Passages where ours was better / level / worse:
+
+| Quality | Claude Opus 5.6 low | GPT-6.2 Sol high |
+|---|---|---|
+| Fidelity | 125 / 10 / 1 | 125 / 4 / 7 |
+| Completeness | 69 / 66 / 1 | 120 / 12 / 4 |
+| Fluidity | 132 / 4 / 0 | 135 / 1 / 0 |
+| Prose | 135 / 1 / 0 | 136 / 0 / 0 |
+| Voice | 130 / 4 / 2 | 128 / 5 / 3 |
+| Overall | 135 / 0 / 1 | 129 / 0 / 7 |
+
+| Meaning errors listed | Opus: WCT | Opus: ours | Sol: WCT | Sol: ours |
+|---|---|---|---|---|
+| Passages with a major one | 29 | 1 | 83 | 9 |
+| Major, total | 37 | 1 | 127 | 9 |
+| Minor, total | 260 | 33 | 469 | 129 |
+
+The judges' error lists were not all checked. The examples on the page were read against the Japanese.
+
+**Departures from the protocol**
+- Arcs 7, 8 and 9 gave 24 passages, not 25: Arc 7 lost chapters picked among 54–59, and the pages fetched for Arcs 8 and 9 ran out.
+- One of 137 judged passages (if-greed:584) is left out because a judge found that the versions did not cover the same text.
+- The Pride IF text came from this repository's history (`fad5c8d9:pride_if_raw.md`), not the Internet Archive.
+- The Greed IF is WCT's 2019 version, because its 2024 page is a different text that does not line up. Some other IF pages also date from 2018–19.
+- The first IF judgments were thrown out: the clean-up had left WCT's speaker tags in some passages, which gave the version away. All IF passages were judged again after the fix.
+- Arc 7 under the first form, before the separate qualities were added, gave the same result: 23 of 24.
+
+**Limits.** Both judges also worked on our text. Removing WCT's speaker names takes away something that helps its readers. Name spellings can still give a version away. No human reader of Japanese took part. Arcs 1–6 are not covered.
+
+**Faults the judges found in our own text, not yet repaired**
+
+| Place (block) | Fault | Status |
+|---|---|---|
+| if-pride, about 482–487 | "Where's Her Highness?" for 殿下は？, a prince | Clear error |
+| if-pride, passage from 261 | "the opposite end of the slums" for 貧民街の反対, away from the slums | Likely error |
+| 9-13, passage from 13 | "almost certain instant death" for ほぼ即死: near-instant, not near-certain | Clear slip; the next line turns on it |
+| 9-46, passage from 79 | "until he found the flavor he craved" implies that Roy found it | Clear slip |
+| 8-54, passage from 158 | "advancing on him" can be read as the wrong Puck | Unclear reference |
+| 8-9, passage from 168 | The sword, not its wielder, does the wishing | Debatable |
+| if-gluttony, about 288 | Who smiles wryly, probably Subaru rather than Regin | To check |
+
+Sol's other major marks (8-19, 8-52, 10-27, if-azamuku) are small matters of wording.
+
+## First comparison: 13 passages
+
+Thirteen passages of five paragraphs (65 in all), one from each of 13 randomly chosen chapters in Arcs 7–10. Our final and the WCT text (as hosted on witchcult.cc) were each checked against the Japanese.
 
 **Result: ours was better in 12 of 13, and one was about even.** WCT had a clear meaning error in 6 passages; ours had none, only two small liberties.
 
@@ -20,4 +82,4 @@
 | 10-7 (229) | Ours | WCT misreads "want to be friends too?" as "are you also satisfied?", and the reply that follows |
 | 10-16 (93) | Even | Both accurate and readable |
 
-Limits: small sample. One judge, an AI from the same family that made our translation. Labels were hidden, but WCT's `Name: [speech]` format gives it away, so this was not truly blind. No human reader of Japanese has checked it. It says nothing about Arcs 1–6. Most of the sampled Arc 7–9 WCT chapters are credited as machine translated, then proofread and checked.
+Limits: small sample, superseded by the large comparison. One judge, an AI from the same family that made our translation. Labels were hidden, but WCT's `Name: [speech]` format gives it away, so this was not truly blind. No human reader of Japanese has checked it. It says nothing about Arcs 1–6. Most of the sampled Arc 7–9 WCT chapters are credited as machine translated, then proofread and checked.

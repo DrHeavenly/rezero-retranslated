@@ -32,6 +32,53 @@ const REVIEWERS = [
   ["Claude Opus 5.6", 45],
 ] as const;
 
+/* evals/studies/2026-12-27-wct-comparison: passages on which both judges preferred this translation. */
+const PREFERRED = [
+  ["Arc 7", 23, 24], ["Arc 8", 23, 24], ["Arc 9", 23, 24], ["Arc 10", 23, 25],
+  ["Wrath IF", 8, 8], ["Gluttony IF", 8, 8], ["Greed IF", 7, 7], ["Pride IF", 7, 8], ["Azamuku IF", 7, 8],
+] as const;
+
+/* For each judge, the passages of 136 on which this translation was better, level and worse. */
+const QUALITIES = [
+  ["Fidelity", "says what the Japanese says", [125, 10, 1], [125, 4, 7]],
+  ["Completeness", "nothing left out or invented", [69, 66, 1], [120, 12, 4]],
+  ["Fluidity", "flows and is easy to follow", [132, 4, 0], [135, 1, 0]],
+  ["English prose", "word choice, rhythm and imagery", [135, 1, 0], [136, 0, 0]],
+  ["Voice", "characters sound like themselves", [130, 4, 2], [128, 5, 3]],
+  ["Overall", "", [135, 0, 1], [129, 0, 7]],
+] as const;
+
+const PAIRS = [
+  {
+    from: "Greed IF", jp: "「お前が信じられなきゃ誰を信じられるってんだ」",
+    wct: "“I don’t think there’s anyone who doesn’t believe in you.”", here: "“If I can’t trust you, who can I trust?”",
+    why: "Subaru is saying that he trusts Reinhard.",
+  },
+  {
+    from: "Arc 7", jp: "反乱は潰える。",
+    wct: "The uprising was crushed.", here: "The rebellion would be crushed.",
+    why: "It is Todd’s prediction. The rebellion has only just begun.",
+  },
+  {
+    from: "Arc 8", jp: "あんまり目立ちすぎてもそれはそれで、戦後のあれやこれやで担ぎ出されるんも困りもんやしねえ",
+    wct: "I may’ve been hopin’ not ta stand out too much, but it wouldn’t hurt ta elevate my status for this ‘n that after the war.",
+    here: "Stand out too much and that’s a pain in its own way, getting dragged out for all the postwar this and that.",
+    why: "Halibel doesn’t want the attention. WCT has him welcome it.",
+  },
+  {
+    from: "Arc 9", jp: "『蝕』しても『蝕』しても埋まらない飢餓感に延々と支配され続けてきた。",
+    wct: "no matter how much Eclipsing and Eclipsing to spoil he partook in, he was forevermore tyrannized by the sensation of starvation ever unappeased.",
+    here: "endlessly ruled by a starvation that Eclipse after Eclipse could never fill.",
+    why: "The meaning is the same. The English is not.",
+  },
+  {
+    from: "Arc 10", jp: "おおよそ近衛騎士団の制服と同等か、それ以上に袖を通すのを恐れ多く感じ",
+    wct: "with the same amount, or an even greater number of layers in comparison to the uniforms of the Royal Guard, filling him with awe",
+    here: "slipping his arms through its sleeves left him feeling every bit as unworthy as the Royal Guard’s uniform would, if not more so",
+    why: "The Japanese compares how unworthy he feels, not how many layers there are.",
+  },
+];
+
 const TESTS = [
   ["Oct 6", "Which way of working is best?", "8 methods, 2 chapters", "Short instructions did no worse than a rulebook of over 4,000 words."],
   ["Oct 6", "Does a second look at the Japanese help?", "4 chapters", "Yes. A draft plus a fresh review was the only method left with no confirmed source errors."],
@@ -78,6 +125,41 @@ export default function TranslationPage() {
             <p>The speaker is guessing (<span lang="ja">だろう</span>), and <span lang="ja">勝算</span> is a chance of winning, not an angle.</p>
           </li>
         </ol>
+      </section>
+
+      <section>
+        <h2>Compared with Witch Cult Translations</h2>
+        <p>Witch Cult Translations (WCT) was the web novel’s main English translation until it closed on December 18, 2026. Claude Opus 5.6 and GPT-6.2 Sol compared 136 random passages of the two versions with the Japanese, without being told whose was whose. <strong>Both judges preferred this translation in 129. Both preferred WCT in one.</strong></p>
+        <h3>Passages where both judges preferred this translation</h3>
+        <ul className={styles.bars}>
+          {PREFERRED.map(([part, won, of]) => (
+            <li key={part} data-top style={at(won, 0, of)}><span>{part}</span><i aria-hidden="true" /><b>{won} of {of}</b></li>
+          ))}
+        </ul>
+        <h3>Passages where this translation was better, out of 136</h3>
+        <table className={styles.qualities}>
+          <thead><tr><th scope="col"><span className="sr-only">Quality</span></th><th scope="col">Claude Opus 5.6</th><th scope="col">GPT-6.2 Sol</th></tr></thead>
+          <tbody>
+            {QUALITIES.map(([quality, meaning, opus, sol]) => (
+              <tr key={quality}><th scope="row">{quality}{meaning && <span>{meaning}</span>}</th>{[opus, sol].map(([better, level, worse], i) => <td key={i}>{better}<span>{level}&nbsp;level, {worse}&nbsp;worse</span></td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p>GPT-6.2 Sol found serious meaning errors in 83 of the WCT passages and 9 of these. Claude Opus 5.6, which calls fewer errors serious, found them in 29 and 1.</p>
+        <h3>Examples</h3>
+        <ol className={styles.pairs}>
+          {PAIRS.map(({ from, jp, wct, here, why }) => (
+            <li key={jp}>
+              <p lang="ja" className={styles.source}>{jp}</p>
+              <dl>
+                <div><dt>WCT</dt><dd>{wct}</dd></div>
+                <div><dt>Here</dt><dd>{here}</dd></div>
+              </dl>
+              <p className={styles.why}>{from} – {why}</p>
+            </li>
+          ))}
+        </ol>
+        <p>WCT’s speaker names were removed for the test. Both judges also worked on this translation, and no human reader of Japanese took part.</p>
       </section>
 
       <section>
@@ -148,7 +230,7 @@ export default function TranslationPage() {
           ))}
         </ul>
         <p>December 23, two chapters. The grader was also Claude Opus 5.6.</p>
-        <p>Every chapter was drafted with one of the strongest models available at the time. The Gemini models behind most of Arcs 7–10 scored close to the leaders, and each of those chapters then went to one of the two strongest reviewers, GPT-6.2 Sol or Claude Opus 5.6. The top writer, GPT-6.3 Astra, drafted the IF routes. Each test covers a few chapters, and some graders were also being tested.</p>
+        <p>Every chapter was drafted with one of the strongest models available at the time. Gemini 4 Neon drafted most of Arcs 9 and 10 because it writes fluid prose and there was far more of it available to use. Each chapter of Arcs 7–10 then went to one of the two strongest reviewers, GPT-6.2 Sol or Claude Opus 5.6. The top writer, GPT-6.3 Astra, drafted the IF routes. Each test covers a few chapters, and some graders were also being tested.</p>
         <details className={styles.tests}>
           <summary>All {TESTS.length} tests</summary>
           <ol>
