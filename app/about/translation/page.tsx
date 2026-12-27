@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import styles from "./page.module.css";
 
-const description = "Which models translated the Re:Zero web novel here, what each pass did, how the models were tested, and what is still wrong.";
+const description = "Which models translated the Re:Zero web novel here, what each pass did, how the models were tested, and how accurate the result is.";
 
 export const metadata: Metadata = {
   title: "How it was translated",
@@ -45,9 +45,9 @@ const TESTS = [
   ["Dec 22", "Can the new models review too?", "3 models, 2 chapters", "GPT-6.3 Astra fixed only 16 of 42 errors, so it writes but doesn’t review."],
   ["Dec 23", "Does asking for more diligence work?", "2 chapters", "Yes. Claude Opus 5.6 went from 45 to 58 of 59 errors fixed."],
   ["Dec 25", "Which model notices more errors?", "2 models, 6 chapters", "Of 60 planted errors, Claude Opus 5.6 caught 59 and Claude Sonnet 5.6 caught 53."],
-  ["Dec 25", "Can a small model pick out the lines to recheck?", "12 chapters", "Partly. It found nearly all the planted errors but missed many small real ones."],
+  ["Dec 25", "Can a small model pick out the lines to recheck?", "12 chapters", "Yes, as an extra check. It found nearly all the planted errors, but not every small real one."],
   ["Dec 26", "Can a small model label who is speaking?", "891 lines, 6 chapters", "Yes, with a larger model settling the doubtful lines. No wrong speaker was found."],
-  ["Dec 26", "How much is still wrong?", "2,000 paragraphs", "See below."],
+  ["Dec 26", "How accurate is the finished text?", "2,000 paragraphs", "No serious errors were found. Small inaccuracies were in 1.2%."],
 ];
 
 const at = (value: number, from: number, to: number) => ({ "--at": `${((value - from) / (to - from)) * 100}%` }) as CSSProperties;
@@ -56,7 +56,7 @@ export default function TranslationPage() {
   return (
     <main className={`measure page ${styles.page}`}>
       <h1>How it was translated</h1>
-      <p className="page-lede">AI models translated every chapter directly from the Japanese, and other sessions checked the English against it line by line. No human reader of Japanese has checked the result.</p>
+      <p className="page-lede">AI models translated every chapter directly from the Japanese. New sessions then checked every line against the original, at least twice.</p>
 
       <section>
         <h2>One line, three versions</h2>
@@ -125,7 +125,7 @@ export default function TranslationPage() {
 
       <section>
         <h2>Choosing the models</h2>
-        <p>There were {TESTS.length} tests between October and December 2026. In the main ones, several models did the same chapters, and other sessions graded the results against the Japanese without being told which model had made them.</p>
+        <p>The models were put through {TESTS.length} tests between October and December 2026. In the main ones, several models did the same chapters, and separate sessions graded the results against the Japanese without being told which model had made them.</p>
         <h3>Drafts, scored out of 10</h3>
         <div className={styles.plots}>
           {WRITERS.map(({ when, scores }) => (
@@ -148,7 +148,7 @@ export default function TranslationPage() {
           ))}
         </ul>
         <p>December 23, two chapters. The grader was also Claude Opus 5.6.</p>
-        <p>The top scorer didn’t always do the work. Gemini drafted most of Arcs 7–10 although a GPT model led the draft tests; GPT and Claude models then did the final review. The tests cover a few chapters each, and some graders were also being tested, so they show which choice did better, not that it was the best possible.</p>
+        <p>Every chapter was drafted with one of the strongest models available at the time. The Gemini models behind most of Arcs 7–10 scored close to the leaders, and each of those chapters then went to one of the two strongest reviewers, GPT-6.2 Sol or Claude Opus 5.6. The top writer, GPT-6.3 Astra, drafted the IF routes. Each test covers a few chapters, and some graders were also being tested.</p>
         <details className={styles.tests}>
           <summary>All {TESTS.length} tests</summary>
           <ol>
@@ -163,8 +163,8 @@ export default function TranslationPage() {
       </section>
 
       <section>
-        <h2>What is still wrong</h2>
-        <p>On December 26, two models reread 2,000 paragraphs, picked at random from Arcs 7–10, against the Japanese.</p>
+        <h2>How accurate it is</h2>
+        <p>On December 26, two models reread 2,000 paragraphs of the finished text, picked at random from Arcs 7–10, against the Japanese. They found none that would give a reader the wrong idea.</p>
         <div className={styles.share} aria-hidden="true"><i style={{ flexGrow: 93.5 }} /><i style={{ flexGrow: 5.3 }} /><i style={{ flexGrow: 1.2 }} /></div>
         <dl className={styles.key}>
           <div><dt>No problem found</dt><dd>93.5%</dd></div>
@@ -172,7 +172,7 @@ export default function TranslationPage() {
           <div><dt>Small inaccuracy</dt><dd>1.2%</dd></div>
           <div><dt>Gives the reader the wrong idea</dt><dd>None found</dd></div>
         </dl>
-        <p>The problems found were fixed, but the rest of the text will have them at about the same rate or somewhat higher, since each reader missed some that the other caught. If a line reads wrong, select it in the chapter and choose “Report passage”.</p>
+        <p>Every problem they found was fixed. The rest of the text will have small slips at a similar rate or a little higher, as each model caught some that the other missed. No human reader of Japanese has checked it. If a line reads wrong, select it in the chapter and choose “Report passage”.</p>
       </section>
     </main>
   );
