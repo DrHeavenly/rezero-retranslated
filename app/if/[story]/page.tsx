@@ -67,7 +67,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
             <>
               {story.blurb && story.spoilsThrough && (
                 <details className="spoiler">
-                  <summary>Contains spoilers through Arc {story.spoilsThrough}. <span className="text-link" /></summary>
+                  <summary>This route contains spoilers through Arc {story.spoilsThrough}. <span className="text-link" /></summary>
                   <p>{story.blurb}</p>
                 </details>
               )}

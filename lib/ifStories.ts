@@ -31,7 +31,7 @@ export interface IfStory {
   titleJa?: string;
   /** One- or two-sentence premise, folded away at the head of the story */
   blurb?: string;
-  /** The last main-story arc the premise gives away, shown before it is opened */
+  /** The last main-story arc the route gives away, shown above the folded premise */
   spoilsThrough?: number;
   body: string;
   /** Prose word count, for the length figures on the index and reading page */
@@ -98,17 +98,19 @@ const STORY_BLURBS: Record<string, string> = {
 };
 
 /**
- * How far into the main story each premise gives things away. The warning names
- * the arc and nothing else: saying what happens there would be the spoiler.
+ * How far into the main story each route gives things away, the whole text and not
+ * just the premise, so this is often later than the arc it branches from: Pride
+ * leaves in Arc 1 but uses what Arc 5 reveals. The warning names the arc and
+ * nothing else: saying what happens there would be the spoiler.
  */
 const SPOILS_THROUGH: Record<string, number> = {
   mimagau: 2,
-  pride: 1,
-  wrath: 2,
+  pride: 5,
+  wrath: 4,
   sloth: 3,
-  greed: 4,
+  greed: 5,
   gluttony: 6,
-  azamuku: 6,
+  azamuku: 7,
   sasageru: 9,
 };
 
