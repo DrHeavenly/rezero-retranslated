@@ -255,7 +255,7 @@ export default function TranslationPage() {
           <div><dt>Small inaccuracy</dt><dd>1.2%</dd></div>
           <div><dt>Gives the reader the wrong idea</dt><dd>None found</dd></div>
         </dl>
-        <p>Every problem they found was fixed. The rest of the text will have small slips at a similar rate or a little higher, as each model caught some that the other missed. No human reader of Japanese has checked it. If a line reads wrong, select it in the chapter and choose “Report passage”.</p>
+        <p>Every problem they found was fixed. The rest of the text will have small slips at a similar rate or a little higher, as each model caught some that the other missed. No human reader of Japanese has checked it officially. If a line reads wrong, select it in the chapter and choose “Report passage”.</p>
       </section>
     </main>
   );
