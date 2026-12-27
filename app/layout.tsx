@@ -15,7 +15,9 @@ const literataItalic = localFont({ src: "./fonts/literata-text-italic.woff2", we
 const display = localFont({ src: "./fonts/literata-display.woff2", weight: "500", display: "swap", adjustFontFallback: "Times New Roman", variable: "--font-literata-display" });
 const sans = localFont({ src: "./fonts/source-sans.woff2", weight: "400 500", display: "swap", adjustFontFallback: "Arial", variable: "--font-source-sans" });
 const sansItalic = localFont({ src: "./fonts/source-sans-italic.woff2", weight: "400", style: "italic", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-source-sans-italic" });
-const fontVariables = [literata, literataItalic, display, sans, sansItalic].map((font) => font.variable).join(" ");
+// The covers' font again, for the word on an empty page. Shared with components/Cover.tsx it would preload everywhere, as every page carries the not-found page.
+const mark = localFont({ src: "./fonts/shippori-covers.woff2", weight: "600", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-mark" });
+const fontVariables = [literata, literataItalic, display, sans, sansItalic, mark].map((font) => font.variable).join(" ");
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
@@ -46,7 +48,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-scroll-behavior="smooth" className={fontVariables} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: "if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){var w=r.active||r.waiting||r.installing;if(new URL(r.scope).pathname==='/'&&w&&new URL(w.scriptURL).pathname==='/sw.js')r.update().catch(function(){})})}).catch(function(){})}" }} />
         <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8f8fb" suppressHydrationWarning />
         <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d1c25" suppressHydrationWarning />
         <script dangerouslySetInnerHTML={{ __html: PREPAINT }} />

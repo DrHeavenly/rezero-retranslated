@@ -1,21 +1,11 @@
-import fs from "node:fs";
-import path from "node:path";
-import { sourceTitle, type SearchItem } from "@/lib/chapters";
-import { isGatedFinal } from "@/lib/publicationGate";
-import { countWords } from "@/lib/readingStats";
+import { readFinals, type Final } from "@/lib/finals";
 
 /**
- * Static data layer for IF-route stories (alternate-timeline side stories),
- * kept entirely separate from the main-arc content in `chapters.ts`.
- *
- * One file per story, named `if_<story>_final.md`, e.g. `if_pride_final.md`.
- * The first line of each file is an H1 used as the display heading.
- *
- * Everything here runs at build time only; each consumer is statically
- * generated (see generateStaticParams in app/if/**).
+ * The IF routes: alternate-timeline side stories, kept apart from the main arcs in
+ * lib/chapters.ts. One file per route or part, e.g. `if_pride_final.md`. Build time only.
  */
 
-export interface IfStory {
+export interface IfStory extends Final {
   story: string;
   /** The route it belongs to: `story` without its part number */
   route: string;
@@ -23,35 +13,13 @@ export interface IfStory {
   part?: number;
   /** Display name for the story, e.g. "Pride IF" or "Mimagau IF, Part 1" */
   label: string;
-  /** Full first-line heading */
-  heading: string;
-  /** Portion of the heading after the dash (falls back to the whole heading) */
-  title: string;
-  /** The title in the original */
-  titleJa?: string;
   /** One- or two-sentence premise, folded away at the head of the story */
   blurb?: string;
   /** The last main-story arc the route gives away, shown above the folded premise */
   spoilsThrough?: number;
-  body: string;
-  /** Prose word count, for the length figures on the index and reading page */
-  wordCount: number;
-  filePath: string;
 }
 
-const REPO_ROOT = process.cwd();
 const FILENAME_RE = /^if_([a-z0-9_]+)_final\.md$/i;
-/** Archived editions are never discovered or served. */
-const IGNORE_DIRS = new Set([
-  "node_modules",
-  ".next",
-  ".git",
-  "public",
-  "out",
-  "archive",
-  "legacy_wct",
-  "reviews",
-]);
 
 /** Routes published in parts. Part 1's file carries no number. */
 const MULTIPART = new Set(["mimagau"]);
@@ -151,91 +119,23 @@ function storyRank(story: string): number {
 
 const capitalised = (route: string) => `${route.charAt(0).toUpperCase()}${route.slice(1)}`;
 
-function walk(dir: string, out: string[]): void {
-  let dirents: fs.Dirent[];
-  try {
-    dirents = fs.readdirSync(dir, { withFileTypes: true });
-  } catch {
-    return;
-  }
-  for (const entry of dirents) {
-    if (IGNORE_DIRS.has(entry.name)) continue;
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      walk(full, out);
-    } else if (entry.isFile() && FILENAME_RE.test(entry.name)) {
-      out.push(full);
-    }
-  }
-}
-
-function splitHeading(heading: string): { title: string } {
-  const dashMatch = heading.match(/^(.*?)\s*[—–-]\s*(.+)$/);
-  if (dashMatch) return { title: dashMatch[2].trim() };
-  return { title: heading };
-}
-
-function parseFile(filePath: string): IfStory {
-  const basename = path.basename(filePath);
-  const match = basename.match(FILENAME_RE);
-  if (!match) throw new Error(`Unexpected IF filename: ${basename}`);
-  const story = match[1].toLowerCase();
-
-  const route = story.replace(/_\d+$/, "");
-  const part = MULTIPART.has(route) ? Number(story.match(/_(\d+)$/)?.[1] ?? 1) : undefined;
-  const label = `${capitalised(route)} IF${part ? `, Part ${part}` : ""}`;
-
-  const raw = fs.readFileSync(filePath, "utf-8");
-  const lines = raw.split(/\r?\n/);
-
-  let headingLineIdx = -1;
-  for (let i = 0; i < lines.length; i++) {
-    if (lines[i].trim().length === 0) continue;
-    headingLineIdx = i;
-    break;
-  }
-
-  let heading: string;
-  let bodyLines: string[];
-  if (headingLineIdx !== -1 && /^#\s+/.test(lines[headingLineIdx])) {
-    heading = lines[headingLineIdx].replace(/^#\s+/, "").trim();
-    bodyLines = lines.slice(headingLineIdx + 1);
-  } else {
-    heading = label;
-    bodyLines = lines;
-  }
-  while (bodyLines.length && bodyLines[0].trim() === "") bodyLines.shift();
-
-  const { title } = splitHeading(heading);
-  const body = bodyLines.join("\n");
-
-  return {
-    story,
-    route,
-    part,
-    label,
-    heading,
-    title,
-    titleJa: sourceTitle(filePath),
-    blurb: STORY_BLURBS[route],
-    spoilsThrough: SPOILS_THROUGH[route],
-    body,
-    wordCount: countWords(body),
-    filePath: path.relative(REPO_ROOT, filePath),
-  };
-}
-
-let cached: IfStory[] | null = null;
+let stories: IfStory[] | undefined;
 
 export function getIfStories(): IfStory[] {
-  if (cached) return cached;
-  const files: string[] = [];
-  walk(path.join(REPO_ROOT, "final_if_routes"), files);
-  cached = files
-    .filter(isGatedFinal)
-    .map(parseFile)
-    .sort((a, b) => storyRank(a.story) - storyRank(b.story) || a.story.localeCompare(b.story));
-  return cached;
+  return stories ??= readFinals("final_if_routes", FILENAME_RE).map(({ final, match }): IfStory => {
+    const story = match[1].toLowerCase();
+    const route = story.replace(/_\d+$/, "");
+    const part = MULTIPART.has(route) ? Number(story.match(/_(\d+)$/)?.[1] ?? 1) : undefined;
+    return {
+      ...final,
+      story,
+      route,
+      part,
+      label: `${capitalised(route)} IF${part ? `, Part ${part}` : ""}`,
+      blurb: STORY_BLURBS[route],
+      spoilsThrough: SPOILS_THROUGH[route],
+    };
+  }).sort((a, b) => storyRank(a.story) - storyRank(b.story) || a.story.localeCompare(b.story));
 }
 
 export function getIfStory(story: string): IfStory | undefined {
@@ -265,14 +165,4 @@ export function getIfRoutes(): IfRoute[] {
     else routes.set(route, { route, name: capitalised(route), nameJa: COVER_NAMES_JA[route] ?? "", title, branch: BRANCHES[route] ?? "IF route", parts: [story] });
   }
   return [...routes.values()];
-}
-
-export function getIfSearchIndex(): SearchItem[] {
-  return getIfStories().map((s) => ({
-    href: `/if/${s.story}`,
-    context: "IF route",
-    title: s.label,
-    heading: s.heading,
-    kindLabel: "IF Story",
-  }));
 }

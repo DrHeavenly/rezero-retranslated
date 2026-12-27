@@ -1,36 +1,29 @@
-/**
- * Shared pieces for the Open Graph images (`opengraph-image.tsx` files in `app/`) and the EPUB covers: the
- * fonts, fetched from Google Fonts at build time and subset to the text drawn,
- * and a cover redrawn for Satori (flexbox only).
- */
-
+import fs from "node:fs";
+import path from "node:path";
+import subsetFont from "subset-font";
 import Scene from "@/components/Scene";
 import { coverCloth, type Volume } from "@/lib/palette";
 
+/** Shared by the share images (`opengraph-image.tsx` files in `app/`) and the EPUB covers. */
+
 export const OG_SIZE = { width: 1200, height: 630 };
 
-type Font = { name: string; data: ArrayBuffer; weight: 400 | 500 | 600; style: "normal" };
-
-async function googleFont(family: string, weight: 400 | 500 | 600, text: string): Promise<Font | null> {
-  try {
-    const css = await (await fetch(`https://fonts.googleapis.com/css2?family=${family.replace(/ /g, "+")}:wght@${weight}&text=${encodeURIComponent(text)}`)).text();
-    const src = css.match(/src: url\((.+?)\) format\('(?:opentype|truetype)'\)/)?.[1];
-    if (!src) return null;
-    return { name: family, data: await (await fetch(src)).arrayBuffer(), weight, style: "normal" };
-  } catch {
-    // Offline builds still produce an image, in Satori's fallback face.
-    return null;
-  }
+/** The site's own fonts, at one weight each and unpacked, which is all Satori can read. */
+async function font(name: string, file: string, weight: 400 | 600, variationAxes?: { wght: number }) {
+  const source = fs.readFileSync(path.join(process.cwd(), "app/fonts", file));
+  const data = await subsetFont(source, "", { keepAllGlyphs: true, targetFormat: "sfnt", variationAxes });
+  return { name, data, weight, style: "normal" as const };
 }
 
-/** Literata for the English, Shippori Mincho for the Japanese, each subset to `latin` and `ja`. */
-export async function ogFonts(latin: string, ja: string): Promise<Font[]> {
-  const fonts = await Promise.all([
-    googleFont("Literata", 400, latin),
-    googleFont("Literata", 600, latin),
-    ja ? googleFont("Shippori Mincho", 600, ja) : null,
+let fonts: Promise<Awaited<ReturnType<typeof font>>[]> | undefined;
+
+/** Literata for the English, and the covers' cut of Shippori Mincho, which holds only the names on them. */
+export function ogFonts() {
+  return fonts ??= Promise.all([
+    font("Literata", "literata-text.woff2", 400, { wght: 400 }),
+    font("Literata", "literata-text.woff2", 600, { wght: 600 }),
+    font("Shippori Mincho", "shippori-covers.woff2", 600),
   ]);
-  return fonts.filter((f): f is Font => f !== null);
 }
 
 const TURNED = new Set(["ー", "〜", "～", "…", "―", "─", "「", "」", "『", "』", "（", "）", "(", ")"]);

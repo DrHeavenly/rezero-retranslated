@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 import { getAllChapters, getArcs, getChapter, getAdjacentChapters } from "@/lib/chapters";
 import { arcFullTitle, arcShortTitle } from "@/lib/arcs";
 import ChapterProse from "@/components/ChapterProse";
-import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReaderChrome from "@/components/ReaderChrome";
 import { ChapterCompletion, VisitRecorder } from "@/components/ReadingProgress";
@@ -58,7 +57,6 @@ export default async function ChapterPage({
   if (!entry) notFound();
 
   const { prev, next } = getAdjacentChapters(entry);
-  const sourceUrl = chapterSourceUrl(entry.arc, entry.kind, entry.number) ?? SOURCE_WORK_URL;
   const speakers = getDialogueSpeakers(entry.filePath);
   const href = `/arc/${entry.arcSlug}/${entry.slug}`;
   const arcs = getArcs();
@@ -98,7 +96,7 @@ export default async function ChapterPage({
             <ChapterCompletion key={href} href={href} />
             {prev && <IntentLink href={`/arc/${prev.arcSlug}/${prev.slug}`} rel="prev">Previous chapter</IntentLink>}
             <Link href={inList}>All chapters</Link>
-            <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
+            <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Read in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
             <PassageReport key={`report:${href}`} href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} version={fileVersion(entry.filePath)} />
           </div>
         </footer>

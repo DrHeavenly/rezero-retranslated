@@ -83,6 +83,9 @@ class ProductionTests(unittest.TestCase):
     def test_title_typography(self):
         self.assertTrue(any(e['check']=='heading-typography' for e in tr.mechanical(JP,EN.replace('— Test',"— Subaru's Test"),'arc07_ch007_final.md')['errors']))
     def test_wrong_heading_number(self):self.assertTrue(any(e['check']=='identity' for e in tr.mechanical(JP,EN.replace('Chapter 7','Chapter 8'),'arc07_ch007_final.md')['errors']))
+    def test_markdown_outside_the_profile(self):
+        for body in ['> Subaru.','- Subaru.','Sub`aru`.','\\*Subaru.\\*']:
+            self.assertTrue(any(e['check']=='markdown' for e in tr.mechanical(JP,EN.replace('Subaru.',body),'arc07_ch007_final.md')['errors']))
     def test_bad_typography(self):self.assertTrue(any(e['check']=='typography' for e in tr.mechanical(JP,EN.replace('Subaru.','Subaru\'s...'),'arc07_ch007_final.md')['errors']))
     def test_repetition_pin(self):
         pins=[{'source_token':'スバル','english':'Subaru','count':1,'source_units':[1]}];self.assertEqual(tr.mechanical(JP,EN,'arc07_ch007_final.md',pins)['errors'],[]);pins[0]['count']=2;self.assertTrue(tr.mechanical(JP,EN,'arc07_ch007_final.md',pins)['errors'])

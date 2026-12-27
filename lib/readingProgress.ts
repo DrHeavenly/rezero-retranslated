@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useSyncExternalStore } from "react";
+import { useSyncExternalStore } from "react";
 
 /* Where the reader left off, and which chapters they have finished. Both live in
    localStorage only: nothing leaves the browser, and a reader without storage
@@ -49,35 +49,41 @@ function useRaw(key: string) {
   return useSyncExternalStore(subscribe, () => read(key), () => null);
 }
 
-export function useLastRead(): LastRead | null {
-  const raw = useRaw(LAST_KEY);
-  return useMemo(() => {
-    if (!raw) return null;
-    try {
-      const value = JSON.parse(raw) as LastRead;
-      return typeof value?.href === "string" && typeof value?.title === "string" ? value : null;
-    } catch {
-      return null;
+/** Keeps the last result, so an arc's hundred-odd rows share one parsed copy. */
+function parser<T>(parse: (value: unknown) => T): (raw: string | null) => T {
+  let last: { raw: string | null; result: T } | undefined;
+  return (raw) => {
+    if (last?.raw !== raw || !last) {
+      let value: unknown = null;
+      try { value = JSON.parse(raw ?? "null"); } catch { /* unreadable counts as nothing saved */ }
+      last = { raw, result: parse(value) };
     }
-  }, [raw]);
+    return last.result;
+  };
 }
 
-function parsePosition(raw: string | null): ReadingPosition | null {
-  try {
-    const value = JSON.parse(raw ?? "null") as ReadingPosition | null;
-    return value && typeof value.paragraph === "string" && /^p-\d+$/.test(value.paragraph) && Number.isFinite(value.offset) && value.offset >= 0 && value.offset <= 1 ? value : null;
-  } catch {
-    return null;
-  }
+const parseLast = parser((value) => {
+  const last = value as LastRead | null;
+  return typeof last?.href === "string" && typeof last.title === "string" ? last : null;
+});
+
+const parsePosition = parser((value) => {
+  const position = value as ReadingPosition | null;
+  return typeof position?.paragraph === "string" && /^p-\d+$/.test(position.paragraph) && typeof position.offset === "number" && position.offset >= 0 && position.offset <= 1 ? position : null;
+});
+
+const parseRead = parser((value): ReadonlySet<string> => new Set(Array.isArray(value) ? value.filter((href) => typeof href === "string") : []));
+
+export function useLastRead(): LastRead | null {
+  return parseLast(useRaw(LAST_KEY));
 }
 
 export function getReadingPosition(href: string): ReadingPosition | null {
   return parsePosition(read(positionKey(href)));
 }
 
-export function useReadingPosition(href?: string): ReadingPosition | null {
-  const raw = useRaw(positionKey(href ?? ""));
-  return useMemo(() => parsePosition(raw), [raw]);
+export function useReadingPosition(href: string): ReadingPosition | null {
+  return parsePosition(useRaw(positionKey(href)));
 }
 
 export function saveReadingPosition(entry: LastRead, position: ReadingPosition) {
@@ -89,16 +95,8 @@ export function saveReadingPosition(entry: LastRead, position: ReadingPosition) 
   }
 }
 
-export function useReadSet(): Set<string> {
-  const raw = useRaw(READ_KEY);
-  return useMemo(() => {
-    try {
-      const value = raw ? JSON.parse(raw) : [];
-      return new Set(Array.isArray(value) ? value.filter((v) => typeof v === "string") : []);
-    } catch {
-      return new Set<string>();
-    }
-  }, [raw]);
+export function useReadSet(): ReadonlySet<string> {
+  return parseRead(useRaw(READ_KEY));
 }
 
 export function recordVisit(entry: LastRead) {
@@ -112,9 +110,7 @@ export function recordVisit(entry: LastRead) {
 
 export function setCompleted(href: string, completed: boolean) {
   try {
-    let current: unknown;
-    try { current = JSON.parse(read(READ_KEY) ?? "[]"); } catch { current = []; }
-    const list = new Set<string>(Array.isArray(current) ? current.filter((value) => typeof value === "string") : []);
+    const list = new Set(parseRead(read(READ_KEY)));
     if (completed) list.add(href);
     else list.delete(href);
     window.localStorage.setItem(READ_KEY, JSON.stringify([...list]));

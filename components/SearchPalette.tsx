@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import type { SearchItem } from "@/lib/chapters";
+import type { SearchItem } from "@/lib/searchIndex";
 import { CloseIcon, SearchIcon } from "@/components/icons";
 import { searchText, warmTextSearch, type TextHit } from "@/lib/fullTextSearch";
 import { useLastRead } from "@/lib/readingProgress";
@@ -37,24 +37,17 @@ function scoreItem(item: SearchItem, query: string): number {
   const q = query.trim().toLowerCase();
   if (!q) return -1;
 
-  // "6-3", "6.3", "arc 6 ch 3" style lookups by arc/number (arc content only).
-  const pair = q.match(/(\d+)\D+(\d+)/);
-  if (pair && item.arc !== undefined && item.number !== undefined) {
-    const [, a, n] = pair;
-    if (item.arc === parseInt(a, 10) && item.number === parseInt(n, 10)) return 100;
-  }
+  const context = item.context.toLowerCase();
+  const [, arc, label = "", number] = context.match(/^arc (\d+), (.*?(\d+).*)$/) ?? [];
 
-  const haystacks = [
-    item.arc !== undefined ? `arc ${item.arc}` : "",
-    item.arc !== undefined ? `${item.arc}` : "",
-    item.kind ?? "",
-    item.kindLabel.toLowerCase(),
-    item.number !== undefined ? `chapter ${item.number}` : "",
-    item.number !== undefined ? `interlude ${item.number}` : "",
-    item.context.toLowerCase(),
-    item.title.toLowerCase(),
-    item.heading.toLowerCase(),
-  ].filter(Boolean);
+  // "7-3", "7.3", "arc 7 ch 3" style lookups by arc and number.
+  const pair = q.match(/(\d+)\D+(\d+)/);
+  if (pair && Number(arc) === Number(pair[1]) && Number(number) === Number(pair[2])) return 100;
+
+  const title = item.title.toLowerCase();
+  const haystacks = (arc
+    ? [`arc ${arc}`, arc, label.replace(/ .*/, ""), label, `chapter ${number}`, context, title, `${label} — ${title}`]
+    : [context, "if story", title, item.alias?.toLowerCase() ?? ""]).filter(Boolean);
 
   for (const haystack of haystacks) {
     if (haystack === q) return 90;

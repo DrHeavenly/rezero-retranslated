@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { coverFont } from "@/components/Cover";
 
 /* An empty page says where to go instead, beside one plain word for the page in
    Japanese. */
@@ -11,7 +10,7 @@ const MARKS: Record<string, string> = {
 export default function EmptyCollection({ mark, title, description }: { mark: keyof typeof MARKS; title: string; description?: string }) {
   return (
     <main className="shell empty">
-      <span className={`empty-mark ${coverFont.className}`} lang="ja" aria-hidden="true">{MARKS[mark]}</span>
+      <span className="empty-mark" lang="ja" aria-hidden="true">{MARKS[mark]}</span>
       <section>
         <h1>{title}</h1>
         {description && <p>{description}</p>}

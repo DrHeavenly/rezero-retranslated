@@ -108,6 +108,7 @@ def mechanical(raw,en,final_name,pins=None):
     for n,s in enumerate(ep,1):
         if s=='***':continue
         if s.startswith('#') or '```' in s or re.search(r'<[/A-Za-z][^>]*>',s):errors.append({'check':'markdown','paragraph':n,'reason':'Body must contain prose, not headings/code/HTML'})
+        if re.match(r'>|[-+*]\s',s) or '\\' in s or '`' in s:errors.append({'check':'markdown','paragraph':n,'reason':'Body must contain prose, not quotes/lists/escapes/code'})
         if '**' in s:errors.append({'check':'bold','paragraph':n,'reason':'Bold is outside the output profile'})
         if '"' in s or "'" in s or '...' in s:errors.append({'check':'typography','paragraph':n,'reason':'Use curly quotes/apostrophes and single ellipses'})
         if re.search(r'\w\s+—|—\s+\w',s):errors.append({'check':'dash-spacing','paragraph':n,'reason':'Close em dashes to adjacent words'})

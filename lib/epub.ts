@@ -2,6 +2,7 @@ import { arcBlurb } from "@/lib/arcs";
 import type { ArcSummary } from "@/lib/chapters";
 import type { IfRoute } from "@/lib/ifStories";
 import type { Volume } from "@/lib/palette";
+import { escapeHtml, proseBlocks } from "@/lib/prose";
 import { SITE_NAME, SITE_ORIGIN } from "@/lib/site";
 import { zip } from "@/lib/zip";
 
@@ -59,21 +60,14 @@ export function ifBook(route: IfRoute): Book {
   };
 }
 
-const escape = (text: string) =>
-  text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-
-/** The finals use only paragraphs, `*italics*` and `***` scene breaks. */
+/** Every paragraph is indented except the first, and the first after a scene break. */
 function prose(markdown: string): string {
   let opening = true;
-  return markdown.trim().split(/\n\s*\n/).map((block) => {
-    if (/^(\*\s*){3,}$|^-{3,}$/.test(block.trim())) {
-      opening = true;
-      return `<hr/>`;
-    }
-    const text = escape(block.trim()).replace(/\*([^*]+)\*/g, "<em>$1</em>").replace(/\n/g, " ");
-    const html = opening ? `<p class="first">${text}</p>` : `<p>${text}</p>`;
-    opening = false;
-    return html;
+  return proseBlocks(markdown).map((block) => {
+    const first = opening;
+    opening = block.kind === "break";
+    if (block.kind === "break") return "<hr/>";
+    return `<p${first ? ' class="first"' : ""}>${block.html}</p>`;
   }).join("\n");
 }
 
@@ -81,7 +75,7 @@ function page(title: string, body: string, attributes = ""): string {
   return `<?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en" xml:lang="en">
-<head><title>${escape(title)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head>
+<head><title>${escapeHtml(title)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head>
 <body${attributes}>
 ${body}
 </body>
@@ -115,11 +109,11 @@ export function buildEpub({ title, name, over, url: id, blurb, position, chapter
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id" xml:lang="en">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 <dc:identifier id="id">${id}</dc:identifier>
-<dc:title>${escape(title)}</dc:title>
+<dc:title>${escapeHtml(title)}</dc:title>
 <dc:language>en</dc:language>
 <dc:creator>Tappei Nagatsuki</dc:creator>
 <dc:contributor>${SITE_NAME}</dc:contributor>
-${blurb ? `<dc:description>${escape(blurb)}</dc:description>\n` : ""}<meta property="dcterms:modified">${new Date().toISOString().slice(0, 19)}Z</meta>
+${blurb ? `<dc:description>${escapeHtml(blurb)}</dc:description>\n` : ""}<meta property="dcterms:modified">${new Date().toISOString().slice(0, 19)}Z</meta>
 <meta property="belongs-to-collection" id="series">Re:Zero</meta>
 <meta refines="#series" property="collection-type">series</meta>
 ${position ? `<meta refines="#series" property="group-position">${position}</meta>\n` : ""}<meta name="cover" content="cover-image"/>
@@ -139,9 +133,9 @@ ${pages.map((file) => `<itemref idref="${itemId(file)}"/>`).join("\n")}
   const ncx = `<?xml version="1.0" encoding="utf-8"?>
 <ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
 <head><meta name="dtb:uid" content="${id}"/></head>
-<docTitle><text>${escape(title)}</text></docTitle>
+<docTitle><text>${escapeHtml(title)}</text></docTitle>
 <navMap>
-${chapters.map((entry, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><navLabel><text>${escape(entry.heading)}</text></navLabel><content src="${chapterFile(entry)}"/></navPoint>`).join("\n")}
+${chapters.map((entry, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><navLabel><text>${escapeHtml(entry.heading)}</text></navLabel><content src="${chapterFile(entry)}"/></navPoint>`).join("\n")}
 </navMap>
 </ncx>
 `;
@@ -149,12 +143,12 @@ ${chapters.map((entry, i) => `<navPoint id="n${i + 1}" playOrder="${i + 1}"><nav
   const contents = `<nav epub:type="toc" role="doc-toc">
 <h1>Contents</h1>
 <ol>
-${chapters.map((entry) => `<li><a href="${chapterFile(entry)}">${escape(entry.heading)}</a></li>`).join("\n")}
+${chapters.map((entry) => `<li><a href="${chapterFile(entry)}">${escapeHtml(entry.heading)}</a></li>`).join("\n")}
 </ol>
 </nav>`;
 
   const titlePage = `<div class="title">
-<h1>${over ? `<small>${escape(over)}</small>` : ""}${escape(name)}</h1>
+<h1>${over ? `<small>${escapeHtml(over)}</small>` : ""}${escapeHtml(name)}</h1>
 <p>Tappei Nagatsuki</p>
 <p>An unofficial English translation</p>
 <p><a href="${id}">${SITE_NAME}</a></p>
@@ -172,12 +166,12 @@ ${chapters.map((entry) => `<li><a href="${chapterFile(entry)}">${escape(entry.he
     { path: "book/toc.ncx", data: ncx },
     { path: "book/style.css", data: STYLE },
     { path: "book/cover.png", data: cover, store: true },
-    { path: "book/cover.xhtml", data: page("Cover", `<div class="cover"><img src="cover.png" alt="${escape(title)}"/></div>`, ' epub:type="cover"') },
+    { path: "book/cover.xhtml", data: page("Cover", `<div class="cover"><img src="cover.png" alt="${escapeHtml(title)}"/></div>`, ' epub:type="cover"') },
     { path: "book/title.xhtml", data: page(title, titlePage, ' epub:type="titlepage"') },
     { path: "book/nav.xhtml", data: page("Contents", contents) },
     ...chapters.map((entry) => ({
       path: `book/${chapterFile(entry)}`,
-      data: page(entry.heading, `<h1>${entry.title && entry.title !== entry.label ? `<small>${escape(entry.label)}</small>${escape(entry.title)}` : escape(entry.heading)}</h1>\n${prose(entry.body)}`, ' epub:type="bodymatter"'),
+      data: page(entry.heading, `<h1>${entry.title && entry.title !== entry.label ? `<small>${escapeHtml(entry.label)}</small>${escapeHtml(entry.title)}` : escapeHtml(entry.heading)}</h1>\n${prose(entry.body)}`, ' epub:type="bodymatter"'),
     })),
   ]);
 }

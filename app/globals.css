@@ -306,8 +306,6 @@ html[data-returning] .start-first { visibility: hidden; }
 .prose-body p { margin: 0 0 1.05em; hanging-punctuation: first last; }
 .prose-body p:last-child { margin-bottom: 0; }
 .prose-body em { color: var(--ink); }
-.prose-body blockquote { margin: 2em 0; padding-left: 1.4em; border-left: 2px solid var(--rule); color: var(--soft); }
-.prose-body h2, .prose-body h3 { margin: 2.6em 0 1em; font-size: 1.2em; }
 .scene-break { display: flex; justify-content: center; gap: 1.1em; margin: 2.8em 0; color: var(--soft); }
 .scene-break i { width: 4px; height: 4px; border-radius: 50%; corner-shape: round; background: currentColor; }
 /* A paragraph reached from a search result is marked briefly, then fades. */
@@ -351,7 +349,7 @@ html[data-dialogue-attribution] .speaker { display: inline; }
 .page h1, .empty h1 { font-size: clamp(38px, 4.8vw, 60px); line-height: 1.05; letter-spacing: -.028em; }
 .page-lede { margin-top: 24px; font-family: var(--font-serif); font-size: 20px; line-height: 1.65; }
 .empty { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 72px; padding-block: 88px; }
-.empty-mark { writing-mode: vertical-rl; font-size: 112px; line-height: 1; letter-spacing: .08em; color: var(--rule); }
+.empty-mark { font-family: var(--font-mark), var(--font-ja); font-weight: 600; writing-mode: vertical-rl; font-size: 112px; line-height: 1; letter-spacing: .08em; color: var(--rule); }
 .empty .btn { margin-top: 28px; }
 .empty p { max-width: 32em; margin-top: 16px; font-size: 18px; line-height: 1.6; color: var(--soft); }
 /* The IF routes, on the same shelf as the arcs. The title's link covers the whole volume; links to a route's parts lie above it. */

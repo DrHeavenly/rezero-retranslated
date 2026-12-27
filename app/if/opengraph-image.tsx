@@ -8,7 +8,6 @@ export const alt = "Re:Zero IF routes: volumes with Japanese titles";
 
 export default async function Image() {
   const routes = getIfRoutes();
-  const fonts = await ogFonts("Re:Zero Re:Translated IF routes", routes.map((r) => r.nameJa).join(""));
   return new ImageResponse(
     (
       <div style={{ display: "flex", justifyContent: "space-between", width: "100%", height: "100%", background: "#f8f8fb", padding: "60px 72px" }}>
@@ -21,6 +20,6 @@ export default async function Image() {
         </div>
       </div>
     ),
-    { ...size, fonts },
+    { ...size, fonts: await ogFonts() },
   );
 }

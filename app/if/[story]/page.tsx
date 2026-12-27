@@ -4,7 +4,6 @@ import type { CSSProperties } from "react";
 import { notFound } from "next/navigation";
 import { getIfStories, getIfStory } from "@/lib/ifStories";
 import ChapterProse from "@/components/ChapterProse";
-import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 import { excerpt, readingMinutes } from "@/lib/readingStats";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReaderChrome from "@/components/ReaderChrome";
@@ -44,7 +43,6 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
   const story = getIfStory(storyParam);
   if (!story) notFound();
 
-  const sourceUrl = ifSourceUrl(story.story) ?? SOURCE_WORK_URL;
   const speakers = getDialogueSpeakers(story.filePath);
   const href = `/if/${story.story}`;
   const stories = getIfStories();
@@ -90,7 +88,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
             <ChapterCompletion key={href} href={href} />
             {previousPart && <IntentLink href={`/if/${previousPart.story}`} rel="prev">Previous part</IntentLink>}
             <Link href={`/if#${story.route}`}>All IF routes</Link>
-            <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Read in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
+            <a href={story.sourceUrl} target="_blank" rel="noopener noreferrer">Read in Japanese<span className="sr-only"> (opens in a new tab)</span></a>
             <PassageReport key={`report:${href}`} href={href} title={story.title} kindLabel={story.label} context="IF routes" version={fileVersion(story.filePath)} />
           </div>
         </footer>

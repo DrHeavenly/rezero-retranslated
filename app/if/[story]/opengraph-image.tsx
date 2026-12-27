@@ -15,8 +15,6 @@ export default async function Image({ params }: { params: Promise<{ story: strin
   const story = getIfStory((await params).story);
   const nameJa = getIfRoutes().find((r) => r.route === story?.route)?.nameJa ?? "";
   if (!story) return new Response("Not found", { status: 404 });
-  const fonts = await ogFonts(`Re:Zero Re:Translated ${story.label} ${story.title}`, nameJa);
-
   return new ImageResponse(
     (
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", height: "100%", background: "#f8f8fb", padding: "60px 80px" }}>
@@ -30,6 +28,6 @@ export default async function Image({ params }: { params: Promise<{ story: strin
         <OgCover volume={story.route} nameJa={nameJa} width={330} />
       </div>
     ),
-    { ...size, fonts },
+    { ...size, fonts: await ogFonts() },
   );
 }

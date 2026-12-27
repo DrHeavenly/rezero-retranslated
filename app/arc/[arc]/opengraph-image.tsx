@@ -21,8 +21,6 @@ export default async function Image({ params }: { params: Promise<{ arc: string 
   const name = arc.name ?? arc.shortTitle;
   const progress = chapterTotal(arc);
   const nameJa = arc.nameJa ?? "";
-  const fonts = await ogFonts(`Re:Zero Re:Translated Arc ${arc.arc} ${name} ${progress}`, nameJa);
-
   return new ImageResponse(
     (
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%", height: "100%", background: "#f8f8fb", padding: "60px 80px" }}>
@@ -37,6 +35,6 @@ export default async function Image({ params }: { params: Promise<{ arc: string 
         <OgCover volume={arc.arc} nameJa={nameJa} width={330} />
       </div>
     ),
-    { ...size, fonts },
+    { ...size, fonts: await ogFonts() },
   );
 }
