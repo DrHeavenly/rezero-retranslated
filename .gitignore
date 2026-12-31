@@ -35,6 +35,9 @@ __pycache__/
 *.pyc
 .env*
 
+# Japanese source text, fetched locally with tools/scrape/scrape_syosetu_raws.py
+/raws_jp/
+
 # Existing local WCT archive and resumable generated work
 /archive/legacy/
 /translations/work/
