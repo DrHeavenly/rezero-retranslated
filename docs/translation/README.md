@@ -13,7 +13,7 @@ Run each role as its own fresh session. The reviewer is never the session that w
 
 ## References
 
-Canonical spellings and voice choices are in `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md` and `glossary/`. Preparation selects the whole records relevant to a source (`tools/references.py`); anything else is looked up specifically. [Reference ownership](05_style_sheet.md) explains what goes where.
+Canonical spellings and voice choices are in `GLOSSARY.md` and `glossary/`. Preparation selects the whole records relevant to a source (`tools/references.py`); anything else is looked up specifically. [Reference ownership](05_style_sheet.md) explains what goes where.
 
 ## Acceptance
 

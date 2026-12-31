@@ -170,7 +170,7 @@ Every problem they found was fixed. The rest of the text will have small slips a
 | `data/sources.json` | Episode numbers, Japanese titles and checksums of the raws, so the site builds without them |
 | `docs/publication-exceptions.json` | Arc 7 chapters reviewed before receipts existed, pinned by their exact bytes |
 | `evals/` | The model comparisons and quality studies behind the workflow ([index](evals/README.md)) |
-| `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md`, `glossary/` | Names, terms and settled renderings |
+| `GLOSSARY.md`, `glossary/` | Names, terms and settled renderings that the translators are given |
 | `dialogue_speakers/` | Speaker labels used by the reader's dialogue attribution |
 | `AGENTS.md` | Working notes for AI agents and contributors |
 

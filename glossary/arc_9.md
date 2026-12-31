@@ -97,7 +97,7 @@
 - Schult's **エミリー様 → Emily-sama** in Chapter 4. Preserve the shortened name and honorific.
 - Clind's source-marked **確認 → Confirmation.** in Chapters 8–9. His **謝意 → Apology.** in Chapter 9 expresses contrition in that exchange.
 - **クリンド兄様 → Clind nii-sama** and **エミリア姉様 → Emilia nee-sama** in Petra’s address. Preserve her **エミリア姉たま → Emilia nee-tama** where supplied. Meili’s **家令さん → Mr. Steward**.
-- Petra’s **ロムお爺さん / ロム爺さん → Grandpa Rom**. The familiar **ロム爺 → Old Man Rom** follows the knowledge base. Preserve other forms where supplied.
+- Petra’s **ロムお爺さん / ロム爺さん → Grandpa Rom**. The familiar **ロム爺 → Old Man Rom** is used as is. Preserve other forms where supplied.
 - In Petra’s address, **レム姉様 → Rem nee-sama**, **ラム姉様 → Ram nee-sama**, and **フレデリカ姉様 → Frederica nee-sama**. **ガーフさん → Garf-san** follows the Arc 7 glossary.
 - In Yae’s address, **ボル様 → Vol-sama**, **アル様 → Al-sama**, and **奥様 → Madam** for her mistress.
 - Clind’s **報告 → Report.** when used as his short speech tag. His **納得 → Understood.** (理解 is *Understanding.*). Garfiel’s **オットー兄ィ → Otto-nii** follows the Arc 7 glossary.

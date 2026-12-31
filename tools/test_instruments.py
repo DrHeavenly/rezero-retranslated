@@ -27,7 +27,6 @@ class ProductionTests(unittest.TestCase):
         for n in set(tr.PROFILES+tr.FINAL_PROFILES)|{'acceptance-policy.json'}:shutil.copyfile(PROJECT/'docs/translation'/n,docs/n)
         (self.root/'glossary').mkdir();(self.root/'glossary/aliases.json').write_text('{"Subaru":["スバル"]}')
         (self.root/'GLOSSARY.md').write_text('# Glossary\n\n## Voice notes\n- **Subaru** — informal.\n\n  Keep interruptions.\n- **Emilia** — warm.\n')
-        (self.root/'REZERO_KNOWLEDGE_BASE.md').write_text('# Names\n\n## Cast\n- **Subaru** — spoiler text excluded from routine names.\n')
         self.raw=self.root/'raws_jp/arc_7/arc07_ch007_jp.md';self.raw.parent.mkdir(parents=True);self.raw.write_text(JP)
     def tearDown(self):
         for p in reversed(self.patches):p.stop()
@@ -57,8 +56,6 @@ class ProductionTests(unittest.TestCase):
         with self.assertRaises(ValueError):self.make_run()
     def test_whole_voice_record_and_unrelated_exclusion(self):
         chosen,names=refs.select(self.raw);text=refs.render(chosen);self.assertIn('Keep interruptions.',text);self.assertNotIn('Emilia',text);self.assertNotIn('spoiler text',text);self.assertIn('Subaru',names)
-    def test_targeted_lookup_keeps_complete_kb_record(self):
-        self.assertTrue(any('spoiler text' in r['text'] for r in refs.library()))
     def test_table_record_keeps_header_and_cell(self):
         p=self.root/'glossary/arc_7.md';p.write_text('# Terms\n\n## Names\n| JP | English |\n|---|---|\n| スバル | Subaru |\n| 未使用 | Other |\n');text=refs.render(refs.select(self.raw)[0]);self.assertIn('| JP | English |',text);self.assertIn('| スバル | Subaru |',text);self.assertNotIn('Other',text)
     def test_later_arc_selects_matching_earlier_arc_record(self):

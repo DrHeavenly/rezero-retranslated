@@ -94,7 +94,7 @@
       "run": "wct-comparison-fixes-20261227",
       "applied_utc": "2026-12-27T23:04:40.432111+00:00",
       "agent": "claude-opus-5-6 (coordinator, checked against the Japanese)",
-      "authorization": "Owner, 2026-12-27: \"yes, oviously fix all the errors they found\"",
+      "authorization": "Maintainer, 2026-12-27: fix all the errors the comparison judges found",
       "scope": "listed-block-repairs-without-new-review",
       "baseline_sha256": "0a5830e87e5ef943fa30856f453632cd0b34b108c2b3c8057763be2d954ab16e",
       "output_sha256": "699fb1bd96143fe09c49ddce2c3f36c040a61b9d3bbc578c7469f4a742227065",

@@ -10,7 +10,7 @@ Production runs **prepare → translate → independent source review → mechan
 
 Only `tools/translation.py accept` (or `repair`, for requested wording fixes) writes finals and receipts into `final_chapters/` and `final_if_routes/`. Never hand-edit a receipt, and never reuse experiment prose as a production draft. Settle shared reference proposals before accepting a wave.
 
-Agents settle terminology and rendering questions themselves from the source, `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md`, `glossary/` and the accepted finals, and record each decision in those files.
+Agents settle terminology and rendering questions themselves from the source, `GLOSSARY.md`, `glossary/` and the accepted finals, and record each decision in those files.
 
 `translations/work/` (git-ignored) holds the translation runs and speaker-label working files. Don't delete anything there. `tools/translation.py` writes backups of replaced finals to `archive/superseded/`, which is also git-ignored.
 

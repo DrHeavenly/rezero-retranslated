@@ -1,8 +1,8 @@
 # Project glossary
 
-Established project spellings, terms and conditional voice choices. Apply only records relevant to the current source; source meaning and withholding govern. Ownership and lookup: docs/translation/05_style_sheet.md. Workflow history is archived.
+Established project spellings, terms and conditional voice choices. Apply only records relevant to the current source; source meaning and withholding govern. Ownership and lookup: docs/translation/05_style_sheet.md.
 
-## Names — project decisions (KB governs plain spelling)
+## Names — project decisions
 - **Tom, Dick, and Harry** — the alley thugs. The raw dubs the trio 「トンチンカン」 and calls them トン/チン/カン; the English stock phrase reproduces the device.
 - **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
 - **Lamia Godwin / Idra Missanga / Schwarz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
@@ -78,11 +78,102 @@ Read the relevant note before translating a character's lines. Voice notes descr
 - IF titles follow the main title, *Starting Life in Another World from Zero*, with one word changed per route, as the raw's katakana titles do (settled 2026-12-26): "<Route> IF — <Gerund> Life in Another World from Zero". カサネル → **Repeating** (Greed), アヤマツ → **Erring** (Pride), オボレル → **Drowning** (Wrath), **Patching Together** (Gluttony), **Mistaking** (Mimagau), **Deceiving** (Azamuku), **Offering** (Sasageru; the story uses 捧げる for memories, years and life given up as a price). カサネル is literally "piling up / layering"; "Repeating" was chosen because every use in the story is 試行回数を重ねる, the repetition of attempts. Sloth is "Sloth IF — Natsuki Rem". A closing 『title』Fin line repeats the title without the route name: "Drowning Life in Another World from Zero—Fin".
 - Where a raw runs a token to a fixed count, reproduce the count exactly and preserve its internal punctuation shape: Wrath IF's terror passage is **172** "fear" — four comma-separated, then 168 run together, closing on an em dash. Generate it, don't type it.
 - Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
-- Where a raw contradicts the KB on a fact, the raw wins for that story and the discrepancy is logged, not fixed. Greed IF and Arc 6 ch. 1 call **Shaula** the Sage, where the KB assigns that title to Flugel. Rendered as each raw has it.
+- Where a raw contradicts the glossary on a fact, the raw wins for that story and the discrepancy is logged, not fixed. Greed IF and Arc 6 ch. 1 call **Shaula** the Sage, where the title usually belongs to Flugel. Rendered as each raw has it.
 - Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
 - Arc 6 ch. 37 ends on the garbled/truncated `硬いしょうげ` before a scene break. It is retained as “A hard shōge”; do not invent a completion.
 
 - **微精霊 → lesser spirit**, **準精霊 → quasi-spirit**, **魔獣 → Witchbeast** (always capitalized; the majority form in the finals, settled 2026-12-24).
+
+## Canonical name spellings
+- **Natsuki Subaru** (canonical spelling)
+- **Emilia** (canonical spelling)
+- **Puck** (canonical spelling)
+- **Beatrice** (canonical spelling)
+- **Rem** (canonical spelling)
+- **Ram** (canonical spelling)
+- **Roswaal L. Mathers** (canonical spelling)
+- **Frederica Baumann** (canonical spelling)
+- **Petra Leyte** (canonical spelling)
+- **Garfiel Tinsel** (canonical spelling)
+- **Otto Suwen** (canonical spelling)
+- **Ryuzu** (canonical spelling)
+- **Felt** (canonical spelling)
+- **Reinhard van Astrea** (canonical spelling)
+- **Rom** (canonical spelling)
+- **Crusch Karsten** (canonical spelling)
+- **Felix Argyle** (canonical spelling)
+- **Wilhelm van Astrea** (canonical spelling)
+- **Anastasia Hoshin** (canonical spelling)
+- **Julius Juukulius** (canonical spelling)
+- **Priscilla Barielle** (canonical spelling)
+- **Ricardo Welkin** (canonical spelling)
+- **Sin Archbishop (大罪司教)** (canonical spelling)
+- **Gospel (福音)** (canonical spelling)
+- **Petelgeuse Romanée-Conti** (canonical spelling)
+- **Regulus Corneas** (canonical spelling)
+- **Sirius Romanée-Conti** (canonical spelling)
+- **Capella Emerada Lugunica** (canonical spelling)
+- **Gluttony trio** (canonical spelling)
+- **Pride** (canonical spelling)
+- **Satella** (canonical spelling)
+- **Echidna** (canonical spelling)
+- **Minerva** (canonical spelling)
+- **Daphne** (canonical spelling)
+- **Carmilla** (canonical spelling)
+- **Elsa Granhiert** (canonical spelling)
+- **Meili Portroute** (canonical spelling)
+- **Reid Astrea** (canonical spelling)
+- **Flugel** (canonical spelling)
+- **Shaula** (canonical spelling)
+- **Volcanica** (canonical spelling)
+- **Russell Fellow** (canonical spelling)
+- **Vincent Vollachia** (canonical spelling)
+- **Return by Death (死に戻り)** (canonical spelling)
+- **Authority (権能)** (canonical spelling)
+- **Divine Protection (加護)** (canonical spelling)
+- **Miasma (瘴気)** (canonical spelling)
+- **Gate & Mana** (canonical spelling)
+- **Spirit Arts / Spirit Knight** (canonical spelling)
+- **Od Laguna** (canonical spelling)
+- **The Trials (試練)** (canonical spelling)
+- **Cor Leonis** (canonical spelling)
+- **Kingdom of Lugunica (the Dragon Kingdom)** (canonical spelling)
+- **Roswaal Manor / Mathers Domain** (canonical spelling)
+- **The Sanctuary (聖域)** (canonical spelling)
+- **Priestella (the Water Gate City)** (canonical spelling)
+- **Pleiades Watchtower** (canonical spelling)
+- **Kararagi** (canonical spelling)
+- **The Three Great Witchbeasts** (canonical spelling)
+- **Guiltylowe** (canonical spelling)
+
+## Web novel arc titles
+Arc titles, not light-novel volume titles. The site's titles for Arcs 7–10 live in `lib/arcs.ts`.
+| Arc | Canonical English | Japanese | *(var.)* |
+|---|---|---|---|
+| 1 | **The Tumultuous First Day** | 怒涛の一日目 | |
+| 2 | **The Turbulent Week** | 激動の一週間 | |
+| 3 | **Return to the Royal Capital** | 再来の王都 | |
+| 4 | **The Everlasting Contract** | 永遠の契約 | *Everlasting Contract* |
+| 5 | **The Stars That Engrave History** | 歴史を刻む星々 | *Stars That Engrave History* |
+| 6 | **The Corridor of Memories** | 記憶の回廊 | *Hall of Memories* |
+| 7 | **The Land of Wolves** | 狼の国 | *The Land of the Wolves* |
+
+## Spelling reconciliation (other spellings → this project's)
+| Source / WCT | Canonical |
+|---|---|
+| Betelgeux / Betelgeuse | **Petelgeuse** Romanée-Conti |
+| Guthunter | **Bowel Hunter** |
+| Guiltilaw / Guiltylawe | **Guiltylowe** |
+| Mei Lee | **Meili** Portroute |
+| Julius Euclius | **Julius Juukulius** |
+| Pristella | **Priestella** |
+| Lugnica | **Lugunica** |
+| Reinhardt van Astrea | **Reinhard van Astrea** |
+| Cardinal of Sin / Bishop of Pride | **Sin Archbishop … representing Pride** |
+| Ferris Argyle | **Felix Argyle** ("Ferris") |
+| Arlam Village | **Earlham Village** |
+| the Impeccable | **the Finest of Knights** |
+| Sizeable Hare | **the Great Rabbit** |
 
 ## Open questions, recorded rather than settled
 - (None open. Settled 2026-12-26: 剣奴孤島 is a proper name, **the Gladiator Island**, everywhere; ニードナットゥノウ → "Need not to know" is local to Azamuku IF; オコーネル兄妹 → **the O'Connell siblings**.)

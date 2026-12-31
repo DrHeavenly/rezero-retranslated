@@ -33,7 +33,7 @@ def records(path):
     if block: yield emit()
 
 def library(source=None):
-    paths = [ROOT/'GLOSSARY.md', ROOT/'REZERO_KNOWLEDGE_BASE.md', ROOT/'glossary/false_friends.md', ROOT/'glossary/idiom_register.md']
+    paths = [ROOT/'GLOSSARY.md', ROOT/'glossary/false_friends.md', ROOT/'glossary/idiom_register.md']
     if source:
         arc = re.search(r'arc_(\d+)', str(source))
         section = ROOT/'glossary'/('arc_'+arc[1]+'.md' if arc else 'if_routes.md')
@@ -51,10 +51,6 @@ def library(source=None):
             for record in records(path):
                 if any(t in record['section'].lower() for t in ['standing rules','status','open questions','fan-translation availability','cross-section names']): continue
                 record['file_sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
-                # Canonical KB facts are lookup data; routine packets only need the name.
-                if source is not None and path.name == 'REZERO_KNOWLEDGE_BASE.md' and record['text'].startswith('- **'):
-                    label = re.search(r'\*\*(.*?)\*\*', record['text'])
-                    if label: record['text'] = '- **'+label[1]+'** (canonical spelling)'
                 yield record
 
 def select(source, include=()):

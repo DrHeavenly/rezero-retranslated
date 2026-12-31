@@ -14,7 +14,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 ## Names
 - **Pikhtatt / Flanders** (ピックタット／フランダース) — names introduced in Arc 7 ch. 1.
-- **the People of Shudraq** (『シュドラクの民』) — roman Title Case; bare シュドラク → **Shudraq** (wiki tie-break, settled over "Shudrak" after a wave-2 split; KB proposal).
+- **the People of Shudraq** (『シュドラクの民』) — roman Title Case; bare シュドラク → **Shudraq** (wiki tie-break, settled over "Shudrak" after a wave-2 split).
 - **女系部族 → matrilineal tribe** — preserve the female-line description of the People of Shudraq; use **all-female** where the source explicitly says 女性だけ. Chapter 21 L59/L169 versus L341 distinguishes the claims (Q021-VP001, 2026-11-13 rollout); do not infer additional membership facts.
 - **Mizelda** (ミゼルダ) — Shudraq chieftain. Voice: clipped, proud, declarative; the Shudraq katakana-final accent (…ナ/…ダ/…ゾ) is carried as blunt clipped declaratives, never an orthographic gimmick.
 - **Taritta** (タリッタ) — Mizelda's sister; addresses her as "Sister" (姉上). Settled over "Talitta" (wiki tie-break).
@@ -24,7 +24,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **Todd** (トッド) — imperial soldier. Voice: affable, chatty, contraction-heavy, folksy; お前さん → **"pal" every occurrence** (load-bearing for the name theme); courtesy with menace underneath, never raises his voice.
 - **Jamal** (ジャマル) — imperial soldier, Todd's brother-in-law-to-be; ジャマル義兄さん → "Jamal-nii-san".
 - **Vincent Abellux** (ヴィンセント・アベルクス) — the masked man's full alias, revealed raw **ch. 12 L469** (narrated ch. 12 L739; recurs ch. 13 L409/L703) / staged in ch. 12–13. The short name **Abel** (アベル) is revealed earlier, **ch. 10 L257**, explicitly recognized at L271 and used in narration from L277; retain it wherever the assigned source supplies it, including ch. 11. **Withhold each name or identity until its own source reveal; do not supply the full alias early.** (Q010-P001/Q010-VP001; Q011-P001/Q011-VP001, reconciled 2026-11-12.) *Line reference corrected 2026-08-10: the entry previously read "ch. 13 L469", pairing ch. 12's line number with ch. 13; flagged independently by the ch. 12 and ch. 13 revisers and verified against both raws.*
-- **Louis** (ルイ) — per KB "Louis Arneb"; she/her. Nonverbal in arc 7. **Spelling is governed by the closed compositional table in `GLOSSARY.md` § Voice notes** — that table is authoritative; this entry adds only the arc-local warnings below. Her うー → **"Uuh"** every time; あうー → **"Auuh"**; doubled 「うー、うー」 → **"Uuh, uuh"**. **Never romanize her うー as bare "Uu"** — that spelling is reserved for Utakata's self-reference (ウー), and the collision reads as the wrong character. *Pinned 2026-08-10 after ch. 13 ("Uu—"/"Auu.") and ch. 16 ("Uu, uu?"/"Uu?") drifted off the ch. 001/006/007/008/014/015 convention; all four corrected.*
+- **Louis** (ルイ) — full name "Louis Arneb"; she/her. Nonverbal in arc 7. **Spelling is governed by the closed compositional table in `GLOSSARY.md` § Voice notes** — that table is authoritative; this entry adds only the arc-local warnings below. Her うー → **"Uuh"** every time; あうー → **"Auuh"**; doubled 「うー、うー」 → **"Uuh, uuh"**. **Never romanize her うー as bare "Uu"** — that spelling is reserved for Utakata's self-reference (ウー), and the collision reads as the wrong character. *Pinned 2026-08-10 after ch. 13 ("Uu—"/"Auu.") and ch. 16 ("Uu, uu?"/"Uu?") drifted off the ch. 001/006/007/008/014/015 convention; all four corrected.*
 - **Clind** (クリンド) — Roswaal-camp butler, Subaru's whip teacher; Subaru addresses him as "Master" (師匠). Voice: crisp formal register; where the raw appends a clipped one-word evaluative tag, preserve it as its own terminal sentence rather than adding tags to unmarked lines. Subaru's nickname for Frederica: "Delica-san."
 - **Zikr** (ズィクル) — = Zikr Osman; 『将』 → "General"; 三将/二将/一将 → Third/Second/First General; 『九神将』 → **the Nine Divine Generals**.
 - **Elgina** (エルギーナ) — the giant-serpent Witchbeast of the Rite ("el = great" per Abel).
@@ -34,20 +34,20 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - レム嬢 → **Miss Rem** (Julius; 嬢 as title, parallel to 女史 → **Lady Ram**). 共感覚 → **Synesthesia** (both inherited from arc_6 usage).
 - Garfiel's 大将 for Subaru → **"Cap'n"**; オットー兄ィ → **"Otto-nii"**.
 
-- **Guaral** (グァラル) — the fortified/walled city (城郭都市グァラル → "the fortified city of Guaral"); matches ch. 70 final. KB proposal.
+- **Guaral** (グァラル) — the fortified/walled city (城郭都市グァラル → "the fortified city of Guaral"); matches ch. 70 final.
 - **Flop O'Connell / Medium O'Connell** (フロップ／ミディアム) — traveling merchant siblings. "Medium" per the if_sasageru final, never "Midium". Flop's voice: theatrical-exuberant genteel merchant ("if you please" for たまえ, だとも emphatics, tic 「結構、結構」 → "Splendid, splendid!"). His addresses: 旦那くん → **"husband-kun"** every occurrence (the marriage misreading is content), 奥さん → "the missus", 姪っ子ちゃん → "niece-chan", 妹よ → "sister of mine", 村長くん → "village-chief-kun", クーナ嬢/ホーリィ嬢 → "Miss Kuna/Miss Holly". Medium's あんちゃん for her brother Flop → **"an-chan"** (project choice, settled over "bro"; corrected 2026-08-07 — verified at ch. 16/35/90 the referent is Flop, never Subaru; her address for Subaru is スバルちん → "Subaru-chin", 49 occurrences); ごめちごめち → "Sorry-sorry!"; her paired 蛮刀 → machetes.
 - **Rowan** (ロウアン) — drunken katana sellsword, Guaral. Voice: 某 → "yours truly", drawled rough archaic diction, 雇い主(殿) → "employer(-dono)".
 - **Botecliff** (ボテクリフ) — the O'Connells' cart-ox (female; Medium's "Bote-chin"); settled over "Botekliff". Species 勇牛『ファロー』 → **farrow** (lowercase species; "valiant ox"); 大犬『ライガー』 → **liger** (great hound). Settled lowercase-species over ch. 16's capitalized first pass.
-- **the Sage Council** (賢人会) — KB proposal.
+- **the Sage Council** (賢人会) — project choice.
 
 ## Terminology
 - **the Rite of Blood and Life** (『血命の儀』) — preserves the paired 血 / 命 concepts; never collapse them into the single compound "Lifeblood."
-- **the Buddheim Jungle** (バドハイム密林) — own romanization "Buddheim" (KB proposal).
+- **the Buddheim Jungle** (バドハイム密林) — own romanization "Buddheim" (project choice).
 - **Guiltywhip** (ギルティウィップ) — Subaru's whip, named for the Guiltylowe.
 - **Concealment / the Form-Hider cloak** (『姿隠し』) — invisibility tool, roman Title Case for the 『』 name.
 - **the Hunter** (『狩人』) — Subaru's coined label for his unseen killer (ch. 2).
 - **the Little King** (『小さな王』) — Cor Leonis term (ch. 2).
-- **Wolgarm** (ウルガルム) — wiki tie-break, KB proposal.
+- **Wolgarm** (ウルガルム) — wiki tie-break.
 - **the Red Scorpion** (『紅蠍』) — matches Arc 6 finals.
 - **the Boot-Feeder** (怪人『靴食わせ』) — ch. 8, continuity with ch. 6's boot.
 - **武帝 → the Warrior Emperor**; **宰相 → Chancellor** (matches Azamuku final); 帝国流 → "the imperial way" (title 『帝国の流儀』 → *The Imperial Way*).
@@ -77,17 +77,17 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - あどば？ → **"Ad-vuh?"** — Todd truncating アドバイス (ch. 7); third loanword-failure gag, matching "Jee-pee-ess…?" (ch. 1) and "Home-sick…" (ch. 5).
 - **treatment clinics** (治療院) — lowercase common noun; the institutions with healing-magic apprenticeships (ch. 7).
 - 『孤立無援のデクー高地』 → *stranded-and-friendless on the Dekuu Heights* — Garfiel invented proverb, italic conceptual 『』; **Dekuu** own romanization (ch. 6 flashback).
-- **Inabatake-kun** (稲畠くん) — Subaru's high-school classmate who brought him handouts (first appearance ch. 8; own romanization, no KB form).
+- **Inabatake-kun** (稲畠くん) — Subaru's high-school classmate who brought him handouts (first appearance ch. 8; own romanization).
 - 魔獣大国 → **"the great Witchbeast nation"** — Lugunica's epithet (ch. 8); render identically at every occurrence.
 - 『働かざるもの食うべからず』 → ***those who don't work don't eat*** — italic conceptual 『』; appears ch. 6 (×2) and ch. 8 — one rendering at every site.
 - Rank ladder: 兵卒 → **"foot soldier"**; 上等兵 → **"superior private"** (ch. 8; precede the settled Third/Second/First General entries).
 - お前さんたち (Todd, plural) → **"you pals"** — keeps the load-bearing "pal" token for group address (ch. 8).
 - 「ちょこびっ！？」 → **"Chokobi—?!"** — Subaru's nonsense waking yelp, kept romanized per the abeshi/otobashira precedent (ch. 9).
-- 『魔獣使い』 → ***Witchbeast-user*** — italic conceptual 『』; word matches the KB's "Witchbeast-user" for Meili (ch. 9, Subaru self-applied).
+- 『魔獣使い』 → ***Witchbeast-user*** — italic conceptual 『』; word matches "Witchbeast-user" as used for Meili (ch. 9, Subaru self-applied).
 - 「「――ヴォラキア万歳！」」 → **““—Long live Vollachia!””** — the choral troop response carries its doubled quote marks 1:1 (ch. 9).
 - 『シュドラクの集落』 (spoken) → **"the Shudraq settlement"** — lowercase settlement, brackets not carried (ch. 9; settles reading-notes open question 1).
 - **the Kremaldi Forest** (クレマルディの森) — the deep forest around the Sanctuary; own romanization (ch. 10).
-- 親竜王国（ルグニカ） → **the Dragonfriend Kingdom (of Lugunica)** — matches the archived arc06_ch090 final; KB pins only "the Dragon Kingdom" parenthetical, so recorded here to prevent drift (ch. 6 revision; KB proposal).
+- 親竜王国（ルグニカ） → **the Dragonfriend Kingdom (of Lugunica)** — matches the earlier arc06_ch090 final; the glossary otherwise gives only "the Dragon Kingdom", so it is recorded here to prevent drift (ch. 6 revision).
 - お前さんたち／お前さんら (Todd, plural) → **"you pals"** — both variants, same rendering (ch. 6/8).
 - Voiced glottal-choke dash counts, settled (ch. 9 revision): a standalone 「――ッ」-line carries the raw's dash count 1:1 ("——Hk!"); a choke leading into further speech takes a single leading em dash ("—Hk, …"). Ch. 1's single-dash standalone predates this and stands until that file is next touched.
 
@@ -118,7 +118,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - 帝国万歳 → **"Long live the Empire"** — narration's variant of the troop cry ヴォラキア万歳 → "Long live Vollachia!"; the pair stays visibly parallel (ch. 14).
 - 神算鬼謀 → **"uncanny generalship"** — Subaru's epithet for Abel's strategy (ch. 14 L425); fixed rendering, expected to recur.
 - 「魔を封じた指輪」 → **"a ring with magic sealed in it"** (ch. 11 l.365) — the descriptive phrase on first handing over; **distinct** from the settled 魔封石の指輪 → "magic-sealing stone ring" (ch. 12). Both forms stand; never normalize one into the other.
-- Arc-6 back-reference cluster, bound here so Arc 7 does not drift: 『試験』 → **the Examinations**; 『死者の書』 → **the Tome of the Dead**; プレアデス監視塔 → **the Pleiades Watchtower** (KB form) (ch. 11 l.751/759).
+- Arc-6 back-reference cluster, bound here so Arc 7 does not drift: 『試験』 → **the Examinations**; 『死者の書』 → **the Tome of the Dead**; プレアデス監視塔 → **the Pleiades Watchtower** (ch. 11 l.751/759).
 - ピット器官 → **pit organ**; サーモグラフィー → **thermography** — lowercase common nouns (ch. 11 narration aside).
 - 解体 (butchering game) → **"butchering"** — Shudraq hunting vocabulary, stable if it recurs (ch. 15).
 - **『幼女使い』 → *Lolimancer*, italic conceptual 『』** — Established project choice, matching arc07_ch009's 『魔獣使い』 → *Witchbeast-user*. The archived Arc 6 finals (arc06_ch001 l.245, arc06_ch003 l.141) use a roman form and are legacy — they are not re-cut for this; the italic form binds Arc 7 forward, including its recurrence at ch. 79 l.249.
@@ -129,7 +129,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - 『帝国民は精強たれ』 → ***let the people of the Empire be mighty*** — the imperial precept, italic conceptual 『』 (ch. 16 l.499).
 - 弱虫の羽音 → **"the wingbeat of a weak little bug"** — Flop's self-deprecating label for his own creed; the insect image is literal (弱虫 = weak bug), keep it (ch. 16 l.633).
 - **the O'Connell Company** (オコーネル商会) — the siblings' trading house (ch. 16 l.291).
-- **Kostuul** (コスツール) — the industrial city near the new Roswaal manor; own romanization, matching the arc05_ch001 and archived arc06_ch007 finals (ch. 16; KB proposal).
+- **Kostuul** (コスツール) — the industrial city near the new Roswaal manor; own romanization, matching the arc05_ch001 and earlier arc06_ch007 finals (ch. 16).
 - ゲンコ (Medium) → **"knuckle rap"** — lowercase common noun (ch. 16 l.585).
 - Holly's ノー rule — **confirmed durable**: ch. 16 is a second confirming data point (2 sites, both ノー, 0 ノ～), alongside ch. 15's exclusive use. The ch. 14→onward shift is not incidental; the standing rule above holds.
 - 目を光らせる → read as the **vigilance idiom** ("kept a sharp eye"), never a description of eye shape (ch. 16 l.17; recorded in case it recurs).
