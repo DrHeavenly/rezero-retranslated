@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-31T17:33:52.040536+00:00",
+  "source_path": "raws_jp/arc_9/extras/arc09_ext01_makuai_jp.md",
+  "source_sha256": "db831c516d30d33ce59e88d768a2853f1e1296c4c0c38c06d496eafb7b5db628",
+  "final_path": "final_chapters/arc_9/arc09_int01_final.md",
+  "output_sha256": "899ac4cf87f7dc7040f832a4621888dfad5fe1910150562a95ae6bcd20ae4483",
+  "reference_sha256": "590da8fcae8cab8315d208618c9e14b8706dba01d5cee47cc8472535408fac51",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "047e5f9788ce91b05f16de3e3aa9463c19242601a7e464cf3126bf8bc98082d6"
+  },
+  "evidence": {
+    "run": "translations/work/arc09_ext01_makuai-final-20261230-233627",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "4ed899bab00190dcf62e1de09eef80d4e1ca39ea0dfbd003c9a8f832fb12c561",
+    "writer": {
+      "role": "writer",
+      "agent": "7F7EE88E-AD76-4FA5-90F6-68168BF700CF",
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-31T04:23:46.776143+00:00",
+      "source_sha256": "db831c516d30d33ce59e88d768a2853f1e1296c4c0c38c06d496eafb7b5db628",
+      "reference_sha256": "d68f097ab4810e84404bbac56cc85cb13a83898921f9c49fd254eb8c5335a635",
+      "output_sha256": "17f388622d3cda61274b72b8f241fbcad3bf4a3f8eac39eb5f88a24b63b0cb3e",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "thread:delegated-task:command%3Amcp%3A7ec39b0f-8b44-446a-9161-7df35dcfb89f%3Adelegate-task%3A4bb2b911-f363-4677-a593-7569d414eeba",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-31T17:30:42.913621+00:00",
+      "source_sha256": "db831c516d30d33ce59e88d768a2853f1e1296c4c0c38c06d496eafb7b5db628",
+      "reference_sha256": "590da8fcae8cab8315d208618c9e14b8706dba01d5cee47cc8472535408fac51",
+      "draft_sha256": "96beedae8153652d48a8d74ca421589f0fe8463672ba52ac800402c952c25e6e",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "dd0b6acb68a4f9635ee40caca17537a05995e1ddc2abf458a4a25329280bf22c",
+      "report_sha256": "34cdf872530ff05aef8af105693a4a5fd3dc13822f01e488ce62895bfaa280b5",
+      "changes_reported": 68,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "thread:delegated-task:command%3Amcp%3A7ec39b0f-8b44-446a-9161-7df35dcfb89f%3Adelegate-task%3Ab45dd971-e201-49d2-9d7b-f8cc06818ca6",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-31T17:33:51.940772+00:00",
+      "source_sha256": "db831c516d30d33ce59e88d768a2853f1e1296c4c0c38c06d496eafb7b5db628",
+      "reference_sha256": "590da8fcae8cab8315d208618c9e14b8706dba01d5cee47cc8472535408fac51",
+      "draft_sha256": "96beedae8153652d48a8d74ca421589f0fe8463672ba52ac800402c952c25e6e",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "dd0b6acb68a4f9635ee40caca17537a05995e1ddc2abf458a4a25329280bf22c",
+      "output_sha256": "00e02d52cf1dae69ceb3c794726e3c8ca0fb9aca55714b5c07ae850fdc2110d0",
+      "report_sha256": "b14655928aca083ceac91c8eb49404fcacc1c046c1f8d781ad30c2974ff8cc95",
+      "changed_blocks": 64,
+      "decisions": {
+        "keep": 44,
+        "amend": 20,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "96beedae8153652d48a8d74ca421589f0fe8463672ba52ac800402c952c25e6e",
+      "prior_receipt_sha256": "b1820307c9b8a75dad00dd072776145c78dfad1b28670089391326f164e843fd",
+      "prior_run": "translations/work/arc09_ext01_makuai-20261230-231854",
+      "checker_skipped": false
+    }
+  },
+  "repairs": [
+    {
+      "run": "R-20261231-terra-scan-extras",
+      "applied_utc": "2026-12-31T17:43:18.773424+00:00",
+      "agent": "antigravity-coordinator-contextual-read",
+      "authorization": "Owner request 2026-12-30/31: GPT-6.1 Terra dual-prompt scan of the 7 Arc 8-10 extras, flagged paragraphs checked and judged by GPT-6.2 Sol high, confirmed fixes applied after contextual read",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "00e02d52cf1dae69ceb3c794726e3c8ca0fb9aca55714b5c07ae850fdc2110d0",
+      "output_sha256": "c14807c39cc970fc61f91d8ed2e1ec79ade101e057d9056b27fa55535bc68278",
+      "edits_sha256": "5abcf72f1e1bd3e8cf982d578523128addf0d08128f2a6f3385d8e67c8423198",
+      "blocks": [
+        11,
+        126
+      ],
+      "findings": [
+        "TS026",
+        "TS027"
+      ],
+      "prior_receipt_sha256": "5c807430706ae40781110df5ef5660ae251d12b1abc132a329a51c89791a7057"
+    },
+    {
+      "run": "R-20261231-quality-sample-extras",
+      "applied_utc": "2026-12-31T18:27:56.203192+00:00",
+      "agent": "gemini-helium-sample-judges",
+      "authorization": "Owner request 2026-12-31: Judge the 300-block extras random sample findings with Gemini Helium agents and fix confirmed issues",
+      "scope": "listed-block-repairs-without-new-review",
+      "baseline_sha256": "c14807c39cc970fc61f91d8ed2e1ec79ade101e057d9056b27fa55535bc68278",
+      "output_sha256": "899ac4cf87f7dc7040f832a4621888dfad5fe1910150562a95ae6bcd20ae4483",
+      "edits_sha256": "62b6969a0ddae4a4ca23ffe363dc40f57b9ee9e685b3acbc28a3d0373231003c",
+      "blocks": [
+        62,
+        71,
+        74,
+        78,
+        81,
+        85,
+        95,
+        98
+      ],
+      "findings": [
+        "QS028",
+        "QS029",
+        "QS030",
+        "QS031",
+        "QS032",
+        "QS033",
+        "QS034",
+        "QS035"
+      ],
+      "prior_receipt_sha256": "27880f9e2b895619f2e06336d4bccfb7d0b5f61e9d480ff605051aee231beed4"
+    }
+  ]
+}

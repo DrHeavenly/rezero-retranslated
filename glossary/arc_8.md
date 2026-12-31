@@ -38,6 +38,7 @@ Settled 2026-12-25 against the source and applied to the published Arc 7–10 fi
 - **Magic:** 属性 → **affinity**; 陰魔法 → **Yin magic**; オド・ラグナ → **Od Laguna**; 呪印 → **curse seal**; 呪術師 → **curse-user**; 魔眼 → **magic eye**; 認識阻害 → **recognition inhibition**; 『星食』 → **Star-Eating**; 『死に逃げ』 → ***death-escape***; 『雲切』 → **Cloud-Cleave**; 嘘の風 → **wind of lies**; 剣気 → **sword aura** (no hyphen); Al’s 領域 → **territory**, 領域展開 → **Territory expansion**, 再展開 → **re-expansion**.
 - **Epithets:** 『剣鬼』 → **Sword Devil**; 『女好き』 → **Woman-Lover**; 兜野郎 → **Helmet Bastard**; 『茨の王』 → **King of Thorns**; 『荊棘帝』 → **Emperor of Thorns**; 『極彩色』 → **Polychrome**; 『眠り姫』 → ***Sleeping Princess***.
 - **滅亡から救い隊 → Save from Ruin Squad**; full name **Save the Vollachian Empire from Ruin Squad**.
+- **Extras (2026-12-30):** ウビルク → **Ubilluk** (matching Arcs 7–8 and `tools/settled_terms.json`); テリオラ → **Teriola**; 『剣鬼恋歌』 → ***The Sword Devil’s Love Song***; 朝焼けを追い越す空 → ***The Sky That Outruns the Dawn***.
 - **Address:** a name + 様 keeps **-sama** (*Yorna-sama*), not *Lady*/*Lord*; 姉様 → **nee-sama**; センセイさん → **Sensei-san**; エミリー → **Emily**; オーレリー → **Aurelie**.
 - **Left to context:** 煙管 (kiseru/pipe), 叛徒 (insurgent/rebel), 癒者 (healer/medic), unbracketed 大災.
 - A line that repeats an earlier line in the Japanese repeats the published English word for word. Search the finals before translating a recalled line.

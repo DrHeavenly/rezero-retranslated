@@ -82,3 +82,4 @@
 - **アゴヒゲ → Beard** in Felt’s familiar address to Russell Fellow.
 - Preserve the distinct forms of Subaru’s Echidna nicknames with **母ドナ → Mamadna**, **親ドナ → Momdna**, **過去ドナ → Pastdna**, and **若ドナ → Youngdna**. Follow the closed pattern established by **Scarfdna** in Arc 6.
 - Use **エミリアーゼ → Emiliase**, **ベアトロミン → Beatromin**, and **スバルリン → Subarulin** for Subaru’s parallel coinages, following Arc 7 for the first two.
+- **Extras (2026-12-30):** 『獅子王』 → **Lion King** (Fourier's epithet; keep epithet alone where his name is withheld); フーリエ殿下 → **His Highness Prince Fourier** (Fourier's 余 → **I** in courtly register); Dandon's お祖父様 → **Grandfather** (我が兄弟にしてお祖父様 → **my brother and Grandfather**); 『支持者』 → *supporters* and 『愛息』 / 『愛娘』 → *beloved son* / *beloved daughter* (echoing Beloved Children).

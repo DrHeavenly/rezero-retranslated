@@ -405,6 +405,8 @@
    "jp": "王選",
    "en": "Royal Selection",
    "exceptions": [
+    "arc09_int03:37",
+    "arc09_int03:230",
     "arc10_ch028:266",
     "arc10_ch042:80"
    ]
@@ -809,7 +811,9 @@
     "arc09_ch051:119",
     "arc09_ch051:210",
     "arc09_ch051:219",
-    "arc09_ch057:115"
+    "arc09_ch057:115",
+    "arc09_int03:67",
+    "arc09_int03:108"
    ]
   },
   {
@@ -916,7 +920,9 @@
    "en": "Jamal",
    "exceptions": [
     "arc07_ch018:455",
-    "arc07_ch023:629"
+    "arc07_ch023:629",
+    "arc09_int01:122",
+    "arc09_int01:144"
    ]
   },
   {

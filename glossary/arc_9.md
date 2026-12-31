@@ -102,3 +102,4 @@
 - In Yae’s address, **ボル様 → Vol-sama**, **アル様 → Al-sama**, and **奥様 → Madam** for her mistress.
 - Clind’s **報告 → Report.** when used as his short speech tag. His **納得 → Understood.** (理解 is *Understanding.*). Garfiel’s **オットー兄ィ → Otto-nii** follows the Arc 7 glossary.
 - In Aldebaran’s address to the Witch, **先生 → Teacher**. For **星が悪かったんだよ**, preserve the reference to stars and adjust the register for the speaker. Use **Your stars were bad** where the person is clear and **The stars were bad** where the referent is withheld, as in Chapter 59.
+- **Extras (2026-12-30):** 親将 → **General of the Guard** (Jamal's personal-guard rank); パラディオ・マネスク → **Palladio Manesque** (short: **Palladio**); 天の眼 → **eye of heaven**; シュルト・バーリエル → **Schult Barielle**; 修道女殿 → **Sister-dono** (plain 修道女 stays **nun**); 『ラウラージの深爪』 → *Laurage’s nail cut to the quick* (provisional spelling); 『クウェインの石は一人じゃ上がらない』 → *No one can lift Quain’s stone alone.* (matches Arc 8 ch. 43 Quain proverb).

@@ -21,7 +21,11 @@ def blocks(root=ROOT, arcs=(7, 8, 9, 10)):
     for arc in arcs:
         for final in sorted((root/f'final_chapters/arc_{arc}').glob('arc*_final.md')):
             chapter = final.name[:-len('_final.md')]
-            raw = root/f'raws_jp/arc_{arc}/{chapter}_jp.md'
+            receipt = Path(f'{final}.acceptance.json')
+            if receipt.is_file():
+                raw = root/json.loads(receipt.read_text())['source_path']
+            else:
+                raw = root/f'raws_jp/arc_{arc}/{chapter}_jp.md'
             jp = [s.strip() for s in raw.read_text().splitlines() if s.strip()]
             en = paragraphs(final.read_text())
             if len(jp) != len(en):

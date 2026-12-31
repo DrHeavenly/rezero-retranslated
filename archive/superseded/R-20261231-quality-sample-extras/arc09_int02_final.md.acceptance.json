@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-12-31T17:31:05.627670+00:00",
+  "source_path": "raws_jp/arc_9/extras/arc09_ext02_makuai_jp.md",
+  "source_sha256": "327b477a1351321e422bec2d5197122db0c2ec6e19bf266d67dc0c89c0de9c53",
+  "final_path": "final_chapters/arc_9/arc09_int02_final.md",
+  "output_sha256": "302c1123108b4af15c722e0845f0b17634a7afdd4013b339180aba11c6c3f98f",
+  "reference_sha256": "e41d0cb9b0150d46333d67bc3a28ea87485075f31d042e4ead8504de0421b2fe",
+  "profile_sha256": {
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
+    "output.md": "047e5f9788ce91b05f16de3e3aa9463c19242601a7e464cf3126bf8bc98082d6"
+  },
+  "evidence": {
+    "run": "translations/work/arc09_ext02_makuai-final-20261230-233627",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "5ff7ae7ac803c1542b553e7f8595472df2631e41392c7069ffa57937b1035986",
+    "writer": {
+      "role": "writer",
+      "agent": "01a2ca58-816a-7783-9c74-f75f08857832",
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-12-31T04:26:44.679472+00:00",
+      "source_sha256": "327b477a1351321e422bec2d5197122db0c2ec6e19bf266d67dc0c89c0de9c53",
+      "reference_sha256": "215387ead548c482fab6c5bec2ab247a7262efe86b6f3e448d72391d7e380733",
+      "output_sha256": "4bc1196f47019bcc35478a76441b0ae4cf9578cffaa050fc25baf9c8bafc61ae",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "thread:delegated-task:command%3Amcp%3A7ec39b0f-8b44-446a-9161-7df35dcfb89f%3Adelegate-task%3Ade143165-de6a-48a3-826e-88e4f1b1bb72",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-31T17:28:50.770052+00:00",
+      "source_sha256": "327b477a1351321e422bec2d5197122db0c2ec6e19bf266d67dc0c89c0de9c53",
+      "reference_sha256": "e41d0cb9b0150d46333d67bc3a28ea87485075f31d042e4ead8504de0421b2fe",
+      "draft_sha256": "cd5c276ceb9b89edae504d8a072b95c560df2c976ece72e358433a1c83df866b",
+      "unresolved_material_issues": 0,
+      "scope": "complete-final-pass-review",
+      "output_sha256": "a272cdf2e82077aa077110cae0197992094def5672ae8890f0182b1b2ad9804a",
+      "report_sha256": "63a6394118b3cb52997b28dfd0a6731d9a463860738fa456a071e63b6b44542b",
+      "changes_reported": 43,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "thread:delegated-task:command%3Amcp%3A7ec39b0f-8b44-446a-9161-7df35dcfb89f%3Adelegate-task%3Ae14639d6-3d89-4ad6-ac90-9d0f152fda73",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-31T17:31:05.510482+00:00",
+      "source_sha256": "327b477a1351321e422bec2d5197122db0c2ec6e19bf266d67dc0c89c0de9c53",
+      "reference_sha256": "e41d0cb9b0150d46333d67bc3a28ea87485075f31d042e4ead8504de0421b2fe",
+      "draft_sha256": "cd5c276ceb9b89edae504d8a072b95c560df2c976ece72e358433a1c83df866b",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "a272cdf2e82077aa077110cae0197992094def5672ae8890f0182b1b2ad9804a",
+      "output_sha256": "302c1123108b4af15c722e0845f0b17634a7afdd4013b339180aba11c6c3f98f",
+      "report_sha256": "a0bf0f79291eb315c774265a58eeb195b5f21432bfc3884e8c3f25bb011e33ba",
+      "changed_blocks": 41,
+      "decisions": {
+        "keep": 32,
+        "amend": 9,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "cd5c276ceb9b89edae504d8a072b95c560df2c976ece72e358433a1c83df866b",
+      "prior_receipt_sha256": "5329044990c8ffccd9a64c64c8344286b33b326772eda2b1b59983f8309eed81",
+      "prior_run": "translations/work/arc09_ext02_makuai-20261230-231854",
+      "checker_skipped": false
+    }
+  }
+}
