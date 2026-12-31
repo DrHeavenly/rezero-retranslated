@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "sh tools/fetch_build_raws.sh && node tools/build_search.mjs && next build",
+    "build": "node tools/build_sources_index.mjs --check && node tools/build_search.mjs && next build",
     "start": "next start",
     "lint": "tsc --noEmit",
     "test": "python3 tools/test_instruments.py",

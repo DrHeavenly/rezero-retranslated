@@ -367,6 +367,7 @@ import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{
         missing,retired=settled_terms.problems(data,text)
         self.assertEqual(missing,{'飛竜':[('c:2','A wyvern.')]});self.assertEqual([r[0] for r in retired],['c:2'])
     def test_published_finals_keep_settled_terms(self):
+        if not (PROJECT/'raws_jp').is_dir():self.skipTest('needs the raws in raws_jp/')
         data=json.loads(settled_terms.DATA.read_text());text=list(settled_terms.blocks());self.assertGreater(len(text),90000)
         missing,retired=settled_terms.problems(data,text)
         self.assertEqual((missing,retired),({},[]),'See python3 tools/settled_terms.py')

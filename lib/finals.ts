@@ -3,6 +3,7 @@ import path from "node:path";
 import { publicationSourcePath } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 import { SOURCE_WORK_URL } from "@/lib/source";
+import { sourceInfo } from "@/lib/sources";
 
 /**
  * Reads published finals, for the arcs (lib/chapters.ts) and the IF routes
@@ -30,30 +31,14 @@ export interface Final {
   sourceUrl: string;
 }
 
-/**
- * Each raw's Syosetu episode. Episode numbers are not chapter numbers: side stories
- * and interludes are published in between, so they come from the scraper's table.
- */
-let episodes: Map<string, number> | undefined;
-function episodeOf(sourcePath: string): number {
-  episodes ??= new Map(
-    [...fs.readFileSync(path.join(REPO_ROOT, "raws_jp", "READING_ORDER.md"), "utf-8").matchAll(/^\| (\d+) \|[^|]+\| `([^`]+)` \|/gm)]
-      .map(([, episode, file]) => [`raws_jp/${file}`, Number(episode)]),
-  );
-  const episode = episodes.get(sourcePath);
-  if (episode === undefined) throw new Error(`${sourcePath} is missing from raws_jp/READING_ORDER.md`);
-  return episode;
-}
-
 function readFinal(filePath: string, sourcePath: string): Final {
   const [, h1, body] = fs.readFileSync(path.join(/*turbopackIgnore: true*/ REPO_ROOT, filePath), "utf-8").match(/^\s*# +(.+)\n\s*([^]*)$/) ?? [];
   if (!h1) throw new Error(`${filePath} has no heading`);
   // Titles are shown as plain text, so emphasis marks come off ("The *Sparka*").
   const heading = h1.replace(/\*/g, "").trim();
   const [, kindLabel, title] = heading.match(/^(.*?)\s*[—–-]\s*(.+)$/) ?? [heading, heading, heading];
-  // A raw's first line is "第七章１　『洗礼』", with the title in 『』.
-  const titleJa = fs.readFileSync(path.join(/*turbopackIgnore: true*/ REPO_ROOT, sourcePath), "utf-8").trimStart().split("\n", 1)[0].match(/『(.+)』/)?.[1];
-  const episode = episodeOf(sourcePath);
+  const { titleJa, episode } = sourceInfo(sourcePath);
+  if (episode === undefined) throw new Error(`${sourcePath} has no episode in raws_jp/READING_ORDER.md`);
   return { filePath, heading, kindLabel, title, titleJa, body, wordCount: countWords(body), episode, sourceUrl: `${SOURCE_WORK_URL}${episode}/` };
 }
 

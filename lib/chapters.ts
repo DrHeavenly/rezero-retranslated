@@ -1,7 +1,6 @@
-import fs from "node:fs";
-import path from "node:path";
 import { arcFullTitle, arcName, arcNameJa, arcShortTitle, LIBRARY_ARCS, ONGOING_ARCS } from "@/lib/arcs";
 import { readFinals, type Final } from "@/lib/finals";
+import { rawChapterCount } from "@/lib/sources";
 
 /** The main story: published chapters and the arcs they make up. Build time only. */
 
@@ -46,15 +45,6 @@ function unquoteTitle(title: string, titleJa?: string): string {
   if (titleJa && /^[「『"“]/.test(titleJa)) return title;
   const m = title.match(/^[“"](.+)[”"]$/);
   return m && !/[“”"]/.test(m[1]) ? m[1] : title;
-}
-
-/** How many main chapters the arc has in raws_jp, or 0 where none are on disk. */
-function rawChapterCount(arc: number): number {
-  try {
-    return fs.readdirSync(path.join(process.cwd(), "raws_jp", `arc_${arc}`)).filter((name) => /^arc\d+_ch\d+[a-z]?_jp\.md$/i.test(name)).length;
-  } catch {
-    return 0;
-  }
 }
 
 let chapters: ChapterEntry[] | undefined;

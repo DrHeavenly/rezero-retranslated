@@ -1,0 +1,4062 @@
+{
+ "schema": 1,
+ "chapterCounts": {
+  "1": 22,
+  "2": 49,
+  "3": 84,
+  "4": 135,
+  "5": 81,
+  "6": 90,
+  "7": 116,
+  "8": 74,
+  "9": 59,
+  "10": 50
+ },
+ "sources": {
+  "raws_jp/arc_1/arc01_ch001_jp.md": {
+   "episode": 2,
+   "titleJa": "ギザ十は使えない",
+   "sha256": "d73d06fb4fa0eb5c3527800034cfe5c0011b894f275c75c6f987d330d23131d3"
+  },
+  "raws_jp/arc_1/arc01_ch002_jp.md": {
+   "episode": 3,
+   "titleJa": "調子に乗るな、と神は言った",
+   "sha256": "d7b2fc356de88b920d2c70b4d14e42a492e3b6c260791c14257ea18d1d0cdcf7"
+  },
+  "raws_jp/arc_1/arc01_ch003_jp.md": {
+   "episode": 4,
+   "titleJa": "はじめてのまほう",
+   "sha256": "754058bc615a0c496100a7ad2ecc6c9509204aad4e6e15cadce93d72d912e07b"
+  },
+  "raws_jp/arc_1/arc01_ch004_jp.md": {
+   "episode": 5,
+   "titleJa": "膝枕の恩返し",
+   "sha256": "abdf11958ce01d926bf32999177f40e58d799078700f24497c48cda4d516d212"
+  },
+  "raws_jp/arc_1/arc01_ch005_jp.md": {
+   "episode": 6,
+   "titleJa": "君の名前は",
+   "sha256": "4cf76ef58a428f8f76ba2a18e9d5325605942a9503e6c09b0734a3e9c826e155"
+  },
+  "raws_jp/arc_1/arc01_ch006_jp.md": {
+   "episode": 7,
+   "titleJa": "始まりの終わり",
+   "sha256": "d8cf7d0f34c2ca70cfd1f7319d1c19a7a710f574565e59dbdc5d690dce2b02f6"
+  },
+  "raws_jp/arc_1/arc01_ch007_jp.md": {
+   "episode": 8,
+   "titleJa": "不可解な再会",
+   "sha256": "1881433f5e362bdb9935c51d34147ebec83216c749fff69cf31b2e07825c4dff"
+  },
+  "raws_jp/arc_1/arc01_ch008_jp.md": {
+   "episode": 9,
+   "titleJa": "苦い酒の味",
+   "sha256": "26f6948a3ce04028f0301db772e900f1d624a6354b9286c97076ad3add2b3993"
+  },
+  "raws_jp/arc_1/arc01_ch009_jp.md": {
+   "episode": 10,
+   "titleJa": "切り札の切り方",
+   "sha256": "041e39820f39e7910bf45fad9c9076200731d40e4701a3ee39022455434f142c"
+  },
+  "raws_jp/arc_1/arc01_ch010_jp.md": {
+   "episode": 11,
+   "titleJa": "失言の代償",
+   "sha256": "2507eeaa6e8fdb7010acbe5c01ae56d1c2ce24e1f9269cfef82aaaeca545a3bf"
+  },
+  "raws_jp/arc_1/arc01_ch011_jp.md": {
+   "episode": 12,
+   "titleJa": "遅すぎる抗い",
+   "sha256": "8703cfc0a42bdbdbe6d1524311c9ba1fb62f8c4a4622bba9cfd5f2ca91610508"
+  },
+  "raws_jp/arc_1/arc01_ch012_jp.md": {
+   "episode": 13,
+   "titleJa": "再会の魔女",
+   "sha256": "664f59552b5d112430db5736103e1190261c8d379444135d02f13f0d1885c4bc"
+  },
+  "raws_jp/arc_1/arc01_ch013_jp.md": {
+   "episode": 14,
+   "titleJa": "終わりと始まり",
+   "sha256": "914eb1d091b3964fd4b317bd8742aaa066bc217b1990912671a227b5b3761038"
+  },
+  "raws_jp/arc_1/arc01_ch014_jp.md": {
+   "episode": 15,
+   "titleJa": "四度目の正直",
+   "sha256": "e956b73d4a5d3f5e846a2af8a345dca766eda841cea1887d5cd493c400b08e32"
+  },
+  "raws_jp/arc_1/arc01_ch015_jp.md": {
+   "episode": 16,
+   "titleJa": "その男、《剣聖》につき",
+   "sha256": "2d3caa5c43076069c4b3fb2a56b79e5fe06b5d1344eb6330053376f28df4ab5c"
+  },
+  "raws_jp/arc_1/arc01_ch016_jp.md": {
+   "episode": 17,
+   "titleJa": "貧民街の交渉",
+   "sha256": "224944f9f40b76e2c7beb67b36cc2837644668a37a366544263eb1e1497ba027"
+  },
+  "raws_jp/arc_1/arc01_ch017_jp.md": {
+   "episode": 18,
+   "titleJa": "盗品蔵の交渉",
+   "sha256": "a7e0789ea0730463412a86902ed0d9be779b6e766c056cf6ee3d6d2bec660bc9"
+  },
+  "raws_jp/arc_1/arc01_ch018_jp.md": {
+   "episode": 19,
+   "titleJa": "盗品蔵の攻防",
+   "sha256": "101a2e84af9e5b9fd50f2e44dfd93eee5e5730ba5b3cb5668b7af0b508941b28"
+  },
+  "raws_jp/arc_1/arc01_ch019_jp.md": {
+   "episode": 20,
+   "titleJa": "精霊術師の戦い",
+   "sha256": "712ab4a009b1dab7e4062244684fc186e245c48b2d674cb19741f8ae08e16e53"
+  },
+  "raws_jp/arc_1/arc01_ch020_jp.md": {
+   "episode": 21,
+   "titleJa": "役者は揃った",
+   "sha256": "8205b82f0522ac5b32964f4568674cf619760d049e236daa92affc46e46f2511"
+  },
+  "raws_jp/arc_1/arc01_ch021_jp.md": {
+   "episode": 22,
+   "titleJa": "剣聖の威力",
+   "sha256": "499fd2eb91c1a4ad3131666bc1740c52d224cb70a16387d93e64fab8c282d684"
+  },
+  "raws_jp/arc_1/arc01_ch022_jp.md": {
+   "episode": 23,
+   "titleJa": "ゼロから始まる異世界生活",
+   "sha256": "8325de57659051c07394262955302927bf7ef0d2d1887c54552dc18d915069c7"
+  },
+  "raws_jp/arc_1/extras/arc01_ext01_prologue_jp.md": {
+   "episode": 1,
+   "titleJa": "始まりの余熱",
+   "sha256": "88fa43642146a0f3f0b1fe74b8fd7288c19795a840b73e0f3a1669885c8fabec"
+  },
+  "raws_jp/arc_1/extras/arc01_ext02_makuai_jp.md": {
+   "episode": 24,
+   "titleJa": "お月さまが見てる",
+   "sha256": "97c19abe39717bf505b5b9c5ed9f00a605d1a5880ca5259ae07014ad168c57dc"
+  },
+  "raws_jp/arc_10/arc10_ch001_jp.md": {
+   "episode": 758,
+   "titleJa": "お友達",
+   "sha256": "f355dd5d7a5d2fa27278b7cd1bd01a5b8ee1169eed052bd3450070c107a91430"
+  },
+  "raws_jp/arc_10/arc10_ch002_jp.md": {
+   "episode": 759,
+   "titleJa": "教会の秘蹟",
+   "sha256": "eee1f660f94271349e1905df54c07b64be25d21dbe10e0236d72338f696e6a4e"
+  },
+  "raws_jp/arc_10/arc10_ch003_jp.md": {
+   "episode": 760,
+   "titleJa": "光の萌し",
+   "sha256": "afe8f5f6550b0624112669aee9b31e036d04fb9268a6c29a5e5286e147f1da0e"
+  },
+  "raws_jp/arc_10/arc10_ch004_jp.md": {
+   "episode": 761,
+   "titleJa": "ユーアーウェルカム",
+   "sha256": "4d2ba8870298216b3abdc78936f4e143e84fce3b649e2be38597794c3047f350"
+  },
+  "raws_jp/arc_10/arc10_ch005_jp.md": {
+   "episode": 762,
+   "titleJa": "寄り道の顛末",
+   "sha256": "55888f0325473facbcd100a1b39e5b6bd2c3b5d9da95c0485d3b923b57af8f39"
+  },
+  "raws_jp/arc_10/arc10_ch006_jp.md": {
+   "episode": 763,
+   "titleJa": "瞬間湯沸かし器",
+   "sha256": "bef521945e58dd7ddf55b83e3cc21483350c0127d24a733f653491c9ee99eedc"
+  },
+  "raws_jp/arc_10/arc10_ch007_jp.md": {
+   "episode": 764,
+   "titleJa": "マイフレンド",
+   "sha256": "ff012863b0b8a28617148a6ada1f20c8f9ed0f98c00f9a11878a98fa538c1686"
+  },
+  "raws_jp/arc_10/arc10_ch008_jp.md": {
+   "episode": 766,
+   "titleJa": "選択の結果",
+   "sha256": "490d898c025f08e18f5c9d6c57ac9b8acc31b857a33614a32a657ae585e7c10c"
+  },
+  "raws_jp/arc_10/arc10_ch009_jp.md": {
+   "episode": 767,
+   "titleJa": "泣き虫",
+   "sha256": "17006fb23a2fa4b07f9ca2354f05b6dcca13c611fbdf7d6f883e5230a1eb5c0b"
+  },
+  "raws_jp/arc_10/arc10_ch010_jp.md": {
+   "episode": 768,
+   "titleJa": "信頼の沈殿",
+   "sha256": "a34d7f03bacea00e36542fd121b6ad465e680d05e318d4fd3a6ea7080d7c17d5"
+  },
+  "raws_jp/arc_10/arc10_ch011_jp.md": {
+   "episode": 769,
+   "titleJa": "竜珠の輝く理由",
+   "sha256": "7d38cc93b27f5486d06b7c828c56fb157cf5579b4a0862ca4f2aec02ad0014e1"
+  },
+  "raws_jp/arc_10/arc10_ch012_jp.md": {
+   "episode": 770,
+   "titleJa": "呻き",
+   "sha256": "241b01f02541a27f507451ed94bf1623397f2095aa96343c1b467be359ce4852"
+  },
+  "raws_jp/arc_10/arc10_ch013_jp.md": {
+   "episode": 772,
+   "titleJa": "血では汚せない",
+   "sha256": "3c2d25ca850db8bf4cdf62937d68238e9144c706a168b5344a4ad39fdfb5c0c1"
+  },
+  "raws_jp/arc_10/arc10_ch014_jp.md": {
+   "episode": 773,
+   "titleJa": "逆賊",
+   "sha256": "6467ac3c366a2fe06c9539435484e3792e7c9dd8b3a86ac9385e7ac75a2f2957"
+  },
+  "raws_jp/arc_10/arc10_ch015_jp.md": {
+   "episode": 774,
+   "titleJa": "地獄まで一緒",
+   "sha256": "6794105b7c971b6c2f5d7e93a986130e18e2b5c4abb5d890de1cfe751e77d976"
+  },
+  "raws_jp/arc_10/arc10_ch016_jp.md": {
+   "episode": 775,
+   "titleJa": "騙し討ち",
+   "sha256": "1dd89eec42c668c772b051690aee955d2880a28fdb8ab1ebab24322216396d61"
+  },
+  "raws_jp/arc_10/arc10_ch017_jp.md": {
+   "episode": 776,
+   "titleJa": "灰になれ",
+   "sha256": "a899893ad94702b3c563743fb4486a1903bfdcc19f6379b25b5122ea865bb249"
+  },
+  "raws_jp/arc_10/arc10_ch018_jp.md": {
+   "episode": 777,
+   "titleJa": "夢を見た",
+   "sha256": "72ce19f60cb60f326b0094ae288a97c8be2121b2a2830009c598f9dc02a6419b"
+  },
+  "raws_jp/arc_10/arc10_ch019_jp.md": {
+   "episode": 778,
+   "titleJa": "大きすぎる敵",
+   "sha256": "5079a684fc22e8e6a4654a6b1148924fa3201f62d929cefbacf6652b95f1c938"
+  },
+  "raws_jp/arc_10/arc10_ch020_jp.md": {
+   "episode": 779,
+   "titleJa": "羊鏡狗面",
+   "sha256": "2c2a654db3c14b53c16e7c3db05d94bed390f80484a09bfba67a08a13cc730d0"
+  },
+  "raws_jp/arc_10/arc10_ch021_jp.md": {
+   "episode": 780,
+   "titleJa": "六枚舌",
+   "sha256": "593b750ef75ac1135ad8be469d7b578b27f72f8fa2b6b7adea6dcaa7eb4f8af1"
+  },
+  "raws_jp/arc_10/arc10_ch022_jp.md": {
+   "episode": 781,
+   "titleJa": "布石と拒絶",
+   "sha256": "89d673f9cfac9ceb7157dcb0efdfa77bd880a900ab1fc1ddaa8aa9c408b30458"
+  },
+  "raws_jp/arc_10/arc10_ch023_jp.md": {
+   "episode": 782,
+   "titleJa": "最善の模索",
+   "sha256": "58b0880397ba350474a22eea05853e5b997027782b44867630102569fd28ba5c"
+  },
+  "raws_jp/arc_10/arc10_ch024_jp.md": {
+   "episode": 783,
+   "titleJa": "一番いい奴",
+   "sha256": "90d5ecf72ee932872acb599890551c5fab64ac1739ff203b67ce5c50089f162b"
+  },
+  "raws_jp/arc_10/arc10_ch025_jp.md": {
+   "episode": 784,
+   "titleJa": "微笑む君に愛たい",
+   "sha256": "4a6d89527176329acfa298fca35bab4ba62833d0f0cd1bb53b63afb70a85bc64"
+  },
+  "raws_jp/arc_10/arc10_ch026_jp.md": {
+   "episode": 785,
+   "titleJa": "祝辞",
+   "sha256": "ccad37ca3e1610eb8984be7b0fd16198300cb8c2adb1677a28a9bafc102e8a28"
+  },
+  "raws_jp/arc_10/arc10_ch027_jp.md": {
+   "episode": 786,
+   "titleJa": "西から昇らぬ太陽",
+   "sha256": "0b3c74a8601b230fcb8f45a47fb658cf51992c80f8b2c0f43a1e8405dcb99898"
+  },
+  "raws_jp/arc_10/arc10_ch028_jp.md": {
+   "episode": 787,
+   "titleJa": "今さらなんだ",
+   "sha256": "e91d59bfb388087c1222dace1b9d01ecc9a424b54dad5c75e1008a44ca0f6bf9"
+  },
+  "raws_jp/arc_10/arc10_ch029_jp.md": {
+   "episode": 789,
+   "titleJa": "グレースターミッション",
+   "sha256": "963d514513a34554063ce41cd47d9975732c4073cae9e17a761677f433a133a3"
+  },
+  "raws_jp/arc_10/arc10_ch030_jp.md": {
+   "episode": 790,
+   "titleJa": "ボールペン",
+   "sha256": "cf8bf868ae950abbe4ceb383e1c9007b8b0d42367e4d5a8e56e0c16745df4a01"
+  },
+  "raws_jp/arc_10/arc10_ch031_jp.md": {
+   "episode": 791,
+   "titleJa": "ただいま、おかえり",
+   "sha256": "25ad1cbd962d47471e607ee4743bcfa4413eca80d8862ece940b94a3ad626426"
+  },
+  "raws_jp/arc_10/arc10_ch032_jp.md": {
+   "episode": 792,
+   "titleJa": "――ぁぁぁぁぁ",
+   "sha256": "625db27b93340b3d9d618ef13b712b5e728141a0487427e2bd86031ec0c1a2ff"
+  },
+  "raws_jp/arc_10/arc10_ch033_jp.md": {
+   "episode": 793,
+   "titleJa": "右往左往のトリプルアクセルで、全自動洗濯機のすすぎが止まらない",
+   "sha256": "6eb595aa6cc03a6e9a4b44b4bbef82d9df3e50a009f865c82de488727ce50a50"
+  },
+  "raws_jp/arc_10/arc10_ch034_jp.md": {
+   "episode": 794,
+   "titleJa": "いざってとき",
+   "sha256": "71fb20fd6d5eba7f64a1e177288b46f04151ef4378807115fb7baa09021ee8d1"
+  },
+  "raws_jp/arc_10/arc10_ch035_jp.md": {
+   "episode": 795,
+   "titleJa": "白羊",
+   "sha256": "cf7ff747cc108b4fc8f103dcac3ccab2e66f4cda6f671329b07d155b43c75197"
+  },
+  "raws_jp/arc_10/arc10_ch036_jp.md": {
+   "episode": 796,
+   "titleJa": "大馬鹿",
+   "sha256": "0df13b24e7251a8c2d450883e77dd477621e0cdaebded877da46675bbb9e1a68"
+  },
+  "raws_jp/arc_10/arc10_ch037_jp.md": {
+   "episode": 797,
+   "titleJa": "執行者",
+   "sha256": "ef3c34437a60aead34b9dfca3a72587691ae6cae7a3889036e6913ce2bd48ba7"
+  },
+  "raws_jp/arc_10/arc10_ch038_jp.md": {
+   "episode": 798,
+   "titleJa": "待って",
+   "sha256": "ed87915246f631d463f2304c53de6052b7e01a59196a812bfe0dc6dd60b91242"
+  },
+  "raws_jp/arc_10/arc10_ch039_jp.md": {
+   "episode": 799,
+   "titleJa": "一緒にやろう",
+   "sha256": "ff61acf8df6b8ace4cb19cb4d46dc67d3eca6825bedecf84b1cc9b0e23bf5085"
+  },
+  "raws_jp/arc_10/arc10_ch040_jp.md": {
+   "episode": 800,
+   "titleJa": "一緒にやろうや",
+   "sha256": "b1bc56b9ecb5e69a0f7ee22ac2ec1c931663ac154ca6728c6421ecc18b5b9b47"
+  },
+  "raws_jp/arc_10/arc10_ch041_jp.md": {
+   "episode": 801,
+   "titleJa": "君の価値は",
+   "sha256": "53506857e98633d36c7fa3c7300c0d53e4ac2a58010a88233a471fd4349bb06f"
+  },
+  "raws_jp/arc_10/arc10_ch042_jp.md": {
+   "episode": 802,
+   "titleJa": "ミレスタ竜背橋の断末魔",
+   "sha256": "e81cbfc27af9c89e84f50ca93ecba8cca89d8b25c96df537af023c16d18d15df"
+  },
+  "raws_jp/arc_10/arc10_ch043_jp.md": {
+   "episode": 803,
+   "titleJa": "『割り物』クラリッサ",
+   "sha256": "f30885d2c6bad7af60a3d345e32e6020b3da02b696a63493439c1cedd8a1c2f4"
+  },
+  "raws_jp/arc_10/arc10_ch044_jp.md": {
+   "episode": 804,
+   "titleJa": "触れられるほどに近く、そうするほどに痛く",
+   "sha256": "1d776d956e8728af93dd4aada1fa5807043628cb53b6f5e00fe9b24f34b747f6"
+  },
+  "raws_jp/arc_10/arc10_ch045_jp.md": {
+   "episode": 805,
+   "titleJa": "痛むほどに想い、痛むが故に遠い",
+   "sha256": "2afc7f5ed0052abce33d23593c5535f6e88d659adf0b3f513483d995f8558293"
+  },
+  "raws_jp/arc_10/arc10_ch046_jp.md": {
+   "episode": 806,
+   "titleJa": "アストレア家の悲劇",
+   "sha256": "1cda3beb94b4ed3d6a04dadb40d06493dc9db615966509100fbcd93d76adc552"
+  },
+  "raws_jp/arc_10/arc10_ch047_jp.md": {
+   "episode": 807,
+   "titleJa": "桃兎",
+   "sha256": "92c4fec380343e2c2204fb617f3e366c84a004a90940eea6ebfdf30d0b2d88fd"
+  },
+  "raws_jp/arc_10/arc10_ch048_jp.md": {
+   "episode": 808,
+   "titleJa": "ようやくここに",
+   "sha256": "43837ed30b5de78e1e0c6c6a9d6803056ddb941ca80c0ab686b94e4b5336ddee"
+  },
+  "raws_jp/arc_10/arc10_ch049_jp.md": {
+   "episode": 809,
+   "titleJa": "『烙印』ダンドン・イスカール",
+   "sha256": "7f50ee9486d51452fb7bc7ebf57e2034c7a346b3840785b17304094376a167e4"
+  },
+  "raws_jp/arc_10/arc10_ch050_jp.md": {
+   "episode": 810,
+   "titleJa": "雛",
+   "sha256": "e35c69348e6495dedacfca3089ad5f83622cfe94f1ba2b64e88180841033cd29"
+  },
+  "raws_jp/arc_10/extras/arc10_ext01_makuai_jp.md": {
+   "episode": 765,
+   "titleJa": "――どうして？",
+   "sha256": "4e0e66a019d2947fd0c2eeaf77977c4a0786459c27dc1ea54fc0bf90d724e383"
+  },
+  "raws_jp/arc_10/extras/arc10_ext02_makuai_jp.md": {
+   "episode": 788,
+   "titleJa": "兄弟姉妹",
+   "sha256": "e7f1d5c45cf7561a323299b4fc1ddc8ecf9d2528255c49e80e878685dd5b95f6"
+  },
+  "raws_jp/arc_2/arc02_ch001_jp.md": {
+   "episode": 25,
+   "titleJa": "見知らぬ天井、終わりのない廊下",
+   "sha256": "5786001fa46e6d2a4de91490c948b93caeb0d2e5db9b6723a4bcb4d55c2df8bb"
+  },
+  "raws_jp/arc_2/arc02_ch002_jp.md": {
+   "episode": 26,
+   "titleJa": "禁書庫の番人と双子のメイド",
+   "sha256": "2005e5535ea9c9412c7b142d43d3922b17a41af1eb55b275944e1bab59905e85"
+  },
+  "raws_jp/arc_2/arc02_ch003_jp.md": {
+   "episode": 27,
+   "titleJa": "お嫁にいけない",
+   "sha256": "16642d40fea35273dd429a66d629a7f4ff2b34ae59b1f4a5c77475e64913c7d4"
+  },
+  "raws_jp/arc_2/arc02_ch004_jp.md": {
+   "episode": 28,
+   "titleJa": "異世界ぶーときゃんぷ",
+   "sha256": "c5516fcefbeb1403e5354f052f0f3c5174e2356755e27604263a4243461be23c"
+  },
+  "raws_jp/arc_2/arc02_ch005_jp.md": {
+   "episode": 29,
+   "titleJa": "自覚する感情",
+   "sha256": "9c987aafb2c75ef4325185f82f6e3b8de42d41ea6af62aaf920ebe45238a3006"
+  },
+  "raws_jp/arc_2/arc02_ch006_jp.md": {
+   "episode": 30,
+   "titleJa": "主の帰還",
+   "sha256": "8b2c3e98a6ef4c5f92f68a3a4df312314b592e04c053791f467d7b8346c87f4d"
+  },
+  "raws_jp/arc_2/arc02_ch007_jp.md": {
+   "episode": 31,
+   "titleJa": "ロズワール邸の団欒",
+   "sha256": "ff0b311683a2666975d128e63c8723edfb790acd325250b2d61b7cba18e30dfe"
+  },
+  "raws_jp/arc_2/arc02_ch008_jp.md": {
+   "episode": 32,
+   "titleJa": "お国の事情とあの子の事情",
+   "sha256": "88a5323d851c8992d4901df2da46dbb803a6d5102f8f49c9b0a7b2acd095239b"
+  },
+  "raws_jp/arc_2/arc02_ch009_jp.md": {
+   "episode": 33,
+   "titleJa": "三度死にの功績",
+   "sha256": "2a474c06e1a85ec95a53ba2ff26f056c3da8938a9227327fdf17c3f42f794d4c"
+  },
+  "raws_jp/arc_2/arc02_ch010_jp.md": {
+   "episode": 34,
+   "titleJa": "悪徳交渉",
+   "sha256": "ad459a1ccbca4e733ab3919d5e47249264ac1e8221afb8e4a13e5d8a7b06ab04"
+  },
+  "raws_jp/arc_2/arc02_ch011_jp.md": {
+   "episode": 35,
+   "titleJa": "食後の団欒",
+   "sha256": "38be6e36e8bcccfb526e188caaa78c8476183b126990e18e1e98b0d3a054571b"
+  },
+  "raws_jp/arc_2/arc02_ch012_jp.md": {
+   "episode": 36,
+   "titleJa": "相性が良くて悪い二人",
+   "sha256": "377a50e90fd3650fce48c5f4bdbfe8c00ad58e8211e39eaafe9c79cc37d7b56f"
+  },
+  "raws_jp/arc_2/arc02_ch013_jp.md": {
+   "episode": 37,
+   "titleJa": "約束した朝は遠く",
+   "sha256": "fa930db7fc30a7d6c2b6836926a8018c1eb5a323fac269d38584c4e41e8e7758"
+  },
+  "raws_jp/arc_2/arc02_ch014_jp.md": {
+   "episode": 38,
+   "titleJa": "反逆の宣言",
+   "sha256": "314663294ba9a43d05aebe45a3a7fd4c969c24785c0ce98e04743b5a377a1488"
+  },
+  "raws_jp/arc_2/arc02_ch015_jp.md": {
+   "episode": 39,
+   "titleJa": "二度目の誤算と期待の裏切り",
+   "sha256": "c52cad4606641a5dfe810f7bf30adac91348dc1baa1ad794789304d4920fc1b3"
+  },
+  "raws_jp/arc_2/arc02_ch016_jp.md": {
+   "episode": 40,
+   "titleJa": "二週目の困惑",
+   "sha256": "8d63549bea7fc0950cc1e2c7e71dc701a611b0a9b609d9294154d63f07c616df"
+  },
+  "raws_jp/arc_2/arc02_ch017_jp.md": {
+   "episode": 41,
+   "titleJa": "鎖の音",
+   "sha256": "5621c178cc3fccd2e4e6bd20d9b20ac4fbe67494b73abddbfae63917d4affbf4"
+  },
+  "raws_jp/arc_2/arc02_ch018_jp.md": {
+   "episode": 42,
+   "titleJa": "三度目の再会",
+   "sha256": "39e8881f68a836ea88c1da4a41fe60e98044b9b6a9dea484639f4b9609c056ae"
+  },
+  "raws_jp/arc_2/arc02_ch019_jp.md": {
+   "episode": 43,
+   "titleJa": "読み書きの成果",
+   "sha256": "5152eda31df60e0ba6a661a351a80db06d936380dd1421f753cd06fde3a1a95a"
+  },
+  "raws_jp/arc_2/arc02_ch020_jp.md": {
+   "episode": 44,
+   "titleJa": "夕闇、孤立無援",
+   "sha256": "aa313780c30d503ddd340352332b6f03489f160a1cbcf823cb497ff7001fe6bf"
+  },
+  "raws_jp/arc_2/arc02_ch021_jp.md": {
+   "episode": 45,
+   "titleJa": "逢魔時の鬼ごっこ",
+   "sha256": "f1d69f75069c9492b89d9273a74c951a591463bc42c7b49690aa69f2dcb4d024"
+  },
+  "raws_jp/arc_2/arc02_ch022_jp.md": {
+   "episode": 46,
+   "titleJa": "言葉にはできない",
+   "sha256": "36ce2b6fe11723a435fb147954e9bae4b119ad3a0085e49344a4828abbd1ab41"
+  },
+  "raws_jp/arc_2/arc02_ch023_jp.md": {
+   "episode": 47,
+   "titleJa": "仮初の契約",
+   "sha256": "9d066b9ce249fdb200677883c8a0a1b82b084b25b8101dfaad16e3344a217998"
+  },
+  "raws_jp/arc_2/arc02_ch024_jp.md": {
+   "episode": 48,
+   "titleJa": "待ち望んだ朝",
+   "sha256": "3a106fe0ccef8e54c5294e5343069212b4a76737ec4a5c1e72fdfda816b992c7"
+  },
+  "raws_jp/arc_2/arc02_ch025_jp.md": {
+   "episode": 49,
+   "titleJa": "怨嗟の声は消えず",
+   "sha256": "d6517c8a0e6768160d0367eca3ba152be867dce922378247e96d2e05b4bc8c2c"
+  },
+  "raws_jp/arc_2/arc02_ch026_jp.md": {
+   "episode": 50,
+   "titleJa": "第三の選択肢",
+   "sha256": "8e618225abb6a4ebbbc103960b8425a45f0a6592bc93f642e2c25a227969bc97"
+  },
+  "raws_jp/arc_2/arc02_ch027_jp.md": {
+   "episode": 51,
+   "titleJa": "生き足掻く牙",
+   "sha256": "66b7b587f220d7f97d6ea5217a9d0f263a35c4e7cc8dca2c97e1997567ca062f"
+  },
+  "raws_jp/arc_2/arc02_ch028_jp.md": {
+   "episode": 52,
+   "titleJa": "覚悟と、告白",
+   "sha256": "b17cbb0a38d8437bd34256e537b78abe5f91b1e5608810f6902949c9cdfb7b07"
+  },
+  "raws_jp/arc_2/arc02_ch029_jp.md": {
+   "episode": 53,
+   "titleJa": "ナツキ・スバルのリスタート",
+   "sha256": "661aa44054e0e2b2ae19bcfb23b9e4d716498f8fa4c09c644028234bc1da3b5f"
+  },
+  "raws_jp/arc_2/arc02_ch030_jp.md": {
+   "episode": 54,
+   "titleJa": "ナツキ・スバルの道化ぶり",
+   "sha256": "e5c0f1c0f84da2c6995209b986c7fc84d7aa82cebc42b28eb71f2c86fbeef44e"
+  },
+  "raws_jp/arc_2/arc02_ch031_jp.md": {
+   "episode": 55,
+   "titleJa": "道化の慟哭",
+   "sha256": "e65d83faf4ba8f3e635d639c453031c84f7307705c76f0177275931575b80991"
+  },
+  "raws_jp/arc_2/arc02_ch032_jp.md": {
+   "episode": 56,
+   "titleJa": "泣いて泣き喚いて泣き止んだから",
+   "sha256": "8f20220572702d45b0051ad6c4df22a1e447cc687027939d468b5887c4048e6d"
+  },
+  "raws_jp/arc_2/arc02_ch033_jp.md": {
+   "episode": 57,
+   "titleJa": "見えた光明と不穏の影",
+   "sha256": "9a72900cb6101ffad5a4f9c74cc2020a1733f4c26537b2de51da9f63669f0401"
+  },
+  "raws_jp/arc_2/arc02_ch034_jp.md": {
+   "episode": 58,
+   "titleJa": "魔女と精霊と魔法使いと",
+   "sha256": "7b0b006092eb06906c315c009a03337d13989658e4ee56a161c31a735eeb3ca0"
+  },
+  "raws_jp/arc_2/arc02_ch035_jp.md": {
+   "episode": 59,
+   "titleJa": "お買い物の約束",
+   "sha256": "4279aca306e70453f93682e90d222f42b6d166d001b4a5c966e66d8064901db5"
+  },
+  "raws_jp/arc_2/arc02_ch036_jp.md": {
+   "episode": 60,
+   "titleJa": "村でのひと時前倒し",
+   "sha256": "f4420c7f4b684cca2c0039e5a11dbbf8c0833375647d4b6620d05a0550345e98"
+  },
+  "raws_jp/arc_2/arc02_ch037_jp.md": {
+   "episode": 61,
+   "titleJa": "呪術師の正体",
+   "sha256": "775b311e6d694a95d1fa4c5ad95078d76a9683b6fbfe6bdacd027aadce68ecc6"
+  },
+  "raws_jp/arc_2/arc02_ch038_jp.md": {
+   "episode": 62,
+   "titleJa": "勇気の意味",
+   "sha256": "b84a528bbf011ad032aa03a50a7390ec5b090fbe2c479a3f657d5ea333b78e67"
+  },
+  "raws_jp/arc_2/arc02_ch039_jp.md": {
+   "episode": 63,
+   "titleJa": "夜更かしの約束",
+   "sha256": "f7f68da938b73a42f2575aa8b5ad94cd4ee238fe7d805f61fd341a2c6dd7d47e"
+  },
+  "raws_jp/arc_2/arc02_ch040_jp.md": {
+   "episode": 64,
+   "titleJa": "魔獣の牙",
+   "sha256": "8178b441e6f12bdec282807601c0622a6647e34ba8a5f0feaff6175675f1903f"
+  },
+  "raws_jp/arc_2/arc02_ch041_jp.md": {
+   "episode": 65,
+   "titleJa": "鬼",
+   "sha256": "a4c9b6669a6b94a12d2fe4f2de390e6050f702617fd473782cb86f817cefab22"
+  },
+  "raws_jp/arc_2/arc02_ch042_jp.md": {
+   "episode": 66,
+   "titleJa": "蒸かし芋",
+   "sha256": "d7db703933f7ecf35684a825f55f941af268eeeec8782a1e95599e163f9792f9"
+  },
+  "raws_jp/arc_2/arc02_ch043_jp.md": {
+   "episode": 67,
+   "titleJa": "生き足掻く条件",
+   "sha256": "3a4f0b3a3235202675de31512ceaef343a46404f9a9061f89e2ac58d266b900a"
+  },
+  "raws_jp/arc_2/arc02_ch044_jp.md": {
+   "episode": 68,
+   "titleJa": "絶望の利用法",
+   "sha256": "f93d287c06174d7a9bdeaa85527c83d61f8a5d12f390ebc58eaee24bf1f1a445"
+  },
+  "raws_jp/arc_2/arc02_ch045_jp.md": {
+   "episode": 69,
+   "titleJa": "残り香の効果",
+   "sha256": "3ed94606b8a44ef5405ce39e0861c49bae1c9adc5f4e7942d4e29976ec7bbf80"
+  },
+  "raws_jp/arc_2/arc02_ch046_jp.md": {
+   "episode": 70,
+   "titleJa": "鬼がかった一閃",
+   "sha256": "74951a9d645d5dd8358a0fa1e9b32c467d563f1c0db94b4c93d54d073e7e99a8"
+  },
+  "raws_jp/arc_2/arc02_ch047_jp.md": {
+   "episode": 71,
+   "titleJa": "レム",
+   "sha256": "ad64663dec5601c39e3093f2bdbb2745b9c3d00480e5e508d3ece0c65308a92f"
+  },
+  "raws_jp/arc_2/arc02_ch048_jp.md": {
+   "episode": 72,
+   "titleJa": "オールイン",
+   "sha256": "46529fdfd495dac4772e5a0645fc651c228d84df063af9096525d6ef46359c0d"
+  },
+  "raws_jp/arc_2/arc02_ch049_jp.md": {
+   "episode": 73,
+   "titleJa": "未来の話",
+   "sha256": "0516f412069656fd7822ff07062f1c28e2015094b5033ebe7efa695ca9e4099a"
+  },
+  "raws_jp/arc_2/extras/arc02_ext01_makuai_jp.md": {
+   "episode": 74,
+   "titleJa": "月下の密談",
+   "sha256": "8997fb77c2efbd413f96f5746790f9c7555410bb5b8b9fb79a83285b549e6d8a"
+  },
+  "raws_jp/arc_3/arc03_ch001_jp.md": {
+   "episode": 77,
+   "titleJa": "穏やかな早朝",
+   "sha256": "0b988116cf95a274b94c42691079f276d95f99c87c0496881e8b5f164064e252"
+  },
+  "raws_jp/arc_3/arc03_ch002_jp.md": {
+   "episode": 78,
+   "titleJa": "使用人の茶話",
+   "sha256": "8bae7af743bf791cc0de87dd0cda3b011357f17c97e7b883bad822cfcbdccb15"
+  },
+  "raws_jp/arc_3/arc03_ch003_jp.md": {
+   "episode": 79,
+   "titleJa": "王都旅行計画",
+   "sha256": "e346788dcb1b7ee3fb7d7b00be9b29c999c74ab9704003dc0a4787cd032cb452"
+  },
+  "raws_jp/arc_3/arc03_ch004_jp.md": {
+   "episode": 80,
+   "titleJa": "旅行出発前途多難",
+   "sha256": "9829cc8096bba620c83c77c0249025037e6ee1eb287f23e620ba5bb39e42d62b"
+  },
+  "raws_jp/arc_3/arc03_ch005_jp.md": {
+   "episode": 81,
+   "titleJa": "約束の果たされるとき",
+   "sha256": "58b34659e98db634088552fa20ed88f98b8ed7af19b3f299bdeed7ebdf6f8a78"
+  },
+  "raws_jp/arc_3/arc03_ch006_jp.md": {
+   "episode": 82,
+   "titleJa": "危うげな二人",
+   "sha256": "50df7c083366c8446e5dbe11867bac126b04177688908b0d86bf1dbbaa447035"
+  },
+  "raws_jp/arc_3/arc03_ch007_jp.md": {
+   "episode": 83,
+   "titleJa": "橙色の少女",
+   "sha256": "604564df84786ba03ec56061349f9349dca51b45be3191c0688000bb2f5168da"
+  },
+  "raws_jp/arc_3/arc03_ch008_jp.md": {
+   "episode": 84,
+   "titleJa": "ギャンブルの結末",
+   "sha256": "4306d15b4d949aafa2ca228622db5c916d40b7e34fa072b9d11b2c859ce60b96"
+  },
+  "raws_jp/arc_3/arc03_ch009_jp.md": {
+   "episode": 85,
+   "titleJa": "加護と再会と約束と",
+   "sha256": "aee3710a6f47b871536d4d5656a4f116aac7faa8002ca919aab14da1f9ad0718"
+  },
+  "raws_jp/arc_3/arc03_ch010_jp.md": {
+   "episode": 86,
+   "titleJa": "合流とお別れ",
+   "sha256": "3687ebb622f39263d15f9d5bce249d0218c5f77bbf813202b94a6b5efab381ec"
+  },
+  "raws_jp/arc_3/arc03_ch011_jp.md": {
+   "episode": 87,
+   "titleJa": "三人寄らば文殊の悪巧み",
+   "sha256": "bb148d78165133d6c708d2b1a7889f79d108904ff90bf636459d143626a69c88"
+  },
+  "raws_jp/arc_3/arc03_ch012_jp.md": {
+   "episode": 88,
+   "titleJa": "密入城とその結果",
+   "sha256": "48c1d39ccbc51b2dafdc7fbdd3449e7f9e96038d7b0949486123c7f1b5bba100"
+  },
+  "raws_jp/arc_3/arc03_ch013_jp.md": {
+   "episode": 89,
+   "titleJa": "同郷",
+   "sha256": "7347f0800d7c78aec84cce299d9fa0ced488b354014237596733d3f47b71742e"
+  },
+  "raws_jp/arc_3/arc03_ch014_jp.md": {
+   "episode": 90,
+   "titleJa": "王選の始まり",
+   "sha256": "ce68ab9fbc18bf15a6d67c51ae912ec7d0aa76c0b3e699091ce45d54d4729ef7"
+  },
+  "raws_jp/arc_3/arc03_ch015_jp.md": {
+   "episode": 91,
+   "titleJa": "仲の悪すぎる面子",
+   "sha256": "abc23958f770bc70fceeac073b2608bd8e0d68b8774179e363ebfcf0b7718da3"
+  },
+  "raws_jp/arc_3/arc03_ch016_jp.md": {
+   "episode": 92,
+   "titleJa": "所信表明",
+   "sha256": "9af89da65a628b3aef07cf6298550fe74c4e448fa3757602c39f0f24e89766c3"
+  },
+  "raws_jp/arc_3/arc03_ch017_jp.md": {
+   "episode": 93,
+   "titleJa": "傲岸不遜なる演説",
+   "sha256": "4e83ec4302d28ed18a57d2928d8be532aa553b9eb88326a3adc2d0b7a496032e"
+  },
+  "raws_jp/arc_3/arc03_ch018_jp.md": {
+   "episode": 94,
+   "titleJa": "強欲商人",
+   "sha256": "3a1d31a74665aab2c7ac2d09d7a1f781346833b743e1455dbed4989ddd2c6a3d"
+  },
+  "raws_jp/arc_3/arc03_ch019_jp.md": {
+   "episode": 95,
+   "titleJa": "銀色の魔女の願い",
+   "sha256": "05f3a422d54267643a97aa3c8715c7dfeb52ec5a12392507b4986a409e86006a"
+  },
+  "raws_jp/arc_3/arc03_ch020_jp.md": {
+   "episode": 96,
+   "titleJa": "自称騎士ナツキ・スバル",
+   "sha256": "e1dfa87313830f540931f9f69b0edec22e544cbeba1d947d3174a6e1e011adee"
+  },
+  "raws_jp/arc_3/arc03_ch021_jp.md": {
+   "episode": 97,
+   "titleJa": "浅慮の代償と老人の意思",
+   "sha256": "3e7cb633d5006837f2d9303fdce09f9618857598de16ed56675f15beff9611e4"
+  },
+  "raws_jp/arc_3/arc03_ch022_jp.md": {
+   "episode": 98,
+   "titleJa": "最後の主従",
+   "sha256": "9bd1373c85063cda328166c18c40f525c867098906c7555b2edc97fb23c8cfc8"
+  },
+  "raws_jp/arc_3/arc03_ch023_jp.md": {
+   "episode": 99,
+   "titleJa": "自称騎士と騎士",
+   "sha256": "5ed2a77a56e40f18f77ed673084d1cb5094a728fe2c282a36c1daccf1aa84d91"
+  },
+  "raws_jp/arc_3/arc03_ch024_jp.md": {
+   "episode": 100,
+   "titleJa": "決闘の顛末",
+   "sha256": "7525c057c01aa104ef478825ea906141c77a9e9242b8d705eef6c8e0b21100d1"
+  },
+  "raws_jp/arc_3/arc03_ch025_jp.md": {
+   "episode": 101,
+   "titleJa": "ひとり",
+   "sha256": "c37af0fc9df84223cd59d4a76dd704585cc5267271061b2b1cd6b8a9995d6f91"
+  },
+  "raws_jp/arc_3/arc03_ch026_jp.md": {
+   "episode": 103,
+   "titleJa": "腐食する精神",
+   "sha256": "5dffe1f75787cdc45855cc7953c90745c9aee35109d94e521f71dbaee866b68a"
+  },
+  "raws_jp/arc_3/arc03_ch027_jp.md": {
+   "episode": 104,
+   "titleJa": "市井の声",
+   "sha256": "4b95e0467cdc6c830f6c3feaa7c968523a0619e42a539459e0de765873f72fa6"
+  },
+  "raws_jp/arc_3/arc03_ch028_jp.md": {
+   "episode": 105,
+   "titleJa": "後ろ向きな向上心",
+   "sha256": "42415850abf40b3657c5f10b25dc870198e1f676c3be305585847169a9ed5bf0"
+  },
+  "raws_jp/arc_3/arc03_ch029_jp.md": {
+   "episode": 106,
+   "titleJa": "動き出す事態",
+   "sha256": "f754772f9392ed91ca8f6556e710db78443de91b96ccef0e1376a643cd79d9f5"
+  },
+  "raws_jp/arc_3/arc03_ch030_jp.md": {
+   "episode": 107,
+   "titleJa": "レムの意思",
+   "sha256": "e9b02705f805a68347fd3f2dd9f3a220b7cea819d7654642548cee808c4c18b4"
+  },
+  "raws_jp/arc_3/arc03_ch031_jp.md": {
+   "episode": 108,
+   "titleJa": "交渉と、商談と、断絶",
+   "sha256": "8f6246ee4c9b107821f9e4812d543ca6626db361df8e162af9c87cc50496af60"
+  },
+  "raws_jp/arc_3/arc03_ch032_jp.md": {
+   "episode": 109,
+   "titleJa": "絶望という病",
+   "sha256": "48bfa8da06e38914cd7885bdedea87085317d54950c31c2fe509d50c7c8fd444"
+  },
+  "raws_jp/arc_3/arc03_ch033_jp.md": {
+   "episode": 110,
+   "titleJa": "白",
+   "sha256": "b8df95b0c111bc904ea39cea9ef524911b02c3184c6bbd1eaabc3eec86ec489d"
+  },
+  "raws_jp/arc_3/arc03_ch034_jp.md": {
+   "episode": 111,
+   "titleJa": "狂気の外側",
+   "sha256": "71408905fc595f245bfffe43646f37473ddfad93eb933e90e18d3a6b6bd404dc"
+  },
+  "raws_jp/arc_3/arc03_ch035_jp.md": {
+   "episode": 112,
+   "titleJa": "帰路",
+   "sha256": "5c3cc4f24f0b84156436e4f64b0f1fb74dcc2d4db71504260053feca2f33f4fb"
+  },
+  "raws_jp/arc_3/arc03_ch036_jp.md": {
+   "episode": 113,
+   "titleJa": "血の咆哮",
+   "sha256": "bf477e0abed4d5c0e5ed1a6cc7b59f994a527f72bd8d28f3cae4859f1ece8bb9"
+  },
+  "raws_jp/arc_3/arc03_ch037_jp.md": {
+   "episode": 114,
+   "titleJa": "怠惰",
+   "sha256": "ed1cb075c87255451934791c5d630bd018eae1bebfb1d8aaa35eb81a50561a80"
+  },
+  "raws_jp/arc_3/arc03_ch038_jp.md": {
+   "episode": 115,
+   "titleJa": "現実への回帰",
+   "sha256": "09b7d0c3b83b2c317e231b9c7387491922d49874d2069af0632f4ffbe79994a0"
+  },
+  "raws_jp/arc_3/arc03_ch039_jp.md": {
+   "episode": 116,
+   "titleJa": "奇跡",
+   "sha256": "bd6196db20d0297ae5bf2101552669621f5b2617ea3dde94f5b7de7170c55418"
+  },
+  "raws_jp/arc_3/arc03_ch040_jp.md": {
+   "episode": 117,
+   "titleJa": "殺意の裏側",
+   "sha256": "0f6db6a67962a31ba9b0e7b82a208babd21943d42992648b6d675e4cfc800ab0"
+  },
+  "raws_jp/arc_3/arc03_ch041_jp.md": {
+   "episode": 118,
+   "titleJa": "幼い交渉",
+   "sha256": "a0b6d486171dd6889159cbbcee05944d994e29ddf6b39e2585ac59a99806c6c5"
+  },
+  "raws_jp/arc_3/arc03_ch042_jp.md": {
+   "episode": 119,
+   "titleJa": "決裂の夜",
+   "sha256": "2fcf1e28c7d0e5e63c85696b3abf56292c4755f755db9e0ce4b62474b310330a"
+  },
+  "raws_jp/arc_3/arc03_ch043_jp.md": {
+   "episode": 120,
+   "titleJa": "豚の欲望",
+   "sha256": "933bea49f881f48d0a437283457079aaff2d29f2feb8005996b3849bd0e8cf1e"
+  },
+  "raws_jp/arc_3/arc03_ch044_jp.md": {
+   "episode": 121,
+   "titleJa": "王都出立と再会",
+   "sha256": "87ac73c67d3fe14ac43bb0ed655fce7317d138276961ac6008def639097f63bb"
+  },
+  "raws_jp/arc_3/arc03_ch045_jp.md": {
+   "episode": 122,
+   "titleJa": "遭遇",
+   "sha256": "b4eec629042b551e2672026ab0bbe44c956726e4c0382a8b8dc75ac969a0ab4a"
+  },
+  "raws_jp/arc_3/arc03_ch046_jp.md": {
+   "episode": 123,
+   "titleJa": "白鯨の顎",
+   "sha256": "8b03aaec365ce37ceb1f770db3d07cc8b3fe741daa9d812e7765374809ee280b"
+  },
+  "raws_jp/arc_3/arc03_ch047_jp.md": {
+   "episode": 124,
+   "titleJa": "醜態の果てに",
+   "sha256": "335600f50657b791b12f53cfcdb8419aa47f878a1ac1dfc6c83ad022b7c3ceea"
+  },
+  "raws_jp/arc_3/arc03_ch048_jp.md": {
+   "episode": 125,
+   "titleJa": "言葉にはさせない",
+   "sha256": "8f157524948a0190fa077dd9967708cc0ed08224fd52b7f0d657950663e15cc0"
+  },
+  "raws_jp/arc_3/arc03_ch049_jp.md": {
+   "episode": 126,
+   "titleJa": "終焉の獣",
+   "sha256": "d1cb20bdbe6acbb34c20261267ca058b9cbe92db657c845444a095fdff784f5f"
+  },
+  "raws_jp/arc_3/arc03_ch050_jp.md": {
+   "episode": 127,
+   "titleJa": "罪の在り処",
+   "sha256": "69b992b1a0589f784ac4d229b70cfbe79f70b6999e367bcbc42090f2224c0da1"
+  },
+  "raws_jp/arc_3/arc03_ch051_jp.md": {
+   "episode": 128,
+   "titleJa": "懇願",
+   "sha256": "f8996d8456ec141f20918f5438130920b962bb0e11d7c6b98a05f783e687b843"
+  },
+  "raws_jp/arc_3/arc03_ch052_jp.md": {
+   "episode": 129,
+   "titleJa": "ゼロから",
+   "sha256": "77ca695144af61976e0551549451a56029b5bc63756ce8a169159cabfdaa20d8"
+  },
+  "raws_jp/arc_3/arc03_ch053_jp.md": {
+   "episode": 130,
+   "titleJa": "配られたカード",
+   "sha256": "fc1daed6ebada67e587e454c060071ddf6b79a557f15cea0aa35d9a6f9ab71cd"
+  },
+  "raws_jp/arc_3/arc03_ch054_jp.md": {
+   "episode": 131,
+   "titleJa": "同盟交渉",
+   "sha256": "2ec4deb9cde6a549777867ab069a1caf6426174e3a300993b124d8554a8b2275"
+  },
+  "raws_jp/arc_3/arc03_ch055_jp.md": {
+   "episode": 132,
+   "titleJa": "前哨",
+   "sha256": "103c075394bcf834665a7b44990402d60dfb28798c7d9bce556207299ae4ae92"
+  },
+  "raws_jp/arc_3/arc03_ch056_jp.md": {
+   "episode": 133,
+   "titleJa": "決戦の火蓋",
+   "sha256": "be793f03320799f4fac9590381d5b81b5b34650a4a63a988e976740fe4177243"
+  },
+  "raws_jp/arc_3/arc03_ch057_jp.md": {
+   "episode": 134,
+   "titleJa": "白鯨攻略戦",
+   "sha256": "a8f917c376d5cbe1ae998d6a5f8dda1c6478eb94b29593214c8f15e906a89d16"
+  },
+  "raws_jp/arc_3/arc03_ch058_jp.md": {
+   "episode": 135,
+   "titleJa": "霧の脅威",
+   "sha256": "c1d8f50b5cd3fcd097c31da26cc9d5f3e9afc4f586f06d8a4fc6b39d7a112bea"
+  },
+  "raws_jp/arc_3/arc03_ch059_jp.md": {
+   "episode": 136,
+   "titleJa": "絶望に抗う賭け",
+   "sha256": "9fd3b665e5aecd0d184bcc59e0f3fc5cbf781b593a62641fa0d36695fb9bdf31"
+  },
+  "raws_jp/arc_3/arc03_ch060_jp.md": {
+   "episode": 137,
+   "titleJa": "ヴィルヘルム・ヴァン・アストレア",
+   "sha256": "ce02284268d4926ee84707d2a1069157386e4a4211b4cec08d8af94f1c6c8b9a"
+  },
+  "raws_jp/arc_3/arc03_ch061_jp.md": {
+   "episode": 138,
+   "titleJa": "メイザース領への道",
+   "sha256": "becfb8ea787ddc5ceff8e6c8db54328c8e0a73593f40e4817cbfb11aaff90eb0"
+  },
+  "raws_jp/arc_3/arc03_ch062_jp.md": {
+   "episode": 139,
+   "titleJa": "過去と未来の清算",
+   "sha256": "f7e2797d345fca688cfc57a79d8e25c381db62c69fd40de3676f4103883992d2"
+  },
+  "raws_jp/arc_3/arc03_ch063_jp.md": {
+   "episode": 140,
+   "titleJa": "怠惰一閃",
+   "sha256": "d1505c4ff3257f4d851d4f8ee886d423a6293d77f8d6ff0ce1ad24ade1b232ce"
+  },
+  "raws_jp/arc_3/arc03_ch064_jp.md": {
+   "episode": 141,
+   "titleJa": "魔女教狩りの顛末",
+   "sha256": "5f1cf176ff63a30c85d578b6c9b5dc77f1c34b7c01be559b723b33851984c4e6"
+  },
+  "raws_jp/arc_3/arc03_ch065_jp.md": {
+   "episode": 142,
+   "titleJa": "怠惰の結果",
+   "sha256": "98445e5f21bb638e43f97584c1748c61220549bbebc7562ed95a8238a796a257"
+  },
+  "raws_jp/arc_3/arc03_ch066_jp.md": {
+   "episode": 143,
+   "titleJa": "――戦え",
+   "sha256": "df4826e4eb1cf962ee3eb29c428d6d5d311b9de47ea58a02826bb6bc67a87bba"
+  },
+  "raws_jp/arc_3/arc03_ch067_jp.md": {
+   "episode": 144,
+   "titleJa": "精霊騎士",
+   "sha256": "20b441bb70649b9786a431126c27ae9dad56faef46b0fab7e3e7b0b35b88ed9e"
+  },
+  "raws_jp/arc_3/arc03_ch068_jp.md": {
+   "episode": 145,
+   "titleJa": "怠惰捕縛戦線",
+   "sha256": "e7002a2f395ba18bb0b6433a6b23e587f1e880d6642e7d1b1dc6e435700b5aff"
+  },
+  "raws_jp/arc_3/arc03_ch069_jp.md": {
+   "episode": 146,
+   "titleJa": "日々の欠片",
+   "sha256": "f4726b897e4371b4acbe71f467485ceee5bbe607b8d20f2e3c58e19d5bb8a8cc"
+  },
+  "raws_jp/arc_3/arc03_ch070_jp.md": {
+   "episode": 147,
+   "titleJa": "帰ってきた意味",
+   "sha256": "b66ec57f93e1c066e74c17e6a36a96fb546315e4125001b5e02a9a356a556b57"
+  },
+  "raws_jp/arc_3/arc03_ch071_jp.md": {
+   "episode": 148,
+   "titleJa": "禁書庫の少女",
+   "sha256": "2648145b4e0ce0a1ec0365e5ce1afe3154def2bfece5b26bcb819b2d10a946ce"
+  },
+  "raws_jp/arc_3/arc03_ch072_jp.md": {
+   "episode": 149,
+   "titleJa": "無理解と理解",
+   "sha256": "e5a35a0c04b8176ab93164198ed019509355690443b0b61a1e7b83eba19ea738"
+  },
+  "raws_jp/arc_3/arc03_ch073_jp.md": {
+   "episode": 150,
+   "titleJa": "悪辣なる怠惰",
+   "sha256": "bb6a737492d4be39b299a7d43ad472167168096d869708e654d8adf3f8578cff"
+  },
+  "raws_jp/arc_3/arc03_ch074_jp.md": {
+   "episode": 151,
+   "titleJa": "契約の履行",
+   "sha256": "88771f97fc093c55a79bb6c6534549f63bf83c6d984da6895d24a87063e3d661"
+  },
+  "raws_jp/arc_3/arc03_ch075_jp.md": {
+   "episode": 152,
+   "titleJa": "再会×先送り×逆転の目",
+   "sha256": "8665b37e7e1b619fd124c97b28e8decc1039b7bd69eee8afe1fc92deec376f81"
+  },
+  "raws_jp/arc_3/arc03_ch076_jp.md": {
+   "episode": 153,
+   "titleJa": "舞台裏×悪巧み×指切り",
+   "sha256": "e865a2ae86083cbd9625fcb503dff6cf5dd5c2592bd062a8b6851894d8f27f34"
+  },
+  "raws_jp/arc_3/arc03_ch077_jp.md": {
+   "episode": 154,
+   "titleJa": "捕虜交渉と再会",
+   "sha256": "d8f5d58035f967891b3f5916290c9d5e0f53aa0e15a3f94e90e8899fe062552b"
+  },
+  "raws_jp/arc_3/arc03_ch078_jp.md": {
+   "episode": 155,
+   "titleJa": "狂人と狂言回し",
+   "sha256": "d10248259801da75420d89c10248c630467962841e6d9b74c86a68a7db0d2c2e"
+  },
+  "raws_jp/arc_3/arc03_ch079_jp.md": {
+   "episode": 156,
+   "titleJa": "自称騎士と最優の騎士",
+   "sha256": "e0bb8653febac9e0c0c483c7b69d5afdcf9aed26b5e999a82fc960e08a617ebf"
+  },
+  "raws_jp/arc_3/arc03_ch080_jp.md": {
+   "episode": 157,
+   "titleJa": "怠惰の終焉",
+   "sha256": "a7edfbbeb2f76b7741d6480ef1bb99be6110062ff88b36043276cb1a50391a03"
+  },
+  "raws_jp/arc_3/arc03_ch081_jp.md": {
+   "episode": 158,
+   "titleJa": "追跡",
+   "sha256": "d0595c1ee70777b82be802359aa96bc71283db4324dd185186ba8e451f009f4a"
+  },
+  "raws_jp/arc_3/arc03_ch082_jp.md": {
+   "episode": 159,
+   "titleJa": "愛という福音",
+   "sha256": "2ce424d29c4cd63721c32bad9b292590f1f87e8b4913d63752409540e45680b4"
+  },
+  "raws_jp/arc_3/arc03_ch083_jp.md": {
+   "episode": 160,
+   "titleJa": "答え合わせ",
+   "sha256": "84c019f2da3a0b28e5dcbee9556e0abccdef54a163ed1187224ace0056889bf3"
+  },
+  "raws_jp/arc_3/arc03_ch084_jp.md": {
+   "episode": 161,
+   "titleJa": "ただそれだけの物語",
+   "sha256": "5175a5c8eb1281eb3eb33d9f2025e35bbb33e94ae2048b9b685a4d81c339be53"
+  },
+  "raws_jp/arc_3/extras/arc03_ext01_makuai_jp.md": {
+   "episode": 102,
+   "titleJa": "騎士たちの思惑",
+   "sha256": "17d279e5be729f0a466692b5a530890b69849023fb1fd0c81fbbb31b62ec6a73"
+  },
+  "raws_jp/arc_3/extras/arc03_ext02_makuai_jp.md": {
+   "episode": 162,
+   "titleJa": "竜車での一幕",
+   "sha256": "c9a80ad531e7b18b6168f7f1c472293b7e568a7b27145efd700a70609e0be8d4"
+  },
+  "raws_jp/arc_3/extras/arc03_ext03_makuai_jp.md": {
+   "episode": 164,
+   "titleJa": "イタダキマス",
+   "sha256": "a37e10eb5f7add16a1bec34904cbb310d2836f6fad36274fb96a7638f96792a6"
+  },
+  "raws_jp/arc_3/extras/arc03_ext04_makuai_jp.md": {
+   "episode": 165,
+   "titleJa": "それぞれの、誓い",
+   "sha256": "332d839c4fe6ef3d57d5f215dc0816d55062a6b9a0943c37ec93b80f437d4c11"
+  },
+  "raws_jp/arc_3/extras/arc03_ext05_bangaihen_jp.md": {
+   "episode": 166,
+   "titleJa": "王様",
+   "sha256": "9dbdb3aea768a7a89d4c891c750c2dd01c3501824f87f859b4f12a3ac878882f"
+  },
+  "raws_jp/arc_4/arc04_ch001_jp.md": {
+   "episode": 167,
+   "titleJa": "帰り着いた場所で",
+   "sha256": "14d7b0d9355661eee9418ef7067c62b1c1c642217a6dd020c555b8caf365f65f"
+  },
+  "raws_jp/arc_4/arc04_ch002_jp.md": {
+   "episode": 168,
+   "titleJa": "罵倒と感謝",
+   "sha256": "11abe9d6c1db6e829bb34ec03fb0c58e7899834bf1ac20302b5934963779b81a"
+  },
+  "raws_jp/arc_4/arc04_ch003_jp.md": {
+   "episode": 169,
+   "titleJa": "再会とすれ違い",
+   "sha256": "182f0c32769a2a6ecfe55d96e7a100c926f0858f49d1d81fdd44f1a8c9832503"
+  },
+  "raws_jp/arc_4/arc04_ch004_jp.md": {
+   "episode": 170,
+   "titleJa": "次なる場所",
+   "sha256": "556ac2390e3787cdf76514b86129b029e983a0f393fc37aabb767c258397d704"
+  },
+  "raws_jp/arc_4/arc04_ch005_jp.md": {
+   "episode": 171,
+   "titleJa": "エミリア派",
+   "sha256": "c22bebc2a1d4e4b7d5dae4b997645663fcfaffd12f321f257889d98658badd8d"
+  },
+  "raws_jp/arc_4/arc04_ch006_jp.md": {
+   "episode": 172,
+   "titleJa": "聖域への道中",
+   "sha256": "0e9e1e88e5ccaa2a4004b3a1fdacc2bd01a9c37bc6d89d9c89f04eac74646b3b"
+  },
+  "raws_jp/arc_4/arc04_ch007_jp.md": {
+   "episode": 173,
+   "titleJa": "実験場",
+   "sha256": "4e20c3f0c199ada30014cdccb74e94c6926d1f094331f1389164cb64d4f770fc"
+  },
+  "raws_jp/arc_4/arc04_ch008_jp.md": {
+   "episode": 174,
+   "titleJa": "待ちかねた再会",
+   "sha256": "4b3974e53a1fa070001aab7355ec949bb9df5013e9dade9a56b7bd583fdb55d1"
+  },
+  "raws_jp/arc_4/arc04_ch009_jp.md": {
+   "episode": 175,
+   "titleJa": "墓所",
+   "sha256": "7ccead549b918ab7ebb443c354c5af5dba54c749dd8cde0d393548acbdc2542a"
+  },
+  "raws_jp/arc_4/arc04_ch010_jp.md": {
+   "episode": 176,
+   "titleJa": "知識欲の権化",
+   "sha256": "c7a5b1c53422c0e5b91bbe0be3df34477dd30cc5fc7882c4ae8beea196a31f3a"
+  },
+  "raws_jp/arc_4/arc04_ch011_jp.md": {
+   "episode": 177,
+   "titleJa": "傲慢で怠惰な憤怒",
+   "sha256": "b3713d5664f012913db03ba5179f47d720b6775b3327eb3ebd0ba56d17421b7a"
+  },
+  "raws_jp/arc_4/arc04_ch012_jp.md": {
+   "episode": 178,
+   "titleJa": "お茶会の土産",
+   "sha256": "e3e7ad7299f2572ecf30adffd179e086689778cf9879b394e2e8c17f631b257b"
+  },
+  "raws_jp/arc_4/arc04_ch013_jp.md": {
+   "episode": 179,
+   "titleJa": "ロズワールの思惑",
+   "sha256": "ec05d7f6e6d1913d265a9c521c6a0d75e0cbe2966d100b3ede7ddfc04fae9239"
+  },
+  "raws_jp/arc_4/arc04_ch014_jp.md": {
+   "episode": 180,
+   "titleJa": "質疑応答",
+   "sha256": "66e6fa170701f82ecf1163a2e0d026f655e600c009aca6dc0ebd3e8ff465a934"
+  },
+  "raws_jp/arc_4/arc04_ch015_jp.md": {
+   "episode": 181,
+   "titleJa": "資格と試練",
+   "sha256": "87bf02388e79a3f1ee1159a1aa6d0970c685ae5ca2712424c0943ebe0e93e94c"
+  },
+  "raws_jp/arc_4/arc04_ch016_jp.md": {
+   "episode": 182,
+   "titleJa": "菜月家の朝",
+   "sha256": "0934f91e13cc4fa5ba3935256b369ccf48e84ec386e0c10bed4a8dfb2edae22e"
+  },
+  "raws_jp/arc_4/arc04_ch017_jp.md": {
+   "episode": 183,
+   "titleJa": "コイバナ",
+   "sha256": "a6eb1661db12af409429b0f8234c39a2e604bf495e9f71e22de68e715bb54c7c"
+  },
+  "raws_jp/arc_4/arc04_ch018_jp.md": {
+   "episode": 184,
+   "titleJa": "親子",
+   "sha256": "8aed5154b8f97ce2d6e48028974a4a9f93277d3eb1b1242e7b42463aa60a0d64"
+  },
+  "raws_jp/arc_4/arc04_ch019_jp.md": {
+   "episode": 185,
+   "titleJa": "宿題",
+   "sha256": "c528f597194199546901d286dbbe3a0671f46bb6f3dd6891ac3888119147f192"
+  },
+  "raws_jp/arc_4/arc04_ch020_jp.md": {
+   "episode": 186,
+   "titleJa": "試験結果",
+   "sha256": "07afc6abf9b040f3e83d390b5cad52fa1842e8ae18efc10bcc1dfbc9847959b0"
+  },
+  "raws_jp/arc_4/arc04_ch021_jp.md": {
+   "episode": 187,
+   "titleJa": "決意新たに",
+   "sha256": "644a1ddd92858fbb36d424e86807ac22d18f93d7a00873de6b1991c5c93906eb"
+  },
+  "raws_jp/arc_4/arc04_ch022_jp.md": {
+   "episode": 188,
+   "titleJa": "弱さ",
+   "sha256": "4485af6b1a5e73b79e424c6885e280100228051d6fdfce23c90de8b722177be1"
+  },
+  "raws_jp/arc_4/arc04_ch023_jp.md": {
+   "episode": 189,
+   "titleJa": "踏み出した一歩",
+   "sha256": "ce532f814f401acafc634fa01688383f905abfaccdbeadee6457c91bcc49c65c"
+  },
+  "raws_jp/arc_4/arc04_ch024_jp.md": {
+   "episode": 190,
+   "titleJa": "待った",
+   "sha256": "f202ecc35ccf58a3583f5ed07ef4bd4bfb438615a4d7a500ab5f02476bb3eb97"
+  },
+  "raws_jp/arc_4/arc04_ch025_jp.md": {
+   "episode": 191,
+   "titleJa": "氷の森",
+   "sha256": "8fe80b09e615a4a0b7b83c315822646d12a6138837d4afdc0adaba889eb35812"
+  },
+  "raws_jp/arc_4/arc04_ch026_jp.md": {
+   "episode": 192,
+   "titleJa": "ふんづまり",
+   "sha256": "ee18752f6945484feeb6773fe1c74376010a3b75120d12fbe6b945c51f708900"
+  },
+  "raws_jp/arc_4/arc04_ch027_jp.md": {
+   "episode": 193,
+   "titleJa": "囁き",
+   "sha256": "d2ca45f13c5fe2e3c6cf21abe8d7530f9dd0f2f703a4510c5ee0f7b81a4283fd"
+  },
+  "raws_jp/arc_4/arc04_ch028_jp.md": {
+   "episode": 194,
+   "titleJa": "茶飲み話",
+   "sha256": "129cd4b3782fb5285fbeea40aafa83c03a41cacc8f718a7f7b2604739ea4c9e4"
+  },
+  "raws_jp/arc_4/arc04_ch029_jp.md": {
+   "episode": 195,
+   "titleJa": "雑食系男子",
+   "sha256": "6561a9b34ab4cb65010384b5b8bbf77d834ac3b8a53c2f0382779625154943bd"
+  },
+  "raws_jp/arc_4/arc04_ch030_jp.md": {
+   "episode": 196,
+   "titleJa": "帰路の違和感",
+   "sha256": "823bed344afaa0006e591ec0e8b0a38ffae99440135afd2f65b9cb61cc337921"
+  },
+  "raws_jp/arc_4/arc04_ch031_jp.md": {
+   "episode": 197,
+   "titleJa": "メイド・メイド・メイド",
+   "sha256": "f989cd60e2dd3d03266e9108be326eb65a6e07a95877226b23d485e907a1429d"
+  },
+  "raws_jp/arc_4/arc04_ch032_jp.md": {
+   "episode": 198,
+   "titleJa": "1/4",
+   "sha256": "236285218e42aad197db6666945a84621260c5e46c7e1fad5121f1c5dcd97847"
+  },
+  "raws_jp/arc_4/arc04_ch033_jp.md": {
+   "episode": 199,
+   "titleJa": "風の抜ける道",
+   "sha256": "610b1bc1152deb84625b788e2235be4aa5773e2e742bd6ac490f8145d43e8414"
+  },
+  "raws_jp/arc_4/arc04_ch034_jp.md": {
+   "episode": 200,
+   "titleJa": "終わる世界",
+   "sha256": "2d09cc6dc8cb4e73927960ac76ce32b0cd0549b41f94f7ac65ec176d2b9b6696"
+  },
+  "raws_jp/arc_4/arc04_ch035_jp.md": {
+   "episode": 201,
+   "titleJa": "少女の福音",
+   "sha256": "de4edd91f133ff8adee6228ae67502af6bd51a064bb21d06cf88313ecb35fd15"
+  },
+  "raws_jp/arc_4/arc04_ch036_jp.md": {
+   "episode": 202,
+   "titleJa": "無理解の果てに",
+   "sha256": "26bd5a71aacd667e79d354eb47e82938f59b96cb135fa10406c5c09a4c922eef"
+  },
+  "raws_jp/arc_4/arc04_ch037_jp.md": {
+   "episode": 203,
+   "titleJa": "はじめてのさつい",
+   "sha256": "7d00166c48016c63af94280b03dce01714ff67f7542860393d2631199105f4e4"
+  },
+  "raws_jp/arc_4/arc04_ch038_jp.md": {
+   "episode": 204,
+   "titleJa": "芋虫",
+   "sha256": "255ef6308f71115f78a664ae07ab4f6cb8472e126d68bfbb2face20e2a9b29b9"
+  },
+  "raws_jp/arc_4/arc04_ch039_jp.md": {
+   "episode": 205,
+   "titleJa": "ユージン",
+   "sha256": "2623d68fa438b7f0b635e2463e6c2eb0c01ff7e563cb94f9e6637bfc21d8c23c"
+  },
+  "raws_jp/arc_4/arc04_ch040_jp.md": {
+   "episode": 206,
+   "titleJa": "協力者",
+   "sha256": "d60f085077906a9b9d4029bd2a10943c391027c0e59cff6e3be8d2b9f7e145ce"
+  },
+  "raws_jp/arc_4/arc04_ch041_jp.md": {
+   "episode": 207,
+   "titleJa": "虎",
+   "sha256": "0cb65905956e5d12988d173aa38c45c3dd5d880fb8fe25ac609fa6f6118d06d4"
+  },
+  "raws_jp/arc_4/arc04_ch042_jp.md": {
+   "episode": 208,
+   "titleJa": "命の価値",
+   "sha256": "e5e9f9267f86af9fc885ca7a97efcfd7937491abd393b282f440672f21e51c33"
+  },
+  "raws_jp/arc_4/arc04_ch043_jp.md": {
+   "episode": 209,
+   "titleJa": "そして誰も――",
+   "sha256": "3ff9374a6c065f89bbce98cad517102fc03e816bca1f487150522d38807e68a1"
+  },
+  "raws_jp/arc_4/arc04_ch044_jp.md": {
+   "episode": 210,
+   "titleJa": "禁忌",
+   "sha256": "f8592d05756c05624cba1c351e2f777b4081b8ec78ed0b5d35f32813bf90c1e1"
+  },
+  "raws_jp/arc_4/arc04_ch045_jp.md": {
+   "episode": 211,
+   "titleJa": "茶会の条件",
+   "sha256": "1885c83dd80989b4e4c6e1f30a27fe95fc1885edf53a303e041f38eb86e31947"
+  },
+  "raws_jp/arc_4/arc04_ch046_jp.md": {
+   "episode": 212,
+   "titleJa": "蝗害",
+   "sha256": "262be0de6fcc740da0668653abfa5ad1af9ac4795c820518e2d6b3d792a32ec5"
+  },
+  "raws_jp/arc_4/arc04_ch047_jp.md": {
+   "episode": 213,
+   "titleJa": "相性の悪い相手",
+   "sha256": "be9f2c4a6718a6a04127e4ab56bcac57d92060215d8279ef460622e60647503b"
+  },
+  "raws_jp/arc_4/arc04_ch048_jp.md": {
+   "episode": 214,
+   "titleJa": "茶会の対価",
+   "sha256": "1869262b384dad379c0cb92cdc78aa4c5b64e5133ca4e59602c585c0a3ac8597"
+  },
+  "raws_jp/arc_4/arc04_ch049_jp.md": {
+   "episode": 215,
+   "titleJa": "らぶらぶらぶらぶらぶらぶゆー",
+   "sha256": "353ade275ccfd9ed5ad331effc0691e337a31ea2d18701820a4f3e9765017091"
+  },
+  "raws_jp/arc_4/arc04_ch050_jp.md": {
+   "episode": 216,
+   "titleJa": "遠い雄叫び",
+   "sha256": "ed2d75fb3f9ea2faa27a1c8b841674c2391f01e2f4040fe74c5f71e4d0e56c2e"
+  },
+  "raws_jp/arc_4/arc04_ch051_jp.md": {
+   "episode": 217,
+   "titleJa": "らぶらぶらぶらぶらぶらぶらぶらぶらぶらぶらぶらぶらぶらぶみー",
+   "sha256": "e474271d794611dafb8f1ce47d0586ac7f6510efe0e35e140c4ff296c585cd63"
+  },
+  "raws_jp/arc_4/arc04_ch052_jp.md": {
+   "episode": 218,
+   "titleJa": "些細な変化",
+   "sha256": "c938aba5ca0a07d3b7657781ea7a048cb7e926dd055e64a7cab2506a9495b5f2"
+  },
+  "raws_jp/arc_4/arc04_ch053_jp.md": {
+   "episode": 219,
+   "titleJa": "重なる問いかけ",
+   "sha256": "1d06414ef53f0746647960a51f8c1c49039e52368a1bf2f3ef855a4c14f0e8f1"
+  },
+  "raws_jp/arc_4/arc04_ch054_jp.md": {
+   "episode": 220,
+   "titleJa": "地獄なら知っている",
+   "sha256": "3d2aaf0b404c1cfd93e7a3480a510702f404ff0065d453b7cb225bf64a3f8e46"
+  },
+  "raws_jp/arc_4/arc04_ch055_jp.md": {
+   "episode": 221,
+   "titleJa": "クリスタルの少女",
+   "sha256": "bd640c218e80181eca3951243af39d5fd474dfc9649e01ad0f2b4877ef0e37a0"
+  },
+  "raws_jp/arc_4/arc04_ch056_jp.md": {
+   "episode": 222,
+   "titleJa": "聖域の存在理由",
+   "sha256": "c3bab6195d131e00cec3d80c5bbcb32be0af5a0e826e520c231a0b04d3cb057f"
+  },
+  "raws_jp/arc_4/arc04_ch057_jp.md": {
+   "episode": 223,
+   "titleJa": "不老不死の実験",
+   "sha256": "90db7cfe65143f2f3ec8621875e2f56728b6dcea589c5483ae175497ad7fd98b"
+  },
+  "raws_jp/arc_4/arc04_ch058_jp.md": {
+   "episode": 224,
+   "titleJa": "婆ちゃん",
+   "sha256": "4e90f9b9c9307c47e4943e0dd6ebb2525170f26f264c21c165883873355a5006"
+  },
+  "raws_jp/arc_4/arc04_ch059_jp.md": {
+   "episode": 225,
+   "titleJa": "甘い焼き菓子と甘くないお話",
+   "sha256": "11721e79f14b432a01615fbcffa18d3f2c7c98c639bd7f774e102313c02d8c35"
+  },
+  "raws_jp/arc_4/arc04_ch060_jp.md": {
+   "episode": 226,
+   "titleJa": "終わりの終わりのお話",
+   "sha256": "c57f9bdc11fa5c5eff0e7b017bd5d5ec228fc943dc24da75f723ef0d1e2864aa"
+  },
+  "raws_jp/arc_4/arc04_ch061_jp.md": {
+   "episode": 227,
+   "titleJa": "四百年前からの叫び",
+   "sha256": "77c129805048079e763588294b60364200bf22a3cbfd5b3002f199f0dfd3c3d6"
+  },
+  "raws_jp/arc_4/arc04_ch062_jp.md": {
+   "episode": 228,
+   "titleJa": "ロズワール邸の惨劇",
+   "sha256": "ec0f841308d6630d4d60470f06b663721d2816bc2b00fd3da76e0e0f9c1bfa72"
+  },
+  "raws_jp/arc_4/arc04_ch063_jp.md": {
+   "episode": 229,
+   "titleJa": "死の共感",
+   "sha256": "0c57cc7926e3db256253600449b950ab92fe511636e7dcd1f66156e753f5f45d"
+  },
+  "raws_jp/arc_4/arc04_ch064_jp.md": {
+   "episode": 230,
+   "titleJa": "欠け落ちていく世界",
+   "sha256": "5b2e167472b5b4ba94780b3170c65722d2b29625e6e046155967e0b1136c264a"
+  },
+  "raws_jp/arc_4/arc04_ch065_jp.md": {
+   "episode": 231,
+   "titleJa": "雪の中の熱情",
+   "sha256": "c0265cf4a8657160f3185e5d13bb0fecca9e73803131d564b776ea2b53b64d4a"
+  },
+  "raws_jp/arc_4/arc04_ch066_jp.md": {
+   "episode": 232,
+   "titleJa": "赤い雪景色",
+   "sha256": "ef9d9839f85529ae4becb635feb20e2696240e400266eec8c8af30ac87aea2f5"
+  },
+  "raws_jp/arc_4/arc04_ch067_jp.md": {
+   "episode": 233,
+   "titleJa": "魔人",
+   "sha256": "ed6a286ff30b73bd902dc4953ddd62150cf61bb1af4bd1ed08233ccb78c001d7"
+  },
+  "raws_jp/arc_4/arc04_ch068_jp.md": {
+   "episode": 234,
+   "titleJa": "死の味",
+   "sha256": "6a7e589cc120bc399cc8fee9aa68899608fa5622bfd9152fa1b915335be88491"
+  },
+  "raws_jp/arc_4/arc04_ch069_jp.md": {
+   "episode": 235,
+   "titleJa": "うそつき",
+   "sha256": "a16eefd1a87681806740ed7c490be82c266cfb318d37c71dac3612841c667945"
+  },
+  "raws_jp/arc_4/arc04_ch070_jp.md": {
+   "episode": 236,
+   "titleJa": "地獄のその先",
+   "sha256": "481870cb9008f57d97ddc949691c032cbe3cb04ef4df8eb29e29247f34b9f8ed"
+  },
+  "raws_jp/arc_4/arc04_ch071_jp.md": {
+   "episode": 237,
+   "titleJa": "えんでぃんぐりすと",
+   "sha256": "eb76a0b515438f04a6550b63946f859186c74e0c04644c67d1afd911ca075220"
+  },
+  "raws_jp/arc_4/arc04_ch072_jp.md": {
+   "episode": 239,
+   "titleJa": "ＢＡＤＥＮＤ１、５、１１",
+   "sha256": "13b0c17f2eb34e81c2e3f46223f9188535e7f54ccb0c6970b61b8d20cf00d3e6"
+  },
+  "raws_jp/arc_4/arc04_ch073_jp.md": {
+   "episode": 240,
+   "titleJa": "弱さの在処",
+   "sha256": "e8b784f78209c7b24e8ed83d8f05ee5f35d8f3c7756d9214848c2115618b8edb"
+  },
+  "raws_jp/arc_4/arc04_ch074_jp.md": {
+   "episode": 241,
+   "titleJa": "魔女の企みと提案",
+   "sha256": "d6c7075af65709c516dc783e84fc2f7040788713f776f39b8a66d87abd46477e"
+  },
+  "raws_jp/arc_4/arc04_ch075_jp.md": {
+   "episode": 242,
+   "titleJa": "その人",
+   "sha256": "3ea3c0a9848fc595228e7342e1cd61483acd2c65040b02809f0272248850e614"
+  },
+  "raws_jp/arc_4/arc04_ch076_jp.md": {
+   "episode": 243,
+   "titleJa": "≠サテラ",
+   "sha256": "2c132e603c1dc5df195246c45f6035f4d5ddf66ad56c69c39c86ae7a465b885d"
+  },
+  "raws_jp/arc_4/arc04_ch077_jp.md": {
+   "episode": 244,
+   "titleJa": "一人ぼっちの……",
+   "sha256": "beff20e6745998dc9391ee3cc06c37994c0c7c3c46f07d96552849e21c00d3b5"
+  },
+  "raws_jp/arc_4/arc04_ch078_jp.md": {
+   "episode": 245,
+   "titleJa": "泣きたくなる音",
+   "sha256": "bcc08f496c3617e24490994859e3243a0b72dc0d18613c1b4de2d6f42645a81f"
+  },
+  "raws_jp/arc_4/arc04_ch079_jp.md": {
+   "episode": 246,
+   "titleJa": "夢の終わり",
+   "sha256": "e99cce1090fc37948e46f02cba689e218700721f2c22a4cc6ce328dafa84afd2"
+  },
+  "raws_jp/arc_4/arc04_ch080_jp.md": {
+   "episode": 248,
+   "titleJa": "ざらついた舌",
+   "sha256": "3963f9c64bd5206ec583582365e1a29feccd17b6f4d2e90759ec9f90d0e57aa0"
+  },
+  "raws_jp/arc_4/arc04_ch081_jp.md": {
+   "episode": 249,
+   "titleJa": "光明",
+   "sha256": "7ecf00f387adf789598eeb635b123306b3e32bad6ebb80c3f7a3c2216e372bfd"
+  },
+  "raws_jp/arc_4/arc04_ch082_jp.md": {
+   "episode": 250,
+   "titleJa": "騙し合い",
+   "sha256": "4bfef53a6def229d705e0ecb918a58ae791109652e859aa52696d0027e6587e5"
+  },
+  "raws_jp/arc_4/arc04_ch083_jp.md": {
+   "episode": 251,
+   "titleJa": "互いの告白",
+   "sha256": "3d3da55a828df3a9a4a604488d69a8ad3d3eaac73f6d2429ec3da09275ef7c27"
+  },
+  "raws_jp/arc_4/arc04_ch084_jp.md": {
+   "episode": 252,
+   "titleJa": "否定×否定×否定",
+   "sha256": "d3d8a3ec8252839564106e89499be1d9f14e28aac1732ab71fa1a4caf9ae74c1"
+  },
+  "raws_jp/arc_4/arc04_ch085_jp.md": {
+   "episode": 253,
+   "titleJa": "言葉で、気持ちで、拳で",
+   "sha256": "60b70d1435aa826cb12bbdfd88252a1b6bf53bab683c0324a606cecb82d4df56"
+  },
+  "raws_jp/arc_4/arc04_ch086_jp.md": {
+   "episode": 254,
+   "titleJa": "勝算度外視",
+   "sha256": "cb44dde0cfa76a3a235691d96af588bd30f548d3efcc5e03c09910e1a071feb7"
+  },
+  "raws_jp/arc_4/arc04_ch087_jp.md": {
+   "episode": 255,
+   "titleJa": "鬼は外、道化二人は内",
+   "sha256": "db8aca3b4fe66e811064f66bb20b1b1a177acbd689ea304bde3e6715dc2b82e8"
+  },
+  "raws_jp/arc_4/arc04_ch088_jp.md": {
+   "episode": 256,
+   "titleJa": "ガーフィールの思惑",
+   "sha256": "cf8a40fb42c52498194fbbfae7b2b1a21c3c70421ed1378b96e42bcf4ec48dba"
+  },
+  "raws_jp/arc_4/arc04_ch089_jp.md": {
+   "episode": 257,
+   "titleJa": "雪の記憶",
+   "sha256": "34d98eddcce008333631d5e7f88a79051cac9eaf3993093202855fbecc442993"
+  },
+  "raws_jp/arc_4/arc04_ch090_jp.md": {
+   "episode": 258,
+   "titleJa": "――ごめんなさい",
+   "sha256": "184d698f6f1f93eaa356e0138bd5803e7af22e36b6a47851462c2599f71e5397"
+  },
+  "raws_jp/arc_4/arc04_ch091_jp.md": {
+   "episode": 259,
+   "titleJa": "偽りの眠り",
+   "sha256": "9e1d666e2e13e6299d92e9da730a1fbfbb4475643a107acc93365dd76a4e737b"
+  },
+  "raws_jp/arc_4/arc04_ch092_jp.md": {
+   "episode": 260,
+   "titleJa": "嘘",
+   "sha256": "7e2552bf979e6c59b5f57a38a3fe9d86a13b72cc7c685ddde5fdcfb79e09d9b0"
+  },
+  "raws_jp/arc_4/arc04_ch093_jp.md": {
+   "episode": 261,
+   "titleJa": "互いの提案",
+   "sha256": "e4e6d4deb0803c7792c8bd7818652fb3db1aeb6dc0b587b5d4b174567531dc78"
+  },
+  "raws_jp/arc_4/arc04_ch094_jp.md": {
+   "episode": 262,
+   "titleJa": "おいてけぼり",
+   "sha256": "2b198e5fc2313af33fea78c264b658d2ad207f0a48723ec6985fe67cc7c2f0db"
+  },
+  "raws_jp/arc_4/arc04_ch095_jp.md": {
+   "episode": 263,
+   "titleJa": "しぐま",
+   "sha256": "777d77c101a04e7f793fc20908072b29307d7251c437b82ecfbc044e2bbd87ba"
+  },
+  "raws_jp/arc_4/arc04_ch096_jp.md": {
+   "episode": 264,
+   "titleJa": "唇には紅を引いて",
+   "sha256": "7dbb811bac29e5c1b0833e78cbfbf2119ee01162da7f3874b290e10fcaccbc03"
+  },
+  "raws_jp/arc_4/arc04_ch097_jp.md": {
+   "episode": 265,
+   "titleJa": "朝を前に",
+   "sha256": "8664c3081f9e44e88fd7bd307a17e10ab8266437283ef378e5a8cbf7d6f66cae"
+  },
+  "raws_jp/arc_4/arc04_ch098_jp.md": {
+   "episode": 266,
+   "titleJa": "温もりの消えたベッド",
+   "sha256": "bc020db2d9cab6edb0c8c6c4ac8301b2762a106e91d0f0cadc37806d031ee8fc"
+  },
+  "raws_jp/arc_4/arc04_ch099_jp.md": {
+   "episode": 267,
+   "titleJa": "閉じた場所でひとり",
+   "sha256": "cdcc154b972efc50be082cafdcd31eb48f57121bd8c8c91c86a7cc2b73f4ccb4"
+  },
+  "raws_jp/arc_4/arc04_ch100_jp.md": {
+   "episode": 268,
+   "titleJa": "思い出は埃に埋もれて",
+   "sha256": "fcd4b3d4fcc1a809daf053f907209d2bede1d35aa69c1a2b3123794fe18dcd8d"
+  },
+  "raws_jp/arc_4/arc04_ch101_jp.md": {
+   "episode": 270,
+   "titleJa": "θその１",
+   "sha256": "18f8d355c4076ad64c8af064a191c135cd2f523b82fca9226f68d36a069aa1bd"
+  },
+  "raws_jp/arc_4/arc04_ch102_jp.md": {
+   "episode": 271,
+   "titleJa": "記憶にない思い出",
+   "sha256": "14dbbdcd3e5bd9b2485611b99d7c80b6e324c77ee807183c145904a24feb5957"
+  },
+  "raws_jp/arc_4/arc04_ch103_jp.md": {
+   "episode": 272,
+   "titleJa": "聖域の始まりと、崩壊の始まり",
+   "sha256": "39d9859677aa049e3f233a0f1aef6e6aef92766250599b865f040becd503b257"
+  },
+  "raws_jp/arc_4/arc04_ch104_jp.md": {
+   "episode": 273,
+   "titleJa": "θその２",
+   "sha256": "102c371a96b57caf4c317b086a09001dacea8bf4c739dd1f8e76d82ef58726de"
+  },
+  "raws_jp/arc_4/arc04_ch105_jp.md": {
+   "episode": 274,
+   "titleJa": "行商人の罠",
+   "sha256": "9d19771edff60c95bc567c8c7e2bebf8afc0f7b24450f61701f6e46648399538"
+  },
+  "raws_jp/arc_4/arc04_ch106_jp.md": {
+   "episode": 275,
+   "titleJa": "オットー・スーウェン",
+   "sha256": "7ff20fed866423b302b1bf72fbc73a53e8280e56c84e188e05d12e9ec7abc8db"
+  },
+  "raws_jp/arc_4/arc04_ch107_jp.md": {
+   "episode": 276,
+   "titleJa": "最後の罠と",
+   "sha256": "ecabfcc896f4602a18608774b352edee3ea7099c4bfb8405274de4c8aaa8a473"
+  },
+  "raws_jp/arc_4/arc04_ch108_jp.md": {
+   "episode": 277,
+   "titleJa": "タイミングのいいだけの男",
+   "sha256": "70fefc58375ad4106c677f77c686a2baadde40fc208dc539779b5490cc297375"
+  },
+  "raws_jp/arc_4/arc04_ch109_jp.md": {
+   "episode": 278,
+   "titleJa": "誤った選択",
+   "sha256": "cd9c8f91f7d43bc0e9df73a3de991c1daa2e4818a9ae47ba5a8ca9a8f824f45c"
+  },
+  "raws_jp/arc_4/arc04_ch110_jp.md": {
+   "episode": 279,
+   "titleJa": "信じる理由",
+   "sha256": "44cb8d7b79f528ce55905bffb5f8020a3394daab92c974a745534afff893dccb"
+  },
+  "raws_jp/arc_4/arc04_ch111_jp.md": {
+   "episode": 280,
+   "titleJa": "ガーフィールの結界",
+   "sha256": "a5071627d14cce2bbc532fb9a333c2a6d8c316d27ce96d4bb2bb488148fbd3a3"
+  },
+  "raws_jp/arc_4/arc04_ch112_jp.md": {
+   "episode": 281,
+   "titleJa": "弱さを拒む本能",
+   "sha256": "54f45446aae1213a18c566d22cafb7835059107af4d8bb01eb61eb6d7aab9a55"
+  },
+  "raws_jp/arc_4/arc04_ch113_jp.md": {
+   "episode": 282,
+   "titleJa": "クウェインの石は一人じゃ上がらない",
+   "sha256": "6e164f2dfcf60ffc6860c5250c7c07aff758e5498ee836bcb14bbc53a72a1180"
+  },
+  "raws_jp/arc_4/arc04_ch114_jp.md": {
+   "episode": 283,
+   "titleJa": "嘘を願いに",
+   "sha256": "718d180770004c9442ddf143e6708cda48dd95017a92155186dc9f49f0c62cf4"
+  },
+  "raws_jp/arc_4/arc04_ch115_jp.md": {
+   "episode": 284,
+   "titleJa": "幼馴染の女に頭が上がらない",
+   "sha256": "eb6c56a4761afa3c65ab9f77b7cb6b8ff4dd582c3296be7d3125e490bfd420bb"
+  },
+  "raws_jp/arc_4/arc04_ch116_jp.md": {
+   "episode": 285,
+   "titleJa": "祖母と、母と、姉と、孫で、息子で、弟で",
+   "sha256": "d3d257ff1ce63cc46560eabcda903ea7727b5015ab62e8c22c5c17316f25c7ca"
+  },
+  "raws_jp/arc_4/arc04_ch117_jp.md": {
+   "episode": 286,
+   "titleJa": "らぶれたー",
+   "sha256": "bc0ce41a4554b18629f26c49fc27c228ecad216bacbc0adc31c857252ca65da9"
+  },
+  "raws_jp/arc_4/arc04_ch118_jp.md": {
+   "episode": 287,
+   "titleJa": "平家星の笑った日",
+   "sha256": "76a42813584690989243fa7e8b0d68d605b2164b47d532ebecf7e5e8853ecdc8"
+  },
+  "raws_jp/arc_4/arc04_ch119_jp.md": {
+   "episode": 288,
+   "titleJa": "今も、過去も、変わらぬ愛",
+   "sha256": "ba6d04f00cbfc7f9666ff2046761d9f68160c43ee44d2163ce6bb6b24a0684f8"
+  },
+  "raws_jp/arc_4/arc04_ch120_jp.md": {
+   "episode": 289,
+   "titleJa": "エリオール大森林の永久凍土",
+   "sha256": "506d4a4e1fd13b8d1bb1637d50a7ede9607bc1c665fe220a6b40aaa74f6c4959"
+  },
+  "raws_jp/arc_4/arc04_ch121_jp.md": {
+   "episode": 290,
+   "titleJa": "助けてあげて",
+   "sha256": "119d5db104e2231dc980fef175302dc77e05ddaa9c19f20f96c24c705bea48b1"
+  },
+  "raws_jp/arc_4/arc04_ch122_jp.md": {
+   "episode": 291,
+   "titleJa": "咆哮の再会",
+   "sha256": "8d336a817cdac5eff21f438f9040b8774189f7597e49711a6be55ba81522e4e9"
+  },
+  "raws_jp/arc_4/arc04_ch123a_jp.md": {
+   "episode": 292,
+   "titleJa": "腸狩りＶＳ聖域の盾",
+   "sha256": "471d8b67c5cb8f86681966a79d6513a79c0b588ff89b3d204e420f74008af7b1"
+  },
+  "raws_jp/arc_4/arc04_ch123b_jp.md": {
+   "episode": 293,
+   "titleJa": "水面に映る幸せ",
+   "sha256": "ebfe7d4ef36643eab5c70cd1f3f5a6fdae46635e3e354da3b799adbc10019ed4"
+  },
+  "raws_jp/arc_4/arc04_ch124_jp.md": {
+   "episode": 294,
+   "titleJa": "いいから聞け、馬鹿",
+   "sha256": "7f7d9c9dcebdf4b5625dd7caeee7cbb5ecb2e099380ec64085bbf36f08e120eb"
+  },
+  "raws_jp/arc_4/arc04_ch124b_jp.md": {
+   "episode": 300,
+   "titleJa": "鏡に映るあなた",
+   "sha256": "fc8e81f79051adb4fad1091b1af13ec46c2b106de0d60c217bdc7ded3e705a8e"
+  },
+  "raws_jp/arc_4/arc04_ch125_jp.md": {
+   "episode": 295,
+   "titleJa": "ロズワール邸攻防戦",
+   "sha256": "7f49adde93a628f372564eb3be16244491982c3548bbf499a94cdbf2ba516e9a"
+  },
+  "raws_jp/arc_4/arc04_ch125b_jp.md": {
+   "episode": 301,
+   "titleJa": "復讐から始まり",
+   "sha256": "ed8e5ded31e21beae1bff9a4ad770dee920c517f28db5730beb2ba0a8442927b"
+  },
+  "raws_jp/arc_4/arc04_ch126_jp.md": {
+   "episode": 296,
+   "titleJa": "森の漆黒の王、ギルティラウの襲撃！",
+   "sha256": "1c946a6b48ac99e2cd2d4f3b68d76ed507778ea5c46ce9d3b26e3c724b9b2594"
+  },
+  "raws_jp/arc_4/arc04_ch126b_jp.md": {
+   "episode": 302,
+   "titleJa": "次はきっとお茶会を",
+   "sha256": "ca3cc64b2f2fa0ecca8d0a7b4e659074578b22821496d2d538ec95627a212f31"
+  },
+  "raws_jp/arc_4/arc04_ch127_jp.md": {
+   "episode": 297,
+   "titleJa": "ロズワール邸最後の日",
+   "sha256": "d8c26c2d7b75fe7a568a3b7a28777d0abff3da179bd36c059bbef35e84890ba1"
+  },
+  "raws_jp/arc_4/arc04_ch127b_jp.md": {
+   "episode": 303,
+   "titleJa": "もういいなんて",
+   "sha256": "923fb107dc74bc9800f86930344b9d9d8b3b85af9fb5a60e264b59d5ef84628a"
+  },
+  "raws_jp/arc_4/arc04_ch128_jp.md": {
+   "episode": 298,
+   "titleJa": "血肉と臓物まで愛して",
+   "sha256": "f8026d802499ba56dda658e359564282c59ff71e1098887c31f57a6c3208ee06"
+  },
+  "raws_jp/arc_4/arc04_ch129_jp.md": {
+   "episode": 299,
+   "titleJa": "――俺を選べ",
+   "sha256": "ace271a548bcd8f1ef028913d3378a64a1c61562288318b997c845c0529de012"
+  },
+  "raws_jp/arc_4/arc04_ch130_jp.md": {
+   "episode": 304,
+   "titleJa": "雪の顔型",
+   "sha256": "1317bfe6fbfef89503faaebf2d24d79219d26b30ef15750e2ef32edb64c962d1"
+  },
+  "raws_jp/arc_4/extras/arc04_ext01_makuai_jp.md": {
+   "episode": 238,
+   "titleJa": "茶会",
+   "sha256": "1f061a0d443fa4d478ada35586e41f747bece72d42736f346d55a95cf5db7ccb"
+  },
+  "raws_jp/arc_4/extras/arc04_ext02_makuai_jp.md": {
+   "episode": 247,
+   "titleJa": "賓客は去り",
+   "sha256": "a41d933fd41a175e57672708142ffb0e35f523c39604834c809b43682dc61051"
+  },
+  "raws_jp/arc_4/extras/arc04_ext03_makuai_jp.md": {
+   "episode": 305,
+   "titleJa": "それぞれの歩み寄り",
+   "sha256": "da21ade57e35feacfa60aeb4719b6b762e97002ca237d693e571ca24408e54c8"
+  },
+  "raws_jp/arc_4/extras/arc04_ext04_makuai_jp.md": {
+   "episode": 306,
+   "titleJa": "エミリア陣営・魔人・精霊・精霊使い",
+   "sha256": "72b76e31b7a35f55be1953c5685b3844a443b96374e2db34fede1c9a2aee32e6"
+  },
+  "raws_jp/arc_4/extras/arc04_ext05_dasoku_jp.md": {
+   "episode": 307,
+   "titleJa": "再臨",
+   "sha256": "033c1c27bbabb6d33ecc99243001ee3872c47f310a4b0ef75a6edcbab604f3d7"
+  },
+  "raws_jp/arc_5/arc05_ch001_jp.md": {
+   "episode": 317,
+   "titleJa": "始まりはいつも来訪者から",
+   "sha256": "87b2d30762d93b8c768468bb9ab4f4e7fc526e55107dc6ff718437701bc5ef02"
+  },
+  "raws_jp/arc_5/arc05_ch002_jp.md": {
+   "episode": 318,
+   "titleJa": "食わせ者の血筋",
+   "sha256": "f32e52ca6e61237cd4c3f179600abffc1c1235c973da63334f327b8c596d9a80"
+  },
+  "raws_jp/arc_5/arc05_ch003_jp.md": {
+   "episode": 319,
+   "titleJa": "それぞれの見解",
+   "sha256": "183fdbae6087bcd8f7c36433c09a7d03032f96645342a72a718a95894b34deab"
+  },
+  "raws_jp/arc_5/arc05_ch004_jp.md": {
+   "episode": 320,
+   "titleJa": "旅の途中",
+   "sha256": "a443f9e6a5744cdf56096975612360637c89f4c1fdca2f614940e9ada475fdb2"
+  },
+  "raws_jp/arc_5/arc05_ch005_jp.md": {
+   "episode": 321,
+   "titleJa": "水門都市プリステラ",
+   "sha256": "c01af9994c481b15fe2f0992724f17f2f5b2e0d01ec5e4a6793d46d3746d5832"
+  },
+  "raws_jp/arc_5/arc05_ch006_jp.md": {
+   "episode": 322,
+   "titleJa": "精霊騎士二人、強欲商人と無欲天使",
+   "sha256": "6c39009a8f3a47f45ea549ec7875f8dee33163680a0ab70b0d4a57e0fea37186"
+  },
+  "raws_jp/arc_5/arc05_ch007_jp.md": {
+   "episode": 323,
+   "titleJa": "業の深い男へ続く船旅",
+   "sha256": "9fbff225ffed3edd2991b4ecc812ca72d148d3d3d365b2440159d4a5d40db4d6"
+  },
+  "raws_jp/arc_5/arc05_ch008_jp.md": {
+   "episode": 324,
+   "titleJa": "船酔いの道連れ",
+   "sha256": "778874005739540e0207ab979566e5bc4b7f780f427d206c5e62a34fe8cef88c"
+  },
+  "raws_jp/arc_5/arc05_ch009_jp.md": {
+   "episode": 325,
+   "titleJa": "歌姫の価値",
+   "sha256": "6584d2d9b9b726522ac2842e1b736338b483ac9d60618a83ea96073eac03a432"
+  },
+  "raws_jp/arc_5/arc05_ch010_jp.md": {
+   "episode": 326,
+   "titleJa": "水の都の帰途",
+   "sha256": "96fbf660bb5226ac0da5aab3382d15afc1b899c3750fd67386fb05de31b642da"
+  },
+  "raws_jp/arc_5/arc05_ch011_jp.md": {
+   "episode": 327,
+   "titleJa": "意外な再会、来るべき再会、意図せぬ再会",
+   "sha256": "658f7c0fd5e945c9c65d6f9dee642f7d85a94e55aad504bf4d2668897e65a3bc"
+  },
+  "raws_jp/arc_5/arc05_ch012_jp.md": {
+   "episode": 328,
+   "titleJa": "お座敷のすごい空気",
+   "sha256": "7827e16137dba666140aee13202ac717fc973fe0d372d03f38aa208ca2073251"
+  },
+  "raws_jp/arc_5/arc05_ch013_jp.md": {
+   "episode": 329,
+   "titleJa": "和やかな晩餐",
+   "sha256": "5298e47f25dfdf31ae3c226b625883bce87b0ce2b1b1e86e0d2dd096e788765a"
+  },
+  "raws_jp/arc_5/arc05_ch014_jp.md": {
+   "episode": 330,
+   "titleJa": "月下の剣鬼",
+   "sha256": "7883bd35617e7e45feb58207dc75b743e8d0958f02ebbf41d75a4cd2907843e8"
+  },
+  "raws_jp/arc_5/arc05_ch015_jp.md": {
+   "episode": 331,
+   "titleJa": "うるさい静寂",
+   "sha256": "668f5a2f117ba0701b30a1d428fa4e367367f0485e19656601dd1d5609f1abce"
+  },
+  "raws_jp/arc_5/arc05_ch016_jp.md": {
+   "episode": 332,
+   "titleJa": "招かれざる客人",
+   "sha256": "60e212cbcd9b6a4316ba5bec40566a0b03a9f8f8805d65d8792eb2163e6e577f"
+  },
+  "raws_jp/arc_5/arc05_ch017_jp.md": {
+   "episode": 333,
+   "titleJa": "着慣れた鎧",
+   "sha256": "a9a0d6cc10a8863976b1a105bb5ca5b904771e398c6ec3ffa7c1da3ad1429bf7"
+  },
+  "raws_jp/arc_5/arc05_ch018_jp.md": {
+   "episode": 334,
+   "titleJa": "舞と歌の合間に",
+   "sha256": "abc8c3891fd05b5d6a5a5950f65a5c9aa5c659fbb0292a8f9895c3ebe764e4e2"
+  },
+  "raws_jp/arc_5/arc05_ch019_jp.md": {
+   "episode": 335,
+   "titleJa": "劇場型悪意",
+   "sha256": "dc1877b91a3251cb0d2caaae4c32fde8bdfaa9733070877c73382e1591b5da7e"
+  },
+  "raws_jp/arc_5/arc05_ch020_jp.md": {
+   "episode": 336,
+   "titleJa": "高め合う想い",
+   "sha256": "80c6aa041d3d726ade537c36335b836b4010beded36c16e5c21da809f238ce34"
+  },
+  "raws_jp/arc_5/arc05_ch021_jp.md": {
+   "episode": 337,
+   "titleJa": "最適の解法",
+   "sha256": "b9e1d6d7fd0da8393f76819d2d412c9369761b94b1c2c588e67b622f15d7010c"
+  },
+  "raws_jp/arc_5/arc05_ch022_jp.md": {
+   "episode": 338,
+   "titleJa": "安易さの答え合わせ",
+   "sha256": "9a82d3b4a508d8c37ae5c6a4f637c27ec9afb5ccf232f647c87d111a2cf0f89f"
+  },
+  "raws_jp/arc_5/arc05_ch023_jp.md": {
+   "episode": 339,
+   "titleJa": "掻き回される事態",
+   "sha256": "37b8396dda2858feb0e020385b6836117c446005ff120812babb567ef29b00e0"
+  },
+  "raws_jp/arc_5/arc05_ch024_jp.md": {
+   "episode": 340,
+   "titleJa": "氷炎の結末",
+   "sha256": "5cbd18ea12f532a74eab66e2d5795ccee10b20ed6cb2812b1fcbb28d97b486b3"
+  },
+  "raws_jp/arc_5/arc05_ch025_jp.md": {
+   "episode": 341,
+   "titleJa": "獅子座劇場",
+   "sha256": "afda0372933616b72fbb618c33dfc54f1ebbadfa1d0ae09658e5322cd7ccc98e"
+  },
+  "raws_jp/arc_5/arc05_ch026_jp.md": {
+   "episode": 342,
+   "titleJa": "愛の矛先",
+   "sha256": "51d535f934ea3d78ee9287a57b1b07bdeb67d93043250e5ce9bc0678dd1d2398"
+  },
+  "raws_jp/arc_5/arc05_ch027_jp.md": {
+   "episode": 343,
+   "titleJa": "耳障りな声",
+   "sha256": "30e24c0c3925a3e8e6338ec298b0a80bbf17afcf5f31b17c93e4c82c704999a9"
+  },
+  "raws_jp/arc_5/arc05_ch028_jp.md": {
+   "episode": 344,
+   "titleJa": "傷だらけの作戦会議",
+   "sha256": "b81513d7cd567aea380bf8963c3775f2860b68789e9423eb598aeb1bdfde0836"
+  },
+  "raws_jp/arc_5/arc05_ch029_jp.md": {
+   "episode": 345,
+   "titleJa": "ゴージャス・タイガー",
+   "sha256": "040d050deb4c0c2e63446982054dea0f56c8e30d3668f5a0ce36dc1a930bd508"
+  },
+  "raws_jp/arc_5/arc05_ch030_jp.md": {
+   "episode": 346,
+   "titleJa": "月夜に虎と猫",
+   "sha256": "9c55d6768aab05b6b98f0bcd8d0e89b9b96cf468bc3be0c5d65043e90c67da31"
+  },
+  "raws_jp/arc_5/arc05_ch031_jp.md": {
+   "episode": 347,
+   "titleJa": "過ちの代償",
+   "sha256": "54d548c0edede93cd43f0b03deaf973d7be352b54768f019ca1602201e5e8aaf"
+  },
+  "raws_jp/arc_5/arc05_ch032_jp.md": {
+   "episode": 348,
+   "titleJa": "都市庁舎攻略ミーティング",
+   "sha256": "4f4e3953ee84bc46c742c02b6eff5359d96bf4fe75539f9df9bf8cbb1457b8ec"
+  },
+  "raws_jp/arc_5/arc05_ch033_jp.md": {
+   "episode": 349,
+   "titleJa": "都市庁舎攻略戦",
+   "sha256": "2fd19d6473fce8601270279f4411aa3fd1f67e09d0df2950744220f6f64501da"
+  },
+  "raws_jp/arc_5/arc05_ch034_jp.md": {
+   "episode": 350,
+   "titleJa": "剣劇と乱戦",
+   "sha256": "371db455bc8185ce9e2187119a6ade43e7b608c67aa6a4c6f23376367fd7e46f"
+  },
+  "raws_jp/arc_5/arc05_ch035_jp.md": {
+   "episode": 351,
+   "titleJa": "待ち伏せと奇襲",
+   "sha256": "c6e49b8873c7f9db225d7e3a31ce306512731b975993d550eb77d0686344ed20"
+  },
+  "raws_jp/arc_5/arc05_ch036_jp.md": {
+   "episode": 352,
+   "titleJa": "愛の始点と終点",
+   "sha256": "65f3248d638e32ccaf6d35a9346ba65f9bd51a32648301d1a62854edcb9fc02b"
+  },
+  "raws_jp/arc_5/arc05_ch037_jp.md": {
+   "episode": 353,
+   "titleJa": "敗戦処理",
+   "sha256": "6a30c457925a1ba7f1367b379b0ae451a06127647d0813c8164b08fd3635fc5e"
+  },
+  "raws_jp/arc_5/arc05_ch038_jp.md": {
+   "episode": 354,
+   "titleJa": "魔女教の要求",
+   "sha256": "e68ed8c7e8e46cf1ce5286856989cc94108a26318a5525b2a7ba14ed0ec21109"
+  },
+  "raws_jp/arc_5/arc05_ch039_jp.md": {
+   "episode": 355,
+   "titleJa": "騎士らしさと遅れてきた男",
+   "sha256": "222fef0a07bdd9e2b5c72074df9f6315b71abfff22b833c860f58211ac834a39"
+  },
+  "raws_jp/arc_5/arc05_ch040_jp.md": {
+   "episode": 356,
+   "titleJa": "憤怒の浸食",
+   "sha256": "12d0f07f9428445dddecbb5d23594213af75d6866368b8487a78e186d4c5cc82"
+  },
+  "raws_jp/arc_5/arc05_ch041_jp.md": {
+   "episode": 357,
+   "titleJa": "英雄幻想",
+   "sha256": "3ecf3e79f08249f497f20a754ef5ae55d31a3253e91b9a4afcfbd953329d553f"
+  },
+  "raws_jp/arc_5/arc05_ch042_jp.md": {
+   "episode": 358,
+   "titleJa": "最も新しい英雄と最も古い英雄",
+   "sha256": "1ebce0e130ae4a979531580dff2671f2cc4c3e8ed8dd83145b95f1241e3a8ad9"
+  },
+  "raws_jp/arc_5/arc05_ch043_jp.md": {
+   "episode": 359,
+   "titleJa": "合流前事情",
+   "sha256": "fb960e950fce9ab53055512c721ef964d3efd563356119ac163ea5732edfd0ff"
+  },
+  "raws_jp/arc_5/arc05_ch044_jp.md": {
+   "episode": 360,
+   "titleJa": "腹を割って話そう",
+   "sha256": "5026817caac0ab4eb866baa2913c686d8cc26333adba576a1b15b6a9db443ed0"
+  },
+  "raws_jp/arc_5/arc05_ch045_jp.md": {
+   "episode": 361,
+   "titleJa": "逃れ得ぬ呪縛",
+   "sha256": "054f2e62cd8edca36631628b301ffd039855958d3ef6751cdcbd7ab6c3a06e90"
+  },
+  "raws_jp/arc_5/arc05_ch046_jp.md": {
+   "episode": 362,
+   "titleJa": "心の在り方",
+   "sha256": "4015c689cd2479c2e86b9c8d8948b5a6af4b1688568624d109fc849de2281542"
+  },
+  "raws_jp/arc_5/arc05_ch047_jp.md": {
+   "episode": 363,
+   "titleJa": "都市奪還攻略前哨",
+   "sha256": "b2c5af9abcc99e7701b17da8067bd420f63f2ebf88ef4d805d93ac1755f88455"
+  },
+  "raws_jp/arc_5/arc05_ch048_jp.md": {
+   "episode": 364,
+   "titleJa": "いつか好きになる人",
+   "sha256": "6b68afd64900049d27990bb3728bd719bdcf2f06d77a77a580d6684bb794610a"
+  },
+  "raws_jp/arc_5/arc05_ch049_jp.md": {
+   "episode": 365,
+   "titleJa": "強欲攻略戦開幕",
+   "sha256": "b940de53e5def17ac5b7c1a5e68bf28c1612da7caf9135fefdb4a9157b6140d0"
+  },
+  "raws_jp/arc_5/arc05_ch050_jp.md": {
+   "episode": 366,
+   "titleJa": "愛の楔",
+   "sha256": "e5998e7791c14c7f6fc4860154fe47a491091df8519be3b286a12106e1568a99"
+  },
+  "raws_jp/arc_5/arc05_ch051_jp.md": {
+   "episode": 367,
+   "titleJa": "翻弄する悪意",
+   "sha256": "2ffd8c0e6a75c07db21868905297b92dcea327a25a5fdd97df75e8e4fea27a25"
+  },
+  "raws_jp/arc_5/arc05_ch052_jp.md": {
+   "episode": 368,
+   "titleJa": "星と大罪司教",
+   "sha256": "5058f48e24dc95f181f4cc0fbbb236ad2759685b77f3badaaf78ec42f81ed069"
+  },
+  "raws_jp/arc_5/arc05_ch053_jp.md": {
+   "episode": 369,
+   "titleJa": "混戦都市",
+   "sha256": "6e9a2eb59dfe789c275e1831757f2b8fcd3f0c475a1579488c9f1c8130fbef82"
+  },
+  "raws_jp/arc_5/arc05_ch054_jp.md": {
+   "episode": 370,
+   "titleJa": "非戦闘員の戦闘力",
+   "sha256": "45efffa429e56cf4f4bc7077b2936751286dcc47afaba58f530923abfea29c33"
+  },
+  "raws_jp/arc_5/arc05_ch055_jp.md": {
+   "episode": 371,
+   "titleJa": "闘神と挑戦者",
+   "sha256": "43ade1d308beeb53920be037a3181bc68e3d6a022f8831d1a98315f1fde1e4ac"
+  },
+  "raws_jp/arc_5/arc05_ch056_jp.md": {
+   "episode": 373,
+   "titleJa": "絶縁状にサインを",
+   "sha256": "df54042dafe0bd471352ab06324d74f137b31e87519d7ac6e1085915bad5d7da"
+  },
+  "raws_jp/arc_5/arc05_ch057_jp.md": {
+   "episode": 374,
+   "titleJa": "心臓の在処",
+   "sha256": "911d6cefa4a4b0af7673a38ffa716323004688e9d14a8a7209af9e69fe5ef2f5"
+  },
+  "raws_jp/arc_5/arc05_ch058_jp.md": {
+   "episode": 375,
+   "titleJa": "――信じてる",
+   "sha256": "68130313c76be9b7b9df318611157fd452039076733ee687bc503af37aaf65ff"
+  },
+  "raws_jp/arc_5/arc05_ch059_jp.md": {
+   "episode": 376,
+   "titleJa": "レグルス・コルニアス",
+   "sha256": "7d182c2bd710f4a93a995452e7e1ad2a3b1d7fb90032faccb3bfbb53e153ee60"
+  },
+  "raws_jp/arc_5/arc05_ch060_jp.md": {
+   "episode": 377,
+   "titleJa": "一つの終わりと、一つの戦い",
+   "sha256": "e6a67bf7b0c6890bce4e902022f0831d73c95a1c04c938c12ffe50c45da6f260"
+  },
+  "raws_jp/arc_5/arc05_ch061_jp.md": {
+   "episode": 378,
+   "titleJa": "領域の被害者",
+   "sha256": "06bbf72eb96350be4dcb8d752be784f697e9f1484825d242842e0687fe305733"
+  },
+  "raws_jp/arc_5/arc05_ch062_jp.md": {
+   "episode": 379,
+   "titleJa": "戦士の称賛",
+   "sha256": "2863552bd0bcf7f6dcd1cd5996cefbf41dae965ea3c354843be69f9e6c0f3c83"
+  },
+  "raws_jp/arc_5/arc05_ch063_jp.md": {
+   "episode": 380,
+   "titleJa": "リリアナ・マスカレードの情熱",
+   "sha256": "ab04db11a0b40280a014c057a3df959867b02227261a199c9c9d508beffe1fa0"
+  },
+  "raws_jp/arc_5/arc05_ch064_jp.md": {
+   "episode": 381,
+   "titleJa": "リリアナ・マスカレードの憂鬱",
+   "sha256": "f894334b842d7d430d9c27bb4913e72257b14b56432b5184e0c3c38bc8d96461"
+  },
+  "raws_jp/arc_5/arc05_ch065_jp.md": {
+   "episode": 382,
+   "titleJa": "リリアナ・マスカレードの後悔",
+   "sha256": "b5645db49fa22f7999f12372257fb6105bd8dfad3a98552d504cdb67b8ecadca"
+  },
+  "raws_jp/arc_5/arc05_ch066_jp.md": {
+   "episode": 383,
+   "titleJa": "リリアナ・マスカレードの舞台",
+   "sha256": "bd18125326f9ba958f9759dd52f81bc4800729967354d0c76802c4378f8f80ee"
+  },
+  "raws_jp/arc_5/arc05_ch067_jp.md": {
+   "episode": 384,
+   "titleJa": "リリアナ・マスカレード",
+   "sha256": "dde99caca41a955db6b7ba19f0450a79bb9e5331a37017bdd6b27a36c05489c5"
+  },
+  "raws_jp/arc_5/arc05_ch068_jp.md": {
+   "episode": 385,
+   "titleJa": "名前喰らいの美食家",
+   "sha256": "44c1328eb494d40e43b36fabcda52c38555a669cbbf8a21b2c2e56a7aabbb0b5"
+  },
+  "raws_jp/arc_5/arc05_ch069_jp.md": {
+   "episode": 386,
+   "titleJa": "醜悪なる晩餐会",
+   "sha256": "20dd307774b246193cadafaccc84021092876a433ebd0b6080a9a5acf7d4f817"
+  },
+  "raws_jp/arc_5/arc05_ch070_jp.md": {
+   "episode": 387,
+   "titleJa": "食",
+   "sha256": "00ba68184def56ef5f5875ebfc770f727e93daf58fbe6ecc32a688b7b8987a81"
+  },
+  "raws_jp/arc_5/arc05_ch071_jp.md": {
+   "episode": 388,
+   "titleJa": "剣鬼ＶＳ元剣聖",
+   "sha256": "d210d2790100d6e7eaa64db766bf532062780e7891d85720ea89868a5175a86d"
+  },
+  "raws_jp/arc_5/arc05_ch072_jp.md": {
+   "episode": 389,
+   "titleJa": "剣聖ＶＳ先代剣聖",
+   "sha256": "99ffa8ffc2c28c686173fbba7d429ae579f4498a1bc580aa4868db439f33699d"
+  },
+  "raws_jp/arc_5/arc05_ch073_jp.md": {
+   "episode": 390,
+   "titleJa": "テレシア・ヴァン・アストレア",
+   "sha256": "4c211d9141a1a797cbb1d0af05e4127c75cb626d0e7e536a9a892e4f92ff20c4"
+  },
+  "raws_jp/arc_5/arc05_ch074_jp.md": {
+   "episode": 391,
+   "titleJa": "プリステラ攻防戦リザルト１",
+   "sha256": "ec18137206debd38760c5588d34c2f24581b8980df4fd97c421f4709381501c0"
+  },
+  "raws_jp/arc_5/arc05_ch075_jp.md": {
+   "episode": 392,
+   "titleJa": "プリステラ攻防戦リザルト２",
+   "sha256": "ef78e660435207a3554d049b54d6730fcf61c9ac08d285c3f732c8e98808a766"
+  },
+  "raws_jp/arc_5/arc05_ch076_jp.md": {
+   "episode": 393,
+   "titleJa": "プリステラ攻防戦リザルト３",
+   "sha256": "9097bcd296ed15a32dd3279006fd1808cb47ba24e5485d9e927258a50009678b"
+  },
+  "raws_jp/arc_5/arc05_ch077_jp.md": {
+   "episode": 394,
+   "titleJa": "名無しの騎士",
+   "sha256": "8857e54345e4f95f397c7d312f61c33d2cc6946d904729d978c688267b2a7138"
+  },
+  "raws_jp/arc_5/arc05_ch078_jp.md": {
+   "episode": 395,
+   "titleJa": "水門都市に残る波紋",
+   "sha256": "15ba74a3e86843db3dd464a6a00804e33be7cdc2572ff8c39ca8cd212381673a"
+  },
+  "raws_jp/arc_5/arc05_ch079_jp.md": {
+   "episode": 396,
+   "titleJa": "賢者の監視塔",
+   "sha256": "529901344461aca5d54477fbebeb712a1db4c8a24228c9f7bc7a835a06c271b4"
+  },
+  "raws_jp/arc_5/arc05_ch080_jp.md": {
+   "episode": 397,
+   "titleJa": "水面に波紋を残して",
+   "sha256": "676941ff7fe3a9b2767e1e4e94d0c4299306919229427de0ee999a55f886d253"
+  },
+  "raws_jp/arc_5/arc05_ch081_jp.md": {
+   "episode": 399,
+   "titleJa": "強欲の器を満たす者",
+   "sha256": "50c2861baddc0a8b978a4ce51590041caa55fa42a1e406c26c8fa480e7c45e0e"
+  },
+  "raws_jp/arc_5/extras/arc05_ext01_makuai_jp.md": {
+   "episode": 400,
+   "titleJa": "ツガイのジョーケン",
+   "sha256": "87d1d7ed0f4b31893d0142143b7897c4d15625b32a587dbde6d01f212410e942"
+  },
+  "raws_jp/arc_5/extras/arc05_ext02_makuai_jp.md": {
+   "episode": 401,
+   "titleJa": "未完成の大器",
+   "sha256": "e5b675cfc1f7fc5e42fd08a6ab2b9cb23c24ceec5199c16ae2af423b2e8a9170"
+  },
+  "raws_jp/arc_5/extras/arc05_ext03_makuai_jp.md": {
+   "episode": 402,
+   "titleJa": "温もりの名前",
+   "sha256": "40ecb6413a874eb83d507971ffdaca24580f2a553cdb92cc1c9da1fba5eacad6"
+  },
+  "raws_jp/arc_6/arc06_ch001_jp.md": {
+   "episode": 403,
+   "titleJa": "竜車帰還路",
+   "sha256": "fcc7fc248e9bd196eea07cbeb30e2ca94b7d621a2866bb509c027bb73b0dc013"
+  },
+  "raws_jp/arc_6/arc06_ch002_jp.md": {
+   "episode": 404,
+   "titleJa": "彼なりの歓待",
+   "sha256": "ad1c7612de78c8f7ba11d2d5673b1aad8dd6f1c998c2a4a59c738d4a0fb7d8c1"
+  },
+  "raws_jp/arc_6/arc06_ch003_jp.md": {
+   "episode": 405,
+   "titleJa": "少女の檻",
+   "sha256": "2799fb72cd8d1c08e79ac1b4e2bc6945ae28fca6511ef48fc8b8d901e2b5ec95"
+  },
+  "raws_jp/arc_6/arc06_ch004_jp.md": {
+   "episode": 406,
+   "titleJa": "君を連れ出す理由",
+   "sha256": "420e35c78217c888696171bcc145eb683cf46fab4acd5be7f5124be5d2e44e09"
+  },
+  "raws_jp/arc_6/arc06_ch005_jp.md": {
+   "episode": 407,
+   "titleJa": "それぞれの不安",
+   "sha256": "358a37c30c4748434da2c634d803060254210690a91a16b651877eb9c95cd805"
+  },
+  "raws_jp/arc_6/arc06_ch006_jp.md": {
+   "episode": 408,
+   "titleJa": "ユークリウスの銘",
+   "sha256": "5d609f2548d5f91f9528d2740bcadd2fc9c493848bf79de0554aad7401277f59"
+  },
+  "raws_jp/arc_6/arc06_ch007_jp.md": {
+   "episode": 409,
+   "titleJa": "砂海を目指して",
+   "sha256": "7daaab0f5a8652a2040639a5ed111a39685f003f343bfb7c2e4e2afab7053c41"
+  },
+  "raws_jp/arc_6/arc06_ch008_jp.md": {
+   "episode": 410,
+   "titleJa": "砂丘の洗礼",
+   "sha256": "951e47085e73165f9ba22fcf38911bea6e3b6f39954d9950df8c3edfeee1a9f5"
+  },
+  "raws_jp/arc_6/arc06_ch009_jp.md": {
+   "episode": 411,
+   "titleJa": "砂時間を越えろ",
+   "sha256": "6d5026a4f3c00b3b939335cfe3790eff07beb19cc38019b3b8b606ad4e9eacf9"
+  },
+  "raws_jp/arc_6/arc06_ch010_jp.md": {
+   "episode": 412,
+   "titleJa": "閃光の如き",
+   "sha256": "ee165292147d7101d31c5197055e435a21e0c6482de99d056bdf9ae9bb5bd77a"
+  },
+  "raws_jp/arc_6/arc06_ch011_jp.md": {
+   "episode": 413,
+   "titleJa": "涙声が聞こえる",
+   "sha256": "d05e613eebc2a454a58ebb4a2c8955c9dcb99a0586fd359bc18a449efabb38e3"
+  },
+  "raws_jp/arc_6/arc06_ch012_jp.md": {
+   "episode": 414,
+   "titleJa": "監視塔の洗礼",
+   "sha256": "92c9c3808a93614ec2be93b7502fdef03d2d62e7395bb2436b8d9a2a643e8dbe"
+  },
+  "raws_jp/arc_6/arc06_ch013_jp.md": {
+   "episode": 415,
+   "titleJa": "砂の嘲笑",
+   "sha256": "f8a40eb1cf8a294a734491f99f80af000c99396110002a3af7b6305d2b80dcc6"
+  },
+  "raws_jp/arc_6/arc06_ch014_jp.md": {
+   "episode": 416,
+   "titleJa": "砂上の信頼",
+   "sha256": "5a5ec7923c41cbbe35907b8c95cc24beef67fbb4401f19a322694a2d41efefe1"
+  },
+  "raws_jp/arc_6/arc06_ch015_jp.md": {
+   "episode": 417,
+   "titleJa": "砂に散る",
+   "sha256": "76ea283a128c5da9a25f478b8fc73d732fb34fea0fb421681c83279e8b5a125e"
+  },
+  "raws_jp/arc_6/arc06_ch016_jp.md": {
+   "episode": 418,
+   "titleJa": "咀嚼の残滓",
+   "sha256": "4a249eb38f416ba3a300b25d93f03fe824c040ed281708cfc63a86af318fd5b6"
+  },
+  "raws_jp/arc_6/arc06_ch017_jp.md": {
+   "episode": 419,
+   "titleJa": "砂海の王",
+   "sha256": "00a0d013fccc38695a4b1576fcc5d43466c01833debdb58d42c020f69597947a"
+  },
+  "raws_jp/arc_6/arc06_ch018_jp.md": {
+   "episode": 420,
+   "titleJa": "砂の塔の番人",
+   "sha256": "dc7582fa3ac85f77e156e9fe7bde9dc1e04a30cb703af798bc1fc9906dccea9b"
+  },
+  "raws_jp/arc_6/arc06_ch019_jp.md": {
+   "episode": 421,
+   "titleJa": "賢者の行方",
+   "sha256": "66b4cd314765a24386214c016fc385f87fa17fdf36d3edd877b06df845bff2a9"
+  },
+  "raws_jp/arc_6/arc06_ch020_jp.md": {
+   "episode": 422,
+   "titleJa": "シャウラ ≠ 賢者=フリューゲル",
+   "sha256": "a892e259c337a6d925b881ee31028f17f2c8a59b53b368d957ebabb4b20bc8c6"
+  },
+  "raws_jp/arc_6/arc06_ch021_jp.md": {
+   "episode": 423,
+   "titleJa": "モノリスの挑戦状",
+   "sha256": "1d58b628bd4b2ce6a48dac1eafc2999d1d7c82ff2173426528105fc0aae9a840"
+  },
+  "raws_jp/arc_6/arc06_ch022_jp.md": {
+   "episode": 424,
+   "titleJa": "白い星空のアステリズム",
+   "sha256": "be0a6fb6db1829b8be54ecdbfdadf037146f2a9d25d0326ddefa22b11a442390"
+  },
+  "raws_jp/arc_6/arc06_ch023_jp.md": {
+   "episode": 425,
+   "titleJa": "三層タイゲタの書庫評",
+   "sha256": "4a218558b62dad8b536bdfb721f9ddeb3e39f3255ba86c1b5500b5d0b9d9ba62"
+  },
+  "raws_jp/arc_6/arc06_ch024_jp.md": {
+   "episode": 426,
+   "titleJa": "へそ曲がりの試験官",
+   "sha256": "4081cf24d11f74293be0cbd2e0e173e4d11e47e56f24e716d578f1cdd48d73c4"
+  },
+  "raws_jp/arc_6/arc06_ch025_jp.md": {
+   "episode": 428,
+   "titleJa": "二層エレクトラの待ち人",
+   "sha256": "8d5bfa758ba76c3338961d5a1e399b3269bcd566c9ff3f894438f91e25f20478"
+  },
+  "raws_jp/arc_6/arc06_ch026_jp.md": {
+   "episode": 429,
+   "titleJa": "棒振り男",
+   "sha256": "e42fcdf3706b86bb2ede0f07a51acfe2c87e019660347dff81db77accaec2ab4"
+  },
+  "raws_jp/arc_6/arc06_ch027_jp.md": {
+   "episode": 430,
+   "titleJa": "エレクトラの壁",
+   "sha256": "afcf4e0574a4c6682d99b9502007d66c0e24188d41a0d01aa1c3a690bfdfc669"
+  },
+  "raws_jp/arc_6/arc06_ch028_jp.md": {
+   "episode": 431,
+   "titleJa": "ユリウス・ユークリウス",
+   "sha256": "9a8fb22d4819dddd76c4d61ee2c229b0552da5a320cab388166b70f0de26a98d"
+  },
+  "raws_jp/arc_6/arc06_ch029_jp.md": {
+   "episode": 432,
+   "titleJa": "ルーザー",
+   "sha256": "3dcbe5485c0888107769bcc2c4b93be295d75025b1990ab75a71189810cff6ce"
+  },
+  "raws_jp/arc_6/arc06_ch030_jp.md": {
+   "episode": 433,
+   "titleJa": "二層攻略反省会",
+   "sha256": "ac8402a35aa3b093d0035c80901da7cfc79ea62fa105c4857fe8deb61ec04456"
+  },
+  "raws_jp/arc_6/arc06_ch031_jp.md": {
+   "episode": 435,
+   "titleJa": "塔共同生活のすゝめ",
+   "sha256": "9c2996dc6cf827c5419781cd7ac62433aaa63a28deb717a93aba56c414891a3f"
+  },
+  "raws_jp/arc_6/arc06_ch032_jp.md": {
+   "episode": 436,
+   "titleJa": "何者",
+   "sha256": "9dd9d8a4b2c7286ec9ca49ac37c9e4427d7346df0f5605636401d32d3cfb54e2"
+  },
+  "raws_jp/arc_6/arc06_ch033_jp.md": {
+   "episode": 437,
+   "titleJa": "■■■・■■■",
+   "sha256": "31781aca347bddde52761cfd35d51a2944eeb8a2607062b6a8a8120e08197733"
+  },
+  "raws_jp/arc_6/arc06_ch034_jp.md": {
+   "episode": 438,
+   "titleJa": "コンビニを出ると、そこは不思議の世界でした",
+   "sha256": "ccd39e0e81988fcaf60fe268e3b847c8311a5803e7a9a7306f68d0f1c0cc4874"
+  },
+  "raws_jp/arc_6/arc06_ch035_jp.md": {
+   "episode": 439,
+   "titleJa": "薄氷関係",
+   "sha256": "d10419cc2e21c87259be78a4a39185323c1975485675d0009fa933b7eddbc9d0"
+  },
+  "raws_jp/arc_6/arc06_ch036_jp.md": {
+   "episode": 440,
+   "titleJa": "安堵感の置き所",
+   "sha256": "ed6c08112ca2a9f617c0b49c74fe66dfc41e60ceee6667e435b5d13c3522ef24"
+  },
+  "raws_jp/arc_6/arc06_ch037_jp.md": {
+   "episode": 441,
+   "titleJa": "ハリボテの見る夢",
+   "sha256": "108eba7e8f8d8f3b77c72b50b622a737e0f433804247b6783f2adcace95febfd"
+  },
+  "raws_jp/arc_6/arc06_ch038_jp.md": {
+   "episode": 442,
+   "titleJa": "オマエハダレダ",
+   "sha256": "41df97a8bf44e63535c06920a14c86ed2de7db833bf481ea496ad81799143513"
+  },
+  "raws_jp/arc_6/arc06_ch039_jp.md": {
+   "episode": 444,
+   "titleJa": "残骸",
+   "sha256": "ef24dc9cedf0d703730684bae8cf0d846ef0ddea041edf29742da0fe28dd717a"
+  },
+  "raws_jp/arc_6/arc06_ch040_jp.md": {
+   "episode": 445,
+   "titleJa": "星空に見捨てられて",
+   "sha256": "5c850ebb8cd35ffa96a3cfba7bfd75cea45b943bd46779ed9e13116d9487862d"
+  },
+  "raws_jp/arc_6/arc06_ch041_jp.md": {
+   "episode": 446,
+   "titleJa": "安らぎの臭い",
+   "sha256": "a9d89b71cb1c9cafcb8635567806766743aede1a6920dd9e95bca4fa8df22b56"
+  },
+  "raws_jp/arc_6/arc06_ch042_jp.md": {
+   "episode": 447,
+   "titleJa": "死者たちの塔",
+   "sha256": "22db193f195447daa8309feadcb71a189d971834601e75fff3b8b08984288787"
+  },
+  "raws_jp/arc_6/arc06_ch043_jp.md": {
+   "episode": 448,
+   "titleJa": "生者たちの塔",
+   "sha256": "11d50e27cdce1799657300351448e5780dc4549cf3c549461d7d3b1a72f41849"
+  },
+  "raws_jp/arc_6/arc06_ch044_jp.md": {
+   "episode": 449,
+   "titleJa": "血の勲章",
+   "sha256": "a02391a99ed354e435e44b840d87de1370853cb051fca2846746da798eb5f811"
+  },
+  "raws_jp/arc_6/arc06_ch045_jp.md": {
+   "episode": 450,
+   "titleJa": "罪人の抱擁",
+   "sha256": "81f394f31bd778be0c9bd338d7d617c27988f77f103738e5fd4183da31e322a2"
+  },
+  "raws_jp/arc_6/arc06_ch046_jp.md": {
+   "episode": 451,
+   "titleJa": "メィリィ・ポートルート",
+   "sha256": "5b2355f4aaba99d6fe5bacddcdd0e9a706a1da2aa854fdcc4758aea621ed1b53"
+  },
+  "raws_jp/arc_6/arc06_ch047_jp.md": {
+   "episode": 452,
+   "titleJa": "わたしは許さない",
+   "sha256": "5133456868095ea2f43054e9a1d64880e1a79d8b08ed8c4642f08c8a690503fb"
+  },
+  "raws_jp/arc_6/arc06_ch048_jp.md": {
+   "episode": 453,
+   "titleJa": "――殺人は、癖になる",
+   "sha256": "a5a8a6b139730e92b8fff8a9b4d4e26ee034974ce516f6f316706bd3fa5df8aa"
+  },
+  "raws_jp/arc_6/arc06_ch049_jp.md": {
+   "episode": 454,
+   "titleJa": "出来損ないのアナタへ",
+   "sha256": "b796a510aeaf500e94fd051627852193e9531493b5bf0246e40011a0095d0e1c"
+  },
+  "raws_jp/arc_6/arc06_ch050_jp.md": {
+   "episode": 455,
+   "titleJa": "――出来損ないこそアナタで",
+   "sha256": "db34e68645847e91309bd7608cb63d4a4cff55183563ca68f4d3ade0b5cf4193"
+  },
+  "raws_jp/arc_6/arc06_ch051_jp.md": {
+   "episode": 456,
+   "titleJa": "生者たちの塔　ＰＡＲＴ２",
+   "sha256": "7f5b0ee621a3644baa6f6d27b94320da6edf7e7c3de6d7d9322f76daf0e65eb2"
+  },
+  "raws_jp/arc_6/arc06_ch052_jp.md": {
+   "episode": 457,
+   "titleJa": "神様、許してください",
+   "sha256": "db6cf47cca94f8c6757c9481cfc8bb850d971cad34be80c70fcccac62a42d1b7"
+  },
+  "raws_jp/arc_6/arc06_ch053_jp.md": {
+   "episode": 458,
+   "titleJa": "――声が、した",
+   "sha256": "a058872144f82f83ab77f63befddf46c7c610ae3794e625ba008d83c462ca1ec"
+  },
+  "raws_jp/arc_6/arc06_ch054_jp.md": {
+   "episode": 459,
+   "titleJa": "Ｒｅ：ゼロから始まる異世界生活",
+   "sha256": "fec9673a738e97dae8920463ddda1a2bcb755910a7a34db2372b7a8e103e39c8"
+  },
+  "raws_jp/arc_6/arc06_ch055_jp.md": {
+   "episode": 460,
+   "titleJa": "雪解けを待つあなた",
+   "sha256": "d3b0ce81b635ac42a3068a417ca29ed9a7a8ca3390fda36b0177d5f8c76240e3"
+  },
+  "raws_jp/arc_6/arc06_ch056_jp.md": {
+   "episode": 461,
+   "titleJa": "これからの話",
+   "sha256": "eaad5a3e4d61971543aa355debade655bfaf0b48e5a42d9f7f3a7de90d197501"
+  },
+  "raws_jp/arc_6/arc06_ch057_jp.md": {
+   "episode": 462,
+   "titleJa": "いったん置いとこう",
+   "sha256": "2cfc6ef59a6973157734cf8e51a211de22889cbd0abe297026fff3fc1218572f"
+  },
+  "raws_jp/arc_6/arc06_ch058_jp.md": {
+   "episode": 463,
+   "titleJa": "それはそれ、これはこれ",
+   "sha256": "9af3b6837ba5388d09e44a8fe0d3260829a833bf97a11641121a5362e45bac32"
+  },
+  "raws_jp/arc_6/arc06_ch059_jp.md": {
+   "episode": 464,
+   "titleJa": "白い世界に嗤う",
+   "sha256": "6a329c28ca41566caec1a30feb458fae1e0539a9e4503cfe05130f11592f2165"
+  },
+  "raws_jp/arc_6/arc06_ch060_jp.md": {
+   "episode": 465,
+   "titleJa": "ひとつ分の陽だまり",
+   "sha256": "9651bad6e8241d9b6fee7b1f173d4b4283592bdb48ef1162c5b84df74eac4bec"
+  },
+  "raws_jp/arc_6/arc06_ch061_jp.md": {
+   "episode": 466,
+   "titleJa": "――立ちなさい",
+   "sha256": "c1a9bc3d7edbf5746ba37c8160e3f859ca7b8b5a10e427e04071d7bc4d8cd0f9"
+  },
+  "raws_jp/arc_6/arc06_ch062_jp.md": {
+   "episode": 467,
+   "titleJa": "崩壊の地響き",
+   "sha256": "66af4d3a26aa5a57f0d4f1e35141dc75291c0091dea647b9aefc0e440ff366d3"
+  },
+  "raws_jp/arc_6/arc06_ch063_jp.md": {
+   "episode": 468,
+   "titleJa": "五つの障害",
+   "sha256": "a3c1d5a42fa42acf51e5fa6ce609b1d0f519ede4213f5a09abca7748b81dc6a2"
+  },
+  "raws_jp/arc_6/arc06_ch064_jp.md": {
+   "episode": 469,
+   "titleJa": "二番目の障害",
+   "sha256": "8493c8e74ea6107beff374b187ac29afe9e084d6838d440aaa4e7edb1ba22e52"
+  },
+  "raws_jp/arc_6/arc06_ch065_jp.md": {
+   "episode": 470,
+   "titleJa": "二つ目と、五つ目と、それから――",
+   "sha256": "375b9a9ac6fcd4ee14bedb5bf48ce883afdc4a56a730136e29e0d3c1b190ba6d"
+  },
+  "raws_jp/arc_6/arc06_ch066_jp.md": {
+   "episode": 471,
+   "titleJa": "終焉へのセカンドチャンス",
+   "sha256": "a6d1a79abe5f9715f39649a44dc1ed68799b56bcde3dcf594ca62d387ad056ba"
+  },
+  "raws_jp/arc_6/arc06_ch067_jp.md": {
+   "episode": 472,
+   "titleJa": "小さな王",
+   "sha256": "6b520f5f94085e0f7443539dfec0edf5cf2429842a6cd8e393bce21c56001d42"
+  },
+  "raws_jp/arc_6/arc06_ch068_jp.md": {
+   "episode": 474,
+   "titleJa": "サソリ座の女",
+   "sha256": "36f38df823e29d0cdeb3245961b4639d55330d169cd2d710769a025067d43df6"
+  },
+  "raws_jp/arc_6/arc06_ch069_jp.md": {
+   "episode": 475,
+   "titleJa": "理不尽な剣の鉄槌",
+   "sha256": "21368bcab7ab79e8744a3d3c7907b6441651844e02942c6a7c3d4dfcf9c5b75f"
+  },
+  "raws_jp/arc_6/arc06_ch070_jp.md": {
+   "episode": 476,
+   "titleJa": "一途な星",
+   "sha256": "fb7627bce8b9173d80a01bb3894e83307a3ac4562d919b3b42cb561990aac9dc"
+  },
+  "raws_jp/arc_6/arc06_ch071_jp.md": {
+   "episode": 477,
+   "titleJa": "カウント・ワン",
+   "sha256": "398316f3314109dc87b191a24246054d75dba4b8cf6dfcd01bf886cfc6e9f897"
+  },
+  "raws_jp/arc_6/arc06_ch072_jp.md": {
+   "episode": 478,
+   "titleJa": "■■・■",
+   "sha256": "30a67c6e9efafb4f8e70313ffa5f31caa53d2b69e8cad58f03f12fd333d7d8d1"
+  },
+  "raws_jp/arc_6/arc06_ch073_jp.md": {
+   "episode": 479,
+   "titleJa": "　『ナツキ・スバル』　",
+   "sha256": "f24e898107cea3718c0c999a840fe322af1bf86fbeb5598e66b27305b1a86a96"
+  },
+  "raws_jp/arc_6/arc06_ch074_jp.md": {
+   "episode": 480,
+   "titleJa": "ナツキ・スバル",
+   "sha256": "b0dffef4c457b46504830d9643dc4cf45a278b1fd7545bdbea8457d425e9d18b"
+  },
+  "raws_jp/arc_6/arc06_ch075_jp.md": {
+   "episode": 481,
+   "titleJa": "ルイ・アルネブ",
+   "sha256": "5a4546e111617bae43763292bda2a88da48f011336b05bb038e1343a3d55dc42"
+  },
+  "raws_jp/arc_6/arc06_ch076_jp.md": {
+   "episode": 482,
+   "titleJa": "自分という名の地獄",
+   "sha256": "9b5d20f16a8f16fa0f5b81f3ca5e3df402a4db9c8f5eee06fa87a21b459aadb5"
+  },
+  "raws_jp/arc_6/arc06_ch077_jp.md": {
+   "episode": 483,
+   "titleJa": "反撃の狼煙",
+   "sha256": "89868eb82182c8f5279a95c240b76f10fe2422ff9a9976f81894196b5faf8991"
+  },
+  "raws_jp/arc_6/arc06_ch078_jp.md": {
+   "episode": 484,
+   "titleJa": "角四つ",
+   "sha256": "fd496120a4a0ddd79a43164ee042362d3e47e67eb5c1a8b25e3f7601772393d9"
+  },
+  "raws_jp/arc_6/arc06_ch079_jp.md": {
+   "episode": 485,
+   "titleJa": "READY STEADY GO",
+   "sha256": "07e05cd35fca1d4954822befed87e03821fd5d3594d36edc9779d64992dbf3f3"
+  },
+  "raws_jp/arc_6/arc06_ch080_jp.md": {
+   "episode": 487,
+   "titleJa": "精神の死",
+   "sha256": "d15165230b770a12a9ce9db287daaf0d3e3585868b4f03fd4d778db5975a7ad5"
+  },
+  "raws_jp/arc_6/arc06_ch081_jp.md": {
+   "episode": 488,
+   "titleJa": "――お初にお目にかかる",
+   "sha256": "baeaa4def3f86ba66a4f370b82680c15f4d1526d8c0a8a1e2c632fc24a172c72"
+  },
+  "raws_jp/arc_6/arc06_ch082_jp.md": {
+   "episode": 489,
+   "titleJa": "枷のある戦い",
+   "sha256": "73e8732ffdac442539743870170a8aa1a37110908d2cd5e7126ad3c4a83a2d0f"
+  },
+  "raws_jp/arc_6/arc06_ch083_jp.md": {
+   "episode": 490,
+   "titleJa": "ラム",
+   "sha256": "e1875e0bdbdc9ddc4f21184681521c0c365b05d0ae0b1ceab27e88ea74469fc2"
+  },
+  "raws_jp/arc_6/arc06_ch084_jp.md": {
+   "episode": 491,
+   "titleJa": "うんとこしょ！　どっこいしょ！",
+   "sha256": "50655996314af30ecad12bf20362faba9f977b5f6334c6010aa8efc418a24e28"
+  },
+  "raws_jp/arc_6/arc06_ch085_jp.md": {
+   "episode": 492,
+   "titleJa": "グッドルーザー",
+   "sha256": "c7e76c2b068b6d676b71db3286d5ec8591d82ec1a69001e7c9d3a6d0c3bb07d5"
+  },
+  "raws_jp/arc_6/arc06_ch086_jp.md": {
+   "episode": 493,
+   "titleJa": "昨日の話",
+   "sha256": "68d1970a5269f8cfa28e5afb841f1acab37838469c6aeae517ae48ce6e37aba7"
+  },
+  "raws_jp/arc_6/arc06_ch087_jp.md": {
+   "episode": 494,
+   "titleJa": "遠い眼差し",
+   "sha256": "fb12557a3b37ce2547d7275da2f822e1fea3a3bfff26949c42278407125e7221"
+  },
+  "raws_jp/arc_6/arc06_ch088_jp.md": {
+   "episode": 495,
+   "titleJa": "――志を問わん",
+   "sha256": "8ae66e98a2a012e97b25b9e95fc57e0631ef8531314cc6737409b5a8b9e26ef3"
+  },
+  "raws_jp/arc_6/arc06_ch089_jp.md": {
+   "episode": 496,
+   "titleJa": "シャウラ",
+   "sha256": "5294f2139c6dd6829614d72e9bdcadb6f00aee4d89c77b633c132b0c0ef1e4bf"
+  },
+  "raws_jp/arc_6/arc06_ch090_jp.md": {
+   "episode": 497,
+   "titleJa": "英雄",
+   "sha256": "d646f3645d39e8d90911438eae4c25c48d8eeed95da9bf54843182ac5484952c"
+  },
+  "raws_jp/arc_7/arc07_ch001_jp.md": {
+   "episode": 498,
+   "titleJa": "洗礼",
+   "sha256": "b904bc08e8894ae9cb4b96b46bb6072fc98e07dba0ccbdb0de33deac9f3ff3d1"
+  },
+  "raws_jp/arc_7/arc07_ch002_jp.md": {
+   "episode": 499,
+   "titleJa": "アニマルトラッキング",
+   "sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282"
+  },
+  "raws_jp/arc_7/arc07_ch003_jp.md": {
+   "episode": 500,
+   "titleJa": "ＶＳレム",
+   "sha256": "3ef264f31dc692b3bfe734d8e9d2fc16eb2ec9ee86e9bff4f9c1c9db6df9fb8c"
+  },
+  "raws_jp/arc_7/arc07_ch004_jp.md": {
+   "episode": 501,
+   "titleJa": "勇気ある選択",
+   "sha256": "dce623a468609c7d9a6effdb98ef6217a30dbfdd1599df756b7cd6aa8a6418a8"
+  },
+  "raws_jp/arc_7/arc07_ch005_jp.md": {
+   "episode": 502,
+   "titleJa": "男はつらいよ",
+   "sha256": "6148f9ca4a1e65218c831dc88b6f4c6863686034c1a0f639af60c7fef80cadf6"
+  },
+  "raws_jp/arc_7/arc07_ch006_jp.md": {
+   "episode": 503,
+   "titleJa": "はるか南の地",
+   "sha256": "16fce4fbf104a46f13d229e10e570b0b204c73ac1b9beea2e72f717f4f10f523"
+  },
+  "raws_jp/arc_7/arc07_ch007_jp.md": {
+   "episode": 504,
+   "titleJa": "男はつらかったよ",
+   "sha256": "db5bfc1630c3754d08145410776e4a610b9a7a969ba12670fa263d3b1c1938f8"
+  },
+  "raws_jp/arc_7/arc07_ch008_jp.md": {
+   "episode": 505,
+   "titleJa": "名前",
+   "sha256": "5fc24d717eab4f4c4e08e999fee55bbc33938fa274a2c834a038438114985102"
+  },
+  "raws_jp/arc_7/arc07_ch009_jp.md": {
+   "episode": 506,
+   "titleJa": "帝国の流儀",
+   "sha256": "7119613d98bd7e42887c236219d0b0b0a88a8b7c4c0a273d290804c40e3237b0"
+  },
+  "raws_jp/arc_7/arc07_ch010_jp.md": {
+   "episode": 507,
+   "titleJa": "シュドラクの民",
+   "sha256": "df6b22f9c562fe9f58929d764f977d7b39bd9768e14c05c20e92d3f81981e185"
+  },
+  "raws_jp/arc_7/arc07_ch011_jp.md": {
+   "episode": 508,
+   "titleJa": "血命の儀",
+   "sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd"
+  },
+  "raws_jp/arc_7/arc07_ch012_jp.md": {
+   "episode": 509,
+   "titleJa": "ヴォラキア帝国",
+   "sha256": "53f95468aeb22b57a50305acc69a5cd12609a4c86776b17444baff14609f4360"
+  },
+  "raws_jp/arc_7/arc07_ch013_jp.md": {
+   "episode": 510,
+   "titleJa": "神ならぬ身にて",
+   "sha256": "cebc7cc66ea603e313606cb32c982f3db69f9777bd16a6c764b03a4a73a9d4ba"
+  },
+  "raws_jp/arc_7/arc07_ch014_jp.md": {
+   "episode": 512,
+   "titleJa": "埋め難き価値観",
+   "sha256": "f3fe8b6da342abd560edf49bff40836f979c8d82e5f31ae1965707e48c8dc2ab"
+  },
+  "raws_jp/arc_7/arc07_ch015_jp.md": {
+   "episode": 513,
+   "titleJa": "守りたいモノ",
+   "sha256": "aa7a7fbfeb55a6d087a49686da955d5db4d88ddd6c5ab213a97a34e735a4c84d"
+  },
+  "raws_jp/arc_7/arc07_ch016_jp.md": {
+   "episode": 514,
+   "titleJa": "帝国事情",
+   "sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc"
+  },
+  "raws_jp/arc_7/arc07_ch017_jp.md": {
+   "episode": 515,
+   "titleJa": "忍び寄る凶気",
+   "sha256": "808b9a63218ed6d201dc302ce88f4327c685d4eb7ba04128642cab818f545b9b"
+  },
+  "raws_jp/arc_7/arc07_ch018_jp.md": {
+   "episode": 516,
+   "titleJa": "城郭都市グァラル攻防戦",
+   "sha256": "8992ccb12e86981a7baa8fefb25afb026160318b4aad2eba0abd862d9c6fc392"
+  },
+  "raws_jp/arc_7/arc07_ch019_jp.md": {
+   "episode": 517,
+   "titleJa": "忌々しい再会",
+   "sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3"
+  },
+  "raws_jp/arc_7/arc07_ch020_jp.md": {
+   "episode": 518,
+   "titleJa": "皇帝／商人／ナツキ・スバル",
+   "sha256": "87a4649119272cf955e9fefc4e42172795f9bcfcd15ffe377303bde55f836449"
+  },
+  "raws_jp/arc_7/arc07_ch021_jp.md": {
+   "episode": 519,
+   "titleJa": "ズィクル・オスマン",
+   "sha256": "840ddb69aa577ee704e14781dae5351cc7dccf915cef4b22d2a4dc1fde55bc4a"
+  },
+  "raws_jp/arc_7/arc07_ch022_jp.md": {
+   "episode": 520,
+   "titleJa": "無血開城計画",
+   "sha256": "493789d9c98ab9b807469aa2f23d8101cfd4b76a9285c70d6d094cd8cd8723f9"
+  },
+  "raws_jp/arc_7/arc07_ch023_jp.md": {
+   "episode": 521,
+   "titleJa": "楽士ナツミ・シュバルツ",
+   "sha256": "c99d9464ad81da1940c293c03c6cae926111da933a97463980a40835a4bca999"
+  },
+  "raws_jp/arc_7/arc07_ch024_jp.md": {
+   "episode": 522,
+   "titleJa": "傲岸不遜",
+   "sha256": "aac555ce7bb811391d51d54c6b93a9d7a4e876aadb8d8b1719756cde5944986e"
+  },
+  "raws_jp/arc_7/arc07_ch025_jp.md": {
+   "episode": 523,
+   "titleJa": "再会は燃える血潮の如く",
+   "sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb"
+  },
+  "raws_jp/arc_7/arc07_ch026_jp.md": {
+   "episode": 524,
+   "titleJa": "踊る円卓会議",
+   "sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9"
+  },
+  "raws_jp/arc_7/arc07_ch027_jp.md": {
+   "episode": 525,
+   "titleJa": "持つモノと持たざるモノ",
+   "sha256": "a00cd13f1da8550ddc6bd8c510083210ecc250d73f817cb219dfc90f40dece95"
+  },
+  "raws_jp/arc_7/arc07_ch028_jp.md": {
+   "episode": 526,
+   "titleJa": "勝利条件",
+   "sha256": "3f5b43c0838f7886e8c3f2f0320ebbd82ae77b8980611219a2d764a3be649532"
+  },
+  "raws_jp/arc_7/arc07_ch029_jp.md": {
+   "episode": 527,
+   "titleJa": "それぞれの立ち方",
+   "sha256": "0b55956b2f7c1ed906f978f630151169dad064bb548edad719130bcb92ca4b88"
+  },
+  "raws_jp/arc_7/arc07_ch030_jp.md": {
+   "episode": 528,
+   "titleJa": "自称英雄ナツキ・スバル",
+   "sha256": "fddd68cbb609cb504dad3a87ca08c56d23f1fa2a8766d3d2275878920ab3d939"
+  },
+  "raws_jp/arc_7/arc07_ch031_jp.md": {
+   "episode": 529,
+   "titleJa": "同郷の語らい",
+   "sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2"
+  },
+  "raws_jp/arc_7/arc07_ch032_jp.md": {
+   "episode": 530,
+   "titleJa": "進むべき道筋",
+   "sha256": "67684edf33008124de40ec26ef057dc57e7c45afb69303be1c6bab6172dd35e9"
+  },
+  "raws_jp/arc_7/arc07_ch033_jp.md": {
+   "episode": 531,
+   "titleJa": "いざ、魔都への旅路へ",
+   "sha256": "9b2624ca2a5173465c373aa21ecdf68c236085482581138329a17dbb20b22c88"
+  },
+  "raws_jp/arc_7/arc07_ch034_jp.md": {
+   "episode": 532,
+   "titleJa": "馬車での一悶着",
+   "sha256": "b529ec0966339e296a50b57916c7ef027a9634815117c326d235c9c6ce860942"
+  },
+  "raws_jp/arc_7/arc07_ch035_jp.md": {
+   "episode": 533,
+   "titleJa": "語らう夜",
+   "sha256": "39fe2d2da3b1512d4f756a9ec5165d8daeb08e894724b41b7d1bef7b6691a056"
+  },
+  "raws_jp/arc_7/arc07_ch036_jp.md": {
+   "episode": 534,
+   "titleJa": "混沌たる魔都",
+   "sha256": "8b265a7eda2f995d902b9658a934ac8db6b2ef01938e758fbebee7f70fc92c6d"
+  },
+  "raws_jp/arc_7/arc07_ch037_jp.md": {
+   "episode": 535,
+   "titleJa": "紅瑠璃城の主",
+   "sha256": "e65943d0ca18f57f8a908b4f5b32995955034e23b7036e3cd59e540d741af157"
+  },
+  "raws_jp/arc_7/arc07_ch038_jp.md": {
+   "episode": 536,
+   "titleJa": "八年越しの褒美",
+   "sha256": "3f20b97f2a9a5e1155eca3ea84a28cf758c1d36cb98d33439222ba56db0076c3"
+  },
+  "raws_jp/arc_7/arc07_ch039_jp.md": {
+   "episode": 537,
+   "titleJa": "悪辣",
+   "sha256": "baa868c6d53655344ae50662b89040fa50ba66a7493d2fc42feeccc925042a3e"
+  },
+  "raws_jp/arc_7/arc07_ch040_jp.md": {
+   "episode": 538,
+   "titleJa": "ナチュキ・シュバル",
+   "sha256": "5431e5a339fefd1fae48a65cafb2a4fc9b7b9516089c5d618ef8f8f3a6689e10"
+  },
+  "raws_jp/arc_7/arc07_ch041_jp.md": {
+   "episode": 539,
+   "titleJa": "茶飲み話",
+   "sha256": "a4e00ba8a4dbd4fb4f1b7baee0e6a02d3d7cf14c42832c8506b36791801201ae"
+  },
+  "raws_jp/arc_7/arc07_ch042_jp.md": {
+   "episode": 540,
+   "titleJa": "野心の獣",
+   "sha256": "c62e98f1dc6fc9f8a7537b7654c8fa82672890e6adcac067bc851e9bf676fca3"
+  },
+  "raws_jp/arc_7/arc07_ch043_jp.md": {
+   "episode": 541,
+   "titleJa": "瞼の裏側",
+   "sha256": "d3557e094d593141a4e4dd33b403135753cd8ceae0ddd47fbd28b71e8842e3e3"
+  },
+  "raws_jp/arc_7/arc07_ch044_jp.md": {
+   "episode": 542,
+   "titleJa": "収縮する視野",
+   "sha256": "46588fcb0aee4070b16305068636def755e4ebb84ac785bcde794449603d81a6"
+  },
+  "raws_jp/arc_7/arc07_ch045_jp.md": {
+   "episode": 543,
+   "titleJa": "コンコン",
+   "sha256": "d9488f9efa20625fa70efdc0e0887b314e018e1c4ec1ba8d61b41545e4631745"
+  },
+  "raws_jp/arc_7/arc07_ch046_jp.md": {
+   "episode": 544,
+   "titleJa": "幼い蛮勇",
+   "sha256": "e891a88af3f380831379321e6dff188c72a26fd12b32ac92c52513d1a2844410"
+  },
+  "raws_jp/arc_7/arc07_ch047_jp.md": {
+   "episode": 545,
+   "titleJa": "消えぬ■■",
+   "sha256": "6ccaa5562b6322c2d5e2c9fc3fdb83eb928c86beb054aeb806230d7f66675fa7"
+  },
+  "raws_jp/arc_7/arc07_ch048_jp.md": {
+   "episode": 546,
+   "titleJa": "思惑絡み合いし魔都",
+   "sha256": "e61d2dab5014ee152c5eed2d650e996692d5df1b5669aa509c70e009802018c6"
+  },
+  "raws_jp/arc_7/arc07_ch049_jp.md": {
+   "episode": 547,
+   "titleJa": "星の巡り合わせ",
+   "sha256": "fc10536f7510f214b8da5583696365d98d090733673b3884fb2554b1a6dad669"
+  },
+  "raws_jp/arc_7/arc07_ch050_jp.md": {
+   "episode": 548,
+   "titleJa": "眺めのいい\"穴\"",
+   "sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d"
+  },
+  "raws_jp/arc_7/arc07_ch051_jp.md": {
+   "episode": 549,
+   "titleJa": "魔都の女主人",
+   "sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da"
+  },
+  "raws_jp/arc_7/arc07_ch052_jp.md": {
+   "episode": 550,
+   "titleJa": "恋心は譲れない",
+   "sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43"
+  },
+  "raws_jp/arc_7/arc07_ch053_jp.md": {
+   "episode": 551,
+   "titleJa": "十一秒のその先",
+   "sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2"
+  },
+  "raws_jp/arc_7/arc07_ch054_jp.md": {
+   "episode": 552,
+   "titleJa": "理想郷カオスフレーム",
+   "sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b"
+  },
+  "raws_jp/arc_7/arc07_ch054b_jp.md": {
+   "episode": 560,
+   "titleJa": "蒼穹を覆う",
+   "sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3"
+  },
+  "raws_jp/arc_7/arc07_ch055_jp.md": {
+   "episode": 553,
+   "titleJa": "魔都狂騒曲",
+   "sha256": "9dc5f953b9275fc852ace871523e47bb504fb37aaa5b5eec9faa2045605e27cc"
+  },
+  "raws_jp/arc_7/arc07_ch055b_jp.md": {
+   "episode": 561,
+   "titleJa": "城郭都市狂騒曲",
+   "sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126"
+  },
+  "raws_jp/arc_7/arc07_ch056_jp.md": {
+   "episode": 554,
+   "titleJa": "大災",
+   "sha256": "17ac90f642936b2341d091d50e4ea65e3b14f8475e9d00dbb022c6c374d7083e"
+  },
+  "raws_jp/arc_7/arc07_ch056b_jp.md": {
+   "episode": 562,
+   "titleJa": "飛竜災害",
+   "sha256": "19a9c562727a204a6fae7c7c3c4c8e94d6b80a8b12aad57a69062c7e1f7a0036"
+  },
+  "raws_jp/arc_7/arc07_ch057_jp.md": {
+   "episode": 555,
+   "titleJa": "賢くは生きられない",
+   "sha256": "0334dcb613e48f9f3dcd21ffdffa30fee3319deba1e85ba204d92c7141dd401f"
+  },
+  "raws_jp/arc_7/arc07_ch057b_jp.md": {
+   "episode": 563,
+   "titleJa": "大馬鹿と呼ばれて構わない",
+   "sha256": "2ec2f43f4c28df9f8764d80f742e85218fdf37b5c72f621d7f8c630d572bfc2e"
+  },
+  "raws_jp/arc_7/arc07_ch058_jp.md": {
+   "episode": 557,
+   "titleJa": "寄る辺なきモノたち",
+   "sha256": "507731289e00f23b5ce0e6cbf44a0753fc17f0f5bd49afd25d5c97bdcb28c9c2"
+  },
+  "raws_jp/arc_7/arc07_ch058b_jp.md": {
+   "episode": 564,
+   "titleJa": "寄る辺を持たぬモノたち",
+   "sha256": "adbd0b518f19349137ecc3c0c002bcf9973a40c68d0a7612aacf7f240c8a1d2f"
+  },
+  "raws_jp/arc_7/arc07_ch059_jp.md": {
+   "episode": 558,
+   "titleJa": "タリッタ・シュドラク",
+   "sha256": "3ebc85e28efa0fe5ffd070d758e4b0dfa32de0a6b47a8a11ffa11b67423dc147"
+  },
+  "raws_jp/arc_7/arc07_ch059b_jp.md": {
+   "episode": 565,
+   "titleJa": "フロップ・オコーネル",
+   "sha256": "34396d2c4d977ebaa641b8efc491a0ea2c310a37832cbd233ad8814475b2e0f2"
+  },
+  "raws_jp/arc_7/arc07_ch060_jp.md": {
+   "episode": 559,
+   "titleJa": "波乱の胤蒔き",
+   "sha256": "1ca013c7dbfee1f4a08d0d62d3fb6d9d0eded2113df87167767e285b8a314707"
+  },
+  "raws_jp/arc_7/arc07_ch061_jp.md": {
+   "episode": 566,
+   "titleJa": "ようこそ、剣奴孤島へ！",
+   "sha256": "37a603f6daa05b06ae8a8000acd7d8d65c23b43e78ebd6af21094adc6a9bbd1c"
+  },
+  "raws_jp/arc_7/arc07_ch062_jp.md": {
+   "episode": 567,
+   "titleJa": "孤島の秩序",
+   "sha256": "1d23a005856a31efcf639a37a85fd7bfacb27049cb4b15663510876f4ab4ef70"
+  },
+  "raws_jp/arc_7/arc07_ch063_jp.md": {
+   "episode": 568,
+   "titleJa": "スパルカ",
+   "sha256": "657d1e48629eedb3881d3b983052fa51a412d4e720f55612bb858bf1702ea39f"
+  },
+  "raws_jp/arc_7/arc07_ch064_jp.md": {
+   "episode": 569,
+   "titleJa": "魔法の言葉",
+   "sha256": "53b6e905c27f2d9f8da3ba1e1fd001a79f3e217d28b3960d49e6663c8ef2a762"
+  },
+  "raws_jp/arc_7/arc07_ch065_jp.md": {
+   "episode": 570,
+   "titleJa": "学園フードファイター",
+   "sha256": "2826738123cf07eb22079f4ccc2ec95c69fb363ff2103f09b7071b88c2852d77"
+  },
+  "raws_jp/arc_7/arc07_ch066_jp.md": {
+   "episode": 571,
+   "titleJa": "ヒアイン・ヤッツ",
+   "sha256": "967602c93254a550ea6735ed558c2b075d8ba071bc91b134b9c78ba67d56ce1f"
+  },
+  "raws_jp/arc_7/arc07_ch067_jp.md": {
+   "episode": 572,
+   "titleJa": "奥歯の裏側",
+   "sha256": "fdac3a2ab749905e4869070d4f580aeb50e7e9b058c233c783330a4a63934052"
+  },
+  "raws_jp/arc_7/arc07_ch068_jp.md": {
+   "episode": 573,
+   "titleJa": "剣狼のお導き",
+   "sha256": "562135159ad5e7de5e7859125b110e72451f90fcfdbd1ace82ccaaba34c3ac2a"
+  },
+  "raws_jp/arc_7/arc07_ch069_jp.md": {
+   "episode": 574,
+   "titleJa": "帝都より来たる",
+   "sha256": "4c44c25bcf916045a713a41d8da250a0908384d66fa27fb95f316239b085a99d"
+  },
+  "raws_jp/arc_7/arc07_ch070_jp.md": {
+   "episode": 575,
+   "titleJa": "一個",
+   "sha256": "162bd8da03b3ae1fdc34ae1678a3f9394b5aa0781db082e59ed5c5e7a1cf95e1"
+  },
+  "raws_jp/arc_7/arc07_ch071_jp.md": {
+   "episode": 576,
+   "titleJa": "水",
+   "sha256": "d5d93e6b653f0db84f907612e10f3f22908962f744d9cd06120277354f1e6b90"
+  },
+  "raws_jp/arc_7/arc07_ch072_jp.md": {
+   "episode": 577,
+   "titleJa": "馬鹿馬鹿しい噂",
+   "sha256": "851489c0a2c92393cfa96478c1855f2c0d554e560a453f77074866902274a25f"
+  },
+  "raws_jp/arc_7/arc07_ch073_jp.md": {
+   "episode": 578,
+   "titleJa": "ヴァイツ・ログン",
+   "sha256": "444749f31b53826dee4baa37242be6979dcf7f84fa1531e2375b9f314bffb863"
+  },
+  "raws_jp/arc_7/arc07_ch074_jp.md": {
+   "episode": 579,
+   "titleJa": "イドラ・ミサンガ",
+   "sha256": "b272d176514eb9fb8bef0cc4e23b7b5ca480c1d2cd0827d1a4c6df2b4cc094b2"
+  },
+  "raws_jp/arc_7/arc07_ch075_jp.md": {
+   "episode": 580,
+   "titleJa": "I know",
+   "sha256": "13df38a4714e6685ded4a6c0de0fea675856dd38eb31747ba20dd082f64f15fa"
+  },
+  "raws_jp/arc_7/arc07_ch076_jp.md": {
+   "episode": 581,
+   "titleJa": "帝都にて邂逅す",
+   "sha256": "6679d1ece386dda5530898e089dcdd8c25ac201d4d182fc3f1259e32fa878df7"
+  },
+  "raws_jp/arc_7/arc07_ch077_jp.md": {
+   "episode": 582,
+   "titleJa": "運命の悪戯",
+   "sha256": "fb2eaf46b61d1ac963e5c0a53c6c1729d4e6263ad076b9e1ba4f1057c9f0ff8c"
+  },
+  "raws_jp/arc_7/arc07_ch078_jp.md": {
+   "episode": 583,
+   "titleJa": "一触即発の再会",
+   "sha256": "3032705afd467703812147b97237836bc39d3e40a1712f3799a9256de47267d3"
+  },
+  "raws_jp/arc_7/arc07_ch079_jp.md": {
+   "episode": 584,
+   "titleJa": "緋色の大笑",
+   "sha256": "a3296fd0bfa5da0d2dc13304ec0ff6c8b087df42bdc0a79645223d20e62874f6"
+  },
+  "raws_jp/arc_7/arc07_ch080_jp.md": {
+   "episode": 585,
+   "titleJa": "アイリスと茨の王",
+   "sha256": "3e64a99ebe736338d8a658a7b35a0d4abcd10b577cecb8468a640e0922d1082e"
+  },
+  "raws_jp/arc_7/arc07_ch081_jp.md": {
+   "episode": 586,
+   "titleJa": "女傑と道化",
+   "sha256": "498d8f16220a6834ae924395e93ba510e1849082e9ff707b5964648324d9a8d6"
+  },
+  "raws_jp/arc_7/arc07_ch082_jp.md": {
+   "episode": 587,
+   "titleJa": "反乱側の思惑",
+   "sha256": "d72b0a9112ee857e107cff510d666784e56d27f581c33af4fec710150b0fb482"
+  },
+  "raws_jp/arc_7/arc07_ch083_jp.md": {
+   "episode": 588,
+   "titleJa": "戦乱と戦場",
+   "sha256": "a034299014fdf0506c20bdf99b15abdc5766359965bc75fb823e76cf2ffd212d"
+  },
+  "raws_jp/arc_7/arc07_ch084_jp.md": {
+   "episode": 589,
+   "titleJa": "茶室",
+   "sha256": "8340e383334ec420145b47c5571a6b3bf72890ca48a42c3cf16b88d4b6412c9f"
+  },
+  "raws_jp/arc_7/arc07_ch085_jp.md": {
+   "episode": 590,
+   "titleJa": "ユージン",
+   "sha256": "7123eeae44f8d43fef360fb85f0e6cc3ad0051f3d782af112e93e78e9a9d492f"
+  },
+  "raws_jp/arc_7/arc07_ch086_jp.md": {
+   "episode": 591,
+   "titleJa": "五つの頂点",
+   "sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259"
+  },
+  "raws_jp/arc_7/arc07_ch087_jp.md": {
+   "episode": 592,
+   "titleJa": "頂点決戦",
+   "sha256": "7f116f2cde63a410f96a041d4dae3f89d9e43bf08f863ff23a6ce925407b2f42"
+  },
+  "raws_jp/arc_7/arc07_ch088_jp.md": {
+   "episode": 593,
+   "titleJa": "風穴",
+   "sha256": "5e21598d6ca39642477075a778348a866becb5221f2a48ba5bdd67e476e77c25"
+  },
+  "raws_jp/arc_7/arc07_ch089_jp.md": {
+   "episode": 594,
+   "titleJa": "カフマ・イルルクス",
+   "sha256": "865fa84de37abc18399341df27f985804485b5e8e76e28b460c7ffaa8c94860b"
+  },
+  "raws_jp/arc_7/arc07_ch090_jp.md": {
+   "episode": 595,
+   "titleJa": "地獄の揺り篭",
+   "sha256": "b0ec5ab58e9bb5073e3d9d688bd21f1e00c31f4b446325b2ea400de453c47e4a"
+  },
+  "raws_jp/arc_7/arc07_ch091_jp.md": {
+   "episode": 596,
+   "titleJa": "戦場を駆ける",
+   "sha256": "2ab3115238e3fc42a88447a5164f341e6860cc583eada96d559c4d9894d0c22b"
+  },
+  "raws_jp/arc_7/arc07_ch092_jp.md": {
+   "episode": 597,
+   "titleJa": "因縁の再燃",
+   "sha256": "28f5f5575b8fe1bc90fc3d3c10097342ecba788afca41c258e7f442cfda70561"
+  },
+  "raws_jp/arc_7/arc07_ch093_jp.md": {
+   "episode": 598,
+   "titleJa": "石塊の軍勢",
+   "sha256": "51bd2a334bb0e0ce98e223497d88a243218482e0249f6f93fb87f882e83686ac"
+  },
+  "raws_jp/arc_7/arc07_ch094_jp.md": {
+   "episode": 599,
+   "titleJa": "誰がための決心",
+   "sha256": "bf924b39ad7379e51350c85c58d53ad4e1a5f855e71d0ec6c4c9c8ae8733e77e"
+  },
+  "raws_jp/arc_7/arc07_ch095_jp.md": {
+   "episode": 600,
+   "titleJa": "頂点楚歌",
+   "sha256": "0ef7caa3a109cdb76dfa46f82046e387170e4b131a773a28227c9040aefac111"
+  },
+  "raws_jp/arc_7/arc07_ch096_jp.md": {
+   "episode": 601,
+   "titleJa": "深愛で描く",
+   "sha256": "fbbabe01e615b82829f3772851d78ff85cbfaee98829c6b2429317fa9a59a5d4"
+  },
+  "raws_jp/arc_7/arc07_ch097_jp.md": {
+   "episode": 602,
+   "titleJa": "西の彼方より来たる",
+   "sha256": "1a2dc5c6f345ad5e440af2273ad2877fa34f9412d50e3dc7da17cb83a6aba9f7"
+  },
+  "raws_jp/arc_7/arc07_ch098_jp.md": {
+   "episode": 603,
+   "titleJa": "プレアデス戦団",
+   "sha256": "aed169a0db995508cfa985f22c07c3bd1ecae49fb93d6671d8a28872f532b993"
+  },
+  "raws_jp/arc_7/arc07_ch099_jp.md": {
+   "episode": 604,
+   "titleJa": "空を統べるモノ",
+   "sha256": "e6f4aa3471ad0724f3beb0ba0b8e2a546447bada58badeb0cc3f078575fabeda"
+  },
+  "raws_jp/arc_7/arc07_ch100_jp.md": {
+   "episode": 605,
+   "titleJa": "頂点万化",
+   "sha256": "30538963a6ff54d4a58b1d539233c4352f7976101cea8507aa21e69510a66b14"
+  },
+  "raws_jp/arc_7/arc07_ch101_jp.md": {
+   "episode": 606,
+   "titleJa": "愛は炎",
+   "sha256": "85814a03e34fae1687578a8fab9f8eacf156019a1aa1067775c40d0d5f955fac"
+  },
+  "raws_jp/arc_7/arc07_ch102_jp.md": {
+   "episode": 607,
+   "titleJa": "覚悟の壁",
+   "sha256": "8a19b1c84dbc2c0274647adf19bcae186464fe33c4955cc4bde8e6af3f945cc9"
+  },
+  "raws_jp/arc_7/arc07_ch103_jp.md": {
+   "episode": 608,
+   "titleJa": "星の秒読み",
+   "sha256": "0ddc57b71e0e442d5493795e197fbb5784c04af617ddb7b436b617e479189a2f"
+  },
+  "raws_jp/arc_7/arc07_ch104_jp.md": {
+   "episode": 609,
+   "titleJa": "頂点乱麻（前編）",
+   "sha256": "b1c586900c0f6b2c6d3f9b7a81c29d794d9686eaea7d8a89aa165b5bfc86963d"
+  },
+  "raws_jp/arc_7/arc07_ch105_jp.md": {
+   "episode": 610,
+   "titleJa": "頂点乱麻（中編）",
+   "sha256": "05f65dc10621f65fd218fef60ff6753051458b87a2c961ba3e80f617330c8d70"
+  },
+  "raws_jp/arc_7/arc07_ch106_jp.md": {
+   "episode": 611,
+   "titleJa": "頂点乱麻（後編）",
+   "sha256": "2fd3aed351939343d3051f663609c52d8717707084d45e2ef1e3addcb5918322"
+  },
+  "raws_jp/arc_7/arc07_ch107_jp.md": {
+   "episode": 612,
+   "titleJa": "チシャ・ゴールド",
+   "sha256": "b8680ab62b53b3aef870aa14561f2f21b1c7a44f4fe28e8601e30e73daf45492"
+  },
+  "raws_jp/arc_7/arc07_ch108_jp.md": {
+   "episode": 613,
+   "titleJa": "来たる大災",
+   "sha256": "ec88e2f30779caa9dd7701fdb178d727efaa862f11c34694ac028c812c12be67"
+  },
+  "raws_jp/arc_7/arc07_ch109_jp.md": {
+   "episode": 614,
+   "titleJa": "帝国の剣狼",
+   "sha256": "103e844b5583444d2b669df0a1821f9a3fa2398ca6f50eb88df229e2917a7139"
+  },
+  "raws_jp/arc_7/arc07_ch110_jp.md": {
+   "episode": 615,
+   "titleJa": "言祝ぎ",
+   "sha256": "d2e81a066ce10572b0b4ad426d27c30007f2637bab679975f368db798f6b6be3"
+  },
+  "raws_jp/arc_8/arc08_ch001_jp.md": {
+   "episode": 617,
+   "titleJa": "勝利条件変更",
+   "sha256": "e7565ac1e64a430cc8b696a244e23216e32efc9c6c6a9d080775c8492de44cbf"
+  },
+  "raws_jp/arc_8/arc08_ch002_jp.md": {
+   "episode": 618,
+   "titleJa": "遺恨",
+   "sha256": "97908f8f76f8d20cb35e72c4dc4996f8dcd77ca9770b1e57fb2b860f38e76e98"
+  },
+  "raws_jp/arc_8/arc08_ch003_jp.md": {
+   "episode": 619,
+   "titleJa": "三つの理由",
+   "sha256": "1275e3a31d4ec4acaacaa9301c569fb0c7c5feb8e521f1e78e2619ab1c1ef762"
+  },
+  "raws_jp/arc_8/arc08_ch004_jp.md": {
+   "episode": 620,
+   "titleJa": "戦士の本能",
+   "sha256": "c1f02072c66e863455d0c36d4d4b2d27151f9e342fddf99a23d8d11bfc505b72"
+  },
+  "raws_jp/arc_8/arc08_ch005_jp.md": {
+   "episode": 621,
+   "titleJa": "赦し",
+   "sha256": "62c3053d5553fc632233fbe2d708d70213678f5b0922e25f21f8c05cf968d817"
+  },
+  "raws_jp/arc_8/arc08_ch006_jp.md": {
+   "episode": 622,
+   "titleJa": "赦しは乞わない",
+   "sha256": "7807cf85aef919564db2f9adb192116d5b435c064dcc96d513cfef41b0396122"
+  },
+  "raws_jp/arc_8/arc08_ch007_jp.md": {
+   "episode": 623,
+   "titleJa": "トッド・ファング",
+   "sha256": "a2a02574440f8bad0efca01c6533ff60d01354467114a928d5f8c0588b092427"
+  },
+  "raws_jp/arc_8/arc08_ch008_jp.md": {
+   "episode": 624,
+   "titleJa": "未来の展望",
+   "sha256": "2fe44ce64795b894fa956ac6d3fe55e63b81020fd2807b5e9a9c922f1879d035"
+  },
+  "raws_jp/arc_8/arc08_ch009_jp.md": {
+   "episode": 625,
+   "titleJa": "愛すると決めて",
+   "sha256": "0beb594493918b6d09cfb9b3a69f7fa7c5227ab4e67a4e869244ce9dc39aea0d"
+  },
+  "raws_jp/arc_8/arc08_ch010_jp.md": {
+   "episode": 626,
+   "titleJa": "誰も独りにはなれない",
+   "sha256": "541be9203f5ba29b95540fefafda6b480f460ed94feb8d033285a7bf340b5dad"
+  },
+  "raws_jp/arc_8/arc08_ch011_jp.md": {
+   "episode": 627,
+   "titleJa": "うるせぇ",
+   "sha256": "558579db6e07bda946603f9aa9c1b3299bd5ab36c67fbcac3e88ef53ca6bcc0f"
+  },
+  "raws_jp/arc_8/arc08_ch012_jp.md": {
+   "episode": 628,
+   "titleJa": "ナツキ・スバルとヴィンセント・アベルクス",
+   "sha256": "73f182ea1b1e8b55c7a41a2f0834bb5786cbd7aa12ec0aaf03c0d0306ba124d5"
+  },
+  "raws_jp/arc_8/arc08_ch013_jp.md": {
+   "episode": 629,
+   "titleJa": "それぞれの傷",
+   "sha256": "850d66811381eb58945b2505c60f71104cd154e15cfbc65c716974e7e6b5f525"
+  },
+  "raws_jp/arc_8/arc08_ch014_jp.md": {
+   "episode": 630,
+   "titleJa": "王国と帝国",
+   "sha256": "c11b3a8ee3eaed0ccabe2480f80efbd3a86a4055b4ae0b02beb3d3f8c0b495cb"
+  },
+  "raws_jp/arc_8/arc08_ch015_jp.md": {
+   "episode": 631,
+   "titleJa": "礼賛",
+   "sha256": "0c0d73bda3cb39b32b8ee6c33b86c1cbb3e0cca679e10e8e9e4c85b6a1a47f09"
+  },
+  "raws_jp/arc_8/arc08_ch016_jp.md": {
+   "episode": 632,
+   "titleJa": "屍人災害",
+   "sha256": "3f911fcb54c427312a80b97f69cc6fe9d298240ada4d6a18bbb9d9a61f519c08"
+  },
+  "raws_jp/arc_8/arc08_ch017_jp.md": {
+   "episode": 633,
+   "titleJa": "魔法的アプローチ",
+   "sha256": "a8173077b3ef39ed655c34129690e25743c0f4ff9e52bfd8bde1e6d84dd85fa8"
+  },
+  "raws_jp/arc_8/arc08_ch018_jp.md": {
+   "episode": 634,
+   "titleJa": "再会も束の間",
+   "sha256": "3885c2551aa8a94d4ddd29de904f107a151960c0e91c0150bc8d4828fa63490a"
+  },
+  "raws_jp/arc_8/arc08_ch019_jp.md": {
+   "episode": 635,
+   "titleJa": "バルガ・クロムウェルの策",
+   "sha256": "39b28861695e4bc25a5aa243742459f0e64d734562f4027efd555411cc17728b"
+  },
+  "raws_jp/arc_8/arc08_ch020_jp.md": {
+   "episode": 636,
+   "titleJa": "二つの光",
+   "sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1"
+  },
+  "raws_jp/arc_8/arc08_ch021_jp.md": {
+   "episode": 637,
+   "titleJa": "避けては通れぬ宿命",
+   "sha256": "99392d48b7b6f5ff758a1bf631a17a602ccca1cb7259e203792b7d5a78e3b9c7"
+  },
+  "raws_jp/arc_8/arc08_ch022_jp.md": {
+   "episode": 638,
+   "titleJa": "信じたい。許さない",
+   "sha256": "28f8e7b785a29e1ba3539c76d3c852515efa467774e439b6164a1c298053c9e2"
+  },
+  "raws_jp/arc_8/arc08_ch023_jp.md": {
+   "episode": 639,
+   "titleJa": "ルイ",
+   "sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713"
+  },
+  "raws_jp/arc_8/arc08_ch024_jp.md": {
+   "episode": 640,
+   "titleJa": "光の歩き方",
+   "sha256": "9db408ae4564c71efbf168d3b49dc48f022179c1e5f46365a4e2dd24448cde79"
+  },
+  "raws_jp/arc_8/arc08_ch025_jp.md": {
+   "episode": 641,
+   "titleJa": "死にゆくものの願い",
+   "sha256": "8259de3b2d832fe0f695c9d17963ccd6c4e8751db310a257e57be3c14ab993d9"
+  },
+  "raws_jp/arc_8/arc08_ch026_jp.md": {
+   "episode": 642,
+   "titleJa": "毒姫",
+   "sha256": "85df5763b6ddf8d5297317ef2f352572207bda092256d71bdd05a61e69a280db"
+  },
+  "raws_jp/arc_8/arc08_ch027_jp.md": {
+   "episode": 643,
+   "titleJa": "ベルステツ・フォンダルフォン",
+   "sha256": "7351b9781c40041f0497a7eed01390bc26e8e36ad5765d41379683419bb896bb"
+  },
+  "raws_jp/arc_8/arc08_ch028_jp.md": {
+   "episode": 644,
+   "titleJa": "帝国の兄妹",
+   "sha256": "2244ff769a2e2c48c440390e3fae9ccd70757364d1df0d53984ffc20d63d466b"
+  },
+  "raws_jp/arc_8/arc08_ch029_jp.md": {
+   "episode": 645,
+   "titleJa": "愛たくなかった",
+   "sha256": "194fdd8dc2c4570cd90d2abc09447e376e3fab5ec0f190c0c940dece213e0dfc"
+  },
+  "raws_jp/arc_8/arc08_ch030_jp.md": {
+   "episode": 646,
+   "titleJa": "凶報",
+   "sha256": "e2e856ee1066fef9f06d3e1b3dd9ce46cc695d3678e7c844fdf52307ab3a1efb"
+  },
+  "raws_jp/arc_8/arc08_ch031_jp.md": {
+   "episode": 647,
+   "titleJa": "石塊",
+   "sha256": "7f33d611a179756f3f04bdb16235add1bd4dfb91822f28fbb50956d24ca7e677"
+  },
+  "raws_jp/arc_8/arc08_ch032_jp.md": {
+   "episode": 648,
+   "titleJa": "選抜メンバー",
+   "sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2"
+  },
+  "raws_jp/arc_8/arc08_ch033_jp.md": {
+   "episode": 649,
+   "titleJa": "愛を裁く",
+   "sha256": "e96e2e08527344051463dbfc0ba8ecb7f9a6a037604ea2630d7e6f3d0defe617"
+  },
+  "raws_jp/arc_8/arc08_ch034_jp.md": {
+   "episode": 650,
+   "titleJa": "言い訳しなきゃ許さない",
+   "sha256": "0b8cee6b9462101cd4eecfdd2294d15092b2bf64edce22bbd8acc3be5fed91d3"
+  },
+  "raws_jp/arc_8/arc08_ch035_jp.md": {
+   "episode": 651,
+   "titleJa": "命懸けの仕事",
+   "sha256": "e35759946bb5196b556e19609edb662b30735b67930a674ac9e93c9fb491c063"
+  },
+  "raws_jp/arc_8/arc08_ch036_jp.md": {
+   "episode": 652,
+   "titleJa": "屍都ルプガナ",
+   "sha256": "5379230c7cd30accfbf70419852b31c8bdd1b3929d31a401ec5e748ce97f93fb"
+  },
+  "raws_jp/arc_8/arc08_ch037_jp.md": {
+   "episode": 653,
+   "titleJa": "伏線のお時間",
+   "sha256": "caaf83743e2e923a44eac8a2c5d971fdf69e5001da817ce5c53f77bf31f53e42"
+  },
+  "raws_jp/arc_8/arc08_ch038_jp.md": {
+   "episode": 654,
+   "titleJa": "ロウアン・セグムント",
+   "sha256": "af148cf4e9a4ba693f653a68c15d142225817fa4920f9ba18a6734fd829bbc66"
+  },
+  "raws_jp/arc_8/arc08_ch039_jp.md": {
+   "episode": 655,
+   "titleJa": "笑う埒外",
+   "sha256": "e6e44eff9d0c3d22746f4c23f06cd8affde85b43c1c5fcc1216248e9e9e485c2"
+  },
+  "raws_jp/arc_8/arc08_ch040_jp.md": {
+   "episode": 656,
+   "titleJa": "取るに足らない脅威",
+   "sha256": "082d3a822a7509daf872e1c853bf952a4c99436d63260bc713e91f3455c7b657"
+  },
+  "raws_jp/arc_8/arc08_ch041_jp.md": {
+   "episode": 657,
+   "titleJa": "地獄の在処",
+   "sha256": "3d096aa6ea22a8a93fdf0616c3d8423e005c68bb71e375d1cd5c349c178bd7ee"
+  },
+  "raws_jp/arc_8/arc08_ch042_jp.md": {
+   "episode": 658,
+   "titleJa": "大いなる奴隷",
+   "sha256": "06a09019c1022f2dc93a1da6a3bbf30fe3767a67ea49e5e80a1bafdfda955f52"
+  },
+  "raws_jp/arc_8/arc08_ch043_jp.md": {
+   "episode": 659,
+   "titleJa": "それぞれの本懐",
+   "sha256": "04091aea2d20dfe93eee45bd0884c0c76219034bbcca06a1c0d0c2dc138de01c"
+  },
+  "raws_jp/arc_8/arc08_ch044_jp.md": {
+   "episode": 661,
+   "titleJa": "信頼の応え方",
+   "sha256": "83b8fbb8e6725fb5c16467a2d0cd893b03bc1894e4ad7fe624b21dfde8677892"
+  },
+  "raws_jp/arc_8/arc08_ch045_jp.md": {
+   "episode": 662,
+   "titleJa": "星の落とし方",
+   "sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682"
+  },
+  "raws_jp/arc_8/arc08_ch046_jp.md": {
+   "episode": 663,
+   "titleJa": "風の味",
+   "sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192"
+  },
+  "raws_jp/arc_8/arc08_ch047_jp.md": {
+   "episode": 664,
+   "titleJa": "タンザ",
+   "sha256": "79a932e200a78fa03b8191ce458480895e1bf2e5873ff9fcd5748618d37a2dfa"
+  },
+  "raws_jp/arc_8/arc08_ch048_jp.md": {
+   "episode": 665,
+   "titleJa": "茨の呪い",
+   "sha256": "c55f1dfb3ba8664fb0c1d1123cd47a1a594c34e319bbf980f127b0ecb657935b"
+  },
+  "raws_jp/arc_8/arc08_ch049_jp.md": {
+   "episode": 666,
+   "titleJa": "茨の王",
+   "sha256": "fe0d491396303abcc083ec4238b728593681fb502ec0315b0824723dc42111c0"
+  },
+  "raws_jp/arc_8/arc08_ch050_jp.md": {
+   "episode": 667,
+   "titleJa": "ユーガルド・ヴォラキア",
+   "sha256": "7b2c21d56caf0b5fe76b61a8dcd18906eb06fba59648a4556be3da49e2ab74db"
+  },
+  "raws_jp/arc_8/arc08_ch051_jp.md": {
+   "episode": 668,
+   "titleJa": "テンノーザン",
+   "sha256": "cc793762c7b0eaba978f8608c25918d842bb22c539bd488e6a94b1a2dd398768"
+  },
+  "raws_jp/arc_8/arc08_ch052_jp.md": {
+   "episode": 669,
+   "titleJa": "ミディアム・オコーネル",
+   "sha256": "f4fcc4519b4fc5b1cace17df7a8ab8b2ddc91ab9045003a1f314a877cc7890d7"
+  },
+  "raws_jp/arc_8/arc08_ch053_jp.md": {
+   "episode": 670,
+   "titleJa": "魔弾の射手",
+   "sha256": "4c99ffb55619680468fe20e42ce8ba0e9319b387ae61dbcbf3979a0484788efe"
+  },
+  "raws_jp/arc_8/arc08_ch054_jp.md": {
+   "episode": 671,
+   "titleJa": "ソーマトウ",
+   "sha256": "ccc8d395f886903d74c08f64271421620ffa013fcd9e849114a432e2b763bd4b"
+  },
+  "raws_jp/arc_8/arc08_ch055_jp.md": {
+   "episode": 672,
+   "titleJa": "マデリン・エッシャルト",
+   "sha256": "3ab461b13d53135f3c0700cf80c90aa8beaecb5019a925f150c27839c5b281d3"
+  },
+  "raws_jp/arc_8/arc08_ch056_jp.md": {
+   "episode": 673,
+   "titleJa": "アラキア",
+   "sha256": "8c3dbf86210ecd659a2bdede9bbe7bb73167e9a66250bc266349c336858a7ea6"
+  },
+  "raws_jp/arc_8/arc08_ch057_jp.md": {
+   "episode": 674,
+   "titleJa": "セシルス・セグムント",
+   "sha256": "8ce46ff8ab113fceef85435fd3cca7d7910616b5ad575f45fb50977db0765bf0"
+  },
+  "raws_jp/arc_8/arc08_ch058_jp.md": {
+   "episode": 675,
+   "titleJa": "存在の証明",
+   "sha256": "89b1698e3000a014577d572403144eaa480319ea617482f3e35498577d44eaf5"
+  },
+  "raws_jp/arc_8/arc08_ch059_jp.md": {
+   "episode": 678,
+   "titleJa": "スピンクス",
+   "sha256": "566c1231bb6798755f6a2a4e392ff5087085a77b48e17e438adf7621e18a3561"
+  },
+  "raws_jp/arc_8/arc08_ch060_jp.md": {
+   "episode": 679,
+   "titleJa": "魔女",
+   "sha256": "a908a0d11c0bd3539230abe07e363396cf6d0cf06963046d707dd0a24aea9268"
+  },
+  "raws_jp/arc_8/arc08_ch061_jp.md": {
+   "episode": 680,
+   "titleJa": "パラディオ・マネスク",
+   "sha256": "a4062f52829b49500de6267809aeb5a9483109b33f955f26856cdf1d960c5b5b"
+  },
+  "raws_jp/arc_8/arc08_ch062_jp.md": {
+   "episode": 681,
+   "titleJa": "愛の力",
+   "sha256": "d890438a4a61515afd4a5c06c740d99fd217ce7ce960b8e7783ef4a09f05df7f"
+  },
+  "raws_jp/arc_8/arc08_ch063_jp.md": {
+   "episode": 682,
+   "titleJa": "唇に奇跡を含んで",
+   "sha256": "c1925b80f6024c527fd77523c8dcaa3c4aeccd61d70ef1148add7e18422a4d5f"
+  },
+  "raws_jp/arc_8/arc08_ch064_jp.md": {
+   "episode": 683,
+   "titleJa": "帝国の親子",
+   "sha256": "fc9fc88de8ad34552d23b660792a69fa6cba897bd6303150905452d1d16bb5ec"
+  },
+  "raws_jp/arc_8/arc08_ch065_jp.md": {
+   "episode": 684,
+   "titleJa": "星降る帝都",
+   "sha256": "b7b487f9405294b625d49172f83fbcdc04b1f34cd26d13ad3ba6401d85e69e17"
+  },
+  "raws_jp/arc_8/arc08_ch066_jp.md": {
+   "episode": 685,
+   "titleJa": "魔晶砲",
+   "sha256": "f8447458599ace7961e0beb7969e2b348190e3a288c91118bc10f9eb6acca320"
+  },
+  "raws_jp/arc_8/arc08_ch067_jp.md": {
+   "episode": 686,
+   "titleJa": "持てる手札",
+   "sha256": "d7b0e1faf529fb71d303897fdebbb83847abaa69db8f26fb84c0353f37b2551f"
+  },
+  "raws_jp/arc_8/arc08_ch068_jp.md": {
+   "episode": 687,
+   "titleJa": "惚れた男",
+   "sha256": "4b97085dfb8d39a4565877a3bd7d4b98db2f85160c7821379f19a29906956662"
+  },
+  "raws_jp/arc_8/arc08_ch069_jp.md": {
+   "episode": 688,
+   "titleJa": "許そう",
+   "sha256": "386ad419d9d59ccf75de8fc90dbe199862ddae31dbd99791990cda7bc0e54113"
+  },
+  "raws_jp/arc_8/arc08_ch070_jp.md": {
+   "episode": 689,
+   "titleJa": "最後の策",
+   "sha256": "6b6b76889470d908efba48d061dc31195fabdcab69cdc19fb250c5f0c2c1b2a1"
+  },
+  "raws_jp/arc_8/arc08_ch071_jp.md": {
+   "episode": 690,
+   "titleJa": "英雄幻想",
+   "sha256": "ee56d77737a83afc22b54df8b4c4e7bdf795061d900ad5512cb44f7a710967e3"
+  },
+  "raws_jp/arc_8/arc08_ch072_jp.md": {
+   "episode": 691,
+   "titleJa": "太陽姫",
+   "sha256": "e6e8e67d1d54b182f2b5377d46a8fb405e7ed8a8de42d7b03671a44d681f3ef7"
+  },
+  "raws_jp/arc_8/arc08_ch073_jp.md": {
+   "episode": 692,
+   "titleJa": "宿敵",
+   "sha256": "ff3b37ba37793edaa1bfb55863cbb8418083d11712caf88f5648f86adac3f0bb"
+  },
+  "raws_jp/arc_8/arc08_ch074_jp.md": {
+   "episode": 693,
+   "titleJa": "愛",
+   "sha256": "bbe6ff28ee2ed244a5ff02017e0c2850f3a4ce75313bd2702102ef2f28375c96"
+  },
+  "raws_jp/arc_8/extras/arc08_ext01_makuai_jp.md": {
+   "episode": 660,
+   "titleJa": "ウビルク",
+   "sha256": "dc2fe321a429c1ebfcb00882f2d569a89d46089e414241e3f1eb9968cc13e8ce"
+  },
+  "raws_jp/arc_8/extras/arc08_ext02_shuumaku_jp.md": {
+   "episode": 694,
+   "titleJa": "プリシラ・バーリエル",
+   "sha256": "f20ed7c37fe804caba00c5e0252aea26498443961849e0a4c6a9d116ea86fd88"
+  },
+  "raws_jp/arc_9/arc09_ch001_jp.md": {
+   "episode": 695,
+   "titleJa": "祈りよ雲のように",
+   "sha256": "1f2248c6ec92039686d98d9343e9a388b6562f597b5a3d9efbeaf09bf0760029"
+  },
+  "raws_jp/arc_9/arc09_ch002_jp.md": {
+   "episode": 696,
+   "titleJa": "悪役は気取らない",
+   "sha256": "b84781439961ea893aee9615e5dee7b55d83801b8c277ef11317788ea2f30564"
+  },
+  "raws_jp/arc_9/arc09_ch003_jp.md": {
+   "episode": 697,
+   "titleJa": "それぞれに貴女を悼む",
+   "sha256": "1f52c616d2c9121f5b38ee4085fa2ffb6701f5890c7807b7eb131558f3b57d5c"
+  },
+  "raws_jp/arc_9/arc09_ch004_jp.md": {
+   "episode": 698,
+   "titleJa": "オタンコナス",
+   "sha256": "21b845eb2d18b1e33c6eaacc7ad00d6914841f4a9387c44355fb665f1db57f4f"
+  },
+  "raws_jp/arc_9/arc09_ch005_jp.md": {
+   "episode": 699,
+   "titleJa": "九百三十一発",
+   "sha256": "d850269ea84d19936c722f12bb935a3748e4d5f0b75be49eb811f4fe06f8440a"
+  },
+  "raws_jp/arc_9/arc09_ch006_jp.md": {
+   "episode": 700,
+   "titleJa": "門出",
+   "sha256": "d9a9a2710518436a761e5696ca177c3bb26a878d5c38031c8ee128cb37ed4a7e"
+  },
+  "raws_jp/arc_9/arc09_ch007_jp.md": {
+   "episode": 702,
+   "titleJa": "砂風の再会",
+   "sha256": "d3d78630e0d06f44d776d30e56b8f2ab6d4b50b845587e066ba292477c9f3e79"
+  },
+  "raws_jp/arc_9/arc09_ch008_jp.md": {
+   "episode": 703,
+   "titleJa": "後悔の仕方",
+   "sha256": "6fa585fa7d1ca828835a7fc6e4a4e4937acb1b4b0815551c6bad50faa82d42e9"
+  },
+  "raws_jp/arc_9/arc09_ch009_jp.md": {
+   "episode": 704,
+   "titleJa": "高効率魔導式誘導扉",
+   "sha256": "f540dcfb174654fdf2aa95de5b386add2671f984d788739bc3ccb4b8f411e30c"
+  },
+  "raws_jp/arc_9/arc09_ch010_jp.md": {
+   "episode": 705,
+   "titleJa": "リミットは三日",
+   "sha256": "515b5a4436e81cb7f150a11f54bb613ad518b4564e770cf74c83133b665ef3a7"
+  },
+  "raws_jp/arc_9/arc09_ch011_jp.md": {
+   "episode": 706,
+   "titleJa": "君はもうどこにもいない",
+   "sha256": "c89a566932359b26c9da340f29a1eaa52c0bc4e8c827bba16ff86388dca5652e"
+  },
+  "raws_jp/arc_9/arc09_ch012_jp.md": {
+   "episode": 707,
+   "titleJa": "那由多の先の星明かり",
+   "sha256": "dcd52335af9381dd402995bb0476dec15c327dc5b2218bfa993d482e35c8ee00"
+  },
+  "raws_jp/arc_9/arc09_ch013_jp.md": {
+   "episode": 708,
+   "titleJa": "最も愛されたモノと最も愛されぬモノ",
+   "sha256": "41c8313954a79354339664c4a3be4c7db6d5eb4fe732dfe8a683ce45f71ccdc7"
+  },
+  "raws_jp/arc_9/arc09_ch014_jp.md": {
+   "episode": 709,
+   "titleJa": "最強",
+   "sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005"
+  },
+  "raws_jp/arc_9/arc09_ch015_jp.md": {
+   "episode": 710,
+   "titleJa": "敗北者",
+   "sha256": "aca27db752c30bf6c7036bd0131e3afefd2a7cdad1ce5e36cdd07ee897b0372b"
+  },
+  "raws_jp/arc_9/arc09_ch016_jp.md": {
+   "episode": 711,
+   "titleJa": "共犯者",
+   "sha256": "81fbd8483665b1ad3782984c09959a5b1be2871e470aaa18e7a27be6cebda5b0"
+  },
+  "raws_jp/arc_9/arc09_ch017_jp.md": {
+   "episode": 712,
+   "titleJa": "どうか、許さないで",
+   "sha256": "f7a0764549764c092b68f0d9151bbc50161ae86c53e942bc42e7016d26a5f858"
+  },
+  "raws_jp/arc_9/arc09_ch018_jp.md": {
+   "episode": 713,
+   "titleJa": "百倍厄介",
+   "sha256": "189a79168ea687f44401b6a468d9807a671a60a5bb7ca6f11186db99b1588341"
+  },
+  "raws_jp/arc_9/arc09_ch019_jp.md": {
+   "episode": 714,
+   "titleJa": "裏の掻き合い",
+   "sha256": "02153972fa63b7e3eafb400b8956671b4d088ce44aa1b9915349bf90da9d19fa"
+  },
+  "raws_jp/arc_9/arc09_ch020_jp.md": {
+   "episode": 715,
+   "titleJa": "命の使い方",
+   "sha256": "d64b2b5508fc204482f17b7eccaeafb79b04ec2f0917078931d994c652961cff"
+  },
+  "raws_jp/arc_9/arc09_ch021_jp.md": {
+   "episode": 716,
+   "titleJa": "バルガ・クロムウェル",
+   "sha256": "4ae5554fff91f7ac0bb5825237e46e8a2ee715e6d3e416041224e110661e0c38"
+  },
+  "raws_jp/arc_9/arc09_ch022_jp.md": {
+   "episode": 717,
+   "titleJa": "戦いの終わらせ方",
+   "sha256": "0e510bea842b0f9eb09ea1659c05585a13deb37547d763ca15811003dbaccd99"
+  },
+  "raws_jp/arc_9/arc09_ch023_jp.md": {
+   "episode": 718,
+   "titleJa": "役者は揃った",
+   "sha256": "ed18646f7a07f8f46e8211462cd43af4153917680159bd16069669933c4874f2"
+  },
+  "raws_jp/arc_9/arc09_ch024_jp.md": {
+   "episode": 720,
+   "titleJa": "人類の天敵",
+   "sha256": "65868220db55833134e8c7ba8888fced501187bface45677505fecf2d3a80e01"
+  },
+  "raws_jp/arc_9/arc09_ch025_jp.md": {
+   "episode": 721,
+   "titleJa": "エミリアは激怒した",
+   "sha256": "b44ec93a75fa0af2e5d7700ad44f90e335dbdaf83ca21b2b958f9d92cbb85ad3"
+  },
+  "raws_jp/arc_9/arc09_ch026_jp.md": {
+   "episode": 722,
+   "titleJa": "剣鬼ＶＳ紅桜",
+   "sha256": "d88949651594f47d088a58ea529e596dac535d3987a35804c6e6f8e9127a3ac2"
+  },
+  "raws_jp/arc_9/arc09_ch027_jp.md": {
+   "episode": 723,
+   "titleJa": "幼子の言葉",
+   "sha256": "d8b0c8a355a51d7740bd9f174b0dda2196de9019fe27173f75c98a668f9d175c"
+  },
+  "raws_jp/arc_9/arc09_ch028_jp.md": {
+   "episode": 724,
+   "titleJa": "伝説の一節",
+   "sha256": "59709e06e9fd9aaea06d5be04572cece8f903baf7580ae1a74976fab16b57454"
+  },
+  "raws_jp/arc_9/arc09_ch029_jp.md": {
+   "episode": 725,
+   "titleJa": "末席",
+   "sha256": "18510c3fbde7066007ab9e4626e446fbd65a0dd2c47f6933eeab7144e5918841"
+  },
+  "raws_jp/arc_9/arc09_ch030_jp.md": {
+   "episode": 726,
+   "titleJa": "プランＢ",
+   "sha256": "2a51eb0ffc1fe52d0273f9edf5403594519cbce407e7c5a829f577140fdbb454"
+  },
+  "raws_jp/arc_9/arc09_ch031_jp.md": {
+   "episode": 727,
+   "titleJa": "十割の仕事",
+   "sha256": "1ec233f947e1d18e8c219672602a3706e553ba3ac1aeb0ffa9463b2897595c2d"
+  },
+  "raws_jp/arc_9/arc09_ch032_jp.md": {
+   "episode": 728,
+   "titleJa": "クリンドという男",
+   "sha256": "ebbe6eb8d9138f5a49da75d6ab4a0544661873eddfe2f38b18e30a54f69ec008"
+  },
+  "raws_jp/arc_9/arc09_ch033_jp.md": {
+   "episode": 729,
+   "titleJa": "ペトラ・レイテという少女",
+   "sha256": "19ceb486dbb9378274ae0c00df0c03d0552b5568ae2a4f338312038422988a4f"
+  },
+  "raws_jp/arc_9/arc09_ch034_jp.md": {
+   "episode": 730,
+   "titleJa": "引力",
+   "sha256": "71098c05c577d9eba7f50e395eefde20b9903b5ed36f266d880a7aa675baf241"
+  },
+  "raws_jp/arc_9/arc09_ch035_jp.md": {
+   "episode": 731,
+   "titleJa": "目覚めの星",
+   "sha256": "fba3d4b86f274b92ed7bec9ada215cb7ab3a6fd82262592458d7addbced1c750"
+  },
+  "raws_jp/arc_9/arc09_ch036_jp.md": {
+   "episode": 732,
+   "titleJa": "命題",
+   "sha256": "d431a94d7136593576fa69529c58d6d27a36c28fc781cadaf1939c1c1fb7ec19"
+  },
+  "raws_jp/arc_9/arc09_ch037_jp.md": {
+   "episode": 733,
+   "titleJa": "マインドセット",
+   "sha256": "959aa3dfbcc95208dd253d08015ad89af8987176ddd50bed31b3be524575da96"
+  },
+  "raws_jp/arc_9/arc09_ch038_jp.md": {
+   "episode": 734,
+   "titleJa": "太陽に焦がされて",
+   "sha256": "0e07f0412ae5bc509f1b9bbc2c03c1ad65ff872e9de663135a0d240accadff8c"
+  },
+  "raws_jp/arc_9/arc09_ch039_jp.md": {
+   "episode": 735,
+   "titleJa": "最後の一線",
+   "sha256": "ee943a695e77e0917ffece949881a52bc8a270dd413c91a094ca40e575a9b147"
+  },
+  "raws_jp/arc_9/arc09_ch040_jp.md": {
+   "episode": 736,
+   "titleJa": "フラッシュレムネード",
+   "sha256": "098ea0952be4db8be97c5e1234854ba3abca25729b966c6b15ecf10a59928a7a"
+  },
+  "raws_jp/arc_9/arc09_ch041_jp.md": {
+   "episode": 737,
+   "titleJa": "簒奪者に告げよ",
+   "sha256": "73b9dd71ba3e93dfcde40be44745666a01b7c688f38f7bd1b1c5287aeeee5564"
+  },
+  "raws_jp/arc_9/arc09_ch042_jp.md": {
+   "episode": 738,
+   "titleJa": "心を砕くということ",
+   "sha256": "facdbd5b764dc43a94241f3e6a8b27374ca5abd867a7b241667575d34de57ca9"
+  },
+  "raws_jp/arc_9/arc09_ch043_jp.md": {
+   "episode": 739,
+   "titleJa": "真名",
+   "sha256": "89433b1af5620626763cd4d0f3329aa08678c7ef21882d99e10d07f7c6d13834"
+  },
+  "raws_jp/arc_9/arc09_ch044_jp.md": {
+   "episode": 740,
+   "titleJa": "水面下の密約",
+   "sha256": "8a82b6a0cee2af3a80e9a46544db52e3495af517c0229c031876752728fcc0db"
+  },
+  "raws_jp/arc_9/arc09_ch045_jp.md": {
+   "episode": 741,
+   "titleJa": "衝突する理外者たち",
+   "sha256": "f019cb02c10ae3eb1026168ba2379ee332318065ef8e404cb1b064d3dcf6bf0c"
+  },
+  "raws_jp/arc_9/arc09_ch046_jp.md": {
+   "episode": 742,
+   "titleJa": "憂鬱の魔女",
+   "sha256": "b897e506c3591e42bd1e9e400481f3e12c4d173c8ea709081c9299fb075e8c53"
+  },
+  "raws_jp/arc_9/arc09_ch047_jp.md": {
+   "episode": 743,
+   "titleJa": "\"声\"",
+   "sha256": "ab8c172474e56a124543654c497efd77a8bc4c5d1c3db07664d4ed0de2456bc4"
+  },
+  "raws_jp/arc_9/arc09_ch048_jp.md": {
+   "episode": 744,
+   "titleJa": "頂点生物",
+   "sha256": "2d187543ca75f2206212fbe5f19626c3655b9f6d8f449c9fc1b669074e6447bb"
+  },
+  "raws_jp/arc_9/arc09_ch049_jp.md": {
+   "episode": 745,
+   "titleJa": "魔法使い",
+   "sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464"
+  },
+  "raws_jp/arc_9/arc09_ch050_jp.md": {
+   "episode": 746,
+   "titleJa": "氷上決戦",
+   "sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84"
+  },
+  "raws_jp/arc_9/arc09_ch051_jp.md": {
+   "episode": 747,
+   "titleJa": "ヤエ・テンゼン",
+   "sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5"
+  },
+  "raws_jp/arc_9/arc09_ch052_jp.md": {
+   "episode": 748,
+   "titleJa": "アルデバランⅠ",
+   "sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359"
+  },
+  "raws_jp/arc_9/arc09_ch053_jp.md": {
+   "episode": 749,
+   "titleJa": "アルデバランⅡ",
+   "sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072"
+  },
+  "raws_jp/arc_9/arc09_ch054_jp.md": {
+   "episode": 750,
+   "titleJa": "『魔人』VS『魔女』",
+   "sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023"
+  },
+  "raws_jp/arc_9/arc09_ch055_jp.md": {
+   "episode": 751,
+   "titleJa": "領域の加害者",
+   "sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2"
+  },
+  "raws_jp/arc_9/arc09_ch056_jp.md": {
+   "episode": 752,
+   "titleJa": "ペトラ・レイテ",
+   "sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301"
+  },
+  "raws_jp/arc_9/arc09_ch057_jp.md": {
+   "episode": 753,
+   "titleJa": "最後の奉公",
+   "sha256": "bad9271ba13faf5a4068e1faa5d0afa9d55553b2ed5ea3c079a3e264473deeed"
+  },
+  "raws_jp/arc_9/arc09_ch058_jp.md": {
+   "episode": 754,
+   "titleJa": "鎖の音",
+   "sha256": "b99161dfcdfbd08d773ef4f69649791af6b249fec85d27287225bfe0b1f265c5"
+  },
+  "raws_jp/arc_9/arc09_ch059_jp.md": {
+   "episode": 755,
+   "titleJa": "――じゃない",
+   "sha256": "638cb1ab47ed47e89355cbd4642a95336335b27f314cf906f5e1e95fcbd1f638"
+  },
+  "raws_jp/arc_9/extras/arc09_ext01_makuai_jp.md": {
+   "episode": 701,
+   "titleJa": "カチュア・オーレリー",
+   "sha256": "db831c516d30d33ce59e88d768a2853f1e1296c4c0c38c06d496eafb7b5db628"
+  },
+  "raws_jp/arc_9/extras/arc09_ext02_makuai_jp.md": {
+   "episode": 756,
+   "titleJa": "エール",
+   "sha256": "327b477a1351321e422bec2d5197122db0c2ec6e19bf266d67dc0c89c0de9c53"
+  },
+  "raws_jp/arc_9/extras/arc09_ext03_shuumaku_jp.md": {
+   "episode": 757,
+   "titleJa": "Reweave",
+   "sha256": "9ade2022e36fa95c0a074b96038c3db15195c4b5dd5d8a9a1ab2bdaa7167d8d1"
+  },
+  "raws_jp/if/if_azamuku_jp.md": {
+   "episode": 719,
+   "titleJa": "ゼロカラアザムクイセカイセイカツ",
+   "sha256": "673b82df1d8e02114f5087ae20edc60268e4e6cac7f0b6c323344c169f3f8f9d"
+  },
+  "raws_jp/if/if_gluttony_jp.md": {
+   "episode": 473,
+   "titleJa": "ゼロカラツギハグイセカイセイカツ",
+   "sha256": "fe06c303240049f759561e6d12bcf60a3a1bf97bdddb5f89c0b42facb2a02187"
+  },
+  "raws_jp/if/if_greed_jp.md": {
+   "episode": 427,
+   "titleJa": "ゼロカラカサネルイセカイセイカツ",
+   "sha256": "e8e9177aad14b4a2d1c5d8d15de67b75692764529e3c12df2f211253a6ee9071"
+  },
+  "raws_jp/if/if_mimagau_2_jp.md": {
+   "episode": 616,
+   "titleJa": "ゼロカラミマガウイセカイセイカツⅡ",
+   "sha256": "362b2c2261037440721f679bebf2cf1c9906d390511bc3fae924e7e92a18feae"
+  },
+  "raws_jp/if/if_mimagau_jp.md": {
+   "episode": 556,
+   "titleJa": "ゼロカラミマガウイセカイセイカツ",
+   "sha256": "c505d03517fb79126b10a148cabdc9cb3b1a8c6e2a880dbc56ee9e799b3be89a"
+  },
+  "raws_jp/if/if_pride_jp.md": {
+   "episode": 434,
+   "titleJa": "ゼロカラアヤマツイセカイセイカツ",
+   "sha256": "1c13a9ad6fe3f877d8db284a8166f87d7176a8da265520e05e6020edebc09703"
+  },
+  "raws_jp/if/if_sasageru_jp.md": {
+   "episode": 771,
+   "titleJa": "ゼロカラササゲルイセカイセイカツ",
+   "sha256": "9632642f88958d925a1a213a3f2a62d9dfa254eab9354973e833a91cc0cc1b47"
+  },
+  "raws_jp/if/if_sloth_jp.md": {
+   "episode": 163,
+   "titleJa": "ナツキ・レム",
+   "sha256": "6854870302261f1247569c2245aedb70211e96c15aa02343fcdf4cd2a0c11f22"
+  },
+  "raws_jp/if/if_wrath_jp.md": {
+   "episode": 443,
+   "titleJa": "ゼロカラオボレルイセカイセイカツ",
+   "sha256": "9fb5da81a80768d7ca86bb3c379730a03dc7006e1d48a2027385b0b831197781"
+  },
+  "raws_jp/side_stories/side_ep075_jp.md": {
+   "episode": 75,
+   "titleJa": "中毒症状",
+   "sha256": "d0475ed0d45e887dbf51d11b5ff3df78022f1bc0d0ed0f3e22c724048cc8d2ce"
+  },
+  "raws_jp/side_stories/side_ep076_jp.md": {
+   "episode": 76,
+   "titleJa": "第一次マヨネーズ騒動",
+   "sha256": "34dd82a649024ae4618405e481b95c64041cce24aa500906ef7906ffa0973e4b"
+  },
+  "raws_jp/side_stories/side_ep308_jp.md": {
+   "episode": 308,
+   "titleJa": "ある姉妹の関係",
+   "sha256": "5ab71f112563b692fb81f3e93a52f9d9ea039b9362d02a3f25d3eeec63cb4f0d"
+  },
+  "raws_jp/side_stories/side_ep309_jp.md": {
+   "episode": 309,
+   "titleJa": "幼い魂と見守る者",
+   "sha256": "ab9ce9f992e5457ccf4d0aaa9c33a66fd010c515745ec63232e22b51072869fe"
+  },
+  "raws_jp/side_stories/side_ep310_jp.md": {
+   "episode": 310,
+   "titleJa": "美少女と美幼女と美老女",
+   "sha256": "62b5089191ea85af74122e7d13850006bed431eaea7a81861a7cbb04bbf1d3ef"
+  },
+  "raws_jp/side_stories/side_ep311_jp.md": {
+   "episode": 311,
+   "titleJa": "誕生、エミリア陣営内政官殿",
+   "sha256": "9cae2019cae669bdaae41b29869411005f053dd94fc1602eee494cd6d5b954c3"
+  },
+  "raws_jp/side_stories/side_ep312_jp.md": {
+   "episode": 312,
+   "titleJa": "アンネローゼの罠と姉弟関係",
+   "sha256": "a9349f0ed4c7721bf7b968ebf499b500e92db48a1c3a909bf5d6aa3a5116abe4"
+  },
+  "raws_jp/side_stories/side_ep313_jp.md": {
+   "episode": 313,
+   "titleJa": "もう一つのやり残し",
+   "sha256": "4063996828e7d1b607471bab12b29cdde5e2ca2d76eefaa688871a6954025172"
+  },
+  "raws_jp/side_stories/side_ep314_jp.md": {
+   "episode": 314,
+   "titleJa": "月下、出鱈目なステップ",
+   "sha256": "4b5be47657a8a2a05e3b3d402e087e247e956350f584947c726ca18ad814c267"
+  },
+  "raws_jp/side_stories/side_ep315_jp.md": {
+   "episode": 315,
+   "titleJa": "交錯する宿願",
+   "sha256": "02f82fd52e68122a4a016b7e0b092dcef4f62b613a94fb93910a2684d387de38"
+  },
+  "raws_jp/side_stories/side_ep316_jp.md": {
+   "episode": 316,
+   "titleJa": "王選前日譚",
+   "sha256": "c0a608f07fb219362a42699dcd7b2128ebac49b130e560f260d6a6fc2f60eba4"
+  },
+  "raws_jp/side_stories/side_ep372_jp.md": {
+   "episode": 372,
+   "titleJa": "学園リゼロ！　１時間目！",
+   "sha256": "e268bc29bc09f0a7a1229d4d53b26e3911e1d8f0c1deb09d28764dc6c7b5076b"
+  },
+  "raws_jp/side_stories/side_ep398_jp.md": {
+   "episode": 398,
+   "titleJa": "学園リゼロ！　2時間目！",
+   "sha256": "cf22befc2bd97a8477b9083c60586e8e7fbf5ab0eae65d566d13ef4529c8c088"
+  },
+  "raws_jp/side_stories/side_ep486_jp.md": {
+   "episode": 486,
+   "titleJa": "学園リゼロ！　３時間目！",
+   "sha256": "f63ec284ed3e6225c00c2062dd37ec60b6e47ad9b544c7017b4a6e90420c1858"
+  },
+  "raws_jp/side_stories/side_ep511_jp.md": {
+   "episode": 511,
+   "titleJa": "学園リゼロ！　４時間目！",
+   "sha256": "6758f65e75fadfe3f68e2f7e1c3a4259912d7bbbc98009d75c3811346a589c8d"
+  },
+  "raws_jp/side_stories/side_ep676_jp.md": {
+   "episode": 676,
+   "titleJa": "アイリスと茨の王",
+   "sha256": "5a115b64b0a3a8da4ad0874ef3c36954c49b5a2d16df0a3c0888c4f1adc6e73e"
+  },
+  "raws_jp/side_stories/side_ep677_jp.md": {
+   "episode": 677,
+   "titleJa": "アイリスと茨の王",
+   "sha256": "ed5d763395e8c2d7dd295aa4c8ae6d49be33645ba4ffdb614085169c89a2dc03"
+  }
+ }
+}
