@@ -189,6 +189,8 @@ Open http://localhost:3000/ for the library or http://localhost:3000/arc/07/ch00
 
 `npm run build` first writes the Pagefind search index to `public/pagefind/` with `tools/build_search.mjs`. It also builds one EPUB per arc and per IF route (`lib/epub.ts`, served at `/download/rezero-arc-07.epub`). The fonts in `app/fonts/` are cut down to the characters the site uses; after adding an arc title, run `node tools/build_fonts.mjs`.
 
+To build on a host that starts from a fresh clone, such as Vercel, set `RAWS_REPO` (a private GitHub repository with a `raws_jp/` folder) and `RAWS_REPO_TOKEN` (a read-only token for it). `tools/fetch_build_raws.sh` copies the raws in before the build, and `tools/push_build_raws.sh` updates that repository after you fetch new chapters.
+
 No environment variables are needed to read the translation locally. Reader passage reports (`app/api/report/route.ts`) are stored in a Vercel Blob store and need `BLOB_READ_WRITE_TOKEN`.
 
 ## Produce a translation
