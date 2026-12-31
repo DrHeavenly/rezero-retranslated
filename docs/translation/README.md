@@ -1,18 +1,22 @@
 # Japanese → English
 
-The production process is **prepare → translate → brief independent source review → check/repair → accept**. This replaces the previous block-note/one-pass policy by user instruction on 2026-10-06, following the GPT-6.1-Sol workflow screen. That study compared GPT-6.1-Sol workflows. The later [one-chapter raw-model screen](../../evals/studies/2026-11-14-raw-models/REPORT.md) compared five writer profiles with three blinded judges; it did not test full production workflows or establish general model rankings. Use the same compact contract without claiming comparable workflow benchmark results.
+Each source goes through **prepare → translate → independent source review → check → accept**.
 
-The writer reads [Translate](01_translating.md), [Output](output.md), the source and the prepared references. The fresh reviewer reads [Check against the Japanese](02_revising.md), the same output profile/references and the draft/source. Neither reads an entire doctrine stack. The coordinator follows the translation skill and uses `tools/translation.py`.
+The writer reads [Translate](01_translating.md), [Output](output.md), the source and the references prepared for it. A fresh reviewer reads [Check against the Japanese](02_revising.md), the same output profile and references, the source and the draft. Neither reads the rest of the documentation. The coordinating session follows [the shared protocol](workflow.md) and uses `tools/translation.py`; [Commands](04_instruments.md) covers its use, repairs and the final pass.
 
-**Default models** (owner decision, 2026-12-22). Dispatch each role as a fresh T3 `delegate_task` session; the reviewer is never the chapter's writer session.
+## Default models
 
-- **Writer:** GPT-6.3 Astra low (provider `codex`, model `gpt-6.3-astra`, `reasoningEffort: low`), from the [new-model study](../../evals/studies/2026-12-22-arc09-new-models/REPORT.md) of first drafts. Its drafts tended to drop forms of address (Petra's 姉様), so reviewers should watch for it.
-- **Reviewer:** GPT-6.2 Sol high (provider `codex`, model `gpt-6.2-sol`, `reasoningEffort: high`). When there is no ChatGPT usage left, use Claude Opus 5.6 low (provider `claudeAgent`, model `claude-opus-5-6`, `effort: low`) and add the diligence paragraph from [04_instruments.md](04_instruments.md) to its dispatch text. Astra low is not used for review; see the [reviewer check](../../evals/studies/2026-12-22-final-review-astra-opus/REPORT.md).
+Run each role as its own fresh session. The reviewer is never the session that wrote the chapter.
 
-[Gemini Tasks](gemini-tasks.md) documents the earlier file-based workflow used to finish Arc 8 and start Arc 9. It keeps whole-chapter writing and independent review while running up to four chapters per wave.
+- **Writer:** GPT-6.3 Astra, low reasoning effort. It ranked first in the [December 22 first-draft study](../../evals/studies/2026-12-22-arc09-new-models/REPORT.md). Its drafts tend to drop forms of address (such as Petra's 姉様), so reviewers should watch for that.
+- **Reviewer:** GPT-6.2 Sol, high reasoning effort, or Claude Opus 5.6, low effort, with the diligence paragraph from [Commands](04_instruments.md) in its instructions. Astra is not used for review; see the [reviewer check](../../evals/studies/2026-12-22-final-review-astra-opus/REPORT.md).
 
-Canonical spellings and voice choices remain in `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md` and `glossary/`. Preparation selects relevant whole records; missing context is looked up specifically. [Reference ownership](05_style_sheet.md) explains scope. [Commands](04_instruments.md) documents execution.
+## References
 
-Only `accept` writes a final and its adjacent acceptance receipt. Status and the site use matching accepted bytes, not file existence or the retired ledger. A prose edit makes acceptance stale. Explicit reconciliation revokes affected receipts; unrelated glossary changes do not unpublish the library.
+Canonical spellings and voice choices are in `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md` and `glossary/`. Preparation selects the whole records relevant to a source (`tools/references.py`); anything else is looked up specifically. [Reference ownership](05_style_sheet.md) explains what goes where.
 
-Previous translations, doctrine, review records, comparisons and experiments are preserved under `archive/2026-10-06-reset/`; retired WCT material is in `archive/legacy/`. They are history, never a phrasing source. [Decision evidence](../../archive/2026-10-06-reset/evaluations/runs/S20261006-finalists/REPORT.md).
+## Acceptance
+
+Only `accept` writes a final and the acceptance receipt beside it. The site and the status tools publish a final only when its bytes match a current receipt, so a later prose edit makes it stale until it is reviewed and accepted again. Revoking a receipt is explicit; glossary changes don't unpublish anything.
+
+Most of Arc 7 was reviewed before receipts existed. `docs/publication-exceptions.json` pins those chapters' exact source and English bytes so the site can publish them.

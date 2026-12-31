@@ -166,11 +166,13 @@ Every problem they found was fixed. The rest of the text will have small slips a
 | `app/`, `components/`, `lib/` | The Next.js reader (Next.js 16, React 19, TypeScript, plain CSS) |
 | `tools/` | The translation pipeline, the Syosetu scraper, and build helpers |
 | `.claude/skills/` | Agent skills for fetching raws, translating, revising and labelling speakers |
-| `docs/translation/` | The workflow, prompts and production reports |
-| `evals/` | Model comparisons and quality studies |
+| `docs/translation/` | The workflow and the writer and reviewer instructions |
+| `data/sources.json` | Episode numbers, Japanese titles and checksums of the raws, so the site builds without them |
+| `docs/publication-exceptions.json` | Arc 7 chapters reviewed before receipts existed, pinned by their exact bytes |
+| `evals/` | The model comparisons and quality studies behind the workflow ([index](evals/README.md)) |
 | `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md`, `glossary/` | Names, terms and settled renderings |
 | `dialogue_speakers/` | Speaker labels used by the reader's dialogue attribution |
-| `archive/` | Earlier workflows and records, kept for reference ([index](archive/README.md)) |
+| `AGENTS.md` | Working notes for AI agents and contributors |
 
 The raw Japanese chapters are not included. The site builds without them, from `data/sources.json`, which records each raw's Syosetu episode number, Japanese title and checksum. The translation pipeline reads the raws themselves from `raws_jp/`, which you fetch from Syosetu (see below).
 

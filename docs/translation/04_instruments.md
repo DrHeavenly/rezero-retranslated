@@ -43,13 +43,13 @@ Check verifies heading identity, paragraph/divider sequence, wordless beats, sup
 
 `tools/batch_status.py` is a short batch view of the same acceptance predicate. `tools/references.py <query>` performs targeted whole-record lookup. `tools/dialogue_speaker_map.py` remains optional presentation work after user editing, on explicit request; `tools/label_speakers.py <arc>` drafts its labels privately in `translations/work/speaker-labels/run/`. Fetching uses `tools/scrape/scrape_syosetu_raws.py`.
 
-After changing tools, run `python3 tools/test_instruments.py`. Tests cover supported mechanics, identity, receipt parity and invalidation; historical instrument implementations are archived.
+After changing tools, run `python3 tools/test_instruments.py`. Tests cover supported mechanics, identity, receipt parity and invalidation.
 
 ## Final pass (Arcs 7–10)
 
-**Complete 2026-12-25: all 299 chapters.** The procedure stays here for any later pass the owner asks for.
+All 299 chapters of Arcs 7–10 had this pass by December 25, 2026. Use it for new chapters too.
 
-The third pass over finished chapters. **Since 2026-12-23 (owner decision), one fresh Claude Opus 5.6 (low) session reviews each chapter** against the Japanese with [03_final_pass.md](03_final_pass.md), and its dispatch text carries the diligence paragraph below. In the [diligence study](../../evals/studies/2026-12-23-opus-diligence-effort/REPORT.md) that paragraph raised Opus low from 45 to 58 of 59 defects fixed, against 46 for GPT-6.2 Sol high (graded by Opus), with no edit rated worse. Never dispatch an Opus review without it.
+The third pass over finished chapters. **One fresh Claude Opus 5.6 (low effort) session reviews each chapter** against the Japanese with [03_final_pass.md](03_final_pass.md), and its dispatch text carries the diligence paragraph below. In the [diligence study](../../evals/studies/2026-12-23-opus-diligence-effort/REPORT.md) that paragraph raised Opus low from 45 to 58 of 59 defects fixed, against 46 for GPT-6.2 Sol high (graded by Opus), with no edit rated worse. Never dispatch an Opus review without it.
 
 There is no checker: Opus checkers kept 822 of 823 changes made by Opus reviewers (arc08 ch027–042), so `accept --replace --no-checker` takes `reviewed.md` directly and the receipt records `checker_skipped`. A first diligent review that changes under 20% of the chapter's blocks, not counting pure name and term swaps, is suspect: read a sample, and rerun it in a fresh session if it looks thin.
 
@@ -74,9 +74,7 @@ Seeding needs valid provenance and never invents a writer. A final with a produc
 
 The checker attestation verifies that check/ holds exact copies of the run, that check.json decides every changed block once, and that final.md differs from reviewed.md only where the decision says amend or revert. With no changed blocks, no checker runs and reviewed.md is accepted. `surface_warnings` (changed blocks starting lowercase or lacking closing punctuation) are a cheap English read for the coordinator; they do not block acceptance. The prior final and receipt are backed up under `archive/superseded/<run>/`.
 
-Dispatch prompts (T3 `delegate_task`, provider `claudeAgent`, model `claude-opus-5-6`, `effort: low`, one fresh session per chapter):
-
-T3 labels a delegated task as sent by an agent, not the user. During the pass, a standing owner authorization in AGENTS.md and an opening line that cited it stopped about 40% of Sol sessions from declining on sight. Both were removed when the pass ended; if the owner orders another pass, restore them first.
+Instructions for each session (one fresh session per chapter):
 
 - Reviewer: "Work yourself; do not delegate. Open `<run>` and follow `<run>/profiles/03_final_pass.md` there exactly. Read only the files it names." Then, as its own paragraph: "Be extremely diligent. Check every sentence of the English against the Japanese, and do not finish until you are sure you have found and fixed everything that is wrong, missing, added or awkward."
 - Checker (Sol reviews only): "Work yourself; do not delegate. Open `<run>/check` and follow `<run>/check/03_final_check.md` there exactly. Read only the files in that folder."

@@ -1,7 +1,0 @@
-# contract check — N2-J02.md
-clauses: runs 29 (0 declared/checked), 『』 61, elisions 0, address 3, flat-Q 0
-
-breaches: 1
-  ✗ L107 『決まりを壊してもいいよ』: the English line renders a term in single quotes. TR-10's two branches (roman Title Case / italic) are exhaustive — there is no third treatment
-
-Each is decidable from the raw without weighing meaning. A clean run is not a fidelity verdict — see the module docstring.

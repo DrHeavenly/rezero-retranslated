@@ -1,8 +1,0 @@
-# contract check — N-J01.md
-clauses: runs 65 (0 declared/checked), 『』 6, elisions 2, address 21, flat-Q 1
-
-breaches: 2
-  ✗ L88 raw carries 君 (direct address) and the English has no second person (TR-2a): '“Qualifications as a First Knight—loyalty to one’s master, or the stre'
-  ✗ L159 raw carries 君 (direct address) and the English has no second person (TR-2a): '“What is required of a knight is loyalty to his liege and his kingdom.'
-
-Each is decidable from the raw without weighing meaning. A clean run is not a fidelity verdict — see the module docstring.

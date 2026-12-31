@@ -1,9 +1,0 @@
-{
-  "schema": 1,
-  "pending": 0,
-  "decisions": [],
-  "basis": "No new proposals; existing scoped references used in independent complete bilingual review.",
-  "reviewer_reconciled": true,
-  "frozen_packet_unchanged": true,
-  "output_sha256": "067473eaebc01a613f6e151c0c3e8f27a55392bdfc3bd29e8fe027ba1152c1cc"
-}

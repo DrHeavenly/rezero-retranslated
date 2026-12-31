@@ -1,9 +1,0 @@
-{
-  "before_sha256": "db5e41308b6a728100db05f619b17b42b7d8f4febc9115fdd759d06fc9923073",
-  "after_sha256": "16eead480ad3f4c0e61e1da2629e9a6c252b77d391e3c47c35b99100516feafc",
-  "all_exact_old_preconditions_matched": true,
-  "replacements": 12,
-  "insertions": 1,
-  "body_units_after": 204,
-  "coordinator_authored_english_changes": false
-}

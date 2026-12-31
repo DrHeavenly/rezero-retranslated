@@ -1,7 +1,0 @@
-# Compact full-source audit, patch delivery
-
-Read the complete English draft first, before opening Japanese. Then compare EVERY source paragraph against the draft, including heading, actors, propositions, relationships, polarity, implication/withholding, devices, meaningful voice/register and supplied choices. Check English coherence. Preserve supported variation and authored difficulty.
-
-Return only necessary source corrections, real source-restoring English clarity repairs, or house fixes. No stylistic preference, rewrite quota, or extra explanation in prose. Do not rewrite or alter the candidate. Output one JSON object to the assigned patch path: full_source_comparison_completed, body_paragraphs_reviewed, patches, uncertainties. Each patch has 1-based body paragraph (0 for H1), expected_original_sha256 of that paragraph UTF-8, replacement (complete paragraph), class (source/clarity/house), severity (critical/major/minor), and brief source coordinates/evidence/reason. Check replacement against the surrounding source and English. Use original-draft coordinates; no overlapping patches. A justified empty patches array is valid.
-
-Critical means central meaning reversed or severe omission; major means material distortion/addition/omission or lost meaningful device/register; minor means localized genuine loss/misreading/clarity. Only propose changes you can justify; uncertainty stays separate. Coordinator checks hashes and applies patches mechanically without creative rewriting.

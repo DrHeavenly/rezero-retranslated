@@ -1,7 +1,0 @@
-{
-  "item": "J01",
-  "before": 309,
-  "after": 307,
-  "cause": "Generic English markdown helper counted Japanese unmarked title and non-ASCII scene divider as body. Canonical manifest counts were correct throughout; candidate coordinates unchanged. Fixed before any assessment completion.",
-  "no_candidate_change": true
-}

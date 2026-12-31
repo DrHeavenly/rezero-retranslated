@@ -1,8 +1,0 @@
-{
-  "checked_utc": "2026-11-16T01:30:15.567023+00:00",
-  "command": "python3 tools/test_instruments.py",
-  "exit_code": 0,
-  "tests_run": 43,
-  "result": "OK",
-  "change": "checkpoint.py now accurately reports a pending reviewer after a captured checked writer"
-}

@@ -74,4 +74,4 @@ The Opus judge cited Haiku’s Chisha pronoun and Selene spelling as defects; th
 
 All work remains in the evaluation run. No raws, accepted production finals, acceptance records or production policies were changed.
 
-Full account-wide app accessibility snapshots remain local. [Selection-only excerpts](gemini-ui-selection-excerpts.txt) retain model/effort controls and original snapshot hashes without unrelated chat titles. [Evidence hashes](evidence-manifest.json) record both original and archived bytes; only this report’s local file links were made portable.
+[Evidence hashes](evidence-manifest.json) record the original bytes of the study's inputs and outputs.

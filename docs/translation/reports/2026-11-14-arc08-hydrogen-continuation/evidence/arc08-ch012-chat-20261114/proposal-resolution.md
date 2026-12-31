@@ -1,1 +1,0 @@
-No remaining writer/reviewer proposals or material unresolved issues. Existing frozen canonical records govern. Any original proposals and their decisions remain in the role-specific reference-proposal-resolution.json records.

@@ -1,7 +1,0 @@
-{
-  "item": "J03",
-  "preliminary_blinding": "blind/extension/J03-pretriage",
-  "status": "not used by any assessor",
-  "reason": "New contract flag requires bounded triage before finalized assessment copies. Candidate initial bytes already frozen; original selection untouched.",
-  "replacement_blinding": "blind/extension/J03"
-}

@@ -1,7 +1,0 @@
-{
-  "full_packet_not_submitted": true,
-  "failure": "Pasted input was only the exact final 406 characters of the 100792-character packet; exact guard blocked submission.",
-  "original_prompt_sha256": "7b67b51d713a4356296f4df67a8cb9ff32d1e4be604616c54f8cbd49cd44a6fd",
-  "repair": "Compact only extra counting cues from 12-character to 4-character prefixes and JSON separators; complete English, Japanese, references and role/output profiles unchanged.",
-  "new_prompt_chars": 96737
-}

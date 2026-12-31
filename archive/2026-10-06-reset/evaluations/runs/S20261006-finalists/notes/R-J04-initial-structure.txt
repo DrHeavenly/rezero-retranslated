@@ -1,3 +1,0 @@
-R-J04.md: FAIL  ratio 3.0  warns 0
-  ✗ beats 4→6
-  ✗ beat dash counts [4, 4, 4, 4]→[4, 4, 4, 2, 4, 2]

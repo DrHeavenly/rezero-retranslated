@@ -1,4 +1,0 @@
-# contract check — A1-I02.md
-clauses: runs 4 (0 declared/checked), 『』 4, elisions 0, address 6, flat-Q 0
-
-breaches: 0

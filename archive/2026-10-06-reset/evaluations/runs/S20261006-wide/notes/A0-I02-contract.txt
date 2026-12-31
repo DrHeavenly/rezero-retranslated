@@ -1,7 +1,0 @@
-# contract check — A0-I02.md
-clauses: runs 4 (0 declared/checked), 『』 4, elisions 0, address 6, flat-Q 0
-
-breaches: 1
-  ✗ L47 raw carries 君 (direct address) and the English has no second person (TR-2a): '“These girls, too, and it’s the same reason I support Emilia-sama. Tho'
-
-Each is decidable from the raw without weighing meaning. A clean run is not a fidelity verdict — see the module docstring.

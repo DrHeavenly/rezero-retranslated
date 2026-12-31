@@ -1,6 +1,6 @@
 # Arc 8 glossary
 
-Settled 2026-12-25 against the source and applied to the published Arc 7–10 finals (`archive/superseded/R-20261225-wording*/` and `R-20261225-consistency*/`). Entries hold for Arcs 7–10 and the IF routes unless scoped.
+Settled 2026-12-25 against the source and applied to the published Arc 7–10 finals. Entries hold for Arcs 7–10 and the IF routes unless scoped.
 
 ## Corpse soldiers and flying dragons
 

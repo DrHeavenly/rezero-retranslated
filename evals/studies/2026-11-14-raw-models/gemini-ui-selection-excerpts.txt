@@ -1,9 +1,0 @@
-private/hydrogen-current-ax.txt (original SHA-256 95947395b1cb31bf4985be717cce30a6aa3bfdd7aa3880a314147d90bd76ce52)
-button Description: Hydrogen High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Hydrogen
-
-private/argon-complete-ax.txt (original SHA-256 10b6a6c625ab2455f380ac5a68b74fc435d5c996f5971fe2938d5e4c840c84b2)
-button Description: Argon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Argon
-
-private/argon-complete-model-ax.txt (original SHA-256 8ddc57b6ba4103c0bd7b119d1b932f318e33944b8acf14894894fe8a9dfb57d5)
-button (selected) Code & analysis, 4 Argon
-button Description: Thinking level, Value: High

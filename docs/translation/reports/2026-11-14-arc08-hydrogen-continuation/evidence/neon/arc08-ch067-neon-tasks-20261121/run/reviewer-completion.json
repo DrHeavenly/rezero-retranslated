@@ -1,9 +1,0 @@
-{
-  "english_read_first": true,
-  "complete_source_read": true,
-  "complete_source_comparison": true,
-  "corrections_rechecked": true,
-  "unresolved_material_issues": [],
-  "reference_proposals": [],
-  "check_status": "passed (blocking_errors: 0)"
-}

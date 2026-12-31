@@ -1,8 +1,0 @@
-{
-  "original_frozen_summary": "scores/summary-core-frozen.json",
-  "hash_matches_preregistered_freeze": true,
-  "updated_summary": "scores/summary.json",
-  "change": "Added conservative sensitivity for unknown review changes, not only unresolved issue records. No primary counts, selection or extension trigger changed.",
-  "additional_correction": "Independent code review found explicit uncertainties arrays missing from core metadata. Include them, deduplicate unknown changes by source coordinate, exclude house-only uncertainty from hypothetical semantic bounds, and require upstream completed coverage records. Original primary counts, strict/near selection and extension trigger remain unchanged; frozen summary bytes preserved.",
-  "original_frozen_summary_sha256": "968d6e055539442f314321fa92048d1a3ee519f9b12e9ae62dcc04ba26918a38"
-}

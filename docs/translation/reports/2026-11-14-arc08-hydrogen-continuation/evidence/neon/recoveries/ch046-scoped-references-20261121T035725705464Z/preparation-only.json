@@ -1,5 +1,0 @@
-{
-  "run": "translations/work/arc08-ch046-neon-scoped-20261121T035725705464Z",
-  "was_submitted": false,
-  "reason": "Selected record bytes matched the intended scope, but the list of matched names omitted two names from the original preparation. The dispatchable run explicitly carries all original selection names."
-}

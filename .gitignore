@@ -38,17 +38,16 @@ __pycache__/
 # Japanese source text, fetched locally with tools/scrape/scrape_syosetu_raws.py
 /raws_jp/
 
-# Existing local WCT archive and resumable generated work
-/archive/legacy/
+# Local backups of replaced finals, and resumable generated work
+/archive/
 /translations/work/
 /evals/runs/
 
-# Local evaluation artifacts and rollout planning
+# Local evaluation artifacts
 /evals/benchmarks/
 /evals/trials/
-/docs/translation/reports/2026-11-10-arc07-quality-plan.md
 
-# One local brief for the next session; see the handoff skill.
+# Local session notes
 /handoff.md
 
 # Playwright output
