@@ -35,6 +35,7 @@ own chapters and are never collapsed. Lust has no raw and cannot be translated.
   translator logs those instead.
 - The scraper backs off exponentially. Do not parallelise it or loop it tighter.
 - After fetching, `python3 tools/batch_status.py <arc>` shows what is now translatable.
+- After fetching, run `node tools/build_sources_index.mjs` to update `data/sources.json` (and commit it with the finals that use the new raws).
 
 ## Report
 
